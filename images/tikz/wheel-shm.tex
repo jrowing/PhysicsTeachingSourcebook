@@ -1,0 +1,12 @@
+\documentclass[tikz,border=6pt]{standalone}
+\usepackage[T1]{fontenc}\usepackage{helvet}\renewcommand{\familydefault}{\sfdefault}
+\input{stickstyle.tex}
+\begin{document}
+\begin{tikzpicture}
+\draw[ln] (0,0) circle (1.2); \foreach \a in {0,30,...,330} \draw[hair,draw=ptgrey] (0,0) -- (\a:1.2); \fill[ink] (0,0) circle (0.07);
+\draw[ax] (2.0,0) -- (6.6,0) node[s,below left] {time}; \draw[ax] (2.0,-1.5) -- (2.0,1.7) node[s,above] {height};
+\draw[ptred,line width=1.4pt,domain=0:4.2,samples=60] plot ({2.0+\x},{1.2*sin(\x*120)});
+\shade[ball color=ptred!70] (50:1.2) circle (0.14); \draw[dsh,draw=ptred] (50:1.2) -- (2.417,0.919); \shade[ball color=ptred!70] (2.417,0.919) circle (0.1);
+\draw[motion] (100:1.5) arc[start angle=100,end angle=150,radius=1.5]; \draw[hair,line width=0.9pt] (50:1.2) -- (0.771,-1.6); \draw[ln,fill=ptgrey] (0.6,-1.95) rectangle (0.94,-1.6);
+\end{tikzpicture}
+\end{document}

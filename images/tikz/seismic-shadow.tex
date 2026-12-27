@@ -1,0 +1,11 @@
+\documentclass[tikz,border=6pt]{standalone}
+\usepackage[T1]{fontenc}\usepackage{helvet}\renewcommand{\familydefault}{\sfdefault}
+\input{stickstyle.tex}
+\begin{document}
+\begin{tikzpicture}
+\draw[ln,fill=brown!15] (0,0) circle (2.2); \draw[ln,fill=orange!35] (0,0) circle (1.2); \draw[ln,line width=0.7pt,fill=orange!65] (0,0) circle (0.42);
+\foreach \a in {-14,-50} \draw[line width=4pt,draw=ink!55] (\a:2.3) arc[start angle=\a,end angle=-50,radius=2.3]; \draw[line width=4pt,draw=ink!55] (194:2.3) arc[start angle=194,end angle=230,radius=2.3];
+\foreach \s in {1,-1}{\begin{scope}[xscale=\s]\draw[rayto,line width=0.9pt] (90:2.2) .. controls (0.75,1.75) .. (40:2.2); \draw[rayto,line width=0.9pt] (90:2.2) .. controls (0.75,1.15) and (1.35,0.6) .. (12:2.2); \draw[rayto,line width=0.9pt] (90:2.2) .. controls (1.0,0.8) and (1.55,0.2) .. (-13:2.2); \draw[rayto,line width=0.9pt] (90:2.2) -- (0.55,1.07) .. controls (0.6,0.0) .. (-0.55,-1.07) -- (-1.35,-1.74) ; \draw[rayto,line width=0.9pt] (90:2.2) -- (0.3,1.16) .. controls (0.3,0) .. (-0.12,-1.19) -- (-0.45,-2.15);\end{scope}}
+\fill[ptred] (0,2.2) circle (0.09); \node[s] at (0,2.5) {earthquake}; \node[s,anchor=west] at (2.4,-0.95) {shadow zone:\\no direct\\P-waves}; \node[s,anchor=east] at (-2.4,-0.95) {shadow\\zone}; \node[s] at (0,0.72) {liquid}; \node[s] at (0,0) {solid};
+\end{tikzpicture}
+\end{document}

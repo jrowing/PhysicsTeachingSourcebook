@@ -1,0 +1,12 @@
+\documentclass[tikz,border=6pt]{standalone}
+\usepackage[T1]{fontenc}\usepackage{helvet}\renewcommand{\familydefault}{\sfdefault}
+\input{stickstyle.tex}
+\begin{document}
+\begin{tikzpicture}
+\draw[ln,fill=ptgrey!25,rounded corners=2pt] (-1.6,0) rectangle (1.6,0.55); \draw[ln,fill=white] (0.35,0.1) rectangle (1.4,0.45); \node[s] at (0.875,0.28) {\(-0.5\) g};
+\draw[ln,fill=ptred!55] (-1.1,0.55) rectangle (-0.5,1.9); \draw[ln,fill=ptblue!45] (0.5,0.55) rectangle (1.1,1.9); \draw[ln,fill=ptgrey!60] (-1.1,0.55) rectangle (1.1,0.8); \node[s] at (-0.8,1.5) {\textbf{N}}; \node[s] at (0.8,1.5) {\textbf{S}};
+\draw[ln,fill=orange!60] (0,1.45) circle (0.15); \draw[line width=1pt] (-0.07,1.38) -- (0.07,1.52) (-0.07,1.52) -- (0.07,1.38);
+\draw[-{Stealth[length=4pt]},hair,draw=ink!60] (-0.45,1.72) -- (0.45,1.72); \draw[-{Stealth[length=4pt]},hair,draw=ink!60] (-0.45,1.12) -- (0.45,1.12);
+\draw[force] (0,1.25) -- (0,0.6); \node[s,text=ptred,anchor=west] at (1.75,0.85) {down on\\the rod}; \draw[hair,draw=ptred] (1.75,0.95) -- (0.12,1.0); \draw[force] (-1.4,1.0) -- (-1.4,2.0); \node[s,text=ptred,anchor=east] at (-1.6,1.5) {up on the\\magnet}; \node[s] at (0,2.35) {current into\\the page}; \draw[hair] (0,2.08) -- (0,1.65);
+\end{tikzpicture}
+\end{document}

@@ -1,0 +1,14 @@
+\documentclass[tikz,border=6pt]{standalone}
+\usepackage[T1]{fontenc}\usepackage{helvet}\renewcommand{\familydefault}{\sfdefault}
+\input{stickstyle.tex}
+\begin{document}
+\begin{tikzpicture}
+\fill[pattern=north east lines,pattern color=ink] (-0.6,0) rectangle (0.6,0.18); \draw[ln] (-0.6,0) -- (0.6,0);
+\draw[dsh] (0,0) -- (0,-3.0); \draw[dsh,draw=ptblue] (0,-3.0) ellipse (1.9 and 0.45);
+\draw[ln,line width=0.8pt] (0,0) -- (1.9,-3.0); \shade[ball color=ptred!60] (1.9,-3.0) circle (0.2);
+\draw[force] (1.8,-2.84) -- (1.05,-1.66); \draw[motion,draw=ink!70] (1.9,-3.2) -- (1.9,-4.2); \node[s,anchor=west,text=ptred] at (1.45,-1.85) {\(T\)}; \node[s,anchor=west] at (2.0,-3.85) {\(mg\)};
+\draw[hair] (0,-0.8) arc[start angle=270,end angle=302.3,radius=0.8]; \node[s] at (0.24,-1.02) {\(\theta\)};
+\draw[dim] (0.05,-3.0) -- (1.68,-3.0); \node[s] at (0.8,-3.22) {\(r\)};
+\node[s,anchor=west] at (2.4,-1.0) {up: \(T\cos\theta = mg\)}; \node[s,anchor=west] at (2.4,-1.5) {inwards: \(T\sin\theta = \dfrac{mv^2}{r}\)};
+\end{tikzpicture}
+\end{document}

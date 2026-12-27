@@ -1,0 +1,11 @@
+\documentclass[tikz,border=6pt]{standalone}
+\usepackage[T1]{fontenc}\usepackage{helvet}\renewcommand{\familydefault}{\sfdefault}
+\input{stickstyle.tex}
+\begin{document}
+\begin{tikzpicture}
+\draw[ax] (0,0) -- (4.6,0) node[s,below left] {extension}; \draw[ax] (0,0) -- (0,3.6) node[s,above] {load};
+\fill[ptred!15] (0,0) .. controls (0.5,1.9) and (2.6,1.6) .. (4,3.2) .. controls (3.4,1.2) and (1.6,0.7) .. (0.7,0) -- cycle;
+\draw[ptred,line width=1.4pt] (0,0) .. controls (0.5,1.9) and (2.6,1.6) .. (4,3.2) node[s,pos=0.45,above,sloped] {loading \(\rightarrow\)}; \draw[ptblue,line width=1.4pt] (4,3.2) .. controls (3.4,1.2) and (1.6,0.7) .. (0.7,0) node[s,pos=0.45,below,sloped] {\(\leftarrow\) unloading};
+\node[s] at (1.85,1.25) {energy lost};
+\end{tikzpicture}
+\end{document}

@@ -1,0 +1,19 @@
+\documentclass[tikz,border=6pt]{standalone}
+\usepackage[T1]{fontenc}\usepackage{helvet}\renewcommand{\familydefault}{\sfdefault}
+\input{stickstyle.tex}
+\begin{document}
+\begin{tikzpicture}
+\fill[ptblue!12] (-2.5,0) arc[start angle=180,end angle=360,radius=2.5] -- cycle; \draw[stick,line width=1.4pt] (-2.5,0) arc[start angle=180,end angle=360,radius=2.5] -- cycle;
+\fill[ink] (0,0) circle (0.06);
+\draw[ink,dashed,line width=0.8pt] (0,-2.8) -- (0,1.6); \node[lbl,font=\scriptsize] at (0.35,1.6) {normal};
+\draw[ptred,line width=2pt,-{Stealth[length=6pt]}] (-2.21,-2.45) -- (-1.673,-1.858); \draw[ptred,line width=2pt] (-1.673,-1.858) -- (0,0);
+\draw[ptred,line width=2pt,-{Stealth[length=6pt]}] (0,0) -- (2.9,0) ;
+\draw[ptred!40,line width=1.5pt,-{Stealth[length=6pt]}] (0,0) -- (1.673,-1.858);
+\draw[ink,line width=0.9pt] (0,-0.9) arc[start angle=270,end angle=228,radius=0.9]; \node[lbl,font=\scriptsize] at (-0.35,-1.15) {\(c\)};
+\node[lbl,font=\scriptsize,align=left,anchor=west] at (1.2,0.55) {at the critical angle \(c\)\\ the ray skims along the surface};
+\node[lbl,font=\scriptsize,anchor=west] at (1.75,-2.0) {weak reflection};
+\node[lbl,font=\scriptsize,align=center] at (-3.4,-2.2) {ray aimed at the centre\\ (no bending at the curve)};
+\node[lbl,font=\scriptsize,align=center] at (0.5,-1.6) {glass};
+\node[lbl,font=\scriptsize] at (-1.8,0.4) {air};
+\end{tikzpicture}
+\end{document}

@@ -1,0 +1,38 @@
+% ---- PDF styling for The Physics Teacher ----
+\usepackage{fontawesome5}
+\usepackage{xcolor}
+\usepackage{tcolorbox}
+\tcbuselibrary{skins,breakable}
+
+\definecolor{ptblue}{HTML}{2563EB}
+\definecolor{ptstar}{HTML}{D97706}
+\definecolor{ptpanel}{HTML}{F3F6FC}
+
+% Slim box used for the "Practical Info" details (see filters/compact-practical.lua)
+\newenvironment{practicalinfo}{%
+  \par\smallskip
+  \begin{tcolorbox}[colback=ptpanel, colframe=ptblue!45, boxrule=0.4pt,
+    leftrule=2pt, arc=1pt, left=5pt, right=5pt, top=3pt, bottom=3pt,
+    fontupper=\footnotesize\sffamily]%
+}{%
+  \end{tcolorbox}\smallskip
+}
+
+% Headings: coloured, a little smaller, no blank pages between chapters
+\addtokomafont{disposition}{\color{ptblue!80!black}}
+\addtokomafont{section}{\large}
+\addtokomafont{subsection}{\normalsize}
+\addtokomafont{subsubsection}{\normalsize\itshape}
+\RedeclareSectionCommand[beforeskip=1.6ex plus .5ex, afterskip=.6ex]{subsection}
+\RedeclareSectionCommand[beforeskip=1.2ex plus .4ex, afterskip=.4ex]{subsubsection}
+
+% Tighter lists
+\usepackage{enumitem}
+\setlist{itemsep=1pt, topsep=3pt}
+
+% "Check" notes for the editor (see filters/compact-practical.lua)
+\definecolor{ptcheck}{HTML}{B45309}
+\newenvironment{checknote}{%
+  \begin{tcolorbox}[colback=orange!8, colframe=orange!70!black, boxrule=0.6pt,
+    leftrule=3pt, arc=1pt, left=5pt, right=5pt, top=3pt, bottom=3pt, fontupper=\small\sffamily]%
+}{\end{tcolorbox}}

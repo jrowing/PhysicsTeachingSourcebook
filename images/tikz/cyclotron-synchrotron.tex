@@ -1,0 +1,9 @@
+\documentclass[tikz,border=6pt]{standalone}
+\usepackage[T1]{fontenc}\usepackage{helvet}\renewcommand{\familydefault}{\sfdefault}
+\input{stickstyle.tex}
+\begin{document}
+\begin{tikzpicture}
+\fill[ink] (0,0) circle (0.07); \draw[ptred,line width=1.2pt,domain=0:1440,samples=200,-{Stealth[length=5pt]}] plot ({0.41*sqrt(\x/90)*cos(\x)},{0.41*sqrt(\x/90)*sin(\x)}); \draw[ln] (0,0) circle (1.85); \draw[dsh] (0,-1.85) -- (0,1.85); \node[s,anchor=west] at (0.05,2.05) {kick at each crossing}; \node[s] at (0,-2.4) {\textbf{cyclotron}: fixed field,\\orbit gets bigger};
+\begin{scope}[xshift=5cm]\draw[ln] (0,0) circle (1.85) circle (1.4); \draw[ptred,line width=1.2pt,-{Stealth[length=5pt]}] (0:1.62) arc[start angle=0,end angle=350,radius=1.62]; \draw[ln,fill=yellow!60] (-0.25,1.3) rectangle (0.25,1.95); \node[s,anchor=north] at (0,1.2) {kick}; \node[s] at (0,-2.4) {\textbf{synchrotron}: field increases,\\orbit stays the same size};\end{scope}
+\end{tikzpicture}
+\end{document}

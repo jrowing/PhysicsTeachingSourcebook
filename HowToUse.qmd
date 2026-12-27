@@ -1,0 +1,42 @@
+# How to use this book {.unnumbered}
+
+From the next page onwards, the pages look a little different from most textbooks. Each one has a fairly narrow column of text and a wide margin beside it. This is deliberate, and this short section explains why and how to get the most out of it.
+
+## Why the wide margin?
+
+The layout borrows from Edward Tufte, the American statistician and designer best known for *The Visual Display of Quantitative Information*. A few of his ideas run through the whole book:
+
+-   **Short lines are easier to read.** A line of about 60 to 70 characters is comfortable. Much longer, and the eye loses its place jumping back to the start of the next line. A narrow column keeps the text pleasant to read, even on a busy page.
+-   **Put things next to what they explain.** Tufte disliked making readers flip to the back for a footnote or hunt for "Figure 12.3, overleaf". Here, notes, sources and small diagrams sit in the margin right beside the text they belong to.
+-   **Every drop of ink should carry information.** Tufte calls decoration that says nothing "chartjunk": heavy boxes, shading, ornaments and needless grid lines. The diagrams and pages here are kept deliberately plain, so that what matters stands out. Colour is used where it means something: red for forces, blue for motion.
+-   **Show the evidence.** Where a story or a number comes from somewhere, the source is given, so you can check it for yourself.
+
+## How a demonstration is laid out
+
+![The parts of a typical page.](images/page-anatomy.png){fig-align="center" width="65%" fig-alt="A sketch of a page: a narrow text column with a demonstration title, instructions, Theory and Safety notes and a large diagram; a wide margin beside it with the equipment and level note, a small diagram, sources, and handwritten notes."}
+
+Each demonstration starts with its **title** (1). Beside it in the margin is a short note (2) listing the **equipment** you need, and how well the demonstration suits each Key Stage:
+
+> KS3 ●●○○○   KS4 ●●●●○   KS5 ●○○○○
+
+More filled dots means a better fit for that stage. It's a rough guide only: you know your classes.
+
+The **instructions** (3) come first, written so you can set the demonstration up from them. Then a **Theory** paragraph (5) explains the physics, and a **Safety** note is added where it matters. Small diagrams (4) and **sources** (6) sit in the margin; larger diagrams (7) go in the text or across the whole page. Each entry ends with a credit. *Idea from:* names the teacher, book or scientist the idea came from; *Adapted from:* marks a demonstration I've reworked from Keith Gibbs's *The Resourceful Physics Teacher*. Entries with no credit line are ones I've developed myself, or activities so widespread that their origin is impossible to trace.
+
+A few other things to look out for:
+
+-   **Practicum:** at the start of a heading marks a whole-class challenge in which the class predicts a result and then tests it once. See *Exploratories and practicums* in the Scientific Enquiry chapter.
+-   **Stories to enrich** sections in each chapter collect history and anecdotes to bring the topic to life.
+-   The **Quick Demonstrations** part near the end gathers more than sixty starters you can run in a couple of minutes.
+
+## Write in the margins
+
+The margin is not only for my notes. It's for yours too (8).
+
+Scribble in it. Note what worked with your Year 9s and what fell flat with your Year 12s. Record the drawer the apparatus lives in, the bulb that's the right brightness, the volunteer who loved it. Add the question a student asked that you couldn't answer, and the answer when you found it. Cross out what you'd never do again, and write down the variations you invented.
+
+The best demonstrations are passed on from teacher to teacher, and they get better each time. A copy of this book with a few years of your own margin notes in it will be worth far more than the one you started with.
+
+::: {.content-visible when-format="html"}
+*In the web version the margin is used in the same way, but you can't write in it. Print the PDF version if you'd like a copy to scribble on.*
+:::

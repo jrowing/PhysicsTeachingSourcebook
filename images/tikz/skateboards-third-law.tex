@@ -1,0 +1,35 @@
+\documentclass[tikz,border=6pt]{standalone}
+\usepackage[T1]{fontenc}\usepackage{helvet}
+\input{stickstyle.tex}
+% \skater{x}{facing: 1 right, -1 left}{shirt colour}
+\newcommand{\skater}[3]{%
+  \begin{scope}[shift={(#1,0)},xscale=#2]
+    \draw[line width=2.4pt,draw=ink,line cap=round] (-0.75,0.45) -- (0.75,0.45);
+    \draw[line width=2pt,draw=ink] (-0.75,0.45) -- (-0.9,0.65); \draw[line width=2pt,draw=ink] (0.75,0.45) -- (0.9,0.65);
+    \foreach \x in {-0.45,0.45} \draw[stick,fill=white] (\x,0.2) circle (0.15);
+    \draw[stick] (-0.3,0.5) -- (0,1.6) -- (0.3,0.5);                    % legs
+    \draw[line width=9pt,draw=#3,line cap=round] (0,1.75) -- (0,2.75);   % shirt
+    \draw[stick] (0,1.6) -- (0,3.0);                                     % torso
+    \head{0,3.5}{0.45}
+  \end{scope}}
+\begin{document}
+\begin{tikzpicture}
+  % ---------- PUSH
+  \skater{0}{1}{ptred!70}\skater{3.2}{-1}{ptgreen!70}
+  \draw[stick] (0,2.65) -- (1.6,2.75); \draw[stick] (3.2,2.65) -- (1.6,2.75);  % hands meet
+  \draw[force] (1.75,3.25) -- (2.6,3.25); \draw[force] (1.45,3.25) -- (0.6,3.25);
+  \draw[motion] (-0.8,-0.35) -- (-1.8,-0.35); \draw[motion] (4.0,-0.35) -- (5.0,-0.35);
+  \node[lbl,font=\sffamily\bfseries] at (1.6,5.0) {Push};
+  \node[lbl,align=center] at (1.6,-0.95) {both move apart};
+  % ---------- PULL
+  \begin{scope}[xshift=8.2cm]
+  \skater{0}{1}{ptgreen!70}\skater{3.2}{-1}{ptgreen!70}
+  \draw[stick] (0,2.65) -- (0.85,2.6); \draw[stick] (3.2,2.65) -- (2.35,2.6);
+  \draw[line width=1.8pt,draw=ptred!80!black] (0.85,2.6) -- (2.35,2.6);         % rope
+  \draw[force] (0.9,3.2) -- (1.55,3.2); \draw[force] (2.3,3.2) -- (1.65,3.2);
+  \draw[motion] (-0.2,-0.35) -- (0.8,-0.35); \draw[motion] (3.4,-0.35) -- (2.4,-0.35);
+  \node[lbl,font=\sffamily\bfseries] at (1.6,5.0) {Pull};
+  \node[lbl,align=center] at (1.6,-0.95) {both move together};
+  \end{scope}
+\end{tikzpicture}
+\end{document}

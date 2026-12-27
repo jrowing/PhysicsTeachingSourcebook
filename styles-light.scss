@@ -1,0 +1,37 @@
+/*-- scss:defaults --*/
+
+// jrowing.com light tokens
+$body-bg: #ffffff;
+$body-color: #1a1a18;
+$body-secondary: #5c5c58;
+$text-muted: #9a9992;
+$border-color: rgba(0, 0, 0, 0.09);
+$primary: #176a73;            // --sea
+$link-color: #176a73;
+$link-decoration: underline;
+$link-underline-offset: 2px;
+$callout-color-note: #9a9992;
+
+$navbar-bg: #ffffff;
+$navbar-fg: #5c5c58;
+$navbar-hl: #1a1a18;
+$sidebar-bg: #ffffff;
+$sidebar-fg: #5c5c58;
+$sidebar-hl: #1a1a18;
+$footer-bg: #ffffff;
+$footer-fg: #9a9992;
+$code-bg: #f7f6f3;
+$code-color: #1a1a18;
+$toc-color: #9a9992;
+$toc-active-border: #1a1a18;
+
+/*-- scss:rules --*/
+
+:root {
+  --tpt-border: rgba(0, 0, 0, 0.09);
+  --tpt-border-strong: rgba(0, 0, 0, 0.18);
+  --tpt-subtle: #f7f6f3;
+  --tpt-muted: #9a9992;
+  --tpt-secondary: #5c5c58;
+  --tpt-accent: #9a9992;
+}

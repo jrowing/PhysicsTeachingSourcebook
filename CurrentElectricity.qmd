@@ -1,0 +1,1914 @@
+---
+title: "Current Electricity"
+format: html
+---
+
+## Basic Theory
+
+#### Electric Charge ($q$)
+
+- **Charge** is the property of matter that causes electric forces. It's measured in coulombs (C).
+
+#### Electric Current ($I$)
+
+- **Current** is the rate of flow of charge: $$
+   I = \frac{Q}{t}
+   $$ measured in amperes (A), where $1\,\text{A} = 1\,\text{C s}^{-1}$.
+
+#### Voltage (Potential Difference, $V$)
+
+- **Potential difference** is the energy transferred per unit charge between two points: $$
+   V = \frac{W}{Q}
+   $$ measured in volts (V).
+
+#### Resistance ($R$)
+
+- **Resistance** is the p.d. needed per unit current: $$
+   R = \frac{V}{I}
+   $$ measured in ohms ($\Omega$).
+
+#### Ohm’s Law
+
+- **Ohm's law**: the current through a metal conductor is proportional to the p.d. across it, as long as its temperature stays the same.
+
+#### Electrical Power ($P$)
+
+- **Power** is the rate at which energy is transferred: $$
+   P = VI = I^2 R = \frac{V^2}{R}
+   $$ measured in watts (W).
+
+#### Series Circuits
+
+- In **series**, the current is the same through every component, the p.d.s add up to the supply p.d., and the resistances add: $$
+   R_{\text{total}} = R_1 + R_2 + \cdots
+   $$
+
+#### Parallel Circuits
+
+- In **parallel**, the p.d. is the same across every branch, the branch currents add up to the total current, and $$
+   \frac{1}{R_{\text{total}}} = \frac{1}{R_1} + \frac{1}{R_2} + \cdots
+   $$
+
+#### Electrical Energy ($E$)
+
+- The **energy** transferred is $$
+   E = Pt = VIt
+   $$ in joules (J).
+
+#### Conductors and Insulators
+
+- **Conductors**, such as metals, have lots of free charge carriers; **insulators**, such as rubber and glass, have almost none.
+
+#### Summary Table
+
+| Quantity             | Symbol | Equation                | Unit           |
+|----------------------|--------|-------------------------|----------------|
+| Charge               | $Q$    | $Q = It$                | coulomb (C)    |
+| Current              | $I$    | $I = Q/t$               | ampere (A)     |
+| Potential difference | $V$    | $V = W/Q$               | volt (V)       |
+| Resistance           | $R$    | $R = V/I$               | ohm ($\Omega$) |
+| Power                | $P$    | $P = VI = I^2R = V^2/R$ | watt (W)       |
+| Energy               | $E$    | $E = VIt$               | joule (J)      |
+
+## Stories to enrich
+
+### Volta and the Frog’s Legs
+
+In the 1780s Luigi Galvani, in Bologna, found that the legs of dissected frogs twitched when they were touched with two different metals. He decided the electricity came from the frog: "animal electricity". Alessandro Volta, in Pavia, thought the frog was just a very sensitive detector, and that the electricity came from the two metals. To prove it he left the frog out altogether, piling up discs of zinc and copper separated by card soaked in salt water. In 1800 he announced his "pile", the first battery. Both of them were partly right: nerves really do work electrically.
+
+*Sources:* [@volta1800; @pancaldi2003]
+
+### The War of the Currents: Edison vs Tesla
+
+In the 1880s Thomas Edison's company was building D.C. power stations in American cities, while George Westinghouse, who had bought Nikola Tesla's a.c. patents, was building A.C. ones. A.C. could be stepped up to high voltage with transformers and sent long distances with little loss, which D.C. couldn't. Edison's side fought the battle with propaganda rather than a science: the engineer Harold Brown, quietly helped by Edison's laboratory, electrocuted animals in public with A.C. to show how dangerous it was, and campaigned for it to be used in the new electric chair. A.C. won the war in the long run, because it was cheaper to distribute.
+
+*Sources:* [@jonnes2003; @moran2002]
+
+### The Tragic Genius of Nikola Tesla
+
+At the end of the 1890s Tesla built enormous coils in Colorado Springs that threw artificial lightning tens of metres, and then started building a huge tower on Long Island to send power around the world without wires. His backer, J. P. Morgan, pulled out and the tower was never finished. Tesla died in a New York hotel room in 1943, almost penniless. Wireless phone chargers work on a much more modest version of his idea: two coils and a changing magnetic field.
+
+*Sources:* [@carlson2013]
+
+### Georg Ohm’s Slow Road to Recognition
+
+Georg Ohm was a schoolteacher in Cologne when he published his law in 1827. Many German physicists dismissed it as "a web of naked fancies", and for years he struggled to get a university job. Recognition did come in his lifetime, but only just: the Royal Society awarded him its Copley Medal in 1841, and he became a professor in Munich in 1852, two years before he died.
+
+*Sources:* [@mactutor_ohm; @smg_ohm]
+
+### The Longest Electrical Circuit: Telegraph Wires
+
+The first telegraph cable across the Atlantic was finished in 1858, (my great grandfather was on the boat that laid the cable) and Queen Victoria's 98-word message to President Buchanan took over sixteen hours to send. The cable failed within weeks, after its chief electrician, Wildman Whitehouse, tried to drive the signals through faster with 2000 volts. William Thomson (later Lord Kelvin) had argued that a long cable behaves like a huge capacitor, and that the answer was tiny currents and a very sensitive detector. His mirror galvanometer, in which a little mirror on the needle reflected a spot of light onto a scale, made the next cable, laid in 1866, work.
+
+*Sources:* [@gordon2002]
+
+### J.J. Thomson and the Discovery of the Electron
+
+In 1897 J. J. Thomson deflected cathode rays with electric and magnetic fields, and showed that they were streams of negatively charged particles far lighter than even a hydrogen atom. Atoms had smaller parts after all. These electrons, as they came to be called, are what carry the current in a metal wire.
+
+*Sources:* [@thomson1897]
+
+### The Electric Chair and Public Perception
+
+The first execution in the electric chair, of William Kemmler in New York in August 1890, went horribly wrong: the first shock didn't kill him and it had to be repeated. Westinghouse is said to have remarked that they would have done better with an axe. It's a grim story, but it's a good way into a discussion of why current, not voltage, is what kills, and what makes a path through the body dangerous.
+
+*Sources:* [@moran2002]
+
+### The Baghdad Battery?
+
+In 1936 a clay jar about 2000 years old was found near Baghdad, containing a copper cylinder with an iron rod inside it. Fill it with vinegar and it gives about half a volt, so some people have claimed it was an ancient battery, used for electroplating. Most archaeologists think it was just a container for scrolls. Students can make their own and decide.
+
+*Sources:* [@wiki_baghdad]
+
+### Daniell Cell and the Stable Current
+
+Volta's pile and early cells soon ran down, because bubbles of hydrogen built up on the copper. In 1836 John Frederic Daniell, at King's College London, made a cell with copper in copper sulfate and zinc in zinc sulfate, separated by a porous pot. It gave a steady 1.1 V for a long time, and it powered the telegraph networks that were spreading across Britain at the time.
+
+*Sources:* [@daniell1836]
+
+## Practical work and Demos
+
+### Fusing currents in wires
+
+This used to be a classroom staple of several exam boards - find the current at which a wire melts, either by turning the current up gradually or by switching on a large current suddenly. A strand of wire wool will do, but for drama, stretch a length of resistance wire between two clamp stands and turn the current up until it glows yellow-white and snaps. A nice extension comes from Keith Gibbs: a glowing wire loses energy at a rate $P = \sigma A T^4$ (Stefan's law), with $A$ its surface area and $\sigma$ the Stefan constant. Students can investigate how the fusing current depends on the diameter of the wire.
+
+**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+- Wire wool
+
+- Resistance wire
+
+- Ammeter
+
+- 12V dc power supply (8A)
+
+- Heat-resistant mat
+
+- Crocodile clips
+
+- Leads
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS4: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS5: {{< fa star >}}
+:::
+::::::
+:::::::
+
+### Surge of current in a light bulb
+
+**(a) Why bulbs die at switch-on.** Ask when a filament bulb usually fails, and most people will remember it going *pop* as they pressed the switch. A cold filament has only a fraction of its working resistance, so for an instant it takes many times its normal current. That sudden heating is often the last straw for a thin spot in the wire. Use a current sensor and data logger to catch the spike.
+
+**(b) Seeing it with a second bulb.** Put a small bulb in series with a large one, such as a 12 V 24 W bulb, and switch on. The small one flashes brightly and then settles back to a dimmer glow, in a bit under a second, as the large filament warms up and its resistance climbs.
+
+[⚠ **Check:** the bulb ratings for this demo and the next one were unclear in the original. Try them before using them in class: with the wrong small bulb it will simply blow.]{.unverified}
+
+**Theory:** in a hot metal the ions vibrate more, so the drifting electrons are scattered more often and the resistance rises.
+
+:::: {.content-visible when-profile="plain"}
+::: {.callout-tip .plain-terms collapse="true" icon="false"}
+## In plain terms
+
+**The idea.** A cold filament has quite a low resistance, so when you first switch on, a big current surges through it. As the filament heats up, its atoms jiggle more, the electrons bump into them more often, and the resistance rises, so the current falls.
+
+**Watch out for.** Students think resistance is a fixed property of a component. For a filament it can change by ten times or more as it heats up.
+
+**Teaching it.** Ask why bulbs usually blow at the moment you switch them on. Then show the surge with a data logger if you have one.
+
+**Some numbers.** A 60 W mains bulb has a hot resistance of about 880 Ω, but cold it's about 70 Ω, so the switch-on surge is over ten times the normal current.
+
+[*AI has been used to help make this a readable and sensible summary for non-specialists.*]{.plain-terms-note}
+:::
+::::
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+- 12 V bulb in suitable holder
+
+- Small torch bulb
+
+- 12 V power supply
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}}
+
+KS4: {{< fa star >}}
+
+KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+:::
+::::::
+:::::::
+
+**Idea from:** [*Showing Physics* 16.6: Slow bulbs](https://interactivetextbooks.tudelft.nl/showthephysics/demos/demo85/demo85.html), TU Delft.
+
+### Birds on high voltage wires
+
+Why can birds sit on high voltage cables? As long as they only touch one wire, and nothing else, the p.d. between their two feet is tiny, so hardly any current goes through them. It's when a big bird spreads its wings and touches two wires, or a wire and a pylon, that there's trouble.
+
+### Conductivity of glass
+
+A fascinating demo. In the days before LED's you had to use mains power to make this work - now, not so much. Wind a piece of thick copper wire round a soda glass rod (non pyrex), you want the gap between coils to be about 2cm. Connect them to a lab power supply (25-30V) in series with an LED. Switch the power supply on and nothing happens: glass is an insulator. Now heat the middle of the rod strongly with a Bunsen. As the glass softens and starts to melt it begins to conduct, and the LED comes on.
+
+**Safety:** It's a teacher demonstration only, behind a screen in case the glass rod shatters (use a fresh one each time to lessen the thermal stress build-up) and to prevent any burns. The power must be off, and the glass cool, before anyone touches the apparatus.
+
+The mains version is more dramatic and much more dangerous: once the glass starts to conduct, the current through it is often enough to keep it hot, and you can take the Bunsen away.
+
+**Mains version from:** a classic lecture demonstration; see [UT Austin Lecture Demos 5D20.60: Conduction in Glass at High Temperature](https://lecturedemos.ph.utexas.edu/demo/207).
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+- Variac transformer
+
+- Soft glass rod
+
+- Bunsen burner
+
+- Two lengths of bare copper wire
+
+- Wooden clamp
+
+- Crocodile clips
+
+- Heat-resistant mat
+
+- 100 W lamp in holder
+
+- Three insulated in-line connectors
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}}
+
+KS4: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS5: {{< fa star >}}
+:::
+::::::
+:::::::
+
+### Parallel circuits
+
+Students are taught that adding a resistor to a circuit reduces the current, so they're puzzled when two resistors in parallel draw more current than either one alone. Traffic helps: building a bypass round a town means more cars can get through altogether. In the same way, another resistor in parallel gives the current another route. (See also the bath analogy below.)
+
+### Resistance - conducting putty
+
+Conducting putty (sold for "squishy circuits") lets students mould specimens of different shapes and sizes and see how that affects the resistance. They can even make series and parallel circuits out of it. Press a metal disc, such as a coin, onto each end of the specimen to make good contact.
+
+I think this idea is best attributed to Brian Jones, who published *Resistance Measurements on Play-Doh™* in *The Physics Teacher*, volume 31, page 48 (January 1993).
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+- Conducting putty
+
+- 12V dc power supply
+
+- Ammeter and voltmeter
+
+- Crocodile clips
+
+- Two metal discs
+
+- Leads
+
+- A high resistance digital ohmmeter can be used instead of the ammeter and voltmeter and power supply
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}}
+
+KS4: {{< fa star >}}
+
+KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+:::
+::::::
+:::::::
+
+### Currents that push and pull
+
+Hang two long strips of aluminium foil (or thin aluminium kitchen strip) side by side and close together, slack, so that they can swing but can't touch. Connect them so that a large current, a few amps from a low-voltage supply, flows through both. Send the current the same way through both strips and they pull together; reverse one and they spring apart.
+
+![Currents the same way attract; opposite currents repel.](images/parallel-currents.png){fig-align="center" width="68%" fig-alt="Two pairs of foil strips: one pair bowed inwards, the other bowed outwards."}
+
+A neat single-strip version: fold one long strip into a narrow U and hang it from its two ends, so the current goes down one side and back up the other. The two sides repel and the U opens up. Each current sits in the magnetic field of the other, and the force on it is the motor effect. This is the effect that once defined the ampere.
+
+**Safety:** the strips get warm with large currents; keep the supply switched on only briefly.
+
+
+**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Aluminium foil strips
+-   Low-voltage, high-current supply
+-   Leads and crocodile clips
+-   Two clamp stands
+
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}}
+
+KS4: {{< fa star >}}
+
+KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+:::
+::::::
+:::::::
+
+### Making a.c and d.c visible
+
+Draw with electricity. The 'paper' is thick blotting paper that has been soaked in a weak starch and potassium iodide mixture, and it lies on a metal plate wired to a low-voltage supply. The 'pen' is a metal probe wired to the other side of the supply. Sweep the pen quickly across.
+
+With d.c. and a positive pen, you draw an unbroken blue-black line. Swap to a.c. and the line breaks up into dashes, because the pen is only positive for half of each cycle. Each dash is one cycle, so if you know how fast you moved the pen, you can estimate the mains frequency.
+
+**Theory:** at the positive electrode, iodide ions lose electrons and become iodine, which turns starch blue-black. The paper has to be slightly damp for the ions to move.
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+- Blotting paper
+
+- Starch or flour
+
+- Probe
+
+- Low voltage (12V) Power supply
+
+- Potassium iodide crystals
+
+- Crocodile clips
+
+- Metal sheet
+
+- Leads
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}}
+
+KS4: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+:::
+::::::
+:::::::
+
+**Idea from:** *Physics Ideas and Experiments*, compiled by Randal Henly (ASE, 2006), a collection of notes from *School Science Review* (note by John Mattocks).
+
+### Watching ions drift
+
+This gives students a feel for how slowly charge carriers actually move. Soak a strip of filter paper in dilute ammonia solution and lay it on a microscope slide. Clip an optical pin across each end with crocodile clips and connect them to a current-limited high-voltage supply (no more than 5 mA). Put a tiny crystal of potassium permanganate in the middle of the paper and switch on at about 75 V. The purple permanganate ions creep towards the positive pin. Time how long they take to cover a centimetre; a scale under the slide, and a visualiser projecting it, make it easy for the whole class to see.
+
+**Theory:** in a conductor, $I = nAvq$, where $n$ is the number of charge carriers per unit volume, $A$ the cross-sectional area, $v$ the drift velocity and $q$ the charge on each carrier. Here the ions move a few millimetres per minute, which is the same order of magnitude as the drift of electrons in a copper wire. Students are always surprised, since lights come on instantly; that's the cue to talk about the difference between the drift of the charges and the speed at which the electric field is set up.
+
+**Safety:** use only a school current-limited EHT supply; switch off before touching the pins.
+
+:::: {.content-visible when-profile="plain"}
+::: {.callout-tip .plain-terms collapse="true" icon="false"}
+## In plain terms
+
+**The idea.** Charges in a circuit move astonishingly slowly. In this experiment you can actually watch coloured ions creeping along wet paper, a few millimetres a minute. Electrons in a copper wire drift at a similar snail's pace.
+
+**Watch out for.** Students think electrons race round the circuit at the speed of light. The signal travels that fast; the electrons themselves crawl.
+
+**Teaching it.** Ask how fast students think electrons move in a wire. Then show the purple patch moving and work out the drift speed in a real wire.
+
+**Some numbers.** In a 1 mm² copper wire carrying 1 A, the electrons drift at about $I/nAq = 1/(8.5\times10^{28} \times 10^{-6} \times 1.6\times10^{-19}) \approx 0.07$ mm/s, about 25 cm an hour.
+
+[*AI has been used to help make this a readable and sensible summary for non-specialists.*]{.plain-terms-note}
+:::
+::::
+
+
+**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+- HT power supply (50-100V) output limited to 5 mA
+
+- Crocodile clips
+
+- Two optical pins
+
+- Microscope slide
+
+- Filter paper
+
+- Millimetre scale
+
+- Stop clock
+
+- Potassium permanganate crystals
+
+- Ammonium hydroxide
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}}
+
+KS4: {{< fa star >}}
+
+KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+:::
+::::::
+:::::::
+
+### Chicken and a closed circuit
+
+How do you use a toy chicken to show children that you must have a complete circuit for electric current to flow? Hold the chicken in your hand. With any luck it will chirrup, but why? There is a battery in the chicken and in the base there are two contacts. If your hand is slightly moist it completes the circuit.
+
+### Parallel circuit - the bath analogy
+
+Imagine a bath with two plugholes. The water going down them falls into a tank, and a pump sends it back up to the tap. Turn on the tap and the pump and pull out one plug: the water goes round and round and the level in the bath stays the same.
+
+Now pull out the second plug. To keep the level the same, the pump has to work twice as hard: the flow from the tap doubles, but the flow down the first plughole doesn't change. The two plugholes are the branches of a parallel circuit, the pump is the battery, the tap is the wire before it branches, and the height of the water is the potential.
+
+### A staircase of bulbs
+
+Potential difference is easier to picture as a set of steps: each component in a series circuit is a step down in potential, and the cell lifts the charges back to the top. Two demonstrations bring it to life.
+
+First, put a small torch bulb and a large car bulb in series and turn the supply up slowly. The same current flows through both, but the p.d. divides between them in proportion to their resistances, so one glows brightly while the other barely glows.
+
+Second, put fifteen identical 2.5 V torch bulbs in series across a 40 V supply. They all light at roughly normal brightness. With the same current through each identical bulb, each takes an equal share of the p.d., about 2.5 V: fifteen equal steps down from the top of the staircase.
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+- Bulb 12V 24W
+
+- Fifteen torch bulbs 2.5V 0.25A
+
+- Ammeter 0-1A digital
+
+- Leads
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS4: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS5: {{< fa star >}}
+:::
+::::::
+:::::::
+
+**Idea from:** a classic lecture demonstration; see [UT Austin Lecture Demos 5F20.50: Series and Parallel Light Bulbs](https://lecturedemos.ph.utexas.edu/demo/212).
+
+### A carbon resistor and heat - semiconductor or not?
+
+Connect a 10 MΩ carbon resistor to a high-resistance ohmmeter and warm it with a hair dryer, measuring the resistance as the temperature changes. Carbon doesn't behave like a metal.
+
+**Theory:** carbon is a semiconductor, so as it warms up more charge carriers are freed and the resistance falls. In practice you may see the resistance fall and then start to rise again at higher temperatures, as the extra vibration of the atoms starts to matter more.
+
+:::: {.content-visible when-profile="plain"}
+::: {.callout-tip .plain-terms collapse="true" icon="false"}
+## In plain terms
+
+**The idea.** In a metal, heating makes the atoms jiggle and get in the electrons' way, so resistance goes up. Carbon is different: heating frees more charge carriers, and that wins, so its resistance goes down.
+
+**Watch out for.** Students think all conductors behave like metals. Semiconductors (and carbon) go the other way.
+
+**Teaching it.** Put a carbon resistor and a metal wire side by side and warm them both. Ask why they behave differently.
+
+**Some numbers.** A typical carbon resistor's resistance falls by about 0.05% for every degree it warms up.
+
+[*AI has been used to help make this a readable and sensible summary for non-specialists.*]{.plain-terms-note}
+:::
+::::
+
+**Idea from:** see [PhysLab (LUMS): Semiconducting behaviour of thermistor](https://physlab.org/class-demo/semiconducting-behaviour-of-thermistor/).
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+- Hair dryer
+
+- 10 MΩ carbon resistor
+
+- Mount
+
+- High resistance ohmmeter
+
+- Leads
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}}
+
+KS4: {{< fa star >}}
+
+KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+:::
+::::::
+:::::::
+
+
+### The transistor switch
+
+In a transistor, a small current into the base controls a much bigger current through the collector. Analogies:
+
+- a police officer letting cars through at a junction
+
+- a steward at a football match letting a crowd through a gate
+
+- a lunchtime supervisor controlling the queue for the canteen
+
+In each case one person with very little effort controls a big flow.
+
+<!-- -->
+
+### Conduction in liquids --- the need for ions
+
+Does water conduct? Most students will say yes. Dip two copper electrodes into a beaker of distilled water, in series with a battery and a bulb, and nothing happens.
+
+![Two electrodes in a beaker of water, in series with a cell and a bulb.](images/conduction-liquids.png){fig-align="center" width="40%" fig-alt="Circuit: a cell and a bulb connected to two electrodes dipping into a beaker of water."}
+
+Sprinkle in salt, a pinch at a time, and stir. The filament starts to glow, then grows brighter with each pinch. Pure water has hardly any charged particles in it; dissolving salt releases sodium and chloride ions that are free to drift and carry the current. Try sugar in fresh distilled water as a comparison: it dissolves just as well, but as neutral molecules, and the bulb stays off.
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+- Beaker (250 ml will do)
+
+- Distilled (deionised) water
+
+- Leads
+
+- Two crocodile clips
+
+- Two pieces of copper to act as electrodes
+
+- Battery or low voltage power supply
+
+- Suitable mounted light bulb
+
+- Salt (sodium chloride)
+
+- Glass rod as a stirrer
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+:::
+::::::
+:::::::
+
+**Idea from:** a classic lecture demonstration; see [UT Austin Lecture Demos 5D30.10: Conductivity of Solutions](https://lecturedemos.ph.utexas.edu/demo/208).
+
+### The lemon battery
+
+Push two different metals, such as copper and zinc, into a lemon and you'll get a p.d. of about 1 V (lemons give about 1.08 V, oranges about 0.95 V). A digital voltmeter shows it easily. Lighting a filament bulb is much harder, because a lemon can only give a tiny current, but an LED works if you put a few lemons in series.
+
+To make it more impressive, put several lemons in series and use them to charge a capacitor slowly. Then discharge it through an LED for a flash, like a camera flash.
+
+**Idea from:** a classic lecture demonstration; see [Caltech Physics Demonstration Archive 11507: Lemon Battery](https://physicsdemos.caltech.edu).
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+- Lemons
+
+- Electrodes of copper and zinc
+
+- Crocodile clips
+
+- Low voltage bulb LED RS 586 447
+
+- Capacitor 220 μF, 25 V
+
+- dc voltmeter
+
+- Leads
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS4: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+:::
+::::::
+:::::::
+
+### A cut-out series circuit puzzle
+
+Print the pieces below on card, cut them out, and give a set to each pair. The challenge is to fit them together into a working circuit with both cells and both bulbs in series. There is only one arrangement that works, and finding it forces students to think about which terminal connects to which.
+
+Once they've managed it, ask them to design their own set of pieces for a parallel circuit.
+
+
+**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+- Card copies of the circuit elements
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS4: {{< fa star >}}
+
+KS5: {{< fa star >}}
+:::
+::::::
+:::::::
+
+### A circuit you can hold: the rope loop
+
+Get the class standing in a ring, each person holding a long loop of rope loosely in their hands (a big hula hoop is less tangly and works even better). You, as the cell, keep the loop moving round. One student grips it firmly enough to feel it warm their palms: that's the lamp. Everyone else lets it slide through their fingers: they're the connecting wires.
+
+Then ask questions. When I start pushing, does the rope start moving in one place and spread out, or everywhere at once? Is any of the rope used up in the lamp? What happens to the rope's speed if the lamp grips harder? The rope stands for the charges, which are already in every part of the circuit; its movement is the current, the same everywhere round the loop; and energy is transferred to the lamp without anything being consumed. Be explicit about that mapping, because it's what stops the model being taken too literally. It avoids the misconceptions that "fetch and carry" models (coal trucks, sweets) tend to plant.
+
+:::: {.content-visible when-profile="plain"}
+::: {.callout-tip .plain-terms collapse="true" icon="false"}
+## In plain terms
+
+**The idea.** Think of the rope as the charge, which is already everywhere in the circuit. When the 'cell' pushes, the whole loop moves at once. At the 'lamp', friction warms the hands: energy is transferred, but none of the rope is used up.
+
+**Watch out for.** Students think current is 'used up' in a bulb, or that charge has to travel from the battery to the bulb before it lights.
+
+**Teaching it.** Ask, with the rope in motion, whether more rope goes into the 'lamp' than comes out. Then whether the lamp has to wait for the rope from the 'battery'.
+
+**Some numbers.** In a torch, the bulb lights in about a billionth of a second, but any one electron would take hours to get round the circuit.
+
+[*AI has been used to help make this a readable and sensible summary for non-specialists.*]{.plain-terms-note}
+:::
+::::
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+- Long loop of rope or a large hula hoop
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS4: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS5: {{< fa star >}} {{< fa star >}}
+:::
+::::::
+:::::::
+
+**See also:** [IOP Spark: the rope loop model](https://spark.iop.org/).
+
+### Circuits made of play dough
+
+Salty, home-made play dough conducts electricity well enough to light an LED, and an insulating sugar-based dough (or a piece of card) can separate the conducting lumps. Younger students can sculpt their circuits: a Christmas tree with LED baubles, a monster with glowing eyes, a snowman whose buttons light up.
+
+The LED only lights if there's a complete conducting path through it and it's the right way round (the longer leg towards the positive terminal), so even a playful session raises the important ideas. Clip the battery leads onto metal rods pushed into the dough to keep salt off the clips, and rinse the LED legs afterwards so they don't corrode. The IOP page has a dough recipe, or it can be bought ready-made.
+
+:::: {.content-visible when-profile="plain"}
+::: {.callout-tip .plain-terms collapse="true" icon="false"}
+## In plain terms
+
+**The idea.** Salty dough conducts electricity, a bit like a wire. If there's a complete loop of dough from the battery, through the LED and back, current flows and the LED lights. Put insulating dough in between and the circuit's broken.
+
+**Watch out for.** Students think the LED will light whichever way round it goes. LEDs only conduct one way.
+
+**Teaching it.** Let students make sculptures and challenge them to find faults in each other's. Reversing an LED is a good puzzle.
+
+**Some numbers.** A small LED needs about 2 V and 10–20 mA, so a 9 V battery and salty dough (a few hundred ohms) work well.
+
+[*AI has been used to help make this a readable and sensible summary for non-specialists.*]{.plain-terms-note}
+:::
+::::
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+- Conducting and insulating dough
+- LEDs
+- Battery packs
+- Crocodile clips and electrolysis rods
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS4: {{< fa star >}} {{< fa star >}}
+
+KS5: {{< fa star >}}
+:::
+::::::
+:::::::
+
+**See also:** [IOP Spark: squishy circuits](https://spark.iop.org/squishy-circuits).
+
+### Measuring the resistance of a pencil line
+
+Draw a thick line along the bottom of a sheet of graph paper with a very soft pencil (10B or similar), going over it 8 to 10 times. Set a multimeter to resistance, hold one probe firmly at the start of the line, and press the other at intervals along it. Resistance against length gives a very convincing straight line, which makes it a good practical for students who are reluctant to plot graphs.
+
+The line obeys $R = \rho L/A$. Draw a second, darker line (more passes, so a larger cross-section) and plot it on the same axes for comparison. Measure the full length first: it has the largest resistance and sets the scale of the graph. You need to press the probes down quite hard to get steady readings. Graphite also makes a nice link to bonding in chemistry.
+
+:::: {.content-visible when-profile="plain"}
+::: {.callout-tip .plain-terms collapse="true" icon="false"}
+## In plain terms
+
+**The idea.** Pencil 'lead' is graphite, which conducts. A longer line has more resistance, just as a longer wire does, and a thicker line has less. The resistance goes up in proportion to the length.
+
+**Watch out for.** Students think a thicker line has more resistance because there's 'more of it'. More area means more paths for the current, so less resistance.
+
+**Teaching it.** Ask students to predict the graph shape before measuring. Then compare thick and thin lines.
+
+**Some numbers.** A 10 cm-long heavy 10B line might have a resistance of a few tens of kilohms; double the length and it doubles.
+
+[*AI has been used to help make this a readable and sensible summary for non-specialists.*]{.plain-terms-note}
+:::
+::::
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+- 10B pencil
+- Graph paper
+- Multimeter
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS4: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+:::
+::::::
+:::::::
+
+**Idea from:** James de Winter and Alan Denton. More: [Science in School: physics with everyday objects](https://scienceinschool.org/article/2022/physics-with-everyday-objects/).
+
+### The lamp that's slow to light
+
+Set up four identical filament lamps in series with a power supply, with a wire short-circuiting one of them. Switch on: the three unshorted lamps light up almost instantly. Now pull out the shorting wire. The fourth lamp glows dimly and only slowly brightens to match the others.
+
+The three lamps that are already lit have hot filaments with a high resistance. When the fourth (cold, low-resistance) lamp joins the circuit, the current through all four is less than it would be if they'd all started cold together, so the fourth filament takes longer to heat up. Logging the current with a data logger makes the slow rise visible. It works nicely as a puzzle to leave with a class until next lesson.
+
+**Safety:** filament lamps get hot.
+
+:::: {.content-visible when-profile="plain"}
+::: {.callout-tip .plain-terms collapse="true" icon="false"}
+## In plain terms
+
+**The idea.** The three hot lamps already have a high resistance. When the fourth joins, the total resistance is high, so the current is small, and the cold fourth filament heats up only slowly. It takes a surprisingly long time to reach full brightness.
+
+**Watch out for.** Students expect all four lamps to be equal instantly. Series circuits with changing resistances behave in surprising ways.
+
+**Teaching it.** Pose it as a mystery, with the shorting wire hidden. Ask students to explain the delay.
+
+**Some numbers.** With four 12 V lamps on 48 V, the fourth might take a second or more to reach full brightness, compared with a few tenths of a second normally.
+
+[*AI has been used to help make this a readable and sensible summary for non-specialists.*]{.plain-terms-note}
+:::
+::::
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+- 4 identical filament lamps in holders
+- Power supply
+- Leads
+- Current sensor or ammeter (optional)
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}}
+
+KS4: {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+:::
+::::::
+:::::::
+
+**Idea from:** Dan Jones, via [Simon Poliakoff, teachphysics.org](https://www.teachphysics.org/home/electricity-and-electric-fields-ideas). More: [Showing Physics demo 85](https://interactivetextbooks.tudelft.nl/showthephysics/demos/demo85/demo85.html).
+
+### Dating a recording by the hum of the mains
+
+Mains frequency is not exactly 50 Hz: it wanders up and down by up to about 0.2 Hz as demand on the grid changes. That faint hum is picked up by almost any audio recorder plugged into, or near, the mains, so the pattern of drift acts as a timestamp. Forensic experts have used it to check when recordings were made.
+
+**Theory:** A great hook for introducing mains frequency (50 Hz in Europe, 60 Hz in the Americas), and for discussing why generator speed changes slightly with load.
+
+:::: {.content-visible when-profile="plain"}
+::: {.callout-tip .plain-terms collapse="true" icon="false"}
+## In plain terms
+
+**The idea.** The mains supply alternates about 50 times a second, but not exactly. The frequency drifts slightly as demand changes. That tiny drift is recorded as a hum on recordings, and matching it to the grid's records shows when a recording was made.
+
+**Watch out for.** Students think mains frequency is perfectly fixed. It's held within about 1% of 50 Hz, and the small changes carry information.
+
+**Teaching it.** Use it as a hook: play a mains hum (or show its spectrum) and tell the forensic story.
+
+**Some numbers.** In Great Britain the grid normally runs between 49.8 and 50.2 Hz, and it must by law stay between 49.5 and 50.5 Hz except in emergencies.
+
+[*AI has been used to help make this a readable and sensible summary for non-specialists.*]{.plain-terms-note}
+:::
+::::
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+- Discussion only (or record mains hum on a phone and look at its spectrum)
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}} {{< fa star >}}
+
+KS4: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+:::
+::::::
+:::::::
+
+**Idea from:** Richard Brock, IOP *Stories from Physics: Electricity and Magnetism*. More: [Robert Heaton: electrical network frequency analysis](https://robertheaton.com/enf/).
+
+### Slow AC
+
+Turn a low-frequency a.c. generator by hand, about one turn every few seconds, with a centre-zero meter across its output: the pointer swings one way, then the other. Turn faster and faster and the swings get smaller, until the pointer barely moves from zero. Then show the same output on an oscilloscope with the time-base switched off, so the spot moves up and down. With no hand generator, a signal generator and power amplifier set well below 1 Hz does the same job; put a filament lamp across it too, and it brightens and dims twice every cycle until, as you raise the frequency, the flicker disappears.
+
+**Theory:** Alternating current really does reverse direction; at mains frequency it simply happens too fast to see.
+
+:::: {.content-visible when-profile="plain"}
+::: {.callout-tip .plain-terms collapse="true" icon="false"}
+## In plain terms
+
+**The idea.** An alternating current really does flow one way, then the other. At mains frequency it reverses 100 times a second, far too fast to see. Slow it right down and you can watch the meter swing and the lamp brighten and dim.
+
+**Watch out for.** Students think a.c. is a different kind of electricity. It's ordinary current that keeps reversing.
+
+**Teaching it.** Start at well below 1 Hz and gradually speed up. Ask why the lamp brightens twice per cycle.
+
+**Some numbers.** At 0.5 Hz the lamp brightens and dims once a second; by about 25 Hz (50 flickers a second) the flicker disappears.
+
+[*AI has been used to help make this a readable and sensible summary for non-specialists.*]{.plain-terms-note}
+:::
+::::
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+- Hand-turned low-frequency a.c. generator (or signal generator with power output)
+- Centre-zero meter
+- Oscilloscope
+- Low-voltage filament lamp (or two LEDs back to back)
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}} {{< fa star >}}
+
+KS4: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}}
+:::
+::::::
+:::::::
+
+**Adapted from:** *Nuffield Physics: Guide to Experiments V* (Nuffield Foundation), experiment 91. **See also:** [PhET: Circuit Construction Kit AC](https://phet.colorado.edu/en/simulations/circuit-construction-kit-ac).
+
+### Reading a pylon
+
+Count the glass or ceramic discs in the insulator string hanging from a pylon. Each disc safely holds off roughly 10-15 kV, so a long string of about 20-25 discs suggests a 400 kV line, while a short string of a few discs means a much lower voltage.
+
+**Theory:** Higher transmission voltages need longer insulators to stop sparks jumping across to the earthed pylon. A quick way of making the National Grid real on the walk home.
+
+:::: {.content-visible when-profile="plain"}
+::: {.callout-tip .plain-terms collapse="true" icon="false"}
+## In plain terms
+
+**The idea.** The higher the voltage on a power line, the further a spark could jump to the earthed pylon. Longer strings of insulators keep the wires further away. Counting the discs gives you a quick estimate of the voltage.
+
+**Watch out for.** Students think the wires are insulated. They're bare: the air and the disc strings do the insulating.
+
+**Teaching it.** Give students a photo of a pylon and ask them to estimate its voltage. Then set it as homework on the walk home.
+
+**Some numbers.** A 400 kV line typically has about 20–25 discs; a 132 kV line about 9–10.
+
+[*AI has been used to help make this a readable and sensible summary for non-specialists.*]{.plain-terms-note}
+:::
+::::
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+- Photographs of pylons
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS4: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}}
+:::
+::::::
+:::::::
+
+**Idea from:** Richard Brock, IOP *Stories from Physics: Electricity and Magnetism*.
+
+### Turning a lamp off with a flame
+
+Wire a torch bulb in series with a coil of thin iron wire and a battery, adjusting so the bulb is lit normally. Heat the iron coil in a Bunsen flame: the bulb dims and goes out.
+
+**Theory:** The resistance of metals rises with temperature; hot iron has several times the resistance of cold iron, so the current falls.
+
+:::: {.content-visible when-profile="plain"}
+::: {.callout-tip .plain-terms collapse="true" icon="false"}
+## In plain terms
+
+**The idea.** Heating a metal makes its atoms jiggle more, which gets in the electrons' way, so the resistance goes up. Heat the iron coil enough and the current falls so much that the bulb goes out.
+
+**Watch out for.** Students think the flame somehow 'blocks' the electricity. It's just the resistance rising with temperature.
+
+**Teaching it.** Ask for predictions before heating. Then cool the coil and watch the bulb light again.
+
+**Some numbers.** Iron's resistance rises roughly sixfold from room temperature to red heat (about 700 °C).
+
+[*AI has been used to help make this a readable and sensible summary for non-specialists.*]{.plain-terms-note}
+:::
+::::
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+- Torch bulb and holder
+- Batteries
+- Coil of thin iron wire on a ceramic former
+- Bunsen burner
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS4: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+:::
+::::::
+:::::::
+
+**Idea from:** @sutton1938, demonstration E-165.
+
+### Which fuse blows first?
+
+Connect a thick and a thin fuse wire of the same metal in parallel between two terminals, and slowly increase the current. Ask the class which will blow first. Most say the thin one. It's the thick one.
+
+**Theory:** In parallel, both wires have the same p.d. across them. The thick wire has lower resistance, so it carries much more current; its power ($V^2/R$) is larger in proportion to its length while it can lose heat only from its surface. Once it has gone, the thin one follows.
+
+:::: {.content-visible when-profile="plain"}
+::: {.callout-tip .plain-terms collapse="true" icon="false"}
+## In plain terms
+
+**The idea.** In parallel, both wires get the same voltage. The thick wire has less resistance, so much more current flows through it and it heats up faster than it can lose heat, so it melts first.
+
+**Watch out for.** Almost everyone expects the thin wire to blow first. It's the thick one, because in parallel it carries more current.
+
+**Teaching it.** Take a vote first, then slowly turn up the current. Students remember being wrong.
+
+**Some numbers.** A wire twice as thick has four times the cross-section, so it carries four times the current but only has twice the surface to lose heat.
+
+[*AI has been used to help make this a readable and sensible summary for non-specialists.*]{.plain-terms-note}
+:::
+::::
+
+**Safety:** Use a heatproof mat and keep hands clear; wires glow red.
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+- Fuse wire of two thicknesses (same metal)
+- Low-voltage high-current supply
+- Terminal block on a heatproof mat
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}} {{< fa star >}}
+
+KS4: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+:::
+::::::
+:::::::
+
+**Idea from:** @sutton1938, demonstration E-173.
+
+### A thermocouple from two wires
+
+Twist a length of iron wire to two copper wires at each end, connect the copper ends to a sensitive meter (a millivoltmeter or data logger), put one junction in iced water and heat the other. A current flows, with no battery at all.
+
+**Theory:** The Seebeck effect: a junction of two different metals produces a small emf that depends on temperature, and two junctions at different temperatures drive a current. Thermocouples measure the temperature in ovens, kilns and jet engines.
+
+:::: {.content-visible when-profile="plain"}
+::: {.callout-tip .plain-terms collapse="true" icon="false"}
+## In plain terms
+
+**The idea.** Join two different metals and heat one junction: a small voltage appears. If the two junctions are at different temperatures, the voltages don't cancel, so a current flows round the loop with no battery at all.
+
+**Watch out for.** Students think you always need a battery to make a current. Here the temperature difference does the job.
+
+**Teaching it.** Make the thermocouple in front of the class and let a student hold the hot junction in a flame.
+
+**Some numbers.** An iron–copper thermocouple gives only about 15 μV per degree, so a 100 °C difference gives about 1.5 mV.
+
+[*AI has been used to help make this a readable and sensible summary for non-specialists.*]{.plain-terms-note}
+:::
+::::
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+- Iron wire and copper wire
+- Millivoltmeter or data logger
+- Ice water
+- Bunsen burner
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}} {{< fa star >}}
+
+KS4: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+:::
+::::::
+:::::::
+
+**Idea from:** @sutton1938, demonstration E-179.
+
+### Peltier: a solid-state fridge
+
+Connect a cheap thermoelectric (Peltier) module to a low-voltage supply and touch its faces: one goes cold, the other hot. Reverse the current and they swap. Now hold one face in hot water and the other on ice and connect it to a small motor or LED: it generates electricity.
+
+**Theory:** The Peltier effect is the reverse of the Seebeck effect: a current through a junction of different materials carries heat with it. Portable coolers and some laptop coolers use it.
+
+:::: {.content-visible when-profile="plain"}
+::: {.callout-tip .plain-terms collapse="true" icon="false"}
+## In plain terms
+
+**The idea.** Pass a current through a Peltier module and it carries heat from one side to the other, so one face goes cold and the other hot. Run it in reverse, with a temperature difference across it, and it makes electricity.
+
+**Watch out for.** Students think it's a heater with a cold side by accident. It's a heat pump: it moves heat rather than making it.
+
+**Teaching it.** Let students feel both faces, then reverse the current. Then use it as a generator with hot and cold water.
+
+**Some numbers.** A small Peltier module can make a temperature difference of about 60 °C across its faces.
+
+[*AI has been used to help make this a readable and sensible summary for non-specialists.*]{.plain-terms-note}
+:::
+::::
+
+**Safety:** Always fit a heat sink to the hot side; it gets hot very quickly.
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+- Peltier module (TEC1-12706)
+- Low-voltage power supply
+- Heat sink
+- Small motor or LED
+- Hot water and ice
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS4: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+:::
+::::::
+:::::::
+
+**Idea from:** @sutton1938, demonstration E-180.
+
+### A crystal that sings
+
+Connect a piezo buzzer disc (from an old greetings card or bought cheaply) to a signal generator: it emits a note. Then tap the disc while it is connected to an oscilloscope: it produces a voltage.
+
+**Theory:** Piezoelectric crystals change shape when a voltage is applied, and generate a voltage when squeezed. Quartz watches, gas lighters and ultrasound probes all use the effect.
+
+:::: {.content-visible when-profile="plain"}
+::: {.callout-tip .plain-terms collapse="true" icon="false"}
+## In plain terms
+
+**The idea.** Some crystals change shape very slightly when you put a voltage across them, and produce a voltage when you squeeze them. Drive one with a signal and it vibrates and sings; tap it and it makes a voltage pulse.
+
+**Watch out for.** Students think the buzzer has a tiny speaker inside. The crystal itself is moving.
+
+**Teaching it.** Do both halves: make it sing, then make it generate a voltage. Then show a gas lighter.
+
+**Some numbers.** A sharp tap on a piezo disc can produce several volts; a gas lighter's crystal produces several thousand.
+
+[*AI has been used to help make this a readable and sensible summary for non-specialists.*]{.plain-terms-note}
+:::
+::::
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+- Piezo disc
+- Signal generator
+- Oscilloscope or data logger
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS4: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+:::
+::::::
+:::::::
+
+**Idea from:** @sutton1938, demonstration E-187.
+
+### Both are 12 volts, so why is one brighter?
+
+Connect a 12 V car headlamp bulb to a car battery. It blazes. Now connect the same bulb to eight AA cells in series, which also read 12 V on a voltmeter. It's clearly dimmer. Where have the volts gone?
+
+Leave the voltmeter across the AA pack as you connect the bulb, and the reading drops. The car battery's hardly changes. Record the current as well and students can work out the internal resistance of each supply.
+
+**Theory:** a real supply behaves like an ideal one with a small resistor $r$ built in, so its terminal p.d. is $V = \varepsilon - Ir$. For a pack of eight AAs, $r$ is an ohm or more, and at a couple of amperes that costs several volts. For a car battery it's only about a hundredth of an ohm. This is also why headlights dim while a car is being started: hundreds of amperes make even that tiny resistance matter.
+
+**Safety:** a car battery can deliver hundreds of amperes into a short circuit, enough to melt a spanner. Put a fuse next to the positive terminal, cover the terminals, take off metal jewellery, and use a sealed battery. The bulb gets very hot, and the AA cells shouldn't be left connected for more than a few seconds.
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   12 V headlamp bulb (about 20 to 55 W) in a holder
+-   Sealed 12 V car or alarm battery, fitted with a fuse
+-   Eight AA cells in a holder
+-   Voltmeter and ammeter (10 A range)
+-   Leads and switch
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}} {{< fa star >}}
+
+KS4: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+:::
+::::::
+:::::::
+
+**Idea from:** [Caltech Physics Demonstration Archive 11402: Internal Resistance for Car Battery and AAs](https://physicsdemos.caltech.edu).
+
+### A switch made of ice
+
+Freeze some slightly salty water in a small plastic pot, with two metal strips standing in it as electrodes. Wire it in series with a low-voltage supply, a protective resistor and an LED or a milliammeter. Straight from the freezer, there's hardly any current. As the ice melts, the current climbs and the LED slowly comes on, with nobody touching the circuit.
+
+[⚠ **Check:** the original lights a filament bulb and uses tap water. This low-voltage version is adapted for schools, so try it first and adjust the salt and the resistor until the change is clear.]{.unverified}
+
+**Theory:** salt water conducts because its ions can drift through the liquid. In ice, the water molecules are locked into a crystal and ions can hardly move. It's the same idea as molten salt, but a good deal safer.
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Small plastic pot, two metal strips and a freezer
+-   Slightly salty water
+-   Low-voltage d.c. supply (up to 12 V)
+-   LED with a protective resistor, or a milliammeter
+-   Leads and crocodile clips
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS4: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}}
+:::
+::::::
+:::::::
+
+**Idea from:** [Caltech Physics Demonstration Archive 11308: Conductivity in Melting Ice](https://physicsdemos.caltech.edu).
+
+### A steel-wool fuse
+
+Clip a single strand of steel wool in series with a bulb and a hand generator. Turn the handle gently so that the bulb glows dimly, then wind faster and faster. At some point the strand glows red and burns through, and the bulb goes out.
+
+**Theory:** The heating effect in a conductor is $P = I^2R$. The thin strand has a much higher resistance than the leads, so as the current rises it heats up most, until it melts or burns and breaks the circuit. That is exactly what a fuse does.
+
+:::: {.content-visible when-profile="plain"}
+::: {.callout-tip .plain-terms collapse="true" icon="false"}
+## In plain terms
+
+**The idea.** Current heats any wire it flows through, and the heating is biggest where the resistance is highest. The thin strand of steel wool heats up much more than the thick leads, until it glows and burns through. That's exactly how a fuse works.
+
+**Watch out for.** Students think fuses work by 'detecting' too much current. They just melt.
+
+**Teaching it.** Wind the generator slowly at first, then faster. Ask students what the strand is protecting.
+
+**Some numbers.** Doubling the current makes four times as much heat in the strand ($P = I^2R$).
+
+[*AI has been used to help make this a readable and sensible summary for non-specialists.*]{.plain-terms-note}
+:::
+::::
+
+**Safety:** Work on a heatproof mat, away from anything flammable.
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+- Hand generator
+- Bulb in a holder and leads
+- Steel wool (fine grade)
+- Heatproof mat
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS4: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS5: {{< fa star >}} {{< fa star >}}
+:::
+::::::
+:::::::
+
+**Idea from:** George Amann, *Exploring Physics in the Classroom: an AAPT/PTRA Manual* (AAPT, 2005).
+
+### Salt conducts when it melts; wax doesn't
+
+Put some common salt in a crucible on a pipeclay triangle, with two stiff copper wires reaching into it as electrodes, in series with a 12 V supply, an ammeter and a rheostat. Solid salt: no current. Lift the electrodes out (they draw heat away) and heat the crucible strongly until the salt melts. Put the electrodes back and a current of about an ampere flows. Take the Bunsen away and, as the salt freezes, the current falls to zero. Then repeat with paraffin wax: it doesn't conduct, molten or solid.
+
+**Theory:** Salt is made of ions. In the solid they're locked in place, but when it melts they're free to move and carry charge. Wax is made of neutral molecules, so melting it gives nothing to carry the current.
+
+:::: {.content-visible when-profile="plain"}
+::: {.callout-tip .plain-terms collapse="true" icon="false"}
+## In plain terms
+
+**The idea.** Electric current needs charged particles that can move. Salt has charged particles, but only when it's molten can they move about. Wax has no charged particles at all.
+
+**Watch out for.** Students think anything melted, or anything liquid, will conduct. It depends on whether there are free charges.
+
+**Teaching it.** Show solid salt first, then molten, then freezing. Then ask students to predict what wax will do.
+
+**Some numbers.** Sodium chloride melts at 801 °C; paraffin wax melts at about 60 °C.
+
+[*AI has been used to help make this a readable and sensible summary for non-specialists.*]{.plain-terms-note}
+:::
+::::
+
+**Safety:** Teacher demonstration only. Molten salt is extremely hot and needs a very hot Bunsen flame. Use a face shield and keep students back.
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+- Crucible, pipeclay triangle, tripod and Bunsen
+- Two stiff copper wires as electrodes
+- 12 V supply
+- Ammeter (0-1 A)
+- Rheostat
+- Common salt
+- Paraffin wax
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}} {{< fa star >}}
+
+KS4: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}}
+:::
+::::::
+:::::::
+
+**Adapted from:** *Nuffield Physics: Guide to Experiments IV* (Nuffield Foundation), experiment 145.
+
+### A water circuit
+
+Build a closed loop of clear tubing filled with coloured water and driven by a small pump. A funnel in the loop, with a tiny piece of polystyrene floating in it, acts as an 'ammeter': the faster the flow, the faster it swirls. A U-tube of coloured water connected across part of the circuit acts as a 'voltmeter', showing the pressure difference. Put two branches in parallel, one with a narrower tube, and open or close each one to show how the 'current' changes with 'resistance' while the 'p.d.' stays the same.
+
+**Theory:** The pump is the cell, the pressure difference is the potential difference, the flow rate is the current and the narrow tubes are resistors. The model shows that the current is the same all the way round a loop, and isn't used up, which is the hardest idea for beginners.
+
+:::: {.content-visible when-profile="plain"}
+::: {.callout-tip .plain-terms collapse="true" icon="false"}
+## In plain terms
+
+**The idea.** Electric current is like water flowing round a closed loop of pipe. The pump pushes, the narrow pipes resist, and the flow is the same everywhere in the loop.
+
+**Watch out for.** Students think current is used up as it goes round a circuit. The water shows that the flow coming back to the pump equals the flow leaving it.
+
+**Teaching it.** Ask what each part of the water circuit corresponds to in an electric circuit. Then open the second branch and ask what happens to the total flow.
+
+**Some numbers.** Like current, the flow divides at a junction: the wider branch takes more.
+
+[*AI has been used to help make this a readable and sensible summary for non-specialists.*]{.plain-terms-note}
+:::
+::::
+
+**Safety:** Mop up spills, especially near the pump's power supply.
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+- Small water pump and power supply
+- Clear tubing, wide and narrow
+- Funnel and a small piece of polystyrene
+- U-tube of coloured water
+- Clips to open and close branches
+- Food colouring or fluorescein
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS4: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS5: {{< fa star >}} {{< fa star >}}
+:::
+::::::
+:::::::
+
+**Adapted from:** *Nuffield Physics: Guide to Experiments II*, experiment 19, and *Guide to Experiments IV*, experiments 116 and 124 (Nuffield Foundation).
+
+### A model power line
+
+Clamp two dowel 'pylons' about a metre apart and stretch two lengths of bare resistance wire (28 swg constantan, about 1.2 m each) between them as the power line. At the 'power station' end, connect a 12 V supply and a 12 V, 24 W lamp straight across it as the pilot lamp; it glows brightly. At the far end, connect an identical lamp as the 'village'. It barely glows. Add a second village lamp in parallel and neither glows.
+
+![The model power line: the wires' own resistance steals the energy.](images/power-line-circuit.png){fig-align="center" width="65%" fig-alt="A supply and a bright pilot lamp at one end of two resistive wires, with a dim lamp at the far end."}
+
+**Theory:** The village lamps need a current of about 2 A. That current flowing through the resistance of the line wastes energy as heat in the line ($P = I^2 R$) and drops most of the voltage before it reaches the village. Sending the same power at a higher voltage needs a much smaller current, so far less is wasted; that's why real power lines run at hundreds of kilovolts. To show it, step the voltage up at the power station and down again at the village with a pair of transformers.
+
+:::: {.content-visible when-profile="plain"}
+::: {.callout-tip .plain-terms collapse="true" icon="false"}
+## In plain terms
+
+**The idea.** Electricity sent along long wires loses energy, because the wires themselves have resistance and get warm. The bigger the current, the bigger the loss.
+
+**Watch out for.** Students think the lost energy just 'runs out'. It's turned into heat in the wires.
+
+**Teaching it.** Let the class see the dim village lamp, then ask how a power company could deliver more. Steer them towards higher voltage, lower current.
+
+**Some numbers.** Halve the current and the power wasted in the line drops to a quarter.
+
+[*AI has been used to help make this a readable and sensible summary for non-specialists.*]{.plain-terms-note}
+:::
+::::
+
+**Safety:** The low-voltage version is safe as a class experiment. Any higher-voltage version puts dangerous voltages on bare wire: teacher demonstration only, following your local (CLEAPSS or equivalent) guidance.
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+- 12 V supply
+- Two 12 V, 24 W lamps in holders (plus a spare)
+- About 2.5 m of bare 28 swg constantan wire
+- Two retort stands with dowel 'pylons'
+- Optional: pair of transformers for the high-voltage version
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS4: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}}
+:::
+::::::
+:::::::
+
+**Adapted from:** *Nuffield Physics: Guide to Experiments III* (Nuffield Foundation), experiment 94.
+
+### A home-made hot-wire ammeter
+
+Stretch a metre of bare 28 swg constantan wire between two retort stands and hang a 20 g mass from its middle, so it sags a little. Connect the wire in series with a 12 V, 24 W lamp and a low-voltage supply, and pass about 2 A. As the wire heats up it expands and sags further, and the mass drops visibly; put a vertical ruler beside it. Try d.c. first, then a.c.: it works just the same.
+
+**Theory:** The heating effect depends on $I^2R$, so it doesn't matter which way the current flows. That's why hot-wire meters work on a.c. and d.c. alike, and why they were used to measure a.c. before electronic meters. Wrap the thread once round a free-turning knitting needle with a straw pointer to magnify the movement.
+
+:::: {.content-visible when-profile="plain"}
+::: {.callout-tip .plain-terms collapse="true" icon="false"}
+## In plain terms
+
+**The idea.** A wire carrying current gets warm and expands. The more current, the more it stretches and the further the mass drops, so the sag can be used as a meter.
+
+**Watch out for.** Students think a.c. can't heat anything because it keeps reversing. Heating happens whichever way the current flows.
+
+**Teaching it.** Show d.c., then a.c. with the same lamp brightness, and ask why the sag is the same.
+
+**Some numbers.** Constantan expands by about 15 millionths of its length per degree; a 1 m wire getting 100 °C hotter grows by about 1.5 mm.
+
+[*AI has been used to help make this a readable and sensible summary for non-specialists.*]{.plain-terms-note}
+:::
+::::
+
+**Safety:** The wire gets hot. Don't touch it while the current is on.
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+- 1 m of bare 28 swg constantan wire
+- Two retort stands and bosses
+- 10 g hanger and 10 g mass
+- 12 V, 24 W lamp in holder
+- Low-voltage a.c./d.c. supply
+- Ruler
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}} {{< fa star >}}
+
+KS4: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}}
+:::
+::::::
+:::::::
+
+**Adapted from:** *Nuffield Physics: Guide to Experiments V* (Nuffield Foundation), experiment 86.
+
+### A home-made moving-iron meter
+
+Cut the head off one 7 cm nail and hang it from two drinking straws pinned to the top of a 600-turn coil, so that it can swing inside the coil. Fix a second nail inside the coil beside the first and tip the coil until the swinging nail just touches the fixed one. One straw, left long, is the pointer. Pass a current through the coil: the nails repel and the pointer moves. More current, more deflection. Then reverse the current, or use a.c.: it still deflects the same way.
+
+**Theory:** The coil magnetises both nails in the same direction, so they repel whichever way the current flows. That's how moving-iron meters work, and why they can read a.c. as well as d.c.
+
+:::: {.content-visible when-profile="plain"}
+::: {.callout-tip .plain-terms collapse="true" icon="false"}
+## In plain terms
+
+**The idea.** The current turns both nails into magnets pointing the same way, so they push apart. Reversing the current reverses both magnets, so they still push apart.
+
+**Watch out for.** Students expect the pointer to swing the other way when the current reverses, as it would on a moving-coil meter.
+
+**Teaching it.** Ask students to predict what reversing the current will do before you show them. Then compare with a moving-coil meter.
+
+**Some numbers.** A 600-turn coil 5 cm long carrying 1 A makes a field inside it of about 15 mT, a few hundred times the Earth's field.
+
+[*AI has been used to help make this a readable and sensible summary for non-specialists.*]{.plain-terms-note}
+:::
+::::
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+- 600-turn coil
+- Two 7 cm nails (one with its head cut off)
+- Two drinking straws and pins
+- Low-voltage a.c./d.c. supply
+- Rheostat
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}} {{< fa star >}}
+
+KS4: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}}
+:::
+::::::
+:::::::
+
+**Adapted from:** *Nuffield Physics: Guide to Experiments V* (Nuffield Foundation), experiment 87.
+
+### Practicum: The fuse that leaves one light on
+
+This is a *practicum* (see *Exploratories and practicums* in the Scientific Enquiry chapter): the whole class must agree on one prediction, and you pick who explains it.
+
+**The challenge:** Using bulbs, wires and one fuse that blows at 0.85 A, build a circuit in which all the bulbs but one are lit when it is switched on. When the last bulb is screwed into its holder, the fuse blows and all the lights go out, except one.
+
+**What the class may measure:** The current each bulb draws at the supply voltage (6.3 V bulbs draw 0.25 A each).
+
+**Theory:** The bulbs must be in parallel to keep their voltages the same. Three bulbs take 0.75 A and four take 1.0 A, so put four bulbs in a fused branch (one left loose) and one more bulb in a separate parallel branch with no fuse. Adding the fourth fused bulb pushes the branch current over 0.85 A: the fuse blows, but the unfused bulb stays lit.
+
+:::: {.content-visible when-profile="plain"}
+::: {.callout-tip .plain-terms collapse="true" icon="false"}
+## In plain terms
+
+**The idea.** Lamps in parallel all get the full voltage, and each one adds to the total current. Put four lamps behind a fuse and they draw too much current for it, so it blows; a fifth lamp on a separate, unfused branch stays on.
+
+**Watch out for.** Students think the fuse 'chooses' which bulbs to turn off. It just breaks one branch of the circuit.
+
+**Teaching it.** Set it as a design challenge. Each group draws a circuit, then builds and tests it.
+
+**Some numbers.** Each 6.3 V bulb draws 0.25 A, so three in a branch take 0.75 A and four take 1.0 A, more than a 0.85 A fuse can carry.
+
+[*AI has been used to help make this a readable and sensible summary for non-specialists.*]{.plain-terms-note}
+:::
+::::
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+- Variable d.c. supply set to 6.3 V
+- Five 6.3 V 0.25 A bulbs in holders
+- Fuses (nominally 0.5 A; these blow at about 0.85 A)
+- Leads and crocodile clips
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}}
+
+KS4: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+:::
+::::::
+:::::::
+
+**Idea from:** George Amann, *Exploring Physics in the Classroom: an AAPT/PTRA Manual* (AAPT, 2005); practicum developed by Jon Barber.
+
+### Practicum: Choosing the right resistors
+
+This is a *practicum* (see *Exploratories and practicums* in the Scientific Enquiry chapter): the whole class must agree on one prediction, and you pick who explains it.
+
+**The challenge:** Two devices must run in parallel from a 20 V supply. Device 1 needs 15 V and 0.50 A; device 2 needs 12 V and 0.20 A. Work out the resistor to put in series with each, then set variable resistors to those values and connect up: the meters across the devices must read the right values first time.
+
+**What the class may measure:** Nothing except the specifications and the supply voltage (check it with a voltmeter).
+
+**Theory:** Each series resistor must drop the difference in voltage at the device's current: $R_1 = (20-15)/0.50 = 10\,\Omega$ and $R_2 = (20-12)/0.20 = 40\,\Omega$.
+
+:::: {.content-visible when-profile="plain"}
+::: {.callout-tip .plain-terms collapse="true" icon="false"}
+## In plain terms
+
+**The idea.** A series resistor 'uses up' the voltage you don't want. The device and the resistor share the supply voltage, and the current through both is the same, so you can work out the resistor you need from Ohm's law.
+
+**Watch out for.** Students use the full supply voltage in the calculation. It's only the extra voltage that the resistor has to drop.
+
+**Teaching it.** Set it up as a test: each meter must read the right value first time. It's satisfying when it does.
+
+**Some numbers.** A 15 V, 0.50 A device on a 20 V supply needs a series resistor of $(20 - 15)/0.50 = 10$ Ω.
+
+[*AI has been used to help make this a readable and sensible summary for non-specialists.*]{.plain-terms-note}
+:::
+::::
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+- 20 V d.c. supply
+- 30 Ω and 60 Ω resistors as the "devices"
+- Two variable resistors up to 100 Ω and a multimeter to set them
+- Two voltmeters and two ammeters
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}}
+
+KS4: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+:::
+::::::
+:::::::
+
+**Idea from:** George Amann, *Exploring Physics in the Classroom: an AAPT/PTRA Manual* (AAPT, 2005); practicum developed by George Amann.

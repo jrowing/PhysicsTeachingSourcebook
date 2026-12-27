@@ -1,0 +1,964 @@
+---
+title: "Inertia"
+format: html
+---
+
+## Basic Theory
+
+### Definition of Inertia
+
+-   **Inertia** is an object's reluctance to change the way it's moving, whether it's at rest or moving at a steady velocity.
+-   The more mass something has, the more inertia it has.
+
+### Mass as a Measure of Inertia
+
+-   Mass is the measure of inertia.
+-   The bigger the mass, the bigger the force needed to change its velocity by a given amount.
+
+### Newton’s First Law (Law of Inertia)
+
+-   Newton's first law: an object stays at rest, or keeps moving at a constant velocity, unless a **resultant force** acts on it.
+
+### Relationship to Newton’s Second Law
+
+Newton's second law puts a number on it: $$
+F = ma
+$$ For a given force, the acceleration is inversely proportional to the mass, so a large mass means a small change in velocity.
+
+### Moment of Inertia (Rotational Inertia)
+
+-   Rotating objects have inertia too.
+-   The **moment of inertia** $I$ is the rotational equivalent of mass, and depends on how the mass is spread out around the axis.
+
+For a collection of point masses: $$
+I = \sum m_i r_i^2
+$$ where $m_i$ is each mass and $r_i$ its distance from the axis.
+
+### Examples of Inertia
+
+-   A ball on the floor stays put until something pushes it.
+-   A car keeps rolling until the brakes (or friction and air resistance) stop it.
+-   A loaded trolley is harder to start and to stop than an empty one.
+-   A spinning ice skater pulls her arms in, reducing her moment of inertia, and spins faster.
+
+### Applications and Implications
+
+-   Seat belts and airbags provide the force that stops passengers when a car stops suddenly, and spread it out over a longer time.
+-   Inertia matters in the design of anything that has to stop or turn, from cars to cranes.
+-   Lots of sports depend on it, from a golf swing to keeping a bike moving.
+
+### Summary
+
+| Concept                 | Description                                    |
+|-------------------------|------------------------------------------------|
+| Inertia                 | Resistance to change in motion                 |
+| Mass ($m$)              | Measure of linear inertia                      |
+| Moment of inertia ($I$) | Measure of rotational inertia                  |
+| Newton’s 1st Law        | Object stays in uniform motion unless acted on |
+
+Inertia is an object's reluctance to change how it's moving: things with a large mass are hard to start and hard to stop. The Apollo astronauts found this out on the Moon. Their mass was the same as on Earth, but with weaker gravity there was less friction between their boots and the ground, so it was much harder to stop or change direction. That's partly why they ended up bounding about like kangaroos. Heavy objects "floating" in an orbiting spacecraft are just as hard to stop once they're moving.
+
+## Stories to enrich
+
+### From "impetus" to the first law
+
+For nearly two thousand years the common-sense view, inherited from Aristotle, was that things only keep moving while something keeps pushing them. In the 14th century John Buridan tried to rescue the idea with *impetus*: a thrown stone carries a store of "push" that slowly runs out. Galileo got much closer, noting that a ball on a perfectly smooth horizontal surface would have no reason to stop, and Descartes wrote down something very like the modern first law in 1644. Newton took his wording from Descartes, though he was famously irritated by him.
+
+The twist students enjoy is that Newton never wrote $F = ma$. The second law in that form first appears in a paper by Leonhard Euler around 1750, more than sixty years after the *Principia*.
+
+*Sources:* [@brock_forces]
+
+### The devil's suitcase
+
+George Gamow liked to tell the story of the French physicist Jean Perrin, who packed a spinning aviation gyroscope into a suitcase and handed it in at a Paris railway station. When the porter carrying it tried to turn a corner, the case refused to turn with him and twisted his wrist. The terrified porter dropped it and fled, convinced that the devil himself was inside.
+
+A spinning gyroscope has a lot of angular momentum, and changing its direction needs a torque, so it resists being turned in exactly the way the porter discovered. It's the perfect introduction to the bicycle wheel gyroscope demo below.
+
+*Sources:* [@brock_forces]
+
+### A pound of lead or a pound of feathers?
+
+The old riddle has a real physics answer. Weigh them and they balance, but shake them and they don't feel the same. A large, light object drags a lot of the surrounding air along with it when it accelerates, so its *effective* inertia is a little larger. One simulation found that a small bronze sheet carried along about 0.01 g of air, while a piece of polystyrene of the same mass carried around 0.5 g.
+
+Our brains are fooled in the other direction too. In one study, blindfolded volunteers judged a box containing lead to be heavier than an identical-mass box of feathers on about three quarters of trials.
+
+*Sources:* [@brock_forces]
+
+### Negative mass
+
+Nothing in the equations of motion forbids negative mass, and in 2017 a team at Washington State University produced something that behaves like it. They cooled rubidium atoms to within a whisker of absolute zero to make a Bose–Einstein condensate, then set it up so that, when pushed, part of it accelerated *towards* the push. As one of the researchers put it, it looked as though the rubidium had hit an invisible wall.
+
+It's not that the atoms really have negative mass; their collective behaviour simply mimics it. Even so, it's a great prompt for asking what $F = ma$ would predict if $m$ were negative.
+
+*Sources:* [@brock_forces]
+
+### Galileo's ship
+
+In his *Dialogue* of 1632, Galileo asked his readers to shut themselves in a cabin below decks on a large ship, with some flies and butterflies, a bowl of goldfish and a bottle dripping into a basin. With the ship at anchor, watch carefully how everything moves. Then set the ship sailing at a steady speed in calm water. Galileo claimed you would not be able to see the slightest difference: the drops still fall straight down, the fish swim just as easily to the front of the bowl as the back.
+
+His point was that steady motion can't be detected from inside, which is why we don't feel the Earth hurtling around the Sun. It is the first law in disguise, and the seed of Einstein's relativity three centuries later.
+
+*Sources:* [@mactutor_dialogue; @wiki_galileoship]
+
+### The fastest man on Earth
+
+On 10 December 1954, US Air Force doctor John Paul Stapp strapped himself into a rocket sled called *Sonic Wind No. 1* at Holloman Air Force Base in New Mexico. Nine rockets pushed him to 632 mph (over 1000 km/h) in about five seconds; then water brakes stopped him in just over a second. For a moment he experienced a deceleration of about 46 g.
+
+Stapp survived with bruises, broken blood vessels in his eyes and temporary blindness, and showed that a well-strapped human can survive far larger decelerations than anyone had believed. His work led directly to better aircraft seats and harnesses, and he campaigned for decades for seat belts in cars.
+
+*Sources:* [@si_stapp; @wpafb_stapp]
+
+*Several of these stories are retold from Richard Brock's [Stories from Physics](https://spark.iop.org/stories-physics) booklets for the Institute of Physics, which are well worth reading in full.*
+
+## Practical work and Demos
+
+##### Which thread breaks?
+
+Hang a heavy mass (two 1 kg masses taped together) from a beam by a length of weak cotton, and tie an identical length of cotton to the bottom of the mass. Ask the class: if I pull on the lower thread, which one breaks? Pull steadily and the *upper* thread snaps. Reset, then give the lower thread a sharp jerk: this time the *lower* thread snaps and the mass doesn't move.
+
+With a slow pull, everything stays in equilibrium, so the upper thread carries your pull plus the weight of the mass, $T + Mg$, and reaches its breaking point first. With a jerk, the mass has to be accelerated before the upper thread feels any extra tension, and a large mass can't be given much velocity in a short time ($Ft = Mv$). The lower thread reaches its breaking force before the mass has moved.
+
+::: {.content-visible when-profile="plain"}
+:::: {.callout-tip .plain-terms collapse="true" icon="false"}
+## In plain terms
+
+**The idea.** Gravity is already pulling on the top thread with the weight of the masses, so a slow pull adds to that and the top thread breaks first. A sharp jerk is over before the heavy masses can start moving, so the top thread never feels the extra force, and the bottom one snaps.
+
+**Watch out for.** Students often think the jerk is 'stronger'. It's the same thread and similar forces; what differs is how long the force acts and whether the masses have time to pass it on.
+
+**Teaching it.** Ask the class to predict which thread breaks before each pull, and get them to vote. Do it twice each way so they believe the result.
+
+**Some numbers.** For 2 kg of masses, the top thread already carries about 20 N. If the cotton breaks at 25 N, a slow pull of just 5 N on the bottom thread breaks the top one.
+
+[*AI has been used to help make this a readable and sensible summary for non-specialists.*]{.plain-terms-note}
+::::
+:::
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Two 1 kg masses
+
+-   Tape
+
+-   Rigid support such as a beam
+
+-   Weak cotton - strong enough to support 2 kg but not much more!
+
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}}
+
+KS4: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+
+:::
+::::::
+:::::::
+
+**Idea from:** a classic lecture demonstration; see [Vanderbilt Physics Demo 032: Breaking threads above and below a hanging mass](https://www.vanderbilt.edu/physicsdemonstration/davesdemos/demonstrations/demo032.htm).
+
+###### Which way does a helium balloon lean?
+
+Ask the class first: a helium balloon is tied to the floor of a car with the windows shut. The car pulls away from the lights. Which way does the balloon lean? Almost everyone says backwards, like the passengers. It leans *forwards*, and when the car brakes it swings back, and on a bend it leans into the corner.
+
+![In an accelerating car the hanging ball swings back and the helium balloon leans forwards.](images/balloon-car.png){fig-align="center" width="68%" fig-alt="A car accelerating to the right, with a hanging ball leaning left and a helium balloon leaning right."}
+
+The explanation is buoyancy, not some special property of helium. When the car accelerates, the air inside lags behind and piles up slightly towards the back, so the pressure is a little higher there than at the front. That pressure difference pushes the balloon forwards, in exactly the way the pressure difference in a glass of water pushes a bubble upwards. Inside an accelerating car, "up" for buoyancy tilts forwards.
+
+A bubble in a sealed bottle of water does the same thing, and you can show that in the lab by sliding the bottle along the bench. For the balloon itself, ask a student to film it on a car journey with the family (as a passenger, not the driver), or try it on a school coach trip.
+
+
+**Idea from:** a classic puzzle in the American demonstration literature; H. G. Graetzer and P. W. Williams, "Behavior of a Helium Balloon in a Car", *American Journal of Physics* 31, 302 (1963). See also [Purdue Physics Demo 1E-02](https://www.physics.purdue.edu/demos/display_page.php?item=1E-02).
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Helium-filled balloon
+
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS4: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+
+:::
+::::::
+:::::::
+
+###### Four quick inertia demos
+
+**(a) A car on a sliding road.** Put a sheet of thin card on a layer of polystyrene beads (or round pencils) so it can slide freely, and set a wound-up flywheel toy car down on it. The card shoots backwards and the car barely moves: the car pushes back on the road, the road pushes forward on the car, and the light card gets the bigger acceleration.
+
+**(b) The tea party.** Lay a toy tea set on a smooth silk scarf, with water in a few of the cups for drama, and pull the scarf out sharply. China cups stay put; light plastic ones are more likely to be dragged along, because the same friction gives a lighter object a bigger acceleration.
+
+**(c) Knocking out the middle block.** Stack three wooden blocks and hit the middle one sharply sideways with a hammer. It flies out, and the top block drops straight down onto the bottom one.
+
+**(d) The tower.** Build a tower of plastic bins separated by trays, standing on a silk cloth, and pull the cloth out from under it without the tower falling.
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Inertia-powered car
+
+-   Card
+
+-   Styrocell beads
+
+-   Plastic tea set
+
+-   China cup
+
+-   Milk bottle
+
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS4: {{< fa star >}}
+
+KS5: {{< fa star >}}
+
+
+:::
+::::::
+:::::::
+
+**Idea from:** *A Potpourri of Physics Teaching Ideas*, ed. Donna A. Berry (AAPT, 1987), a collection of notes from *The Physics Teacher* ("Using blocks to demonstrate inertia, center of gravity, and friction").
+
+###### Flicking a card from under a coin
+
+Rest a playing card on a beaker or glass and put a coin on the card, over the opening. Give the edge of the card a sharp horizontal flick with a finger. The card shoots away and the coin drops straight down into the glass. Then try pulling the card slowly: this time the coin rides along with it.
+
+The difference is time. Friction from the card acts on the coin in both cases, but a fast flick means it acts for only a few milliseconds, so the sideways impulse on the coin (force × time) is tiny. A slow pull lets the same friction act for much longer. A heavier coin, a smoother card and a faster flick all make the trick more reliable.
+
+A nice escalation: stack two or three coins, or swap the coin for a raw egg over a glass of water (with a towel underneath).
+
+
+**Idea from:** a staple of lecture-demonstration collections; A. M. Eich, "Inertia Demonstration", *The Physics Teacher* 6, 477 (1968), and the discussion that followed in *The Physics Teacher* 7, 457 (1969).
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Coin
+
+-   Card
+
+-   Beaker
+
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS4: {{< fa star >}}
+
+KS5: {{< fa star >}}
+
+
+:::
+::::::
+:::::::
+
+###### Pulling the track from under a glider
+
+This is the tablecloth trick with the friction taken away. Stand a linear air track on two old dynamics trolleys so it can roll along the bench, float a heavy glider (around 400 g) in the middle, and tie a thread from the end of the track over a pulley to a hanging mass. Release the mass: the track accelerates away while the glider stays almost exactly where it was, relative to the room.
+
+Watch it from the side, against a fixed marker, so the class can see that it's the track moving, not the glider. With no friction to drag it along, the glider has no horizontal force on it at all, so it simply stays put.
+
+Put a stop or a helper at the end of the bench, and someone to manage the air hose as the track moves.
+
+
+**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Linear air track
+
+-   Rider
+
+-   Pulley
+
+-   Two small wheeled trolleys such as dynamics trolleys
+
+-   Air supply
+
+-   Thread
+
+-   Mass
+
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS4: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+
+:::
+::::::
+:::::::
+
+###### Water on an umbrella
+
+Sprinkle some water on an open umbrella. It needs to be really waterproof for this to work well (if it's old, get it re-proofed or wipe a little oil over it). Now close it sharply: the water stays where it was because of its inertia, and the umbrella comes away much drier.
+
+Think of a parked car shunted from behind: the car jolts forward and the people inside lag behind until their seats push them along.
+
+###### Inertia of a rod
+
+**Safety:** this is a teacher demonstration only. Everyone, the teacher included, needs eye protection and to be behind safety screens.
+
+**(a) The parlour trick.** Balance a 1.5 m length of dowel, 7 or 8 mm thick, with just its tips resting on the rims of two wine glasses. Bring a broom handle down hard and fast on its centre. The dowel breaks in two and the glasses are left standing.
+
+![Breaking a rod resting on two wine glasses.](images/rod-wine-glasses.png){fig-align="center" width="70%" fig-alt="Three panels: a long rod resting on two wine glasses; a broom handle striking the middle of the rod; the rod snapped in two with the glasses still standing."}
+
+It's a race. The blow sends a disturbance along the wood towards each tip. With a long dowel, the middle has bent past breaking point before the news reaches the glasses. With a short one, the glasses feel the shock first, and you'll be sweeping up. So inertia is only part of the story.
+
+**(b) Without the glasses.** This is much safer and looks almost as good. Hang the dowel by a loop of sewing cotton at each end, from a horizontal bar or a pair of clamped stands, and hit the centre as before. The wood breaks and the cotton survives.
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Wooden dowel rod (various diameters)
+
+-   Broom handle
+
+-   Two lengths of cotton
+
+-   Two chairs
+
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS4: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+
+:::
+::::::
+:::::::
+
+**Idea from:** [*Showing Physics* 20.6: Stick on wine glass](https://interactivetextbooks.tudelft.nl/showthephysics/demos/demo55/demo55.html), TU Delft.
+
+###### A bicycle wheel as a gyroscope
+
+A bicycle wheel with a handle fixed to each end of the axle is one of the best pieces of kit in the prep room. Spin it up (wrap a string round the tyre and pull it off sharply, or just spin it by hand) and give it to a student holding both handles. Ask them to swing the axle round to point in a different direction. They'll be startled by how hard the wheel fights back: changing the direction of its angular momentum needs a torque, and the wheel pushes back sideways.
+
+Things to try with it:
+
+(a) hand the spinning wheel round the class and let each person try tilting it;
+
+(b) give it, with its axle horizontal, to a student standing on a rotating stool and ask them to turn the axle vertical: they start to turn the opposite way;
+
+(c) hang the spinning wheel from one end of its axle by a rope and watch it precess round, rather than fall;
+
+(d) hide the spinning wheel in a suitcase and ask someone to carry it and turn a corner (see Perrin's porter, above).
+
+**Safety:** keep fingers clear of the spokes, and supervise closely so the wheel isn't dropped.
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Rotating table
+
+-   Bicycle wheel gyroscope
+
+-   Length of cord
+
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS4: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+
+:::
+::::::
+:::::::
+
+**Idea from:** a classic lecture demonstration. More: [Purdue Physics Demos 1Q-30: Bicycle Wheel Gyroscope](https://www.physics.purdue.edu/demos/display_page.php?item=1Q-30).
+
+###### What's inside a 'friction' car?
+
+The cheap toy cars sold as "friction cars" are really flywheel cars, and one with a clear body (or one you've opened up) is worth keeping in the prep room. Pushing the car along the floor spins the wheels, and a gear train turns that into a much faster spin of a heavy flywheel. Let go and the flywheel keeps turning, driving the wheels back through the same gears until its kinetic energy has gone. The only friction involved is the grip between the wheels and the floor.
+
+It's a good way into stored energy and rotational inertia: a heavier flywheel, or one with its mass further from the axle, keeps the car going for longer. Students can compare how far the car goes after one push and after several pushes to "pump it up", and relate it to the flywheel energy storage used in some buses, trains and racing cars.
+
+
+**Idea from:** the flywheel ("friction") motor in toy cars; see [Friction motor](https://en.wikipedia.org/wiki/Friction_motor) for how the gearing works.
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Inertia-powered car
+
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS4: {{< fa star >}}
+
+KS5: {{< fa star >}}
+
+
+:::
+::::::
+:::::::
+
+### An egg into a glass of water
+
+The coin-and-card trick, scaled up for a bigger audience. Stand a pint glass of water on the bench, put a metal pie tin on top of it, stand a cardboard toilet-roll tube upright in the middle of the tin, and balance a raw egg on its side across the top of the tube. Then hit the edge of the pie tin sharply and horizontally with the flat of your hand. Tin and tube shoot off sideways; the egg drops straight down into the water.
+
+The tube touches the egg only briefly and only through a small friction force, so the sideways impulse it gives the egg is tiny. With almost no horizontal velocity, the egg simply falls. Rehearse it beforehand (with a hard-boiled egg if you're nervous): the strike has to hit the tin, not the glass, and the egg is less likely to catch on the tube if it lies on its side.
+
+::: {.content-visible when-profile="plain"}
+:::: {.callout-tip .plain-terms collapse="true" icon="false"}
+## In plain terms
+
+**The idea.** The egg is heavy compared with the tube and tin, and the tin is whipped away in a fraction of a second. In that tiny time, the sideways push on the egg is too brief to get it moving, so it simply drops straight down into the glass.
+
+**Watch out for.** Students sometimes think the egg 'wants to stay still'. Objects don't want anything; it's just that a small force acting for a very short time gives very little change in velocity.
+
+**Teaching it.** Practise first, with a plastic egg. Let students try the small coin-and-card version at their desks before you do the big one.
+
+**Some numbers.** If friction gives a 60 g egg a 0.1 N push for 0.02 s, its sideways speed is only $0.1 \times 0.02 / 0.06 \approx 0.03$ m/s, so it drifts just a few millimetres sideways as it falls into the glass.
+
+[*AI has been used to help make this a readable and sensible summary for non-specialists.*]{.plain-terms-note}
+::::
+:::
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Pint glass of water
+-   Aluminium pie tin
+-   Cardboard tube
+-   Raw eggs (or oranges for less mess)
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS4: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS5: {{< fa star >}} {{< fa star >}}
+:::
+::::::
+:::::::
+
+**See also:** [Steve Spangler's instructions](https://stevespangler.com/).
+
+### Pulling a cloth from under a beaker
+
+Before risking a full place setting, try the trick in miniature. Put a couple of 100 g masses in a plastic beaker on a square of smooth, shiny fabric with no hem, close to the edge of the bench. Grip the overhanging cloth and pull it sharply downwards and away. The beaker stays where it was. Then pull slowly: the beaker comes with the cloth.
+
+The friction force on the beaker is roughly the same in both cases. What changes is how long it acts. A sharp pull removes the cloth in a fraction of a second, so the impulse on the beaker, and the velocity it gains, are small. Pulling *down* over the edge helps because the cloth can't lift and tip the beaker. Once a student has done the small version, they can work up to something wetter.
+
+::: {.content-visible when-profile="plain"}
+:::: {.callout-tip .plain-terms collapse="true" icon="false"}
+## In plain terms
+
+**The idea.** Friction from the cloth does push the beaker, but only while the cloth is moving under it. Yank the cloth away fast enough and the push lasts so short a time that the beaker barely moves before it's over.
+
+**Watch out for.** Students think the trick works because 'the cloth is too fast for friction'. Friction is just as strong; it's the short time that matters.
+
+**Teaching it.** Start with a slow pull (the beaker comes with you) and then a fast one. Ask students what's different, and steer them towards 'how long the force lasted'.
+
+**Some numbers.** With a friction force of 1 N on a 0.5 kg beaker for 0.05 s, the beaker gains $1 \times 0.05 / 0.5 = 0.1$ m/s and slides only a few millimetres.
+
+[*AI has been used to help make this a readable and sensible summary for non-specialists.*]{.plain-terms-note}
+::::
+:::
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Shiny, smooth cloth without a hem
+-   Plastic beaker
+-   Slotted masses or water
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS4: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS5: {{< fa star >}} {{< fa star >}}
+:::
+::::::
+:::::::
+
+**See also:** [She Loves Science: the tablecloth trick](https://shelovesscience.com/the-tablecloth-trick/). For the physics, three short articles in *The Physics Teacher* argue it out: J. Perez, "The tablecloth pull" (vol. 15, p. 242, 1977); H. T. Hudson, "There's more to it than inertia" (vol. 23, p. 163, 1985); and Haber-Schaim and Dodge, "There's more to it than friction" (vol. 29, p. 56, 1991).
+
+### Snatching the paper from under a bottle
+
+Stand a tall, narrow tin on a strip of paper hanging over the edge of the table. Pulling the paper away by hand, even fast, usually topples it. Strike the overhanging end of the paper sharply downwards with a wet fingertip instead and the paper flies out, leaving the tin standing.
+
+**Theory:** Success depends on a very short impulse: the friction force acts for so little time that the tin gains almost no momentum. Ordinary hand jerks are simply too slow.
+
+::: {.content-visible when-profile="plain"}
+:::: {.callout-tip .plain-terms collapse="true" icon="false"}
+## In plain terms
+
+**The idea.** However fast your hand is, it's slower than a sharp strike. Hitting the paper downwards makes it shoot out in a few milliseconds, so the friction force on the tin acts for too little time to tip it over.
+
+**Watch out for.** As with the tablecloth, the mistake is to think friction vanishes. It doesn't; the time does.
+
+**Teaching it.** Let students try the 'fast hand' method first and fail. Then show the strike, so they have to explain why it works.
+
+**Some numbers.** A 300 g tin with 0.5 N of friction for 3 ms gains $0.5 \times 0.003 / 0.3 = 0.005$ m/s. Ten times longer (a hand pull) and it moves ten times as much and topples.
+
+[*AI has been used to help make this a readable and sensible summary for non-specialists.*]{.plain-terms-note}
+::::
+:::
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Tall tin or bottle
+-   Long strip of paper
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS4: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}}
+:::
+::::::
+:::::::
+
+**Idea from:** @sutton1938, demonstration M-104.
+
+### The book that refuses to spin cleanly
+
+Put rubber bands round a hardback book to keep it shut, and toss it up with a spin, in three different ways. Flat, like a frisbee: it spins cleanly. Lengthways, about its long axis, like a rolling pin: clean again. Now end over end, holding it at the bottom with the cover facing you. However carefully you throw it, the book also does a half twist in mid-air and lands in your hands with the back cover facing you.
+
+Let everyone try it with a book or a tennis racket (mark one face of the racket). They'll be sure it's their throwing. It isn't.
+
+**Theory:** a book has three different moments of inertia. Rotation about the axes with the largest and the smallest is stable, because a small wobble stays small. About the *middle* one it's unstable: any tiny wobble grows until the book flips over. Astronaut Vladimir Dzhanibekov saw a wing nut do this over and over in orbit in 1985.
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Hardback book, clearly thicker than a pamphlet and longer than it is wide
+-   Rubber bands
+-   A tennis racket, to try it on a larger scale
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS4: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+:::
+::::::
+:::::::
+
+**Idea from:** [Caltech Physics Demonstration Archive 10601: Rotational Instability with the Intermediate Axis Theorem](https://physicsdemos.caltech.edu).
+
+### A moving cart that catches its own ball
+
+A trolley rolls along a track at a steady speed. Halfway along, a spring launcher on top fires a ball straight up. Where does the ball land? Take a vote: behind, in front, or back in the launcher?
+
+![The ball stays directly above the launcher all the way.](images/cart-catches-ball.png){fig-align="center" width="68%" fig-alt="A trolley shown at three positions and a ball following a parabola that lands back in the launcher."}
+
+It drops straight back in, whatever the speed of the trolley. Film it from the side and step through it: the ball is always directly above the launcher. For a version with no launcher, walk at a steady pace, tossing a ball gently up and catching it, while the class watch your hand.
+
+**Theory:** at launch the ball already has the trolley's horizontal velocity, and nothing pushes it backwards, so it keeps it. Seen from the trolley, the ball goes up and down. Seen from the bench, it follows a parabola. If the trolley is speeding up or slowing down, the ball misses, so try that next.
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Dynamics trolley with a vertical ball launcher, and a level track
+-   Ball
+-   Phone to film it in slow motion
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS4: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+:::
+::::::
+:::::::
+
+**Idea from:** [Caltech Physics Demonstration Archive 10108: First Law Projectile Cart](https://physicsdemos.caltech.edu); [UPenn Demo Lab: Galilean Relativity](https://www.physics.upenn.edu/demolab/manumech/ik6.html).
+
+### Dropped versus placed
+
+Drop a 100 g cylinder a short distance onto a block of soft modelling clay and measure the depth of the dent. Then, on a fresh patch, carefully stack masses on the same cylinder until it makes a dent of the same depth. It takes many times its weight.
+
+**Theory:** Stopping a falling object in a short distance needs a large force. It's the reason for crumple zones and soft landing mats.
+
+::: {.content-visible when-profile="plain"}
+:::: {.callout-tip .plain-terms collapse="true" icon="false"}
+## In plain terms
+
+**The idea.** Dropping the cylinder makes a dent because it has to be stopped in a very short distance. Stopping a moving object quickly takes a big force, much bigger than its weight. Stacking masses shows just how big.
+
+**Watch out for.** Students think the falling object is 'heavier' while it falls. Its weight is the same; the extra force comes from stopping it.
+
+**Teaching it.** Make the dropped dent first, then ask how many masses they think it will take to match it. The answer is always more than they expect.
+
+**Some numbers.** A 100 g mass dropped 20 cm hits at 2 m/s. If it stops in 5 mm, the average force is $mv^2/2s = 0.1 \times 4 / 0.01 = 40$ N, about 40 times its weight.
+
+[*AI has been used to help make this a readable and sensible summary for non-specialists.*]{.plain-terms-note}
+::::
+:::
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Metal cylinder (100 g mass)
+-   Block of modelling clay or plasticine
+-   Slotted masses
+-   Ruler
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS4: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}}
+:::
+::::::
+:::::::
+
+**Idea from:** @sutton1938, demonstration M-107.
+
+### Towing a barge
+
+Float a toy barge in a large tank of water and tow it gently with a finger on a thread. Then add blocks of wood or masses to the barge and tow it again. The heavier the barge, the harder it is to get going, even though the water is holding up its weight. Students can feel the inertia directly.
+
+**Theory:** The water supports the barge's weight, so gravity has nothing to do with how hard it is to start it moving. What resists is its mass: its inertia. At low speeds the drag is small, so the barge accelerates steadily for a steady pull; at higher speeds the drag grows rapidly and spoils this.
+
+::: {.content-visible when-profile="plain"}
+:::: {.callout-tip .plain-terms collapse="true" icon="false"}
+## In plain terms
+
+**The idea.** A floating barge doesn't need lifting, but it still takes effort to get it moving. That resistance to getting moving is its mass, and it's there even when weight isn't.
+
+**Watch out for.** Students think heavy things are hard to move because they're hard to lift. The barge shows the two are different.
+
+**Teaching it.** Ask whether a floating ocean liner would be easy to push. Then let students try the barge with different loads.
+
+**Some numbers.** A 100 000 tonne ship pulled with a force of 1000 N would take more than a day to reach 1 m/s, ignoring drag.
+
+[*AI has been used to help make this a readable and sensible summary for non-specialists.*]{.plain-terms-note}
+::::
+:::
+
+**Safety:** Mop up spills.
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Large tank of water
+-   Toy barge or boat
+-   Blocks of wood or masses
+-   Thread
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS4: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS5: {{< fa star >}} {{< fa star >}}
+:::
+::::::
+:::::::
+
+**Adapted from:** *Nuffield Physics: Guide to Experiments IV* (Nuffield Foundation), experiment 26.
+
+### The wig-wag: an inertia balance
+
+Clamp two hacksaw blades, side by side, between a wooden block at one end and a second block, the platform, at the other. Clamp the first block to the bench so the blades stick out horizontally and the platform can vibrate from side to side. Pull it aside and let go: it wags to and fro. Load the platform with masses and time 10 wags each time: the more mass, the slower it wags. But is that because of their weight or their mass? To find out, hang a load from a thread above so that it still moves with the platform but its weight is held up by the thread. The period stays the same: it's the mass that matters.
+
+![The inertia balance (wig-wag), seen from above.](images/inertia-balance.png){fig-align="center" width="70%" fig-alt="A tray with three holes on two springy steel strips clamped to the edge of a bench; a 1 kg mass sits in one hole; the tray oscillates from side to side."}
+
+**A quick version.** Clamp a single hacksaw blade or long steel ruler upright and fix a small tray on top. Time 10 oscillations with several known masses, plot a calibration graph, then use it to 'weigh' an unknown object. An inertia balance would give the same answer on the Moon or in orbit, which is why astronauts on the ISS find their mass this way, bouncing on a spring-mounted chair.
+
+**Theory:** The blades provide a sideways force that doesn't depend on gravity, so the period depends only on the mass being accelerated: $T = 2\pi\sqrt{(m + m_0)/k}$, where $m_0$ allows for the mass of the platform and blades. Taking the weight off doesn't change the mass, so it doesn't change the period. Clamp the blades tightly between flush blocks, like jaws of a vice, or the damping spoils it.
+
+::: {.content-visible when-profile="plain"}
+:::: {.callout-tip .plain-terms collapse="true" icon="false"}
+## In plain terms
+
+**The idea.** The wig-wag measures mass without using weight. More mass makes it wag more slowly, even if the load is being held up by a thread.
+
+**Watch out for.** Students think mass and weight are the same thing. Here the weight can be taken away without changing the result.
+
+**Teaching it.** Use it to compare an unknown mass with known ones. Then ask how an astronaut could measure their mass in orbit.
+
+**Some numbers.** If the period goes from 0.20 s with 100 g to 0.28 s with 200 g, the blade itself behaves like a mass $m_0$ where $(0.28/0.20)^2 = (200+m_0)/(100+m_0)$, giving $m_0 \approx 4$ g.
+
+[*AI has been used to help make this a readable and sensible summary for non-specialists.*]{.plain-terms-note}
+::::
+:::
+
+**Safety:** Make sure the masses can't slide off the platform; secure them with elastic bands.
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Two hacksaw blades or metal strips
+-   Two wooden blocks and small clamping blocks
+-   G-clamps
+-   Slotted masses and elastic bands
+-   Stopwatch
+-   Thread (for the extension)
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}} {{< fa star >}}
+
+KS4: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+:::
+::::::
+:::::::
+
+**Adapted from:** *Nuffield Physics: Guide to Experiments IV* (Nuffield Foundation), experiment 27. **See also:** @sutton1938, demonstration M-106.
+
+### A kilogram is a kilogram
+
+Balance a piece of aluminium against a kilogram of brass (or lead) on an equal-arm balance, so the two have the same weight. They look completely different sizes. Now put each in turn on the wig-wag: the periods are the same. Or put each on a dynamics trolley and pull with the same stretched elastic: they take the same time to cover the same distance.
+
+**Theory:** The balance compares the pull of gravity on the two masses (gravitational mass); the wig-wag and the trolley compare how hard each is to accelerate (inertial mass). They agree, whatever the material. That equality is what makes all objects fall with the same acceleration, and it's at the heart of Einstein's general relativity.
+
+::: {.content-visible when-profile="plain"}
+:::: {.callout-tip .plain-terms collapse="true" icon="false"}
+## In plain terms
+
+**The idea.** Two things that weigh the same are equally hard to get moving, even if one is a big block of aluminium and the other a small lump of brass. Weight and 'hard-to-shake-ness' always go together.
+
+**Watch out for.** Students think the bigger block must have more mass. Size has nothing to do with it.
+
+**Teaching it.** Ask students to predict which will wag more slowly before you test them. Then ask why this explains a hammer and feather falling together on the Moon.
+
+**Some numbers.** Experiments have checked that gravitational and inertial mass are equal to better than one part in $10^{14}$.
+
+[*AI has been used to help make this a readable and sensible summary for non-specialists.*]{.plain-terms-note}
+::::
+:::
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   1 kg brass or lead mass
+-   About 1 kg of aluminium, trimmed to balance
+-   Equal-arm balance
+-   Wig-wag (inertia balance)
+-   Dynamics trolley, runway and elastic cord
+-   Stopwatch
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}} {{< fa star >}}
+
+KS4: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+:::
+::::::
+:::::::
+
+**Adapted from:** *Nuffield Physics: Guide to Experiments IV* (Nuffield Foundation), experiments 30 and 31.
+

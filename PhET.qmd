@@ -1,0 +1,25 @@
+---
+title: "PhET Interactive Simulations"
+format: html
+---
+
+## Introduction
+
+**PhET** is a free collection of interactive simulations from the University of Colorado Boulder, running since 2002. There are well over a hundred of them, across physics, chemistry, biology, earth science and maths, and they run in any browser, on a tablet or on a laptop, with nothing to install. Many have been translated into dozens of languages.
+
+What makes them so useful is that they're properly designed for teaching. Each one has been tested with real students, so they show the physics clearly without cluttering the screen, and students can change things and see what happens straight away.
+
+## Using them in teaching
+
+PhET is no substitute for real apparatus, but it's very good at the things real apparatus can't do:
+
+-   **showing the invisible:** electrons drifting round a circuit, field lines, photons, gas molecules, wavefronts
+-   **slowing things down or speeding them up:** projectiles, orbits, waves on a string
+-   **taking away the friction:** in a simulation, the trolley really does keep going
+-   **trying the dangerous or expensive:** high voltages, nuclear reactions, quantum tunnelling
+
+A few favourites: *Projectile Motion*, the *Circuit Construction Kit*, *Wave on a String*, *Forces and Motion: Basics*, *Gravity and Orbits* and *Quantum Tunneling and Wave Packets*.
+
+They work best with a clear question to answer, rather than "have a play". A short worksheet, or a prediction to test, keeps students focused. The PhET website has teacher-written activities for most simulations. The simulations also make a good partner to a real demonstration: show the real thing first, then use the simulation to look at what's going on inside it.
+
+Start at [phet.colorado.edu](https://phet.colorado.edu). Simulations used elsewhere in this book are linked where they appear.

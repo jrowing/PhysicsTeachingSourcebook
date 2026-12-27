@@ -1,0 +1,11 @@
+\documentclass[tikz,border=6pt]{standalone}
+\usepackage[T1]{fontenc}\usepackage{helvet}\renewcommand{\familydefault}{\sfdefault}
+\input{stickstyle.tex}
+\begin{document}
+\begin{tikzpicture}
+\newcommand{\lamp}[3]{\draw[ln,fill=#3] (#1,#2) circle (0.25); \draw[hair,line width=0.9pt] (#1-0.177,#2-0.177) -- (#1+0.177,#2+0.177) (#1-0.177,#2+0.177) -- (#1+0.177,#2-0.177);}
+\draw[ln] (0,0.85) -- (0,0) -- (1.5,0) (0,1.15) -- (0,2) -- (1.5,2); \draw[ln] (1.5,0) -- (1.5,0.75) (1.5,1.25) -- (1.5,2); \draw[ln,fill=white] (0,0.85) circle (0.05) (0,1.15) circle (0.05); \node[s,anchor=east] at (-0.1,1) {12 V};
+\draw[ln] (1.5,2) -- (2.6,2) (4.4,2) -- (5.6,2) -- (5.6,1.25) (5.6,0.75) -- (5.6,0) -- (4.4,0) (2.6,0) -- (1.5,0); \foreach \y in {0,2} \draw[ln,fill=ptred!15] (2.6,\y-0.14) rectangle (4.4,\y+0.14);
+\lamp{1.5}{1}{yellow}\lamp{5.6}{1}{yellow!12} \node[s,anchor=west] at (1.85,1) {pilot lamp:\\bright}; \node[s,anchor=east] at (5.25,1) {village:\\dim}; \node[s,text=ptred] at (3.5,2.4) {the line's resistance wastes energy: \(P = I^2R\)};
+\end{tikzpicture}
+\end{document}

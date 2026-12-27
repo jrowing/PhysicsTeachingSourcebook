@@ -1,0 +1,130 @@
+project:
+  type: book
+
+book:
+  title: "The Physics Teacher"
+  subtitle: "Demonstrations, stories and practical ideas for physics teachers"
+  author: "Joe Rowing"
+  date: "5/22/2025"
+  downloads: [pdf]
+  repo-url: https://github.com/jrowing/ThePhysicsTeacher
+  repo-actions: [edit, issue]
+  reader-mode: true
+  search:
+    location: sidebar
+    type: textbox
+  sidebar:
+    style: docked
+    collapse-level: 1
+  page-navigation: true
+  page-footer:
+    left: "Copyright 2025, Joe Rowing"
+    right:
+      - icon: github
+        href: https://github.com/jrowing
+      - icon: megaphone
+        href: https://bsky.app/profile/jrowing.com
+      - icon: file-earmark
+        href: https://www.jrowing.com
+  navbar:
+    right:
+      - text: "Buy Me a Coffee"
+        href: https://buymeacoffee.com/jrowing
+        target: _blank
+  chapters:
+    - index.qmd
+    - part: "Introductions"
+      chapters:
+        - PhyPhox.qmd
+        - PhET.qmd
+        - Scientific.qmd
+    - part: "The Basics"
+      chapters:
+        - BasicPhysics.qmd
+        - WorkEnergyPower.qmd
+    - part: "Mechanics"
+      chapters:
+        - ForcesNewton.qmd
+        - Inertia.qmd
+        - Momentum.qmd
+        - CircularMotion.qmd
+        - Friction.qmd
+        - Statics.qmd
+        - Elasticity.qmd
+        - Fluids.qmd
+        - MiscMechanics.qmd
+    - part: "The Earth and Beyond"
+      chapters:
+        - Astronomy.qmd
+    - part: "Electricity"
+      chapters:
+        - CurrentElectricity.qmd
+        - Capacitors.qmd
+        - Electromagnetism.qmd
+    - part: "Fields"
+      chapters:
+        - Electrostatics.qmd
+        - Gravity.qmd
+    - part: "Thermal Physics"
+      chapters:
+        - GasLaws.qmd
+        - ThermalPhysics.qmd
+    - part: "Waves & Optics"
+      chapters:
+        - VibrationsWaves.qmd
+        - optics.qmd
+    - part: "Nuclear & Quantum"
+      chapters:
+        - Quanta.qmd
+        - NuclearPhysics.qmd
+        - Radioactivity.qmd
+    - part: "Quick Demonstrations"
+      chapters:
+        - QuickDemos.qmd
+    - references.qmd
+  appendices:
+    - MoreResources.qmd
+
+bibliography:
+  - references.bib
+  - references.json
+
+filters:
+  - at: pre-ast
+    path: filters/compact-practical.lua
+
+format:
+  html:
+    theme:
+      light: [cosmo, styles.scss]
+      dark: [darkly, styles.scss, styles-dark.scss]
+    toc: true
+    toc-depth: 3
+    toc-title: "On this page"
+    number-depth: 3
+    smooth-scroll: true
+    link-external-newwindow: true
+    code-copy: true
+    grid:
+      sidebar-width: 290px
+      body-width: 820px
+      margin-width: 260px
+  pdf:
+    number-depth: 1
+    documentclass: scrreprt
+    classoption: [oneside, open=any]
+    papersize: a4
+    fontsize: 10pt
+    geometry: [top=22mm, bottom=22mm, left=22mm, right=22mm]
+    linestretch: 1.15
+    toc-depth: 1
+    colorlinks: true
+    linkcolor: "blue"
+    urlcolor: "blue"
+    include-in-header: pdf-header.tex
+    keep-tex: true
+    pdf-engine: xelatex
+
+
+editor: visual
+

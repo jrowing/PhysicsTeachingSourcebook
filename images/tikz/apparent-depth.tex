@@ -1,0 +1,16 @@
+\documentclass[tikz,border=6pt]{standalone}
+\usepackage[T1]{fontenc}\usepackage{helvet}\renewcommand{\familydefault}{\sfdefault}
+\input{stickstyle.tex}
+\begin{document}
+\begin{tikzpicture}
+\fill[ptgrey!15] (-1,-0.2) rectangle (6,0); \node[lbl,font=\scriptsize] at (5.3,-0.45) {paper};
+\fill[ptblue!15] (0,0) rectangle (4,2.4); \draw[stick,line width=1.4pt] (0,0) rectangle (4,2.4);
+\fill[ink!60] (0,0) rectangle (2.4,0.06);
+\node[lbl,font=\scriptsize] at (2,1.6) {glass block on its side};
+\draw[ink,line width=1.2pt] (-1.4,1.2) .. controls (-1.1,1.45) and (-0.75,1.45) .. (-0.5,1.2) .. controls (-0.75,0.95) and (-1.1,0.95) .. (-1.4,1.2); \fill[ink] (-0.95,1.2) circle (0.09);
+\draw[ink,dashed,line width=0.8pt] (-0.5,1.15) -- (2.4,0.05);
+\draw[{Stealth[length=5pt]}-{Stealth[length=5pt]},ptblue,line width=1.2pt] (0,-0.6) -- (4,-0.6); \node[lbl,font=\scriptsize,text=ptblue] at (2,-0.9) {real depth};
+\draw[{Stealth[length=5pt]}-{Stealth[length=5pt]},ptred,line width=1.2pt] (0,-1.3) -- (2.4,-1.3); \node[lbl,font=\scriptsize,text=ptred] at (1.2,-1.6) {apparent depth (shiny part)};
+\node[lbl,font=\scriptsize] at (2,3.0) {\(n = \text{real depth}/\text{apparent depth}\)};
+\end{tikzpicture}
+\end{document}

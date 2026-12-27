@@ -1,0 +1,1588 @@
+---
+title: "Forces and Newton's Laws"
+format: html
+---
+
+## Basic Theory
+
+A force is a push, a pull or a twist, and it's measured in newtons (N). One newton is the force that gives a 1 kg mass an acceleration of 1 m s$^{-2}$.
+
+### Mass
+
+**Mass** tells you how much matter something contains and how hard it is to accelerate. The unit is the kilogram (kg). Take a 1 kg bag of sugar to the Moon and it's still a 1 kg bag of sugar: mass changes only if you add or remove matter (at everyday speeds, anyway).
+
+
+
+### Weight
+
+**Weight** is a force: gravity pulling on a mass. It depends on where you are as well as on the mass, $W = mg$. On Earth $g \approx 9.8$ N kg$^{-1}$, so a 1 kg bag of sugar weighs about 10 N, and an average apple in your hand gives you a feel for 1 N. On the Moon, the same sugar would weigh only 1.6 N.
+
+
+
+### Newton’s First Law (Law of Inertia)
+
+-   **First law:** an object stays at rest, or keeps moving at a constant velocity, unless a **resultant force** acts on it: $$
+    \text{if } \sum \vec{F} = 0, \quad \vec{v} = \text{constant}
+    $$
+
+### Newton’s Second Law (Law of Acceleration)
+
+-   **Second law:** the acceleration is proportional to the resultant force and inversely proportional to the mass: $$
+    \sum \vec{F} = m \vec{a}
+    $$
+
+### Newton’s Third Law (Action-Reaction)
+
+-   **Third law:** if A exerts a force on B, B exerts an equal and opposite force on A: $$
+    \vec{F}_{\text{AB}} = - \vec{F}_{\text{BA}}
+    $$
+-   The two forces always act on *different* objects, so they never cancel each other out.
+
+### Implications and Applications
+
+-   No resultant force means no change in motion.
+-   To change the motion, you need a resultant force.
+-   The same force gives a smaller mass a bigger acceleration.
+-   Third law pairs explain walking, swimming, rowing and rockets.
+
+### Summary Table
+
+| Law | Statement | Formula |
+|-------------------|--------------------------|---------------------------|
+| First Law | Object remains in uniform motion unless force acts | $\sum \vec{F} = 0 \Rightarrow \vec{v} = \text{constant}$ |
+| Second Law | Acceleration is proportional to the resultant force and inversely proportional to the mass | $\sum \vec{F} = m \vec{a}$ |
+| Third Law | Action and reaction forces are equal and opposite | $\vec{F}_{\text{AB}} = -\vec{F}_{\text{BA}}$ |
+
+To change the way something is moving you need a force.
+
+The force can:
+
+-   speed it up, like a sprinter leaving the blocks
+-   slow it down, like a motorbike braking for a red light
+-   change its direction, like a car going round a corner
+
+In plain words, Newton's three laws say:
+
+1.  Things that are still stay still, and things that are moving keep moving at a steady speed in a straight line, unless a resultant force acts on them.
+
+2.  A resultant force makes an object accelerate, by an amount that depends on the size of the force and the mass of the object: $\text{force} = \text{mass} \times \text{acceleration}$.
+
+3.  If one object pushes or pulls on another, the second pushes or pulls back on the first with an equal and opposite force.
+
+## Stories to enrich
+
+### Newton’s Apple: A Story of Stillness and Insight
+
+The apple story is true, or at least Newton told it himself. William Stukeley, an antiquarian and one of Newton's first biographers, had tea with him in a garden in Kensington in 1726, under some apple trees. Newton said he'd been sitting in just the same way, years before, when the fall of an apple set him wondering why it always fell straight down towards the centre of the Earth, and whether the same pull might reach as far as the Moon. Stukeley wrote it down in his *Memoirs of Sir Isaac Newton's Life*:
+
+> "…the notion of gravitation came into his mind. It was occasion'd by the fall of an apple, as he sat in contemplative mood."
+
+You can read Stukeley's manuscript, now owned by the Royal Society, online here:
+
+[![](images/clipboard-3417108030.png){fig-align="center"}](https://ttp.royalsociety.org/ttp/ttp.html?id=1807da00-909a-4abf-b9c1-0279a08e4bf2&type=book&_ga=2.243449797.1115929948.1704188280-1209525634.1700154565&_gl=1ixz8c9_gcl_au*NDA1NjMzNzgxLjE3NTEzMTAwMzc.)
+
+Rather brilliantly, in 2010 the British-born astronaut Piers Sellers took a piece of the original apple tree, from Newton's family home at Woolsthorpe, into space, as part of the Royal Society's 350th birthday celebrations.
+
+*Sources:* [@newtonproject_stukeley]
+
+### The Horse and Cart Puzzle
+
+This puzzle has bothered generations of students: if the horse pulls the cart and the cart pulls back on the horse just as hard, how does anything ever move? The answer is that the two forces act on different things. To see what the horse does you only look at the forces on the horse: the cart pulling it back, and the ground pushing it forwards (because the horse pushes back on the ground with its hooves). If the ground pushes forwards harder than the cart pulls back, the horse accelerates. It's a great one to draw free-body diagrams for.
+
+*Sources:* [@iop_episode212]
+
+### The Horses That Couldn't Win: Magdeburg, 1650s
+
+On 8 May 1654, in front of the Imperial Diet at Regensburg, Otto von Guericke, the mayor of Magdeburg, showed off what the vacuum pump he'd invented could do. A couple of years later, in his most famous demonstration, he fitted two large copper hemispheres together, pumped out the air, and hitched a team of eight horses to each side. They couldn't pull them apart. Nothing visible was holding the hemispheres together: it was the air outside pushing in. It makes a lovely puzzle about forces: would one team of horses pulling against a tree have done just as well? (Yes. The second team was just for show.)
+
+![The original Magdeburg hemispheres.](images/clipboard-3414963400.png){fig-align="center" width="50%"}
+
+*Sources:* [@pt_magdeburg]
+
+### The Nuclear Cannon
+
+One of the fastest things humans have ever launched may have been a manhole cover. In the 1957 Pascal-B underground nuclear test in Nevada, a steel plate of about 900 kg was welded over the top of the shaft above the bomb. When the bomb went off, it was blown off so fast that it only appeared in one frame of the high-speed film. Robert Brownlee, who designed the test, estimated from the frame rate that it was going at about 66 km s⁻¹, six times the Earth's escape velocity, though he always stressed that this was a rough back-of-the-envelope figure. The plate was never found, and it was almost certainly vaporised by air resistance on the way up. (The Parker Solar Probe has since gone about three times faster, though it had the Sun's gravity to help.)
+
+*Sources:* [@brownlee_pascal; @centauri_manhole]
+
+**Idea from:** [Simon Poliakoff, teachphysics.org](https://www.teachphysics.org/home/forces-and-motion-ideas).
+
+### Paid in fish: how the Principia was published
+
+When Isaac Newton finished the *Principia* in 1686, the book that set out his three laws of motion and the law of gravitation, the Royal Society had promised to publish it. Unfortunately it had just spent its money on a lavishly illustrated *History of Fishes* by Francis Willughby and John Ray, which sold very badly.
+
+So Edmond Halley, then the Society's clerk, paid for printing the *Principia* out of his own pocket, as well as editing it and coaxing the touchy Newton to finish it. When the Society later found it could not afford Halley's salary, it reportedly paid him in unsold copies of the *History of Fishes*.
+
+*Sources:* [@livescience_fish; @royalsoc_fish]
+
+### The engine that pushed on nothing
+
+Every rocket obeys Newton's third law: to push itself forwards it must throw something backwards. So when, in the 2000s, engineers claimed that a sealed, cone-shaped metal box filled with bouncing microwaves (the "EmDrive") produced thrust without expelling anything, physicists were sceptical. In 2016 a team at NASA's Eagleworks laboratory reported a tiny thrust, and the story made headlines.
+
+In 2021 Martin Tajmar's group in Dresden rebuilt the experiment with a much more careful balance. The "thrust" vanished: it had come from the apparatus warming up and the mounting bending slightly. Their measurements ruled out the claimed effect by a factor of at least a thousand.
+
+*Sources:* [@phys_emdrive; @wiki_emdrive]
+
+## Practical work and Demos
+
+### Newton's 2nd Law experiment
+
+***The*** classic physics experiment is the Newton's second law experiment: a trolley on a friction-compensated runway is pulled along by a thread over a pulley, with small masses (washers are ideal) hanging from the end. To compensate for friction, tilt the runway until the trolley, given a gentle push, rolls down at a steady speed.
+
+We usually use light gates to measure the acceleration, by finding the velocity at two points and the time between them. You can also measure acceleration directly with light gates or accelerometers (phyphox is great for this).
+
+If you don't have any of that, or want to do it a bit differently, time the trolley from a standing start over a known distance and use $$s = ut + \tfrac{1}{2} at^{2}$$
+
+where:
+
+-   $t$ is the time period measured
+-   $u$ is the initial velocity (0)
+-   $a$ is the acceleration to be calculated
+-   $s$ is the measured distance
+
+to work out the average acceleration. If you can only measure the final speed, use $$v^{2}=u^{2} + 2as$$
+
+where:
+
+-   $v$ is the final velocity measured
+-   $u$ is the initial velocity (0)
+-   $a$ is the acceleration to be calculated
+-   $s$ is the measured distance
+
+Despite being ***the*** experiment, a lot of students do it wrong. To get meaningful results, the total mass being accelerated has to stay the same, so the washers must be moved from the trolley to the hanger (or back) rather than added from the bench. Then a graph of acceleration against force is a straight line through the origin, and its gradient is 1/(total mass).
+
+One odd thing about this experiment is that we take the accelerating force to be $mg$, using the very law we're trying to test. With an accelerometer and a force sensor you can measure both directly, and plotting one against the other really does test N2. With a very able class you could put an elastic link between the force sensor and the trolley and have some fun...
+
+**Theory:** $$ \text{accelerating force } F = mg = \text{total mass} \times \text{acceleration} = (M+m)a$$ where
+
+-   $m$ is the mass on the end of the thread and
+-   $M$ is the mass of the trolley (including any washers still on it).
+
+::: {.content-visible when-profile="plain"}
+:::: {.callout-tip .plain-terms collapse="true" icon="false"}
+## In plain terms
+
+**The idea.** The falling mass pulls the whole system along: the trolley and the hanging mass both speed up together. So the pulling force (the hanging weight) has to accelerate the total mass, not just the trolley. Move washers from the trolley to the hanger and the force goes up while the total mass stays the same.
+
+**Watch out for.** Students often divide the force by the trolley's mass alone. It's the total moving mass that matters.
+
+**Teaching it.** Do one run, then ask what would happen if you moved a washer from the trolley to the hanger. Predict, then test, then build the graph.
+
+**Some numbers.** A 0.5 kg trolley pulled by a 50 g hanging mass: $a = 0.05 \times 9.8 / 0.55 \approx 0.89$ m/s². Over 0.5 m from rest it reaches about 0.94 m/s.
+
+[*AI has been used to help make this a readable and sensible summary for non-specialists.*]{.plain-terms-note}
+::::
+:::
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Ramps
+-   Trolleys
+-   Small masses or washers
+-   Lightgates or stopwatches
+-   String
+-   Pulleys
+-   Wedge to make the ramp "friction compensated"
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}}
+
+KS4: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+:::
+::::::
+:::::::
+
+### Sling shot theory
+
+A spacecraft can pick up speed by swinging past a planet. Relative to the planet, it comes in and goes out at the same speed, just in a different direction. But the planet itself is moving round the Sun, so if the spacecraft passes behind it, it comes out moving faster relative to the Sun. The planet slows down by a corresponding amount, but its mass is so enormous that the change is far too small to measure.
+
+PhET has a brilliant sim for showing this:
+
+[![](images/clipboard-3285692418.png){fig-align="center"}](https://phet.colorado.edu/sims/html/my-solar-system/latest/my-solar-system_all.html)
+
+### Skateboards and Newton's Third Law
+
+A simple and effective demo of the third law. Stand two students of about the same mass on skateboards (or make a pair of wheeled trolleys). Ask them to put their hands together and push: they both roll backwards. Then give them each an end of a rope and ask one of them to pull the other in. With good bearings, they meet back at the start. Whoever pulls, the force on each is the same.
+
+![Pushing or pulling, each skateboarder feels an equal and opposite force.](images/skateboards-third-law.png){fig-align="center" width="80%" fig-alt="Two pairs of stick figures on skateboards. Pushing hands, they roll apart; pulling on a rope, they roll towards each other. Red arrows show equal and opposite forces."}
+
+If you have capable skateboarders, or you're confident yourself, you can extend it by standing on the board and pushing yourself along by throwing or catching something heavy, such as a medicine ball or a sandbag.
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Rope
+-   2 $\times$ Skateboard or sturdy wheeled trolley
+-   Willing students! - Joking aside, please take care with the trolleys, there's an obvious slip/fall hazard here that needs managing
+
+optional:
+
+-   Bowling ball/sandbag
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}}
+
+KS4: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+:::
+::::::
+:::::::
+
+### Jumping on bathroom scales
+
+Bathroom scales are a lovely way to move on from Newton's laws to impulse. Students soon learn to predict how the reading changes, and you can link it to the accelerations. The reading drops as you start to bend your knees, and goes up as you push yourself back up to standing. A gentler version is to stand on the scales holding a heavy mass and ask how the reading will change as you lift it up and lower it.
+
+![Jumping on bathroom scales.](images/bathroom-scales-jump.png){fig-align="center" width="30%" fig-alt="A smiling stick figure jumping just above a set of bathroom scales with a dial."}
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Scales
+-   Phone/Video camera if you want to take video of the scale reading changing over the jump
+
+optional:
+
+-   Bowling ball/sandbag/weights
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}}
+
+KS4: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+:::
+::::::
+:::::::
+
+### The lift
+
+If you have a lift in your building and something like phyphox on a phone, you can get some really good data showing how acceleration and force are linked. It makes an excellent extension problem:
+
+> You're working on a new 1 km tall skyscraper. People want to get to their floor as quickly as possible. How fast could the lift take passengers to the top floor without hurting them, or making them leave the floor of the lift? What about coming down? Is it the same?
+
+### Simple experiments with forces
+
+Use newton meters (spring balances) to find the force needed to:
+
+-   open a drawer
+-   tear a piece of paper
+-   push a drawing pin into a piece of wood
+-   drag a stool across the floor
+-   open a door
+-   pull a wheeled chair across the room
+-   stretch a rubber band
+-   pull some sticky tape off the reel
+-   push two repelling magnets together
+-   pull a paper clip off a magnet (see how far away the magnet can be and still pick it up)
+
+![](images/clipboard-1830812909.png){fig-align="center" width="50%"}
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+- Forcemeters
+- String
+- Sticky tape
+- Selection of things to do
+
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS4: {{< fa star >}} {{< fa star >}}
+
+KS5: {{< fa star >}}
+:::
+::::::
+:::::::
+
+### What does the newtonmeter read?
+
+Cover the dial before you start. Hang a 10 N weight from a newton meter and let the class see it reads 10 N. Then put the meter in the middle of a string that runs over two pulleys, with a 10 N weight hanging at *each* end, and ask for a prediction: 0 N, 10 N or 20 N?
+
+Most of the room says 20 N, and a few argue for zero because "the two pulls cancel". Uncover the dial: it reads 10 N.
+
+The way in is to ask what the meter would read if you replaced one of the hanging weights by tying the string to a wall hook. Nearly everyone agrees on 10 N for that. Now point out that the weight on the left is doing exactly the wall's job: it is just an anchor, and the meter has no way of telling which kind of anchor it's tied to. A newton meter always has equal and opposite pulls on its two ends when it's at rest, and it reads the size of *one* of them, which is the tension in the string.
+
+![What do the newton meters read? (a) one 100 N weight hanging from a support; (b) a 100 N weight on each end, over two pulleys.](images/newton-meters-tension.png){fig-align="center" width="70%" fig-alt="(a) A newton meter hanging from a support with a 100 N weight below it. (b) A newton meter on a string over a bench, with a 100 N weight hanging over a pulley at each end."}
+
+Use a light plastic meter, and keep the pulleys at the same height, so that the meter's own weight and any slope in the string don't muddy the reading. Pulley friction shows up too: nudge the system and the reading can stick a little above or below the true value [@martell2013].
+
+
+**Idea from:** a classic lecture demonstration; see the Harvard Natural Sciences Lecture Demonstrations, ["Tension Puzzler"](https://sciencedemonstrations.fas.harvard.edu/presentations/tension-puzzler).
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+ - Three bench pulleys 
+ - 'Three Newton meters 
+ - Three masses of about 1kg each
+ - String or cord 
+ - Mounting point on a wall
+
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS4: {{< fa star >}} {{< fa star >}}
+
+KS5: {{< fa star >}}
+:::
+::::::
+:::::::
+
+### A tug of war on an air track
+
+Put a glider in the middle of a level air track and tie a thread to each end. Run each thread over a pulley at the end of the track and hang a mass on it: say 100 g on one side and 120 g on the other. The heavier side wins, and the glider accelerates towards it.
+
+Start with equal masses so that the class sees nothing happen, then swap one hanger for a slightly heavier one. Light gates, or a phone filming against a metre rule, give the acceleration, and students can compare it with the prediction below. The air hose usually gets in the way of one of the threads; running that thread over a pulley clamped to the next bench gets round it.
+
+No air track? Hang the two unequal masses from either end of a long thread over two pulleys on retort stands, with a third, smaller mass hanging from the middle of the thread. Keep the middle mass light and the thread stays close to horizontal, so the two end pulls are nearly in a straight line.
+
+**Theory:** only the difference between the two weights is left over, and it has to accelerate *everything* that moves, including the lighter mass that is being dragged upwards: $$Mg - mg = (M + m + m_0)a$$ where $m_0$ is the mass of the glider (or of the middle mass).
+
+::: {.content-visible when-profile="plain"}
+:::: {.callout-tip .plain-terms collapse="true" icon="false"}
+## In plain terms
+
+**The idea.** Two hanging masses pull in opposite directions. Only the difference between their weights is left over to speed things up, and it has to accelerate everything that moves: both hanging masses and the glider in the middle.
+
+**Watch out for.** Students forget the smaller mass is also being accelerated, so they divide by too small a mass.
+
+**Teaching it.** Start with equal masses (nothing happens) and ask what will happen if you add a small mass to one side.
+
+**Some numbers.** With 120 g and 100 g hanging and a 200 g glider: $a = 0.02 \times 9.8 / 0.42 \approx 0.47$ m/s².
+
+[*AI has been used to help make this a readable and sensible summary for non-specialists.*]{.plain-terms-note}
+::::
+:::
+
+
+**Idea from:** a standard air-track demonstration of Newton's second law; see e.g. [Vanderbilt Physics Demo 066](https://vanderbilt.edu/physicsdemonstration/davesdemos/demonstrations/demo066.htm).
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+ - Linear air track or other low-friction track
+ - Blower and trolley or low friction car
+ - Two pulleys 
+ - Two retort stands 
+ - Two sets of slotted masses
+
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS4: {{< fa star >}} {{< fa star >}}
+
+KS5: {{< fa star >}}
+:::
+::::::
+:::::::
+
+### The carrier bag that breaks when you snatch it
+
+Two identical carrier bags, two identical loads. Load each bag until it can only just support the weight. Raise the first one gently and it survives. Snatch the second one upwards and it rips, generally along the base. Ask the class why, since neither the bag nor the load has changed.
+
+It matters outside the supermarket too: the winch operator on a rescue helicopter has to bring a stretcher up smoothly, because a sudden pull puts far more tension in the cable than the casualty's weight does.
+
+**Theory:** the bag must do two jobs, balancing the load's weight and giving it an upward acceleration $a$, so the force it supplies is $$F = mg + ma = m(g + a).$$ An upward acceleration of just $g$ doubles the force.
+
+::: {.content-visible when-profile="plain"}
+:::: {.callout-tip .plain-terms collapse="true" icon="false"}
+## In plain terms
+
+**The idea.** To lift a bag you have to hold up its weight. To lift it quickly you also have to speed it up, which takes extra force. Jerk it upwards and that extra force can be big enough to break the handles.
+
+**Watch out for.** Students think the bag is heavier when you jerk it. Its weight is the same; the handles need extra force to accelerate it.
+
+**Teaching it.** Ask whether it's safer to lift a heavy bag slowly or quickly, then demonstrate. Link it to lifts, cranes and rescue helicopters.
+
+**Some numbers.** A 10 kg bag lifted with an acceleration of 5 m/s² needs $10 \times (9.8 + 5) = 148$ N in the handles, half as much again as its weight.
+
+[*AI has been used to help make this a readable and sensible summary for non-specialists.*]{.plain-terms-note}
+::::
+:::
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+ - Two 5 kg masses
+ - Plastic shopping bag
+
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS4: {{< fa star >}} {{< fa star >}}
+
+KS5: {{< fa star >}}
+:::
+::::::
+:::::::
+
+**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
+
+### Does the wall push back? An optical lever
+
+Students will happily accept that the floor holds them up but balk at the idea that a wall pushes on them. Make the push visible. Prop a small mirror against the wall so that it rests on a pivot (a pin, or a short piece of drinking straw lying on its side) and reflect a laser pointer off it onto the far wall of the room. Now ask a student to lean on the wall near the mirror. The spot on the far wall moves.
+
+![An optical lever: a tiny tilt of the mirror moves the spot a long way.](images/optical-lever-wall.png){fig-align="center" width="68%" fig-alt="A laser reflects from a small mirror on a wall to the far wall; pushing the wall tilts the mirror and moves the spot."}
+
+The wall has squashed very slightly under the push and the mirror has tilted with it. A tilt far too small to see is turned into a large movement of the spot by the long distance to the far wall (an "optical lever"). The squashing is the whole point: the normal contact force is electrical, from atoms being pushed a tiny bit closer together, and it only exists because the surface deforms.
+
+**Safety:** set the laser up so the beam and any stray reflection stay below eye level and away from the class.
+
+::: {.content-visible when-profile="plain"}
+:::: {.callout-tip .plain-terms collapse="true" icon="false"}
+## In plain terms
+
+**The idea.** A wall pushes back when you push on it because it gets squashed, very slightly. Squashed atoms push each other apart, like tiny springs. The mirror and laser make a change far too small to see visible on the far wall.
+
+**Watch out for.** Students think solid walls 'just' resist and don't move at all. Everything deforms a little under a load.
+
+**Teaching it.** Ask first if the wall moves when someone leans on it. Then show the spot jump.
+
+**Some numbers.** If the wall flexes by 1 μm and the mirror is 5 mm long, it tilts by 0.2 milliradians. The reflected beam turns twice as much, so on a wall 5 m away the spot moves 2 mm.
+
+[*AI has been used to help make this a readable and sensible summary for non-specialists.*]{.plain-terms-note}
+::::
+:::
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Laser pointer (class 2, < 1 mW)
+-   Small mirror
+-   Pin or straw as a pivot
+-   Blu-tack
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}} {{< fa star >}}
+
+KS4: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}}
+:::
+::::::
+:::::::
+
+**Idea from:** Marc Reif and Joe Cossette (blogs); Science on Stage Ireland. More: [Science on Stage Ireland](https://www.scienceonstage.ie/).
+
+### The card that won't tear into three
+
+Cut a strip of card almost into three equal pieces with two slits from the same edge. Hold one end in each hand and pull. It never tears into three: one slit goes and you are left with two pieces. Set the challenge of getting three pieces without touching the middle section.
+
+Once one slit starts to tear, the rest of the card is free to move with the hand that is still holding it, so the tension on the other slit collapses. The fix is to give the middle section more inertia: clip a heavy bulldog clip (or two) to it. Now, when you jerk the ends apart, the middle piece resists being accelerated so strongly that the forces on both slits rise together and both tear.
+
+It makes a good puzzle to set at the end of one lesson and solve at the start of the next.
+
+::: {.content-visible when-profile="plain"}
+:::: {.callout-tip .plain-terms collapse="true" icon="false"}
+## In plain terms
+
+**The idea.** The middle piece needs a force to speed it up. With a light middle, one side tears first and the middle simply flies off with the other hand. With a heavy middle, it resists being speeded up so strongly that both sides tear before it can move.
+
+**Watch out for.** Students think tearing depends only on the strength of the paper. Here the mass of the middle piece decides it.
+
+**Teaching it.** Hand out strips of card and let everyone fail. Then add the bulldog clip.
+
+**Some numbers.** If each slit tears at 3 N and a light middle (2 g) needs almost no force to accelerate, one slit goes. Add a 50 g clip and pulling at 20 m/s² needs about 1 N more on one side, enough to tear both.
+
+[*AI has been used to help make this a readable and sensible summary for non-specialists.*]{.plain-terms-note}
+::::
+:::
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Strips of card
+-   Scissors
+-   Large bulldog clips
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS4: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS5: {{< fa star >}} {{< fa star >}}
+:::
+::::::
+:::::::
+
+**Idea from:** Robert Ehrlich, *Why Toast Lands Jelly-Side Down*, via [Simon Poliakoff, teachphysics.org](https://www.teachphysics.org/home/forces-and-motion-ideas).
+
+### Galileo with plastic bottles
+
+Galileo probably never dropped cannonballs from the Leaning Tower of Pisa, but you can do the quick version. Take two identical plastic bottles, fill one with water and the other only halfway, and drop them together from head height. They hit the floor together.
+
+Then ask students to prove it must happen. Setting the weight $W = mg$ equal to the resultant force $F = ma$ gives $a = g$, whatever the mass, provided air resistance is negligible. The bottles are the same shape, so the drag on them is about the same, which is why this works better than a ball and a feather.
+
+::: {.content-visible when-profile="plain"}
+:::: {.callout-tip .plain-terms collapse="true" icon="false"}
+## In plain terms
+
+**The idea.** A heavier bottle is pulled down harder by gravity, but it's also harder to get moving. The two effects cancel exactly, so both bottles fall with the same acceleration and land together.
+
+**Watch out for.** Most people think heavier things fall faster. This is one of the oldest misconceptions in physics, and Aristotle held it.
+
+**Teaching it.** Ask for predictions first, and do it from as high as you safely can. Then show the one-line proof: $mg = ma$, so $a = g$.
+
+**Some numbers.** Dropped from 2 m, both take $\sqrt{2 \times 2/9.8} \approx 0.64$ s and hit the ground at about 6.3 m/s.
+
+[*AI has been used to help make this a readable and sensible summary for non-specialists.*]{.plain-terms-note}
+::::
+:::
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Two identical plastic bottles with lids
+-   Water
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS4: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS5: {{< fa star >}} {{< fa star >}}
+:::
+::::::
+:::::::
+
+**Idea from:** Science on Stage Ireland. More: [Science on Stage Ireland 2019 booklet (p. 83)](https://www.scienceonstage.ie/wp-content/uploads/2020/05/SonS2019p83.pdf).
+
+### Newton's second law with a speed-reading light gate
+
+Light gates usually need an interface and a computer. A self-contained light gate that shows the speed of a card passing through it on its own display (the BeeSpi-V is one) avoids all that. Release the trolley from rest, let it run a measured distance to the gate, and read off its speed. The acceleration comes from $v^2 = u^2 + 2as$ with $u = 0$.
+
+To vary the accelerating force without changing the mass being accelerated, start with all the slotted masses on the trolley and move them one at a time to the hanger. A graph of $a$ against $F$ should be a straight line through the origin with gradient $1/m$, where $m$ is the total mass of trolley and hanger.
+
+::: {.content-visible when-profile="plain"}
+:::: {.callout-tip .plain-terms collapse="true" icon="false"}
+## In plain terms
+
+**The idea.** If you keep the total mass the same and increase the pulling force, the acceleration goes up in proportion. Moving masses from the trolley to the hanger is a neat way of changing the force without changing the mass.
+
+**Watch out for.** Students change the hanging mass without realising they have also changed the total mass. That's why the 'move masses from the trolley' trick matters.
+
+**Teaching it.** Get groups to collect five points each and combine them into one class graph. The straight line through the origin is very convincing.
+
+**Some numbers.** A trolley that reaches 0.8 m/s after 0.5 m from rest has $a = v^2/2s = 0.64$ m/s².
+
+[*AI has been used to help make this a readable and sensible summary for non-specialists.*]{.plain-terms-note}
+::::
+:::
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Dynamics trolley and runway
+-   Pulley, string and slotted masses
+-   Self-contained speed light gate (e.g. BeeSpi-V)
+-   Metre rule
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}} {{< fa star >}}
+
+KS4: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+:::
+::::::
+:::::::
+
+**Idea from:** IOP Spark; Joe Cossette. More: [Joe Cossette on using BeeSpi light gates (Arbor Scientific)](https://www.arborsci.com/blogs/cool/beespi-in-the-physics-classroom).
+
+### Atwood's machine with a phone on board
+
+Atwood built his machine in 1784 to slow gravity down enough to measure it, and it is still one of the cleanest tests of $F = ma$. The modern twist is to make the phone one of the masses. Hang two nearly equal loads over a light, low-friction pulley, with a phone strapped securely to one of them, running phyphox or a similar app that logs the accelerometer. Release it and the phone records the acceleration directly, with no light gates or timing.
+
+Change the difference between the two masses while keeping the total the same, and the acceleration should be proportional to the difference: $$a = \frac{(m_1 - m_2)}{m_1 + m_2}\,g$$ where the phone's own mass counts as part of whichever load it rides on. Then keep the difference fixed and vary the total. Monteiro and colleagues describe exactly this set-up [@monteiro2015].
+
+Two practical points. The phone reads zero when it is falling freely, so make sure students understand that its reading is the acceleration of the load *relative to free fall*, and subtract accordingly (most apps also offer a reading with $g$ removed). And put something soft underneath. For a harder follow-up, try a version in which one of the masses changes during the motion [@lopez2018].
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Light, low-friction pulley clamped high on a stand
+-   Two mass hangers and slotted masses
+-   Smartphone with phyphox (or similar), in a secure holder or bag
+-   String
+-   Soft landing (foam or a cushion)
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}}
+
+KS4: {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+:::
+::::::
+:::::::
+
+**Idea from:** Martín Monteiro, Cecilia Stari, Cecilia Cabeza and Arturo C. Martí, "The Atwood machine revisited using smartphones", *The Physics Teacher* [@monteiro2015]; for the history of the machine, see Greenslade [@greenslade1985].
+
+### Does a hairdryer get heavier when you switch it on?
+
+Stand a hairdryer on a top-pan balance with its nozzle pointing up, and plug it in with the switch already on so you can control it from the socket without touching it. Ask the class what will happen to the reading when the power goes on. Then switch on at the wall: the reading increases.
+
+The dryer forces air upwards. By Newton's third law, the air pushes the dryer downwards by the same amount, so the balance must push up harder to hold it still. Leave the question with the class overnight before explaining; it's a good test of whether they can find both forces in a third-law pair.
+
+::: {.content-visible when-profile="plain"}
+:::: {.callout-tip .plain-terms collapse="true" icon="false"}
+## In plain terms
+
+**The idea.** The hairdryer pushes air upwards, and the air pushes the dryer downwards just as hard. So the balance has to push up harder to hold the dryer still, and the reading goes up.
+
+**Watch out for.** Most students predict the reading goes down, because the dryer is 'blowing up'. It's the reaction force on the dryer that the balance feels.
+
+**Teaching it.** Ask for a show of hands: up, down or the same? Then switch on.
+
+**Some numbers.** A dryer moving 0.02 m³ of air a second at 10 m/s gives a thrust of about $\rho Q v = 1.2 \times 0.02 \times 10 \approx 0.24$ N, so the reading goes up by about 24 g.
+
+[*AI has been used to help make this a readable and sensible summary for non-specialists.*]{.plain-terms-note}
+::::
+:::
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Hairdryer
+-   Top-pan balance (range well above the dryer's mass)
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS4: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+:::
+::::::
+:::::::
+
+**Idea from:** Dan Jones.
+
+### Driving on a road that can move
+
+Lay a sheet of stiff card on a row of round pencils so it can roll freely, and put a remote-control car on it. Drive the car forwards: the car moves one way and the card shoots off the other way. Then put the car on a heavy book on the same pencils, or on the bench.
+
+![The car goes one way and the road goes the other.](images/moving-road.png){fig-align="center" width="60%" fig-alt="A toy car on a card resting on round pencils: the car moves right and the card moves left."}
+
+Wheels can only drive a car forwards by pushing backwards on the road, and the road pushes forwards on the car with an equal and opposite force. Normally the road is attached to the Earth and nobody notices it move. On a light, free "road", the second force of the pair suddenly has a visible effect.
+
+::: {.content-visible when-profile="plain"}
+:::: {.callout-tip .plain-terms collapse="true" icon="false"}
+## In plain terms
+
+**The idea.** To drive forwards, a car's wheels push the road backwards. Usually the road is fixed to the Earth, so you don't see it move. On a light card the road is free to move, so it shoots backwards as the car drives forwards.
+
+**Watch out for.** Students think the car pushes itself forwards. It can only move forward by pushing something else backwards.
+
+**Teaching it.** Do the light card and then a heavy book. Ask why the book barely moves.
+
+**Some numbers.** A 300 g car accelerating at 1 m/s² pushes the road with 0.3 N. A 30 g card on rollers gets $0.3/0.03 = 10$ m/s², ten times the car's acceleration.
+
+[*AI has been used to help make this a readable and sensible summary for non-specialists.*]{.plain-terms-note}
+::::
+:::
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Remote-controlled car
+-   Stiff card or thin board
+-   6-10 round pencils or dowels
+-   Heavy book
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS4: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}}
+:::
+::::::
+:::::::
+
+**Idea from:** Ogden Trust. More: [Ogden Trust purposeful practicals](https://www.ogdentrust.com/).
+
+### A force meter in a hand-held lift
+
+Hang a mass on a force meter so that the reading is near the top of the scale but not off it (2 N on a 2.5 N meter works). Move the meter sharply up and down and ask students to watch the needle, or better, film the scale in slow motion on a phone and play it back. The reading goes up when you start moving upwards or stop moving downwards, and down when you start moving downwards or stop moving upwards. At steady speed it is the same as at rest.
+
+The meter shows the tension $T$ in its spring. Newton's second law for the mass gives $T - mg = ma$, so the reading equals the weight only when the acceleration is zero. This is exactly the situation of bathroom scales in a lift, and a good lead-in to those problems.
+
+**Safety:** masses can slip off a hanger when jerked, so keep feet out from under it.
+
+::: {.content-visible when-profile="plain"}
+:::: {.callout-tip .plain-terms collapse="true" icon="false"}
+## In plain terms
+
+**The idea.** A force meter reads the pull in its spring, not the weight. When the mass speeds up upwards (or slows down while going down), the spring has to pull harder than the weight. When it's steady, the reading is just the weight.
+
+**Watch out for.** Students think the reading changes because you're moving. It only changes while you're speeding up or slowing down.
+
+**Teaching it.** Film it in slow motion and freeze the frames. Then ask what a lift's scales would read at each stage of a ride.
+
+**Some numbers.** Accelerating a 0.2 kg mass upwards at 2 m/s² needs $0.2 \times (9.8 + 2) = 2.36$ N instead of 1.96 N.
+
+[*AI has been used to help make this a readable and sensible summary for non-specialists.*]{.plain-terms-note}
+::::
+:::
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Force meter (2.5 N or 5 N)
+-   Slotted masses and hanger
+-   Phone for slow-motion video
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS4: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+:::
+::::::
+:::::::
+
+**See also:** [Michael Freeman's elevator interactive](https://afreeparticle.com/elevator.html).
+
+### The monkey and the coconut
+
+Lewis Carroll's puzzle: a monkey hangs on one end of a rope over a frictionless pulley, balanced by a coconut of equal weight on the other end. The monkey climbs the rope. What happens to the coconut? Model it with two equal masses over a pulley, one of which has a small motor or wind-up mechanism that reels in the string. Both rise together.
+
+**Theory:** To climb, the monkey must pull harder on the rope than its weight. The tension is the same throughout the rope, so the coconut gets the same extra upward force and accelerates up at the same rate. However it climbs, the monkey never gets any nearer to the coconut's level. If it lets go, both fall freely together. (For discussion: what happens if the two are level and the monkey reaches across and starts eating the coconut?)
+
+::: {.content-visible when-profile="plain"}
+:::: {.callout-tip .plain-terms collapse="true" icon="false"}
+## In plain terms
+
+**The idea.** To climb, the monkey pulls down on the rope harder than its own weight. That extra pull goes all the way round the pulley to the coconut, so the coconut is pulled up by the same extra amount. Both rise together.
+
+**Watch out for.** Students think the coconut stays still or drops. The rope can't tell which end the monkey is pulling from.
+
+**Teaching it.** Pose it as a puzzle with a sketch and take votes. Then show the model with the wind-up motor.
+
+**Some numbers.** If the monkey and coconut each weigh 50 N and the monkey pulls with 55 N, both get $5 / 5.1 \approx 1$ m/s² upwards.
+
+[*AI has been used to help make this a readable and sensible summary for non-specialists.*]{.plain-terms-note}
+::::
+:::
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Light pulley
+-   String
+-   Two equal masses, one with a wind-up toy motor or spring tape measure
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}} {{< fa star >}}
+
+KS4: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+:::
+::::::
+:::::::
+
+**Idea from:** @sutton1938, demonstration M-113.
+
+### Burning the thread
+
+Stand a box on a balance. Inside, a heavy mass hangs from a spring and is pulled further down by a thread tied to the bottom of the box. Ask what the balance will do when you burn the thread. (The reading jumps up at first, as the mass accelerates upwards, then oscillates about its old value.)
+
+![Forces on the box before the thread burns and just after.](images/burning-thread.png){fig-align="center" width="80%" fig-alt="Left: a spring pulls a box down while a thread pulls up. Right: the thread has burnt, so the balance reading jumps up."}
+
+**Theory:** The balance reads the total weight plus $\Sigma ma$ (taking upwards as positive) for the parts inside. While the thread is intact, it pulls up on the floor of the box and the stretched spring pulls down on the top. Burn the thread and its upward pull vanishes, but the spring is still just as stretched, so the box is pushed down harder. Newton's second law says the same thing: to give the mass an upward acceleration, the balance has to push up with more than the total weight.
+
+::: {.content-visible when-profile="plain"}
+:::: {.callout-tip .plain-terms collapse="true" icon="false"}
+## In plain terms
+
+**The idea.** The balance reads everything that's pushing down on it. The thread was pulling up on the floor of the box. When it burns through, that upward pull disappears while the stretched spring carries on pulling the box down, so the box presses harder on the balance for a moment.
+
+**Watch out for.** Students think the reading can't change because nothing has left the box. The total mass is the same, but what's happening inside it changes the forces.
+
+**Teaching it.** Ask for a prediction (up, down or no change) before burning the thread. Film the display in slow motion.
+
+**Some numbers.** If a 500 g mass accelerates upwards at 5 m/s² just after the thread burns, the reading jumps up by about $0.5 \times 5 = 2.5$ N, about 250 g.
+
+[*AI has been used to help make this a readable and sensible summary for non-specialists.*]{.plain-terms-note}
+::::
+:::
+
+**Safety:** Careful with the flame.
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Box or frame
+-   Balance or bathroom scales
+-   Spring and heavy mass
+-   Thread
+-   Match
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}}
+
+KS4: {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+:::
+::::::
+:::::::
+
+**Idea from:** @sutton1938, demonstration M-114.
+
+### Pushing off on swings
+
+Two students sit on two swings (or on wheeled office chairs) facing each other and push apart. Then one pushes on a heavy hanging punchbag: the student moves back noticeably, but so does the bag.
+
+**Theory:** Forces come in equal and opposite pairs, but the accelerations depend on the masses.
+
+::: {.content-visible when-profile="plain"}
+:::: {.callout-tip .plain-terms collapse="true" icon="false"}
+## In plain terms
+
+**The idea.** When two people push apart, they push on each other with exactly the same force. The lighter one speeds up more, because the same force has less mass to move.
+
+**Watch out for.** Students think the stronger person pushes harder. The forces are always equal; only the effects differ.
+
+**Teaching it.** Put two students on swings, one holding a heavy rucksack, and ask who will move back further. Then repeat with the punchbag.
+
+**Some numbers.** If both push with 100 N for 0.3 s, a 50 kg student leaves at 0.6 m/s and a 75 kg student at 0.4 m/s.
+
+[*AI has been used to help make this a readable and sensible summary for non-specialists.*]{.plain-terms-note}
+::::
+:::
+
+**Safety:** Supervise closely; clear space behind the chairs.
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Two swings or office chairs
+-   Heavy hanging punchbag
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS4: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS5: {{< fa star >}} {{< fa star >}}
+:::
+::::::
+:::::::
+
+**Idea from:** @sutton1938, demonstration M-120.
+
+## 1st law & 3rd law pairs.
+
+Students often muddle up the first and third laws. The first law is about the forces on *one* object: if they add up to zero, its motion doesn't change. The third law is about *two* objects: the force A exerts on B is equal and opposite to the force B exerts on A. Because the two forces in a third law pair act on different objects, they can never cancel each other out. When you push a wall, the wall pushes back on you just as hard; whether you move depends on all the forces on *you*, including friction from the floor.
+
+## Rockets
+
+Rockets are Newton's laws and conservation of momentum in action. The rocket pushes the exhaust gases backwards, and they push the rocket forwards. The faster the exhaust leaves, the more momentum it carries away, and the more momentum the rocket gains.
+
+When the fuel burns in the combustion chamber, it makes hot, high-pressure gas: a huge number of fast-moving molecules bouncing off the walls in all directions. Sideways, the forces on the walls balance, and if the chamber were closed, they'd balance front to back too.
+
+But at the back there's a hole, the nozzle, and gas escapes through it. So there are fewer collisions on the nozzle end than on the front wall. The pressure on the front is greater than on the back, and that's the force that pushes the rocket forwards.
+
+### Calculating Rocket Velocity with Changing Mass, Gravity, and Air Resistance
+
+Working out the velocity of a real rocket properly is hard, because you have to allow for:
+
+-   its mass changing as the fuel burns
+-   gravity
+-   air resistance
+
+#### Ideal Rocket Equation (No Air Resistance)
+
+In space (no gravity, no air) we start with the **Tsiolkovsky rocket equation**:
+
+$$
+\Delta v = v_e \ln\left(\frac{m_0}{m_f}\right)
+$$
+
+where:
+
+-   $\Delta v$ = change in velocity\
+-   $v_e$ = exhaust velocity of the gases\
+-   $m_0$ = initial mass (rocket + fuel)\
+-   $m_f$ = final mass (after fuel burned)
+
+#### Including Gravity
+
+Launching straight up near the Earth, gravity takes away some of the velocity. (This assumes the rocket doesn't go high enough for $g$ to change.)
+
+$$
+v(t) = v_e \ln\left(\frac{m_0}{m(t)}\right) - g \, t
+$$
+
+where $g$ is the acceleration due to gravity (≈ 9.81 m/s²).
+
+#### Air Resistance (Drag)
+
+The drag force is
+
+$$
+F_{\text{drag}} = \frac{1}{2} \, \rho \, v^2 \, C_D \, A
+$$
+
+where:
+
+-   $\rho$ = air density\
+-   $v$ = rocket velocity\
+-   $C_D$ = drag coefficient (shape-dependent)\
+-   $A$ = cross-sectional area
+
+Drag reduces the rocket’s net acceleration:
+
+$$
+a = \frac{T - F_{\text{drag}} - m \, g}{m}
+$$
+
+where:
+
+-   $T$ = thrust force\
+-   $m$ = rocket mass at time $t$
+
+Since $m$ changes as fuel burns, we get a differential equation:
+
+$$
+m(t) \, \frac{dv}{dt}
+=
+T
+-
+\frac{1}{2} \, \rho \, v^2 \, C_D \, A
+-
+m(t) \, g
+$$
+
+#### Full Differential Equation
+
+We can write the rate of change of velocity as:
+
+$$
+\boxed{
+\frac{dv}{dt}
+=
+\frac{T}{m(t)}
+-
+\frac{1}{2} \frac{\rho \, v^2 \, C_D \, A}{m(t)}
+-
+g
+}
+$$
+
+and:
+
+$$
+m(t) = m_0 - \dot{m} \cdot t
+$$
+
+where $\dot{m}$ is the mass flow rate (fuel used per second).
+
+Because drag depends on $v$, and $\rho$ changes with altitude, we usually solve this **numerically**.
+
+### Water-powered rockets
+
+The best water rockets, luckily for impoverished departments, are plastic fizzy drink bottles with some fins stuck on and a valve.
+
+You can build a launcher cheaply and easily; take a look here:
+
+http://www.uswaterrockets.com/construction\_&\_tutorials/cable_tie_release_mechanism/tutorial.htm
+
+It demonstrates:
+
+-   energy transfers
+-   energy stores
+-   Newton's three laws
+-   momentum
+
+It must be launched outside, and you need to think about where the empty rocket will come down.
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   launch platform
+-   Plastic bottles
+-   Air pump
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS4: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+:::
+::::::
+:::::::
+
+### Fizzy tablet rockets
+
+A few effervescent vitamin C tablets and some small plastic pots with snap-on lids (old film canisters are ideal, and still sold online for this) make a fantastic outreach activity or open-ended investigation. Unlike water rockets, this works indoors; use a tray as the launch pad to keep things tidy.
+
+It's tempting to use other fizzy tablets, but ***be careful***: don't use painkillers or anything else that might be misused or cause allergies.
+
+Stick about a quarter of a tablet to the inside of the lid with Blu-tack. Partly fill the pot with water (hot, cold, mildly acidic...). Gently (!) put the lid on, turn it upside down and step back.
+
+The temperature, volume and acidity of the water make excellent variables for an open-ended investigation. Use lemon juice or similar for the acid: the students will get splashed!
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Film canister or small plastic pot with a snap-on lid
+-   Vitamin C "Fizzy" tablets
+-   "Gratnell" type trays
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS4: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} 
+:::
+::::::
+:::::::
+
+### Measuring the thrust of a rocket motor
+
+A model rocket motor fired into a force sensor turns impulse from a line in the specification into a graph you can measure. The motor is clamped so that it can't go anywhere, which is called a *static test*, and the sensor records its push many times a second.
+
+**Safety first.** This is a teacher demonstration, done outdoors or in a fume cupboard that you've confirmed can handle a short blast of hot gas, behind a safety screen, with everyone in eye protection and well back. Use the smallest motor that does the job (an A-class motor is plenty) and choose one with *no* ejection charge. Check your employer's rules and current CLEAPSS (or local) guidance on rocket motors before you buy any.
+
+**Set-up.** Penn and Slaton describe a simple test bracket that holds the motor against an ordinary school force probe [@penn2010]. A cheaper rig is a short length of 22 mm copper pipe clamped above a datalogging top-pan balance, with the motor sitting loosely in it nozzle-up so that it pushes down on the pan through a piece of hardboard. With no datalogger, film the balance display with a phone and read it off frame by frame.
+
+**What you get.** The thrust curve rises to a sharp spike in the first fraction of a second, then settles to a lower, steady push until the propellant runs out. The area under the curve is the total impulse, which students can compare with the figure printed on the motor's packet (the letter code doubles in impulse with each step, so A is 1.26 to 2.5 N s, B is 2.5 to 5 N s and so on).
+
+![A thrust–time curve for a small model rocket motor. The area under the curve is the impulse.](images/clipboard-1681133638.png)
+
+**Taking it further.** With the measured curve, students can step a model rocket's flight forward in a spreadsheet, adding gravity and then drag, and predict how high it will go. Dooling's article gives a tidy way to fit an equation to a thrust curve if you want a smooth function to work with [@dooling2007].
+
+
+**Idea from:** Kim Penn and William V. Slaton, "Measuring Model Rocket Engine Thrust Curves", *The Physics Teacher* [@penn2010]. The AAPT turned it into a free lesson plan, ["Rocket Science"](https://www.compadre.org/Precollege/items/detail.cfm?ID=14157).
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Solid fuel rocket (A class & without ejection charge if possible)
+-   Top pan balance
+-   Small metal tin lid 'Piece of hardboard to protect balance 'Safety screen
+-   Retort stand and two clamps 'Launch tube to hold rocket
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS4: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+:::
+::::::
+:::::::
+
+### Balloon rocket
+
+**(a) Free flight.** Inflate a balloon, let go of the neck and enjoy the chaos. Air is pushed out backwards, so the air pushes the balloon forwards: Newton's third law. In momentum terms, balloon and air start with none, so whatever the air gains in one direction the balloon must gain in the other. Long, thin balloons fly straighter than round ones.
+
+**(b) On rails.** To turn the chaos into something you can measure, stretch a fishing line or smooth string tightly between two stands, with a drinking straw threaded on it. Peg the inflated balloon's neck shut, tape the balloon beneath the straw and take off the peg. Students can time runs, or see how the distance depends on how far the balloon was blown up.
+
+**(c) A rocket that goes nowhere.** Join an inflated balloon, pinched shut with a clip, to an empty one with a short plastic tube. Release the clip. Air rushes from one to the other but the pair hardly moves: the air that is pushed out of the first balloon is stopped by the second, so the two pushes cancel. Real rockets work because the exhaust *leaves*.
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+ - Balloons - at least one sausage shaped one 
+ - Plastic straw 
+ - Tight wire mounting 
+ - Clothes peg
+
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}} {{< fa star >}} {{< fa star >}} 
+
+KS4: {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}}
+:::
+::::::
+:::::::
+
+**Idea from:** IOP Spark quick activity *Rocket balloon* ([spark.iop.org/quick](https://spark.iop.org/quick)); part (c) is adapted from Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
+
+### Sailing into the wind with a fan
+
+Make a small four-wheeled cart from a block of wood with three slots cut in the top, so that a square sheet-metal sail (about 30 cm) can be fitted across the cart, along its length (the "keel" direction), or at about 20° to its length. With the sail across the cart, the fan has to blow from behind, like an old square-rigger. Now put the sail in the angled slot and hold the fan *in front* of the cart and a little to one side, blowing back towards it at an angle: the cart moves forwards, into the wind. Walk along with it, keeping the fan at the same angle. Finally put the sail along the keel and ask where to hold the fan to drive the cart forwards. The answer is nowhere. Later in the course, swapping in a gently curved sail gives a noticeably faster cart.
+
+![Sailing into the wind: the push on the sail is at right angles to it, and has a forward component along the cart.](images/sail-cart-fan.png){fig-align="center" width="60%" fig-alt="Top view of a wheeled cart with a sail at 20 degrees; a fan ahead and to one side blows at it; the force on the sail is at right angles to the sail and has a forward component, so the cart moves towards the fan."}
+
+**Theory:** The wind pushes on the sail at right angles to its surface. The wheels (like a keel) only let the cart move along its length, so only the component of that force along the cart matters. With the sail at an angle and the wind coming from ahead at an angle (like a yacht sailing close-hauled), that component can point forwards. With the sail along the keel, the force is entirely sideways and the cart cannot move.
+
+::: {.content-visible when-profile="plain"}
+:::: {.callout-tip .plain-terms collapse="true" icon="false"}
+## In plain terms
+
+**The idea.** Wind pushes on a sail at right angles to the sail. If the sail is set at an angle, part of that push points forwards along the cart, and the wheels stop it moving sideways. So the cart can move forwards even with the wind coming from ahead at an angle.
+
+**Watch out for.** Students think a sailing boat can only go where the wind blows it. Yachts sail upwind every day.
+
+**Teaching it.** Start with the sail square on to the fan, then turn it. Ask why the cart now creeps towards the fan.
+
+**Some numbers.** If the wind's push on the sail is 0.5 N and the sail is set at 20° to the cart, the forward component is about $0.5 \sin 20° \approx 0.17$ N.
+
+[*AI has been used to help make this a readable and sensible summary for non-specialists.*]{.plain-terms-note}
+::::
+:::
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Wheeled cart with three sail slots
+-   Flat and curved aluminium sails, about 30 cm square
+-   Electric fan
+-   Long bench
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}} {{< fa star >}}
+
+KS4: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+:::
+::::::
+:::::::
+
+**Idea from:** *A Potpourri of Physics Teaching Ideas*, ed. Donna A. Berry (AAPT, 1987), a collection of notes from *The Physics Teacher*.
+
+### To stop or not to stop: the amber-light dilemma
+
+When a traffic light turns amber, a driver at the speed limit may be too close to stop safely but too far away to clear the junction before red: a "dilemma zone". Students time the amber phase at a few local junctions (from the pavement), pace out the width of each junction, and look up thinking-plus-braking distances in the Highway Code. Back in the lab they work out whether a car at the speed limit can travel the junction width plus a car length (about 5 m) during the amber, and compare that with its stopping distance. If no dilemma zone exists at the speed limit, ask them to find a speed at which one does; there always is one.
+
+**Theory:** Distance covered during the amber at constant speed is $vt$. A dilemma zone exists if the stopping distance is greater than $vt$ minus (junction width + car length). The minimum safe amber time is (stopping distance + junction width + car length)/$v$.
+
+::: {.content-visible when-profile="plain"}
+:::: {.callout-tip .plain-terms collapse="true" icon="false"}
+## In plain terms
+
+**The idea.** When a light turns amber, a driver either has enough time to get through or enough distance to stop. At some speeds there's a zone where neither is true: too far to make it through, too close to stop safely.
+
+**Watch out for.** Students assume the amber time is always long enough. It's set for typical speeds; driving faster can create a dilemma zone.
+
+**Teaching it.** Measure a real junction's amber time on a field trip if you can, then turn it into a calculation in class.
+
+**Some numbers.** At 13.4 m/s (30 mph) with a 3 s amber, a car covers 40 m, so it can clear a 15 m junction plus its own 5 m length if it is within 20 m of the line. Its stopping distance is 23 m, so between 20 and 23 m from the line it can neither stop nor get through.
+
+[*AI has been used to help make this a readable and sensible summary for non-specialists.*]{.plain-terms-note}
+::::
+:::
+
+**Safety:** Students observe and time from the pavement only and never enter the road.
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Stopwatches
+-   Highway Code stopping-distance table
+-   Data sheet for each junction
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}} {{< fa star >}}
+
+KS4: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+:::
+::::::
+:::::::
+
+**Idea from:** *A Potpourri of Physics Teaching Ideas*, ed. Donna A. Berry (AAPT, 1987), a collection of notes from *The Physics Teacher*.
+
+### Practicum: Where will the cars meet?
+
+This is a *practicum* (see *Exploratories and practicums* in the Scientific Enquiry chapter): the whole class must agree on one prediction, and you pick who explains it.
+
+**The challenge:** Two constant-speed battery toy cars are placed 4 m apart facing each other. One is started, then the second is started 5 seconds later. Predict exactly where they will meet and mark the spot.
+
+**What the class may measure:** The speed of each car (time each one over 10 s) and the starting distance.
+
+**Theory:** By the time the second car starts, the first has gone $5v_A$. After that they close the remaining gap at $v_A + v_B$, taking $t = (4 - 5v_A)/(v_A + v_B)$, so they meet $5v_A + v_A t$ from the first car's starting point.
+
+::: {.content-visible when-profile="plain"}
+:::: {.callout-tip .plain-terms collapse="true" icon="false"}
+## In plain terms
+
+**The idea.** The first car gets a head start. After that, both cars close the remaining gap together, at their combined speed. Work out how long that takes, then where the first car has got to.
+
+**Watch out for.** Students forget the head start, or add the speeds when they should subtract (or the reverse).
+
+**Teaching it.** Let groups measure their own cars' speeds and calculate a meeting point, then mark it with tape. It's a perfect starter for relative velocity.
+
+**Some numbers.** With cars at 0.3 m/s and 0.4 m/s: car A goes 1.5 m in 5 s, leaving 2.5 m, closed in $2.5/0.7 \approx 3.6$ s. They meet about 2.6 m from A's start.
+
+[*AI has been used to help make this a readable and sensible summary for non-specialists.*]{.plain-terms-note}
+::::
+:::
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Two constant-velocity buggies
+-   Stopwatches
+-   10 m tape measure
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}} {{< fa star >}}
+
+KS4: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+:::
+::::::
+:::::::
+
+**Idea from:** George Amann, *Exploring Physics in the Classroom: an AAPT/PTRA Manual* (AAPT, 2005); practicum developed by Val Michaels (suggested).
+
+### Practicum: How long between the light gates?
+
+This is a *practicum* (see *Exploratories and practicums* in the Scientific Enquiry chapter): the whole class must agree on one prediction, and you pick who explains it.
+
+**The challenge:** A trolley on a level track is pulled by a falling mass on a string over a pulley. It starts from rest just before the first of two light gates, 60 cm apart. Predict the time it takes to reach the second.
+
+**What the class may measure:** The mass of the trolley and of the hanging mass, and the distance between the gates.
+
+**Theory:** The falling weight accelerates both masses: $a = mg/(M+m)$ (ignoring friction). Starting from rest, $t = \sqrt{2d/a}$. For a 0.52 kg trolley and 0.10 kg hanging mass, $a \approx 1.6$ m s$^{-2}$ and $t \approx 0.87$ s over 0.60 m.
+
+::: {.content-visible when-profile="plain"}
+:::: {.callout-tip .plain-terms collapse="true" icon="false"}
+## In plain terms
+
+**The idea.** The hanging weight pulls both the trolley and itself along, so the acceleration is the weight divided by the total mass. From the acceleration you can work out how long it takes to cover any distance from rest.
+
+**Watch out for.** Students again forget the hanging mass is part of the moving mass.
+
+**Teaching it.** Run it as a challenge: each group writes its predicted time on the board before the trolley is released.
+
+**Some numbers.** For the 0.52 kg trolley and 0.10 kg mass in the text, $a \approx 1.6$ m/s² and $t \approx 0.87$ s over 0.6 m. Friction usually makes the real time a few hundredths of a second longer.
+
+[*AI has been used to help make this a readable and sensible summary for non-specialists.*]{.plain-terms-note}
+::::
+:::
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Dynamics trolley with a card flag
+-   Level track and pulley
+-   Hanging mass and string
+-   Two light gates and a timer (start/stop mode)
+-   Balance
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}}
+
+KS4: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+:::
+::::::
+:::::::
+
+**Idea from:** George Amann, *Exploring Physics in the Classroom: an AAPT/PTRA Manual* (AAPT, 2005); practicum developed by George Amann.

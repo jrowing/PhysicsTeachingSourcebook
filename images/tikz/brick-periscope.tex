@@ -1,0 +1,12 @@
+\documentclass[tikz,border=6pt]{standalone}
+\usepackage[T1]{fontenc}\usepackage{helvet}\renewcommand{\familydefault}{\sfdefault}
+\input{stickstyle.tex}
+\begin{document}
+\begin{tikzpicture}
+\draw[ln,fill=ptgrey!8] (0,-0.5) rectangle (5,2.2); \fill[ptgrey!8] (-0.05,-0.2) rectangle (0.05,0.2) (4.95,-0.2) rectangle (5.05,0.2);
+\draw[ln,fill=ptred!45!brown!60] (1.6,-0.7) rectangle (3.4,1.0); \node[s] at (2.5,0.2) {\textbf{brick}};
+\foreach \x/\y/\r in {0.8/0/45,0.8/1.6/45,4.2/1.6/-45,4.2/0/-45} \draw[line width=2.6pt,draw=ptblue!80,rotate around={\r:(\x,\y)}] (\x-0.38,\y) -- (\x+0.38,\y);
+\draw[ray] (6.4,0) -- (4.2,0) -- (4.2,1.6) -- (0.8,1.6) -- (0.8,0) -- (0,0); \draw[rayto] (0,0) -- (-0.8,0); \draw[rayto] (3.0,1.6) -- (2.3,1.6); \draw[rayto] (4.2,0.6) -- (4.2,1.0); \draw[rayto] (6.4,0) -- (5.5,0);
+\draw[ln,fill=white] (-1.05,0) circle (0.18); \fill[ink] (-0.95,0) circle (0.06); \node[s] at (-1.05,0.4) {eye}; \draw[line width=6pt,draw=orange!50,line cap=round] (6.5,-0.5) -- (6.5,0.15); \node[s] at (6.5,0.55) {finger}; \node[s] at (2.5,1.95) {four mirrors};
+\end{tikzpicture}
+\end{document}

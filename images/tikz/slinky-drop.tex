@@ -1,0 +1,13 @@
+\documentclass[tikz,border=6pt]{standalone}
+\usepackage[T1]{fontenc}\usepackage{helvet}\renewcommand{\familydefault}{\sfdefault}
+\input{stickstyle.tex}
+\begin{document}
+\begin{tikzpicture}
+\newcommand{\slk}[3]{\begin{scope}[xshift=#1cm]\draw[ptgrey!60!ink,line width=1.1pt,decorate,decoration={coil,aspect=0.5,segment length=#3,amplitude=7pt}] (0,#2) -- (0,0);\end{scope}}
+\draw[dsh,draw=ptred] (-0.8,-0.08) -- (6.6,-0.08); \node[s,text=ptred] at (2.9,-0.4) {the bottom stays put};
+\slk{0}{4}{9pt} \draw[ln] (-0.35,4.08) -- (0.35,4.08); \node[s,anchor=south] at (0,4.15) {held};
+\slk{2}{2.6}{9pt}\slk{4}{1.4}{9pt}
+\foreach \x/\y in {2/2.6,4/1.4,6/0.05} {\begin{scope}[xshift=\x cm]\foreach \k in {0,...,5} \draw[ptgrey!60!ink,line width=1.1pt] (0,\y+0.06*\k) ellipse (0.25 and 0.06);\end{scope}}
+\foreach \x/\y in {2/3.7,4/2.5} \draw[motion] (\x+0.5,\y) -- (\x+0.5,\y-0.8);
+\end{tikzpicture}
+\end{document}

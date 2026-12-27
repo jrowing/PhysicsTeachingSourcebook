@@ -1,0 +1,14 @@
+\documentclass[tikz,border=6pt]{standalone}
+\usepackage[T1]{fontenc}\usepackage{helvet}\renewcommand{\familydefault}{\sfdefault}
+\input{stickstyle.tex}
+\begin{document}
+\begin{tikzpicture}
+\draw[dsh] (0,0) circle (1.8); \fill[ink] (0,0) circle (0.07);
+\foreach \a in {90,0,270} {\draw[ln,line width=0.8pt] (0,0) -- (\a:1.8); \shade[ball color=ptred!60] (\a:1.8) circle (0.2);}
+\draw[force] (0.14,1.6) -- (0.14,0.95); \draw[motion,draw=ink!70] (-0.16,1.6) -- (-0.16,0.7); 
+\node[s,anchor=west,text=ptred] at (0.25,1.15) {\(T\)}; \node[s,anchor=east] at (-0.25,0.95) {\(mg\)};
+\draw[force] (1.6,0) -- (0.6,0); \draw[motion,draw=ink!70] (1.8,-0.2) -- (1.8,-1.05); \node[s,text=ptred] at (0.95,0.25) {\(T\)}; \node[s,anchor=west] at (1.85,-0.75) {\(mg\)};
+\draw[force] (0,-1.6) -- (0,0.2); \draw[motion,draw=ink!70] (0,-2.0) -- (0,-2.9); \node[s,anchor=east,text=ptred] at (-0.1,-0.9) {\(T\)}; \node[s,anchor=west] at (0.1,-2.6) {\(mg\)};
+\node[s] at (0,2.25) {top: weight helps}; \node[s] at (0,-3.15) {bottom: string must also hold up the weight};
+\end{tikzpicture}
+\end{document}

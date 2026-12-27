@@ -1,0 +1,25 @@
+\documentclass[tikz,border=6pt]{standalone}
+\usepackage[T1]{fontenc}\usepackage{helvet}\renewcommand{\familydefault}{\sfdefault}
+\input{stickstyle.tex}
+\begin{document}
+\begin{tikzpicture}
+\fill[ptgrey!30] (-0.5,-0.25) rectangle (9,0); \draw[stick,line width=1.2pt] (-0.5,0) -- (9,0);
+% blowpipe on clamp
+\draw[stick,line width=1.3pt] (0.3,0) -- (0.3,1.2); \draw[line width=6pt,draw=ptgrey!80!ink,line cap=round] (0,1.45) -- (1.6,2.05);
+\node[lbl,font=\scriptsize] at (0.8,2.35) {blowpipe};
+\draw[ink,line width=1.3pt] (1.66,1.9) -- (1.56,2.2); \node[lbl,font=\scriptsize,anchor=west] at (1.6,1.55) {foil strip};
+% electromagnet and tin lid
+\draw[stick,line width=1.3pt] (8.2,0) -- (8.2,5.3) -- (7.4,5.3);
+\fill[ptred!70] (7.1,4.9) rectangle (7.7,5.6); \draw[ink,line width=1pt] (7.1,4.9) rectangle (7.7,5.6);
+\node[lbl,font=\scriptsize,anchor=west] at (8.3,5.3) {electromagnet};
+\fill[ptgrey!60,draw=ink,line width=1pt] (6.8,4.75) rectangle (8.0,4.9); \node[lbl,font=\scriptsize,anchor=west] at (8.3,4.75) {tin lid};
+% aim line and paths
+\draw[ink,dashed,line width=0.8pt] (1.6,2.05) -- (7.4,4.82); \node[lbl,font=\scriptsize,rotate=25.5] at (4.3,3.65) {line of aim};
+\draw[ptblue,line width=1.6pt,domain=0:1,samples=40] plot ({1.6+5.8*\x},{2.05+2.77*\x-2.2*\x*\x});
+\draw[ptgrey!60,line width=1pt,dashed,draw=ink] (6.8,2.62) rectangle (8.0,2.77); \draw[ink,dashed,line width=0.8pt,-{Stealth[length=5pt]}] (7.4,4.7) -- (7.4,2.9);
+\shade[ball color=ptblue!60] (7.4,2.62) circle (0.12);
+\node[lbl,font=\scriptsize,align=center] at (5.0,0.55) {marble and lid fall the same distance\\in the same time, so they meet};
+% circuit wire
+
+\end{tikzpicture}
+\end{document}

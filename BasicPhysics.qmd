@@ -1,0 +1,566 @@
+---
+title: "Basic Physics"
+format: html
+---
+
+## General theory for this section
+
+Physics is about finding the rules that govern matter, energy, space and time, from a falling apple to a black hole. Before any of that, though, students need to be able to measure things, and to know what their numbers mean.
+
+### SI Base Units
+
+| Quantity            | Symbol | Unit Name | Unit Symbol |
+|---------------------|--------|-----------|-------------|
+| Length              | $l$    | metre     | m           |
+| Mass                | $m$    | kilogram  | kg          |
+| Time                | $t$    | second    | s           |
+| Electric Current    | $I$    | ampere    | A           |
+| Temperature         | $T$    | kelvin    | K           |
+| Amount of Substance | $n$    | mole      | mol         |
+| Luminous Intensity  | $I_v$  | candela   | cd          |
+
+### Derived Units (Examples)
+
+| Quantity | Symbol | Unit Name | Formula/Definition                           |
+|----------|--------|-----------|----------------------------------------------|
+| Force    | $F$    | newton    | $1\,\mathrm{N} = 1\,\mathrm{kg \cdot m/s^2}$ |
+| Energy   | $E$    | joule     | $1\,\mathrm{J} = 1\,\mathrm{N \cdot m}$      |
+| Power    | $P$    | watt      | $1\,\mathrm{W} = 1\,\mathrm{J/s}$            |
+| Pressure | $P$    | pascal    | $1\,\mathrm{Pa} = 1\,\mathrm{N/m^2}$         |
+
+### Common SI Prefixes
+
+| Prefix | Symbol | Factor     | Example                |
+|--------|--------|------------|------------------------|
+| giga   | G      | $10^9$     | 1 GHz = $10^9$ Hz      |
+| mega   | M      | $10^6$     | 1 MW = $10^6$ W        |
+| kilo   | k      | $10^3$     | 1 km = $10^3$ m        |
+| centi  | c      | $10^{-2}$  | 1 cm = $10^{-2}$ m     |
+| milli  | m      | $10^{-3}$  | 1 ms = $10^{-3}$ s     |
+| micro  | $\mu$  | $10^{-6}$  | 1 $\mu$F = $10^{-6}$ F |
+| nano   | n      | $10^{-9}$  | 1 nm = $10^{-9}$ m     |
+| pico   | p      | $10^{-12}$ | 1 pF = $10^{-12}$ F    |
+
+### Unit Conversion
+
+- To convert between prefixes, multiply or divide by the right power of ten.
+- For example, $5\,\mathrm{km} = 5 \times 10^3\,\mathrm{m} = 5000\,\mathrm{m}$
+
+### Summary Table
+
+| Quantity         | Symbol | Unit Symbol | Example with Prefix |
+|------------------|--------|-------------|---------------------|
+| Length           | $l$    | m           | 1 km = $10^3$ m     |
+| Mass             | $m$    | kg          | 1 mg = $10^{-6}$ kg |
+| Time             | $t$    | s           | 1 ms = $10^{-3}$ s  |
+| Electric Current | $I$    | A           | 1 mA = $10^{-3}$ A  |
+| Temperature      | $T$    | K           | —                   |
+| Energy           | $E$    | J           | 1 kJ = $10^3$ J     |
+
+## Stories to enrich
+
+### The Mars Climate Orbiter Crash
+
+In 1999 NASA lost the \$125 million Mars Climate Orbiter because one team's software gave thruster impulses in pound-force seconds and another team's software read them as newton-seconds. Each small error was a factor of about 4.45, and over the months of the flight they added up. The probe arrived far too low and was destroyed in the Martian atmosphere. It's the story I tell whenever a student leaves the units off an answer.
+
+*Sources:* [@mco1999]
+
+### Fermi’s Paper Trick
+
+At the Trinity test in July 1945, Enrico Fermi stood about 16 km from the bomb with a handful of torn paper. When the blast wave arrived, about 40 seconds after the flash, he dropped the pieces from about head height and paced out how far they were blown - about 2.5 m. From that he estimated the yield at around 10 kilotons of TNT. The measured value was about 20 kilotons, so he was within a factor of two with no instruments at all, which is exactly the point of order-of-magnitude thinking. This trick has given rise to a whole host of order-of-magnitude problems known as "Fermi Problems".
+
+*Sources:* [@katz2021]
+
+### Reynolds’ Dye and the Number with No Units
+
+In 1883 the engineer Osborne Reynolds ran water through glass pipes and injected a thin thread of dye. At low speeds the dye stayed in a neat line; above a certain speed however it suddenly broke up and swirled through the whole pipe. Reynolds showed that the change from smooth (laminar) to turbulent flow doesn't depend on speed alone, but on a combination of density, speed, pipe width and viscosity. The units all cancel, so what we now call the Reynolds number has no units at all. Dimensionless numbers like this help justify why engineers can test a small model in a wind tunnel or water tank and scale the results up to a full-sized plane or ship.
+
+*Sources:* [@aps_reynolds]
+
+### Galileo Rolls the Ball
+
+Galileo rolled balls down a gentle ramp and timed them by weighing the water that ran out of a container while they rolled. He found that the distance travelled wasn't proportional to the time but to the time squared. That was the first clear description of uniform acceleration, and he studied it much as we do in the lab: with a plank, a ball and a crude timer.
+
+*Sources:* [@nova_galileo]
+
+### Maxwell’s Speed of Light
+
+In the 1860s James Clerk Maxwell found that his equations for electricity and magnetism predicted waves, and that their speed depended only on two constants you could measure on a bench with capacitors and coils. We use both of the constants in the A-level lab putting the next stunning conclusion in reach of the classroom. 
+
+When you put the numbers into his equations, the answer gives you the speed of light. Light, it turned out, was an electromagnetic wave, and its speed is the limit for sending information anywhere in the universe.
+
+This is how it falls out of **Maxwell's equations** in a vacuum (no charges, no currents). It's far beyond A-level, but it's worth showing a keen sixth former just to see the speed of light appear from two constants:
+
+$$
+\nabla^2 \mathbf{E} = \mu_0 \epsilon_0 \frac{\partial^2 \mathbf{E}}{\partial t^2}
+$$
+
+$$
+\nabla^2 \mathbf{B} = \mu_0 \epsilon_0 \frac{\partial^2 \mathbf{B}}{\partial t^2} 
+$$
+
+where
+
+- $\mu_0$ is the permeability of free space
+
+- $\epsilon_0$ is the permittivity of free space
+
+Any wave travelling at speed $v$ obeys the wave equation
+
+$$ \nabla^2 \psi = \frac{1}{v^2} \frac{\partial^2 \psi}{\partial t^2} $$
+
+Compare this with the equation for $\mathbf{E}$:
+
+$$ \nabla^2 \mathbf{E} = \mu_{0} \epsilon_{0} \frac{\partial^2 \mathbf{E}}{\partial t^2} $$
+
+and the wave speed must be
+
+$$ v = \frac{1}{\sqrt{\mu_0 \epsilon_0}} $$
+
+So for electromagnetic waves
+
+$$ \boxed{c = \frac{1}{\sqrt{\mu_0 \epsilon_0}}} $$
+
+#### Constants
+
+$$ \mu_0 \approx 4 \pi \times 10^{-7} \text{H/m} $$
+
+$$ \epsilon_0 \approx 8.854187817 \times 10^{-12} \text{F/m} $$
+
+Putting the numbers in:
+
+$$ c \approx \frac{1}{\sqrt{ (4 \pi \times 10^{-7}) \times (8.854187817 \times 10^{-12}) }} $$
+
+$$ =\boxed{299{,}792{,}458 \ \text{m/s}} $$
+
+*Sources:* [@maxwell_faraday1861]
+
+### Banana equivalent dose
+
+The banana equivalent dose (BED) is a tongue-in-cheek unit for putting radiation doses into perspective. Bananas contain a little radioactive potassium-40, and eating one gives you a dose of about 0.1 μSv. On that scale a dental X-ray is about 50 bananas. Students enjoy it, and it does make the point that some radiation is everywhere.
+
+*Sources:* [@bed_wiki; @dchft_dose]
+
+### The Smoot
+
+My favourite unit is the smoot. In 1958 Oliver R. Smoot, a new student at MIT, was used by his fraternity brothers to measure the Harvard Bridge between Boston and Cambridge.
+
+They made him lie down on the pavement, marked where his head was, moved him along and repeated, all the way across.
+
+The answer was $364.4\text{ smoots} \pm 1\text{ ear}$.
+
+Which, to be fair, is better than a lot of my students manage: they included an uncertainty. The marks are still painted on the bridge and repainted every year.
+
+*Sources:* [@mitmuseum_smoot]
+
+## Practical work and Demos
+
+### Estimates of quantities
+
+Students should always have a rough idea of the size of what they're trying to measure before they measure it. I start this off with some guessing games and Fermi problems.
+
+A Fermi problem, named after Enrico Fermi (see above), is a question you can't look up and don't have the data for, such as "how many piano tuners are there in Chicago?". You break it down into parts you can estimate: the population of Chicago, how many households own a piano, how often a piano is tuned, how many tunings one person can do in a year. Multiply it all together and you usually end up within a factor of a few of the right answer.
+
+They're great for teaching students to:
+
+- break a big question into small ones
+- make sensible assumptions and say what they are
+- think in orders of magnitude
+- not panic when they don't have the data
+
+It also helps students to have a physical feel for measurements, which pays off in practical exams. Try getting them to:
+
+- guess the temperature of a bucket of hot water (about 50 °C) by feel.
+- count 30 s with their eyes closed, then check against a clock.
+- estimate the length of the lab just by looking at it, or pacing it out.
+- estimate the height of a tree outside.
+- estimate the number of bricks in the lab wall.
+
+Two demos I like for this:
+
+#### Measuring Cylinders of Different Diameters
+
+##### Setup:
+
+Two measuring cylinders, one with twice the diameter of the other. Put some water in the wide one and mark the level.
+
+##### Question:
+
+If I pour it all into the narrow one, how high will it go?
+
+##### Answer:
+
+- Four times as high, because the cross-sectional area is a quarter as big.
+- Most students say twice. It's a good way in to ratio and scaling, even without numbers.
+
+##### Variant: Two martini glasses
+
+###### Setup:
+
+Fill one martini glass (the cone-shaped kind) to half its height with water. Most students think it's about half full.
+
+###### Question:
+
+How many of these "half-full" glasses would it take to fill an empty one?
+
+###### Answer:
+
+Eight. The volume of a cone goes as the height cubed, so filled to half its height a cone holds only an eighth of its volume. (Filled to half its *volume*, the level is about four fifths of the way up.) It surprises everyone, adults included.
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+- Measuring cylinder A
+- Measuring cylinder B, half the diameter of A
+
+or:
+
+- Two Martini glasses
+- Coloured Water
+
+Note: Make sure you have enough volume in the smaller cylinder for all the water...
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS4: {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}}
+:::
+::::::
+:::::::
+
+### Dimensional analysis
+
+Dimensional analysis is a way of checking equations, finding relationships and converting units using nothing but the units themselves. Both sides of a correct equation must have the same dimensions, in terms of mass $M$, length $L$, time $T$ and so on.
+
+Speed, for example, has dimensions of length divided by time, $LT^{-1}$. If someone gives you an equation for speed and the right-hand side comes out as $LT^{-2}$, you know it's wrong without doing any physics at all.
+
+It's useful for:
+
+- checking that an equation is consistent
+- guessing the form of a relationship you don't know (for example, the period of a pendulum)
+- converting units, such as {{< si km h-1 >}} to {{< si m s-1 >}}
+- spotting mistakes in students' answers, and in your own
+
+### Getting values for the sizes of small quantities
+
+Small lengths and masses are best found by measuring lots of the objects together and dividing by the number. It's one of the few techniques that actually reduces the uncertainty, because the uncertainty is divided by the number too.
+
+For example:
+
+Measure the thickness of a stack of paper rather than a single sheet. If 10 sheets measure $1.10 \pm 0.01$ mm, one sheet is $0.110 \pm 0.001$ mm.
+
+Line up five marbles against a ruler to find the diameter of one, and then its volume.
+
+Find the mass of a single small ball bearing by weighing a known large number of them.
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+- Ream of paper
+- Jar of marbles
+- Rulers
+- Top-pan balance
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}} {{< fa star >}}
+
+KS4: {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+:::
+::::::
+:::::::
+
+### Simple measurements in Physics
+
+As an introduction to measurement, get students to measure:
+
+- the volume of a microscope slide
+- the distance between the two holes in a hole-punched A4 sheet
+- the area of an A4 sheet
+- the diameter of a ball bearing
+- the volume of a slotted 100 g mass
+
+Have some large and some small objects ready so that they have to choose the right instrument.
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+- Microscope slides
+- A4 and A3 paper etc
+- Rulers, vernier and micrometers
+- Selection of different size balls
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}} {{< fa star >}}
+
+KS4: {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+:::
+::::::
+:::::::
+
+### Measuring Distance Accurately
+
+Students need to learn to make precise measurements. Give them a metre ruler, Vernier calipers and a micrometer, and some small objects such as a pencil or a bolt. I'd keep the digital calipers in the cupboard until they really understand how a Vernier scale works.
+
+There's a good simulation of [a micrometer here](https://iwant2study.org/lookangejss/01_measurement/ejss_model_Micrometer02/Micrometer02_Simulation.xhtml) and [a Vernier caliper here](https://iwant2study.org/lookangejss/01_measurement/ejss_model_AAPTVernierCaliper/).
+
+Get them to measure the same object with a ruler, calipers and a micrometer, and compare. It's a natural way into precision, reading scales and significant figures.
+
+Things to discuss:
+
+- **Zero error**: the instrument shows something other than zero when it should read zero.
+
+<!-- -->
+
+- **Precision**: how closely repeated measurements of the same thing agree with each other.
+
+- **Uncertainty**: the range within which the true value is likely to lie.
+
+- **Which tool for which job:**
+
+  | Tool | Typical precision | Suitable for | Example uses |
+  |------------------|------------------|------------------|------------------|
+  | **Ruler** | ±1 mm (0.1 cm) | Measuring lengths where high precision is *not* needed | Width of a book, length of a pencil, height of a table |
+  | **Vernier caliper** | ±0.1 mm (0.01 cm) | Measuring external & internal dimensions and depths with moderate precision | Diameter of a pipe, thickness of a metal sheet, inner diameter of a hole |
+  | **Micrometer** | ±0.01 mm (0.001 cm) | Measuring very small dimensions with high precision | Thickness of a wire, diameter of a small sphere, thickness of a thin sheet |
+
+### Stopwatch Reaction Time
+
+When students time something with a stopwatch, their reaction time adds an uncertainty of something like 0.2 to 0.3 s. The ruler-drop test measures it nicely.
+
+1.  One student holds a ruler vertically, so that:
+
+- the 0 cm mark is at the bottom
+
+- the ruler hangs between the thumb and forefinger of the catcher, *not touching*.
+
+2.  The catcher waits with their fingers open.
+3.  Without warning, the holder lets go.
+4.  The catcher closes their fingers as quickly as they can.
+5.  Read off the distance the ruler fell before it was caught.
+
+The ruler is in free fall, so
+
+$$
+s=1/2gt^{2}
+$$
+
+where
+
+- $s$ is the distance the ruler fell (m)
+
+- $g$ is the acceleration due to gravity (9.81 m s⁻²)
+
+- $t$ is the reaction time (s)
+
+so
+
+$$t=\sqrt{\frac{2s}{g}}$$​​
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+- Rulers
+- Stopwatches
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}} {{< fa star >}}
+
+KS4: {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+:::
+::::::
+:::::::
+
+### Mass and Balance: Using a Top Pan Balance
+
+Students also need to be able to use a top-pan balance (which they'll call "the scales" no matter how many times they're corrected). It's worth spending time on mass and units, on resolution (±0.01 g, say), on zero error, and on taring: setting the reading to zero *after* putting the container on, so that only what goes into it is measured. 
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+- Selection of masses
+- Top-pan balance
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}} {{< fa star >}}
+
+KS4: {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+:::
+::::::
+:::::::
+
+### Water Displacement for Volume
+
+The story of Archimedes, the king's crown and the overflowing bath is told in the Fluids chapter. Whether or not it's true, it's a good way in to measuring the volume of irregular objects by displacement: anything submerged pushes aside its own volume of water.
+
+1.  **Fill the displacement can**\
+    Fill it until water runs out of the spout, then wait until it stops dripping.
+
+2.  **Put a measuring cylinder under the spout.**
+
+3.  **Gently lower the object in.**
+
+    1.  Don't let any water splash out.
+    2.  Make sure the object is completely under water.
+
+4.  **Collect the water that comes out.**\
+    Its volume is the volume of the object.
+
+5.  **Read the measuring cylinder** at eye level, from the bottom of the meniscus.
+
+For example, if the cylinder shows $75\ \text{ml}$, the object's volume is $75\ \text{cm}^3$.
+
+It's nice to give the students a few irregular objects that float, just to see how they solve the issue. 
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+- Measuring cylinder
+- Irregular objects
+- Large beakers or eureka cans
+- Water
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}} {{< fa star >}}
+
+KS4: {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+:::
+::::::
+:::::::
+
+### Error Bars on a Graph
+
+At A-level, students need to be able to draw a line of best fit, and lines of maximum and minimum gradient, to find the uncertainty in a gradient.
+
+Whenever there's a chance, for example with a simple Hooke's law experiment, have students plot mean values with error bars, taken either from the resolution of their instruments or from the spread of repeated readings.
+
+![Best-fit, steepest and shallowest lines through the error bars.](images/error-bars.png){fig-align="center" width="65%" fig-alt="A straight-line graph with error bars and three lines: best fit, steepest and shallowest."}
+
+### How thick is a sheet of foil?
+
+You can't measure the thickness of aluminium leaf, or kitchen foil, with a ruler, or even by stacking sheets. So weigh it instead. Cut a measured area, say 10 cm by 10 cm, screw it into a ball and weigh it on a sensitive balance. From the density of aluminium, work out its volume; divide by the area to get the thickness.
+
+**Theory:** Thickness = mass ÷ (density × area). It's a neat example of finding something too small to measure directly from things you can measure.
+
+:::: {.content-visible when-profile="plain"}
+::: {.callout-tip .plain-terms collapse="true" icon="false"}
+## In plain terms
+
+**The idea.** If you know how heavy a piece of foil is, what it's made of and how big it is, you can work out how thick it must be, without ever measuring the thickness itself.
+
+**Watch out for.** Students reach for a ruler. Get them to explain why that won't work before you show them.
+
+**Teaching it.** Pose the problem first and let students suggest methods. Then let them compare kitchen foil with aluminium leaf.
+
+**Some numbers.** A 10 cm × 10 cm sheet of kitchen foil weighs about 0.43 g; with a density of 2.7 g/cm³ that gives about 0.0016 cm, or 16 µm.
+
+[*AI has been used to help make this a readable and sensible summary for non-specialists.*]{.plain-terms-note}
+:::
+::::
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+- Aluminium leaf or kitchen foil
+- Ruler and scissors
+- Balance reading to 0.01 g (or better)
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS4: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS5: {{< fa star >}} {{< fa star >}}
+:::
+::::::
+:::::::
+
+**Adapted from:** *Nuffield Physics: Guide to Experiments I* (Nuffield Foundation), experiment 27.

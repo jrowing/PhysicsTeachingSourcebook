@@ -1,0 +1,583 @@
+---
+title: "Work, Energy, & Power"
+format: html
+---
+
+The basic theory for this section is summarised below.
+
+## Work, Energy, and Power: Basic Theory
+
+### Work ($W$)
+
+-   **Work** is done when a force moves something: $$
+    W = F d \cos \theta
+    $$ where $F$ is the force (N), $d$ the displacement (m) and $\theta$ the angle between them. Work is measured in joules: $1\,\text{J} = 1\,\text{N m}$.
+
+-   **No work is done** if nothing moves, or if the force is at right angles to the motion, as in circular motion. Holding a heavy bag still is tiring, but in physics terms you're doing no work on it at all, which students find very annoying.
+
+### Energy
+
+-   **Energy** is what's transferred when work is done. It's stored in several ways:
+
+#### Kinetic Energy ($E_k$)
+
+-   Anything moving has kinetic energy: $$
+    E_k = \frac{1}{2} m v^2
+    $$
+
+#### Gravitational Potential Energy ($E_p$)
+
+-   Anything raised up in a gravitational field has gravitational potential energy: $$
+    E_p = m g h
+    $$ with $g = 9.81\,\text{N kg}^{-1}$ at the Earth's surface.
+
+#### Elastic Potential Energy
+
+-   A stretched or squashed spring stores elastic potential energy: $$
+    E = \frac{1}{2} k x^2
+    $$ where $k$ is the spring constant (N/m) and $x$ the extension (m).
+
+### Conservation of Energy
+
+-   Energy can be transferred from one store to another, but never created or destroyed, so in a closed system the total stays the same.
+
+### Power ($P$)
+
+-   Power is the rate of doing work, or of transferring energy: $$
+    P = \frac{W}{t} = \frac{E}{t}
+    $$ measured in watts: $1\,\text{W} = 1\,\text{J s}^{-1}$.
+
+### Alternative expressions:
+
+-   For something moving at a steady speed $v$ against a constant force $F$: $$
+    P = F v
+    $$
+
+### Efficiency
+
+-   Efficiency is the fraction of the input energy that ends up somewhere useful: $$
+    \text{Efficiency} = \frac{\text{useful output energy}}{\text{input energy}} \times 100\%
+    $$
+
+### Summary Table
+
+| Concept | Formula | Units |
+|----|----|----|
+| Work | $W = F d \cos \theta$ | joule (J) |
+| Kinetic Energy | $E_k = \frac{1}{2} m v^2$ | joule (J) |
+| Gravitational Potential | $E_p = m g h$ | joule (J) |
+| Elastic Potential Energy | $E = \frac{1}{2} k x^2$ | joule (J) |
+| Power | $P = \frac{E}{t}$ or $P = F v$ | watt (W) |
+| Efficiency | $\frac{\text{useful}}{\text{input}} \times 100\%$ | percent (%) |
+
+## Stories to enrich
+
+### Hero’s Steam Engine: The First Work Done by Steam
+
+![](images/clipboard-4220194481.png){fig-align="center" width="50%"}
+
+It's called Hero's engine, but Vitruvius (c. 80 to 15 BC) described *aeolipiles* first:
+
+> Aeolipilae are hollow brazen vessels, which have an opening or mouth of small size, by means of which they can be filled with water. Prior to the water being heated over the fire, but little wind is emitted. As soon, however, as the water begins to boil, a violent wind issues forth.\[6\]
+
+Hero of Alexandria (c. 10 to 70 AD) went further, and gave instructions for making one:
+
+> PLACE a cauldron over a fire: a ball shall revolve on a pivot. A fire is ignited under a cauldron, A B, (fig. 50), containing water, and covered at the mouth by the lid C D; with this the bent tube E F G communicates, the extremity of the tube being fitted into a hollow ball, H K. Opposite to the extremity G place a pivot, L M, resting on the lid C D; and let the ball contain two bent pipes, communicating with it at the opposite extremities of a diameter, and bent in opposite directions, the bends being at right angles and across the lines F G, L M. As the cauldron gets hot it will be found that the steam, entering the ball through E F G, passes out through the bent tubes towards the lid, and causes the ball to revolve, as in the case of the dancing figures.
+
+Rather oddly it appears that nobody thought to do anything with these machines for *centuries* after this. Their main use appears to have been a curio displayed in temples.
+
+*Sources:* [@vitruvius_morgan]
+
+### James Joule's Honeymoon
+
+James Joule, after whom the unit of energy is named, was so taken with the idea of energy conservation that he's said to have spent part of his honeymoon in the Alps in 1847 measuring the temperature of water at the top and bottom of a waterfall, to see whether the falling water warmed up. His new wife's views on this are not recorded. The story comes from William Thomson (later Lord Kelvin), who met the couple at Chamonix, and historians aren't sure Joule ever actually made the measurement. He certainly predicted that the water at the bottom should be slightly warmer than at the top - about a quarter of a degree for every 100 m it falls.
+
+*Sources:* [@aps_joule]
+
+### James Watt and the Horsepower Revolution
+
+James Watt didn't invent the steam engine, but in the 1760s and 1770s he made it far more efficient, and he came up with the *horsepower* so that mine owners could compare his engines with the horses they were replacing. With his business partner Matthew Boulton he built a very successful company supplying steam pumps to mines.
+
+Amusingly, success brought so much paperwork that Watt couldn't find enough clerks to copy all the letters and documents. So he did what any frustrated inventor would do, and invented a copying machine, which he patented in 1780.
+
+The original was written in a special gelatinous ink. A thin damp sheet was pressed against it by passing the two through rollers, and some of the ink soaked through. The copy could only be read from the back, but it worked, and the copying press sold well. Thomas Jefferson was one of its keenest users.
+
+*Sources:* [@founders_watt; @monticello_press]
+
+### The Falling Weight: Joule’s Paddle Wheel Experiment
+
+In the 1840s James Joule let falling weights turn a paddle wheel in an insulated can of water, and measured how much the water warmed up. It was the experiment that showed work and heat were two forms of the same thing, and it gave us the "mechanical equivalent of heat".
+
+It sounds simple, but anyone who has tried to repeat it from Joule's description realises how good an experimenter he was (or how generous his account of it). His method involved winding two 13 kg masses up and letting them fall twenty times in 35 minutes, stopping each time to read a thermometer from behind a wooden screen, so that his own body heat didn't spoil the result. The temperature rise he was measuring was only about half a degree.
+
+His gravestone, in Sale, Greater Manchester, has the number 772.55 carved on it: the work in foot-pounds needed to heat one pound of water by one degree Fahrenheit. It's a lovely thing to show a class.
+
+![](images/clipboard-4279738797.png){fig-align="center"}
+
+*Sources:* [@fhsc_joule; @aps_joule]
+
+### The Boiling Amazon
+
+For hundreds of years there were stories of a boiling river deep in the Amazon jungle. In 2011 the Peruvian geoscientist Andrés Ruzo went looking for it, and found it: the Shanay-Timpishka, where in places the water reaches about 94 °C. It's heated not by a volcano but by hot water rising along geological faults. It makes a good starter for a discussion of energy resources.
+
+{{< video https://www.youtube.com/watch?v=k4N2SxUZwiU >}}
+
+*Sources:* [@smu_ruzo]
+
+### The Human Body: A Power Plant
+
+An average person at rest gives out about 100 W, roughly the same as an old filament light bulb. A sprinter can produce well over 1000 W, but only for a few seconds. Getting students to work out their own power output (see the stair-running investigation below) is a good way to make these numbers real.
+
+| **Activity** | **Energy expenditure (kJ per hour per kg of body mass)** |
+|----|----|
+| Talking or talking on the phone, reclining | 4 |
+| Occupation, office work in general | 6 |
+| Studying, general, including reading and/or writing (sitting) | 7.5 |
+| Washing dishes | 9 |
+| Shopping (non-grocery shopping, walking) | 9 |
+| Playing snooker/pool | 10 |
+| Walking using crutches | 17 |
+| Playing drums | 17 |
+| Table tennis, ping pong | 17 |
+| Swimming, backstroke | 33 |
+| Football, competitive | 42 |
+| Swimming, crawl, fast | 46 |
+
+*Sources:* [@openstax_human]
+
+## Practical work and Demos
+
+### Cars and carpet
+
+One misconception that comes up again and again is that you need to keep pushing something to keep it moving, rather than just to speed it up. It comes from everyday experience: everything around us suffers from friction. A very nice demonstration of work done against friction is to let a toy car or trolley roll down a ramp onto a strip of carpet and measure how far it goes before it stops. From the stopping distance and the energy it had, you can find the average braking force. You can find the energy either from the drop in height down the ramp, or from the speed at the bottom of the ramp, measured with a light gate.
+
+You can do similar sums with the height drop of the Cresta Run and the sledders' speed at the bottom. In many hilly parts of the UK you'll see escape lanes filled with deep gravel beside steep roads, to stop runaway lorries. There are some spectacular videos of these in action on YouTube.
+
+{{< video https://www.youtube.com/watch?v=C0BxORWTD7s >}}
+
+For a car of mass $m$ that rolls down a ramp of height $h$ and reaches a speed $v$ at the bottom:
+
+Kinetic energy lost as it brakes to a stop on the carpet = braking force ($F$) × braking distance ($d$)
+
+Gravitational potential energy lost in rolling down the ramp = $mgh$
+
+If we assume all of this becomes kinetic energy, then $mgh = Fd$.
+
+Using the speed, and so the kinetic energy, at the bottom of the ramp instead means we don't have to worry about friction on the ramp itself.
+
+$$ \text{Kinetic energy} = 1/2 mv^{2} = Fd$$
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Traditional lab trolleys or some larger toy cars work best
+-   Ramps
+-   Squares of carpet/a carpeted room
+-   Rulers
+
+Optional: - Lightgates - Stopwatches
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS4: {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}}
+:::
+::::::
+:::::::
+
+### Crumple zones
+
+I like to introduce crumple zones with a little competition. Put a solid block at the bottom of a ramp and roll cars down into it. Students get, say, 20 minutes, a metre of tape and five sheets of A4 paper to reduce the impact of the car on the block. It's fun to measure the result with an accelerometer (a phone running phyphox works well) or a force sensor. For a less precise but more fun version, challenge them to protect an egg "passenger" riding on top of the car.
+
+Either way there's plenty of opportunity to link gravitational potential energy, kinetic energy and work done, and to bring in impulse and Newton's second law.
+
+The speed $v$ at which the car (or a falling crumple zone) hits the block can be found from: $$ v = \sqrt{2gh} $$
+
+where:
+
+-   $h$ is the height fallen, and
+-   $g$ is the gravitational field strength (9.81 N kg$^{-1}$).
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Traditional lab trolleys or some larger toy cars work best
+-   Ramps
+-   Materials for crash barriers/crumple zones
+-   Egg
+
+Optional: - Datalogging forcemeter
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS4: {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}}
+:::
+::::::
+:::::::
+
+### Are you more powerful than Yoda?
+
+The core of this investigation is a classic: measuring a student's power as they carry their own mass up a known height. Students run up a flight of stairs of known height and time themselves. They can then use their own weight, or "the international standard physicist mass[^workenergypower-1]" of 80 kg, to work out the work done and the power they developed. Carrying a rucksack full of books makes a nice extension.
+
+[^workenergypower-1]: Yes, I made it up but it's good to allow students to avoid mass/self image issues.
+
+The second part was inspired by Randall Munroe's wonderful xkcd *What If?* "Yoda" (<https://what-if.xkcd.com/3/>), which in turn was inspired by an SMBC comic about the consequences of getting Superman to turn a crank as an unlimited energy source. It's well worth reading the original.
+
+The question is simple: how powerful is Yoda? In *The Empire Strikes Back* he lifts Luke's X-wing out of the swamp on Dagobah, and that's easily the biggest bit of lifting with the Force in the original films.
+
+I walk students through it as a Fermi problem:
+
+The power needed to lift something steadily is its weight times the speed it rises: $P = mgv$. So we need a mass, a speed and a value for $g$ on Dagobah.
+
+**The mass.** Nobody official ever said what an X-wing weighs, but it's about 12.5 m long. Scaling down from a real fighter jet of similar shape (an F-22 is about 19 m long and has a mass of about 20 tonnes) gives roughly 5 tonnes.
+
+**The speed.**
+
+Find the scene online and time the ship coming out of the water. Munroe timed the front landing strut, which he estimated at about 1.4 m long, taking about three and a half seconds to emerge, so the ship rises at roughly 0.4 m/s. Students can measure it for themselves.
+
+**Gravity on Dagobah.** Fan sources give it as about 0.9 of the Earth's, so about 8.8 N kg$^{-1}$. Putting the numbers together: $$
+P = mgv \approx 5000 \times 8.8 \times 0.4 \approx 18\,\text{kW}
+$$ That's about the same as eight or nine electric kettles, which is impressive for someone his size, but it's a lot less than most students expect. Munroe went on to work out how many homes Yoda could power, which is a nice extension.
+
+**Safety:** Only let one student at a time run up the stairs. A slope is better if you have one. Always give a clear warning about taking care and wearing sensible shoes, and if you think your class will get over-excited and someone will fall, skip it. A good alternative is to lift a mass through a measured height; keep it light enough not to cause injury, never lift above shoulder height, and warn about looking after backs.
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Stairs
+-   Rulers
+-   Stopwatches
+
+Optional: - Scales (you can buy scales that read in Newtons which can help get past the issues of mass-sensitivity)
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS4: {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}}
+:::
+::::::
+:::::::
+
+### Galileo's interrupted pendulum
+
+Hang a heavy bob from a string fixed to a clamp, and set up a horizontal rod (the "peg") a third of the way down, just to one side, so that the string catches on it as the bob swings past the bottom. Pull the bob back until its string is level with a horizontal guide string, and release it with the peg removed: it rises to the same level on the far side. Put the peg back and repeat. The string catches on the peg and the bob swings in a tighter arc, but it still rises to the same height.
+
+![With or without the peg, the bob rises to the same height.](images/interrupted-pendulum.png){fig-align="center" width="60%" fig-alt="A pendulum released on the left rises to the same dashed level on the right, whether it swings freely or its string catches on a peg."}
+
+**Theory:** Ignoring air resistance, the bob's gravitational potential energy at release is all converted to kinetic energy at the bottom and back again, so it must reach the same height whatever path it takes. Galileo used this to argue that a ball rolling down one slope rises to the same height up another.
+
+::: {.content-visible when-profile="plain"}
+:::: {.callout-tip .plain-terms collapse="true" icon="false"}
+## In plain terms
+
+**The idea.** Energy can't appear from nowhere. The bob starts with a certain height, turns it into speed at the bottom, and then turns the speed back into height. Whatever route the string makes it take, it can only climb back to the height it started from.
+
+**Watch out for.** Students expect the bob to go higher or lower once the peg shortens the string. The height only depends on energy, not on the shape of the path.
+
+**Teaching it.** Run it once with no peg and once with the peg, and ask before each run where the bob will stop. Galileo's point about two slopes follows naturally.
+
+**Some numbers.** A bob released 30 cm above its lowest point reaches $\sqrt{2gh} = \sqrt{2 \times 9.8 \times 0.3} \approx 2.4$ m/s at the bottom, with or without the peg, and climbs back to 30 cm.
+
+[*AI has been used to help make this a readable and sensible summary for non-specialists.*]{.plain-terms-note}
+::::
+:::
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Heavy bob and string
+-   Retort stands, clamps and a rod for the peg
+-   Horizontal reference string
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS4: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+:::
+::::::
+:::::::
+
+**Idea from:** George Amann, *Exploring Physics in the Classroom: an AAPT/PTRA Manual* (AAPT, 2005).
+
+
+### The massive pendulum
+
+Hang something really heavy, a 2 kg sphere, a large brick or a big weight, on steel wire from a rigid support, as high as you can. Pull it aside until it just touches your nose, let go without pushing, and stand perfectly still. It swings away and comes back, stopping just short of your face. Then discuss the energy changes from gravitational potential to kinetic and back again.
+
+**Theory:** The bob can't come back higher than it started, because it can't end up with more energy than it had. A little is lost to air resistance on every swing, so it stops just short. For a fast group, measure the drop in height from the end of the swing to the lowest point, predict the speed at the bottom from $mgh = \tfrac{1}{2}mv^2$, then check it with a light gate.
+
+::: {.content-visible when-profile="plain"}
+:::: {.callout-tip .plain-terms collapse="true" icon="false"}
+## In plain terms
+
+**The idea.** As the pendulum swings, its energy changes from stored (height) to movement and back again. It can never get more energy than it started with, so it can never come back higher than where you let it go.
+
+**Watch out for.** Students think it will come back further, perhaps because they've seen it on video. The fear is real, which is the point.
+
+**Teaching it.** Do it yourself first, then let a brave volunteer try. Ask the class why you trust it not to hit you.
+
+**Some numbers.** A bob dropping 0.5 m reaches $v = \sqrt{2gh} \approx 3.1$ m/s at the bottom.
+
+[*AI has been used to help make this a readable and sensible summary for non-specialists.*]{.plain-terms-note}
+::::
+:::
+
+**Safety:** The support must be strong and rigid. Release the bob, don't push it, and keep everyone else out of its path.
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Heavy bob (2 kg or more)
+-   Steel wire
+-   Rigid support, ideally from the ceiling
+-   Metre rule
+-   Optional: light gate
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS4: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}}
+:::
+::::::
+:::::::
+
+**Adapted from:** *Nuffield Physics: Guide to Experiments IV* (Nuffield Foundation), experiment 63.
+
+### Working against a band brake
+
+Hang two spring balances side by side and run a webbing belt or thick string from one, over the rim of a wheel, to the other. Adjust the height so both read about half full scale. Then turn the wheel steadily by hand for at least 30 seconds: one balance reads more, the other less. Note the steady readings, count the turns and time it. An exercise bike with a friction belt does the same job.
+
+![A band brake: the friction is the difference between the two readings.](images/band-brake.png){fig-align="center" width="45%" fig-alt="A belt runs from one spring balance, under a turning wheel, to a second balance; the two readings differ."}
+
+**Theory:** The friction force on the wheel is the difference between the two balance readings, $T_1 - T_2$. The work done against it is that force multiplied by the distance the rim moves, $(T_1 - T_2) \times 2\pi r \times$ number of turns. Divide by the time for the power. All of that work becomes heat in the belt.
+
+::: {.content-visible when-profile="plain"}
+:::: {.callout-tip .plain-terms collapse="true" icon="false"}
+## In plain terms
+
+**The idea.** Turning the wheel against the belt's friction takes effort, and the spring balances measure that friction force. Force times distance gives the work done; divided by the time it gives your power.
+
+**Watch out for.** Students try to multiply by just one of the balance readings. It's the difference that matters.
+
+**Teaching it.** Let students take turns and compare powers. Then feel the belt afterwards: the work has become heat.
+
+**Some numbers.** A difference of 30 N on a wheel of radius 0.25 m turned once a second is about 47 W.
+
+[*AI has been used to help make this a readable and sensible summary for non-specialists.*]{.plain-terms-note}
+::::
+:::
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Wheel (or exercise bike) with a belt
+-   Two spring balances (0-200 N)
+-   Stopwatch
+-   Metre rule
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}} {{< fa star >}}
+
+KS4: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}}
+:::
+::::::
+:::::::
+
+**Adapted from:** *Nuffield Physics: Guide to Experiments IV* (Nuffield Foundation), experiment 112d.
+
+### Cycling up a hill
+
+A homework for students with bikes: time yourself cycling up a hill. Find the height gained from a map app or an online elevation profile. Multiply your weight (plus the bike's, estimated) by the height, and divide by the time, to find your useful power output.
+
+**Theory:** Useful power = $mgh/t$. It only counts the energy you gave to your height; a lot more went into the friction and drag of the bike and warming your muscles. Students are usually surprised how small the useful power is, and how much bigger it is in a short sprint than over a long climb.
+
+::: {.content-visible when-profile="plain"}
+:::: {.callout-tip .plain-terms collapse="true" icon="false"}
+## In plain terms
+
+**The idea.** When you cycle uphill, you lift yourself and your bike. Work out how much energy that takes and how long you took, and you've found your power.
+
+**Watch out for.** Students think the power they measure is all the power they produce. Much of it goes into heat, friction and air resistance.
+
+**Teaching it.** Compare results across the class. Then compare with a professional cyclist's sustained 400 W.
+
+**Some numbers.** A 60 kg rider on a 12 kg bike climbing 40 m in 2 minutes produces about $72 \times 9.8 \times 40 / 120 \approx 235$ W.
+
+[*AI has been used to help make this a readable and sensible summary for non-specialists.*]{.plain-terms-note}
+::::
+:::
+
+**Safety:** Choose a safe, quiet hill, and don't race on public roads.
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   A bicycle
+-   A hill
+-   Stopwatch or phone
+-   Map or elevation app
+-   Bathroom scales
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS4: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS5: {{< fa star >}} {{< fa star >}}
+:::
+::::::
+:::::::
+
+**Adapted from:** *Nuffield Physics: Guide to Experiments IV* (Nuffield Foundation), experiment 112e.
+
+### Practicum: Tarzan
+
+This is a *practicum* (see *Exploratories and practicums* in the Scientific Enquiry chapter): the whole class must agree on one prediction, and you pick who explains it.
+
+**The challenge:** A heavy bob swings down on a string. At the bottom of the swing the string is cut by a fixed razor blade and the bob flies off. Predict where it lands, and put a cup or target there.
+
+![Tarzan: where will the bob land?](images/tarzan-pendulum.png){fig-align="center" width="55%" fig-alt="A pendulum bob released from height h above its lowest point; at the bottom a razor blade cuts the string and the bob falls height y as a projectile, landing a distance 2 root hy away in a cup."}
+
+**What the class may measure:** The height the bob falls through during the swing, $h$, and its height above the floor at the moment the string is cut, $y$.
+
+**Theory:** Energy conservation gives the speed at the bottom, $v = \sqrt{2gh}$. The bob then falls $y$ as a horizontal projectile, taking $t = \sqrt{2y/g}$, so it lands $x = vt = 2\sqrt{hy}$ further on. Its mass cancels out.
+
+::: {.content-visible when-profile="plain"}
+:::: {.callout-tip .plain-terms collapse="true" icon="false"}
+## In plain terms
+
+**The idea.** The bob's drop gives it a known speed at the bottom of its swing. Cut the string there and it flies off sideways while falling, just like a ball rolled off a table. Combine the two and you can predict exactly where it will land, whatever its mass.
+
+**Watch out for.** Students think heavier bobs land further out. Mass cancels completely, which surprises them.
+
+**Teaching it.** Get students to calculate the landing point first and put a cup there. Hitting the cup is very satisfying, and missing it starts a good discussion about air resistance.
+
+**Some numbers.** With $h = 0.5$ m and $y = 0.8$ m, the bob lands $2\sqrt{0.5 \times 0.8} \approx 1.26$ m along the floor.
+
+[*AI has been used to help make this a readable and sensible summary for non-specialists.*]{.plain-terms-note}
+::::
+:::
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Ball of about 1 kg as a bob
+-   Non-stretch string
+-   Razor blade fixed in a clamp
+-   Retort stands, step-ladder
+-   Metre rule and target
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}}
+
+KS4: {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+:::
+::::::
+:::::::
+
+**Idea from:** George Amann, *Exploring Physics in the Classroom: an AAPT/PTRA Manual* (AAPT, 2005); practicum developed by Jon Barber and Hank Ryan.

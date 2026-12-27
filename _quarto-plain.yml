@@ -1,0 +1,8 @@
+# Non-specialist edition: `quarto render --profile plain`
+# Adds an "In plain terms" box after every demo's Theory paragraph.
+project:
+  output-dir: _book-plain
+book:
+  subtitle: "Non-specialist edition: demonstrations, stories and practical ideas for physics teachers, with every theory explained in plain terms"
+  downloads: [pdf]
+  output-file: "The-Physics-Teaching-Sourcebook-Non-specialist"

@@ -1,0 +1,17 @@
+\documentclass[tikz,border=6pt]{standalone}
+\usepackage[T1]{fontenc}\usepackage{helvet}\renewcommand{\familydefault}{\sfdefault}
+\input{stickstyle.tex}
+\begin{document}
+\begin{tikzpicture}
+\fill[ptgrey!30] (-1,-0.2) rectangle (4.5,0); \draw[stick,line width=1.2pt] (-1,0) -- (4.5,0); \fill[ptgrey!60] (-0.6,0) rectangle (0.6,0.08);
+\draw[ink,line width=1pt] (0,0.1) -- (0,4.2);
+\foreach \n/\y in {0/0.1,1/0.35,2/1.1,3/2.35,4/4.1} {\shade[ball color=ptblue!60] (0,\y+0.1) circle (0.12); \node[lbl,font=\scriptsize,anchor=west] at (0.25,\y+0.1) {\pgfmathparse{int(15*\n*\n)}\pgfmathresult\ cm};}
+\node[lbl,font=\scriptsize] at (0,4.55) {held here, then let go};
+\begin{scope}[xshift=3cm]
+\draw[ink,line width=1pt] (0,0.1) -- (0,4.2);
+\foreach \y in {0.1,1.1,2.1,3.1,4.1} \shade[ball color=ptred!60] (0,\y+0.1) circle (0.12);
+\end{scope}
+\node[lbl,font=\scriptsize,align=center] at (0,-0.6) {distances \(\propto 1, 4, 9, 16\):\\ clicks evenly spaced};
+\node[lbl,font=\scriptsize,align=center] at (3,-0.6) {equal spacing:\\ clicks speed up};
+\end{tikzpicture}
+\end{document}

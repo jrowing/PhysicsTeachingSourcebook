@@ -1,0 +1,18 @@
+\documentclass[tikz,border=6pt]{standalone}
+\usepackage[T1]{fontenc}\usepackage{helvet}\renewcommand{\familydefault}{\sfdefault}
+\input{stickstyle.tex}
+\begin{document}
+\begin{tikzpicture}
+\fill[ptgrey!30] (-0.5,-0.25) rectangle (6,0); \draw[stick,line width=1.2pt] (-0.5,0) -- (6,0);
+\fill[ink] (0,0.1) circle (0.1); \node[lbl,font=\scriptsize] at (0,-0.5) {pivot (hips)};
+\draw[line width=4pt,draw=brown!70!black,line cap=round] (0,0.1) -- (4.6,3.3);
+\draw[stick,line width=1.4pt,fill=ptgrey!40] (4.5,3.0) -- (5.4,3.75) -- (5.0,4.2) -- (4.2,3.4) -- cycle; \node[lbl,font=\scriptsize] at (5.4,4.5) {mop head (head)};
+\node[lbl,font=\scriptsize,rotate=34.8] at (3.3,1.95) {handle (spine)};
+\coordinate (S) at (3.6,2.6);
+\draw[ptred,line width=1.6pt] (S) -- (-0.6,1.4); \fill[ink] (S) circle (0.06);
+\node[lbl,font=\scriptsize,text=ptred] at (-0.6,1.75) {string (back muscles), tension \(T\)};
+\draw[ink,line width=0.9pt] (2.8,2.04) arc[start angle=214.8,end angle=196,radius=0.95]; \node[lbl,font=\scriptsize] at (2.35,2.3) {\(A\)};
+\draw[ink,line width=0.9pt] (1.0,0.1) arc[start angle=0,end angle=34.8,radius=0.95]; \node[lbl,font=\scriptsize] at (1.25,0.4) {\(\theta\)};
+\draw[force] (2.3,1.7) -- (2.3,0.9); \node[lbl,font=\scriptsize] at (2.6,1.05) {\(mg\)};
+\end{tikzpicture}
+\end{document}

@@ -1,0 +1,1140 @@
+---
+title: "Elasticity"
+format: html
+---
+
+## Basic Theory
+
+### Stress ($\sigma$)
+
+-   Stress is the force per unit cross-sectional area: $$
+    \sigma = \frac{F}{A}
+    $$ where $F$ is the force (N) and $A$ the cross-sectional area (m²). It's measured in pascals (Pa).
+
+### Strain ($\varepsilon$)
+
+-   Strain is the fractional change in length: $$
+    \varepsilon = \frac{\Delta L}{L_0}
+    $$ where $\Delta L$ is the extension and $L_0$ the original length. It has no units.
+
+### Young’s Modulus ($E$)
+
+-   The Young modulus is stress divided by strain, in the region where they're proportional: $$
+    E = \frac{\sigma}{\varepsilon} = \frac{F/A}{\Delta L / L_0}
+    $$
+-   It tells you how stiff a material is, and it's measured in pascals.
+
+### Hooke’s Law
+
+-   Up to the limit of proportionality, stress is proportional to strain: $$
+    \sigma = E \varepsilon
+    $$
+
+### Elastic Limit and Plastic Deformation
+
+-   The **elastic limit** is the largest stress from which the material will go back to its original shape.
+-   Beyond it, the material deforms **plastically**: the change in shape is permanent.
+
+### Breaking Stress
+
+-   The **breaking stress** (ultimate tensile strength) is the stress at which the material breaks.
+
+### Elastic Potential Energy
+
+-   The energy stored in a stretched or squashed material is $$
+    U = \frac{1}{2} F \Delta L = \frac{1}{2} \sigma \varepsilon V
+    $$ where $V$ is the volume of the material.
+
+### Stress-Strain Graph
+
+-   On a stress-strain graph, the **gradient** of the straight part is the Young modulus.
+-   The graph is a straight line up to the limit of proportionality; the yield point and breaking point show how the material behaves after that.
+
+### Summary Table
+
+| Quantity | Symbol | Formula | Units |
+|----|----|----|----|
+| Stress | $\sigma$ | $\sigma = \frac{F}{A}$ | Pascal (Pa) |
+| Strain | $\varepsilon$ | $\varepsilon = \frac{\Delta L}{L_0}$ | Dimensionless |
+| Young’s Modulus | $E$ | $E = \frac{\sigma}{\varepsilon}$ | Pascal (Pa) |
+| Elastic Potential Energy | $U$ | $U = \frac{1}{2} F \Delta L$ | Joule (J) |
+
+**General theory for this section:** something obeys Hooke's law if its extension is proportional to the force on it. A copper wire stretched by small loads does, for example; how large a load depends on the cross-sectional area of the wire. The Young modulus $E = FL/eA$, where $e$ is the extension, $L$ the original length, $F$ the force and $A$ the cross-sectional area, tells you how stiff the material is. For steel it's about $2 \times 10^{11}$ Pa.
+
+## Stories to enrich
+
+### Hooke’s Law: The Birth of Elasticity
+
+In 1676 Robert Hooke published his law as a scrambled Latin anagram, *ceiiinosssttuv*, so that he could claim it without anyone stealing it. Two years later he revealed the answer: *ut tensio, sic vis*, "as the extension, so the force". It was a common trick at the time; Hooke was in a long-running feud with Newton and wasn't taking any chances.
+
+*Sources:* [@mactutor_hooke_quotes]
+
+### The Mystery of Rubber Bands: Why Do They Snap Back?
+
+Rubber is odd. In 1805 John Gough noticed that a rubber strip warms up when you stretch it (try it against your lip), and that a stretched rubber band, when heated, gets *shorter*, the opposite of nearly everything else. Joule investigated it properly in 1859. The explanation came much later: rubber is a tangle of long, coiled polymer chains. Stretching lines them up, and heating makes them jiggle back into a tangle, pulling the band shorter. There's a demo of the warming effect later in this chapter.
+
+*Sources:* [@wiki_rubber]
+
+### Galileo’s Early Experiments on Material Stretching
+
+In his last book, *Two New Sciences* (1638), Galileo turned from the motion of planets to something more down to earth: how beams bend and break under a load. He realised that a thick beam is much stronger than a thin one, but not by enough to keep up with its own weight, so you can't simply scale a structure up. His argument about why there are no giants is told in the Miscellaneous Mechanics chapter.
+
+*Sources:* [@britannica_solids]
+
+### The Elastic Limit and Material Failure
+
+During the Second World War the US built more than 2700 Liberty ships to carry supplies across the Atlantic. They were welded instead of riveted, which made them quick to build, but some of them simply cracked in two, a few while tied up in harbour. The steel they were made from became brittle in the cold North Atlantic, and the cracks started at sharp corners in the hatches and welds. Constance Tipper, a metallurgist at Cambridge, showed that the steel had a temperature below which it broke like glass instead of stretching first. It's a good story to tell when students meet ductile and brittle materials.
+
+### From Steel to Spider Silk: Diverse Elastic Materials
+
+Spider dragline silk has a breaking stress similar to high-tensile steel, about 1 GPa, but it's six times less dense and can stretch by about a third of its length before it breaks. Weight for weight it's tougher than Kevlar. People have been trying to make it artificially for decades, including by putting spider genes into goats so that their milk contains silk proteins.
+
+*Sources:* [@wiki_spidersilk]
+
+### The Discovery of Young’s Modulus
+
+Thomas Young described the stiffness of materials in his lectures at the Royal Institution in 1807, though Euler had used a similar idea earlier. Young's own definition was the height of a column of the material that would compress itself by its own weight as much as its length. It's hard to imagine an A-level student being allowed to get away with that. The modern version, stress divided by strain, came later, but the name stuck.
+
+*Sources:* [@mactutor_young; @wiki_youngmod]
+
+### Elasticity and Human Biology: Tendons and Muscles
+
+Tendons are springs. When you run, your Achilles tendons stretch as you land and give back most of the energy as you push off. Kangaroos are the extreme case: their big tendons store so much energy that, above a certain speed, they can hop faster without using any more oxygen. Running blades for amputee athletes work on the same principle.
+
+*Sources:* [@roberts2011]
+
+### The History of Stress-Strain Curves
+
+In the 1860s David Kirkaldy set up a testing works in Southwark in London, with a huge hydraulic machine for stretching, squashing and bending samples of iron and steel until they broke. Engineers sent him parts from bridges and railways to test. Over the door he put the words "Facts not opinions". The museum is still there, and the machine still works. Plotting the stress-strain curves of different materials, as Kirkaldy did, is the best way to see the difference between elastic, plastic and brittle behaviour.
+
+## Practical work and Demos
+
+### Uses of elasticity
+
+Everyday examples to mention when introducing elasticity: a bouncy castle, a space hopper, the elastic in clothes, bridges, trampolines, trainers, cricket bats, aircraft wings, muscles, skin, car bumpers, crash helmets, car and bike suspension, and fishing line. Some mountain bikes even have air suspension forks.
+
+### Bending of a beam
+
+Support a metre ruler at both ends and hang loads from the middle. Students can investigate how the sag depends on the load, and on the distance between the supports.
+
+![The top of a bent beam is squashed and the bottom is stretched.](images/bent-beam.png){fig-align="center" width="45%" fig-alt="A sagging beam on two supports with a load in the middle."}
+
+A nice extension uses a glass rod that has been heated and drawn out into a thin filament in the middle, with the thick ends left on. Hold it horizontally by one end and hang small masses from the filament. It bends surprisingly far before it breaks.
+
+**Safety:** everyone needs eye protection, and use safety screens. Dispose of the broken glass carefully.
+
+**Theory:** the sag in the middle of a centrally loaded beam is proportional to the load and to the cube of the distance between the supports.
+
+::: {.content-visible when-profile="plain"}
+:::: {.callout-tip .plain-terms collapse="true" icon="false"}
+## In plain terms
+
+**The idea.** A beam bends more if you load it more, and much more if the supports are further apart. Double the gap between the supports and the sag goes up eight times, because the load has more leverage and the beam is longer.
+
+**Watch out for.** Students expect doubling the length to double the sag. The cube law surprises them.
+
+**Teaching it.** Measure the sag for one span, then ask students to predict it at double the span. The answer is usually far off, which makes the point.
+
+**Some numbers.** A ruler that sags 2 mm on supports 30 cm apart sags $2 \times 2^3 = 16$ mm on supports 60 cm apart, with the same load.
+
+[*AI has been used to help make this a readable and sensible summary for non-specialists.*]{.plain-terms-note}
+::::
+:::
+
+
+**Idea from:** a classic lecture demonstration; see [UT Austin Lecture Demos 1R20.20: Beam Bending](https://lecturedemos.ph.utexas.edu/demo/79).
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Slotted masses
+
+-   String
+
+-   Metre rule
+
+-   Two knife edges on bosses
+
+-   Retort stands
+
+-   Ruler mounted vertically in base clamp
+
+-   Glass rod with central filament section
+
+-   Safety screen
+
+-   Goggles
+
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}}
+
+KS4: {{< fa star >}}
+
+KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+
+:::
+::::::
+:::::::
+
+### Why a belly flop hurts
+
+Water is often described as soft, but it is one of the stiffest things a student will ever land on, as far as squashing goes: its bulk modulus is around $2 \times 10^9$ Pa, so it barely compresses at all. What makes a dive safe is that water can *move*. A diver entering hands-first pushes a narrow column of water aside a little at a time. A belly flop asks a large area of water to get out of the way all at once, and it can only do that by being accelerated very hard over a very short time, which means a large force on your front. Ask students what would happen if the water couldn't flow away at all (as in a closed tank filled to the brim): it would be about as forgiving as concrete.
+
+
+**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   None: discussion only
+
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}}
+
+KS4: {{< fa star >}}
+
+KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+
+:::
+::::::
+:::::::
+
+### Elasticity of glass
+
+You'll often hear that old window panes are thicker at the bottom because glass is a very slow liquid that has flowed downwards. It isn't true. At room temperature glass would take far longer than the age of the universe to flow noticeably. Old panes were made by spinning molten glass into a disc, which came out uneven, and glaziers usually put the thick edge at the bottom. What is true is that glass is much easier to break once it's been scratched: the scratch concentrates the stress at its tip, and a crack spreads from there. That's how a glass cutter works.
+
+A thin glass fibre can be bent into a circle, but a glass block shatters if you try to bend it by more than a tiny angle. For a given bend, the difference in length between the inside and the outside of the curve, and so the strain, is tiny for a fibre and large for a thick block.
+
+### Energy stored in a rubber band
+
+Cut a large rubber band to make a single long strip (it gives a bigger extension per mass) and hang it from a clamp. Add masses one at a time, recording the extension after each, then take them off one at a time and record again. Stretched well, the band doesn't come back to quite the same length on the way down.
+
+#### Extension
+
+Plot the loading and unloading curves on the same axes. The unloading curve sits below the loading curve, and the area between them (the hysteresis loop) is energy that went into the band and came out as heat rather than as work. Students can check this the qualitative way, by stretching and relaxing a band repeatedly against their lips: it warms up.
+
+For a numerical follow-up, use the area under the unloading curve to predict the speed of a paper pellet fired from the band, then compare it with a prediction from the area under the loading curve. To check either, fire a small light ball vertically from the band stretched by a known amount and measure how high it gets; discuss what air resistance does to the comparison.
+
+**Safety:** a long stretched band that snaps can injure an eye. Everyone wears eye protection.
+
+**Theory:** energy stored on loading = area under the loading curve; energy returned = area under the unloading curve; energy lost per cycle = the area of the loop between them.
+
+::: {.content-visible when-profile="plain"}
+:::: {.callout-tip .plain-terms collapse="true" icon="false"}
+## In plain terms
+
+**The idea.** Stretch a rubber band and let it go: it gives back less energy than you put in. The rest warms the rubber. On a force–extension graph, the loading and unloading lines don't match, and the gap between them is the energy lost.
+
+**Watch out for.** Students assume that everything elastic gives back all its energy. Rubber is elastic (it returns to shape) but not perfectly efficient.
+
+**Teaching it.** Stretch a thick band several times quickly and touch it to your lip: it feels warm. Then plot the loop.
+
+**Some numbers.** If the loop on a force–extension graph covers an area of 0.4 J, and the area under the loading curve is 1.2 J, the band returns only two thirds of the energy.
+
+[*AI has been used to help make this a readable and sensible summary for non-specialists.*]{.plain-terms-note}
+::::
+:::
+
+
+**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Rubber band
+
+-   Slotted masses
+
+-   Ruler
+
+-   Base clamp to hold the ruler vertical from the floor
+
+-   Retort stand and clamp
+
+-   Suitable clamp for holding the rubber band
+
+-   Safety spectacles
+
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}}
+
+KS4: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+
+:::
+::::::
+:::::::
+
+### A model bungee jump
+
+Set the class a challenge: here is a mass and a supply of elastic (haberdashery elastic or a chain of rubber bands). How long should the elastic be so that the mass, dropped from a fixed height, just kisses the floor without hitting it? A stairwell gives a dramatic drop; a high bench and a clamp stand will do.
+
+Students first need to characterise their elastic: hang masses on it and measure the extension, and they'll find it isn't a perfect Hooke's-law spring. Then they build a model, either with energy (the elastic energy at the bottom equals the gravitational energy lost over the whole fall) or step by step in a spreadsheet, and make their prediction before the real drop. A raw egg in a small bag as the "jumper" raises the stakes nicely.
+
+
+**Idea from:** the "Great Bungee Jump" scale-model investigation in Concord Consortium's [*Hands On Physics*](https://hop.concord.org/amu/amu.overview.html); a common modelling challenge in many courses.
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Long length of elastic
+
+-   Masses
+
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}}
+
+KS4: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+
+:::
+::::::
+:::::::
+
+### Brittle rubber
+
+Rubber is only stretchy because its long molecules can wriggle past each other. Cool it enough and they can't. Liquid nitrogen is the usual demonstration, but solid carbon dioxide (dry ice) at −78 °C works too. Leave a short length of rubber tubing in crushed dry ice for a couple of minutes, take it out with tongs, and hit it with a hammer on a hard surface: it shatters like glass. A squash ball or a flower petal behaves the same way.
+
+**Safety:** handle dry ice only with insulated gloves and tongs, wear eye protection, and use safety screens to contain fragments. Use dry ice in a well-ventilated room.
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Squash ball
+
+-   Rubber tubing
+
+-   Flower petal
+
+-   Hammer
+
+-   Carbon dioxide cylinder and cloth
+
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS4: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+
+:::
+::::::
+:::::::
+
+**Idea from:** a classic lecture demonstration; see [UW Physics Lecture Demos 4A40.15: Elasticity at Low Temperatures](https://phys-office.phys.washington.edu/lectdemo/catalog.aspx?area=4).
+
+### Loading and unloading a pair of tights
+
+Clamp the waistband of a pair of tights firmly and hang a mass hanger from the foot of one leg. Tights need surprisingly large loads, up to about 15 kg (150 N), before they stretch a long way, so use a strong clamp and keep feet clear. Record the length as you load it in steps, and again as you unload.
+
+The loading and unloading curves come out well apart, giving a big, clear hysteresis loop, and the tights don't return to their starting length straight away. It's a good one to ask students to explain, and to connect to why clothes "bag" at the knees. Try a pair that has just been washed and dried for comparison.
+
+![The loop between the two curves is the energy lost as heat.](images/hysteresis-tights.png){fig-align="center" width="45%" fig-alt="A load-extension graph with the unloading curve below the loading curve."}
+
+
+**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Tights (one leg will do!)
+
+-   Masses
+
+-   Retort stand, boss and clamp
+
+-   Ruler
+
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}}
+
+KS4: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+
+:::
+::::::
+:::::::
+
+### Shape matters: paper columns and string
+
+**(a) Paper.** Try to stand a flat sheet of paper on its edge and balance a 100 g mass on top: it folds immediately. Roll the same sheet into a tube and it supports the mass easily. The material hasn't changed, only its shape.
+
+**(b) String.** Tie a small mass to one end of a piece of string. Hang it, and the string holds it without trouble. Try to hold the string upright from the bottom with the mass on top, and it collapses. String is strong when it's pulled and useless when it's pushed, which is why bridges and buildings use cables only in tension.
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Paper
+
+-   100 g and 10 g masses
+
+-   String Elasticity
+
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS4: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+
+:::
+::::::
+:::::::
+
+**Idea from:** Ed van den Berg, *Two Hundred "Two Minute" Physics Demonstrations and Visualizations with Common Objects* (2025), §2.31 "Strength of profiles".
+
+### Splitting stretched rubber
+
+Take a strip of rubber (a cut balloon works) and stretch it as far as it will comfortably go. It turns slightly paler as the long, tangled molecules straighten out and line up along the stretch. Now poke a pin into it. Instead of a round hole, you get a split that runs along the direction of stretch.
+
+The molecules are now lying side by side, held along their length by strong covalent bonds but to each other only by weak forces between the chains. A crack running between chains is easy; one running across them would have to break the strong bonds. It's the same reason wood splits along the grain.
+
+
+**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Two clamps
+
+-   Retort stands etc
+
+-   Large slotted masses (up to 5 kg)
+
+-   Pin
+
+-   Visualiser or camera, if possible
+
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}}
+
+KS4: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+
+:::
+::::::
+:::::::
+
+### A rubber band on your lip
+
+Give every student a wide rubber band. Ask them to stretch it quickly and immediately touch the stretched part to their top lip (lips are very sensitive to temperature). It feels warm. Now hold it stretched for half a minute so it cools to room temperature, then let it contract quickly and touch it to the lip again: it feels cool.
+
+Stretching straightens out the tangled rubber molecules into a more ordered arrangement, and the work you did comes out as heat. When the band contracts, the molecules return to a disordered tangle and take in energy, cooling the band. It is the opposite of a gas, which cools when it expands; rubber's elasticity comes mainly from entropy rather than from stretched bonds. One consequence that surprises students: a rubber band holding up a weight *contracts* when you warm it with a hair dryer.
+
+::: {.content-visible when-profile="plain"}
+:::: {.callout-tip .plain-terms collapse="true" icon="false"}
+## In plain terms
+
+**The idea.** Stretching a rubber band quickly does work on it, which raises its temperature, just as squashing a gas does. Let it contract quickly and it cools.
+
+**Watch out for.** Students think the warming is from friction. It's from the work done in pulling the tangled molecules straight.
+
+**Teaching it.** Hand out wide bands and let everyone feel it on their lips. Check for latex allergies first.
+
+**Some numbers.** A fast stretch can warm a band by a few degrees.
+
+[*AI has been used to help make this a readable and sensible summary for non-specialists.*]{.plain-terms-note}
+::::
+:::
+
+
+**Idea from:** a standard thermodynamics demonstration (PIRA 4A30.80); see e.g. the University of Colorado lecture demonstration [T590, "Entropy – Stretching Rubber Bands"](https://www.colorado.edu/lab/lecture-demo-manual/thermochemistry/t590-entropy-stretching-rubber-bands). **See also:** @sutton1938, demonstration H-173.
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Wide rubber bands (one each)
+-   Hair dryer, slotted masses and stand for the extension
+
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}}
+
+KS4: {{< fa star >}}
+
+KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+
+:::
+::::::
+:::::::
+
+### Whirling a bung on a spring
+
+Tie a rubber bung to the end of a spring and whirl it in a circle on the end of the spring. The faster it goes, the more the spring stretches, so the spring itself shows the size of the centripetal force. Calibrate the spring beforehand with hanging masses, then compare the force from its extension with $m\omega^2 r$, using the radius and the time for, say, ten turns. Slow-motion phone video from above makes the radius and the period much easier to measure. Use a light, strong spring and plenty of space.
+
+
+**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Helical spring
+
+-   Rubber bung
+
+-   Ruler
+
+-   Stop clock
+
+-   Spring balance
+
+-   Visualiser or camera
+
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}}
+
+KS4: {{< fa star >}}
+
+KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+
+:::
+::::::
+:::::::
+
+### Silly putty
+
+Silly Putty (or one of its many copies) is great stuff, and you can find it in lots of toy shops. There are a couple of interesting kinds:
+
+(a) one that glows in the dark, especially after it has been exposed to ultraviolet; (b) one that changes colour when it's warmed.
+
+They have the same mechanical properties. Hold a ball of it by one side and it slowly sags; drop it and it bounces; hit it with a hammer and it shatters. Hold a piece in both hands and pull it sharply and it snaps, but pull it slowly and it stretches out into a long string.
+
+**Safety:** eye protection and a safety screen against flying fragments. Only use short-wave UV lamps if the direct radiation is screened from people's eyes by glass or something opaque.
+
+### Why there's a limit to how big things can be
+
+**(a) Animals.** J. B. S. Haldane's famous essay *On Being the Right Size* (1926) makes the key point: if you double an animal's size, its weight goes up eight times but the cross-section of its leg bones only four times, so the stress in the bones doubles. Large land animals need disproportionately thick legs, and there is a limit. Ask what animals might look like on a planet with a much larger or smaller $g$, and whether a long-necked animal like a giraffe or a sauropod would faint if it raised its head too fast.
+
+Bone is remarkably strong in compression: its breaking stress is roughly 170 MPa, around a third of that of mild steel. Students can test a cleaned chicken bone in compression, clamped upright with masses added to a small platform on top. **Safety:** eye protection, and screens against flying splinters.
+
+**(b) Mountains.** The same argument sets a limit on the height of mountains. The stress at the base of a column of rock is $h\rho g$, and when that exceeds what the rock can bear, the base crumbles or flows. Weisskopf turned this into a famous estimate of the maximum height of a mountain on Earth from fundamental constants [@weisskopf1975]. In the lab, a column of damp sand under a tin lid, loaded with masses until it fails at the bottom, or a jelly pushed slowly upwards out of a tube until it slumps, both show the idea.
+
+**Theory:** the stress at the bottom of a column of height $h$ and density $\rho$ is $$\sigma = h\rho g$$ so the tallest column that can stand is $h_{\max} = \sigma_{\text{break}}/\rho g$. With a crushing strength of about $2 \times 10^8$ Pa and a density of $2700$ kg m⁻³, a granite column could be about 7.5 km tall.
+
+::: {.content-visible when-profile="plain"}
+:::: {.callout-tip .plain-terms collapse="true" icon="false"}
+## In plain terms
+
+**The idea.** The bottom of a tall column holds up the weight of everything above it. The taller it is, the bigger the pressure at the base, until the material crushes. That puts a limit on how tall a mountain (or an animal) can be.
+
+**Watch out for.** Students think a thicker column could be built higher. Thickness doesn't help: both the weight and the area scale together, so only the height matters.
+
+**Teaching it.** Ask why there are no mountains much taller than Everest on Earth, but there's a 22 km volcano on Mars, where gravity is weaker. Then make the sand column.
+
+**Some numbers.** Granite crushes at about 200 MPa. A column $2\times10^8 / (2700 \times 9.8) \approx 7.5$ km tall crushes its own base. On Mars, with $g = 3.7$ N/kg, it could be about 20 km.
+
+[*AI has been used to help make this a readable and sensible summary for non-specialists.*]{.plain-terms-note}
+::::
+:::
+
+
+**Idea from:** J. B. S. Haldane, "On Being the Right Size" (1926); V. F. Weisskopf, "Of Atoms, Mountains, and Stars: A Study in Qualitative Physics", *Science* [@weisskopf1975].
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Sand
+
+-   Water
+
+-   Masses
+
+-   Tin lid
+
+-   Chicken bone
+
+-   Jelly
+
+-   Safety goggles and safety screen
+
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}}
+
+KS4: {{< fa star >}}
+
+KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+
+:::
+::::::
+:::::::
+
+### A metre-scale strain gauge
+
+A commercial strain gauge is a zigzag of fine wire whose resistance rises when it is stretched. You can make a giant one. Clamp one end of about 2 m of thin resistance wire (nichrome or constantan) to the bench, run the other end over a pulley and hang a mass hanger from it. Measure the resistance between two contacts as far apart as you can, using a sensitive meter (or a small known current and a millivoltmeter). Add load and the resistance creeps up, because the wire gets longer and thinner.
+
+Keep the current small so that heating doesn't swamp the effect, and keep the load well within the elastic region so the wire springs back. With a sixth-form group, ask them to predict the fractional change in resistance from the strain and compare.
+
+**Safety:** resistance wire carrying a large current can get hot enough to burn; keep currents low.
+
+
+**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Nichrome wire (2m)
+
+-   Set of weights
+
+-   G clamp
+
+-   Bench pulley
+
+-   Ruler
+
+-   Ohmmeter or voltmeter and microammeter
+
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}}
+
+KS4: {{< fa star >}}
+
+KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+
+:::
+::::::
+:::::::
+
+### Hooke's law with sweets
+
+Sweets make a stretching practical more memorable than springs, and they behave more interestingly. Strawberry laces work well: hang a pair side by side (or one tied into a loop) from the arm of a clamp stand, with a metre rule held vertically in the clamp beside them, and load them 10 g at a time. Dried apple rings are tougher and need 100 g steps.
+
+The graphs are worth the mess. A lace stretches in proportion to the load for a while, then starts to creep and deform permanently, so loading and unloading give different curves. A-level students can measure the diameter of a lace with callipers, work out stress and strain, and estimate a Young modulus for confectionery; there's a link to food science and product testing.
+
+**Safety:** nothing used in the lab gets eaten.
+
+::: {.content-visible when-profile="plain"}
+:::: {.callout-tip .plain-terms collapse="true" icon="false"}
+## In plain terms
+
+**The idea.** Pull a sweet lace gently and it stretches and springs back. Pull it further and it stays stretched: it has changed shape permanently. Most materials do both, and the graph shows where one changes to the other.
+
+**Watch out for.** Students think Hooke's law applies to everything. It only describes the first, straight part of the graph.
+
+**Teaching it.** Let students predict the shape of the graph first. Then let them eat the experiment, as long as it's a food-safe lab!
+
+**Some numbers.** A 3 mm-diameter lace that stretches 2 cm in 20 cm under 0.3 N has a Young modulus of about $(0.3 / 7\times10^{-6}) / 0.1 \approx 0.4$ MPa, much softer even than rubber.
+
+[*AI has been used to help make this a readable and sensible summary for non-specialists.*]{.plain-terms-note}
+::::
+:::
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Strawberry laces or dried apple rings
+-   Clamp stand
+-   Metre rule
+-   10 g and 100 g masses and hangers
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS4: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+:::
+::::::
+:::::::
+
+**See also:** [Isaac Physics worksheet](https://isaacphysics.org/).
+
+### Compressing a marshmallow
+
+Hooke's law isn't just about stretching. Sit a giant marshmallow in the bottom of a plastic cup, rest a second, identical cup inside the first on top of it, and add 100 g masses into the top cup one at a time. The marshmallow's thickness is the gap between the two cups' rims, measured with a ruler.
+
+Some marshmallows give a straight line for the first few loads, some don't, so it's worth testing a bag before the lesson. Filling the whole base of the cup with marshmallow (trim pieces to fill the gaps) gives more consistent results. Once compressed, a marshmallow doesn't fully recover, so each repeat needs a fresh one, which is itself a good discussion of elastic and plastic behaviour. Foam or sponge offcuts work as a non-food alternative.
+
+::: {.content-visible when-profile="plain"}
+:::: {.callout-tip .plain-terms collapse="true" icon="false"}
+## In plain terms
+
+**The idea.** Pushing a marshmallow down is the opposite of stretching a band, but it follows the same pattern: small loads squash it in proportion, bigger ones squash it permanently.
+
+**Watch out for.** Students think squashing and stretching are different kinds of physics. They aren't: both are elastic, then plastic.
+
+**Teaching it.** Ask students to predict whether doubling the load doubles the squash. Then test, using a fresh marshmallow each time.
+
+**Some numbers.** A 3 cm-tall marshmallow squashed by 5 mm under 200 g has a stiffness of about $2/0.005 = 400$ N/m, about ten times stiffer than a typical lab spring.
+
+[*AI has been used to help make this a readable and sensible summary for non-specialists.*]{.plain-terms-note}
+::::
+:::
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Giant marshmallows (or foam blocks)
+-   Pairs of plastic cups
+-   100 g masses
+-   Ruler
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS4: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS5: {{< fa star >}} {{< fa star >}}
+:::
+::::::
+:::::::
+
+**Idea from:** James de Winter. More: [IOP Spark](https://spark.iop.org/).
+
+### Shear in a pile of cards
+
+Push sideways on the top of a pack of cards or a thick paperback: each layer slides a little over the one below. A stack of slotted masses on a loose rod twisted at the top shows torsion the same way, with each mass turning a little less than the one above. For torsion you can also roll out a sausage of plasticine, or clamp a metre rule at one end, and twist the free end; or just twist your own forearm. It's worth pointing out that shear turns up all the time in machines and buildings.
+
+**Theory:** Shear stress makes planes of material slide over one another; torsion is shear produced by twisting.
+
+::: {.content-visible when-profile="plain"}
+:::: {.callout-tip .plain-terms collapse="true" icon="false"}
+## In plain terms
+
+**The idea.** Shear is what happens when you push the top of something sideways while the bottom stays put. Layers slide over each other, as cards in a pack do. Twisting does the same thing in a circle.
+
+**Watch out for.** Students think materials can only be stretched or squashed. Shear is the third way, and it's how most things actually break.
+
+**Teaching it.** Hand out packs of cards and paperbacks. Ask students to draw how each layer has moved.
+
+**Some numbers.** Push the top of a 3 cm thick paperback 6 mm sideways and the shear strain is $6/30 = 0.2$, which is enormous for steel but easy for a book.
+
+[*AI has been used to help make this a readable and sensible summary for non-specialists.*]{.plain-terms-note}
+::::
+:::
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Pack of cards or thick paperback
+-   Slotted masses and a rod
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS4: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+:::
+::::::
+:::::::
+
+**Idea from:** @sutton1938, demonstration M-65.
+
+### How bouncy is a ball?
+
+Drop balls onto a hard surface from a measured height and measure the rebound height, filming against a metre rule with a phone in slow motion. Compare a glass marble, a steel ball on steel, a squash ball, a tennis ball.
+
+**Theory:** The coefficient of restitution is $e = \sqrt{h_{\text{bounce}}/h_{\text{drop}}}$. It measures how much kinetic energy is kept in the collision.
+
+::: {.content-visible when-profile="plain"}
+:::: {.callout-tip .plain-terms collapse="true" icon="false"}
+## In plain terms
+
+**The idea.** When a ball bounces, some of its energy is lost as heat and sound. The higher it bounces back compared with where it started, the less energy it has lost. The coefficient of restitution measures this: 1 means a perfect bounce, 0 means a 'splat'.
+
+**Watch out for.** Students think heavy balls bounce higher. Mass doesn't matter much: what the ball and floor are made of does.
+
+**Teaching it.** Let groups test balls of their choice and rank them. A squash ball, warm and cold, is a good extra.
+
+**Some numbers.** A tennis ball dropped from 1 m that bounces to 55 cm has $e = \sqrt{0.55} \approx 0.74$, and keeps 55% of its kinetic energy.
+
+[*AI has been used to help make this a readable and sensible summary for non-specialists.*]{.plain-terms-note}
+::::
+:::
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Assorted balls
+-   Hard surface (steel plate, tile)
+-   Metre rule
+-   Phone for slow-motion video
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS4: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+:::
+::::::
+:::::::
+
+**Idea from:** @sutton1938, demonstration M-69.
+
+### A marble that keeps on bouncing
+
+Drop a glass marble about 1 cm across from a height of about 30 cm onto the concave face of a thick glass telescope mirror blank (about 20 cm across, 3–4 cm thick, unpolished is fine). It goes on bouncing for around 25 seconds, the curve keeping it near the centre. Compare it with the same marble dropped on the bench, a tile and a block of wood.
+
+**Theory:** Glass on glass is very nearly a perfectly elastic collision: very little kinetic energy is lost to sound, heat or permanent deformation in each bounce, because both surfaces are hard and spring back fully. A thin or soft surface absorbs much more energy.
+
+::: {.content-visible when-profile="plain"}
+:::: {.callout-tip .plain-terms collapse="true" icon="false"}
+## In plain terms
+
+**The idea.** Glass on glass is very hard on hard, so the surfaces hardly squash and spring back almost perfectly. Very little energy is lost each bounce, so the marble bounces for a long time.
+
+**Watch out for.** Students think rubber balls are the bounciest. A steel or glass ball on a hard surface beats them easily.
+
+**Teaching it.** Drop the marble on the bench and then on the mirror blank, and ask why there's such a difference.
+
+**Some numbers.** If each bounce keeps 98% of the height, a 30 cm drop is still bouncing 2 cm high after about 135 bounces.
+
+[*AI has been used to help make this a readable and sensible summary for non-specialists.*]{.plain-terms-note}
+::::
+:::
+
+**Safety:** Eye protection in case the marble chips.
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Glass marble
+-   Thick concave mirror blank, about 20 cm diameter
+-   Tiles, wood and other surfaces for comparison
+-   Stopwatch
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS4: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+:::
+::::::
+:::::::
+
+**Idea from:** *A Potpourri of Physics Teaching Ideas*, ed. Donna A. Berry (AAPT, 1987), a collection of notes from *The Physics Teacher*.
+
+
+### Cleaving a crystal
+
+Hold the sharp edge of a single-edged razor blade on a large calcite crystal, parallel to one of its existing faces, and give the back of the blade a sharp, light tap with a small hammer or a block of wood. The crystal splits cleanly along a flat plane. If students ask why the angle matters, try it at the wrong angle: the crystal just crumbles.
+
+**Theory:** Calcite's atoms are arranged in a regular lattice with planes of weaker bonding between them. A sharp tap along one of those planes separates the crystal neatly; any other direction has to break strong bonds and gives a ragged break. Cleavage is good evidence for the regular arrangement of particles inside a crystal.
+
+::: {.content-visible when-profile="plain"}
+:::: {.callout-tip .plain-terms collapse="true" icon="false"}
+## In plain terms
+
+**The idea.** A crystal is made of particles stacked in a regular pattern. Tap it along the pattern and it splits neatly, like a pack of cards cut between cards.
+
+**Watch out for.** Students think a bigger force works better. A heavy blow with a screwdriver just shatters the crystal; the skill is in the angle, not the force.
+
+**Teaching it.** Let students examine the new faces. Ask why they are always at the same angles to each other.
+
+**Some numbers.** Calcite cleaves into rhombohedra with faces at 75° and 105° to each other.
+
+[*AI has been used to help make this a readable and sensible summary for non-specialists.*]{.plain-terms-note}
+::::
+:::
+
+**Safety:** Eye protection. Keep fingers away from the blade.
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Large calcite crystals
+-   Single-edged razor blade
+-   Small hammer or wooden block
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS4: {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS5: {{< fa star >}} {{< fa star >}}
+:::
+::::::
+:::::::
+
+**Adapted from:** *Nuffield Physics: Guide to Experiments I* (Nuffield Foundation), experiment 9.
+
+### Practicum: Humpty Dumpty
+
+This is a *practicum* (see *Exploratories and practicums* in the Scientific Enquiry chapter): the whole class must agree on one prediction, and you pick who explains it.
+
+**The challenge:** A mass hangs on a spring, held up so the spring is unstretched, then released. Place an egg underneath so that the falling mass just touches it, but doesn't smash it.
+
+**What the class may measure:** The spring constant (from the extension produced by known loads) and the mass.
+
+**Setting it up:** Tie the mass up at its release position with thread and burn or cut the thread to release it. Carbon paper on the base of the mass shows whether it actually touched the egg.
+
+**Theory:** Released from rest with the spring unstretched, the mass falls until all its lost gravitational energy is stored in the spring: $mgx = \tfrac{1}{2}kx^2$, so the lowest point is $x = 2mg/k$ below the release point, twice the equilibrium extension.
+
+::: {.content-visible when-profile="plain"}
+:::: {.callout-tip .plain-terms collapse="true" icon="false"}
+## In plain terms
+
+**The idea.** As the mass falls, it loses gravitational energy and the spring stores it. The mass stops when all the lost energy is in the spring. It falls twice as far as where it would rest if you'd lowered it gently, and then bounces back up.
+
+**Watch out for.** Students think the mass will stop at the equilibrium point, where it would hang if lowered slowly. Dropping it takes it twice as far.
+
+**Teaching it.** Get groups to calculate where to put the egg, then do the test. The carbon paper decides arguments.
+
+**Some numbers.** A 200 g mass on a 20 N/m spring falls $x = 2mg/k = 2 \times 0.2 \times 9.8 / 20 \approx 20$ cm before stopping.
+
+[*AI has been used to help make this a readable and sensible summary for non-specialists.*]{.plain-terms-note}
+::::
+:::
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Spring and retort stand with clamps
+-   Hooked mass and balance
+-   Thread and scissors to release it
+-   Carbon paper on the bottom of the mass
+-   Egg (and spares) on a lab jack or blocks
+-   Metre rules
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}}
+
+KS4: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+:::
+::::::
+:::::::
+
+**Idea from:** George Amann, *Exploring Physics in the Classroom: an AAPT/PTRA Manual* (AAPT, 2005); practicum developed by Jon Barber.

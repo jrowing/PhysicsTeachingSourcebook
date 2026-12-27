@@ -1,0 +1,1387 @@
+---
+title: "Gravity"
+format: html
+---
+
+## Basic Theory
+
+### Gravitational Force
+
+Newton's law of gravitation: $$
+F = \frac{G m_1 m_2}{r^2}
+$$ where $F$ is the force between two masses $m_1$ and $m_2$ (kg) whose centres are a distance $r$ apart, and $G = 6.67 \times 10^{-11}$ N m² kg⁻² is the gravitational constant.
+
+### Gravitational Field Strength ($g$)
+
+-   The **gravitational field strength** is the force per unit mass: $$
+    g = \frac{F}{m}
+    $$
+-   Near the Earth's surface, $g \approx 9.8$ N kg⁻¹, which is the same as 9.8 m s⁻².
+-   It points towards the mass causing the field.
+
+### Gravitational Field Due to a Point Mass
+
+$$
+g = \frac{GM}{r^2}
+$$ Where: - $M$ = mass creating the field (kg) - $r$ = distance from the centre of the mass (m)
+
+### Gravitational Potential ($\phi$)
+
+-   The **gravitational potential** at a point is the work done per unit mass to bring a small mass from infinity to that point: $$
+    \phi = -\frac{GM}{r}
+    $$
+-   It's negative because the field does the work: you'd have to put energy in to take the mass back out to infinity.
+
+### Relationship Between $g$ and $\phi$
+
+$$
+g = -\frac{d\phi}{dr}
+$$
+
+The field strength is minus the potential gradient: $g = -\dfrac{d\phi}{dr}$.
+
+### Potential Energy in a Gravitational Field
+
+-   The gravitational potential energy of a mass $m$ a distance $r$ from the centre of a mass $M$ is $$
+    E_p = m\phi = - \frac{GMm}{r}
+    $$
+
+### Escape Velocity
+
+-   The **escape velocity** is the minimum launch speed needed to escape completely from a planet's field without any further push: $$
+    v_e = \sqrt{\frac{2GM}{R}}
+    $$ where $R$ is the radius of the planet.
+
+### Orbits and Circular Motion
+
+-   For a satellite orbiting a mass $M$ at radius $r$, gravity provides the centripetal force: $$
+    \frac{mv^2}{r} = \frac{GMm}{r^2} \quad \Rightarrow \quad v = \sqrt{\frac{GM}{r}}
+    $$
+
+-   The orbital period is $$
+    T = \frac{2\pi r}{v} = 2\pi \sqrt{\frac{r^3}{GM}}
+    $$ so $T^2 \propto r^3$, Kepler's third law.
+
+### Uniform Gravitational Field Approximation
+
+-   Close to the Earth's surface $g$ is almost constant, so we can use $W = mg$ for weight and $\Delta E_p = mg\Delta h$ for changes in potential energy.
+
+### Summary Table
+
+| Quantity | Formula | Description |
+|-------------------|-----------------------|------------------------------|
+| Gravitational force | $F = G \frac{m_1 m_2}{r^2}$ | Force between two masses |
+| Gravitational field strength | $g = \frac{F}{m} = \frac{GM}{r^2}$ | Force per unit mass |
+| Gravitational potential | $\phi = -\frac{GM}{r}$ | Work done per unit mass |
+| Potential energy | $U = m\phi = -\frac{GMm}{r}$ | Energy of mass in the field |
+| Escape velocity | $v_e = \sqrt{\frac{2GM}{R}}$ | Minimum speed to escape gravitational pull |
+| Orbital velocity | $v = \sqrt{\frac{GM}{r}}$ | Speed for stable circular orbit |
+
+An object falling from rest falls a distance $h = \tfrac{1}{2}gt^2$ in a time $t$. The gravitational field strength at the Earth's surface is about 9.81 N kg⁻¹, which gives any mass an acceleration of 9.81 m s⁻². So, ignoring air resistance, a dropped object speeds up by about 10 m s⁻¹ every second.
+
+A projectile has a constant downward acceleration $g$ and, ignoring air resistance, a constant horizontal velocity. The horizontal and vertical motions are completely independent of each other.
+
+Some of the experiments use a constant head apparatus: just a way of keeping the water level above an outlet constant, so that the flow out of it stays steady.
+
+## Stories to enrich
+
+### Newton’s Apple and the Invisible Pull
+
+Newton's great step wasn't noticing that apples fall: it was realising that the pull making the apple fall might reach all the way to the Moon. He worked out that if gravity gets weaker with the square of the distance, the Moon, 60 Earth radii away, should fall towards the Earth 3600 times more slowly than an apple. He checked it against the Moon's orbit and found it "pretty nearly" agreed. The same law that dropped the apple kept the Moon going round.
+
+*Sources:* [@newtonproject_stukeley]
+
+### Cavendish’s “Weighing the Earth” Experiment
+
+In 1797–98 Henry Cavendish, a famously shy and wealthy recluse, measured the gravitational attraction between lead balls in a shed at the end of his garden in Clapham. He hung two small balls on the ends of a rod from a fine wire, brought two 160 kg balls up close to them, and measured the tiny twist of the wire through a telescope from outside the shed, so that his own body heat wouldn't make air currents. He described it as "weighing the world": he worked out that the Earth's density was about 5.5 times that of water. His results let later physicists calculate $G$.
+
+*Sources:* [@cavendish1798]
+
+### Einstein’s Elevator: Gravity as Curved Space
+
+In 1907 Einstein had what he called "the happiest thought of my life": someone falling freely off a roof wouldn't feel their own weight. If you were in a closed lift falling freely, everything would float around you, and no experiment you could do inside it would tell you whether you were falling or floating in deep space. Gravity and acceleration are indistinguishable. Eight years later that idea had grown into general relativity, in which gravity isn't a force at all but the curvature of spacetime.
+
+*Sources:* [@isaacson2007]
+
+### The Mystery of Mercury’s Orbit
+
+In 1859 Urbain Le Verrier, who had already discovered Neptune by calculating where it must be, found that Mercury's orbit didn't quite behave. The point where it comes closest to the Sun moves round a little each orbit, and after allowing for the pull of all the other planets, there was still 43 arcseconds a century left over. He predicted another planet, Vulcan, even closer to the Sun. People spent decades looking for it. In 1915 Einstein found that general relativity predicted exactly 43 arcseconds a century, with no Vulcan needed. He said he was beside himself with excitement for days.
+
+*Sources:* [@will2014]
+
+### The First Gravitational Wave Detection
+
+On 14 September 2015 the two LIGO detectors in the USA, 3000 km apart, both picked up a tiny ripple in spacetime from two black holes colliding 1.3 billion light years away. Each detector has two 4 km arms at right angles, and the wave changed their lengths by a few thousandths of the width of a proton. Einstein had predicted gravitational waves a hundred years earlier, but thought they'd be far too small ever to detect.
+
+*Sources:* [@abbott2016]
+
+### The Feather and the Hammer on the Moon
+
+At the end of the Apollo 15 moonwalk in 1971, David Scott held up a geologist's hammer and a falcon feather and dropped them together. With no air on the Moon, they hit the ground at the same time. "How about that," he said, "Mr Galileo was correct." The video is short and worth showing.
+
+*Sources:* [@nasa_hammer]
+
+### Black Holes: Gravity’s Ultimate Prison
+
+In 1783 the English clergyman John Michell worked out that a star big and dense enough would have an escape velocity bigger than the speed of light, so no light could get out: a "dark star". It was only in the 20th century, with general relativity, that black holes were taken seriously, and in 2019 the Event Horizon Telescope took the first picture of one, at the centre of the galaxy M87. Students can work out the radius a mass would have to be squashed into for its escape velocity to be $c$: for the Earth, it's about 9 mm.
+
+*Sources:* [@eht2019]
+
+### Galileo’s Tower of Pisa Experiment (Maybe)
+
+The story that Galileo dropped balls of different masses from the Leaning Tower of Pisa comes from his last student, Vincenzo Viviani, writing after Galileo's death, and Galileo himself never mentions it. But the Flemish engineer Simon Stevin really did drop two lead balls, one ten times heavier than the other, from a church tower in Delft in 1586, and found they landed together. Aristotle had said the heavier one should fall ten times faster.
+
+*Sources:* [@wiki_pisa]
+
+### The Earth-Moon Dance: Tides and Fields
+
+The Moon pulls harder on the side of the Earth nearest to it than on the centre, and harder on the centre than on the far side. So the oceans bulge out on the near side, towards the Moon, and on the far side too, away from it. As the Earth spins under the two bulges, most coasts get two high tides a day. When the Sun and Moon line up, at new and full moon, their effects add together and we get the biggest (spring) tides.
+
+*Sources:* [@noaa_tides]
+
+### The Pioneer Anomaly: Gravity’s Unexplained Pull?
+
+Pioneer 10 and 11, launched in the early 1970s, were found to be slowing down very slightly more than they should have been as they headed out of the solar system, by about a ten-billionth of $g$. For years people wondered whether our understanding of gravity was wrong. In 2012 a careful analysis showed it was caused by heat from the spacecraft's nuclear power source radiating more in one direction than the other, giving a tiny push. Newton was fine.
+
+*Sources:* [@turyshev2012]
+
+## Practical work and Demos
+
+### Gravity is weak
+
+Possibly the simplest demonstration in this book shows how weak gravity is compared with electromagnetism.
+
+Hold a pen at arm's length. That's it!
+
+The whole Earth is pulling the pen down, and the electromagnetic forces between your fingers and the pen easily hold it up. At A-level you can come back to this: the gravitational attraction between two protons is about $10^{-36}$ times the electrical repulsion between them. Electromagnetism dominates everyday life, while gravity dominates on astronomical scales, where objects are electrically neutral and the masses are enormous.
+
+### Groan Tube
+
+The groan tube is one of those toys that doubles as a physics demo. Turn it upside down and, mid-groan, drop it. In free fall the groan stops, and it starts again when you catch it. It's a great way to show that everything in free fall is weightless, including the little weight inside the tube that makes the noise.
+
+### Dropping Objects of Different Masses
+
+Drop a heavy object and a light one (a large and a small ball bearing, say) side by side. They land together. Ask students to predict first: lots of them won't expect it.
+
+### Coin and Paper Drop
+
+Drop a coin and a small piece of paper side by side: the coin wins. Then put the paper *on top of* the coin and drop them together, and the paper keeps up. The full set of drops is in the Friction chapter (*Coin and paper drop*).
+
+### Dropped vs. Launched Ball
+
+Push one ball off the edge of the bench while dropping another from the same height at the same moment (or use a commercial spring-loaded launcher). Listen: they land together. Horizontal motion doesn't affect vertical motion.
+
+### Inclined Plane with Trolley
+
+Measure the acceleration of a trolley down a slope with light gates, and compare it with $g\sin\theta$.
+
+### Fabric of space and time
+
+Stretch a sheet of Lycra over a frame, put a heavy ball in the middle, and roll marbles round it. They orbit, spiral in, or swing past and escape, depending on how fast you launch them. It's a model of a gravity well, not of curved spacetime itself (which needs gravity to make it work!), but students love it.
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Groan tube
+
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS4: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS5: {{< fa star >}}
+
+:::
+::::::
+:::::::
+
+### Mass on a String (Vertical Circle)
+
+Whirl a bung on a string in a vertical circle, with a spring balance or force sensor in the string. The tension is biggest at the bottom and smallest at the top, because at the bottom it has to support the weight as well as provide the centripetal force.
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Rubber bung
+-   String
+-   Spring balance or force sensor
+
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS4: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS5: {{< fa star >}}
+
+:::
+::::::
+:::::::
+
+### Free Fall Apparatus / Drop Timer
+
+An electromagnet holds a steel ball above a trapdoor. Switching off the magnet starts a timer and the ball hitting the trapdoor stops it. Measure the time for several heights and plot $h$ against $t^2$: the gradient is $g/2$.
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Electromagnet and steel ball
+-   Trapdoor and electronic timer
+-   Metre ruler
+
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS4: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS5: {{< fa star >}}
+
+:::
+::::::
+:::::::
+
+### Pearls in air
+
+(a) A classic demonstration of the parabolic path of a projectile. Push the glass part of a dropping pipette into some thin-walled rubber tubing and connect it to the tap. Pass the tubing through an old ticker timer, or over a vibration generator, so that it's squeezed and released many times a second.
+
+The jet comes out horizontally and curves down in a parabola, but the pulsing breaks it up into drops. Light it with a stroboscope and you can make the pearl-like drops stand still, or drift slowly along the jet. Looking at the positions of successive drops, you can see that the horizontal velocity stays constant while the vertical velocity increases. For a permanent record, mark the shadows of the drops on a screen behind, or photograph it. A truly beautiful demonstration.
+
+![Equal steps sideways, but 1 : 3 : 5 : 7 downwards.](images/pearls-parabola.png){fig-align="center" width="60%" fig-alt="Drops along a parabola, equally spaced horizontally and further and further apart vertically."}
+
+**Safety:** warn students before using a stroboscope or flashing lights, and let anyone with photosensitive epilepsy or migraine leave if they want to.
+
+
+**Idea from:** [*Showing Physics* 17.13: Floating pearls](https://interactivetextbooks.tudelft.nl/showthephysics/demos/demo46/demo46.html), TU Delft.
+
+**Theory:** since $h = \tfrac{1}{2}gt^2$ and $s = vt$, the path of the jet is $$h = \frac{g s^2}{2v^2}$$ where $s$ is the horizontal distance, $h$ the vertical drop and $v$ the horizontal velocity of the jet: a parabola.
+
+::: {.content-visible when-profile="plain"}
+:::: {.callout-tip .plain-terms collapse="true" icon="false"}
+## In plain terms
+
+**The idea.** Each drop leaves the nozzle with the same sideways speed, then falls under gravity. Sideways it travels steadily; downwards it speeds up. Put those together and every drop follows the same curve, a parabola.
+
+**Watch out for.** Students think a projectile slows down sideways as it falls. Its horizontal speed stays the same.
+
+**Teaching it.** Show the jet under ordinary light first, then switch on the strobe. Ask what the 'frozen' drops tell us.
+
+**Some numbers.** A jet leaving at 1 m/s falls $g s^2 / 2v^2 = 9.8 \times 0.04 / 2 \approx 0.2$ m in its first 20 cm sideways.
+
+[*AI has been used to help make this a readable and sensible summary for non-specialists.*]{.plain-terms-note}
+::::
+:::
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Dropping pipette and thin-walled rubber tubing
+-   Tap and sink or tray
+-   Vibration generator and signal generator (or an old ticker timer)
+-   Stroboscope
+-   Screen
+
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}}
+
+KS4: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+
+:::
+::::::
+:::::::
+
+### Slowing gravity down, as Galileo did
+
+Falling objects move too fast to time by hand, so Galileo slowed the motion down by rolling balls down a gentle slope, "diluting" gravity. His inclined plane is in the Museo Galileo in Florence.
+
+**(a) On the bench.** Roll a marble down a long, shallow ramp (plastic electrical trunking on a strip of wood makes an excellent track) and time it over measured distances. Students can repeat Galileo's discovery that the distance is proportional to the time squared. For accurate values of $g$, use a glider on a tilted air track instead: there's no rolling to complicate things.
+
+**(b) Across the lab.** For a bigger version, stretch a wire diagonally across the room from high on one wall to low on the other, and let a small cup hung from a pulley wheel run down it. The times are long enough to measure easily.
+
+**Theory:** on a frictionless slope at angle $\theta$ the acceleration is $g\sin\theta$, so $s = \tfrac{1}{2}g\sin\theta\,t^2$. A solid ball rolling without slipping accelerates at only $\tfrac{5}{7}g\sin\theta$, because some energy goes into spinning it. For such small slopes, find $\sin\theta$ from the measured height and length of the track rather than with a protractor.
+
+
+**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Wooden ramp and track or plastic tube
+
+-   Marble
+
+-   Stop
+
+-   Ruler
+
+-   Wire
+
+-   Cup and pulley wheel
+
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}}
+
+KS4: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS5: {{< fa star >}}
+
+
+:::
+::::::
+:::::::
+
+### Vertical acceleration & "Jupiwater"
+
+You can get a feel for the size of $g$ by putting a small object, such as a ball bearing, on your palm and moving your hand down. If your hand accelerates downwards at less than $g$, the ball stays on it; if it accelerates faster than $g$, the ball is left behind. Compare it with going over the top of a loop on a roller coaster, or in a car going over a humpback bridge: go too fast and you leave your seat.
+
+### Two balls joined by elastic: what happens when you let go?
+
+Tie two balls together with a length of elastic. Hold the top ball so the other hangs below it, stretching the elastic, and ask the class what will happen to the gap between them when you let go. Try equal masses first, then unequal ones, with the heavier ball on top and then underneath. Slow-motion video settles the arguments.
+
+**Theory:** while the elastic is stretched, it pulls the top ball down and the bottom ball up, so at first the top one accelerates at more than $g$ and the bottom one at less: the gap closes. Once the elastic goes slack, both simply fall at $g$. Throughout, the centre of mass of the pair falls at exactly $g$, whatever the masses.
+
+::: {.content-visible when-profile="plain"}
+:::: {.callout-tip .plain-terms collapse="true" icon="false"}
+## In plain terms
+
+**The idea.** While the elastic is stretched, it pulls the balls towards each other, so the top one falls faster than normal and the bottom one slower. They close up. After that, with the elastic slack, they both fall normally. Their middle point falls at exactly the normal rate throughout.
+
+**Watch out for.** Students expect the balls to stay the same distance apart because 'everything falls at the same rate'. That's only true if nothing else pulls on them.
+
+**Teaching it.** Film it in slow motion and play it back frame by frame. Then ask what would happen in orbit.
+
+**Some numbers.** If the elastic pulls with 2 N on two 100 g balls, the top one starts at $9.8 + 20 = 29.8$ m/s² and the bottom at $9.8 - 20 = -10.2$ m/s² (briefly moving up).
+
+[*AI has been used to help make this a readable and sensible summary for non-specialists.*]{.plain-terms-note}
+::::
+:::
+
+
+**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Two power balls
+
+-   Piece of elastic
+
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}}
+
+KS4: {{< fa star >}}
+
+KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+
+:::
+::::::
+:::::::
+
+### Falling can and water - what happens?
+
+Drill a small hole (2 or 3 mm across) in the bottom of a tin can. Put your finger over it, fill the can with water and drop it: the water stays in.
+
+That's what you'd expect, since everything falls with the same acceleration if we ignore air resistance. Now let the water start pouring out of the hole before you drop the can. What happens? If the water kept pouring out of the falling can, it would have to be accelerating faster than $g$.
+
+Which it can't! The can and the water both fall with acceleration $g$, so the water stops coming out the moment you let go, and there's as much in the can when it lands as when you dropped it.
+
+
+**Idea from:** [*Showing Physics* 17.9: Dropping balls and bottles](https://interactivetextbooks.tudelft.nl/showthephysics/demos/demo18/demo18.html), TU Delft.
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Bowl or bucket
+
+-   Tin can with hole
+
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}}
+
+KS4: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+
+:::
+::::::
+:::::::
+
+### Why does a stream of water get thinner?
+
+Turn on a tap gently so a smooth stream falls into the sink, and look at its shape: it narrows as it falls. Ask why. The water speeds up as it falls, but the same volume of water has to pass every level each second (none disappears on the way down), so where it's moving faster the stream must be thinner. It's a good, everyday example of the continuity equation: flow rate = cross-sectional area × speed.
+
+
+**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Water tap
+
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}}
+
+KS4: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+
+:::
+::::::
+:::::::
+
+### The slinky whose bottom doesn't fall
+
+Hold a Slinky by its top coil and let it hang, stretched out under its own weight. Let go of the top. The top races down, gathering coils as it goes, but the bottom of the spring stays exactly where it was, hanging in mid-air, until the collapsing top reaches it. Only then does the whole bunched-up spring fall.
+
+![The bottom waits for the top to arrive.](images/slinky-drop.png){fig-align="center" width="68%" fig-alt="Four pictures of a falling Slinky: the top collapses while the bottom stays at the same height."}
+
+The bottom coils were held up by the tension in the spring just above them. That tension doesn't change until the news that the top has been released travels down the spring, so until then the bottom stays put. Meanwhile the spring's centre of mass falls at $g$ from the very start. It's far clearer in slow-motion video. (Keith Gibbs credits this idea to Martin.)
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Slinky
+-   Phone or camera with slow-motion video
+
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS4: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS5: {{< fa star >}}
+
+:::
+::::::
+:::::::
+
+**Idea from:** [*Showing Physics* 19.13: Falling spring](https://interactivetextbooks.tudelft.nl/showthephysics/demos/demo96/demo96.html), TU Delft.
+
+### Monkey and hunter
+
+A monkey hangs from a branch in the jungle. A hunter aims his rifle straight at it. The monkey, being fairly clever, reasons that if it lets go of the branch at the moment the bullet leaves the barrel, the bullet will pass over its head. The hunter fires, the monkey lets go, and the bullet hits it right between the eyes. It was clever, but it had forgotten its physics.
+
+The "monkey and hunter" experiment shows why: the bullet and the monkey both fall with the same acceleration, so they fall by the same distance in the same time.
+
+Clamp an electromagnet about 0.5 m above the bench, and clamp a blowpipe horizontally, pointing straight at it. Put a marble in the blowpipe and stretch a thin strip of aluminium foil across the mouth of the pipe. Wire the foil in series with the electromagnet and a d.c. supply.
+
+![The monkey and hunter: the marble and the falling lid always meet.](images/monkey-hunter.png){fig-align="center" width="75%" fig-alt="A blowpipe aimed at a tin lid held by an electromagnet. The marble follows a curved path and hits the lid, which has fallen the same distance."}
+
+Switch on and hang a tin lid from the electromagnet, with the blowpipe pointing at its centre. Blow sharply down the pipe: the marble shoots out, breaks the foil, and the lid starts to fall at the same moment. The marble falls at the same rate as the lid and hits it before either reaches the bench, whatever speed you blow it at (as long as it gets there before the bench).
+
+
+**Idea from:** *A Potpourri of Physics Teaching Ideas*, ed. Donna A. Berry (AAPT, 1987), a collection of notes from *The Physics Teacher* ("The hunter and the monkey").
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Electromagnet and low-voltage d.c. supply
+-   Blowpipe and marble
+-   Tin lid
+-   Aluminium foil
+-   Clamp stands
+-   Tray or cushion to catch the marble
+
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS4: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS5: {{< fa star >}}
+
+:::
+::::::
+:::::::
+
+### Dropping books and paper - air resistance and drag
+
+A nice sequence on air resistance. Stop after each step and ask the class to predict what happens next.
+
+(a) Drop a sheet of paper. It falls slowly because of air resistance.
+
+(b) Crumple it into a ball. Same mass, much less air resistance, so it falls much faster.
+
+(c) Put a flat sheet of paper on top of a book and drop them together. The book keeps the air off the paper, and they fall together.
+
+(d) Put the paper underneath the book. They still fall together.
+
+(e) Finally, drop a ream of loose paper. All the sheets fall together.
+
+Instead of (c) and (d) you can use a metal disc with a paper disc of the same size on top of it or underneath.
+
+If you haven't got a vacuum pump, these do the job of the traditional guinea and feather tube.
+
+To extend it:
+
+(i) make paper helicopters and investigate how they fall
+
+(ii) make simple parachutes from paper cones and investigate them
+
+### Galileo inclined planes
+
+A lovely variation of Galileo's diluted gravity. Take a bicycle wheel without its spokes and hold it vertically. Stretch a set of wires from the top of the rim to different points around it, and thread a bead onto each. Let all the beads go from the top together: they stay on a circle as they slide, and they all reach the rim at the same moment.
+
+### Falling through the Earth
+
+A related puzzle: if you dug a straight frictionless tunnel through the Earth between any two places, an object dropped in would reach the other end in about 42 minutes, whatever the length of the tunnel. (It's an idealised situation, of course, ignoring friction, air and the fact that the Earth's density isn't uniform.) It would make a wonderfully quick transport system. It's simple harmonic motion, and students often find it hard to accept that the acceleration is zero at the middle of the trip.
+
+### Guinea and feather tube
+
+The classic demonstration of air resistance and the constancy of $g$. Put a small feather and a coin into a glass tube about 1 m long and 5 cm across, and close both ends with bungs, one with a metal tube through it. Connect it to a vacuum pump. Turn the tube over: the coin falls much faster than the feather. Pump the air out and try again: they fall together.
+
+The video of David Scott dropping the hammer and feather on the Moon shows the same thing. Point out that there's no air on the Moon but there is gravity, about a sixth of the Earth's. Students often think that no air means no gravity.
+
+
+**Idea from:** a classic lecture demonstration; see [UT Austin Lecture Demos 1C20.10: Penny and Feather](https://lecturedemos.ph.utexas.edu/demo/7).
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Glass tube with two bungs, one fitted with a metal tube
+-   Coin and small feather
+-   Vacuum pump and pressure tubing
+
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS4: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS5: {{< fa star >}}
+
+:::
+::::::
+:::::::
+
+### A leaking can that stops leaking when dropped
+
+Make a hole in the side of a can or plastic cup near the bottom. Fill it with water, with a finger over the hole, then remove your finger: a jet squirts out. Now drop the can (onto a cushion, or into a bucket). While it falls, the jet stops.
+
+**Theory:** the pressure in a liquid at depth $h$ is $p = h\rho g$. The pressure pushing the water out comes from the weight of the water above. In free fall the can and the water accelerate together, so the water presses on nothing: the effective $g$ inside the can is zero, there's no pressure difference, and no water comes out.
+
+::: {.content-visible when-profile="plain"}
+:::: {.callout-tip .plain-terms collapse="true" icon="false"}
+## In plain terms
+
+**The idea.** Water squirts out of a hole because of the weight of water above it, pressing down. If the can and water fall together, the water no longer presses down on itself, so there's no pressure to push it out of the hole.
+
+**Watch out for.** Students think gravity 'switches off' in free fall. It's still acting; the water and can are just falling together.
+
+**Teaching it.** Drop the can over a bucket and film in slow motion. The stream disappears instantly.
+
+**Some numbers.** Water 15 cm deep pushes out of the hole at about $\sqrt{2gh} = \sqrt{2 \times 9.8 \times 0.15} \approx 1.7$ m/s. In free fall: zero.
+
+[*AI has been used to help make this a readable and sensible summary for non-specialists.*]{.plain-terms-note}
+::::
+:::
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Tin can with hole near the bottom
+
+-   Water
+
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}}
+
+KS4: {{< fa star >}}
+
+KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+
+:::
+::::::
+:::::::
+
+**Idea from:** [*Showing Physics* 17.9: Dropping balls and bottles](https://interactivetextbooks.tudelft.nl/showthephysics/demos/demo18/demo18.html), TU Delft.
+
+### A floating block in a bouncing jar
+
+Hang a jar about half full of water from a long spring, with a small block of wood (or a weighted drinking straw) floating in it, and mark the water level on the block. Pull the jar down and let go so it bounces up and down on the spring. However the jar accelerates, the block floats at exactly the same depth.
+
+**Theory:** how deep a block floats depends on the balance between its weight and the upthrust, which equals the weight of water it displaces. When the jar accelerates, the effective "gravity" inside it changes, but it changes for the block and for the water in exactly the same proportion, so the balance point doesn't move.
+
+In an accelerating box, everything behaves as if gravity had a different strength. Bouncing the jar on its spring is like visiting a planet whose gravity keeps changing. That equivalence is the starting point of Einstein's general relativity. (Keith Gibbs credits this idea to Martin.)
+
+::: {.content-visible when-profile="plain"}
+:::: {.callout-tip .plain-terms collapse="true" icon="false"}
+## In plain terms
+
+**The idea.** A block floats where the water it pushes aside weighs the same as the block. When the jar speeds up or slows down, the block and the water both feel 'heavier' or 'lighter' by the same proportion, so the balance doesn't change, and the block stays at the same depth.
+
+**Watch out for.** Students expect the block to bob up and down with the jar. It doesn't, which shows floating depends on density, not on how strong gravity is.
+
+**Teaching it.** Ask what would happen to a floating ship on a planet with twice the gravity. Then show the jar.
+
+**Some numbers.** A block floating at 70% depth on Earth would float at 70% depth on the Moon or Jupiter too.
+
+[*AI has been used to help make this a readable and sensible summary for non-specialists.*]{.plain-terms-note}
+::::
+:::
+
+
+**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Jar
+
+-   Water
+
+-   Wooden block
+
+-   Helical spring
+
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS4: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+
+:::
+::::::
+:::::::
+
+### Two tennis balls, one full of water
+
+Use a syringe and a fine needle to fill one tennis ball completely with water (the rubber seals itself when you pull the needle out). Pass it round with an ordinary tennis ball and let students feel how much heavier it is. Then drop the two together from the same height: they land together. Their masses are very different, but their accelerations are the same.
+
+
+**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Two tennis balls
+
+-   Water
+
+-   Syringe
+
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS4: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS5: {{< fa star >}}
+
+
+:::
+::::::
+:::::::
+
+### Projectiles from pop-up toys
+
+The cheap rubber "pop-up" toys that you squash onto the bench, which then leap into the air a moment later when their sucker releases, make excellent projectiles, as Colin Siddons pointed out in *Experiments in Physics*. Each toy has the same spring every time, so its launch speed is roughly constant, and students can investigate how the range and the height reached depend on the launch angle. Launch them from tilted ramps (a strip of sandpaper or a pin through tape stops them slipping) and measure where they land. It works well as an investigation for students aged 14 to 18.
+
+**Theory:** launched at speed $u$ and angle $\theta$, a projectile returns to launch height after $$t = \frac{2u\sin\theta}{g},$$ having travelled a horizontal distance $$R = u\cos\theta \times \frac{2u\sin\theta}{g} = \frac{u^2\sin 2\theta}{g},$$ which is greatest at 45°.
+
+::: {.content-visible when-profile="plain"}
+:::: {.callout-tip .plain-terms collapse="true" icon="false"}
+## In plain terms
+
+**The idea.** A spring-launched toy always leaves at the same speed. How far it goes depends on the angle: straight up, it lands where it started; flat, it falls straight away. The best compromise for distance on level ground is 45°.
+
+**Watch out for.** Students think steeper is always further, or that flat is best. The maximum range is at 45°, and pairs of angles like 30° and 60° give the same range.
+
+**Teaching it.** Let groups test different angles and pool the results on one graph.
+
+**Some numbers.** A toy launched at 3 m/s at 45° lands $u^2/g = 9/9.8 \approx 0.92$ m away. At 30° and at 60° it lands about 0.80 m away.
+
+[*AI has been used to help make this a readable and sensible summary for non-specialists.*]{.plain-terms-note}
+::::
+:::
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Smiley pop up (or similar)
+
+-   Ruler
+
+-   Ramp
+
+-   Rough paper or pin
+
+-   Sellotape
+
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}}
+
+KS4: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+
+:::
+::::::
+:::::::
+
+**Idea from:** Colin Siddons, *Experiments in Physics*.
+
+### What would this weigh on Jupiter?
+
+Fill a set of identical opaque tubs or tins with sand or slotted masses so that each one *weighs*, here on Earth, what a 200 g mass would weigh on a different planet or moon: about 30 g for the Moon, 75 g for Mars, 500 g for Jupiter. Label each with its world. Students pick them up to feel the difference, or hang them on force meters and work out each world's gravitational field strength.
+
+**Theory:** the mass of an object is the same everywhere, but its weight $W = mg$ depends on the local field strength $g$: about 1.6 N/kg on the Moon, 3.7 N/kg on Mars and around 25 N/kg at the cloud tops of Jupiter.
+
+::: {.content-visible when-profile="plain"}
+:::: {.callout-tip .plain-terms collapse="true" icon="false"}
+## In plain terms
+
+**The idea.** Mass is how much 'stuff' there is, and it's the same everywhere. Weight is how hard gravity pulls on it, which depends on where you are. On the Moon, a 200 g mass is pulled down only a sixth as hard as on Earth.
+
+**Watch out for.** Students use 'mass' and 'weight' as the same thing, and often say things 'weigh' 200 g. Weight is a force, in newtons.
+
+**Teaching it.** Hand round the cans without saying which planet each is from. Ask students to rank them, then reveal.
+
+**Some numbers.** A 200 g mass weighs about 0.32 N on the Moon, 1.96 N on Earth and 4.9 N on Jupiter.
+
+[*AI has been used to help make this a readable and sensible summary for non-specialists.*]{.plain-terms-note}
+::::
+:::
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Identical opaque tins or tubs
+-   Sand or slotted masses
+-   Force meters (ideally without a mass scale)
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS4: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS5: {{< fa star >}}
+:::
+::::::
+:::::::
+
+**Idea from:** IOP Spark; Ogden Trust. More: [IOP Spark: tins of beans on other planets](https://spark.iop.org/tin-beans).
+
+### A force meter that reads zero
+
+Hang a mass from a force meter and drop the pair together onto a cushion, filming the scale in slow motion. During the fall the reading drops to zero.
+
+**Theory:** in free fall the meter and the mass accelerate together at $g$, so the spring doesn't need to pull on the mass at all. The mass is "weightless" in the sense that nothing is holding it up, even though gravity is acting on it just as strongly as before. Astronauts on the ISS float for the same reason. Bruce Yeany's videos show many more free-fall demonstrations in this spirit.
+
+::: {.content-visible when-profile="plain"}
+:::: {.callout-tip .plain-terms collapse="true" icon="false"}
+## In plain terms
+
+**The idea.** A force meter measures how hard it pulls on the mass. In free fall, the meter and mass fall together at the same rate, so the meter doesn't have to pull at all, and the reading drops to zero. Gravity is still acting; there's just nothing for the meter to do.
+
+**Watch out for.** Students think there's no gravity on the ISS. Gravity there is about 90% as strong as on Earth's surface; astronauts float because they're falling.
+
+**Teaching it.** Film the drop in slow motion and freeze it mid-fall. Then show a clip of astronauts on the ISS.
+
+**Some numbers.** At the height of the ISS (about 400 km), $g$ is about 8.7 N/kg, compared with 9.8 N/kg on the ground.
+
+[*AI has been used to help make this a readable and sensible summary for non-specialists.*]{.plain-terms-note}
+::::
+:::
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Force meter
+-   Slotted mass
+-   Cushion or bean bag
+-   Phone for slow-motion video
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS4: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+:::
+::::::
+:::::::
+
+**See also:** [Test Tube Games: Weightless interactive](https://testtubegames.com/weightless.html); [IOP Spark: gravitational force and free fall](https://spark.iop.org/collections/gravitational-force-and-free-fall).
+
+### Measuring g by ear
+
+phyphox's acoustic stopwatch starts timing at one loud sound and stops at the next. Hold a steel ball in a release mechanism that clicks when it lets go (an electromagnet, or a magnet and screw), a measured height above a hard floor or a metal tray. Put the phone close by. The release click starts the timer and the bang of the landing stops it; then $g = 2s/t^2$.
+
+For a fuller investigation, vary the height and plot $s$ against $t^2$: the gradient is $g/2$, and any small delay in the release mechanism shows up as an intercept rather than spoiling the answer. It needs a fairly quiet room.
+
+::: {.content-visible when-profile="plain"}
+:::: {.callout-tip .plain-terms collapse="true" icon="false"}
+## In plain terms
+
+**The idea.** A falling object covers more distance each second as it speeds up. Measure how long it takes to fall a known distance and you can work out how quickly it's speeding up: that's $g$.
+
+**Watch out for.** Students think $s = vt$ applies. The ball's speed changes, so you need $s = \tfrac{1}{2}gt^2$.
+
+**Teaching it.** Do one drop as a class, then let students vary the height. The phone app makes it quick enough to get lots of data.
+
+**Some numbers.** A ball dropped 1.00 m takes about 0.45 s. If you measure 0.452 s, $g = 2 \times 1 / 0.452^2 \approx 9.79$ m/s².
+
+[*AI has been used to help make this a readable and sensible summary for non-specialists.*]{.plain-terms-note}
+::::
+:::
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Phone with phyphox
+-   Steel ball bearing
+-   Clamp, stand and simple release (two screwdrivers, a screw and a neodymium magnet work)
+-   Metre rule
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}} {{< fa star >}}
+
+KS4: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+:::
+::::::
+:::::::
+
+**Idea from:** Science on Stage Ireland, via [Simon Poliakoff, teachphysics.org](https://www.teachphysics.org/home/forces-and-motion-ideas). More: [phyphox](https://phyphox.org/).
+
+### The brachistochrone race
+
+Build two tracks from the same start to the same finish: a straight ramp and a curved (cycloid-shaped) one that dips steeply first. Release two balls together. The ball on the longer, curved track wins. Also: balls released from different heights on a cycloid all reach the bottom at the same moment.
+
+![The brachistochrone race.](images/brachistochrone.png){fig-align="center" width="50%" fig-alt="Two tracks from the same start to the same finish: a straight ramp and a cycloid curve that dips steeply first. The ball on the cycloid wins."}
+
+**Theory:** Dropping steeply at the start builds up speed early, which more than makes up for the longer path. The cycloid is the curve of fastest descent, a problem posed by Johann Bernoulli in 1696 and solved by Newton overnight.
+
+::: {.content-visible when-profile="plain"}
+:::: {.callout-tip .plain-terms collapse="true" icon="false"}
+## In plain terms
+
+**The idea.** The quickest route down isn't the shortest. Dropping steeply at the start gets the ball moving fast early on, and that speed carries it along the rest of the path faster than a ball on a gentle straight slope.
+
+**Watch out for.** Students think the straight line must win because it's the shortest. It loses every time.
+
+**Teaching it.** Ask for predictions before releasing both balls. Then the extra surprise: balls released at different points on the cycloid arrive together.
+
+**Some numbers.** On a track that drops 30 cm over 60 cm, a ball sliding down the straight ramp takes about 0.55 s and one on the cycloid about 0.44 s, roughly 20% faster (ignoring rolling).
+
+[*AI has been used to help make this a readable and sensible summary for non-specialists.*]{.plain-terms-note}
+::::
+:::
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Two tracks (bendable curtain rail, or cut from foam board)
+-   Two identical ball bearings
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS4: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+:::
+::::::
+:::::::
+
+**Idea from:** @sutton1938, demonstration M-93.
+
+### A candle in free fall
+
+A flame needs gravity: without it, the hot gases don't rise and no fresh air is drawn in. Drop a lit candle in a clear plastic box and watch what happens to it in slow motion. See *Does a candle burn in free fall?* in the Thermal Physics chapter.
+
+### Changing g with a magnet
+
+Hang an iron or steel ball as a pendulum above a strong electromagnet hidden in a box. Time the swing, then switch the magnet on: the period becomes shorter. Vary the current to vary the 'gravity'.
+
+**Theory:** The period $T = 2\pi\sqrt{l/g}$ depends on the downward pull per kilogram. The magnet adds to the gravitational pull, mimicking a stronger field, which is how geologists once used pendulums to measure tiny variations in g.
+
+::: {.content-visible when-profile="plain"}
+:::: {.callout-tip .plain-terms collapse="true" icon="false"}
+## In plain terms
+
+**The idea.** A pendulum swings faster if it's pulled down harder. The magnet adds an extra downward pull on the iron ball, making it behave as if gravity were stronger, so the period gets shorter.
+
+**Watch out for.** Students think the period depends on the mass of the bob. It doesn't; it depends on the length and the pull per kilogram.
+
+**Teaching it.** Time 10 swings without the magnet, then with it. Ask what 'g' the pendulum now thinks it's in.
+
+**Some numbers.** A 50 cm pendulum has a period of 1.42 s. If the magnet adds 50% to the pull, the period drops to $1.42/\sqrt{1.5} \approx 1.16$ s.
+
+[*AI has been used to help make this a readable and sensible summary for non-specialists.*]{.plain-terms-note}
+::::
+:::
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Steel ball on a long string
+-   Electromagnet and power supply
+-   Stopwatch or light gate
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}} {{< fa star >}}
+
+KS4: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+:::
+::::::
+:::::::
+
+**Idea from:** @sutton1938, demonstration M-129.
+
+### A ramp that ticks
+
+Hear acceleration instead of timing it. Lay thin strips (lolly sticks, or stretched rubber bands) across a long, shallow ramp, just high enough for a ball to click as it rolls over each one. Space them equally, let go of the ball, and the clicks come faster and faster.
+
+Now challenge the class to move the strips so that the clicks are perfectly even. They can do it by ear, against a metronome, before they know any equations. Then measure the gaps between strips. They come out in the ratio 1 : 3 : 5 : 7, and the distances from the start are 1, 4, 9, 16: Galileo's law, found by listening. (The next demo does the same thing with a vertical drop.)
+
+**Theory:** from rest, $s = \tfrac{1}{2}at^2$, so the distances after equal times go as the squares 1, 4, 9, 16, and the gaps between them go as the odd numbers.
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Smooth ramp, 2 m or longer
+-   Heavy ball or large marble
+-   Thin strips or rubber bands to go across the ramp
+-   Metre rule
+-   Metronome, or a metronome app
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS4: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+:::
+::::::
+:::::::
+
+**Idea from:** [UPenn Demo Lab: Inclined Plane with Frets](https://www.physics.upenn.edu/demolab/manumech/ma12.html).
+
+### Dropping a string of marbles
+
+Your ear is a remarkably good timer. Tape five marbles to a long string at distances from the bottom of 0, 15, 60, 135 and 240 cm, which are proportional to $0^2, 1^2, 2^2, 3^2$ and $4^2$. Stand on a chair, hold the string up so that the bottom marble just touches the floor, and let go onto a metal tray or into a bin. The clicks come at perfectly regular intervals. Then repeat with a second string with marbles at equal spacings of 60 cm: now the clicks get closer and closer together.
+
+![Two strings of marbles: spaced as the square numbers, and equally spaced.](images/marbles-on-string.png){fig-align="center" width="40%" fig-alt="Two strings held vertically above a tray; on one the marbles are 0, 15, 60, 135 and 240 cm from the bottom, on the other they are equally spaced."}
+
+**Theory:** Starting from rest, $s = \tfrac{1}{2}gt^2$, so distances fallen in equal times go as $1:4:9:16$. Marbles at those heights land at equal time intervals (about 0.18 s apart for 15 cm, 60 cm, …). With equal spacings, the higher marbles have been falling for longer and are moving faster, so they cover the last gap in less time.
+
+::: {.content-visible when-profile="plain"}
+:::: {.callout-tip .plain-terms collapse="true" icon="false"}
+## In plain terms
+
+**The idea.** Falling objects speed up, so in each equal slice of time they cover more distance than in the last. Space the marbles at 1, 4, 9, 16 units and they land at a steady beat. Space them equally and the beats get faster and faster.
+
+**Watch out for.** Students expect equally spaced marbles to land at a steady rhythm. They don't, because the higher ones are moving faster when they arrive.
+
+**Teaching it.** Drop the equally spaced string first and listen. Then drop the 'square numbers' string and ask why it now sounds even.
+
+**Some numbers.** For marbles 15, 60, 135 and 240 cm up, the landing times are 0.175, 0.35, 0.525 and 0.70 s: a steady beat every 0.175 s.
+
+[*AI has been used to help make this a readable and sensible summary for non-specialists.*]{.plain-terms-note}
+::::
+:::
+
+**Safety:** Have someone steady the chair.
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Two lengths of string about 2.5 m long
+-   10 marbles
+-   Sticky tape
+-   Metal tray or bin
+-   Metre rule
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS4: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+:::
+::::::
+:::::::
+
+**Idea from:** *A Potpourri of Physics Teaching Ideas*, ed. Donna A. Berry (AAPT, 1987), a collection of notes from *The Physics Teacher*.
+
+
+### Freezing falling drops with a strobe
+
+Let a slow stream of water run out of a fine glass jet, and make it break up into a regular train of drops by squeezing the rubber feed tube with a vibration generator at 50 Hz. Light the stream with a stroboscope flashing at 50 Hz (or at 25 Hz) and project its shadow onto a screen. The drops appear frozen in mid-air, and you can see the spacing between them increase as they fall. Mark their positions and measure the spacings.
+
+**Theory:** Each drop is released a fixed time after the one before, so the distance between neighbouring drops grows steadily as they speed up. The spacings increase by the same amount each time, $\Delta s = gT^2$, so you can find $g$. Fine-tune the flow rate and vibrator voltage by trial until the drops are regular.
+
+::: {.content-visible when-profile="plain"}
+:::: {.callout-tip .plain-terms collapse="true" icon="false"}
+## In plain terms
+
+**The idea.** A flashing light that flashes as often as the drops are made shows each drop in the same place every flash, so they seem to hang still. You can then see how much further apart they get as they fall.
+
+**Watch out for.** Students think the drops slow down or stop. The strobe is fooling their eyes; change its frequency slightly and the drops seem to drift slowly down.
+
+**Teaching it.** Show the stream without the strobe first. Then switch it on and ask what they are really seeing.
+
+**Some numbers.** With drops made 50 times a second, each spacing is $gT^2 = 9.8 \times 0.02^2 \approx 4$ mm longer than the one above it.
+
+[*AI has been used to help make this a readable and sensible summary for non-specialists.*]{.plain-terms-note}
+::::
+:::
+
+**Safety:** Keep water away from the strobe and the mains supplies.
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Constant-pressure water supply
+-   Rubber tubing, Hoffman clip and fine glass jet
+-   Vibration generator and signal generator
+-   Stroboscope
+-   Screen
+-   Bucket
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}} {{< fa star >}}
+
+KS4: {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+:::
+::::::
+:::::::
+
+**Adapted from:** *Nuffield Physics: Guide to Experiments III* (Nuffield Foundation), experiment 67.
+
+### Practicum: Hit the target
+
+This is a *practicum* (see *Exploratories and practicums* in the Scientific Enquiry chapter): the whole class must agree on one prediction, and you pick who explains it.
+
+**The challenge:** A spring projectile launcher is fired horizontally once, from a measured height, and the range is marked. It is then tilted to 30° above the horizontal (with the barrel at the same height). Calculate where the ball will land and put a bull's-eye target with carbon paper there.
+
+**What the class may measure:** The height of the barrel above the floor and the horizontal range of the level shot.
+
+**Theory:** The level shot gives the launch speed: $v = R\big/\sqrt{2h/g}$. At 30° the ball has components $v\cos30°$ and $v\sin30°$. Solve $-h = v\sin30°\,t - \tfrac{1}{2}gt^2$ for the time of flight (the positive root), then range $= v\cos30°\,t$.
+
+::: {.content-visible when-profile="plain"}
+:::: {.callout-tip .plain-terms collapse="true" icon="false"}
+## In plain terms
+
+**The idea.** The level shot tells you how fast the ball leaves the launcher. Once you know that, you can split the speed into sideways and upwards parts for any angle and work out where it lands.
+
+**Watch out for.** Students use the level-shot range directly for the angled shot. The time in the air changes completely.
+
+**Teaching it.** Each group puts their target down before the shot is fired. Points for the closest!
+
+**Some numbers.** If a level shot from 1 m lands 2 m away, the launch speed is $2/\sqrt{2/9.8} \approx 4.4$ m/s. At 30°, from the same height, it stays in the air for about 0.73 s and lands about 2.8 m away.
+
+[*AI has been used to help make this a readable and sensible summary for non-specialists.*]{.plain-terms-note}
+::::
+:::
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Spring projectile launcher with an angle scale
+-   Metre rule
+-   Bull's-eye target and carbon paper
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}}
+
+KS4: {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+:::
+::::::
+:::::::
+
+**Idea from:** George Amann, *Exploring Physics in the Classroom: an AAPT/PTRA Manual* (AAPT, 2005); practicum developed by George Amann.

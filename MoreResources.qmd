@@ -1,0 +1,44 @@
+---
+title: "More Resources"
+format: html
+---
+
+| Title | Author(s) | Publisher |
+|:----------------------|:------------------|:--------------|
+| *Hands-On Physics Activities* | James Cunningham and Norman Herr | Center for Applied Research in Education |
+| *The Science Teacher's Handbook* | Andy Byers et al. (VSO) | Heinemann |
+| *How Things Work* | Louis Bloomfield | Wiley |
+| *Mad about Physics* | Chris Jargodzki and Franklin Potter | Wiley |
+| *Physics on Stage 1–3* | Irish Science Team | IOP Publishing |
+| *Physics Demonstrations* | Julien Sprott | University of Wisconsin Press |
+| *Fun with Physics* | Colin Siddons | Kaye and Ward |
+| *Experiments in Physics* | Colin Siddons | Basil Blackwell |
+| *The Flying Circus of Physics* | Jearl Walker | Wiley |
+| *Why Toast Lands Jelly-Side Down* | Robert Ehrlich | Princeton University Press |
+| *Turning the World Inside Out* | Robert Ehrlich | Princeton University Press |
+| *Trickkiste 1* | Josef Wittmann | BSV Munich |
+| *Trickkiste 2* | Josef Wittmann | BSV Munich |
+| *Physics Experiments at Home* | T. H. Savory | George Harrap |
+| *Toys and Inventions* | Herbert McKay | OUP |
+| *The Book of Experiments* | Leonard de Vries | Carousel Books |
+| *Physics Ideas and Experiments* | Randal Henly (compiler) | ASE |
+| *Demonstration Experiments in Physics* | Richard Sutton | McGraw-Hill |
+| *The New Resourceful Physics Teacher* | Keith Gibbs | IOP Publishing |
+| *Two Hundred "Two Minute" Physics Demonstrations and Visualizations with Common Objects* | Ed van den Berg | Curvenote (open access) |
+| *Interactive Lecture Demonstrations* | David Sokoloff and Ronald Thornton | Wiley ([free PDF](https://pages.uoregon.edu/sokoloff/ILDbook0116.pdf)) |
+| *A Potpourri of Physics Teaching Ideas* | Donna A. Berry (ed.) | AAPT |
+| *Exploring Physics in the Classroom: an AAPT/PTRA Manual* | George Amann | AAPT |
+
+: Books for further ideas and background {tbl-colwidths="[42,33,25]"}
+
+## Online demonstration collections
+
+- [IOP Spark: quick activities](https://spark.iop.org/quick) — short starters and demos from the Institute of Physics.
+- [Caltech Physics Demonstration Archive](https://physicsdemos.caltech.edu) — over 270 lecture demos, many with videos.
+- [UW Physics Lecture Demos](https://phys-office.phys.washington.edu/lectdemo/) — University of Washington catalogue, organised by PIRA code.
+- [UT Austin Lecture Demonstrations](https://lecturedemos.ph.utexas.edu/demos) — catalogue with a page per demo.
+- [UPenn Demonstration Lab](https://www.physics.upenn.edu/demolab/demolist.html) — list of demos with short manuals.
+- [Vanderbilt Physics Demonstrations](https://www.vanderbilt.edu/physicsdemonstration/) — Dave's demos, with set-up photos.
+- [PhysLab class demos (LUMS)](https://physlab.org/class-demos/) — mostly university-level E&M and modern physics.
+- [Showing Physics (TU Delft)](https://interactivetextbooks.tudelft.nl/showthephysics/) — open book of 99 demonstrations.
+

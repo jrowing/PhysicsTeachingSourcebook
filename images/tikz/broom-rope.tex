@@ -1,0 +1,12 @@
+\documentclass[tikz,border=6pt]{standalone}
+\usepackage[T1]{fontenc}\usepackage{helvet}\renewcommand{\familydefault}{\sfdefault}
+\input{stickstyle.tex}
+\begin{document}
+\begin{tikzpicture}
+\foreach \x in {0,3} {\draw[line width=8pt,draw=brown!55,line cap=round] (\x,-0.4) -- (\x,3.4);}
+\foreach \y in {0.6,1.4,2.2}{\draw[ptred!80!black,line width=1.3pt] (-0.17,\y) -- (3.17,\y+0.35) arc[start angle=80,end angle=-80,radius=0.0] ; \draw[ptred!80!black,line width=1.3pt] (3.17,\y+0.35) -- (-0.17,\y+0.8);}
+\draw[ptred!80!black,line width=1.3pt] (-0.17,3.0) -- (4.2,2.9); \fill[ptred!80!black] (-0.17,0.6) circle (0.1);
+\draw[force] (4.2,2.9) -- (5.1,2.88); \node[s] at (4.75,3.25) {pull gently};
+\foreach \y in {-0.05} {\draw[motion] (0.3,\y) -- (1.2,\y); \draw[motion] (2.7,\y) -- (1.8,\y);} \node[s] at (1.5,-0.55) {rods dragged together}; \node[s,anchor=east] at (-0.35,0.6) {tied here};
+\end{tikzpicture}
+\end{document}

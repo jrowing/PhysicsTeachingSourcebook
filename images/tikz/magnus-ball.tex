@@ -1,0 +1,12 @@
+\documentclass[tikz,border=6pt]{standalone}
+\usepackage[T1]{fontenc}\usepackage{helvet}\renewcommand{\familydefault}{\sfdefault}
+\input{stickstyle.tex}
+\begin{document}
+\begin{tikzpicture}
+\foreach \y/\e in {0.75/-0.35,1.1/0.3} \draw[ptblue,line width=0.9pt,-{Stealth[length=4pt]}] (2.8,\y) .. controls (1.2,\y+0.15) and (-0.6,\y+0.35) .. (-2.4,\e-0.4);
+\foreach \y/\e in {-0.75/-1.8,-1.15/-2.2} \draw[ptblue,line width=0.9pt,-{Stealth[length=4pt]}] (2.8,\y) .. controls (1.0,\y+0.05) and (-0.6,\y-0.1) .. (-2.4,\e);
+\shade[ball color=orange!30] (0,0) circle (0.6); \draw[ln,-{Stealth[length=5pt]}] (40:0.4) arc[start angle=40,end angle=320,radius=0.4];
+\draw[force] (0,0.65) -- (0,2.0); \node[s,anchor=west,text=ptred] at (0.12,1.8) {push on the ball}; \draw[motion,draw=ptgreen] (0.75,0) -- (1.8,0); \node[s,text=ptgreen!70!black] at (2.35,0.05) {ball's\\motion};
+\node[s,text=ptblue] at (-2.1,-2.55) {air thrown the other way};
+\end{tikzpicture}
+\end{document}

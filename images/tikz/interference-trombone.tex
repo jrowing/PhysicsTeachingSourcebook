@@ -1,0 +1,20 @@
+\documentclass[tikz,border=6pt]{standalone}
+\usepackage[T1]{fontenc}\usepackage{helvet}\renewcommand{\familydefault}{\sfdefault}
+\input{stickstyle.tex}
+\begin{document}
+\begin{tikzpicture}
+\def\w{0.45}
+% straight input pipe and output pipe, U-loops above and below
+\draw[stick,line width=1.4pt,fill=ptgrey!15] (0,-\w) rectangle (2.2,\w);
+\draw[stick,line width=1.4pt,fill=ptgrey!15] (5.6,-\w) rectangle (7.6,\w);
+\draw[stick,line width=1.4pt,fill=ptgrey!15] (2.2,\w) rectangle (2.2+2*\w,2.2); \draw[stick,line width=1.4pt,fill=ptgrey!15] (4.7,\w) rectangle (4.7+2*\w,2.2);
+\draw[stick,line width=1.4pt,fill=ptgrey!15] (2.2,2.2) rectangle (5.6,2.2+2*\w);
+\draw[stick,line width=1.4pt,fill=ptblue!15] (2.2,-\w) rectangle (2.2+2*\w,-2.2-1.0); \draw[stick,line width=1.4pt,fill=ptblue!15] (4.7,-\w) rectangle (4.7+2*\w,-2.2-1.0);
+\draw[stick,line width=1.4pt,fill=ptblue!15] (2.2,-2.2-1.0) rectangle (5.6,-2.2-1.0-2*\w);
+\node[lbl,font=\scriptsize] at (3.9,3.4) {fixed arm}; \node[lbl,font=\scriptsize,anchor=west] at (5.75,-2.7) {sliding arm, pulled out by \(d\)};
+\draw[{Stealth[length=5pt]}-{Stealth[length=5pt]},ptred,line width=1.1pt] (6.4,-2.2) -- (6.4,-3.2); \node[lbl,font=\scriptsize,text=ptred,anchor=west] at (6.5,-2.0) {\(d\)};
+\draw[stick,line width=1.4pt,fill=ink!70] (-0.5,-0.6) -- (0,-\w) -- (0,\w) -- (-0.5,0.6) -- cycle; \node[lbl,font=\scriptsize] at (-0.5,-0.95) {speaker};
+\draw[ink,line width=1.2pt] (7.9,0) circle (0.2); \node[lbl,font=\scriptsize] at (8.1,-0.5) {microphone};
+\node[lbl,font=\scriptsize,align=center] at (3.9,-4.8) {quietest when the extra path\\ \(2d = \lambda/2\), so \(\lambda = 4d\)};
+\end{tikzpicture}
+\end{document}

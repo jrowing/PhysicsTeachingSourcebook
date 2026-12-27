@@ -1,0 +1,20 @@
+\documentclass[tikz,border=6pt]{standalone}
+\usepackage[T1]{fontenc}\usepackage{helvet}\renewcommand{\familydefault}{\sfdefault}
+\input{stickstyle.tex}
+\begin{document}
+\begin{tikzpicture}
+\fill[ptgrey!30] (-0.4,-0.2) rectangle (7.6,0); \draw[stick,line width=1.2pt] (-0.4,0) -- (7.6,0);
+\fill[ink] (0,0.08) circle (0.1); \node[lbl,font=\scriptsize] at (0,-0.45) {hinge};
+\draw[line width=4pt,draw=brown!70!black,line cap=round] (0,0.08) -- (6.6,3.38);
+\draw[stick,line width=1.4pt] (6.2,0) -- (6.2,3.15); \node[lbl,font=\scriptsize,anchor=west] at (6.3,1.4) {prop (knocked away)};
+% ball on golf tee at the end
+\draw[ink,line width=1.3pt] (6.6,3.38) -- (6.6,3.65); \shade[ball color=ptred!60] (6.6,3.85) circle (0.2);
+% cup fixed to stick nearer the hinge
+\begin{scope}[shift={(5.4,2.78)}] \draw[stick,line width=1.4pt,fill=white] (-0.35,0.05) -- (-0.4,0.75) -- (0.4,0.75) -- (0.35,0.05) -- cycle; \end{scope}
+\node[lbl,font=\scriptsize] at (5.0,3.95) {cup};
+% after: stick flat, ball in cup
+\draw[ink,dashed,line width=0.9pt] (0,0.08) -- (6.6,0.15);
+\draw[ink,dashed,line width=0.9pt,-{Stealth[length=5pt]}] (6.6,3.6) -- (5.45,0.95);
+\node[lbl,font=\scriptsize,align=left,anchor=west] at (-0.3,3.1) {the far end of the stick falls with an\\ acceleration greater than \(g\), so it drops\\ away from the ball, which lands in the cup};
+\end{tikzpicture}
+\end{document}

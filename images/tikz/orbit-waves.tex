@@ -1,0 +1,10 @@
+\documentclass[tikz,border=6pt]{standalone}
+\usepackage[T1]{fontenc}\usepackage{helvet}\renewcommand{\familydefault}{\sfdefault}
+\input{stickstyle.tex}
+\begin{document}
+\begin{tikzpicture}
+\foreach \X in {0,4} \draw[dsh] (\X,0) circle (1.2); \foreach \X in {0,4} \fill[ink] (\X,0) circle (0.1);
+\draw[ptblue,line width=1.4pt,domain=0:360,samples=181] plot ({(1.2+0.22*sin(5*\x))*cos(\x)},{(1.2+0.22*sin(5*\x))*sin(\x)}); \node[s] at (0,-1.85) {5 whole wavelengths:\\joins up, allowed};
+\draw[ptred,line width=1.4pt,domain=0:360,samples=181] plot ({4+(1.2+0.22*cos(4.5*\x))*cos(\x)},{(1.2+0.22*cos(4.5*\x))*sin(\x)}); \node[s] at (4,-1.85) {4\(\frac12\) wavelengths:\\doesn't join, not allowed}; \draw[hair,draw=ptred] (5.2,0) circle (0.36);
+\end{tikzpicture}
+\end{document}

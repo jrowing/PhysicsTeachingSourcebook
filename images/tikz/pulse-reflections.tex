@@ -1,0 +1,13 @@
+\documentclass[tikz,border=6pt]{standalone}
+\usepackage[T1]{fontenc}\usepackage{helvet}\renewcommand{\familydefault}{\sfdefault}
+\input{stickstyle.tex}
+\begin{document}
+\begin{tikzpicture}
+\foreach \y in {0,-2.3}{\draw[ptred,line width=1.3pt] (0,\y) -- (1.2,\y) .. controls (1.5,\y) and (1.5,\y+0.75) .. (1.8,\y+0.75) .. controls (2.1,\y+0.75) and (2.1,\y) .. (2.4,\y) -- (3.2,\y); \draw[motion,line width=1.1pt] (1.5,\y+0.95) -- (2.2,\y+0.95);\node[s] at (4.45,\y+0.2) {then};}
+\draw[ln,line width=2pt] (3.2,-0.7) -- (3.2,0.9) (8.6,-0.7) -- (8.6,0.9); \fill[ink] (3.2,0) circle (0.1) (8.6,0) circle (0.1);
+\draw[ptred,line width=1.3pt] (5.4,0) -- (6.6,0) .. controls (6.9,0) and (6.9,-0.75) .. (7.2,-0.75) .. controls (7.5,-0.75) and (7.5,0) .. (7.8,0) -- (8.6,0); \draw[motion,line width=1.1pt] (7.5,-0.95) -- (6.8,-0.95);
+\draw[ln,line width=2pt] (3.2,-3.0) -- (3.2,-1.2) (8.6,-3.0) -- (8.6,-1.2); \draw[ln,fill=white] (3.2,-2.3) ellipse (0.16 and 0.08) (8.6,-2.3) ellipse (0.16 and 0.08);
+\draw[ptred,line width=1.3pt] (5.4,-2.3) -- (6.6,-2.3) .. controls (6.9,-2.3) and (6.9,-1.55) .. (7.2,-1.55) .. controls (7.5,-1.55) and (7.5,-2.3) .. (7.8,-2.3) -- (8.44,-2.3); \draw[motion,line width=1.1pt] (7.5,-1.35) -- (6.8,-1.35);
+\node[s,anchor=west,align=left] at (8.9,0) {\textbf{fixed end}:\\comes back\\upside down}; \node[s,anchor=west,align=left] at (8.9,-2.3) {\textbf{free end}:\\comes back\\the same way up};
+\end{tikzpicture}
+\end{document}

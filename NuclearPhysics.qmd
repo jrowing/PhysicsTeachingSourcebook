@@ -1,0 +1,899 @@
+---
+title: "Nuclear Physics"
+format: html
+---
+
+## Basic Theory
+
+### Nuclear Notation
+
+A nucleus is written $$
+ {}^A_Z\text{X}
+ $$ where $A$ is the mass number (protons + neutrons), $Z$ is the atomic number (protons) and X is the chemical symbol.
+
+The number of neutrons is $N = A - Z$.
+
+### Nuclear Forces
+
+-   The **strong nuclear force** holds the nucleons together. It's attractive out to about 3 fm, and repulsive at less than about 0.5 fm, which stops the nucleus collapsing.
+-   Over short distances it's strong enough to beat the **electrostatic repulsion** between the protons.
+
+### Mass-Energy Equivalence
+
+**Einstein's equation** $$
+ E = mc^2
+ $$ links energy $E$ (J) and mass $m$ (kg), where $c = 3.0 \times 10^8$ m s⁻¹ is the speed of light.
+
+### Mass Defect and Binding Energy
+
+The **mass defect** is the difference between the total mass of the separate nucleons and the mass of the nucleus. The **binding energy** is the energy needed to pull a nucleus completely apart into its nucleons, and it's equal to the mass defect times $c^2$.
+
+$$
+ E_b = \Delta m \cdot c^2
+ $$
+
+The **binding energy per nucleon** is $E_b/A$.
+
+-   It tells you how stable a nucleus is.
+-   It peaks at around iron-56 (${}^{56}\text{Fe}$).
+
+### Radioactive Decay
+
+#### Types:
+
+-   **Alpha** ($\alpha$): a helium nucleus, ${}^4_2\text{He}$
+-   **Beta-minus** ($\beta^-$): a neutron turns into a proton, an electron and an antineutrino
+-   **Beta-plus** ($\beta^+$): a proton turns into a neutron, a positron and a neutrino
+-   **Gamma** ($\gamma$): a high-energy photon, often given off after alpha or beta decay
+
+#### Example equations:
+
+Alpha decay: $$
+ {}^{238}_{92}\text{U} \rightarrow {}^{234}_{90}\text{Th} + {}^4_2\text{He}
+ $$
+
+Beta-minus decay: $$
+ {}^{14}_6\text{C} \rightarrow {}^{14}_7\text{N} + \beta^- + \bar{\nu}_e
+ $$
+
+Beta-plus decay: $$
+ {}^{11}_6\text{C} \rightarrow {}^{11}_5\text{B} + \beta^+ + \nu_e
+ $$
+
+### Exponential Decay
+
+The number of undecayed nuclei: $$
+ N = N_0 e^{-\lambda t}
+ $$
+
+The activity: $$
+ A = A_0 e^{-\lambda t}
+ $$
+
+The half-life: $$
+ T_{1/2} = \frac{\ln 2}{\lambda}
+ $$
+
+### Nuclear Reactions
+
+-   **Fission**: a heavy nucleus splits into two smaller ones, releasing energy.
+-   **Fusion**: two light nuclei join to make a heavier one, releasing energy.
+
+Fusion of deuterium and tritium, the reaction used in fusion reactors: $$
+ {}^2_1\text{H} + {}^3_1\text{H} \rightarrow {}^4_2\text{He} + n + \text{energy}
+ $$ (Stars like the Sun mostly fuse ordinary hydrogen, in a longer chain of steps.)
+
+Fission of uranium-235: $$
+ {}^{235}_{92}\text{U} + n \rightarrow {}^{144}_{56}\text{Ba} + {}^{89}_{36}\text{Kr} + 3n + \text{energy}
+ $$
+
+### Binding Energy Curve
+
+-   The graph of binding energy per nucleon against mass number explains why fusion releases energy for light nuclei and fission releases energy for heavy ones: both move the nuclei up towards the peak at iron.
+
+### Detecting Radiation
+
+-   Radiation is detected with a **Geiger-Müller tube**, a **cloud chamber** or **photographic film**.
+-   Always allow for the background count.
+
+### Applications of Nuclear Physics
+
+-   **Medicine**: PET scans, radiotherapy for cancer
+-   **Energy**: fission reactors, and fusion research
+-   **Dating**: carbon-14 dating
+-   **Industry**: tracers, thickness gauges
+
+### Safety and Shielding
+
+-   **Ionising radiation** damages tissue and DNA.
+-   Keep exposure time short, distance large, and use shielding such as lead or concrete.
+
+## Stories to enrich
+
+### "Moonshine" and a traffic light in London
+
+In September 1933 *The Times* reported a speech in which Ernest Rutherford dismissed the idea of getting useful energy from atoms as "moonshine". Leo Szilard, a Hungarian physicist who had recently fled Germany, read it and was irritated. Waiting to cross the road at Southampton Row in London, he suddenly saw how it could be done: if a neutron could split a nucleus and release two neutrons, each of those could split another, and the reaction would run away by itself.
+
+Szilard patented the idea of a nuclear chain reaction the following year, years before anyone knew which element might do it. The idea of exponential growth from each "generation" of neutrons is easy to model with dominoes or a spreadsheet.
+
+*Sources:* [@brock_quantum]
+
+### Lise Meitner's walk in the snow
+
+Lise Meitner, an Austrian Jewish physicist, worked with the chemist Otto Hahn in Berlin for thirty years. In 1938 she had to flee Nazi Germany, escaping via the Netherlands to Sweden. A few months later Hahn wrote to her with a baffling result: bombarding uranium with neutrons seemed to produce barium, an element about half its size.
+
+Over Christmas 1938, walking in the snow with her nephew Otto Frisch, Meitner worked out what was happening. The uranium nucleus was wobbling like a liquid drop and splitting in two, and using $E = mc^2$ she calculated the energy released, about 200 MeV per nucleus. Frisch borrowed the biologists' word for cell division and called it *fission*.
+
+Hahn alone received the 1944 Nobel Prize in Chemistry. Meitner was nominated dozens of times but never won. Element 109, meitnerium, is named after her.
+
+*Sources:* [@meitner1939; @aps_fission; @brock_quantum]
+
+### A nuclear reactor in a balloon
+
+The first nuclear reactor, Chicago Pile-1, was built under the stands of a disused sports field at the University of Chicago and first went critical on 2 December 1942. It was a pile of graphite blocks and uranium, and in case air in the gaps absorbed too many neutrons the team ordered a huge square balloon of rubberised fabric from the Goodyear company to enclose it so the air could be pumped out. Goodyear was reportedly mystified by the order. In the end it wasn't needed.
+
+The safety systems were reassuringly low-tech: a control rod held up by a rope, with a man standing by with an axe to cut it, and a "suicide squad" ready to pour cadmium solution over the pile if all else failed.
+
+*Sources:* [@osti_cp1; @brock_quantum]
+
+### Chadwick's wrong queue
+
+James Chadwick, who discovered the neutron in 1932, only became a physicist by accident. He went to enrol for mathematics at Manchester University, joined the wrong queue, and was too shy to admit his mistake when he reached the front, so he signed up for physics instead.
+
+His luck didn't always hold. He was in Germany when the First World War broke out and spent the war interned in a prison camp near Berlin. Even there he carried on doing experiments, at one point using a brand of toothpaste that contained a radioactive thorium compound as his source.
+
+*Sources:* [@brock_quantum]
+
+### Tickling the dragon's tail
+
+After the Second World War, a sphere of plutonium about 9 cm across sat in a laboratory at Los Alamos. Scientists used it to measure how close it was to going critical, by surrounding it with neutron-reflecting material. The procedure was so risky it was nicknamed "tickling the dragon's tail".
+
+On 21 May 1946 the physicist Louis Slotin was demonstrating the experiment, holding two beryllium half-shells apart with the tip of a screwdriver. The screwdriver slipped, the shells closed, and the core went briefly supercritical. Witnesses saw a blue flash. Slotin flicked the top shell off with his hand, stopping the reaction, but he had received a fatal dose and died nine days later. The same core had already killed his colleague Harry Daghlian the year before, and it became known as the "demon core". After Slotin's death, hands-on criticality experiments were stopped and replaced with remote-controlled ones.
+
+*Sources:* [@aps_slotin; @ahf_slotin]
+
+### Fermi's scraps of paper
+
+The first nuclear weapon was tested at Trinity in the New Mexico desert on 16 July 1945. Enrico Fermi, watching from about 16 km away, estimated its energy from how far the blast blew some scraps of paper, and was out by only a factor of two. The full story is in the Basic Physics chapter (*Fermi's Paper Trick*).
+
+
+
+*Sources:* [@katz2021fermi; @osti_trinity]
+
+*Several of these stories are retold from Richard Brock's [Stories from Physics](https://spark.iop.org/stories-physics) booklets for the Institute of Physics, which are well worth reading in full.*
+
+## Practical work and Demos
+
+### Simple atom analogy/model
+
+To give students a feel for how empty a hydrogen atom is: if the nucleus were a marble 1 cm across, the electron would be somewhere around half a kilometre to a kilometre away.
+
+An atom is about 100 000 times wider than its nucleus. If the nucleus were a pea in the centre circle, the atom would be the size of a football stadium.
+
+**Theory:** the radius of a nucleus is roughly $$
+r = r_0 A^{1/3}
+$$ where $A$ is the nucleon number and $r_0 \approx 1.3 \times 10^{-15}$ m. So the volume is proportional to $A$, and every nucleus has about the same density.
+
+::: {.content-visible when-profile="plain"}
+:::: {.callout-tip .plain-terms collapse="true" icon="false"}
+## In plain terms
+
+**The idea.** An atom is mostly empty space. Nearly all its mass is packed into a tiny nucleus at the centre, about 100 000 times smaller across than the atom. Bigger nuclei just have more nucleons packed in at the same density.
+
+**Watch out for.** Students picture atoms as solid balls, or the nucleus as quite large. Scale models help a lot.
+
+**Teaching it.** Take the class to the playing field and place a pea in the centre circle. Then point to the far edge of the stadium.
+
+**Some numbers.** A gold nucleus ($A = 197$) has a radius of about $1.3\times10^{-15} \times 197^{1/3} \approx 7.5\times10^{-15}$ m.
+
+[*AI has been used to help make this a readable and sensible summary for non-specialists.*]{.plain-terms-note}
+::::
+:::
+
+### Alpha particle scattering - two alternatives
+
+Two cheap alternatives to a commercial Rutherford scattering model:
+
+(a) Fix a rubber sucker (or a small dome) to a sheet of glass or clear plastic under a visualiser to stand for the nucleus, and roll ball bearings at it from different offsets. Most roll past undeflected; the few that come close are deflected sharply. The sucker is rather a small target, so it takes a lot of rolls to get good statistics, which is itself a point worth making.
+
+![The closer they pass, the more they're deflected.](images/alpha-tracks.png){fig-align="center" width="68%" fig-alt="Calculated paths of alpha particles past a nucleus; most bend slightly and one nearly bounces back."}
+
+(b) For a model with a genuine repulsive force, fix a ring magnet to the bench as the nucleus and swing a second small magnet towards it on a long pendulum as the alpha particle. Hang it so that it can't twist round and attract, and the paths bend away from the nucleus, more sharply the closer they pass.
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Visualiser
+-   Sheet of glass or clear plastic
+-   Ball bearings
+-   Rubber sucker
+-   Ring magnet, and a small magnet on a long thread
+
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}}
+
+KS4: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+
+:::
+::::::
+:::::::
+
+**Idea from:** a classic lecture demonstration; see [UW Physics Lecture Demos 7D50.10: Rutherford Scattering Model](https://phys-office.phys.washington.edu/lectdemo/catalog.aspx?area=7).
+
+### Rutherford scattering - a permanent record
+
+You can get a permanent record of scattering with the tin hat model. Put it on a sheet of white paper with carbon paper underneath, and draw lines on the paper to show where the ball bearings will come in. Roll them down a ramp towards the "nucleus": the pressure on the carbon paper leaves a record of each track. Catch the ball bearings with a magnetic strip round the edge, or just by hand.
+
+
+**Idea from:** *A Potpourri of Physics Teaching Ideas*, ed. Donna A. Berry (AAPT, 1987), a collection of notes from *The Physics Teacher* ("Using the overhead projector in simulation of the Rutherford scattering experiment").
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Tin hat apparatus
+
+-   Ball bearings
+
+-   White paper
+
+-   Carbon paper
+
+-   Flexible magnetic strip (optional)
+
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}}
+
+KS4: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+
+:::
+::::::
+:::::::
+
+### Rutherford scattering
+
+Hide a row of pins inside a box to stand for the nuclei. Roll ball bearings in through a hole in one side and see where they come out. Students have to work out what sort of obstacles are inside.
+
+### Plum pudding model
+
+If you use the tin hat to model the nuclear atom, it's worth showing the plum pudding model too. A cymbal makes a good alternative to the tin hat. Ball bearings roll across the middle quite easily and are only deflected a little: if they're rolled from about halfway up the ramp, none of them is ever deflected by more than 90°.
+
+**Theory:** in the plum pudding model the positive charge is spread through the whole atom, so the electric field is much weaker and the potential at the centre much lower. The shallower centre of the cymbal represents that, and the deflections are much smaller.
+
+::: {.content-visible when-profile="plain"}
+:::: {.callout-tip .plain-terms collapse="true" icon="false"}
+## In plain terms
+
+**The idea.** In the old plum pudding model, an atom's positive charge was spread out evenly, so nothing could deflect a fast particle by much. The shallow cymbal shows this: ball bearings roll across with only small deflections.
+
+**Watch out for.** Students think Rutherford expected nothing to happen. He expected small deflections, and the big ones were the shock.
+
+**Teaching it.** Show the cymbal next to the 'tin hat' model. Ask which matches what Rutherford actually saw.
+
+**Some numbers.** Rutherford said a big deflection was 'as if you fired a 15-inch shell at a piece of tissue paper and it came back and hit you'.
+
+[*AI has been used to help make this a readable and sensible summary for non-specialists.*]{.plain-terms-note}
+::::
+:::
+
+
+**Idea from:** *A Potpourri of Physics Teaching Ideas*, ed. Donna A. Berry (AAPT, 1987), a collection of notes from *The Physics Teacher* ("Using the overhead projector in simulation of the Rutherford scattering experiment").
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Cymbal
+
+-   Ball bearings
+
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}}
+
+KS4: {{< fa star >}}
+
+KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+
+:::
+::::::
+:::::::
+
+### Exchange forces: a ball and a banknote
+
+Two analogies for forces carried by exchanging particles.
+
+(a) Two students on skateboards (or sitting on wheeled trolleys) throw a heavy ball back and forth. Each recoils on throwing and on catching, so they drift apart: a repulsive force carried by an exchanged particle. With a strong enough throw it works over long distances, like the electromagnetic force.
+
+(b) Now ask them to pass a banknote by throwing it. Air resistance kills it after a short distance, so the 'force' only acts when they're very close, like the strong nuclear force with its range of about $10^{-15}$ m. And everyone moves closer to grab the money, so at least it's attractive!
+
+**Theory:** in particle physics, forces are described as the exchange of particles: photons for the electromagnetic force, gluons between quarks, and pions between whole nucleons. These are analogies only; the attractive case in particular doesn't really work mechanically, but it makes the idea memorable.
+
+**Safety:** clear a space, keep the throwing controlled, and only use skateboards with students who can already ride them.
+
+::: {.content-visible when-profile="plain"}
+:::: {.callout-tip .plain-terms collapse="true" icon="false"}
+## In plain terms
+
+**The idea.** Physicists describe forces as particles being swapped between objects. Throwing a ball between two people pushes them apart (a repulsion). The £20 note joke reminds students that the strong force only works over tiny distances.
+
+**Watch out for.** Students take the analogy too literally. It's a memory aid, not how forces really work.
+
+**Teaching it.** Use the ball first (repulsion), then the note. Keep it light-hearted.
+
+**Some numbers.** The strong force acts only over about $10^{-15}$ m, the width of a proton.
+
+[*AI has been used to help make this a readable and sensible summary for non-specialists.*]{.plain-terms-note}
+::::
+:::
+
+
+**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Two heavy balls
+
+-   Two skateboards
+
+-   Two notes
+
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}}
+
+KS4: {{< fa star >}}
+
+KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+
+:::
+::::::
+:::::::
+
+### Nuclear fusion analogy!
+
+The repulsion between two nuclei, and the short-range nuclear force that takes over when they get close enough, can be explained like this.
+
+Imagine two people wearing huge inflatable suits, so that each one is in the middle of a giant balloon. If they walk up to each other, the suits stop them getting close enough to hold hands. Only if they run at each other fast enough will the suits squash enough for them to grab hands and "fuse". That's why fusion needs such high temperatures.
+
+### Strong nuclear force --- attraction and a boomerang
+
+For an attractive force carried by exchanging particles, imagine two people on skateboards, close together but facing away from each other. One throws a boomerang, which curves round and is caught by the other, and the two are pushed together. It's a stretch, but students remember it.
+
+### Nuclear collisions - watches
+
+To find out what particles are made of, physicists smash them together at high speed: electrons and positrons at the old LEP collider at CERN, and protons at the Large Hadron Collider now. It's a bit like finding out what's inside a watch by throwing two watches at each other and seeing what flies out. The big difference is that in a particle collision some of the bits that fly out weren't there before: they're made from the energy of the collision. That certainly doesn't happen with watches.
+
+#### Swingball cyclotrons and synchrotrons
+
+In a particle accelerator, a charged particle gets a kick each time it crosses a gap between electrodes. Two models show the two main designs.
+
+![The two kinds of accelerator.](images/cyclotron-synchrotron.png){fig-align="center" width="68%" fig-alt="A spiral path in a cyclotron and a fixed circular path in a synchrotron."}
+
+(a) **A synchrotron.** Bend plastic curtain track into a large circle and put a marble inside it, against the outer wall. Give it a puff with a hair dryer each time it goes past one point. It goes faster but stays on the same circle, because the wall provides the extra centripetal force, just as the magnetic field in a synchrotron is increased as the particles speed up. If a section of track can be opened, you can even show the beam being extracted.
+
+(b) **A cyclotron.** Use a swingball set (a ball on a cord tied to the top of a pole) and a bat. Hit the ball every time it comes round. It gains energy each lap, goes faster and swings further out from the pole. That's a cyclotron: a fixed magnetic field, and the orbit spirals outwards as the particle gains energy.
+
+Add a horizontal string from the ball to the pole to fix the radius, and the swingball becomes a synchrotron: as the ball speeds up, the tension in the string has to increase to keep it on the same circle.
+
+
+**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Plastic curtain track and a marble
+-   Hair dryer
+-   Swingball set and bat
+-   String
+
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}}
+
+KS4: {{< fa star >}}
+
+KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+
+:::
+::::::
+:::::::
+
+#### Bubble tracks in lemonade
+
+Pour a glass of lemonade or another fizzy drink and leave it until the bubbles have more or less stopped. Then drop in a pinch of salt or fine sand. Streams of bubbles form on each grain as it sinks. In a bubble chamber, a superheated liquid is ready to boil, and bubbles form along the trail of ions left by a charged particle. Because a liquid is so much denser than a gas, there are many more atoms to ionise per centimetre, so tracks are clearer and particles stop in a shorter distance than in a cloud chamber.
+
+
+**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Can of fizzy drink
+
+-   Glass beaker
+
+-   Salt
+
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}}
+
+KS4: {{< fa star >}}
+
+KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+
+:::
+::::::
+:::::::
+
+### Measuring the power of the Sun
+
+Estimate the Sun's power output from a tin can. Paint a can matt black, put a measured mass of water in it, and let it settle to the temperature of the shade. Then stand it in full sunshine for a measured time (ten minutes or so) and record the temperature rise. The energy gained by the water, divided by the time and by the area of the can facing the Sun, gives the power arriving on each square metre. It will come out lower than the true solar constant, because the atmosphere absorbs some sunlight and the can loses heat, which makes a good discussion.
+
+**Theory:** above the atmosphere, the solar constant is about 1370 W m⁻² at the Earth's distance from the Sun, $R = 1.5 \times 10^{11}$ m. The Sun's output is spread over a sphere of that radius, so its power is
+$$
+P = 4\pi R^2 \times 1370 = 4\pi (1.5\times 10^{11})^2 \times 1370 \approx 3.87\times 10^{26}\ \text{W}.
+$$
+Using $E = mc^2$, the mass converted into energy each second is
+$$
+m = \frac{3.87\times 10^{26}}{9\times 10^{16}} \approx 4.3\times 10^{9}\ \text{kg},
+$$
+about four million tonnes every second.
+
+::: {.content-visible when-profile="plain"}
+:::: {.callout-tip .plain-terms collapse="true" icon="false"}
+## In plain terms
+
+**The idea.** Measure how much sunlight falls on each square metre of the Earth. The Sun's power spreads out evenly over a huge sphere with a radius of the Earth's orbit, so multiply by the area of that sphere to get its total power.
+
+**Watch out for.** Students think the Sun's power is only what reaches the Earth. That's a tiny fraction of the total.
+
+**Teaching it.** Measure the solar constant with a blackened can of water, then scale it up. Then compare with the world's energy use.
+
+**Some numbers.** $1370 \times 4\pi \times (1.5\times10^{11})^2 \approx 3.9\times10^{26}$ W.
+
+[*AI has been used to help make this a readable and sensible summary for non-specialists.*]{.plain-terms-note}
+::::
+:::
+
+
+**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Blackened tin can
+
+-   Ruler
+
+-   Thermometer
+
+-   Stopclock or watch
+
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}}
+
+KS4: {{< fa star >}}
+
+KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+
+:::
+::::::
+:::::::
+
+### Marbles and a wine glass
+
+Roll marbles one at a time towards an upturned wine glass (the nucleus) from random positions along a line. Almost all roll past undeflected; only the few aimed almost dead centre are sharply deflected.
+
+**Theory:** A cheap analogue of Rutherford scattering: a small, massive target deflects only the very few particles that come close to it.
+
+::: {.content-visible when-profile="plain"}
+:::: {.callout-tip .plain-terms collapse="true" icon="false"}
+## In plain terms
+
+**The idea.** Most marbles miss the small glass and roll straight past. Only the few aimed almost dead centre are deflected sharply. That's how Rutherford found the tiny nucleus: most alpha particles went straight through, but a few bounced back.
+
+**Watch out for.** Students think most alpha particles hit something. Almost all go straight through.
+
+**Teaching it.** Get students to roll 100 marbles at random and tally the deflections. Compare with Rutherford's results.
+
+**Some numbers.** Rutherford found about 1 alpha particle in 8000 was deflected by more than 90°.
+
+[*AI has been used to help make this a readable and sensible summary for non-specialists.*]{.plain-terms-note}
+::::
+:::
+
+**Safety:** Roll gently, so you don't break the glass.
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Marbles
+-   Wine glass or similar
+-   Masking tape to mark the launch line
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS4: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}}
+:::
+::::::
+:::::::
+
+**See also:** [Perimeter Institute: Beyond the Atom](https://resources.perimeterinstitute.ca/).
+
+### Nuclei in a bag
+
+Put a known number of ball bearings (or ball-pit balls in a bin liner) into a clear plastic bag, squeeze them into a ball and measure its circumference. Repeat for different numbers of balls.
+
+**Theory:** If the balls pack like nucleons, the volume is proportional to the number $A$, so the radius is proportional to $A^{1/3}$, just like $r = r_0A^{1/3}$ for real nuclei. A log-log graph should give a gradient of 1/3.
+
+::: {.content-visible when-profile="plain"}
+:::: {.callout-tip .plain-terms collapse="true" icon="false"}
+## In plain terms
+
+**The idea.** Nucleons pack together like balls in a bag. Double the number of balls and the volume doubles, but the radius only goes up by the cube root of two. Real nuclei behave the same way.
+
+**Watch out for.** Students expect the radius to double when the number doubles. It's the volume that doubles.
+
+**Teaching it.** Measure bags of 50, 100, 200 and 400 balls and plot log(radius) against log(number). The gradient should be about one third.
+
+**Some numbers.** Eight times as many balls only doubles the radius ($8^{1/3} = 2$).
+
+[*AI has been used to help make this a readable and sensible summary for non-specialists.*]{.plain-terms-note}
+::::
+:::
+
+**Safety:** Work over a tray so dropped ball bearings don't end up on the floor.
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Ball bearings and small clear bags (or ball-pit balls and bin liners)
+-   Tape measure
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}}
+
+KS4: {{< fa star >}} {{< fa star >}}
+
+KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+:::
+::::::
+:::::::
+
+**See also:** [IOP Spark: the size of the nucleus](https://spark.iop.org/collections/rutherfords-experiment#episode-522-size-nucleus).
+
+### A matchstick chain reaction
+
+Strike one match in a carefully arranged array, and it lights two or three neighbours, each of which lights two or three more: a quick, vivid analogy for a fission chain reaction. A small version (a few dozen matches pressed into a block of modelling clay) can be done on heatproof mats in a fume cupboard or outside, after your own risk assessment. Online videos of enormous match sculptures going up are far more dramatic than anything you'd want to do in a lab.
+
+**Theory:** each fission releases two or three neutrons, any of which can cause another fission. If, on average, more than one goes on to do so, the reaction grows exponentially; exactly one gives a steady reactor; fewer than one and it dies out.
+
+**Safety:** only in a fume cupboard or outdoors, on heatproof mats, with a risk assessment.
+
+::: {.content-visible when-profile="plain"}
+:::: {.callout-tip .plain-terms collapse="true" icon="false"}
+## In plain terms
+
+**The idea.** Each fission releases two or three neutrons, and each can start another fission. If more than one on average does, the number of fissions grows faster and faster, like matches lighting more matches.
+
+**Watch out for.** Students think a chain reaction is the same as an explosion. In a reactor it's controlled so that exactly one neutron per fission goes on to cause another.
+
+**Teaching it.** Show the matches in a fume cupboard, or a video. Then ask how you would stop it running away.
+
+**Some numbers.** If each fission triggers two more, after 80 generations there are $2^{80} \approx 10^{24}$ fissions, which takes less than a microsecond in a bomb.
+
+[*AI has been used to help make this a readable and sensible summary for non-specialists.*]{.plain-terms-note}
+::::
+:::
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Matches
+-   Heatproof mats
+-   Fume cupboard (or use a video)
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS4: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}}
+:::
+::::::
+:::::::
+
+**Idea from:** Simon Poliakoff's collection at [teachphysics.org](https://www.teachphysics.org/home/atomic-and-nuclear-ideas).
+
+### A roller-coaster model of fusion
+
+Why does fusion need such extreme temperatures? Put two magnetic marbles on a toy marble track, one each side of a small hill. Roll them towards each other gently and neither gets over the top: they roll back. Launch them hard enough and they clear the hill, meet, and snap together.
+
+![Only the fast ones get over the hill.](images/fusion-hill.png){fig-align="center" width="68%" fig-alt="Potential energy against distance: a hill of electric repulsion with a deep well on the far side."}
+
+**Theory:** climbing the hill stands for doing work against the electrostatic repulsion between two positive nuclei; the magnetic attraction, which only acts at very short range, stands for the strong nuclear force. Only nuclei moving fast enough, which in a gas means very high temperature, get close enough for the strong force to take over.
+
+**Safety:** neodymium magnets can shatter when they collide; wear eye protection.
+
+::: {.content-visible when-profile="plain"}
+:::: {.callout-tip .plain-terms collapse="true" icon="false"}
+## In plain terms
+
+**The idea.** Two nuclei repel each other because they're both positive. They have to be going very fast to get close enough for the strong force to grab them. The hump on the track is the repulsion; the magnets are the strong force.
+
+**Watch out for.** Students think fusion is easy because 'they just stick'. Getting close enough is the hard part.
+
+**Teaching it.** Roll the marbles gently, then fast. Ask why the Sun's core has to be so hot.
+
+**Some numbers.** Fusion in the Sun's core happens at about 15 million degrees Celsius.
+
+[*AI has been used to help make this a readable and sensible summary for non-specialists.*]{.plain-terms-note}
+::::
+:::
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Marble track with a hump
+-   Two magnetic marbles
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}} {{< fa star >}}
+
+KS4: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+:::
+::::::
+:::::::
+
+**Idea from:** Simon Poliakoff's collection at [teachphysics.org](https://www.teachphysics.org/home/atomic-and-nuclear-ideas).
+
+### The salad-bowl particle accelerator
+
+Coat a table-tennis ball with graphite from a soft pencil (or wrap it in foil) so that it conducts, and put it in a large plastic salad bowl. Stick a strip of conducting tape round the inside of the bowl near the rim, connect it to a Van de Graaff generator and switch on. The ball picks up charge, is pushed away, touches the bowl again, and before long it's racing round the bowl faster and faster.
+
+**Theory:** each time the ball is charged and repelled, the electric field does work on it, just as the electric fields in an accelerator give a particle energy on each lap. The curved wall of the bowl provides the centripetal force that the magnets supply in a real circular accelerator.
+
+**Safety:** anyone with a pacemaker or other medical implant must keep well away from the Van de Graaff.
+
+::: {.content-visible when-profile="plain"}
+:::: {.callout-tip .plain-terms collapse="true" icon="false"}
+## In plain terms
+
+**The idea.** The ball keeps picking up charge from the conducting strip and being pushed along by the electric field, gaining energy each time. The bowl's curved wall keeps it going round, as magnets do in a real particle accelerator.
+
+**Watch out for.** Students think particle accelerators use magnets to speed particles up. Electric fields speed them up; magnets steer them.
+
+**Teaching it.** Show the bowl, then a picture of CERN. Ask what each part of the real machine does.
+
+**Some numbers.** The Large Hadron Collider's ring is 27 km round, and its protons go round about 11 000 times a second.
+
+[*AI has been used to help make this a readable and sensible summary for non-specialists.*]{.plain-terms-note}
+::::
+:::
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Large plastic salad bowl
+-   Table-tennis ball and soft pencil
+-   Aluminium tape
+-   Van de Graaff generator
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}} {{< fa star >}}
+
+KS4: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+:::
+::::::
+:::::::
+
+**See also:** [Science in School: the salad-bowl accelerator](https://scienceinschool.org/).
+
+### A mousetrap chain reaction
+
+A mousetrap stores energy in its spring, ready to be released by the slightest touch. Set a primed trap with two polystyrene balls resting on its arm: drop a ball on it and it throws two more into the air. Fill a large clear box with many primed traps, each loaded with two balls, and drop a single ball in through the top. Within a second or two the box erupts. Use it as a model of a chain reaction, and of what control rods and critical mass are for: spread the traps further apart and the reaction fizzles out. If you haven't got the mousetraps, stand up dominoes so that each one knocks over two more.
+
+**Theory:** Each neutron absorbed by a uranium-235 nucleus can cause fission that releases two or three more neutrons, each of which can cause another fission. If, on average, more than one neutron from each fission goes on to cause another, the reaction grows explosively. Leaving gaps or putting absorbers between the traps models control rods.
+
+::: {.content-visible when-profile="plain"}
+:::: {.callout-tip .plain-terms collapse="true" icon="false"}
+## In plain terms
+
+**The idea.** When a neutron hits a uranium nucleus, it can split, releasing two or three more neutrons. Each one can split another nucleus. If more than one goes on to split another on average, the reaction runs away.
+
+**Watch out for.** Students think control rods slow the reaction by cooling it. They absorb neutrons.
+
+**Teaching it.** Drop one ball into the box of traps. Then do it again with some gaps (control rods). Ask what changed.
+
+**Some numbers.** Each uranium-235 fission releases about 200 MeV, around 3 × 10⁻¹¹ J.
+
+[*AI has been used to help make this a readable and sensible summary for non-specialists.*]{.plain-terms-note}
+::::
+:::
+
+**Safety:** Set the traps with care, and wear eye protection when they go off.
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Many mousetraps
+-   Polystyrene balls or table tennis balls (two per trap)
+-   Large clear box or tank with a lid
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS4: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+:::
+::::::
+:::::::
+
+**Idea from:** *Physics Ideas and Experiments*, compiled by Randal Henly (ASE, 2006), a collection of notes from *School Science Review* (note by Alan Ward).

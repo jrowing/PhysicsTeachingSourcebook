@@ -1,0 +1,24 @@
+\documentclass[tikz,border=6pt]{standalone}
+\usepackage[T1]{fontenc}\usepackage{helvet}
+\input{stickstyle.tex}
+\begin{document}
+\begin{tikzpicture}
+  % scales
+  \draw[stick,fill=ptgrey!15,rounded corners=6pt] (-1.6,0) rectangle (1.6,0.55);
+  \draw[stick,fill=white] (0,0.95) ellipse (0.75 and 0.38);
+  \foreach \a in {200,230,...,340} \draw[line width=1pt,draw=ink] ($(0,0.95)+(\a:0.62 and 0.3)$) -- ($(0,0.95)+(\a:0.72 and 0.35)$);
+  \draw[line width=1.6pt,draw=ptred,-{Stealth[length=5pt]}] (0,0.85) -- (0.45,1.1);
+  \draw[stick] (-0.75,0.95) -- (-0.75,0.55); \draw[stick] (0.75,0.95) -- (0.75,0.55);
+  % jumper, knees bent, mid-air
+  \draw[stick] (-0.35,1.9) -- (-0.7,2.6) -- (-0.05,3.2);   % left leg
+  \draw[stick] (0.45,1.95) -- (0.55,2.65) -- (0.15,3.2);   % right leg
+  \draw[stick] (0.05,3.2) -- (0.05,4.7);                   % torso
+  \draw[stick] (0.05,4.4) -- (-0.8,4.0) -- (-1.05,4.5);    % arms
+  \draw[stick] (0.05,4.4) -- (0.9,4.05) -- (1.2,4.45);
+  \head{0.05,5.3}{0.55}
+  \draw[stick] (-0.2,5.45) -- (-0.2,5.35); \draw[stick] (0.3,5.45) -- (0.3,5.35);
+  \draw[line width=1.6pt,draw=ink,line cap=round] (-0.25,5.05) arc[start angle=200,end angle=340,radius=0.32];
+  % motion lines
+  \foreach \x in {-0.5,0,0.5} \draw[line width=1.2pt,draw=ptgrey] (\x,1.55) -- (\x,1.75);
+\end{tikzpicture}
+\end{document}

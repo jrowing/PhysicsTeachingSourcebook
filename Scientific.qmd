@@ -1,0 +1,281 @@
+---
+title: "Scientific Enquiry"
+format: html
+---
+
+## Introduction
+
+People talk about "the scientific method" as if it were a foolproof recipe: observe this, hypothesise that, test a thing, conclude. Real science is, of course, very much messier than that, and it's worth telling students so. But underneath the mess there's a simple and very powerful idea. You make a claim that could turn out to be wrong, you test it as honestly as you can, and you take the answer seriously even when you don't like it. 
+
+Any conclusion is only as good as the evidence for it, and it can always be overturned by better evidence.
+
+It took a long time to get there. Aristotle explained the world mostly by reasoning about it, and his ideas stood for nearly two thousand years, partly because nobody thought to check them. Around 1000 AD Ibn al-Haytham (Alhazen) was doing careful experiments in optics, and insisting that theories had to agree with observation. In the early 1600s Francis Bacon argued that knowledge should be built up from careful observation, while René Descartes preferred to reason down from first principles. Galileo, and later Newton, showed what you could do by combining the two: mathematical ideas, tested by careful measurement.
+
+Since then we've added the tools that make the method work in practice: statistics to deal with uncertainty, publication and peer review so that others can check your work, and controlled and blind trials to guard against fooling yourself. None of it is perfect, because scientists are human. The point is that science corrects itself: ideas that don't stand up to testing, or can't be repeated by anyone else, are eventually dropped. The stories later in this chapter are good examples of exactly that.
+
+## Exploratories and practicums
+
+Two teaching techniques from the American PTRA (Physics Teaching Resource Agents) programme fit very well with the demonstrations in this book: one opens a topic, the other assesses it.
+
+### The exploratory: a circus to start a topic
+
+An *exploratory* is a circus of eight or nine quick, cheap, hands-on stations set up around the room at the very start of a topic, before any teaching. Small groups visit each station for a few minutes, following a short instruction card ("do this, watch what happens"), and jot down what they see. They don't need to explain anything yet. The aim is to make them curious and to give everyone shared experiences that you can refer back to for the rest of the topic ("remember the cart with the water bottle?").
+
+Good stations are quick to understand, robust, cheap enough not to worry about, and preferably a little surprising. Many demonstrations in this book work well as stations. In each topic, look for the ones marked as easy at KS3. Run the circus either on a timer, with everyone moving on together, or let groups move freely. Allow time afterwards to collect the class's observations and questions. Those questions then become the foundation for the topic.
+
+A first-lesson exploratory for a new physics class, with stations drawn from across the whole course, is a good way to set the tone for the year.
+
+### The practicum: let nature do the marking
+
+A *practicum*, devised by Jon Barber and Hank Ryan at Mounds View High School, Minnesota, is a whole-class assessment in which "nature, rather than the teacher, does the marking". The class is given a real piece of apparatus and a challenge: where will the bob land, which pucks will fly off, how far will the frame move. They may take whatever measurements they need, but the outcome is tested only once, in front of everyone.
+
+The rules make it work:
+
+- Announce it a lesson or two ahead, so that students can revise the physics.
+- The *whole class* works on one solution and must agree on it.
+- Every student must be able to explain the solution. When the class says it is ready, you choose who will explain it and answer questions, and that student's performance earns the grade for everyone.
+- Then the test is run, once. The class succeeds or fails together.
+
+The atmosphere is remarkable. Everyone is on task, the strong students teach the others (because they have to), and when the ball lands in the cup the class cheers. Choose problems that are hard enough to matter but well within reach, especially for the first one of the year. Keep an eye on anyone coasting: it is usually enough to hint that they might be the one you call on. Be gentle with the student who is chosen, but don't rescue them. If something goes wrong that isn't the class's fault, be flexible and rerun it.
+
+Practicums from the manual are included in the relevant chapters of this book, under headings beginning *Practicum:*.
+
+**Idea from:** George Amann, *Exploring Physics in the Classroom: an AAPT/PTRA Manual* (AAPT, 2005).
+
+## Basic Theory
+
+The language of scientific enquiry is examined in every specification, and students (and textbooks) use the words loosely. These are the definitions worth being precise about.
+
+### Variables
+
+- **Independent variable:** the quantity you deliberately change.
+- **Dependent variable:** the quantity you measure to see the effect.
+- **Control variables:** everything else that could affect the result and must be kept the same.
+- **Continuous** variables can take any value (length, time, temperature); **categoric** variables come in categories (type of material, colour).
+
+### Hypotheses and predictions
+
+- A **hypothesis** is a proposed explanation that can be tested.
+- A **prediction** is a specific outcome the hypothesis says should happen: "if... then...".
+- A good hypothesis can, in principle, be shown to be wrong. An experiment that could never disagree with it is not testing it.
+
+### Quality of data
+
+- **Accurate:** close to the true value.
+- **Precise:** repeated readings are close to each other (little spread).
+- **Repeatable:** the same person, using the same method and equipment, gets similar results.
+- **Reproducible:** a different person, or a different method or equipment, gets similar results.
+- **Valid:** the experiment actually tests what it claims to (it is a fair test, and the right variable is being measured).
+- **Resolution:** the smallest change an instrument can show.
+
+### Errors and uncertainty
+
+- **Random errors** cause readings to scatter either side of the true value. They are reduced by repeating and averaging.
+- **Systematic errors** shift every reading the same way (a zero error, a mis-calibrated meter, parallax from the same angle). Repeating does **not** remove them.
+- **Anomalous results** don't fit the pattern. They should be checked and repeated, not quietly deleted.
+- The **uncertainty** in a mean can be estimated as half the range of the repeated readings:
+
+$$
+\text{uncertainty} \approx \frac{\text{maximum} - \text{minimum}}{2}
+$$
+
+- **Percentage uncertainty:**
+
+$$
+\text{percentage uncertainty} = \frac{\text{uncertainty}}{\text{measured value}} \times 100\%
+$$
+
+- When quantities are multiplied or divided, their percentage uncertainties add. When a quantity is raised to a power, its percentage uncertainty is multiplied by that power.
+
+### Drawing conclusions
+
+- **Correlation is not causation:** two things changing together does not prove that one causes the other.
+- A **line of best fit** shows the trend. A straight line through the origin shows direct proportionality.
+- A conclusion should say what the data show *and* how confident you can be, given the uncertainties.
+
+### Summary Table
+
+| Term                 | Meaning                                         |
+|----------------------|-------------------------------------------------|
+| Independent variable | What you change                                 |
+| Dependent variable   | What you measure                                |
+| Control variable     | What you keep the same                          |
+| Accurate             | Close to the true value                         |
+| Precise              | Little spread in repeated readings              |
+| Repeatable           | Same person, same method, similar results       |
+| Reproducible         | Different person or method, similar results     |
+| Random error         | Scatter either side; reduced by repeating       |
+| Systematic error     | Consistent shift; not reduced by repeating      |
+| Uncertainty          | Range within which the true value probably lies |
+
+## Stories to enrich
+
+### N-rays: the radiation that wasn't there
+
+In 1903, a few years after the discovery of X-rays, the respected French physicist René Blondlot announced a new kind of radiation, which he named N-rays after his home city of Nancy. Detecting them meant watching for a tiny brightening of a faint spark or a glowing screen in a darkened room. Soon dozens of other scientists were reporting N-rays from all sorts of sources, including the human body, and hundreds of papers were published.
+
+Others couldn't find them at all. In 1904 the American physicist Robert Wood visited Blondlot's laboratory. During a demonstration in the dark, Wood quietly removed the prism that was supposed to be splitting the N-rays into a spectrum. Blondlot carried on reading off his measurements regardless. Wood's report in *Nature* ended the affair, by showing that they existed only in the observers' imaginations. It has gone down as a classic example of confirmation bias. 
+
+*Sources:* [@aps_nrays; @wood1904]
+
+### The neutrinos that broke the speed limit (or didn't)
+
+In September 2011 the OPERA experiment, which fired neutrinos from CERN near Geneva through the Earth to a detector under the Gran Sasso mountain in Italy, announced that they seemed to be arriving about 60 nanoseconds faster than light would. If true, it would have overturned special relativity.
+
+To their great credit, the team didn't claim a discovery. They said they couldn't find their mistake and asked the rest of the physics community to help. A few months later the culprit turned up: a fibre-optic cable carrying the timing signal hadn't been plugged in properly. With it fixed, the neutrinos obeyed the speed limit after all.
+
+*Sources:* [@sciam_opera; @mit_opera]
+
+### Testing Einstein with an eclipse
+
+General relativity predicted that the Sun's gravity should bend starlight passing close to it by about 1.75 arcseconds, twice the value you get from Newtonian reasoning. The only way to see stars that close to the Sun is during a total eclipse, so in 1919 two British expeditions set out: one to Sobral in Brazil and one, led by Arthur Eddington, to the island of Príncipe off the west coast of Africa.
+
+On the day, Príncipe was clouded over until the last minutes of totality, and only a few of Eddington's photographic plates were usable. When the star positions were compared with photographs of the same stars taken at night, months away from the eclipse, the shifts matched Einstein rather than Newton. It made Einstein famous overnight.
+
+*Sources:* [@dyson1920; @sciam_eddington]
+
+### Ravens at the gravitational wave detector
+
+The LIGO detectors are sensitive enough to measure a change in length of a fraction of the width of a proton. In 2017 the team at one site noticed unexplained glitches in their data. After a careful hunt they found the culprit: ravens had worked out that they could peck at the frost forming on a cold pipe, and the vibrations were showing up in the measurements. Insulating the pipe solved the problem. The ravens were not approached for comment.
+
+It's a lovely reminder that real investigations always have to rule out mundane explanations before reaching for exotic ones.
+
+*Sources:* [@brock_waves]
+
+### Millikan's oil drops and the drift of a number
+
+Robert Millikan's oil-drop experiment, published in 1913, measured the charge on the electron by balancing tiny charged drops between two plates. It is one of the most beautiful experiments in physics, but his value was slightly too small, largely because he used a wrong value for the viscosity of air.
+
+In a famous 1974 talk, Richard Feynman pointed out something odd about what happened next. Later measurements of the charge did not jump straight to the right answer: each crept a little higher than the one before. Feynman suggested that when experimenters got a number much higher than Millikan's, they looked hard for a mistake and found one; when they got a number close to Millikan's, they didn't look so hard. "The first principle," he said, "is that you must not fool yourself."
+
+*Sources:* [@aps_millikan; @feynman1974]
+
+### Cold fusion: science by press conference
+
+In March 1989, the chemists Martin Fleischmann and Stanley Pons announced at a press conference that they had produced nuclear fusion at room temperature, in a simple electrolysis cell with a palladium electrode. If true, it would have meant almost limitless cheap energy. Laboratories around the world rushed to repeat the experiment.
+
+Within months it was clear that almost nobody could reproduce the excess heat, and the expected neutrons, which fusion must produce, were missing. The episode is a classic example of why results need to be published in enough detail for others to check, and why one surprising result is not enough.
+
+*Sources:* [@wiki_coldfusion]
+
+*Several of these stories are retold from Richard Brock's [Stories from Physics](https://spark.iop.org/stories-physics) booklets for the Institute of Physics, which are well worth reading in full.*
+
+## Practical work and Demos
+
+Classic investigations for teaching the scientific method.
+
+### Paper Helicopter Investigation
+
+- **Question:** what affects how long a paper helicopter takes to fall?
+- **What to do:** make paper helicopters with different wing lengths, drop each from the same height, and time the fall. Repeat each a few times. 
+
+It's ideal for talking about variables, fair tests, repeats and spotting anomalies, and it's cheap enough for every student to have their own. *Note:* there's a chance here to talk about discrete variables (eg number of paperclips on stem) vs continuous (eg,weight of bluetack on stem)
+
+### Pendulum Length and Time
+
+- **Question:** does the length of a pendulum change its period?
+- **What to do:** hang a mass on strings of different lengths and time ten swings for each. Plot period against length (and, with older students, period squared against length). 
+
+Get them to make predictions first: most expect the mass to matter, and it doesn't.
+
+### Dissolving Rate of Sugar
+
+- **Question:** does the temperature of the water change how quickly sugar dissolves?
+- **What to do:** put the same amount of sugar into the same volume of cold, warm and hot water, stir each one the same way, and time how long it takes to dissolve. Plot the results. 
+
+This is a good one for talking about control variables - keeping everything else the same.
+
+### Plant Growth Under Different Light Colours
+
+- **Question:** do plants grow better under some colours of light than others?
+- **What to do:** grow seedlings in clear cups covered with different coloured cellophane, and measure their height every week. 
+
+A good cross-curricular one, and a long-term investigation that needs careful records.
+
+### Paper Towel Absorbency Test
+
+- **Question:** which brand of paper towel absorbs the most water?
+- **What to do:** dip equal-sized pieces in water for the same time, and weigh them before and after. 
+
+A nice one for talking about control variables, and about whether the adverts are biased.
+
+### Friction of Different Surfaces
+
+- **Question:** how does the surface affect how far a block slides?
+- **What to do:** release a block from the same height on a ramp, and measure how far it slides across different surfaces at the bottom. Repeat each one.
+
+### Reaction Times with Ruler Drop
+
+- **Question:** how much do reaction times vary?
+- **What to do:** the ruler-drop test (see Basic Physics). Convert the distances to times with $t = \sqrt{2s/g}$ and plot the results for the class. 
+
+Does practice help? Does the time of day matter? Does drinking caffeine make a difference? (Careful with this one!)
+
+### Rusting of Iron
+
+- **Question:** what makes iron rust faster?
+- **What to do:** put iron nails in test tubes with air, water, salt water, and boiled water covered with a layer of oil, and look at them every day for a week or two. 
+
+Good for hypotheses and evidence, and it links nicely to chemistry.
+
+------------------------------------------------------------------------
+
+### Insulation Effectiveness
+
+- **Question:** which material insulates best?
+- **What to do:** wrap beakers of hot water in different materials and measure the temperature every minute. Plot cooling curves. 
+
+Discuss how to keep everything else the same: the volume and starting temperature of the water, the thickness of the material.
+
+### Floating and Sinking – Density
+
+- **Question:** why do some things float and others sink?
+- **What to do:** collect a box of objects, get students to predict which will float, then test them. 
+
+Discuss what the floating objects have in common, and lead into density. Bonus points if you can get hold of a chunk of pumice, students rarely expect rocks to float.
+
+### Melting Ice Blocks
+
+- **Question:** which material melts an ice cube fastest?
+- **What to do:** put identical ice cubes on tiles of different materials and time how long they take to melt. Get students to form a hypothesis first. 
+
+(See the melting ice demo in Thermal Physics: the answer surprises them.)
+
+### Balloon Rocket Experiment
+
+- **Question:** does the size of the balloon affect how fast a balloon rocket goes?
+- **What to do:** tape balloons blown up to different sizes to a straw on a line stretched across the room, and time them over a fixed distance.
+
+### Bread Mould Growth
+
+- **Question:** what conditions make mould grow fastest?
+- **What to do:** put pieces of damp bread in sealed bags in different places (warm and dark, cool and light, the fridge) and look at them every day, without opening the bags. 
+
+A good one for keeping careful records. *Note*- Dispose of the bags carefully afterward.
+
+### Soundproofing Test
+
+- **Question:** which materials block sound best?
+- **What to do:** put a ticking clock or a phone playing a steady tone in boxes lined with different materials, and listen, or measure the sound level with a phone app (see phyphox).
+
+### Paper Strength Test
+
+- **Question:** which kind of paper is strongest?
+- **What to do:** hang masses from strips of different papers, all the same size, and find the largest mass each will hold. Discuss what makes it a fair test.
+
+### Hero's Fountain
+
+- **The idea:** a hidden siphon.
+- **Source:** [Mysterious Fountain Demo](https://interactivetextbooks.tudelft.nl/showthephysics/demos/demo91/demo91.html)
+- **What to do:** hide two bottles in a box, connected by tubes, with a funnel on top. Pour water into the funnel and a fountain starts, apparently by itself. Let students suggest explanations and tests before you reveal what's inside. 
+
+![What's hidden inside Hero's fountain.](images/heros-fountain.png){fig-align="center" width="45%" fig-alt="Water runs from a basin down a tube into an empty bottle; the squashed air goes up a second tube and pushes water out of a full bottle through the fountain."}
+
+This takes a lot of work but it's extremely satisfying. If you have access to a 3-d Printer there are several files available to print a Hero fountain on sites such as Thingiverse
+
+### Roll and Stop Cylinder
+
+- **The idea:** viscous drag inside a rolling cylinder.
+- **Source:** [Roll and Stop Demo](https://interactivetextbooks.tudelft.nl/showthephysics/demos/demo72/demo72.html)
+- **What to do:** put a sealed cylinder, partly filled with a thick liquid like honey and a weight, on a slope. It rolls, stops, then rolls again. Ask students what could be inside before you reveal the mechanism. 
+I first saw this at a teacher sharing event where a teacher used high-viscosity silicone oil in a nalgene vessel for a version that would last an age, and lots of handling, without spoiling.

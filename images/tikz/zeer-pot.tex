@@ -1,0 +1,12 @@
+\documentclass[tikz,border=6pt]{standalone}
+\usepackage[T1]{fontenc}\usepackage{helvet}\renewcommand{\familydefault}{\sfdefault}
+\input{stickstyle.tex}
+\begin{document}
+\begin{tikzpicture}
+\draw[ln,fill=orange!45!brown!60] (-1.7,2.4) -- (-1.35,0) -- (1.35,0) -- (1.7,2.4) -- (1.5,2.4) -- (1.18,0.18) -- (-1.18,0.18) -- (-1.5,2.4) -- cycle; \fill[yellow!50!brown!45] (-1.5,2.4) -- (-1.18,0.18) -- (1.18,0.18) -- (1.5,2.4) -- cycle; \foreach \i in {1,...,70}{\pgfmathsetmacro\a{rand*1.28}\pgfmathsetmacro\b{1.25+rand*1.05}\fill[ptblue!60] (\a,\b) circle (0.015);}
+\draw[ln,fill=brown!35] (-1.05,2.4) -- (-0.8,0.5) -- (0.8,0.5) -- (1.05,2.4) -- cycle; \draw[ln,fill=white] (-0.92,2.4) -- (-0.7,0.6) -- (0.7,0.6) -- (0.92,2.4) -- cycle; \draw[line width=4pt,draw=ptblue!45] (-1.75,2.5) -- (1.75,2.5);
+\shade[ball color=ptred] (-0.25,0.85) circle (0.25); \shade[ball color=ptgreen] (0.3,0.85) circle (0.25);
+\foreach \y in {0.5,1.2,1.9}{\draw[motion,line width=1pt,decorate,decoration={snake,amplitude=1.2pt,segment length=6pt,post length=4pt}] ({1.42+0.146*\y},\y) -- ({2.2+0.146*\y},\y+0.25);\draw[motion,line width=1pt,decorate,decoration={snake,amplitude=1.2pt,segment length=6pt,post length=4pt}] ({-1.42-0.146*\y},\y) -- ({-2.2-0.146*\y},\y+0.25);}
+\node[s] at (0,2.8) {damp cloth}; \node[s,text=ptblue] at (3.15,1.2) {water\\evaporates,\\taking energy\\with it}; \node[s] at (-0.0,-0.55) {wet sand between the pots}; \draw[hair] (-0.9,-0.4) -- (-1.05,0.6);
+\end{tikzpicture}
+\end{document}

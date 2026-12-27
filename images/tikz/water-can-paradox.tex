@@ -1,0 +1,18 @@
+\documentclass[tikz,border=6pt]{standalone}
+\usepackage[T1]{fontenc}\usepackage{helvet}\renewcommand{\familydefault}{\sfdefault}
+\input{stickstyle.tex}
+\begin{document}
+\begin{tikzpicture}
+\fill[ptgrey!30] (-0.5,-0.2) rectangle (8.5,0); \draw[stick,line width=1.2pt] (-0.5,0) -- (8.5,0);
+\fill[ptblue!25] (0,0) rectangle (1.4,4); \draw[stick,line width=1.5pt] (0,4.3) -- (0,0) -- (1.4,0) -- (1.4,4.3);
+\draw[ptblue,line width=1pt] (0,4) -- (1.4,4); \node[lbl,font=\scriptsize] at (0.7,4.55) {kept topped up};
+\foreach \h/\c in {1/ptred,2/ptgreen,3/ptblue} {
+  \pgfmathsetmacro{\v}{sqrt(4-\h)}
+  \draw[\c,line width=1.8pt,domain=0:{2*sqrt(\h*(4-\h))},samples=40] plot ({1.4+\x},{\h-\x*\x/(4*(4-\h))});
+  \fill[ink] (1.4,\h) circle (0.05);}
+\draw[{Stealth[length=5pt]}-{Stealth[length=5pt]},ink,line width=0.8pt] (1.4,-0.5) -- (5.4,-0.5); \node[lbl,font=\scriptsize] at (3.4,-0.8) {middle jet goes furthest};
+\node[lbl,font=\scriptsize,align=left,anchor=west] at (5.0,2.4) {jets from holes equally far\\ above and below the middle\\ land in the same place};
+\draw[ink,line width=0.8pt] (5.0,2.0) -- (4.85,0.15);
+\node[lbl,font=\scriptsize,anchor=east] at (-0.1,2) {\(h\)}; \draw[ink,line width=0.6pt,{Stealth[length=4pt]}-{Stealth[length=4pt]}] (-0.3,0) -- (-0.3,2);
+\end{tikzpicture}
+\end{document}

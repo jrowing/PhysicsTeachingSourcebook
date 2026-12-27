@@ -1,0 +1,193 @@
+project:
+  type: book
+
+book:
+  title: "The Physics Teaching Sourcebook"
+  subtitle: "Demonstrations, stories and practical ideas for physics teachers"
+  author: "Joe Rowing"
+  date: "5/22/2025"
+  downloads: [pdf]
+  repo-url: https://github.com/jrowing/PhysicsTeachingSourcebook
+  repo-actions: [edit, issue]
+  reader-mode: true
+  search:
+    location: sidebar
+    type: textbox
+  sidebar:
+    style: docked
+    collapse-level: 1
+  page-navigation: true
+  page-footer:
+    left: "© 2025 Joe Rowing · [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) · [jrowing.com](https://www.jrowing.com/)"
+    right:
+      - icon: github
+        href: https://github.com/jrowing
+      - icon: megaphone
+        href: https://bsky.app/profile/jrowing.com
+      - icon: file-earmark
+        href: https://www.jrowing.com
+  # Navbar mirrors jrowing.com (_includes/nav.html) so the book reads as part of the site
+  navbar:
+    title: false
+    left:
+      - text: "J. Rowing"
+        href: https://www.jrowing.com/
+      - text: "Resources"
+        href: https://www.jrowing.com/resources.html
+      - text: "Writing"
+        href: https://www.jrowing.com/writing.html
+      - text: "Physics Teaching Sourcebook"
+        href: index.qmd
+      - text: "9702 Physics"
+        href: https://www.jrowing.com/9702.html
+      - text: "Pearls of wisdom"
+        href: https://www.jrowing.com/resources/pearls.html
+      - text: "Planner"
+        href: https://www.jrowing.com/planner.html
+      - text: "CV"
+        href: https://www.jrowing.com/cv.html
+    right:
+      - text: "☕ Support"
+        href: https://buymeacoffee.com/jrowing
+  chapters:
+    - index.qmd
+    - licence.qmd
+    - HowToUse.qmd
+    - part: "Introductions"
+      chapters:
+        - PhyPhox.qmd
+        - PhET.qmd
+        - Scientific.qmd
+    - part: "The Basics"
+      chapters:
+        - BasicPhysics.qmd
+        - WorkEnergyPower.qmd
+    - part: "Mechanics"
+      chapters:
+        - ForcesNewton.qmd
+        - Inertia.qmd
+        - Momentum.qmd
+        - CircularMotion.qmd
+        - Friction.qmd
+        - Statics.qmd
+        - Elasticity.qmd
+        - Fluids.qmd
+        - MiscMechanics.qmd
+    - part: "The Earth and Beyond"
+      chapters:
+        - Astronomy.qmd
+    - part: "Electricity"
+      chapters:
+        - CurrentElectricity.qmd
+        - Capacitors.qmd
+        - Electromagnetism.qmd
+    - part: "Fields"
+      chapters:
+        - Electrostatics.qmd
+        - Gravity.qmd
+    - part: "Thermal Physics"
+      chapters:
+        - GasLaws.qmd
+        - ThermalPhysics.qmd
+    - part: "Waves & Optics"
+      chapters:
+        - VibrationsWaves.qmd
+        - optics.qmd
+    - part: "Nuclear & Quantum"
+      chapters:
+        - Quanta.qmd
+        - NuclearPhysics.qmd
+        - Radioactivity.qmd
+    - part: "Quick Demonstrations"
+      chapters:
+        - QuickDemos.qmd
+    - references.qmd
+  appendices:
+    - MoreResources.qmd
+
+bibliography:
+  - references.bib
+  - references.json
+
+filters:
+  - at: pre-ast
+    path: filters/tufte-margin.lua   # Tufte layout; use filters/compact-practical.lua for the old boxes
+  - at: pre-ast
+    path: filters/pdf-index.lua      # PDF only: adds \index{} entries for the index at the back
+
+format:
+  html:
+    theme:
+      light: [cosmo, styles.scss, styles-light.scss]
+      dark: [darkly, styles.scss, styles-dark.scss]
+    include-in-header:
+      - jrowing-theme.html     # keeps light/dark in step with jrowing.com
+      # - edition-switch.html  # Standard / Non-specialist toggle at the top of the sidebar: turn on when the non-specialist edition goes live
+      # - draft-watermark.html   # DRAFT watermark: delete this line to remove it
+    toc: true
+    toc-depth: 3
+    toc-title: "On this page"
+    number-depth: 3
+    smooth-scroll: true
+    link-external-newwindow: true
+    link-external-filter: '^(?:http:|https:)\/\/(?:www\.)?jrowing\.com\/' # site links open in the same tab
+    code-copy: true
+    reference-location: margin
+    citation-location: margin
+    cap-location: margin
+    grid:
+      sidebar-width: 270px
+      body-width: 700px
+      margin-width: 320px
+  pdf:
+    number-depth: 1
+    documentclass: scrreprt
+    classoption: [oneside, open=any]
+    papersize: a4
+    fontsize: 11pt
+    # Tufte-style page: narrow text block (~65 characters a line) and a wide margin for notes and small figures
+    geometry:
+      - a4paper
+      - top=22mm
+      - bottom=25mm
+      - left=24mm
+      - textwidth=112mm
+      - marginparsep=7mm
+      - marginparwidth=52mm
+    linestretch: 1.08
+    mainfont: EBGaramond
+    mainfontoptions:
+      - Extension=.otf
+      - UprightFont=*-Regular
+      - ItalicFont=*-Italic
+      - BoldFont=*-Bold
+      - BoldItalicFont=*-BoldItalic
+      - Numbers=OldStyle
+    sansfont: texgyreheros
+    sansfontoptions:
+      - Extension=.otf
+      - UprightFont=*-regular
+      - ItalicFont=*-italic
+      - BoldFont=*-bold
+      - BoldItalicFont=*-bolditalic
+      - Scale=MatchLowercase
+    reference-location: margin
+    # Full references sit in the margin beside their citation (Tufte style). marginfix in
+    # pdf-header.tex stops them running off the page. If a page gets too crowded, change
+    # this to "document" to move them all to the bibliography at the back.
+    citation-location: margin
+    cap-location: margin
+    toc-depth: 1
+    colorlinks: true
+    linkcolor: "black"
+    urlcolor: "ptblue"
+    include-in-header:
+      - pdf-header.tex
+      - draft-watermark.tex    # DRAFT watermark: delete this line to remove it
+    include-after-body:
+      - pdf-index-end.tex      # prints the index at the end of the PDF
+    keep-tex: true
+    pdf-engine: xelatex
+
+editor: visual
+

@@ -1,0 +1,13 @@
+\documentclass[tikz,border=6pt]{standalone}
+\usepackage[T1]{fontenc}\usepackage{helvet}\renewcommand{\familydefault}{\sfdefault}
+\input{stickstyle.tex}
+\begin{document}
+\begin{tikzpicture}
+\foreach \n/\y/\t in {1/0/{fundamental: \(L=\lambda/2\)},2/-1.9/{2nd harmonic: \(L=\lambda\)},3/-3.8/{3rd harmonic: \(L=3\lambda/2\)}} {
+  \draw[ptblue,line width=2pt,domain=0:6,samples=80] plot (\x,{\y+0.6*sin(\n*30*\x)});
+  \draw[ptblue!40,line width=1.4pt,dashed,domain=0:6,samples=80] plot (\x,{\y-0.6*sin(\n*30*\x)});
+  \fill[ink] (0,\y) circle (0.08); \fill[ink] (6,\y) circle (0.08);
+  \node[lbl,font=\scriptsize,anchor=west] at (6.4,\y) {\t};}
+\draw[{Stealth[length=6pt]}-{Stealth[length=6pt]},ink,line width=1pt] (0,-4.9) -- (6,-4.9); \node[lbl,font=\scriptsize] at (3,-5.2) {length of rope or tube, \(L\)};
+\end{tikzpicture}
+\end{document}

@@ -1,0 +1,50 @@
+/*-- scss:defaults --*/
+
+// jrowing.com dark/warm tokens
+$body-bg: #14120e;
+$body-color: #f2ede3;
+$body-secondary: #9e9888;
+$text-muted: #5a5549;
+$border-color: rgba(255, 220, 160, 0.08);
+$primary: #c8a96e;            // --accent (amber)
+$link-color: #c8a96e;
+$callout-color-note: #c8a96e;
+
+$navbar-bg: #14120e;
+$navbar-fg: #9e9888;
+$navbar-hl: #f2ede3;
+$sidebar-bg: #14120e;
+$sidebar-fg: #9e9888;
+$sidebar-hl: #f2ede3;
+$footer-bg: #14120e;
+$footer-fg: #5a5549;
+$code-bg: #201d17;
+$code-color: #f2ede3;
+$toc-color: #9e9888;
+$toc-active-border: #c8a96e;
+$input-bg: #1c1914;
+$dropdown-bg: #1c1914;
+$table-color: #f2ede3;
+$table-bg: transparent;
+
+/*-- scss:rules --*/
+
+:root {
+  --tpt-border: rgba(255, 220, 160, 0.08);
+  --tpt-border-strong: rgba(255, 220, 160, 0.18);
+  --tpt-subtle: #1c1914;
+  --tpt-muted: #5a5549;
+  --tpt-secondary: #9e9888;
+  --tpt-accent: #c8a96e;
+}
+
+.navbar .navbar-nav .nav-link:hover,
+.navbar .navbar-nav .nav-link.active,
+.navbar .navbar-nav.me-auto > .nav-item:first-child .nav-link { color: #f2ede3; }
+.callout { background: #201d17; }
+.ks-dots { color: #c8a96e; }
+
+.unverified {
+  background: #3a2c12;
+  border-left-color: #fbbf24;
+}

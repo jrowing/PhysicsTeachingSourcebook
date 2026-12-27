@@ -1,0 +1,10 @@
+\documentclass[tikz,border=6pt]{standalone}
+\usepackage[T1]{fontenc}\usepackage{helvet}\renewcommand{\familydefault}{\sfdefault}
+\input{stickstyle.tex}
+\begin{document}
+\begin{tikzpicture}
+\draw[ln,line width=2pt,domain=-2.75:2.75,samples=50] plot (\x,{\x*\x/8}); \draw[ln,line width=2pt,domain=0.45:2.75,samples=30] plot (\x,{2-\x*\x/8}); \draw[ln,line width=2pt,domain=-2.75:-0.45,samples=30] plot (\x,{2-\x*\x/8});
+\foreach \s in {1,-1}\foreach \x in {1.2,2.0}{\draw[ray,line width=0.8pt] (0,0.12) -- ({\s*\x},{2-\x*\x/8}); \draw[rayto,line width=0.8pt] ({\s*\x},{2-\x*\x/8}) -- ({\s*\x},{\x*\x/8+0.3}); \draw[ray,line width=0.8pt] ({\s*\x},{\x*\x/8+0.4}) -- ({\s*\x},{\x*\x/8}) -- (0,2.0); \draw[rayto,line width=0.8pt] (0,2.0) -- ({-\s*0.45*\x},{2+0.45*(2-\x*\x/8)});}
+\shade[ball color=ptgreen] (0,0.14) circle (0.14); \shade[ball color=ptgreen!50,opacity=0.6] (0,2.05) circle (0.14); \draw[dsh] (0,2.05) circle (0.14); \node[s] at (0,-0.35) {real object}; \node[s,anchor=west] at (1.15,2.65) {image floats in the hole}; \draw[hair] (1.1,2.6) -- (0.18,2.1);
+\end{tikzpicture}
+\end{document}

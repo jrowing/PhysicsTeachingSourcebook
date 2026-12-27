@@ -1,0 +1,20 @@
+\documentclass[tikz,border=6pt]{standalone}
+\usepackage[T1]{fontenc}\usepackage{helvet}\renewcommand{\familydefault}{\sfdefault}
+\input{stickstyle.tex}
+\begin{document}
+\begin{tikzpicture}
+\newcommand{\glass}[1]{\begin{scope}[shift={(#1)}]
+  \draw[stick,line width=1.4pt,fill=ptblue!8] (-0.35,1.6) -- (-0.3,1.15) .. controls (-0.25,0.95) and (-0.05,0.9) .. (0,0.85) .. controls (0.05,0.9) and (0.25,0.95) .. (0.3,1.15) -- (0.35,1.6);
+  \draw[stick,line width=1.4pt] (0,0.85) -- (0,0.15); \draw[stick,line width=1.4pt] (-0.3,0.12) -- (0.3,0.12);\end{scope}}
+\foreach \y/\t in {0/{1. Rod resting on two wine glasses},-3.2/{2. Strike the centre sharply},-6.4/{3. A long rod snaps before the glasses are disturbed}} {
+  \fill[ptgrey!25] (-0.6,\y-0.15) rectangle (7.6,\y); \glass{0,\y}\glass{7,\y}
+  \node[lbl,anchor=west,font=\sffamily\bfseries\small] at (-0.6,\y+2.4) {\t};}
+\draw[line width=4pt,draw=brown!70!black] (-0.2,1.62) -- (7.2,1.62);
+\draw[line width=4pt,draw=brown!70!black] (-0.2,-1.58) -- (7.2,-1.58);
+\draw[line width=7pt,draw=brown!45] (3.5,-1.42) -- (6.6,-0.62); \draw[ink,line width=0.8pt] (3.5,-1.42) -- (6.6,-0.62);
+\draw[force] (3.2,-0.95) -- (3.2,-1.4); \node[lbl,font=\scriptsize] at (6.6,-0.3) {broom handle};
+% snapped rod
+\draw[line width=4pt,draw=brown!70!black] (-0.2,-4.78) -- (3.4,-5.5); \draw[line width=4pt,draw=brown!70!black] (3.6,-5.5) -- (7.2,-4.78);
+\node[lbl,font=\scriptsize] at (3.5,-4.4) {snap!};
+\end{tikzpicture}
+\end{document}

@@ -1,0 +1,13 @@
+\documentclass[tikz,border=6pt]{standalone}
+\usepackage[T1]{fontenc}\usepackage{helvet}\renewcommand{\familydefault}{\sfdefault}
+\input{stickstyle.tex}
+\begin{document}
+\begin{tikzpicture}
+\fill[pattern=north east lines,pattern color=ink] (-0.8,0) rectangle (0.8,0.2); \draw[ln] (-0.8,0) -- (0.8,0); \fill[white,draw=ink] (0,-0.05) circle (0.09);
+\foreach \a in {235,305} \draw[dsh] (0,0) -- (\a:3.4);
+\draw[ln,line width=0.8pt] (0,0) -- (0,-2.8); \shade[ball color=ptred!70] (0,-2.8) circle (0.19);
+\draw[ptblue,line width=1.1pt] (235:3.4) arc[start angle=235,end angle=268,radius=3.4] -- (269:2.8) arc[start angle=269,end angle=305,radius=2.8] -- (305:3.4) ;
+\draw[force] (0.28,-2.85) -- (0.28,-2.1); \node[s,anchor=east,text=ptred] at (-0.95,-0.95) {pull in at\\the bottom};
+\draw[motion,line width=1.1pt] (305:2.85) -- (305:3.5); \node[s,text=ptblue,anchor=west] at (2.05,-2.45) {let out\\at the end};
+\end{tikzpicture}
+\end{document}

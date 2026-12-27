@@ -1,0 +1,15 @@
+\documentclass[tikz,border=6pt]{standalone}
+\usepackage[T1]{fontenc}\usepackage{helvet}\renewcommand{\familydefault}{\sfdefault}
+\input{stickstyle.tex}
+\begin{document}
+\begin{tikzpicture}
+\draw[ptblue!60,line width=1.3pt,dashed] (0,0) circle (1.8);
+\fill[ink] (0,0) circle (0.08); \node[lbl,font=\scriptsize] at (-0.35,-0.25) {hand};
+\draw[ink,line width=1.1pt,dashed] (0,0) -- (1.8,0); \shade[ball color=ptred!60] (1.8,0) circle (0.18);
+\draw[ptred,line width=2pt,-{Stealth[length=7pt]}] (1.8,0.25) -- (1.8,2.6);
+\node[lbl,font=\scriptsize,text=ptred,anchor=west] at (1.95,2.2) {actually goes: along the tangent};
+\draw[ptgrey,line width=1.6pt,-{Stealth[length=7pt]}] (2.05,0) -- (3.6,0); \node[lbl,font=\scriptsize,text=ptgrey!70!ink,anchor=west] at (3.65,0) {not outwards};
+\draw[motion] (1.07,1.86) arc[start angle=60,end angle=130,radius=2.15];
+\node[lbl,font=\scriptsize] at (1.8,-0.45) {let go here};
+\end{tikzpicture}
+\end{document}

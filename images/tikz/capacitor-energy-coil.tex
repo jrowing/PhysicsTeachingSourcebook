@@ -1,0 +1,29 @@
+\documentclass[tikz,border=6pt]{standalone}
+\usepackage[T1]{fontenc}\usepackage{helvet}\renewcommand{\familydefault}{\sfdefault}
+\input{stickstyle.tex}
+\begin{document}
+\begin{tikzpicture}
+% supply
+\draw[ink,line width=2pt] (0,1.7) -- (0,2.5); \draw[ink,line width=3.5pt] (0.35,1.9) -- (0.35,2.3);
+\node[lbl,font=\sffamily\scriptsize] at (0.18,2.85) {30 V};
+\draw[stick,line width=1.6pt] (0,2.1) -- (-0.6,2.1) -- (-0.6,0) -- (5.6,0) -- (5.6,0.6);
+\draw[stick,line width=1.6pt] (0.35,2.1) -- (1.0,2.1) -- (1.0,2.6) -- (2.0,2.6);
+% two-way switch: pivot connects to the capacitor
+\fill[ink] (2.0,2.6) circle (0.06); \fill[ink] (3.4,2.6) circle (0.06); \fill[ink] (2.7,2.1) circle (0.06);
+\draw[stick,line width=1.6pt] (2.7,2.1) -- (2.08,2.52);
+\node[lbl,font=\sffamily\scriptsize] at (2.0,2.95) {charge}; \node[lbl,font=\sffamily\scriptsize] at (3.4,2.95) {discharge};
+% capacitor
+\draw[stick,line width=1.6pt] (2.7,2.1) -- (2.7,1.25);
+\draw[ink,line width=2.2pt] (2.35,1.25) -- (3.05,1.25); \draw[ink,line width=2.2pt] (2.35,1.0) -- (3.05,1.0);
+\draw[stick,line width=1.6pt] (2.7,1.0) -- (2.7,0);
+\node[lbl,font=\sffamily\scriptsize,anchor=west] at (3.1,1.12) {10 mF};
+% coil
+\draw[stick,line width=1.6pt] (3.4,2.6) -- (5.6,2.6) -- (5.6,2.1);
+\draw[ptred,line width=1.6pt,decorate,decoration={coil,aspect=0.6,segment length=4pt,amplitude=5pt}] (5.6,2.1) -- (5.6,0.6);
+\node[lbl,font=\sffamily\scriptsize,align=left,anchor=west] at (5.85,1.95) {heating coil\\(2 m constantan)};
+% thermocouple
+\draw[ptblue,line width=1.3pt] (5.6,1.35) .. controls (6.4,1.1) and (6.6,0.6) .. (7.1,0.6);
+\draw[stick,line width=1.4pt,fill=white] (7.55,0.6) circle (0.42); \node[lbl,font=\sffamily\scriptsize] at (7.55,0.6) {mV};
+\node[lbl,font=\sffamily\scriptsize,anchor=west] at (6.3,0.05) {thermocouple};
+\end{tikzpicture}
+\end{document}

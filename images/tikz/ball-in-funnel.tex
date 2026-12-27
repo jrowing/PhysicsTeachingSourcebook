@@ -1,0 +1,13 @@
+\documentclass[tikz,border=6pt]{standalone}
+\usepackage[T1]{fontenc}\usepackage{helvet}\renewcommand{\familydefault}{\sfdefault}
+\input{stickstyle.tex}
+\begin{document}
+\begin{tikzpicture}
+\draw[stick,line width=1.4pt,fill=ptblue!8] (-1.6,0) -- (-0.25,1.6) -- (-0.25,3) -- (0.25,3) -- (0.25,1.6) -- (1.6,0);
+\shade[ball color=white] (0,0.55) circle (0.55);
+\draw[motion] (0,3.6) -- (0,3.05); \node[lbl,font=\scriptsize,anchor=west] at (0.2,3.5) {air blown in};
+\foreach \s in {-1,1} {\draw[ptblue,line width=1.3pt,-{Stealth[length=5pt]}] (0.1*\s,1.5) .. controls (0.6*\s,1.2) and (0.9*\s,0.7) .. (1.6*\s,-0.15);}
+\node[lbl,font=\scriptsize,align=center] at (2.9,0.9) {fast air round the ball:\\ low pressure};
+\draw[force] (0,-0.65) -- (0,-0.05); \node[lbl,font=\scriptsize,align=center] at (0,-1.0) {higher pressure below pushes the ball up};
+\end{tikzpicture}
+\end{document}

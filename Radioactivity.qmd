@@ -1,0 +1,829 @@
+---
+title: "Radioactivity"
+format: html
+---
+
+## Basic Theory
+
+### Atomic Structure
+
+-   The **nucleus** contains **protons** (charge +1) and **neutrons** (no charge), together called nucleons.
+-   The electrons are outside the nucleus, in shells.
+
+A nuclide is written $$
+{}^A_Z\text{X}
+$$ where $A$ is the mass number (protons + neutrons), $Z$ is the atomic number (protons) and X is the chemical symbol.
+
+### Types of Radiation
+
+| Type | Symbol | Description |
+|------------------------|----------------------|--------------------------|
+| **Alpha** | $\alpha$ or ${}^4_2\text{He}$ | 2 protons, 2 neutrons (helium nucleus); strongly ionising, weakly penetrating |
+| **Beta-minus** | $\beta^-$ | High-energy electron emitted when a neutron converts to a proton |
+| **Beta-plus** | $\beta^+$ | Positron emitted when a proton converts to a neutron |
+| **Gamma** | $\gamma$ | Electromagnetic wave; emitted from nucleus in an excited state; weakly ionising, highly penetrating |
+
+### Nuclear Equations
+
+-   **Alpha decay**: $$
+    {}^A_Z\text{X} \rightarrow {}^{A-4}_{Z-2}\text{Y} + {}^4_2\text{He}
+    $$
+
+-   **Beta-minus decay**: $$
+    {}^A_Z\text{X} \rightarrow {}^A_{Z+1}\text{Y} + \beta^- + \bar{\nu}_e
+    $$
+
+-   **Beta-plus decay**: $$
+    {}^A_Z\text{X} \rightarrow {}^A_{Z-1}\text{Y} + \beta^+ + \nu_e
+    $$
+
+-   **Gamma emission**: $$
+    {}^A_Z\text{X}^* \rightarrow {}^A_Z\text{X} + \gamma
+    $$
+
+### Activity and Decay
+
+-   The **activity** $A$ is the number of decays per second, in becquerels (Bq): $$
+    A = \lambda N
+    $$ where $\lambda$ is the decay constant (s⁻¹) and $N$ is the number of undecayed nuclei.
+-   Both fall off exponentially: $$
+    N = N_0 e^{-\lambda t}, \qquad A = A_0 e^{-\lambda t}
+    $$
+
+### Half-life
+
+-   The **half-life** $T_{1/2}$ is the time for half of the radioactive nuclei to decay.
+
+It's linked to the decay constant by $$
+T_{1/2} = \frac{\ln 2}{\lambda}
+$$
+
+### Measuring Radioactivity
+
+-   We usually detect radiation with a **Geiger-Müller tube** and counter.
+-   Always measure the background count and subtract it.
+-   The **becquerel** (Bq) is one decay per second; the **sievert** (Sv) measures the effect of a dose on the body.
+
+### Applications of Radioactivity
+
+-   **Medicine**: PET scans, tracers, radiotherapy
+-   **Industry**: thickness monitoring, leak detection with tracers
+-   **Carbon dating**: using $^{14}$C to find the age of things that were once alive
+-   **Smoke detectors**: alpha particles from americium-241
+
+### Safety and Hazards
+
+-   **Ionising radiation** can damage DNA and living tissue.
+-   Alpha is stopped by paper or skin, beta by a few millimetres of aluminium, and gamma is only reduced by thick lead or concrete.
+-   Handle sources with tongs, keep the time short and the distance large.
+
+## Stories to enrich
+
+### Becquerel’s Accidental Discovery
+
+In 1896 Henri Becquerel was trying to find out whether phosphorescent materials gave off X-rays after being left in sunlight. He wrapped photographic plates in black paper and put uranium salts on top. A few cloudy days in Paris meant he put one set away in a drawer without exposing it to the Sun, and when he developed the plates anyway, they were fogged just as strongly. The uranium was giving off radiation all by itself.
+
+One of his 1896 plates shows the shadow of a small metal Maltese cross he'd put between the uranium salt and the plate. It's worth showing students, because you can see straight away that the radiation can be stopped by metal.
+
+*Sources:* [@becquerel1896; @nobel1903]
+
+### Marie Curie’s Nobel-Winning Hunt
+
+Marie and Pierre Curie spent years processing tonnes of pitchblende, the ore uranium comes from, to isolate tiny amounts of two new elements, which they called polonium (after Marie's home country, Poland) and radium. Marie Curie coined the word "radioactivity". She won two Nobel prizes, in physics and in chemistry, and her notebooks are still so radioactive that they're kept in lead-lined boxes.
+
+*Sources:* [@curie1898; @nobel1903]
+
+### Rutherford’s Gold Foil Surprise
+
+In 1909 Hans Geiger and Ernest Marsden, working in Ernest Rutherford's laboratory in Manchester, fired alpha particles at very thin gold foil. Almost all of them went straight through, but about one in 8000 bounced back by more than 90°. Rutherford compared it to firing a huge naval shell at a sheet of tissue paper and having it bounce back at you. In 1911 he explained it: nearly all the mass of an atom is in a tiny, positively charged nucleus.
+
+*Sources:* [@geiger1909; @rutherford1911]
+
+### The Radium Girls: A Tragic Lesson in Radiation Safety
+
+In the 1910s and 20s, women in factories in New Jersey and Illinois painted watch dials with luminous radium paint. They were told it was harmless, and to keep a fine point on their brushes they shaped them with their lips. Many of them developed anaemia, broken bones and cancers of the jaw. A group of them, who became known as the Radium Girls, took their employer to court in 1928, and their case helped establish workers' rights to compensation and the safety rules we now take for granted.
+
+*Sources:* [@moore2017]
+
+### The Manhattan Project: Power and Peril
+
+In 1938 Otto Hahn and Fritz Strassmann found that uranium bombarded with neutrons split into two smaller nuclei, and Lise Meitner and Otto Frisch worked out that each split released about 200 MeV. Within seven years the Manhattan Project had used the fission of uranium-235 and plutonium-239 to build the bombs dropped on Hiroshima and Nagasaki.
+
+*Sources:* [@rhodes1986]
+
+### The Mystery of Alpha, Beta, and Gamma Rays
+
+In 1899 Ernest Rutherford named the two kinds of radiation he could separate by how far they penetrated "alpha" and "beta". In 1900 Paul Villard found a third, much more penetrating kind, which Rutherford later called gamma. It took several more years to show what they were: alpha particles are helium nuclei, beta particles are fast electrons, and gamma rays are high-energy electromagnetic waves.
+
+*Sources:* [@rutherford1899]
+
+### Marie Curie’s Legacy and the Radium Institute
+
+Radium was used to treat cancer almost as soon as it was discovered, because it destroyed tissue that was exposed to it. In 1909 the Radium Institute was set up in Paris, with Marie Curie running the physics and chemistry laboratory and a medical laboratory working on treatments. It's the beginning of radiotherapy.
+
+*Sources:* [@wiki_curieinst]
+
+### The Discovery of Nuclear Decay Chains
+
+In 1902 Ernest Rutherford and Frederick Soddy realised that radioactive decay changes one element into another, and that many elements decay through a chain of steps until they reach a stable one. This made it possible to date rocks: in 1907 Bertram Boltwood used the amount of lead in uranium ores to show that some rocks were more than a billion years old, at a time when many people thought the Earth was a few tens of millions.
+
+*Sources:* [@rutherford1902; @boltwood1907]
+
+### The Tragedy and Triumph of Radiation Exposure
+
+Radiation can be dangerous, as Marie Curie's own death from aplastic anaemia, the Radium Girls and the Chernobyl accident show. But careful rules about time, distance and shielding, and constant monitoring, mean that it's now used routinely and safely in hospitals and industry. It's a good topic for a class discussion about risk.
+
+*Sources:* [@wiki_chernobyl]
+
+## Practical work and Demos
+
+#### Simple radioactive decay formula
+
+Students can usually do half-life questions when the time is a neat two or three half-lives, and get stuck at two and a bit. A sixth former, Simon Lilly, gave his teacher Richard Weston a lovely way round it. Halving repeatedly means dividing by 2, then by $2^2$, then by $2^3$. So count the half-lives, $n = t/T_{1/2}$, and write $$
+A = \frac{A_0}{2^n}.
+$$ Nothing says $n$ must be whole. After 2.5 half-lives, the activity has fallen by a factor of $2^{2.5} \approx 5.7$, and any calculator will tell you so.
+
+For A-level, let students prove that it's the exponential law in disguise: $2^{-n} = e^{-n\ln 2} = e^{-\lambda t}$, since $\lambda = \ln 2/T_{1/2}$.
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Calculators
+
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}}
+
+KS4: {{< fa star >}}
+
+KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+
+:::
+::::::
+:::::::
+
+**Idea from:** *Physics Ideas and Experiments*, compiled by Randal Henly (ASE, 2006), a collection of notes from *School Science Review* (note by Richard Weston, who credits his sixth former Simon Lilly).
+
+#### Rice running out of a bottle
+
+Cut the bottom off a plastic drinks bottle, turn it upside down and connect the neck to a short vertical tube with a clip at the lower end. Fill the bottle with dry rice and clamp it over a beaker standing on a top-pan balance. Open the clip and record the mass in the beaker every few seconds. Plot the mass remaining in the bottle against time. Does it look like radioactive decay? (It may not: granular materials flow at a nearly constant rate, whatever the depth, which makes this a good test of whether students check a model against the data.) Try sand, and compare with the water model below.
+
+
+**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Plastic drinks bottle with the bottom cut off
+-   Short tube and clip
+-   Dry rice, and sand
+-   Beaker
+-   Top-pan balance
+-   Stopwatch
+-   Clamp stand
+
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}}
+
+KS4: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+
+:::
+::::::
+:::::::
+
+### How thin a barrier stops alpha?
+
+Most students are told that paper stops alpha particles. Show them how thin 'paper' has to be. A single layer peeled from a two-ply tissue lets some alpha through; ordinary writing paper stops nearly all of it. Cling film and very thin aluminium leaf both let alphas through. A thin rasher of bacon is a vivid stand-in for human skin.
+
+Use a Geiger–Müller tube with a thin end window, keep the source close (alpha range in air is only a few centimetres), and follow the rules in the safety section of this chapter.
+
+
+**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Tissue paper
+
+-   Aluminium leaf
+
+-   Geiger counter and display
+
+-   Alpha source in holder
+
+-   Cling film in holder Haatoactlve aecay
+
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}}
+
+KS4: {{< fa star >}}
+
+KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+
+:::
+::::::
+:::::::
+
+### Exponential decay with a draining tube
+
+Dice give you a jagged decay curve; water gives you a smooth one. Clamp a long glass tube upright beside a ruler. On its lower end fit some rubber tubing, a clip, and a few centimetres of capillary as a very narrow outlet. Fill it, release the clip, and note the water level every ten seconds or so.
+
+At first the level drops quickly, then more and more slowly. Pick any starting height and find how long it takes to halve: you get the same answer wherever you start on the curve. That constant half-life is the signature of exponential decay, and here students can see its cause. Less water means less pressure, which means a slower flow, just as fewer undecayed nuclei means fewer decays each second.
+
+![The level halves in equal times.](images/draining-halves.png){fig-align="center" width="60%" fig-alt="An exponential curve of water level against time with equal halving times marked."}
+
+**Theory:** through a narrow capillary, the flow rate is proportional to the pressure difference, and so to the height $h$. That gives $dh/dt = -kh$ and so, just like $N = N_0 e^{-\lambda t}$, $$
+h = h_0 e^{-kt}.
+$$
+
+::: {.content-visible when-profile="plain"}
+:::: {.callout-tip .plain-terms collapse="true" icon="false"}
+## In plain terms
+
+**The idea.** Water drains through a narrow tube faster when the water above is deeper, because there's more pressure. As the level falls, the flow slows, giving an exponential decay curve, just like radioactive decay.
+
+**Watch out for.** Students think the water drains at a steady rate. It slows down as the height falls.
+
+**Teaching it.** Plot height against time and ln(height) against time. Find the 'half-life'.
+
+**Some numbers.** If the height halves every 20 s, after 60 s it's an eighth of the start.
+
+[*AI has been used to help make this a readable and sensible summary for non-specialists.*]{.plain-terms-note}
+::::
+:::
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Retort stand
+
+-   Two bosses and two clamps
+
+-   Stop watch
+
+-   Ruler
+
+-   Glass tube o Rubber tube
+
+-   Capillary tube
+
+-   Tube clip
+
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}}
+
+KS4: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+
+:::
+::::::
+:::::::
+
+**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
+
+### Half life - wooden or plastic blocks or dice
+
+The standard model of random decay. Give the class a large number (around 1000) of small cubes, about 1 cm across, each with one face marked. Dice work just as well if you have enough.
+
+Each group counts its cubes, tips them out, and removes those that land marked face up: they have 'decayed'. The group counts the rest, throws them again, and repeats until none are left, usually about 20 throws. Pool everyone's results in a spreadsheet and plot the number remaining against the number of throws. You can't predict which cube will decay on the next throw, but you can predict very well what fraction will, which is exactly the situation with radioactive nuclei.
+
+For older students, add the groups' results to the spreadsheet one at a time and watch the curve get smoother as the total number grows. Then draw tangents at several points, plot the rate of decay against $N$ and get a straight line through the origin: the route to $$
+\frac{dN}{dt} = -\lambda N.
+$$ Finally, plot $\ln N$ against the number of throws: a straight line with gradient $-\lambda$ (close to $-1/6$ per throw for six-sided cubes).
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Six sided cubical wood blocks - one side coloured
+
+-   Computer with spread sheet
+
+-   Printer
+
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+
+:::
+::::::
+:::::::
+
+**Idea from:** *A Potpourri of Physics Teaching Ideas*, ed. Donna A. Berry (AAPT, 1987), a collection of notes from *The Physics Teacher* ("Simulating radioactive decay with dice"); [*Showing Physics* 19.14: Radioactive decay, a simulation](https://interactivetextbooks.tudelft.nl/showthephysics/demos/demo97/demo97.html), TU Delft.
+
+### Modelling a parent and daughter
+
+What if the thing you've decayed into is itself radioactive? Both earlier models can show it.
+
+**With dice.** Start with several hundred six-sided dice as the parent. Each throw, swap every six for a ten-sided die: that's the daughter. Throw the daughters as well, and remove any that show a ten. Record both populations. To model different half-lives, change the number of faces that count as a decay.
+
+**With water.** Mount the first draining tube above a second one, so that it empties into it, and give the second a narrower outlet. The upper level only ever falls. The lower level climbs at first, reaches a peak, and then follows it down.
+
+**Theory:** for a daughter B formed from parent A, $$
+\frac{dN_B}{dt} = \lambda_A N_A - \lambda_B N_B, \qquad N_A = N_0 e^{-\lambda_A t},
+$$ which gives $$
+N_B = \frac{\lambda_A N_0}{\lambda_B - \lambda_A}\left(e^{-\lambda_A t} - e^{-\lambda_B t}\right).
+$$ At the peak, daughters are being made exactly as fast as they decay.
+
+::: {.content-visible when-profile="plain"}
+:::: {.callout-tip .plain-terms collapse="true" icon="false"}
+## In plain terms
+
+**The idea.** A parent decays into a daughter, which itself decays. The daughter's amount builds up at first, then falls as the parent runs out. Watching both on the same graph shows how decay chains work.
+
+**Watch out for.** Students think the daughter just builds up forever. It decays too.
+
+**Teaching it.** Use dice or two water tubes. Plot both amounts on one graph and find the peak.
+
+**Some numbers.** If the parent's half-life is 4 throws and the daughter's 2, the daughter peaks after about 4 throws.
+
+[*AI has been used to help make this a readable and sensible summary for non-specialists.*]{.plain-terms-note}
+::::
+:::
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   A large number of six sided and ten-sided dice
+
+-   Two versions of the apparatus for experiment four with exit tubes of different diameters!
+
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}}
+
+KS4: {{< fa star >}}
+
+KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+
+:::
+::::::
+:::::::
+
+**Radioactive sources: the rules**
+
+Check your own country's regulations and your school's local rules first. These are the basics everywhere:
+
+*Before the lesson*
+
+1.  Sources live in a locked, labelled store, and every use is signed out and back in.
+2.  Put up the radiation warning sign (below). Nobody can see, hear or smell the hazard, so the sign has to tell them.
+3.  Check the age rules. In UK schools, under-16s generally watch and don't handle sources.
+
+*While you're using them*
+
+4.  Handle a source only with tongs or a proper holder, never with your fingers.
+5.  Use distance and time: arm's length or more, for as short a time as possible.
+6.  Aim it away from everybody, you included.
+7.  Leave sealed sources sealed.
+
+*Afterwards*
+
+8.  Return each source to its lead-lined box as soon as you've finished, and check that they're all there.
+9.  If anything is dropped, damaged or missing, tell your radiation protection supervisor straight away.
+
+![The radiation warning symbol.](images/radiation-trefoil.png){fig-align="center" width="25%" fig-alt="Black three-bladed trefoil on a yellow circle."}
+
+In the UK, the definitive guide is CLEAPSS guide L93, *Managing Ionising Radiations and Radioactive Substances in Schools*.
+
+**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
+
+### Radioactive salt
+
+Hold a bag of low-sodium salt against a GM tube. The count rate roughly doubles compared with background.
+
+**Theory:** Low-sodium salt is mostly potassium chloride, and about 0.012 % of potassium is radioactive potassium-40. The dose is tiny and the salt is perfectly safe to eat, but it shows background radiation coming from food, and from us.
+
+::: {.content-visible when-profile="plain"}
+:::: {.callout-tip .plain-terms collapse="true" icon="false"}
+## In plain terms
+
+**The idea.** Low-sodium salt is mostly potassium chloride, and a tiny fraction of potassium is naturally radioactive. A bag of it gives a count rate about double the background.
+
+**Watch out for.** Students think radioactive things must be dangerous. This salt is perfectly safe to eat.
+
+**Teaching it.** Measure background, then the salt. Then ask where else potassium is found (bananas, people).
+
+**Some numbers.** An adult human contains about 140 g of potassium, giving about 4000 decays a second from potassium-40.
+
+[*AI has been used to help make this a readable and sensible summary for non-specialists.*]{.plain-terms-note}
+::::
+:::
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Low-sodium salt
+-   GM tube and counter
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS4: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+:::
+::::::
+:::::::
+
+**See also:** [Wikipedia: Potassium-40](https://en.wikipedia.org/wiki/Potassium-40).
+
+### The radioactive balloon
+
+Rub a balloon to charge it and leave it near the ceiling for 30-60 minutes. Then put it in a plastic bag next to a GM tube or gamma spectrometer: it is measurably radioactive, but the activity dies away over the next hour or two.
+
+**Theory:** The charged balloon attracts tiny particles carrying radon's decay products (lead-214 and bismuth-214), which have half-lives of under half an hour. Works best in a poorly ventilated ground-floor room.
+
+::: {.content-visible when-profile="plain"}
+:::: {.callout-tip .plain-terms collapse="true" icon="false"}
+## In plain terms
+
+**The idea.** Radon gas seeps into buildings, and its decay products stick to dust. A charged balloon attracts that dust, so it becomes slightly radioactive. Its activity dies away within a couple of hours.
+
+**Watch out for.** Students think radioactivity is always man-made. Radon is natural and is the biggest source of background radiation for most people.
+
+**Teaching it.** Charge a balloon, leave it near the ceiling, then measure it. Plot the activity over an hour.
+
+**Some numbers.** Lead-214 has a half-life of 27 minutes; bismuth-214 of 20 minutes.
+
+[*AI has been used to help make this a readable and sensible summary for non-specialists.*]{.plain-terms-note}
+::::
+:::
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Balloons
+-   Plastic bags
+-   GM tube and counter, or a gamma spectrometer such as a Radiacode
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}} {{< fa star >}}
+
+KS4: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+:::
+::::::
+:::::::
+
+**Idea from:** CLEAPSS. More: [PhysicsOpenLab: the radioactive balloon](https://physicsopenlab.org/2017/02/20/the-radioactive-balloon/).
+
+### Popcorn decay
+
+Put a bag of popcorn in a microwave and just listen. The pops come at random: there's no way to know which kernel will go next, yet the overall rate rises, peaks and dies away in a predictable way. It's a memorable way into the randomness of radioactive decay. For a science club or project, stop the microwave at 10, 20, 30 and 40 s in separate runs and count the unpopped kernels each time.
+
+**Theory:** each kernel, like each nucleus, has a chance of 'decaying' in a given time, but no individual one can be predicted. (Unlike nuclei, the kernels' chance of popping changes as they heat up, so the curve isn't a pure exponential, which is a good point for discussion.)
+
+::: {.content-visible when-profile="plain"}
+:::: {.callout-tip .plain-terms collapse="true" icon="false"}
+## In plain terms
+
+**The idea.** You can't predict which kernel will pop next, but you can predict roughly how many will pop in the next 10 seconds. Radioactive decay is the same: random for each nucleus, predictable for lots of them.
+
+**Watch out for.** Students think a nucleus 'knows' when it's due to decay. Each one has the same chance at every moment.
+
+**Teaching it.** Listen to popcorn popping. Then count the unpopped kernels at intervals.
+
+**Some numbers.** If about 100 kernels pop in a certain 20 seconds, an identical bag will give a similar number, but it could easily be 90 or 110. You can't say which kernels they'll be.
+
+[*AI has been used to help make this a readable and sensible summary for non-specialists.*]{.plain-terms-note}
+::::
+:::
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Popcorn kernels
+-   Microwave
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS4: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS5: {{< fa star >}} {{< fa star >}}
+:::
+::::::
+:::::::
+
+**See also:** [IOP Spark: modelling decay](https://spark.iop.org/modelling-decay-laboratory).
+
+### The half-life of beer foam
+
+Pour a fixed volume of alcohol-free beer into a tall glass measuring cylinder and start a stopwatch. Every 15 s, record the height of the top and the bottom of the foam (both move as the beer drains out of the froth), and work out the foam height. Does it decay exponentially? Students can check whether the ratio between successive readings stays constant, or plot $\ln h$ against time and look for a straight line.
+
+**Theory:** bubbles burst more or less at random, so the foam height falls roughly exponentially, with a half-life of a minute or two depending on the beer. The work earned its author an Ig Nobel Prize in 2002, which students enjoy hearing.
+
+::: {.content-visible when-profile="plain"}
+:::: {.callout-tip .plain-terms collapse="true" icon="false"}
+## In plain terms
+
+**The idea.** Bubbles in beer foam burst at random, so the foam shrinks in a roughly exponential way, with a half-life of a minute or two.
+
+**Watch out for.** Students think the foam disappears steadily. It slows down as it shrinks.
+
+**Teaching it.** Pour, measure every 15 s, and plot ln(height) against time.
+
+**Some numbers.** If foam starts 8 cm high and has a 90 s half-life, it's 4 cm after 90 s and 2 cm after 3 minutes.
+
+[*AI has been used to help make this a readable and sensible summary for non-specialists.*]{.plain-terms-note}
+::::
+:::
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Alcohol-free beer or fizzy drink
+-   Tall measuring cylinder
+-   Stopwatch
+-   Ruler
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}}
+
+KS4: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+:::
+::::::
+:::::::
+
+**Idea from:** Arnd Leike, "Demonstration of the exponential decay law using beer froth" [@leike2002]; also in Simon Poliakoff's collection at [teachphysics.org](https://www.teachphysics.org/home/atomic-and-nuclear-ideas).
+
+### The dog poo analogy
+
+Walking past some dog poo, you suffer the smell only while you're near it: that's *irradiation*. Tread in it, and you carry it with you, smelling it all day: that's *contamination*.
+
+**Theory:** Contamination means radioactive material gets on or into you, so you go on being irradiated. Follow up with real scenarios (an X-ray, Litvinenko's poisoning, a medical tracer) and ask which is which.
+
+::: {.content-visible when-profile="plain"}
+:::: {.callout-tip .plain-terms collapse="true" icon="false"}
+## In plain terms
+
+**The idea.** Being near a radioactive source is irradiation: it stops when you walk away. Getting radioactive material on or in you is contamination: you take it with you and keep being irradiated.
+
+**Watch out for.** Students think being irradiated makes you radioactive. It doesn't; only contamination does.
+
+**Teaching it.** Use the analogy, then give real scenarios (an X-ray, a medical tracer) and ask which is which.
+
+**Some numbers.** A chest X-ray gives about 0.02 mSv, around three days' natural background in the UK.
+
+[*AI has been used to help make this a readable and sensible summary for non-specialists.*]{.plain-terms-note}
+::::
+:::
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Discussion
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS4: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}}
+:::
+::::::
+:::::::
+
+### Seeing single atoms decay: the spinthariscope
+
+A spinthariscope is a small tube with a tiny sealed alpha source a millimetre or so in front of a zinc sulfide screen, and a lens to look through. In a blacked-out room, give students a few minutes for their eyes to adapt, then pass the spinthariscopes round. They see a random scattering of tiny flashes of light, each one a single alpha particle hitting the screen.
+
+**Theory:** Each flash is the impact of one alpha particle, so each one marks the decay of one nucleus. The flashes come at random: there's no telling where or when the next one will be. Rutherford's team counted alpha particles this way, by eye, in the gold-foil experiments.
+
+::: {.content-visible when-profile="plain"}
+:::: {.callout-tip .plain-terms collapse="true" icon="false"}
+## In plain terms
+
+**The idea.** Every flash of light is a single atom's nucleus breaking apart and firing out an alpha particle. You are watching individual atoms decay.
+
+**Watch out for.** Students expect a steady glow. The flashes are separate and random, because each decay is a separate random event.
+
+**Teaching it.** Make sure the room is really dark and give eyes time to adapt. Ask students whether they could predict the next flash.
+
+**Some numbers.** Counting flashes by eye was so tiring that Rutherford's team worked in short shifts, sitting in the dark first to let their eyes adapt.
+
+[*AI has been used to help make this a readable and sensible summary for non-specialists.*]{.plain-terms-note}
+::::
+:::
+
+**Safety:** Commercial spinthariscopes have sealed sources that are safe to handle, but follow your local rules for radioactive sources.
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Spinthariscopes (commercial, with sealed sources)
+-   Blacked-out room
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS4: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+:::
+::::::
+:::::::
+
+**Adapted from:** *Nuffield Physics: Guide to Experiments I* (Nuffield Foundation), experiment 84.
+
+### Bending beta particles round a corner
+
+Stand a GM tube on one side of a lead block and a beta source, pointing upwards, on the other, so the block shields the tube and the count rate is low. Bring a strong magnet up above the lead block: the beta particles are bent over the top of the block and into the GM tube, and the count rate goes up. Turn the magnet round: the beta particles are bent the other way and the count falls back to background.
+
+![The magnet bends the beta particles over the lead and into the GM tube.](images/beta-corner.png){fig-align="center" width="65%" fig-alt="Beta particles curve over a lead block through a magnetic field into a GM tube."}
+
+**Theory:** Beta particles are fast electrons. Moving charges in a magnetic field feel a force at right angles to their motion, so they follow a curved path. The direction of the bend shows that they're negatively charged.
+
+::: {.content-visible when-profile="plain"}
+:::: {.callout-tip .plain-terms collapse="true" icon="false"}
+## In plain terms
+
+**The idea.** Beta particles are charged, so a magnet pushes them sideways. Get the magnet the right way round and you can steer them over the top of the lead and into the detector.
+
+**Watch out for.** Students think the magnet attracts the particles like iron filings. The force is sideways, at right angles to the motion.
+
+**Teaching it.** Measure the background and the shielded count first. Ask students to predict what reversing the magnet will do.
+
+**Some numbers.** A 1 MeV beta particle in a 0.1 T field moves in a circle of radius about 5 cm.
+
+[*AI has been used to help make this a readable and sensible summary for non-specialists.*]{.plain-terms-note}
+::::
+:::
+
+**Safety:** Follow your local rules for using sealed radioactive sources: handle with tongs and keep the source away from your body.
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Beta source (e.g. strontium-90)
+-   GM tube and counter
+-   Lead block
+-   Strong magnet (e.g. Eclipse major)
+-   Clamp stand
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}}
+
+KS4: {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+:::
+::::::
+:::::::
+
+**Adapted from:** *Nuffield Physics: Guide to Experiments V* (Nuffield Foundation), experiment 133.
+

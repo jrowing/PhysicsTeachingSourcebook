@@ -1,0 +1,3282 @@
+---
+title: "Electromagnetism"
+format: html
+---
+
+## Basic Theory
+
+### Electric Current ($I$)
+
+-   **Current** is the rate of flow of charge, $I = Q/t$, measured in amperes: $1\,\text{A} = 1\,\text{C s}^{-1}$.
+
+### Voltage (Potential Difference, $V$)
+
+-   **Potential difference** is the energy transferred per unit charge, $V = W/Q$, measured in volts.
+
+### Resistance ($R$)
+
+-   **Resistance** is $R = V/I$, measured in ohms ($\Omega$).
+
+### Ohm’s Law
+
+-   **Ohm's law**: the current through a metal conductor is proportional to the p.d. across it, as long as the temperature stays the same.
+
+### Magnetic Fields ($\vec{B}$)
+
+-   A **magnetic field** is a region where magnets, magnetic materials and moving charges feel a force. The magnetic flux density $B$ is measured in teslas (T).
+
+### Magnetic Force on a Moving Charge
+
+-   A charge $Q$ moving with velocity $v$ at right angles to a magnetic field $B$ feels a force $$
+    F = BQv
+    $$ at right angles to both the field and the motion. (In vector form, $\vec{F} = Q\vec{v} \times \vec{B}$.)
+
+### Force on a Current-Carrying Wire
+
+-   A wire of length $L$ carrying a current $I$ at right angles to a field $B$ feels a force $$
+    F = BIL
+    $$ in the direction given by Fleming's left-hand rule.
+
+### Electromagnetic Induction (Faraday’s Law)
+
+-   **Faraday's law**: a changing magnetic flux linkage through a circuit induces an e.m.f.: $$
+    \varepsilon = -\frac{d(N\Phi)}{dt}
+    $$ where the flux is $\Phi = BA\cos\theta$.
+
+### Lenz’s Law
+
+-   **Lenz's law**: the induced current flows in the direction that opposes the change causing it. That's the minus sign in Faraday's law.
+
+### Transformers
+
+-   **Transformers** use induction to change the size of an alternating p.d.: $$
+    \frac{V_s}{V_p} = \frac{N_s}{N_p}
+    $$ where $N_p$ and $N_s$ are the numbers of turns on the primary and secondary coils.
+
+### Maxwell’s Equations (Conceptual Summary)
+
+-   **Maxwell's equations** describe how electric and magnetic fields are produced by charges and currents, and by each other, and they predict electromagnetic waves travelling at the speed of light.
+
+### Summary Table
+
+| Quantity | Symbol | Equation | Unit |
+|---|---|---|---|
+| Current | $I$ | $I = Q/t$ | ampere (A) |
+| Potential difference | $V$ | $V = W/Q$ | volt (V) |
+| Resistance | $R$ | $R = V/I$ | ohm ($\Omega$) |
+| Force on a moving charge | $F$ | $F = BQv$ | newton (N) |
+| Force on a wire | $F$ | $F = BIL$ | newton (N) |
+| Magnetic flux | $\Phi$ | $\Phi = BA\cos\theta$ | weber (Wb) |
+| Induced e.m.f. | $\varepsilon$ | $\varepsilon = -d(N\Phi)/dt$ | volt (V) |
+
+**General theory for this section:** magnetism has been known since at least 600 BC, when the Greeks noticed the strange properties of lodestone. A piece of lodestone hung on a thread always points the same way, and it attracts iron. Lodestone, which we now call magnetite, is an iron oxide, and it was the first magnetic material known.
+
+Like poles repel and unlike poles attract, and the force gets weaker as the magnets get further apart. The common magnetic materials are iron, steel, cobalt and nickel.
+
+## Stories to enrich
+
+### Oersted’s Accidental Discovery
+
+In April 1820 Hans Christian Ørsted, in Copenhagen, was preparing a lecture when he noticed that a compass needle near a wire twitched every time he switched on the current. He'd been looking for a link between electricity and magnetism for years, but he'd expected the effect to point along the wire, not round it. It was the first evidence that electricity and magnetism are connected. When he published it that July, scientists all over Europe dropped what they were doing to repeat it.
+
+*Sources:* [@oersted1820]
+
+### Faraday and the Spinning Disc
+
+If electricity could make magnetism, could magnetism make electricity? Michael Faraday spent years trying. Steady magnets next to wires did nothing. Then, on 29 August 1831, he wound two coils on an iron ring, and noticed that the meter connected to one coil flicked when he switched the current in the other on or off, but not while it was steady. It was the *change* that mattered. Within weeks he'd shown that moving a magnet in and out of a coil does the same, and built the first dynamo: a copper disc spun between the poles of a magnet, which produced a steady current. Every power station generator is descended from it.
+
+*Sources:* [@faraday1832; @james2010]
+
+### Faraday’s Journey from Bookbinder to Scientist
+
+Faraday was the son of a blacksmith, left school at 13 and became a bookbinder's apprentice. He educated himself by reading the books he was binding. In 1812 a customer gave him tickets to Humphry Davy's lectures at the Royal Institution; Faraday took careful notes, bound them, and sent them to Davy asking for a job. A few months later Davy's assistant was sacked for fighting, and Faraday got the post. He became one of the greatest experimental physicists of all time. He had very little mathematics, so he thought in pictures, and his "lines of force" are the field lines we still draw today.
+
+*Sources:* [@james2010]
+
+### The Rivalry Between Faraday and Davy
+
+Davy supported Faraday at first, but as Faraday's reputation grew, things turned sour. When Faraday was proposed for the Royal Society in 1824, Davy, its president, opposed his election (he was elected anyway). Faraday never complained publicly. He turned down a knighthood and, twice, the presidency of the Royal Society, preferring, he said, to remain "plain Michael Faraday to the last".
+
+*Sources:* [@james2010]
+
+### Maxwell’s Invisible Equations
+
+In the 1860s James Clerk Maxwell, a Scottish physicist, turned Faraday's lines of force into mathematics. His equations unified electricity and magnetism, and they predicted something nobody had seen: waves of electric and magnetic fields travelling through space. When he worked out their speed, it came out as the speed of light. "We can scarcely avoid the inference", he wrote, that light is an electromagnetic wave.
+
+*Sources:* [@maxwell1865]
+
+### Hertz Proves the Theory
+
+In 1886–88 Heinrich Hertz, in Karlsruhe, made sparks jump across a gap in one circuit and detected tiny sparks in a loop of wire on the other side of the room: the first radio waves made and detected on purpose. He showed they could be reflected, refracted and polarised, just like light. When a student asked what use they might be, Hertz reportedly said they were of no use whatsoever. Within ten years Marconi was sending radio signals across the English Channel.
+
+*Sources:* [@hertz1893]
+
+### Edison’s Dynamo and the Electrification of Cities
+
+In 1882 Thomas Edison opened the Pearl Street power station in New York, with six huge dynamos driven by steam engines, supplying d.c. to a few hundred customers in lower Manhattan. Running d.c. at low voltage meant the power couldn't travel more than a mile or so without too much being lost in the cables, so you'd have needed a power station in every neighbourhood. That's why a.c. and transformers won (see the story in the current electricity chapter).
+
+*Sources:* [@jonnes2003]
+
+### The Electric Bell and the Power of Electromagnets
+
+The electric bell is one of the simplest and oldest uses of an electromagnet. Current through a coil magnetises an iron core, which pulls an iron armature towards it, so the hammer hits the bell. But moving the armature breaks the circuit at a contact, so the electromagnet switches off, a spring pulls the armature back, the circuit is remade, and so on, many times a second. It's well worth taking one apart with a class.
+
+*Sources:* [@wiki_bell]
+
+### MRI: Electromagnetism in Medicine
+
+An MRI scanner uses a superconducting electromagnet, typically 1.5 or 3 T (tens of thousands of times the Earth's field), to line up the hydrogen nuclei in the water in the body. Pulses of radio waves knock them out of line, and as they relax back they give out radio signals that are used to build up a detailed image of soft tissue, with no ionising radiation at all.
+
+*Sources:* [@lauterbur1973; @nobel2003med]
+
+### Containing the Sun: Tokamaks and Magnetic Confinement
+
+Fusion reactors need hydrogen plasma at over 100 million kelvin, far hotter than the centre of the Sun. Nothing can hold that, so tokamaks use powerful magnetic fields shaped like a doughnut to trap the charged particles of the plasma and keep it away from the walls. The ITER tokamak being built in France has superconducting magnets weighing thousands of tonnes.
+
+*Sources:* [@wiki_tokamak]
+
+## Practical work and Demos
+
+### Magnetic tape: erasing it and seeing the signal
+
+If your prep room still has a cassette player, it's a good way to show that magnetic recording really is a pattern of magnetised regions.
+
+(a) Record a few seconds of speech, then draw the tape out and pass it slowly between the poles of a strong magnet. Play it back: the recording is badly garbled or gone. The tape can be recorded over again afterwards. Old videotape shows interesting distortions on the picture.
+
+(b) With a reel-to-reel recorder, record a low-frequency sine wave from a signal generator, cut out that length of tape, and dust it with very fine iron powder. The powder collects in bands where the tape was most strongly magnetised, at the peaks and troughs of the wave, so you can see the recording. Higher tape speeds spread the pattern out and make it clearer.
+
+(c) Sticky tape dusted with iron powder makes a simple model of the tape itself.
+
+(d) No tape recorder? Dust the magnetic stripe of an expired bank card or an old travel ticket with very fine iron powder and look at it through a magnifying glass: you can see the bands where the data is stored. Hard drives still store data as magnetised regions, far too small to see.
+
+
+**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Cassette or reel-to-reel recorder and blank tape, if you have them
+-   Microphone
+-   Signal generator
+-   Strong magnet
+-   Very fine iron powder
+-   Expired bank card
+-   Magnifying glass
+
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS4: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+
+:::
+::::::
+:::::::
+
+### Weighing the force between two magnets
+
+Put a ring magnet on an electronic balance, protected by a small block of wood so the magnet isn't right on the pan, and zero the balance. Bring a second ring magnet down towards it from above, held on a vertical rod (a pencil or glass rod through the holes keeps them lined up), with like poles facing. The reading rises as the magnets repel; turn the top magnet over and it falls as they attract.
+
+The balance measures the force on the bottom magnet. Newton's third law says the top magnet feels a force of exactly the same size in the opposite direction; hang the top magnet from a force meter to check. Plot the change in reading against separation to see how steeply the force falls off.
+
+
+**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Magnets
+
+-   Suitable holder such as glass rods mounted vertically in a wooden block
+
+-   Top pan balance
+
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS4: {{< fa star >}}
+
+KS5: {{< fa star >}}
+
+
+:::
+::::::
+:::::::
+
+### Glass rods to hold floating magnets
+
+Glass rods standing upright in a wooden base are a good way to hold ring magnets for levitation experiments. They're not magnetic, and there's very little friction.
+
+### Three ways to see a magnetic field
+
+**(a) Live, for the whole class.** Put a bar magnet on a visualiser, lay a sheet of clear acetate over it so the filings don't stick to the magnet, and sprinkle iron filings over the top. Tap the acetate gently and the pattern appears on the big screen. Coils set in clear plastic show the fields of electromagnets the same way.
+
+**(b) A photographic record.** Photograph the pattern from directly above with a phone or visualiser, then invert the colours: white field lines on black, ready to print and label. (The traditional way was to sprinkle the filings on photographic paper in a darkroom and flash the light on.)
+
+**(c) A wax record students can keep.** Dip sheets of paper in melted candle wax and let them dry. Lay one over a magnet, sprinkle filings, and tap until the pattern is good. Lift the sheet straight up, keeping it level, and warm it gently over a low flame (or with a hair dryer) until the wax just melts. When it sets, the filings are fixed in place, ready to stick in a book under clear film.
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Bar magnets
+-   Iron filings in a shaker
+-   Clear acetate sheet
+-   Visualiser or phone camera
+-   Paper, candle wax and a hair dryer
+
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS4: {{< fa star >}}
+
+KS5: {{< fa star >}}
+
+
+:::
+::::::
+:::::::
+
+**Idea from:** *Physics Ideas and Experiments*, compiled by Randal Henly (ASE, 2006), a collection of notes from *School Science Review* (note by P. Violino).
+
+### A paper clip that floats
+
+Clamp a strong magnet out of sight inside a short tube held above the bench. Tie a steel paper clip (or a small screw) to a thread fixed to the bench, with the thread just too short for the clip to reach the magnet. The clip hangs in mid-air, pointing upwards, apparently held by nothing. Pass your hand through the gap: nothing changes. Slide a sheet of aluminium through the gap: still nothing. Now a sheet of thin steel: the clip drops, because the steel carries the field away from the gap.
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Screw
+
+-   Thread
+
+-   Magnet
+
+-   Tube to hide the magnet
+
+-   Retort stand, boss and clamp
+
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS4: {{< fa star >}}
+
+KS5: {{< fa star >}}
+
+
+:::
+::::::
+:::::::
+
+**Idea from:** a classic lecture demonstration; see [Caltech Physics Demonstration Archive 11706: Magnet and Paperclips](https://physicsdemos.caltech.edu).
+
+### A magnetic field in three dimensions
+
+Iron filings on paper only show a slice through a magnetic field. To see it in 3D, suspend the filings in something clear and stiff. Stir iron filings into a jelly mix (or clear gel, or a bottle of glycerine or baby oil) and hold a magnet against the container, or set the jelly with a magnet in the middle of it. The filings line up in three dimensions around the magnet. Jelly won't keep for long; glycerine or a sealed bottle of oil lasts much better and can be reused.
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Jelly
+
+-   Magnet
+
+-   Clear mould
+
+-   Coil and power supply
+
+-   Iron filings
+
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS4: {{< fa star >}}
+
+KS5: {{< fa star >}}
+
+
+:::
+::::::
+:::::::
+
+**Idea from:** *Physics Ideas and Experiments*, compiled by Randal Henly (ASE, 2006), a collection of notes from *School Science Review* (note by Auty).
+
+### Magnetic field and credit cards
+
+Keep credit cards, hotel key cards and other magnetic-stripe cards away from magnets: even the small magnetic fasteners on bags, wallets and pockets can scramble the information on the stripe.
+
+### Heating iron until it stops being magnetic
+
+Rest an iron rod across a tripod and let a small magnet cling to one end of it. Heat the middle of the rod strongly with a Bunsen. When the rod reaches a dull red heat (around 770 °C, the Curie temperature of iron), the magnet suddenly falls off: the iron is no longer ferromagnetic. Let it cool and it becomes magnetic again.
+
+At that temperature, the thermal jiggling of the atoms is enough to destroy the alignment of their magnetic moments within the domains. If you can spare a cheap magnet, heat it instead: it loses its magnetism permanently.
+
+**Safety:** teacher demonstration; the rod stays hot for a long time afterwards.
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Iron bar
+
+-   Magnet
+
+-   Bunsen
+
+-   Tripod
+
+-   Heat-resistant mat
+
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS4: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+
+:::
+::::::
+:::::::
+
+**Idea from:** a classic lecture demonstration; see [UT Austin Lecture Demos 5G50.70: Curie Temperature](https://lecturedemos.ph.utexas.edu/demo/337).
+
+### Measuring magnetic repulsion with a hacksaw blade
+
+Fix a ceramic magnet flat on the bench with one pole facing up. Clamp a hacksaw blade horizontally by one end so that it overhangs the magnet, and fix a second ceramic magnet to the free end of the blade with a like pole facing down. The repulsion bends the end of the blade upwards; measure how far with a ruler.
+
+Then take the bottom magnet away and hang masses from the end of the blade to bend it by the same amount: the weight that gives the same deflection equals the magnetic force. Repeat at different separations to see how the force depends on distance.
+
+
+**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Two ceramic magnets
+
+-   Hacksaw blade
+
+-   Suitable clamp
+
+-   Masses
+
+-   Ruler
+
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS4: {{< fa star >}}
+
+KS5: {{< fa star >}}
+
+
+:::
+::::::
+:::::::
+
+### A magnetic puppet theatre
+
+For younger students, build a theatre whose stage is a thin sheet of card or plywood. Each character stands on a base with a thin piece of steel in it, and is moved about from underneath the stage by a magnet on the end of a stick. Students can test how strong a magnet they need for different thicknesses and materials of stage, which sneaks in a fair test, and then write and perform the play.
+
+
+**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Small disc magnets
+
+-   Steel plates (diameter about 1 cm)
+
+-   Cardboard
+
+-   Dowel rod
+
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}}
+
+KS4: {{< fa star >}}
+
+KS5: {{< fa star >}}
+
+
+:::
+::::::
+:::::::
+
+### Magnetic fishing
+
+An old favourite for introducing magnetism to young children. Cut fish shapes out of card, write a score on each, and slide a steel paper clip onto its nose. Put them in a bucket or a tray and fish for them with a small magnet tied to a string on the end of a short stick. Extend it by adding a few "fish" with aluminium or brass fasteners that can't be caught, and ask why.
+
+
+**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Cardboard
+
+-   Thread
+
+-   Dowel rod
+
+-   Paper clips
+
+-   Bucket
+
+-   Scissors
+
+-   Small magnets (not too strong)
+
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}}
+
+KS4: {{< fa star >}}
+
+KS5: {{< fa star >}}
+
+
+:::
+::::::
+:::::::
+
+### Magnetic desk toys
+
+Magnetic desk toys, such as the top that hovers above its base or the pendulum that never settles, are worth leaving out on a bench. Students pick them up between lessons and start asking good questions about magnetic forces, stability and why the moving parts seem to have so little friction. They're a cheap way of starting conversations you can pick up in a later lesson.
+
+
+**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Executive magnetic toys
+
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS4: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+
+:::
+::::::
+:::::::
+
+### Magnetic accelerator
+
+You can make a version of the magnetic accelerator (a Gauss gun) with ball bearings, disc magnets and plastic trunking (see the diagram).
+
+![The magnetic accelerator: ball 1 is released and the last ball shoots off at high speed.](images/magnetic-accelerator.png){fig-align="center" width="80%" fig-alt="Steel balls and disc magnets on a plastic track. Ball 1 rolls towards magnet A, which has balls 2 and 3 beside it; magnet B has balls 4 and 5; ball 5 shoots off fast."}
+
+Ball bearing 1 is released and is pulled towards magnet A, speeding up. When it hits, its momentum is passed through to ball bearing 3, at the far side of the magnet, which shoots off at about the same speed. It gets away because it's further from the magnet, so the force pulling it back is weaker than the force that pulled ball 1 in. Ball 3 is then pulled towards magnet B and speeds up, so it hits B faster, and so on.
+
+The last ball bearing shoots off at high speed; how fast depends on the number and strength of the magnets. (The energy comes from the magnetic potential energy of the balls stuck to the magnets: you have to do work to pull them off to reset it.)
+
+You can start with just one magnet in a grooved track, with two or three balls touching it on the far side.
+
+**Safety:** neodymium magnets can shatter on impact; use eye protection and a screen, or run it inside a clear plastic tube.
+
+::: {.content-visible when-profile="plain"}
+:::: {.callout-tip .plain-terms collapse="true" icon="false"}
+## In plain terms
+
+**The idea.** As the first ball is pulled towards the magnet, it speeds up, gaining energy from the magnetic field. When it hits, the momentum passes along the row to the last ball, which is far from the magnet and hardly held back, so it shoots off fast.
+
+**Watch out for.** Students think energy is created. It's stored in the magnetic field and gets used up: you have to pull the balls apart again to reset it.
+
+**Teaching it.** Ask where the energy comes from. Then ask how much work it takes to pull the balls off the magnet to reset it.
+
+**Some numbers.** The last ball might leave at 3 m/s when the first arrived at only 0.5 m/s.
+
+[*AI has been used to help make this a readable and sensible summary for non-specialists.*]{.plain-terms-note}
+::::
+:::
+
+
+**Idea from:** [*Showing Physics* 19.12: Gauss' rifle](https://interactivetextbooks.tudelft.nl/showthephysics/demos/demo95/demo95.html), TU Delft.
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Four neodymium disc magnets
+
+-   Nine ball bearings
+
+-   A piece of plastic trunking
+
+-   Adhesive tape
+
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS4: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+
+:::
+::::::
+:::::::
+
+### A coil that swings towards a magnet
+
+Make a light coil of a few dozen turns of thin wire and hang it from its own connecting leads, close to the end of a bar magnet. Switch on a small current: the coil becomes an electromagnet and swings towards the magnet or away from it. Reverse the current and it swings the other way. Students can predict the direction from the right-hand grip rule before you switch on.
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Coil of fine wire
+
+-   Low voltage (12V) power supply
+
+-   Magnet in non-magnetic stand
+
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS4: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS5: {{< fa star >}}
+
+
+:::
+::::::
+:::::::
+
+**Idea from:** a classic lecture demonstration; see [UW Physics Lecture Demos 5H25.10: Hanging Solenoid and Bar Magnet](https://phys-office.phys.washington.edu/lectdemo/catalog.aspx?area=5).
+
+### How many paper clips can it hold?
+
+A quick way to compare electromagnets: switch one on and see how long a chain of steel paper clips it will hold up from its end, one clip hanging from the next. Then change the current, the number of turns or the core, and count again. Check first that the clips aren't already magnetised (they shouldn't pick each other up), and switch off between readings so the clips fall clear.
+
+
+**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Electromagnet
+
+-   Power supply
+
+-   Leads
+
+-   Ammeter
+
+-   Paper clips
+
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS4: {{< fa star >}}
+
+KS5: {{< fa star >}}
+
+
+:::
+::::::
+:::::::
+
+### Magnetism rotates light: the Faraday effect
+
+In 1845 Michael Faraday found the first link between light and magnetism: a magnetic field along the direction of a light beam, passing through glass, rotates the plane of polarisation of the light. To show it, send a beam through two polarising filters set at right angles, so the screen is dark, and put a block of dense glass between them inside a strong magnetic field (a large electromagnet with holes in its pole pieces, around 0.5 T, along the beam). Switch on the field and a little light gets through the second filter; reverse the field and turn the filter to find the rotation has gone the other way. With no glass in place, air shows essentially nothing. A small effect, but it convinced Faraday that light was electromagnetic.
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Permanent magnet (0.5T)
+
+-   Light source Electromagnetism
+
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}}
+
+KS4: {{< fa star >}}
+
+KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+
+:::
+::::::
+:::::::
+
+**Idea from:** Michael Faraday (1845).
+
+### A spring that squeezes itself
+
+Hang a small metal Slinky-type spring (coils about 3 cm across) from a clamp, with its bottom end free and connected through a flexible lead, and pass a steady current of a few amps through it. The current goes the same way round every coil, so neighbouring coils attract each other and the spring visibly shortens. A clear ruler behind it lets students measure the change as they vary the current. On a low-voltage a.c. supply, the spring can be made to oscillate, especially if you add small masses to the bottom to tune it.
+
+**Theory:** for two long, straight, parallel wires a distance $d$ apart, carrying currents $I_1$ and $I_2$, the force per unit length is $$F/L = \frac{\mu_0 I_1 I_2}{2\pi d}.$$ The coils of a spring aren't straight wires, but the formula gives the right order of magnitude.
+
+::: {.content-visible when-profile="plain"}
+:::: {.callout-tip .plain-terms collapse="true" icon="false"}
+## In plain terms
+
+**The idea.** Two wires carrying current in the same direction pull towards each other; in opposite directions they push apart. In a spring, every turn carries current the same way as its neighbours, so the turns attract and the spring shortens.
+
+**Watch out for.** Students think the force needs a magnet. Each current makes its own magnetic field, which acts on the other.
+
+**Teaching it.** Show the spring squeezing as you turn up the current, then reverse the current. It still shortens: ask why.
+
+**Some numbers.** Two wires 1 cm apart each carrying 5 A attract with $\mu_0 I^2/2\pi d = 2\times10^{-7} \times 25/0.01 = 0.5$ mN per metre of wire.
+
+[*AI has been used to help make this a readable and sensible summary for non-specialists.*]{.plain-terms-note}
+::::
+:::
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Small slinky spring diameter of coils about 3 cm
+
+-   Retort stand boss and clamp
+
+-   Fine copper wire for leads
+
+-   Low voltage power supply (ac and dc)
+
+-   Transparent plastic ruler
+
+-   Visualiser or camera, if possible
+
+-   Light slotted masses (\<10g)
+
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}}
+
+KS4: {{< fa star >}}
+
+KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+
+:::
+::::::
+:::::::
+
+**Idea from:** *A Potpourri of Physics Teaching Ideas*, ed. Donna A. Berry (AAPT, 1987), a collection of notes from *The Physics Teacher* ("Force between parallel currents on the overhead projector").
+
+### A giant paper loudspeaker
+
+Make a large cone from a sheet of paper, cut off its point, and glue a short paper tube in its place. Wind about 20 turns of thin enamelled copper wire round the tube to make a coil. Tape four bar magnets together upright, with like poles at the top, and lower the tube over them so the coil sits round the top of the magnets without touching. Suspend the cone from three or more clamp stands on thin elastic, so it can move freely. Connect the coil to a signal generator.
+
+At a few hertz you can see the cone moving in and out; raise the frequency and you hear it. Connect it to a music player through an amplifier, and the sound, though thin, is unmistakable. The current in the coil feels a force in the magnet's field (the motor effect), and as the current alternates, the force drives the cone back and forth.
+
+
+**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Paper
+
+-   Insulated wire
+
+-   Four strong bar magnets (about 8 cm long)
+
+-   Thread
+
+-   Low voltage a.c power supply or signal generator
+
+-   Three retort stands
+
+-   Adhesive tape
+
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS4: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS5: {{< fa star >}}
+
+
+:::
+::::::
+:::::::
+
+### Three ways to show the motor effect
+
+**(a) A trapeze.** Make a swing from a light metal rod and two lengths of thin copper wire, with the rod in the jaws of a strong U-shaped magnet. The wires carry the current as well as the weight. Switch on and the rod kicks outwards; reverse the supply and it kicks inwards.
+
+**(b) A leaping ribbon.** Lay a slack ribbon of kitchen foil across the magnet's gap with its ends pinned down on a piece of cork. Current in one direction makes the ribbon jump into an arch, and in the other flattens it against the cork.
+
+**(c) A balance.** For numbers, put the magnet itself on a top-pan balance and clamp a stiff rod so that it crosses the gap without touching anything. When a current flows the balance reading changes, although nothing has touched the magnet: if the magnet pushes on the rod, the rod pushes back on the magnet. A graph of the change in force against current is a straight line, and its gradient, $BL$, gives you the field strength.
+
+![Version (c): the magnet pushes the rod down, so the rod pushes the magnet up.](images/motor-balance.png){fig-align="center" width="45%" fig-alt="A magnet on a balance with a current-carrying rod between its poles; the balance reading falls."}
+
+**Theory:** $F = BIL$, where $B$ is the magnetic flux density, $I$ the current and $L$ the length of wire in the field. A big school U-magnet gives around 0.5 T; a pair of ceramic slab magnets on a yoke gives roughly a tenth of that.
+
+::: {.content-visible when-profile="plain"}
+:::: {.callout-tip .plain-terms collapse="true" icon="false"}
+## In plain terms
+
+**The idea.** A wire carrying a current across a magnetic field is pushed sideways. The magnet is pushed equally the other way, so the balance reading changes. The force grows with the current and the field strength.
+
+**Watch out for.** Students think only the wire feels a force. Newton's third law means the magnet feels it too, which is what the balance shows.
+
+**Teaching it.** Measure the balance change for a few currents and plot it. A straight line through the origin shows $F \propto I$.
+
+**Some numbers.** A 5 cm wire carrying 2 A in a 0.05 T field feels $BIL = 0.05 \times 2 \times 0.05 = 5$ mN, a change of about 0.5 g on the balance.
+
+[*AI has been used to help make this a readable and sensible summary for non-specialists.*]{.plain-terms-note}
+::::
+:::
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Low-voltage, high-current supply
+-   Strong U-shaped magnet (or magnadur magnets on a yoke)
+-   Light metal rod and thin copper wire
+-   Kitchen foil and a piece of cork
+-   Top-pan balance and a stiff copper rod
+-   Ammeter
+
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}}
+
+KS4: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+
+:::
+::::::
+:::::::
+
+**Idea from:** *Physics Ideas and Experiments*, compiled by Randal Henly (ASE, 2006), a collection of notes from *School Science Review* (note by Wilkinson).
+
+### Magnetostriction
+
+Wind a long coil of wire round an iron rod a metre long. Clamp one end firmly, and rest the other on a glass roller with a small mirror stuck to it, so that a beam of light reflects off the mirror onto a screen. Pass a current of about 0.5 A through the coil and watch the spot of light move: the rod changes length very slightly when it's magnetised.
+
+**Theory:** this is magnetostriction: the size of a piece of iron depends slightly on how strongly, and in which direction, it's magnetised. It's what makes transformers hum.
+
+::: {.content-visible when-profile="plain"}
+:::: {.callout-tip .plain-terms collapse="true" icon="false"}
+## In plain terms
+
+**The idea.** When iron is magnetised, it changes length very slightly as its tiny magnetic regions line up. The change is far too small to see, so a mirror and light beam magnify it.
+
+**Watch out for.** Students think magnetism can't change the size of something. It does, very slightly, and that's why transformers hum.
+
+**Teaching it.** Ask what makes the hum of a transformer or a phone charger. Then show the light spot move.
+
+**Some numbers.** Iron changes length by only about 10 parts per million when fully magnetised: 1 μm in a 10 cm rod.
+
+[*AI has been used to help make this a readable and sensible summary for non-specialists.*]{.plain-terms-note}
+::::
+:::
+
+
+**Idea from:** James Joule, who discovered magnetostriction in 1842.
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   A metre-long rod of iron
+
+-   Projector
+
+-   Glass roller
+
+-   Small mirror
+
+-   Low voltage power supply
+
+-   Length of wire for making the coil
+
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}}
+
+KS4: {{< fa star >}}
+
+KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+
+:::
+::::::
+:::::::
+
+### Rolling a wire along rails: the catapult field
+
+A wire carrying a current across a magnetic field distorts it: the field lines are bunched up on one side of the wire and thinned on the other. Drawn as a combined pattern, the lines look like a stretched trampoline pushing the wire out at right angles, which is why it's often called a "catapult field".
+
+To show the effect, mount two thick, bare copper wires horizontally and parallel as rails between the poles of a strong U-shaped magnet, and lay a third bare wire across them. Pass a current of a few amps through the circuit: the loose wire rolls along the rails, and may shoot off the end. Reverse the current and it rolls the other way.
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Two straight lengths (10 cm or so) of stiff, clean copper wire
+
+-   One short length of thinner copper wire
+
+-   A high current, low voltage power supply
+
+-   U shaped magnet
+
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS4: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS5: {{< fa star >}}
+
+
+:::
+::::::
+:::::::
+
+**Idea from:** a classic lecture demonstration; see [UT Austin Lecture Demos 5H40.30: Jumping Wire](https://lecturedemos.ph.utexas.edu/demo/233).
+
+### Making a lamp filament vibrate
+
+A lamp filament is a coil of wire carrying a current, so it should feel a force in a magnetic field. Place a clear filament lamp between the poles of a strong U-shaped magnet and use a convex lens to project a magnified image of the filament onto a screen. Run the lamp from a low-voltage d.c. supply: the image shifts slightly when you bring up the magnet. Switch to a.c. and the image blurs, because the force reverses every half-cycle and the filament vibrates at 50 Hz.
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Filament light bulb in holder
+
+-   Low voltage ac power supply
+
+-   Leads
+
+-   U shaped magnet
+
+-   Convex lens and holder
+
+-   Screen
+
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}}
+
+KS4: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+
+:::
+::::::
+:::::::
+
+**Idea from:** a classic lecture demonstration; see [Vanderbilt Physics Demo 211: AC and DC current through a looped filament near a magnet](https://www.vanderbilt.edu/physicsdemonstration/davesdemos/demonstrations/demo211.htm).
+
+### The simplest motor: a homopolar motor
+
+Hang a steel screw by its point from the negative end of an AA battery, with a small neodymium disc magnet stuck to the screw's head. Touch one end of a short wire to the battery's positive terminal and brush the other end against the side of the magnet. The screw and magnet start to spin rapidly.
+
+![A simple homopolar motor.](images/homopolar-motor.png){fig-align="center" width="40%" fig-alt="A battery with a screw hanging from it and a disc magnet stuck to the screw head; a wire from the top of the battery touches the edge of the magnet. Blue arrow: field. Red arrow: current across the magnet. Black arrow: rotation."}
+
+The current flows down through the screw and then outwards across the conducting magnet to the point where the wire touches it. That radial current is at right angles to the magnet's own field, so there is a force on it, tangential to the disc, and the magnet spins. Draw the field, current and force on a diagram and check the direction with Fleming's left-hand rule. The wire gets hot, so keep contact brief. (Keith Gibbs credits this idea to Ian.)
+
+**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Cylindrical neodymium magnet
+
+-   Screw
+
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS4: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS5: {{< fa star >}}
+
+
+:::
+::::::
+:::::::
+
+Wind wire into a long coil, a solenoid, and pass a current through it: outside, its field has the same shape as a bar magnet's (see the diagrams). Slide in an iron core and the field becomes far stronger. Iron is *magnetically soft*, so it loses nearly all of its magnetism when you switch off. A steel core would keep it, and your electromagnet would never let go.
+
+**General theory for this section:**
+
+A changing magnetic flux through a circuit induces an e.m.f. in it. The change can come from moving a magnet, moving the coil, or altering the current in a second coil nearby, as in a transformer, where the size of the effect depends on both numbers of turns and on how much of the flux the coils share (hence the iron core).
+
+A solid sheet of metal counts as a circuit too. The currents induced in it swirl round in loops, called eddy currents, and by Lenz's law they always oppose the change that produced them.
+
+### A copper cylinder that won't twist
+
+Hang a copper cylinder on a thread between the poles of a strong magnet. Twist the thread and let go: instead of twisting back and forth for a long time, the cylinder stops almost immediately. As it turns in the field, currents are induced to circulate within the metal, and by Lenz's law they oppose the motion. Replace the cylinder with a stack of copper coins taped together: the damping is far weaker, because the gaps between coins break up the current paths. That's exactly why transformer cores are built from thin, insulated sheets.
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Pile of small copper coins
+
+-   Copper cylinder
+
+-   Thread
+
+-   Retort stand
+
+-   Eclipse major magnet
+
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}}
+
+KS4: {{< fa star >}}
+
+KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+
+:::
+::::::
+:::::::
+
+**Idea from:** *Physics Ideas and Experiments*, compiled by Randal Henly (ASE, 2006), a collection of notes from *School Science Review* (note by MacInnes).
+
+### A model playback head
+
+Lay a row of flat magnadur magnets on the bench with poles alternately N and S facing up. Connect a coil of many turns (thousands) to an amplifier and loudspeaker, or to an oscilloscope, and slide it along just above the row. As the coil passes over each magnet, the flux through it changes and a p.d. is induced; move it faster and the note rises. It's exactly how the playback head of a tape recorder reads a magnetised tape.
+
+**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   3600 turn coil
+
+-   At least ten magnadur magnets
+
+-   Speaker or oscilloscope
+
+-   Amplifier
+
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS4: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS5: {{< fa star >}}
+
+
+:::
+::::::
+:::::::
+
+### An eddy-current brake
+
+Mount a disc of aluminium or copper on an axle so that it spins between two magnadur magnets about a centimetre apart, with opposite poles facing. Wind a thread round the axle, over a pulley, to a falling mass. Without the magnets the mass keeps accelerating; with them, it quickly settles to a steady speed, because the eddy currents induced in the disc produce a braking force that grows with speed. Compare it with a falling object reaching terminal velocity because of air resistance. Real eddy-current brakes are used on trains and roller-coasters.
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Aluminium disc on horizontal axle
+
+-   Cotton
+
+-   Pair of magnadur magnets on steel yoke
+
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}}
+
+KS4: {{< fa star >}}
+
+KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+
+:::
+::::::
+:::::::
+
+**Idea from:** see [PhysLab (LUMS): Magnetic Braking](https://physlab.org/class-demo/magnetic-braking/).
+
+### Self-induction: a lamp that's slow to light
+
+**(a) Delayed lamp.** Connect two identical lamps in parallel to a low-voltage d.c. supply: one in series with a resistor, the other in series with a large coil on an iron core whose resistance matches the resistor. Switch on. The lamp with the resistor comes on at once; the one with the coil lags noticeably behind.
+
+**(b) a.c. versus d.c.** Connect a lamp in series with the same coil, first to a d.c. supply and then to an a.c. supply of the same voltage. On a.c. the lamp is much dimmer, because the coil's inductance continually opposes the changing current.
+
+**Theory:** a solenoid of $N$ turns, length $l$ and cross-sectional area $A$ has inductance $L = \mu_0\mu_r N^2 A/l$. A coil 5 cm long, 2 cm by 2 cm in cross-section with 1200 turns has about 15 mH with an air core, but closer to 30 H with an iron core ($\mu_r \approx 2000$). Since $V = L\,dI/dt$, an air-cored coil on 2.5 V would reach 0.2 A in about a millisecond, far too fast to see. A delay of a second or more needs around 12 H, which is why the iron core matters.
+
+::: {.content-visible when-profile="plain"}
+:::: {.callout-tip .plain-terms collapse="true" icon="false"}
+## In plain terms
+
+**The idea.** A coil fights changes in current. When you switch on, it slows down the rise in current, so a bulb with a coil lights later. With a.c., the current is always changing, so the coil keeps fighting it and the bulb stays dim.
+
+**Watch out for.** Students think a coil is just a long wire with a bit of resistance. On a.c., its inductance can matter far more than its resistance.
+
+**Teaching it.** Put two bulbs side by side, one with a coil, and switch on. Then try a.c. and d.c. Push an iron core in and watch the bulb dim further.
+
+**Some numbers.** A 30 H coil on 50 Hz mains has a reactance of $2\pi fL \approx 9400$ Ω, far more than its resistance of a few ohms.
+
+[*AI has been used to help make this a readable and sensible summary for non-specialists.*]{.plain-terms-note}
+::::
+:::
+
+
+**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Low voltage bulbs
+
+-   Ammeter - both a.c and d.c
+
+-   Coil
+
+-   Low voltage ac/dc power supply
+
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}}
+
+KS4: {{< fa star >}}
+
+KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+
+:::
+::::::
+:::::::
+
+### A magnet bouncing in a coil
+
+Hang a magnet on a spring so that it bobs up and down in and out of a coil, and connect the coil to an oscilloscope or a data logger. Watch the shape of the induced p.d. and compare its sign with the direction the magnet is moving at each moment.
+
+The induced p.d. depends on how fast the flux is changing, so the trace shows the magnet's velocity: largest as it passes through the middle of its swing and zero at the turning points, a quarter of a cycle out of step with its position. Ask students whether the oscillation will die away faster with the coil connected to a low resistance than with it open-circuit, and then try it.
+
+::: {.content-visible when-profile="plain"}
+:::: {.callout-tip .plain-terms collapse="true" icon="false"}
+## In plain terms
+
+**The idea.** A magnet moving in a coil makes a voltage that depends on how fast it's moving. As the magnet bobs up and down on a spring, the trace on the oscilloscope shows its speed changing smoothly, like a wave.
+
+**Watch out for.** Students think the biggest voltage comes at the ends of the bounce. It comes in the middle, where the magnet moves fastest.
+
+**Teaching it.** Ask students to sketch the trace they expect before switching on. Then compare it with the magnet's position.
+
+**Some numbers.** A magnet bouncing 2 cm either side at 2 Hz reaches about $2\pi \times 2 \times 0.02 = 0.25$ m/s in the middle of each bounce.
+
+[*AI has been used to help make this a readable and sensible summary for non-specialists.*]{.plain-terms-note}
+::::
+:::
+
+
+**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Retort stand, boss and clamp
+
+-   Magnet
+
+-   Helical spring
+
+-   600 turn coil
+
+-   Oscilloscope
+
+-   Leads
+
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}}
+
+KS4: {{< fa star >}}
+
+KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+
+:::
+::::::
+:::::::
+
+### The jumping ring
+
+**(a) The basic demonstration.** Put a mains coil on one limb of a demountable transformer core and stand a long straight iron core upright in it. Slip an aluminium ring over the core so it rests on the coil. Switch on the mains supply: the ring leaps into the air. Ask older students what would happen with d.c. (only a small jump at switch-on and switch-off).
+
+**Theory:** the alternating field of the coil induces a current in the ring, and by Lenz's law that current's field opposes the change producing it, so the ring is repelled.
+
+Chill the ring in solid carbon dioxide first and it jumps even higher: cold aluminium has a lower resistance, so the induced current is larger.
+
+**(b) A taller core.** With a longer core, the force keeps acting on the ring for longer as it rises, giving a bigger impulse ($Ft = mv$), so it goes higher.
+
+**Safety:** only staff trained in using a demountable transformer on the mains should do this, with coils and connections designed to minimise the risk of shock. Make solid carbon dioxide only with a proper attachment on a siphon-type cylinder, or into a thick cloth bag; wear eye protection and leather gloves, and don't let students handle it.
+
+::: {.content-visible when-profile="plain"}
+:::: {.callout-tip .plain-terms collapse="true" icon="false"}
+## In plain terms
+
+**The idea.** The coil's changing magnetic field makes a current flow round the aluminium ring. That current creates its own magnetic field, which opposes the coil's field, so the ring is pushed away and flies upwards.
+
+**Watch out for.** Students think the ring is magnetic. Aluminium isn't; the push comes from induced current.
+
+**Teaching it.** Ask what would happen with a ring with a gap cut in it. Then try it: nothing, because no current can flow round it. Cooling the ring in liquid nitrogen makes it jump much higher.
+
+**Some numbers.** Cooling aluminium to 77 K cuts its resistance to about a seventh, so a much bigger current flows.
+
+[*AI has been used to help make this a readable and sensible summary for non-specialists.*]{.plain-terms-note}
+::::
+:::
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Demountable transformer
+
+-   Aluminium ring
+
+-   Carbon dioxide cylinder
+
+-   Mains coil
+
+-   Mains power source
+
+-   Additional laminated straight core section
+
+-   Leather gloves!
+
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}}
+
+KS4: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+
+:::
+::::::
+:::::::
+
+**Idea from:** Elihu Thomson's jumping ring (1887). More: [Harvard Natural Sciences Lecture Demonstrations: Jumping Ring](https://sciencedemonstrations.fas.harvard.edu/presentations/jumping-ring).
+
+### Electromagnetic induction analogy
+
+A useful analogy for the e.m.f. produced when a wire cuts through a magnetic field. Think of a combine harvester cutting corn. It cuts most stalks when it moves at right angles to them, and none if it moves along them. In the same way, a wire moving at right angles to the field cuts the most field lines and generates the biggest e.m.f.
+
+**Theory:**
+
+The e.m.f. generated is $\varepsilon = BLv\sin\theta$, where $B$ is the flux density, $L$ the length of the wire, $v$ its velocity and $\theta$ the angle between the motion and the field.
+
+::: {.content-visible when-profile="plain"}
+:::: {.callout-tip .plain-terms collapse="true" icon="false"}
+## In plain terms
+
+**The idea.** A wire makes a voltage when it cuts across magnetic field lines. Moving straight across the field cuts the most lines and makes the biggest voltage; moving along the field cuts none and makes nothing.
+
+**Watch out for.** Students think any movement near a magnet makes electricity. The wire has to cut across the field.
+
+**Teaching it.** Use the combine harvester picture, then move a wire through a magnet in different directions with a sensitive meter attached.
+
+**Some numbers.** A 10 cm wire moving at 1 m/s at right angles to a 0.1 T field makes $BLv = 0.1 \times 0.1 \times 1 = 10$ mV.
+
+[*AI has been used to help make this a readable and sensible summary for non-specialists.*]{.plain-terms-note}
+::::
+:::
+
+
+### Measuring thickness with a transformer
+
+Any gap in a transformer's iron core reduces the flux that links the two coils, and that effect is sensitive enough to measure thin sheets. Use an a.c. electromagnet with two coils on a U-shaped core, and close the core with its steel keeper. Separate the keeper from the core with sheets of paper. With a fixed p.d. on the primary, the p.d. induced in the secondary falls as the gap grows. Calibrate it with paper of known thickness and you can then measure the thickness of an unknown sheet. (Keith Gibbs credits this idea to Kate, from her A-level coursework.)
+
+
+**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Demountable low voltage transformer with removable core
+
+-   Sheets of paper
+
+-   AC voltmeter
+
+-   Low voltage ac power supply
+
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}}
+
+KS4: {{< fa star >}}
+
+KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+
+:::
+::::::
+:::::::
+
+### Making induction visible with two LEDs
+
+Pushing a magnet into a coil connected to a meter is the classic induction experiment, but the current is tiny and the needle flick is easy to miss. Two LEDs make it unmissable. Connect them in parallel with each other but facing opposite ways, and connect the pair across a coil of many turns. Plunge a strong magnet into the coil: one LED flashes. Pull it out: the other flashes. The induced current changes direction depending on whether the flux is increasing or decreasing. You need a strong (neodymium) magnet, a coil with plenty of turns and low-current LEDs.
+
+
+**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Two LEDs (one red one green)
+
+-   Magnet
+
+-   Coil
+
+-   Leads
+
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}}
+
+KS4: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+
+:::
+::::::
+:::::::
+
+### Why a transformer with no load takes almost no current
+
+Set up a low-voltage transformer with a laminated iron core and a 2:1 step-down ratio, with an a.c. ammeter in the primary circuit. With nothing connected to the secondary, the primary current is tiny. The changing flux in the core induces a back e.m.f. in the primary that almost cancels the supply p.d., so the primary acts as a choke. (With d.c., the same coil would take a large current.)
+
+Now connect lamps one at a time across the secondary. Each time, the primary current goes up: drawing power from the secondary forces the primary to take more from the supply. Finally, lift off the iron yoke that completes the core and watch the lamps dim and the primary current rise.
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Low voltage transformer 2:1
+
+-   Low voltage a.c. ammeter
+
+-   2.5 V bulbs
+
+-   Low voltage power supply a.c and d.c
+
+-   Leads
+
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}}
+
+KS4: {{< fa star >}}
+
+KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+
+:::
+::::::
+:::::::
+
+**Idea from:** a classic lecture demonstration; see [UT Austin Lecture Demos 5L10.10: Inductive Choke](https://lecturedemos.ph.utexas.edu/demo/252).
+
+### A magnet that falls in slow motion
+
+If you've never seen this, it's a real treat. Hold a copper tube about 2 m long upright and drop a strong neodymium magnet into the top. It takes several seconds to emerge from the bottom, compared with well under a second down a plastic tube of the same size. Look down the tube as it falls: it drifts down at a steady, slow speed.
+
+The falling magnet changes the flux through each ring of copper it passes, inducing currents that circulate round the tube. By Lenz's law, those currents oppose the change: below the magnet the flux is increasing and the induced current repels it; above, the flux is decreasing and the current attracts it back. Both slow it down. Cool the tube and the magnet falls even more slowly, because the copper's resistance drops.
+
+![The currents above and below the magnet both slow it down.](images/magnet-in-tube.png){fig-align="center" width="45%" fig-alt="A magnet falling down a copper tube with induced currents circulating in opposite directions above and below it."}
+
+Tilt the tube and the magnet can take half a minute to slide out. That version is good for discussing components of a force and Galileo's "diluted gravity".
+
+**Theory:** Faraday's and Lenz's laws: $\varepsilon = -\dfrac{d(N\Phi)}{dt}$.
+
+::: {.content-visible when-profile="plain"}
+:::: {.callout-tip .plain-terms collapse="true" icon="false"}
+## In plain terms
+
+**The idea.** As the magnet falls, it changes the magnetic field through the walls of the tube. That makes currents swirl round the tube, and those currents make their own magnetic fields that oppose the motion, pushing up on the magnet. It drifts down slowly.
+
+**Watch out for.** Students think the tube is magnetic. Copper isn't; the braking comes entirely from induced currents.
+
+**Teaching it.** Drop a non-magnetic object of the same size first, then the magnet. Then let students look down the tube to watch it fall.
+
+**Some numbers.** A strong neodymium magnet can take several seconds to fall through a 1 m copper tube, instead of under half a second.
+
+[*AI has been used to help make this a readable and sensible summary for non-specialists.*]{.plain-terms-note}
+::::
+:::
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Cylindrical neodymium magnet
+
+-   Copper tube 2m long if possible
+
+-   Plastic tube 2 m long
+
+-   Stop watch
+
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}}
+
+KS4: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+
+:::
+::::::
+:::::::
+
+**Idea from:** [*Showing Physics* 16.7: Induction tubes](https://interactivetextbooks.tudelft.nl/showthephysics/demos/demo86/demo86.html), TU Delft.
+
+### Aluminium plate under a swinging magnet
+
+Let a bar magnet swing on a thread just above the bench and count the swings before it stops. Then slide a sheet of aluminium underneath and try again. This time it dies away in a few swings, as if it were moving through treacle, although aluminium isn't magnetic. The moving magnet induces eddy currents in the sheet, and their field opposes the motion.
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Magnet
+
+-   Thread
+
+-   Metal plate
+
+-   Retort stand, boss and clamp
+
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}}
+
+KS4: {{< fa star >}}
+
+KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+
+:::
+::::::
+:::::::
+
+**Idea from:** a classic lecture demonstration; see [Caltech Physics Demonstration Archive 12205: Lenz Law Slab](https://physicsdemos.caltech.edu).
+
+### Your body as an aerial
+
+Plug a lead into the input of an oscilloscope and hold its bare end. Bring your other hand near a mains cable that's in use (the oscilloscope's own lead is fine): a 50 Hz trace appears. Your body is picking up the electric field around the mains wiring and acting as an aerial. Reaching up towards a fluorescent tube works too, and the shape of the trace changes.
+
+
+**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Oscilloscope
+
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}}
+
+KS4: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+
+:::
+::::::
+:::::::
+
+### An eddy-current separator
+
+Recycling plants separate aluminium cans from other waste with a rapidly changing magnetic field, which induces eddy currents in the aluminium and flings it aside. A model: lay a sheet of thin card over one limb of the U-shaped core of a low-voltage a.c. electromagnet and scatter scraps of aluminium foil and small bits of paper on it. Switch on: the foil jumps off the card, the paper stays. It's the same physics as the jumping ring.
+
+
+**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Electromagnet
+
+-   Low voltage a.c. power supply
+
+-   Aluminium scraps (foil)
+
+-   Piece of thin card
+
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}}
+
+KS4: {{< fa star >}}
+
+KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+
+:::
+::::::
+:::::::
+
+### A model hearing-aid loop
+
+Theatres, banks and ticket offices have induction loops that send sound straight to hearing aids. Make one: connect the headphone output of a battery-powered music player (through a small amplifier if needed) to a long loop of wire run round the walls of the lab. Anywhere inside the loop, a small coil connected to an amplifier and headphones picks up the music, because the changing current in the loop induces a matching p.d. in the coil.
+
+**Safety:** use only battery-powered equipment; never connect the loop to the output of a mains-powered device.
+
+
+**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Battery-powered music player with a headphone socket
+
+-   Coil
+
+-   Headphones
+
+-   Large length of wire
+
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}}
+
+KS4: {{< fa star >}}
+
+KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+
+:::
+::::::
+:::::::
+
+### A Victorian electric-shock machine
+
+Nineteenth-century "medical" shock machines, sold to treat almost anything (some lids carry a long list of ailments and alarming electrode positions), still turn up in antique shops, and there's one in Oxford's History of Science Museum. Inside is a coil turned by a handle near the poles of a horseshoe magnet, connected to two brass handles: a simple a.c. generator. It's a lovely object for discussing induction and the history of quack medicine.
+
+**Safety:** if you have one, show it, but don't let anyone hold the electrodes while it's turned.
+
+
+**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   An antique shock machine, or a picture of one
+
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}}
+
+KS4: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+
+:::
+::::::
+:::::::
+
+### Measuring the mains frequency with a vibrating wire
+
+Tune a wire to the mains, as you would tune a guitar string. Stretch thin wire along the bench over two wedge-shaped bridges, 30 to 50 cm apart, with one end anchored and the other hanging over a pulley with 200 to 500 g on it. Straddle its midpoint with a strong U-magnet, and feed it about 4 A from a low-voltage a.c. supply.
+
+The magnetic force on the wire flips direction with every half-cycle, so the wire is driven at exactly the supply frequency. Most tensions give only a faint buzz. Add masses, or slide a bridge, until the wire suddenly swings in one wide loop. It is now in resonance, so its natural frequency equals that of the mains, and you can calculate it.
+
+**Theory:** a stretched wire of length $l$, tension $T$ and mass per unit length $\mu$ has fundamental frequency $$f = \frac{1}{2l}\sqrt{\frac{T}{\mu}}.$$
+
+**Safety:** 4 A makes a thin wire hot. Switch off before you touch it or move a bridge.
+
+::: {.content-visible when-profile="plain"}
+:::: {.callout-tip .plain-terms collapse="true" icon="false"}
+## In plain terms
+
+**The idea.** A wire carrying a.c. in a magnetic field gets pushed back and forth 50 times a second. If you tune the wire's tension until its natural frequency matches, it vibrates strongly, and that tells you the mains frequency.
+
+**Watch out for.** Students think the wire vibrates at 100 Hz (twice per cycle, like a lamp flickering). The force reverses with the current, so it's 50 Hz.
+
+**Teaching it.** Adjust the tension slowly until the wire suddenly swings wildly. Then calculate the frequency from the tension and length.
+
+**Some numbers.** A 50 cm wire with 0.5 g/m mass per length resonates at 50 Hz with a tension of about $(2 \times 0.5 \times 50)^2 \times 0.0005 = 1.25$ N.
+
+[*AI has been used to help make this a readable and sensible summary for non-specialists.*]{.plain-terms-note}
+::::
+:::
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Large magnet (Field strength = 0.2 T)
+
+-   Wire
+
+-   G clamp
+
+-   Bench pulley
+
+-   Set of IOOg slotted masses
+
+-   Ruler
+
+-   Two glass prisms
+
+-   Low voltage ac Power supply
+
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}}
+
+KS4: {{< fa star >}}
+
+KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+
+:::
+::::::
+:::::::
+
+**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
+
+### Eddy-current braking on an air track
+
+Here's a way to put numbers on magnetic braking. Give an air-track glider a vertical metal fin, and arrange a big U-shaped magnet so that the fin travels through its gap. Tow the glider with a falling mass on a thread, and time it with a light gate on each side of the magnet. Without the magnet, the glider is faster at the second gate. With it, the difference shrinks, or even reverses.
+
+Then change the fin. The aluminium absorbers from a radioactivity kit are ideal, since they come in a range of thicknesses. A thick fin, or one made of a better conductor, has less resistance, so the induced currents are larger and the braking is fiercer. A fin with slots cut in it hardly brakes at all.
+
+::: {.content-visible when-profile="plain"}
+:::: {.callout-tip .plain-terms collapse="true" icon="false"}
+## In plain terms
+
+**The idea.** As the foil passes through the magnet, currents swirl in it. Those currents make a field that opposes the motion, slowing the glider. Thicker foil lets bigger currents flow, so the braking is stronger.
+
+**Watch out for.** Students think the foil is attracted to the magnet. Aluminium isn't magnetic: it's braked only while it's moving.
+
+**Teaching it.** Ask what would happen with a slotted foil. Then try it; the slots block the eddy currents, and the braking almost disappears.
+
+**Some numbers.** Doubling the thickness of the foil roughly halves its resistance and doubles the braking force.
+
+[*AI has been used to help make this a readable and sensible summary for non-specialists.*]{.plain-terms-note}
+::::
+:::
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Linear air track
+
+-   Absorbers set
+
+-   Pulley
+
+-   Weight
+
+-   Thread
+
+-   Blu tack
+
+-   Light gate
+
+-   Large U shaped magnet
+
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}}
+
+KS4: {{< fa star >}}
+
+KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+
+:::
+::::::
+:::::::
+
+**Idea from:** a classic lecture demonstration; see [Caltech Physics Demonstration Archive 10701: Damped Air Track Glider](https://physicsdemos.caltech.edu).
+
+### Listening to magnetic domains
+
+Slide a thin iron or steel wire (a straightened paper clip, or a hairpin) into a coil with thousands of turns, and connect the coil to an amplifier and loudspeaker. Bring a strong neodymium magnet up to the wire, or move it to and fro. The speaker gives a rushing, crackling hiss.
+
+That noise is the Barkhausen effect, discovered in 1919. Domain walls in the iron don't slide smoothly as the material is magnetised; they jump in tiny sudden steps, and each jump changes the flux through the coil and induces a little pulse. Thousands of them together sound like rain on a roof. It's well worth trying different samples: some crackle much more than others.
+
+::: {.content-visible when-profile="plain"}
+:::: {.callout-tip .plain-terms collapse="true" icon="false"}
+## In plain terms
+
+**The idea.** Iron is made of tiny regions called domains, each already a little magnet. When you bring up a magnet, they don't all turn smoothly; they flip in sudden jumps. Each jump causes a small pulse in the coil, which you hear as a crackle.
+
+**Watch out for.** Students think magnetising iron is a smooth process. It's jerky at the microscopic level.
+
+**Teaching it.** Darken the room, turn up the amplifier and move the magnet slowly. The crackle is magical.
+
+**Some numbers.** A domain 0.1 mm across contains roughly $10^{17}$ atoms, all with their tiny magnets lined up.
+
+[*AI has been used to help make this a readable and sensible summary for non-specialists.*]{.plain-terms-note}
+::::
+:::
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Coil of 1000-10 000 turns
+-   Iron or steel wire samples
+-   Strong neodymium magnet
+-   Amplifier and speaker (a guitar amp works)
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}} {{< fa star >}}
+
+KS4: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+:::
+::::::
+:::::::
+
+**Idea from:** Mark Harrison, *Physics Education* (2011); Nick Mitchener. More: [Wikipedia: Barkhausen effect](https://en.wikipedia.org/wiki/Barkhausen_effect).
+
+### Iron in your breakfast
+
+Many breakfast cereals are fortified with iron, added as tiny particles of the metal itself. Float a few flakes of an iron-rich cereal on a bowl of water and bring a strong neodymium magnet close: the flakes swim towards it and can be steered around the bowl. On a visualiser the whole class can watch. Crush a portion of cereal in a bag of water, leave it to soak, and drag a magnet over the outside of the bag: you can collect a small black smudge of iron.
+
+**Safety:** neodymium magnets can pinch fingers and shatter; supervise closely.
+
+::: {.content-visible when-profile="plain"}
+:::: {.callout-tip .plain-terms collapse="true" icon="false"}
+## In plain terms
+
+**The idea.** Iron-fortified cereal contains tiny particles of pure iron. Iron is magnetic, so a strong magnet can pull the flakes around on water, or pull the iron out once the cereal is crushed.
+
+**Watch out for.** Students think the 'iron' in food is the same as iron in metal objects. In fortified cereal it actually is.
+
+**Teaching it.** Float flakes under the visualiser and lead them about. Then crush some and pull out the iron.
+
+**Some numbers.** A typical bowl of fortified cereal contains about 8 mg of iron, about half a teenager's daily need.
+
+[*AI has been used to help make this a readable and sensible summary for non-specialists.*]{.plain-terms-note}
+::::
+:::
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Iron-fortified cereal
+-   Bowl of water
+-   Neodymium magnet
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS4: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS5: {{< fa star >}} {{< fa star >}}
+:::
+::::::
+:::::::
+
+**See also:** [IOP Spark: magnetic cereal](https://spark.iop.org/magnetic-cereal).
+
+### A battery that drives itself through a coil
+
+Wind a long, loose coil of bare copper wire around a pencil and slide it off. Put a strong disc magnet on each end of an AA battery (with like poles facing outwards) and push the battery into the coil. It shoots along the coil by itself.
+
+![The battery carries its own electromagnet along. Here both magnets have their N poles facing outwards.](images/battery-train.png){fig-align="center" width="68%" fig-alt="A battery with a disc magnet on each end inside a long copper coil, moving to the right."}
+
+The magnets touch the bare wire, so a current flows through the short section of coil between them, turning it into an electromagnet. That section's field pushes one end magnet and pulls the other, and the "train" carries its electromagnet along with it. Students can work out from the field directions which way it will go, and the IOP version has good diagrams. Lenz's law (induced currents in the rest of the coil) helps explain why it reaches a steady speed rather than accelerating forever.
+
+**Safety:** the battery and coil get hot; take the battery out when you've finished.
+
+::: {.content-visible when-profile="plain"}
+:::: {.callout-tip .plain-terms collapse="true" icon="false"}
+## In plain terms
+
+**The idea.** The magnets on the battery connect it to the copper coil, so current flows through the short section of coil between them. That section becomes an electromagnet that pushes one magnet and pulls the other, so the battery drives itself along.
+
+**Watch out for.** Students think the magnets are attracted to the copper. Copper isn't magnetic: the force comes from the current.
+
+**Teaching it.** Make one with a class. Then reverse one magnet and watch it stop.
+
+**Some numbers.** An AA battery 'train' can travel at about 0.5 m/s through a coil.
+
+[*AI has been used to help make this a readable and sensible summary for non-specialists.*]{.plain-terms-note}
+::::
+:::
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   AA battery
+-   Strong disc neodymium magnets (right diameter)
+-   Long coil of bare copper wire
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS4: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+:::
+::::::
+:::::::
+
+**See also:** [IOP Spark: magnetic train](https://spark.iop.org/).
+
+### A loudspeaker made of kitchen foil
+
+Stretch a strip of aluminium foil loosely between two clips over a strong magnet and connect it to an amplifier. Start with a very low-frequency signal from a signal generator so you can see the foil move, then raise the frequency until you hear it, and finally play music. Take the magnet away and the music stops.
+
+**Theory:** The current in the foil is in a magnetic field, so it feels a force (the motor effect); as the current alternates, the foil vibrates and makes sound waves.
+
+::: {.content-visible when-profile="plain"}
+:::: {.callout-tip .plain-terms collapse="true" icon="false"}
+## In plain terms
+
+**The idea.** When a current flows through foil in a magnetic field, the foil is pushed sideways. An a.c. signal pushes it back and forth, and if it vibrates fast enough, you hear it as sound.
+
+**Watch out for.** Students think a loudspeaker needs a cone and coil. The basic physics is just the motor effect on any conductor.
+
+**Teaching it.** Start at a very low frequency so students can see the foil moving, then raise it. Finally play music.
+
+**Some numbers.** With 1 A in a 5 cm strip in a 0.2 T field, the force is about $0.2 \times 1 \times 0.05 = 10$ mN.
+
+[*AI has been used to help make this a readable and sensible summary for non-specialists.*]{.plain-terms-note}
+::::
+:::
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Aluminium foil strip
+-   Strong magnet
+-   Audio amplifier or signal generator with power output
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS4: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+:::
+::::::
+:::::::
+
+
+### A seismometer from a cup and a coil
+
+Put a strong neodymium magnet in a small plastic cup and hang it on a spring from a heavy clamp stand, so that it hangs just above a flat coil of about 120 turns lying on the bench. Connect the coil to an oscilloscope standing on a different table. Thump the bench: the cup bounces on its spring, the magnet moves relative to the coil, and an oscillating trace appears on the screen.
+
+The changing flux through the coil induces a p.d. that follows the magnet's motion. Real seismometers work on the same principle, with much more damping so that they don't ring after each jolt; this model rings for a long time, which is itself a good discussion point. Similar set-ups crop up in exam questions.
+
+::: {.content-visible when-profile="plain"}
+:::: {.callout-tip .plain-terms collapse="true" icon="false"}
+## In plain terms
+
+**The idea.** When the bench moves, the coil moves with it, but the heavy magnet on its spring lags behind. That relative motion changes the magnetic field through the coil and makes a voltage. That's exactly how a seismometer records earthquakes.
+
+**Watch out for.** Students think the magnet moves and the coil stays still. It's the other way round: the heavy magnet stays still while the ground moves.
+
+**Teaching it.** Thump the bench at different distances and watch the trace. Then show a real seismograph.
+
+**Some numbers.** Modern seismometers can detect ground movements of less than a nanometre.
+
+[*AI has been used to help make this a readable and sensible summary for non-specialists.*]{.plain-terms-note}
+::::
+:::
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Spring
+-   Neodymium magnet in a cup
+-   120-turn coil
+-   Heavy clamp stand
+-   Oscilloscope or data logger
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}} {{< fa star >}}
+
+KS4: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+:::
+::::::
+:::::::
+
+**Idea from:** [Simon Poliakoff, teachphysics.org](https://www.teachphysics.org/home/magnetism-and-electromagnetism-ideas).
+
+### Sliding yen
+
+Japanese one-yen coins are made of aluminium and weigh only 1 g. Slide one down a ramp made of a row of magnets arranged with alternate poles facing up: it creeps down unexpectedly slowly.
+
+**Theory:** The changing field induces eddy currents in the coin, and by Lenz's law their magnetic field opposes the motion. Light coins make the braking especially obvious.
+
+::: {.content-visible when-profile="plain"}
+:::: {.callout-tip .plain-terms collapse="true" icon="false"}
+## In plain terms
+
+**The idea.** As the aluminium coin slides over the alternating magnets, the changing field makes currents swirl in it. Those currents produce their own fields, which brake it. Light coins show the effect best.
+
+**Watch out for.** Students think the coin is magnetic. Aluminium isn't; the braking only happens while it's moving.
+
+**Teaching it.** Slide a plastic disc of the same size down first. Then the coin.
+
+**Some numbers.** A 1 g aluminium yen coin weighs only 0.01 N, so small eddy currents are enough to brake it noticeably.
+
+[*AI has been used to help make this a readable and sensible summary for non-specialists.*]{.plain-terms-note}
+::::
+:::
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   One-yen coins (or other light aluminium discs)
+-   Row of magnets with alternating poles
+-   Ramp
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}} {{< fa star >}}
+
+KS4: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+:::
+::::::
+:::::::
+
+**Idea from:** David Cotton (\@Newmanphysics).
+
+### Melting a nail with a step-down transformer
+
+On a demountable transformer, use a mains-rated primary coil and a secondary of just one turn: a heavy metal trough or a thick bar. Clamp an iron nail across the ends of the secondary (or fill the trough with water) and switch on. The nail glows and melts; the water boils.
+
+The voltage is stepped down enormously, so the current in the secondary is stepped up enormously. It's the National Grid in reverse: the grid steps the voltage *up* so that the current, and the heating in the cables, is small. Use plain steel nails, not galvanised ones, which give off zinc fumes.
+
+**Safety:** follow CLEAPSS guidance for demountable transformers, and use a safety screen.
+
+::: {.content-visible when-profile="plain"}
+:::: {.callout-tip .plain-terms collapse="true" icon="false"}
+## In plain terms
+
+**The idea.** A transformer can step a voltage down. When it does, the current is stepped up by the same factor. With only one turn on the secondary, the current is huge, enough to make a nail glow and melt.
+
+**Watch out for.** Students think high voltage always means danger. Here the danger is the huge current, at only a volt or so.
+
+**Teaching it.** Ask why the National Grid steps voltage up, not down, for transmission. Then melt the nail.
+
+**Some numbers.** Stepping 230 V down to 1 V with a 230:1 ratio turns 2 A in the primary into about 460 A in the secondary.
+
+[*AI has been used to help make this a readable and sensible summary for non-specialists.*]{.plain-terms-note}
+::::
+:::
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Demountable transformer kit with mains primary coil
+-   Single-turn secondary trough
+-   Iron nails (not galvanised)
+-   Safety screen
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}}
+
+KS4: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+:::
+::::::
+:::::::
+
+**See also:** [KU Leuven demonstration notes: melting a nail](https://fys.kuleuven.be/pradem/pdf-files/melting-a-nail.pdf).
+
+### Which bar is the magnet?
+
+Show two identical iron bars, one magnetised. Using only the two bars, how can you tell which is which? Touching ends together doesn't help: they always attract. The trick is to touch the end of one bar to the *middle* of the other.
+
+**Theory:** The poles of a magnet are at its ends, so its middle hardly attracts anything. If the end of bar A grips the middle of bar B, then A is the magnet.
+
+::: {.content-visible when-profile="plain"}
+:::: {.callout-tip .plain-terms collapse="true" icon="false"}
+## In plain terms
+
+**The idea.** A magnet's poles are at its ends; its middle is almost non-magnetic. Touch the end of one bar to the middle of the other: if they stick, the bar whose end you used is the magnet.
+
+**Watch out for.** Students think any two ends that attract must both be magnets. Iron is attracted to either pole.
+
+**Teaching it.** Hand out the two bars and let students puzzle it out before you show the trick.
+
+**Some numbers.** The middle of a bar magnet pulls on iron many times less strongly than its ends.
+
+[*AI has been used to help make this a readable and sensible summary for non-specialists.*]{.plain-terms-note}
+::::
+:::
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Two identical iron or steel bars, one magnetised
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS4: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS5: {{< fa star >}} {{< fa star >}}
+:::
+::::::
+:::::::
+
+**Idea from:** @sutton1938, demonstration E-85.
+
+### Breaking a magnet
+
+Magnetise a steel knitting needle or a hacksaw blade, test its poles with a compass, then snap it into pieces with pliers. Each piece is a complete magnet with its own north and south.
+
+**Theory:** Magnetism comes from tiny aligned domains (and ultimately from electrons), so you can never isolate a single pole.
+
+::: {.content-visible when-profile="plain"}
+:::: {.callout-tip .plain-terms collapse="true" icon="false"}
+## In plain terms
+
+**The idea.** A magnet is made up of countless tiny aligned magnets. Break it and each piece still has tiny aligned magnets, so each piece is a complete magnet with a north and a south pole. You can never get a north pole on its own.
+
+**Watch out for.** Students think breaking a magnet separates north from south. It never does.
+
+**Teaching it.** Snap a magnetised hacksaw blade and test each piece with a compass. Then ask students to explain.
+
+**Some numbers.** You could keep breaking a magnet until you reach single atoms, and each would still have two poles.
+
+[*AI has been used to help make this a readable and sensible summary for non-specialists.*]{.plain-terms-note}
+::::
+:::
+
+**Safety:** Eye protection when snapping steel.
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Hardened steel needle or hacksaw blade
+-   Strong magnet
+-   Pliers
+-   Plotting compass
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS4: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+:::
+::::::
+:::::::
+
+**Idea from:** @sutton1938, demonstration E-93.
+
+### Diamagnetism: repelling grapes
+
+Balance a drinking straw with a grape stuck on each end, on a pin or a bottle cap. Bring a strong neodymium magnet close to one grape: it slowly moves *away*. Try water, a pencil 'lead' (graphite) or aluminium foil too.
+
+**Theory:** Most materials are weakly magnetic. Water (most of a grape) is diamagnetic: it's repelled by a magnetic field. With strong enough fields, even frogs can be levitated.
+
+::: {.content-visible when-profile="plain"}
+:::: {.callout-tip .plain-terms collapse="true" icon="false"}
+## In plain terms
+
+**The idea.** Most substances, including water, are very slightly repelled by magnets. A grape is mostly water, so a strong magnet pushes it away, very gently.
+
+**Watch out for.** Students think only iron reacts to magnets. Everything does, though usually very weakly.
+
+**Teaching it.** Balance the grapes carefully and bring the magnet up slowly. Then show the famous levitating frog.
+
+**Some numbers.** The levitating frog needed a field of about 16 T, around 30 times stronger than a neodymium magnet.
+
+[*AI has been used to help make this a readable and sensible summary for non-specialists.*]{.plain-terms-note}
+::::
+:::
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Drinking straw
+-   Two grapes
+-   Pin or upturned cap as pivot
+-   Strong neodymium magnet
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}} {{< fa star >}}
+
+KS4: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+:::
+::::::
+:::::::
+
+**Idea from:** @sutton1938, demonstration E-102.
+
+### Barlow's wheel
+
+Barlow's wheel (1822) is one of the first electric motors: a star-shaped copper wheel whose points dip into mercury, spinning between the poles of a magnet when a current flows. A safe modern version: a copper disc in a magnetic field, with brush contacts at the axle and the rim, or a homopolar motor made from a battery, a magnet and a loop of wire.
+
+**Theory:** Current flows radially through the wheel in a magnetic field, so there is a force on it (the motor effect) that makes it spin.
+
+::: {.content-visible when-profile="plain"}
+:::: {.callout-tip .plain-terms collapse="true" icon="false"}
+## In plain terms
+
+**The idea.** Current flowing outwards through the wheel crosses the magnetic field, so it feels a sideways force (the motor effect). That force turns the wheel.
+
+**Watch out for.** Students think motors need coils. The simplest motors have none.
+
+**Teaching it.** Show the modern safe version, then the homopolar motor. Ask students to use Fleming's left-hand rule to predict the direction.
+
+**Some numbers.** A homopolar motor running at 1 A with a 0.3 T magnet can spin at several revolutions a second.
+
+[*AI has been used to help make this a readable and sensible summary for non-specialists.*]{.plain-terms-note}
+::::
+:::
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Copper disc on an axle
+-   Strong magnet
+-   Brush contacts (or a homopolar motor kit)
+-   Low-voltage supply
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}} {{< fa star >}}
+
+KS4: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+:::
+::::::
+:::::::
+
+**Idea from:** @sutton1938, demonstration E-136.
+
+### The floating coil
+
+Mount a coil and a battery on a cork or polystyrene float in a bowl of water so that the coil is vertical. It turns to point north-south like a compass, and moves towards or away from a magnet depending on which pole you bring near.
+
+**Theory:** A current-carrying coil is a magnet. Free to turn, it lines up with the Earth's field.
+
+::: {.content-visible when-profile="plain"}
+:::: {.callout-tip .plain-terms collapse="true" icon="false"}
+## In plain terms
+
+**The idea.** A coil carrying current behaves just like a bar magnet. Float it freely and it turns to line up with the Earth's magnetic field, like a compass needle.
+
+**Watch out for.** Students think only permanent magnets have poles. A current-carrying coil does too.
+
+**Teaching it.** Float the coil and wait for it to settle. Then bring a bar magnet near and watch it turn or move.
+
+**Some numbers.** The Earth's field is only about 50 μT, but a free-floating coil turns to line up with it.
+
+[*AI has been used to help make this a readable and sensible summary for non-specialists.*]{.plain-terms-note}
+::::
+:::
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Coil of insulated wire
+-   AA cell and holder
+-   Polystyrene float
+-   Bowl of water
+-   Bar magnet
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS4: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}}
+:::
+::::::
+:::::::
+
+**Idea from:** @sutton1938, demonstration E-144.
+
+### Generating electricity from the Earth's field
+
+Two students hold a long loop of wire (or a coil of many turns) connected to a sensitive meter and quickly flip it over. The meter kicks. Better still, two students twirl a long cable like a skipping rope, aligned east-west, with its ends connected to a microammeter or data logger.
+
+**Theory:** The wire cuts the Earth's magnetic field, so an emf is induced. It is tiny, but measurable.
+
+::: {.content-visible when-profile="plain"}
+:::: {.callout-tip .plain-terms collapse="true" icon="false"}
+## In plain terms
+
+**The idea.** A wire moving through the Earth's magnetic field cuts across it, and a voltage is made. It's small, but a long wire swung fast makes enough to measure.
+
+**Watch out for.** Students think you need a strong magnet to make electricity. Any field will do if the wire cuts it.
+
+**Teaching it.** Get two students to twirl a long cable like a skipping rope, east–west, with a microammeter connected.
+
+**Some numbers.** A 10 m cable swinging at about 10 m/s in the Earth's 50 μT field produces up to $BLv = 50\times10^{-6} \times 10 \times 10 = 5$ mV.
+
+[*AI has been used to help make this a readable and sensible summary for non-specialists.*]{.plain-terms-note}
+::::
+:::
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Long cable (10-20 m) or large coil
+-   Sensitive galvanometer, microammeter or data logger
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS4: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+:::
+::::::
+:::::::
+
+**Idea from:** @sutton1938, demonstration E-222.
+
+### Arago's disc
+
+Hang a bar magnet from a thread just above a copper or aluminium disc on a turntable (a record player works). Spin the disc: the magnet starts to turn with it, though nothing touches it. Conversely, a spinning magnet drags a disc round.
+
+**Theory:** The relative motion induces eddy currents in the disc, and by Lenz's law their field drags the magnet along to reduce the relative motion. Old car speedometers and induction motors work the same way.
+
+::: {.content-visible when-profile="plain"}
+:::: {.callout-tip .plain-terms collapse="true" icon="false"}
+## In plain terms
+
+**The idea.** When the disc spins under the magnet, currents swirl in the disc. By Lenz's law, they try to reduce the relative motion, so they drag the magnet round with the disc.
+
+**Watch out for.** Students think the disc is magnetic. Copper and aluminium aren't; it's all induced currents.
+
+**Teaching it.** Spin the disc and watch the hanging magnet turn. Then show an old car speedometer if you have one.
+
+**Some numbers.** Old car speedometers used this effect: the faster the car, the more the needle was dragged round.
+
+[*AI has been used to help make this a readable and sensible summary for non-specialists.*]{.plain-terms-note}
+::::
+:::
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Copper or aluminium disc on a turntable
+-   Bar magnet on a thread
+-   Sheet of card between them (to rule out air currents)
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}} {{< fa star >}}
+
+KS4: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+:::
+::::::
+:::::::
+
+**Idea from:** @sutton1938, demonstration E-226.
+
+### A big kick from a small battery
+
+Connect a 4.5-9 V battery, a switch and a large iron-cored coil (a transformer winding or relay coil) in series, with a neon indicator lamp across the coil. Close the switch: nothing. Open it: the neon flashes, although it needs about 80 V to light.
+
+**Theory:** When the current collapses quickly, the rapidly changing flux induces a large back emf in the coil (self-induction). The same effect fires spark plugs, and is why relay coils have protective diodes across them.
+
+::: {.content-visible when-profile="plain"}
+:::: {.callout-tip .plain-terms collapse="true" icon="false"}
+## In plain terms
+
+**The idea.** When the current in a coil is switched off suddenly, the magnetic field collapses very quickly. That fast change induces a big voltage in the coil, much bigger than the battery's, which lights the neon lamp.
+
+**Watch out for.** Students think the voltage can't be bigger than the battery's. It can, briefly, because it depends on how fast the current changes.
+
+**Teaching it.** Ask students to hold the leads (safely, with a low-voltage battery) as you switch off. They'll feel a tingle.
+
+**Some numbers.** Switching off 0.1 A in a 10 H coil in 1 ms gives a back emf of $L\Delta I/\Delta t = 10 \times 0.1/0.001 = 1000$ V.
+
+[*AI has been used to help make this a readable and sensible summary for non-specialists.*]{.plain-terms-note}
+::::
+:::
+
+**Safety:** The voltage pulse can give a small shock; don't hold the coil terminals.
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Large iron-cored coil
+-   Battery and switch
+-   Neon indicator lamp
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}} {{< fa star >}}
+
+KS4: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+:::
+::::::
+:::::::
+
+**Idea from:** @sutton1938, demonstration E-254.
+
+### A motor is a generator: two galvanometers
+
+Connect two identical moving-coil galvanometers (centre-zero ones are ideal) together with a pair of leads. Pick one up and give it a sharp wiggle: the needle of the other one swings. Keep jiggling the first and the second one keeps swinging, most strongly when you jiggle at its natural frequency. The first meter is acting as a generator and the second as a motor.
+
+**Theory:** Moving the coil of the first meter in its magnetic field induces an emf, which drives a current through both coils. In the second meter, the current in a coil in a magnetic field produces a force and so a torque: the motor effect. Motors and generators have the same construction; only the direction of energy transfer differs.
+
+::: {.content-visible when-profile="plain"}
+:::: {.callout-tip .plain-terms collapse="true" icon="false"}
+## In plain terms
+
+**The idea.** Moving the coil of one meter through its magnet makes a voltage (a generator). That drives a current through the other meter's coil, which is in a magnet, so its needle is pushed round (a motor). Same device, opposite jobs.
+
+**Watch out for.** Students think motors and generators are different machines. They're the same; only the direction of energy flow differs.
+
+**Teaching it.** Connect two meters, then wiggle one. Ask which is the motor and which is the generator.
+
+**Some numbers.** The induced voltage is tiny, maybe a few millivolts, but meters are sensitive enough to respond.
+
+[*AI has been used to help make this a readable and sensible summary for non-specialists.*]{.plain-terms-note}
+::::
+:::
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Two identical moving-coil galvanometers (centre-zero)
+-   Two leads
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}} {{< fa star >}}
+
+KS4: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+:::
+::::::
+:::::::
+
+**Idea from:** *A Potpourri of Physics Teaching Ideas*, ed. Donna A. Berry (AAPT, 1987), a collection of notes from *The Physics Teacher*.
+
+### The Hall effect with a cheap sensor
+
+A Hall sensor costs less than a cup of coffee and turns magnetic field into voltage. Connect a linear one (not the switching kind) to a 5 V supply and a voltmeter, and bring up a magnet. The reading rises for one pole and falls for the other. Plot it against distance, or slide it along the inside of a solenoid. A phone has one too: a magnetometer app shows the field in microtesla as you bring a magnet near (not too near).
+
+**Theory:** inside the sensor, a current flows along a thin slice of semiconductor. A field through the slice pushes the moving charges to one side, until the p.d. they build up across it balances the magnetic force: $qE = Bqv$. For a slice of width $d$, the Hall voltage is $$V_H = Bvd,$$ or, using $I = nAvq$ with a slice of thickness $t$, $$V_H = \frac{BI}{ntq}.$$ Metals have a huge $n$, so their Hall voltages are tiny. That's why sensors are made from semiconductors. The sign of $V_H$ also tells you the sign of the charge carriers.
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Linear Hall effect sensor and its data sheet
+-   5 V supply, voltmeter and leads
+-   Magnets and a solenoid
+-   Phone with a magnetometer app such as phyphox
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}}
+
+KS4: {{< fa star >}} {{< fa star >}}
+
+KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+:::
+::::::
+:::::::
+
+**Idea from:** [Caltech Physics Demonstration Archive 11804: Hall Effect](https://physicsdemos.caltech.edu).
+
+### A loudspeaker that listens
+
+Take two small loudspeakers. Wire one to the *input* of an amplifier and the other to its output, and talk into the first. Your voice comes out of the second. Swap them over and it still works. Ask the class what a loudspeaker and a microphone have in common.
+
+For the simplest version, connect a loudspeaker straight to an oscilloscope and tap or hum into the cone: a trace appears, with no power supply in sight.
+
+**Theory:** in a loudspeaker, a changing current in the coil makes a changing force ($F = BIL$), which moves the cone. In reverse, sound moves the cone, so the coil moves through the magnet's field and an e.m.f. is induced. It's the motor and dynamo story over again, and it's how moving-coil microphones work.
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Two small loudspeakers (without built-in amplifiers)
+-   Audio amplifier with a microphone-level input
+-   Oscilloscope
+-   Leads
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS4: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+:::
+::::::
+:::::::
+
+**Idea from:** [UPenn Demo Lab: Speaker as Microphone](https://www.physics.upenn.edu/demolab/manumech/wh26.html).
+
+### Winding a transformer turn by turn
+
+Instead of using a ready-made secondary coil, wind it while you watch. Connect a low-voltage bulb to the two ends of a length of insulated wire and wind it, one turn at a time, round the core of a demountable transformer whose primary is already switched on (from a low-voltage a.c. supply). With each extra turn the bulb gets brighter. When it is as bright as it is on a battery of its rated voltage, count the turns. Students can then use the turns ratio to work out how many turns the primary must have.
+
+**Theory:** For an ideal transformer, $V_s/V_p = N_s/N_p$. Each turn of the secondary links the same changing flux, so each adds the same emf.
+
+::: {.content-visible when-profile="plain"}
+:::: {.callout-tip .plain-terms collapse="true" icon="false"}
+## In plain terms
+
+**The idea.** Each turn of wire round a transformer core links the same changing magnetic field, so each adds the same voltage. Add turns one at a time and the bulb gets brighter in steps.
+
+**Watch out for.** Students think the voltage depends on the thickness or length of the wire. It depends only on the number of turns.
+
+**Teaching it.** Add turns one by one and count them. Then use the ratio to predict how many primary turns there must be.
+
+**Some numbers.** If a 6 V bulb lights normally with 12 turns, each turn gives 0.5 V; a 230 V primary must have about 460 turns.
+
+[*AI has been used to help make this a readable and sensible summary for non-specialists.*]{.plain-terms-note}
+::::
+:::
+
+**Safety:** Use only a low-voltage primary supply, never a mains-wound coil.
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Demountable transformer core with a low-voltage primary coil
+-   Low-voltage a.c. supply
+-   Insulated wire
+-   6 V bulb in a holder
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}} {{< fa star >}}
+
+KS4: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+:::
+::::::
+:::::::
+
+**Idea from:** *A Potpourri of Physics Teaching Ideas*, ed. Donna A. Berry (AAPT, 1987), a collection of notes from *The Physics Teacher*.
+
+### A model circuit breaker
+
+Wind about 100 turns of thin insulated wire round one end of a short glass tube to make a small solenoid. Push two drawing pins into a wooden board about 2.5 cm apart, and join the solenoid, the pins, a torch bulb and a 4.5 V battery in series. Open out one leg of a large steel paper clip, poke it into the solenoid, and lay the clip across the two pins to complete the circuit: the bulb lights. Now short-circuit the bulb with a spare wire. The bigger current makes the solenoid pull the clip in, the circuit breaks, and everything goes off.
+
+**Theory:** The force of a solenoid on a piece of iron increases with the current. Normal current isn't enough to pull the clip in, but a short circuit increases the current enough to trip the switch. Real circuit breakers combine this magnetic trip with a bimetallic strip for slower overloads.
+
+::: {.content-visible when-profile="plain"}
+:::: {.callout-tip .plain-terms collapse="true" icon="false"}
+## In plain terms
+
+**The idea.** A solenoid pulls a piece of iron into itself, and the pull gets stronger as the current increases. A normal current isn't enough to pull the clip in. A short circuit makes a much bigger current, which pulls the clip and breaks the circuit.
+
+**Watch out for.** Students think a circuit breaker 'detects' danger. It just responds to a large current.
+
+**Teaching it.** Short-circuit the bulb and watch the clip jump. Then show a real MCB.
+
+**Some numbers.** A domestic circuit breaker on a 32 A ring might trip magnetically at about 160 A.
+
+[*AI has been used to help make this a readable and sensible summary for non-specialists.*]{.plain-terms-note}
+::::
+:::
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Glass tube and thin insulated copper wire
+-   Wooden board and two drawing pins
+-   Large steel paper clip
+-   Torch bulb in a holder
+-   4.5 V battery and leads
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS4: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+:::
+::::::
+:::::::
+
+**Idea from:** *Physics Ideas and Experiments*, compiled by Randal Henly (ASE, 2006), a collection of notes from *School Science Review* (note by Alan Ward).
+
+### The swinging wire (without mercury)
+
+The traditional "kicking wire" dipped into a dish of mercury, which is no longer allowed in schools. Instead, hang a very flexible lead (a few silicone-insulated test leads plugged together work well) from a stand so that its lower part runs between the poles of a horseshoe magnet or a pair of magnadur magnets on a yoke. Pass a pulse of current and the wire jumps sideways. Reverse the current or the field and it jumps the other way. A good class introduction to Fleming's left-hand rule.
+
+**Theory:** A current-carrying wire in a magnetic field feels a force $F = BIL$ at right angles to both the current and the field.
+
+::: {.content-visible when-profile="plain"}
+:::: {.callout-tip .plain-terms collapse="true" icon="false"}
+## In plain terms
+
+**The idea.** A wire carrying current through a magnetic field is pushed sideways, at right angles to both the field and the current. Reverse either one and the push reverses.
+
+**Watch out for.** Students mix up the fingers in Fleming's left-hand rule. Let them check it with the real wire.
+
+**Teaching it.** Pulse the current and ask students to predict which way the wire will jump. Then reverse the magnet.
+
+**Some numbers.** With 3 A through a 4 cm length in a 0.1 T field, the force is $0.1 \times 3 \times 0.04 = 12$ mN.
+
+[*AI has been used to help make this a readable and sensible summary for non-specialists.*]{.plain-terms-note}
+::::
+:::
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Very flexible leads and 4 mm stacking plugs
+-   Horseshoe magnet or magnadur magnets on a yoke
+-   Low-voltage d.c. supply with a push switch
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS4: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+:::
+::::::
+:::::::
+
+**Idea from:** *Physics Ideas and Experiments*, compiled by Randal Henly (ASE, 2006), a collection of notes from *School Science Review* (note by Geoff Auty).
+
+### Hiding magnetism
+
+Count how many paper clips a magnet can pick up. Then put a steel tin lid over the end of the magnet and try again: it picks up far fewer, if any. Try the same with aluminium foil, card and a plastic lid, which make no difference.
+
+**Theory:** The steel is magnetised by the magnet and gives the field lines an easy path through itself, so few reach beyond it. This is how magnetic shielding works. Non-magnetic materials, like aluminium and card, don't affect a steady field.
+
+::: {.content-visible when-profile="plain"}
+:::: {.callout-tip .plain-terms collapse="true" icon="false"}
+## In plain terms
+
+**The idea.** A sheet of steel gives the magnetic field an easy path through itself. The field lines mostly go through the steel rather than out the other side, so less magnetism reaches the paper clips.
+
+**Watch out for.** Students think any material blocks magnetism. Only magnetic materials do.
+
+**Teaching it.** Count the paper clips through card, aluminium, plastic and then steel. Only steel makes a difference.
+
+**Some numbers.** A steel lid can reduce a magnet's pull through it to almost nothing.
+
+[*AI has been used to help make this a readable and sensible summary for non-specialists.*]{.plain-terms-note}
+::::
+:::
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Bar magnet
+-   Paper clips
+-   Steel tin lid, aluminium foil, card and plastic lid
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS4: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+:::
+::::::
+:::::::
+
+**Idea from:** George Amann, *Exploring Physics in the Classroom: an AAPT/PTRA Manual* (AAPT, 2005).
+
+### How an electric guitar pickup works
+
+Stretch a steel guitar string (or steel wire) over a board, with a coil of many turns of thin wire just underneath it, connected to an amplifier and speaker. Pluck the string: hardly anything. Now hold a strong magnet under the coil and pluck again: a clear note comes from the speaker. Try a nylon string too.
+
+**Theory:** The magnet magnetises the steel string. As the string vibrates, the magnetic flux through the coil changes, which induces an alternating emf at the frequency of the vibration. A nylon string can't be magnetised, so it produces no signal: that's why electric guitars need steel strings.
+
+::: {.content-visible when-profile="plain"}
+:::: {.callout-tip .plain-terms collapse="true" icon="false"}
+## In plain terms
+
+**The idea.** The magnet magnetises the steel string. When the string vibrates, it changes the magnetic field through the coil, which makes an alternating voltage. Amplify it and you hear the note.
+
+**Watch out for.** Students think the pickup is a microphone. It doesn't respond to sound at all, only to magnetised strings moving.
+
+**Teaching it.** Pluck the string without the magnet, then with it. Then try a nylon string.
+
+**Some numbers.** A guitar pickup coil has about 5000 turns and gives an output of a few hundred millivolts.
+
+[*AI has been used to help make this a readable and sensible summary for non-specialists.*]{.plain-terms-note}
+::::
+:::
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Steel guitar string or steel wire on a board
+-   Coil of many turns
+-   Strong magnet
+-   Amplifier and speaker
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS4: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+:::
+::::::
+:::::::
+
+**Idea from:** George Amann, *Exploring Physics in the Classroom: an AAPT/PTRA Manual* (AAPT, 2005).
+
+### A bicycle dynamo on the oscilloscope
+
+Connect a bicycle dynamo to an oscilloscope (or a data logger) with the time base off and the gain at maximum. Turn it slowly by hand: the spot moves up and down. Switch the time base on slowly, then speed it up, turn the gain down to about 2 V/cm and drive the dynamo fast, with an electric drill or a bike wheel. Now you see the a.c. waveform. Spin faster and both the voltage and the frequency go up.
+
+**Theory:** The dynamo's spinning magnet changes the flux through its coil, inducing an alternating emf. Faster spinning means a faster change of flux, so a bigger emf, and more cycles per second. The waveform isn't a neat sine wave: the dynamo was designed to light a lamp efficiently, not to teach physics.
+
+::: {.content-visible when-profile="plain"}
+:::: {.callout-tip .plain-terms collapse="true" icon="false"}
+## In plain terms
+
+**The idea.** A bicycle dynamo is a small generator. Spinning its magnet past a coil pushes current one way, then the other, again and again: alternating current.
+
+**Watch out for.** Students think 'faster' only means 'more voltage'. It also means a higher frequency.
+
+**Teaching it.** Start with the time base off and the dynamo turning very slowly so students see the spot go up and down before you show the trace.
+
+**Some numbers.** A dynamo whose magnet has 6 pairs of poles, spinning 20 times a second, gives 120 Hz.
+
+[*AI has been used to help make this a readable and sensible summary for non-specialists.*]{.plain-terms-note}
+::::
+:::
+
+**Safety:** Keep fingers and leads clear of anything spinning.
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Bicycle dynamo (on a bike wheel or mounted)
+-   Oscilloscope or data logger with voltage sensor
+-   Leads
+-   Optional: drill to drive the dynamo
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}} {{< fa star >}}
+
+KS4: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}}
+:::
+::::::
+:::::::
+
+**Adapted from:** *Nuffield Physics: Guide to Experiments III* (Nuffield Foundation), experiment 89a.
+

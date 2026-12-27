@@ -1,0 +1,21 @@
+\documentclass[tikz,border=6pt]{standalone}
+\usepackage[T1]{fontenc}\usepackage{helvet}\renewcommand{\familydefault}{\sfdefault}
+\input{stickstyle.tex}
+\begin{document}
+\begin{tikzpicture}
+\fill[ptgrey!30] (-0.5,-0.2) rectangle (6.8,0); \draw[stick,line width=1.2pt] (-0.5,0) -- (6.8,0);
+% before
+\shade[ball color=orange!70] (0.8,2.9) circle (0.55); \shade[ball color=ptred!60] (0.8,3.7) circle (0.25);
+\draw[motion] (0.8,2.2) -- (0.8,1.2); \node[lbl,font=\scriptsize] at (0.8,0.6) {both fall at \(u\)};
+\node[lbl,font=\sffamily\bfseries\small] at (0.8,5.4) {Drop};
+% bounce
+\shade[ball color=orange!70] (3.2,0.55) circle (0.55); \shade[ball color=ptred!60] (3.2,1.35) circle (0.25);
+\draw[motion] (3.95,0.3) -- (3.95,1.2); \node[lbl,font=\scriptsize,anchor=west] at (4.0,0.75) {\(u\)};
+\draw[motion] (2.45,2.1) -- (2.45,1.4); \node[lbl,font=\scriptsize,anchor=east] at (2.4,1.75) {\(u\)};
+\node[lbl,font=\sffamily\bfseries\small] at (3.2,5.4) {Bounce};
+% after
+\shade[ball color=orange!70] (5.8,0.85) circle (0.55); \shade[ball color=ptred!60] (5.8,3.6) circle (0.25);
+\draw[ptred,line width=2.2pt,-{Stealth[length=7pt]}] (5.8,3.95) -- (5.8,4.9); \node[lbl,font=\scriptsize,text=ptred,anchor=west] at (5.95,4.5) {\(3u\): 9\(\times\) the height};
+\node[lbl,font=\sffamily\bfseries\small] at (5.8,5.4) {Rebound};
+\end{tikzpicture}
+\end{document}

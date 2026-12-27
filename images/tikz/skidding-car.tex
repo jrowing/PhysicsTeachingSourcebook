@@ -1,0 +1,11 @@
+\documentclass[tikz,border=6pt]{standalone}
+\usepackage[T1]{fontenc}\usepackage{helvet}\renewcommand{\familydefault}{\sfdefault}
+\input{stickstyle.tex}
+\begin{document}
+\begin{tikzpicture}
+\newcommand{\car}[2]{\draw[ln,fill=ptblue!25,rounded corners=3pt] (-0.4,-0.8) rectangle (0.4,0.8); \draw[hair] (-0.3,0.3) -- (0.3,0.3); \foreach \x in {-0.47,0.47}{\fill[#1] (\x-0.09,0.3) rectangle (\x+0.09,0.68); \fill[#2] (\x-0.09,-0.68) rectangle (\x+0.09,-0.3);}}
+\begin{scope}[shift={(0,0)}]\car{ptred}{ink}\end{scope}\begin{scope}[shift={(0,2.4)}]\car{ptred}{ink}\end{scope}\draw[motion] (0,3.35) -- (0,4.1); \node[s] at (0,-1.35) {\textbf{front} wheels locked:\\slides straight};
+\begin{scope}[shift={(3.4,0)}]\car{ink}{ptred}\end{scope}\begin{scope}[shift={(3.55,1.75)},rotate=-50]\car{ink}{ptred}\end{scope}\begin{scope}[shift={(3.5,3.5)},rotate=-150]\car{ink}{ptred}\end{scope}
+\draw[motion] (4.1,3.1) arc[start angle=70,end angle=-10,radius=1.0]; \node[s] at (3.4,-1.35) {\textbf{back} wheels locked:\\spins round}; \fill[ptred] (1.35,1.6) rectangle (1.5,1.95); \node[s] at (1.75,1.35) {locked};
+\end{tikzpicture}
+\end{document}

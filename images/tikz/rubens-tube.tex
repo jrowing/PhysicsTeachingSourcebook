@@ -1,0 +1,17 @@
+\documentclass[tikz,border=6pt]{standalone}
+\usepackage[T1]{fontenc}\usepackage{helvet}\renewcommand{\familydefault}{\sfdefault}
+\input{stickstyle.tex}
+\begin{document}
+\begin{tikzpicture}
+\fill[ptgrey!40] (0,0) rectangle (9,0.5); \draw[stick,line width=1.4pt] (0,0) rectangle (9,0.5);
+\foreach \i in {0,...,29} {\pgfmathsetmacro{\x}{0.3+0.28*\i}\pgfmathsetmacro{\h}{0.25+0.9*abs(sin(\i*24))}
+  \fill[orange!80!yellow] (\x,0.5) .. controls (\x-0.09,0.5+0.4*\h) .. (\x,0.5+\h) .. controls (\x+0.09,0.5+0.4*\h) .. (\x,0.5);}
+\draw[stick,line width=1.4pt,fill=ink!70] (-0.5,-0.15) -- (0,0) -- (0,0.5) -- (-0.5,0.65) -- cycle;
+\node[lbl,font=\scriptsize] at (-0.4,-0.5) {loudspeaker};
+\draw[stick,line width=1.2pt,fill=white] (-2.3,-0.1) rectangle (-1.1,0.6); \node[lbl,font=\scriptsize,align=center] at (-1.7,0.25) {signal\\gen.};
+\draw[ink,line width=1.2pt] (-1.1,0.25) -- (-0.5,0.25);
+\draw[ink,line width=3pt] (9,0.25) -- (9.8,0.25); \node[lbl,font=\scriptsize] at (9.7,-0.15) {gas in};
+\draw[motion] (10.6,0.25) -- (9.85,0.25);
+\node[lbl,font=\scriptsize] at (4.5,-0.4) {metal pipe with a row of small holes};
+\end{tikzpicture}
+\end{document}

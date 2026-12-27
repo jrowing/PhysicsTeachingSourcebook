@@ -1,0 +1,26 @@
+% Shared styles for the book's stick-figure cartoons
+\usepackage{amsmath}
+\usetikzlibrary{arrows.meta,shapes.geometric,decorations.pathmorphing,patterns,calc}
+\definecolor{ink}{HTML}{1F2937}
+\definecolor{ptblue}{HTML}{2563EB}
+\definecolor{ptred}{HTML}{DC2626}
+\definecolor{ptgreen}{HTML}{16A34A}
+\definecolor{ptgrey}{HTML}{9CA3AF}
+\tikzset{
+  stick/.style={line width=2.2pt, line cap=round, line join=round, draw=ink},
+  force/.style={-{Stealth[length=7pt,width=6pt]}, line width=2pt, draw=ptred},
+  motion/.style={-{Stealth[length=7pt,width=6pt]}, line width=1.6pt, draw=ptblue},
+  lbl/.style={font=\sffamily\small, text=ink},
+  % added for the ray, graph and apparatus diagrams
+  s/.style={font=\sffamily\scriptsize, text=ink, align=center},
+  ln/.style={line width=1.1pt, line cap=round, line join=round, draw=ink},
+  hair/.style={line width=0.6pt, draw=ink},
+  dsh/.style={line width=0.7pt, dashed, draw=ink!70},
+  ax/.style={-{Stealth[length=5pt]}, line width=1pt, draw=ink},
+  dim/.style={{Stealth[length=4pt]}-{Stealth[length=4pt]}, line width=0.7pt, draw=ink},
+  ray/.style={line width=1.2pt, draw=ptred},
+  rayto/.style={ray, -{Stealth[length=5pt]}},
+  water/.style={fill=ptblue!25},
+}
+% \head{centre}{radius}
+\newcommand{\head}[2]{\draw[stick, fill=white] (#1) circle (#2);}

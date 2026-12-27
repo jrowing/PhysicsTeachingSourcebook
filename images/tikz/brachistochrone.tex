@@ -1,0 +1,14 @@
+\documentclass[tikz,border=6pt]{standalone}
+\usepackage[T1]{fontenc}\usepackage{helvet}\renewcommand{\familydefault}{\sfdefault}
+\input{stickstyle.tex}
+\begin{document}
+\begin{tikzpicture}
+\draw[stick] (0,3) -- (6,0.2);
+\draw[ptred,line width=2.2pt,domain=0:3.14159,samples=60] plot ({0+6*(\x-sin(\x r))/3.14159},{3-2.8*(1-cos(\x r))/2});
+\shade[ball color=ptgrey!50] (0,3.15) circle (0.15); \shade[ball color=ptred!60] (0.05,2.95) circle (0.15);
+\fill[ptgrey!30] (-0.3,-0.1) rectangle (6.4,0.0);
+\node[lbl,font=\scriptsize] at (3.6,2.0) {straight ramp};
+\node[lbl,font=\scriptsize,text=ptred] at (1.9,0.35) {cycloid: wins!};
+\node[lbl,font=\scriptsize] at (0,3.6) {start}; \node[lbl,font=\scriptsize] at (6.2,0.55) {finish};
+\end{tikzpicture}
+\end{document}

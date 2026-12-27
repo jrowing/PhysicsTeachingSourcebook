@@ -1,0 +1,12 @@
+\documentclass[tikz,border=6pt]{standalone}
+\usepackage[T1]{fontenc}\usepackage{helvet}\renewcommand{\familydefault}{\sfdefault}
+\input{stickstyle.tex}
+\begin{document}
+\begin{tikzpicture}
+\fill[ptred] (0,1.2) circle (0.16); \fill[ptgreen] (0,0) circle (0.16); \fill[ptblue] (0,-1.2) circle (0.16);
+\foreach \y/\c in {1.2/ptred,0/ptgreen,-1.2/ptblue} {\draw[draw=\c,line width=0.7pt] (0,\y) -- (3,0.13) -- ({4.6},{0.13+(0.13-\y)*1.6/3}); \draw[draw=\c,line width=0.7pt] (0,\y) -- (3,-0.13) -- (4.6,{-0.13+(-0.13-\y)*1.6/3});}
+\draw[ln,fill=ink!70] (3,0) circle (0.13); \node[s] at (3,0.45) {pen};
+\draw[ln,line width=5pt,draw=ptgrey!30,line cap=butt] (4.65,-1.6) -- (4.65,1.6); \draw[line width=5pt,draw=cyan] (4.65,-0.84) -- (4.65,-0.44); \draw[line width=5pt,draw=magenta] (4.65,-0.2) -- (4.65,0.2); \draw[line width=5pt,draw=yellow!95!orange] (4.65,0.44) -- (4.65,0.84);
+\node[s,anchor=west] at (4.8,0.64) {yellow (no blue)}; \node[s,anchor=west] at (4.8,0) {magenta (no green)}; \node[s,anchor=west] at (4.8,-0.64) {cyan (no red)}; \node[s,anchor=west] at (4.8,1.35) {white}; \node[s] at (0,1.65) {lamps};
+\end{tikzpicture}
+\end{document}

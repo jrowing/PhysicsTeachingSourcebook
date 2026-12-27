@@ -1,0 +1,12 @@
+\documentclass[tikz,border=6pt]{standalone}
+\usepackage[T1]{fontenc}\usepackage{helvet}\renewcommand{\familydefault}{\sfdefault}
+\input{stickstyle.tex}
+\begin{document}
+\begin{tikzpicture}
+\draw[line width=3pt,draw=ptblue!50] (0,-0.9) -- (0,1.9); \node[s,text=ptblue] at (0,2.1) {sheet of glass};
+\draw[ln,water] (1.5,0) circle (0.45); \draw[dsh,draw=orange,line width=1pt] (1.5,0) circle (0.14); \draw[ln,fill=orange] (-1.5,0) circle (0.14); \draw[ln,fill=brown!50] (-2.2,-0.6) rectangle (-2.05,0.95);
+\draw[rayto] (-1.5,0) -- (-0.6,0.323); \draw[ray] (-0.6,0.323) -- (0,0.538); \draw[rayto] (0,0.538) -- (-3.8,1.9); \draw[dsh,draw=ptred] (0,0.538) -- (1.5,0);
+\draw[ln,fill=white] (-4.0,1.97) circle (0.16); \fill[ink] (-3.92,1.94) circle (0.06); \node[s] at (-4.0,2.35) {audience}; \node[s] at (-2.15,-0.85) {book hides\\the candle}; \node[s] at (-1.25,-0.38) {candle}; \node[s] at (1.6,-0.85) {candle's image,\\in the beaker};
+\draw[dim] (-1.5,-1.45) -- (0,-1.45); \draw[dim] (0,-1.45) -- (1.5,-1.45); \node[s] at (0,-1.7) {equal distances (seen from above)};
+\end{tikzpicture}
+\end{document}

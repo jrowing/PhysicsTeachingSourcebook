@@ -1,0 +1,13 @@
+\documentclass[tikz,border=6pt]{standalone}
+\usepackage[T1]{fontenc}\usepackage{helvet}\renewcommand{\familydefault}{\sfdefault}
+\input{stickstyle.tex}
+\begin{document}
+\begin{tikzpicture}
+\draw[ln,fill=ptblue!10] (0,0) circle (1.7); \fill[ink] (0,0) circle (0.05);
+\foreach \a in {90,58}{\draw[dsh] (0,0) -- (\a:1.7); \draw[ln,line width=1.6pt] (\a:1.7) -- (\a:2.7);} 
+\foreach \x in {-0.75,0,0.72,1.43,1.9} \draw[orange,line width=0.9pt,-{Stealth[length=4pt]}] (\x,3.9) -- (\x,2.8);
+\draw[orange,line width=0.9pt] (1.43,2.8) -- (1.43,0.92); \draw[line width=2.5pt,draw=ink!60] (58:1.7) arc[start angle=58,end angle=33,radius=1.7];
+\draw[hair,line width=0.9pt] (0,0.75) arc[start angle=90,end angle=58,radius=0.75]; \node[s] at (0.28,1.0) {\(\Delta\theta\)}; \draw[hair,line width=0.9pt] ($(58:2.7)+(0,-0.7)$) arc[start angle=270,end angle=238,radius=0.7]; \node[s,anchor=west] at (1.6,1.75) {\(\Delta\theta\)}; \draw[hair] (1.62,1.75) -- (1.27,1.68);
+\node[s,anchor=east] at (-0.1,2.3) {no shadow}; \node[s,anchor=west] at (1.6,1.15) {shadow}; \node[s] at (0.5,4.15) {sunlight arrives in parallel lines}; \node[s,anchor=west] at (1.85,0.2) {circumference\\[2pt]\(= \dfrac{360^\circ}{\Delta\theta} \times\) distance};
+\end{tikzpicture}
+\end{document}

@@ -1,0 +1,12 @@
+\documentclass[tikz,border=6pt]{standalone}
+\usepackage[T1]{fontenc}\usepackage{helvet}\renewcommand{\familydefault}{\sfdefault}
+\input{stickstyle.tex}
+\begin{document}
+\begin{tikzpicture}
+\fill[ptgrey!25] (0,0) rectangle (2.6,1.0); \draw[ln,line width=1.6pt] (-0.4,2.4) -- (0,2.4) -- (0,0) -- (2.6,0) -- (2.6,2.4) -- (4.6,2.4); 
+\foreach \x in {0.4,0.9,1.4,1.9,2.3} \shade[ball color=ptblue!60] (\x,0.85) circle (0.1); \draw[hair,draw=ptblue] (0,1.0) -- (2.6,1.0);
+\draw[ptred,line width=1.1pt,-{Stealth[length=5pt]},decorate,decoration={snake,amplitude=2pt,segment length=7pt,post length=5pt}] (-0.3,3.7) -- (1.3,1.0); \node[s,text=ptred,anchor=west] at (0.3,3.3) {photon, \(hf\)};
+\draw[motion] (1.9,0.95) -- (1.9,3.1); \shade[ball color=ptblue!60] (3.2,3.1) circle (0.1); \draw[motion,line width=1.1pt] (3.35,3.1) -- (4.2,3.1); \draw[dsh] (1.9,3.1) -- (3.1,3.1);
+\draw[dim] (2.8,1.0) -- (2.8,2.4); \draw[hair,draw=ptgrey] (2.6,1.0) -- (2.9,1.0); \node[s,anchor=west] at (2.9,1.7) {work function \(\phi\)}; \draw[dim,draw=ptgreen] (3.2,2.45) -- (3.2,2.98); \node[s,anchor=west,text=ptgreen!70!black] at (3.35,2.7) {what's left: kinetic energy}; \node[s] at (1.3,0.4) {electrons in the metal};
+\end{tikzpicture}
+\end{document}

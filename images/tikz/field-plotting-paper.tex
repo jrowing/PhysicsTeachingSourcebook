@@ -1,0 +1,24 @@
+\documentclass[tikz,border=6pt]{standalone}
+\usepackage[T1]{fontenc}\usepackage{helvet}\renewcommand{\familydefault}{\sfdefault}
+\input{stickstyle.tex}
+\begin{document}
+\begin{tikzpicture}
+\fill[ptgrey!15] (0,0) rectangle (6,4); \draw[stick,line width=1.3pt] (0,0) rectangle (6,4);
+
+\fill[ink!85] (0.4,0.3) rectangle (5.6,0.8); \fill[ink!85] (0.4,3.2) rectangle (5.6,3.7);
+\foreach \x in {1.2,3.0,4.8} {\fill[ptgrey] (\x,0.55) circle (0.12); \fill[ptgrey] (\x,3.45) circle (0.12);}
+\node[lbl,font=\scriptsize] at (3,2.0) {conducting paper over carbon paper};
+\node[lbl,font=\scriptsize,anchor=west] at (6.0,3.75) {metal bar (+)};
+\node[lbl,font=\scriptsize,anchor=west] at (6.0,0.85) {metal bar (\textendash)};
+% supply
+\draw[stick,line width=1.4pt] (5.6,3.45) -- (8.6,3.45) -- (8.6,2.3); \draw[stick,line width=1.4pt] (5.6,0.55) -- (8.6,0.55) -- (8.6,1.7);
+\draw[ink,line width=2pt] (8.2,2.3) -- (9.0,2.3); \draw[ink,line width=3.5pt] (8.4,1.7) -- (8.8,1.7);
+\node[lbl,font=\scriptsize,anchor=west] at (9.1,2.0) {supply};
+% probe and meter
+\draw[stick,line width=1.4pt,fill=white] (3.9,-1.4) circle (0.45); \node[lbl,font=\scriptsize] at (3.9,-1.4) {V};
+\draw[ptblue,line width=1.4pt] (2.3,2.5) .. controls (1.8,0.5) and (2.6,-1.4) .. (3.45,-1.4);
+\draw[ink,line width=1.6pt] (2.3,2.5) -- (2.5,2.85); \fill[ptred] (2.3,2.5) circle (0.06);
+\node[lbl,font=\scriptsize,anchor=east] at (2.2,2.75) {probe (pin)};
+\draw[ptblue,line width=1.4pt] (4.35,-1.4) -- (5.0,-1.4) -- (5.0,0.55);
+\end{tikzpicture}
+\end{document}

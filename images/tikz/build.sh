@@ -1,0 +1,11 @@
+#!/bin/sh
+# Rebuild the TikZ cartoons: images/tikz/<name>.tex -> images/<name>.png
+# Usage (from the repo root): sh images/tikz/build.sh
+set -e
+cd "$(dirname "$0")"
+for f in absolute-zero alpha-tracks angular-momentum-chair apparent-depth ball-in-funnel balloon-car band-brake barton bathroom-scales-jump battery-train beach-refraction bent-beam beta-corner biceps-lever bimetal-strip boat-stability brachistochrone brick-periscope bridge-truck broom-rope bulb-in-bucket burning-thread capacitor-energy-coil capstan cart-catches-ball cartesian-diver cd-moments charge-ferry coloured-shadows conduction-liquids conical-pendulum coriolis-catch cotton-reel-lines cotton-reel-tank critical-angle-block cyclotron-synchrotron discharge-steps doppler-duck double-bubble double-cone draining-halves drinking-bird eclipse-shadow electrophorus eratosthenes error-bars expansion-rod-pointer falling-cup field-plotting-paper finger-in-can fingers-ruler forks-balance freefall-paradox freezing-pond fusion-hill gas-siphon half-height-mirror hammer-ruler heros-fountain homopolar-motor hysteresis-tights induction-ball inertia-balance interference-trombone interleaved-books interrupted-pendulum jumping-frame kelvin-dropper leaning-blocks magnet-in-tube magnetic-accelerator magnus-ball marbles-on-string martini-glasses mean-free-path mirage-machine mirror-writing monkey-hunter mop-back-muscles motor-balance moving-road newton-meters-tension newtons-cradle ninety-rule optical-lever-wall orbit-waves page-anatomy parallax parallel-currents pearls-parabola peppers-ghost photoelectric-pit pinhole-sun power-ball-table power-line-circuit pulse-reflections pumping-swing radiation-trefoil reboiling-flask release-tangent rising-coin rod-wine-glasses rubber-band-stages rubens-tube sail-cart-fan seismic-shadow skateboards-third-law skidding-car skipping-rope-harmonics slinky-drop spear-fish stacked-balls straw-oboe sunlight-tubes tarzan-pendulum tin-two-threads tunnelling-prisms two-pulleys upthrust-balance utube-ethanol vertical-circle-forces water-can-paradox water-jet-light wheel-shm whirling-bung whispering-dishes zeer-pot ; do
+  pdflatex -interaction=nonstopmode -halt-on-error "$f.tex" >/dev/null
+  pdftoppm -png -r 300 -singlefile "$f.pdf" "../$f"
+  rm -f "$f.aux" "$f.log" "$f.pdf"
+done
+echo "Done."

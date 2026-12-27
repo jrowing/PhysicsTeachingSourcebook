@@ -1,0 +1,16 @@
+\documentclass[tikz,border=6pt]{standalone}
+\usepackage[T1]{fontenc}\usepackage{helvet}\renewcommand{\familydefault}{\sfdefault}
+\input{stickstyle.tex}
+\begin{document}
+\begin{tikzpicture}
+\fill[ptblue!15] (0,0) rectangle (7,3); \fill[ptblue!40] (0,0) rectangle (7,0.9);
+\fill[white] (0,3) rectangle (7,3.4); \draw[ptblue,line width=1pt] (0,3) rectangle (7,3.4);
+\draw[stick,line width=1.5pt] (0,3.6) -- (0,0) -- (7,0) -- (7,3.6);
+\node[lbl,font=\scriptsize] at (3.5,3.2) {ice at 0 °C floats};
+\node[lbl,font=\scriptsize,anchor=west] at (7.2,2.6) {0 to 4 °C};
+\node[lbl,font=\scriptsize,align=left,anchor=west] at (7.2,0.45) {densest water, 4 °C,\\sinks to the bottom};
+\node[lbl,font=\scriptsize,anchor=west] at (7.2,3.6) {air below 0 °C};
+\newcommand{\fish}[2]{\begin{scope}[shift={(#1,#2)}]\fill[orange] (0,0) ellipse (0.35 and 0.17); \fill[orange] (-0.3,0) -- (-0.55,0.17) -- (-0.55,-0.17) -- cycle; \fill[ink] (0.18,0.04) circle (0.03);\end{scope}}
+\fish{2}{0.45}\fish{4.6}{0.6}\fish{3.4}{0.35}
+\end{tikzpicture}
+\end{document}

@@ -1,0 +1,1750 @@
+---
+title: "Statics"
+format: html
+---
+
+## Basic theory
+
+### Equilibrium of a Particle
+
+-   An object is in equilibrium if the **resultant force** on it is zero: $$
+    \sum \vec{F} = 0
+    $$
+
+-   So it doesn't accelerate: it's either at rest or moving at a constant velocity.
+
+### Equilibrium of a Rigid Body
+
+-   For an extended object to be in equilibrium, two things must be true:
+    -   the resultant force is zero, $\sum \vec{F} = 0$
+    -   the resultant moment about any point is zero, $\sum M = 0$
+
+### Moments (Torque)
+
+-   The **moment** of a force about a point is its turning effect: $$
+    M = F d
+    $$ where
+
+-   $F$ is the force (N)
+
+-   $d$ is the perpendicular distance from the point to the line of action of the force (m)
+
+-   Moments are either clockwise or anticlockwise.
+
+### Couple
+
+-   A **couple** is a pair of equal and opposite forces that don't act along the same line. Its moment (torque) is $$
+    M = F d
+    $$ where $d$ is the perpendicular distance between the forces.
+
+### Types of Forces in Statics
+
+-   **Tension** pulls or stretches (a rope, a cable).
+-   **Compression** pushes or squashes.
+-   The **normal contact force** acts at right angles to a surface.
+-   **Friction** acts along a surface, opposing sliding.
+
+### Conditions for Equilibrium Summary
+
+| Condition          | Vector Equation    | Explanation   |
+|--------------------|--------------------|---------------|
+| Force equilibrium  | $\sum \vec{F} = 0$ | No net force  |
+| Moment equilibrium | $\sum \vec{M} = 0$ | No net torque |
+
+### Resultant Force
+
+-   The **resultant** is the single force that has the same effect as all the forces together. Add the forces as vectors: $$
+    \vec{R} = \sum \vec{F}_i
+    $$
+
+### Resolution of Forces
+
+-   A force can be split into components, usually horizontal and vertical: $$
+    F_x = F \cos \theta, \quad F_y = F \sin \theta
+    $$ where $\theta$ is measured from the horizontal.
+
+### Centre of Mass
+
+-   The **centre of gravity** is the point where the whole weight of an object can be taken to act. Find it by symmetry, by taking moments, or by hanging the object up.
+
+### Summary Table
+
+| Concept | Formula/Condition | Notes |
+|----|----|----|
+| Force equilibrium | $\sum \vec{F} = 0$ | No acceleration |
+| Moment equilibrium | $\sum \vec{M} = 0$ | No rotation |
+| Moment | $M = F d$ | Turning effect of a force |
+| Couple moment | $M = F d$ | Two equal opposite forces |
+| Force components | $F_x = F \cos \theta$ , $F_y = F \sin \theta$ | Resolve forces into $x$, $y$ |
+
+**General theory for this section:** the moment of a force is the force times the perpendicular distance from the pivot to its line of action. When an object balances, the total clockwise moment equals the total anticlockwise moment. The vertical line through its centre of gravity passes through the point of support, and it topples over once that line falls outside its base.
+
+## Stories to enrich
+
+### Archimedes and the Lever
+
+"Give me a place to stand and I will move the Earth" is how Archimedes is supposed to have boasted about the lever, in the third century BC. He worked out the law of the lever, that weights balance when they're inversely proportional to their distances from the pivot, and proved it like a theorem in geometry. The story goes that he went on to show King Hiero what he meant by pulling a fully loaded ship up the beach single-handed, using a system of pulleys.
+
+*Sources:* [@nyu_archimedes]
+
+### The Bridge That Didn’t Fall: Early Engineering Marvels
+
+The Pont du Gard in southern France has been carrying water across the river Gardon for nearly 2000 years. Its stone arches have no mortar at all: every stone is held in place purely by the stones next to it, and the whole arch is in compression. Take away the wooden frame used to build it and the arch only stands once the last stone, the keystone, is in place. Stone is very strong in compression and weak in tension, so the arch is the ideal shape for it.
+
+*Sources:* [@britannica_arch]
+
+### Galileo’s Inclined Plane Experiments
+
+In *Le Meccaniche*, written around 1600, Galileo worked out the force needed to hold a weight still on a slope. He showed it's the weight multiplied by the height of the slope divided by its length: on a slope twice as long as it is high, you only need to push with half the weight. The Dutch engineer Simon Stevin had got the same answer a few years earlier with a brilliant thought experiment: a loop of chain draped over a triangle can't go round by itself for ever, so the parts on the two slopes must balance.
+
+*Sources:* [@nova_galileo]
+
+### Leonardo da Vinci’s Studies of Forces
+
+Leonardo da Vinci's notebooks are full of statics: levers, pulleys and arches. (His work on friction is in the Friction chapter.) One of his designs is a self-supporting bridge made of straight poles that lock together with no nails or ropes, held up by friction and its own weight. Students can build one with pencils or lolly sticks: it's a great challenge.
+
+*Sources:* [@richter1970]
+
+### The Eiffel Tower: Statics in the Sky
+
+The Eiffel Tower, built for the Paris Exposition of 1889, was the tallest structure in the world for forty years. It's made of about 18 000 wrought iron parts held together by 2.5 million rivets. Gustave Eiffel's company designed its curved shape mainly to resist the wind: the curve of the legs follows the direction the wind forces push down them. Even so, the top sways by a few centimetres in a strong wind, and on a hot day the side facing the Sun expands so that the top leans away by up to about 15 cm.
+
+*Sources:* [@toureiffel_history]
+
+### The Mystery of the Hanging Chain: Catenary Curves
+
+A chain hanging between two points takes up a curve called a catenary. Turn that curve upside down and you get the ideal shape for an arch that carries only its own weight. Robert Hooke spotted this in 1675 and, as with his law of springs, hid it in an anagram; the answer was "as hangs the flexible line, so but inverted will stand the rigid arch". Christopher Wren used the idea in designing the dome of St Paul's Cathedral, and Antoni Gaudí designed his churches in Barcelona with upside-down models made of hanging chains and bags of shot.
+
+*Sources:* [@block2006]
+
+### The Discovery of Stress and Strain
+
+Until the 1820s, engineers could only talk about the forces on a beam or a column as a whole. In 1822 the French mathematician Augustin-Louis Cauchy described the forces inside a material: imagine cutting through it anywhere, and ask what force each side exerts on the other per unit area. That's stress, and it made it possible to predict where a structure would fail, not just whether it would balance.
+
+*Sources:* [@britannica_solids]
+
+### The Tower of Pisa and Static Instability
+
+The Tower of Pisa started to lean in about 1178, only five years after building began, because it was built on soft clay. Building stopped for nearly a century, and when it restarted the builders made the upper storeys slightly curved to try to correct the tilt. By 1990 it leaned by about 5.5° and was closed in case it fell over. Engineers stabilised it by carefully removing soil from under the high side, and it now leans by about 4°. It'll fall over when the vertical line through its centre of gravity goes outside its base, so it's a perfect example for a lesson on toppling.
+
+*Sources:* [@ingenia_pisa]
+
+## Practical work and Demos
+
+#### Balancing forks, and a ruler that won't tip
+
+**(a) Forks on a glass.** Interlock the prongs of two forks (or a fork and a spoon) so they hold each other, push a cocktail stick or matchstick between the prongs, and rest the end of the stick on the rim of a glass. Slide it along until the whole thing balances, with the cutlery hanging out over space. It looks impossible until you realise the combined centre of mass sits directly below the point where the stick touches the rim. For the finale, light the end of the stick that's inside the glass. It burns back to the rim and goes out (the glass conducts the heat away), and the forks stay put: the burnt bit was almost massless, so the centre of mass hardly moved.
+
+![The forks curve round either side of the glass, so the centre of mass is under the rim.](images/forks-balance.png){fig-align="center" width="65%" fig-alt="Two forks and a cocktail stick balancing on the rim of a glass, with their centre of mass straight below the rim."}
+
+**(b) A stable ruler for moments practicals.** A metre rule balanced on a knife edge at its centre is in neutral equilibrium at best and tips at the slightest touch. Hang it instead from a rod that rests on a yoke, so the rule sits *below* the pivot. Now its centre of mass is below the pivot, it settles back to level by itself, and students can get on with the moments.
+
+
+**Idea from:** [Harvard Natural Sciences Lecture Demonstrations, "Balancing Forks"](https://sciencedemonstrations.fas.harvard.edu/presentations/balancing-forks); [University of Maryland lecture demonstration B1-13](https://lecdem.physics.umd.edu/b/b1/b1-13.html).
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Two forks
+
+-   Cork
+
+-   Glass
+
+-   Ruler
+
+-   Rubber band
+
+-   Metal rod
+
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS4: {{< fa star >}}
+
+KS5: {{< fa star >}}
+
+
+:::
+::::::
+:::::::
+
+#### Bottle top and door frame
+
+A door is a lever with a very long handle. Wedge the edge of a bottle cap into the gap at the hinge side of a door frame and push the door gently, and the huge turning effect pops the cap off (ask first, and go gently, or you'll split the frame).
+
+It's also a useful warning about long levers. A wheel nut or a spark plug done up with a long spanner can be impossible to undo with the short one in the car's toolkit.
+
+
+**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Bottle with removable cap
+
+-   Door
+
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS4: {{< fa star >}}
+
+KS5: {{< fa star >}}
+
+
+:::
+::::::
+:::::::
+
+#### Balancing a pencil and/or a snooker cue
+
+Why is a pencil so much harder to balance on your finger than a snooker cue? Try rods of different lengths and masses, some with a weight near the top and some with it near the bottom. Long rods, and rods with a mass at the top such as a mop, are much easier.
+
+The reason is that a long rod topples more slowly than a short one, which gives you time to move your hand underneath it. A weight near the top makes it slower still.
+
+
+**Idea from:** Ed van den Berg, *Two Hundred "Two Minute" Physics Demonstrations and Visualizations with Common Objects* (2025), §2.12 "Rotational inertia".
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Rods of different types - snooker cue, broom, pencil, metre ruler, six inch nail
+
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS4: {{< fa star >}}
+
+KS5: {{< fa star >}}
+
+
+:::
+::::::
+:::::::
+
+#### Why you should bend your knees: a mop as a spine
+
+A model that makes students wince. Take an old mop and drill a hole through the end of the handle so it can pivot there on a rod; the mop head is your head and shoulders, the handle your spine, and the pivot the base of your spine. Tie a string to the handle about a quarter of the way down from the head. The string is your back muscles, which run almost parallel to the spine.
+
+![The mop as a model of your spine: the string meets the handle at a small angle A, so the tension is large.](images/mop-back-muscles.png){fig-align="center" width="60%" fig-alt="A mop pivoted at the bottom of its handle, tilted at angle theta to the floor. A string from near the head makes a small angle A with the handle. The weight mg acts down."}
+
+Let the mop lean forward and hold it up using only the string, kept nearly parallel to the handle. It takes a surprisingly hard pull, and the further the mop leans, the harder it gets. Put a newton meter in the string to measure it.
+
+**Theory:** take moments about the pivot. The weight of the head has a large moment when the mop leans over, but the string, pulling at a small angle $A$ to the handle, has only a tiny perpendicular distance from the pivot. So the tension must be many times the weight. In the body the angle is less than about 12°, and the muscles have to pull with well over a thousand newtons when you lift with a bent back; add a heavy box and it gets worse. That force squeezes the discs in the lower spine. Bend your knees and keep your back upright, and the weight sits nearly over the pivot.
+
+::: {.content-visible when-profile="plain"}
+:::: {.callout-tip .plain-terms collapse="true" icon="false"}
+## In plain terms
+
+**The idea.** Your spine is like a lever with its pivot at your hips. Your back muscles pull along the spine at a very shallow angle, so only a tiny part of their pull helps to hold you up. They have to pull enormously hard to hold your upper body when you lean forward.
+
+**Watch out for.** Students think leaning forward is easy because it doesn't feel heavy. Back injuries happen precisely because the muscle forces are so much bigger than they feel.
+
+**Teaching it.** Build the mop model in front of the class. Then ask students to explain why you should bend your knees, not your back.
+
+**Some numbers.** At 45° with the muscle at 10° to the spine, the muscle tension can be over twice your body weight: well over 1500 N for a 70 kg adult.
+
+[*AI has been used to help make this a readable and sensible summary for non-specialists.*]{.plain-terms-note}
+::::
+:::
+
+
+**Idea from:** the standard model of the spine as a pivoted rod in physics-of-the-body teaching; see OpenStax, [*College Physics 2e*, section 9.6, "Forces and Torques in Muscles and Joints"](https://openstax.org/books/college-physics-2e/pages/9-6-forces-and-torques-in-muscles-and-joints).
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Mop
+
+-   String
+
+-   Newton meter
+
+-   Metal rod for pivot
+
+-   Retort stand and boss
+
+-   G clamp
+
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}}
+
+KS4: {{< fa star >}}
+
+KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+
+:::
+::::::
+:::::::
+
+#### Stability with an artist's mannequin
+
+A jointed wooden artist's mannequin (or an action figure) is a safe stand-in for a human body when you want to explore stability. Bend it forwards and it topples once its centre of mass is no longer above its feet. Students can then work out how real people avoid falling over: try touching your toes with your heels against a wall. Stand the figure on a trolley and accelerate it to see why passengers on buses lean, or put it on a turntable to see why a skater leans into a bend.
+
+
+**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Action man
+
+-   Small wooden artists' model
+
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS4: {{< fa star >}}
+
+KS5: {{< fa star >}}
+
+
+:::
+::::::
+:::::::
+
+#### Why a shopping trolley doesn't tip
+
+A supermarket trolley is designed so that its handle sits almost directly above the back wheels. Push down on the handle as hard as you like: your force has almost no moment about the back axle, so the trolley won't tip up. Compare it with a wheelbarrow, where the handles are a long way behind the wheel by design. If you can borrow a trolley for a lesson, students love testing it.
+
+
+**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Shopping trolley!
+
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS4: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+
+:::
+::::::
+:::::::
+
+#### A coat-hanger balance
+
+A coat hanger hooked over a horizontal rod is a ready-made beam balance. Its shape puts its centre of mass below the hook, so it swings back to level by itself. Wooden hangers take heavier loads and wire ones lighter loads. Level it first with a small blob of Plasticine, then hang loads from the two ends (bulldog clips or paper clips help) and use it to compare masses or to test the principle of moments.
+
+
+**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Coat hangers - wire or wooden
+
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS4: {{< fa star >}}
+
+KS5: {{< fa star >}}
+
+
+:::
+::::::
+:::::::
+
+#### The weakest student wins
+
+Two strong students pull a rope taut between them, as hard as they can, keeping it horizontal. A third, much smaller student pushes down on the middle of the rope with one finger. The rope moves down easily, however hard the two are pulling.
+
+When the rope is nearly straight, the tensions are almost horizontal, and only a tiny fraction of each acts upwards to resist the push. As the middle is pushed further down, the rope makes a bigger angle and the upward components grow, so it gets harder.
+
+**Theory:** the downward force needed to hold the rope at an angle $A$ below the horizontal is $2T\sin A$. With $T = 200$ N and $A = 10°$ (about 18 cm of sag in the middle of a 2 m rope) that's only about 70 N.
+
+**Safety:** do this outside on grass, or with the pullers standing on a mat, in case they fall back when the rope gives.
+
+::: {.content-visible when-profile="plain"}
+:::: {.callout-tip .plain-terms collapse="true" icon="false"}
+## In plain terms
+
+**The idea.** When a rope is nearly straight, pushing its middle down only needs a small force, because the tension pulls almost sideways and only a little bit of it pulls upwards. The further down you push, the more upwards pull there is, and the harder it gets.
+
+**Watch out for.** Students think a tightly stretched rope can't be moved. A small sideways push easily deflects it a little.
+
+**Teaching it.** Get two strong students to hold the rope tight and a small one to push it down. Then ask the strong ones to pull it perfectly straight. They can't.
+
+**Some numbers.** With 200 N tension and the rope at 10°, the push is $2 \times 200 \times \sin 10° \approx 70$ N. At 2°, only 14 N.
+
+[*AI has been used to help make this a readable and sensible summary for non-specialists.*]{.plain-terms-note}
+::::
+:::
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Three students
+
+-   About three metres of rope
+
+-   Newton meter as an extension
+
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}}
+
+KS4: {{< fa star >}}
+
+KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+
+:::
+::::::
+:::::::
+
+**Idea from:** a classic lecture demonstration; see [UT Austin Lecture Demos 1J30.25: Rope and Three Students](https://lecturedemos.ph.utexas.edu/demo/33).
+
+##### Design a mobile
+
+A hanging mobile is several levels of balanced moments stacked on top of each other. Give groups some dowel or straws, thread and a few objects of different masses, and ask them to build one that hangs level. Some will do it by trial and error; ask others to calculate the balance points from the masses first, then check. Heavier objects make it easier, because small errors in the thread and dowel matter less.
+
+**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Objects to construct a mobile
+
+-   Cardboard
+
+-   Balance
+
+-   Stiff wire
+
+-   Thread
+
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS4: {{< fa star >}}
+
+KS5: {{< fa star >}}
+
+
+:::
+::::::
+:::::::
+
+#### How hard does your biceps pull?
+
+Your forearm is a lever with the elbow as the pivot, and the biceps attaches only a few centimetres from the elbow. Ask a student to hold a weight in their hand with the forearm horizontal, and feel the biceps; then ask them to straighten the arm slowly. It gets harder as the arm straightens, because the weight's perpendicular distance from the elbow increases.
+
+![Moments about the elbow.](images/biceps-lever.png){fig-align="center" width="60%" fig-alt="A forearm as a lever: the biceps pulls up 4 cm from the elbow and the weight pushes down 32 cm away."}
+
+**Theory:** take moments about the elbow. The weight in the hand is about 30 to 35 cm from the elbow, but the biceps pulls only about 4 to 5 cm from it, so the biceps tension must be roughly eight to ten times the weight being held. Muscles attached close to a joint trade force for speed and range: a small contraction moves the hand a long way.
+
+::: {.content-visible when-profile="plain"}
+:::: {.callout-tip .plain-terms collapse="true" icon="false"}
+## In plain terms
+
+**The idea.** Your forearm is a lever with the elbow as the pivot. The biceps pulls very close to the pivot, the load is much further away, so the biceps has to pull many times harder than the weight you're holding.
+
+**Watch out for.** Students think muscles are designed for strength. They're designed for speed and range of movement; the cost is a big force.
+
+**Teaching it.** Get students to hold a book with their arm bent and then straighten it slowly. Ask why it gets harder.
+
+**Some numbers.** Holding a 5 kg mass 35 cm from the elbow with a biceps attached 4 cm away: the muscle pulls with about $49 \times 35/4 \approx 430$ N.
+
+[*AI has been used to help make this a readable and sensible summary for non-specialists.*]{.plain-terms-note}
+::::
+:::
+
+
+**Idea from:** the standard forearm-lever model; see OpenStax, [*College Physics 2e*, section 9.6](https://openstax.org/books/college-physics-2e/pages/9-6-forces-and-torques-in-muscles-and-joints).
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Forearm and masses - up to 5 kg is useful
+
+-   Model forearm if possible
+
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS4: {{< fa star >}}
+
+KS5: {{< fa star >}}
+
+
+:::
+::::::
+:::::::
+
+#### Where is your centre of gravity?
+
+Turn a student into a beam problem. Support a stout plank at its two ends, one on bathroom scales and the other on something of equal height. Zero the scales if you can, or write down what they read. The student then lies along the plank, feet over the solid support, and you take the new reading. You'll also need their weight and the distance between the supports.
+
+Take moments about the foot end. If the scales reading goes up by $R$, the supports are $L$ apart and the student weighs $W$, then $$RL = Wx,$$ where $x$ is how far their centre of gravity is from the foot-end support. The plank's weight cancels, because you only use the *change* in the reading. Most people turn out to balance a little above the middle. Ask the student to stretch their arms above their head, and watch the reading rise.
+
+Ask for a volunteer rather than choosing one, and keep the weighing private.
+
+::: {.content-visible when-profile="plain"}
+:::: {.callout-tip .plain-terms collapse="true" icon="false"}
+## In plain terms
+
+**The idea.** Lie on a plank supported at both ends and the scale under one end reads part of your weight. The closer your centre of gravity is to that end, the more it reads. Taking moments turns that reading into the exact position of your balance point.
+
+**Watch out for.** Students often include the plank's weight twice, or forget it. Using the change in reading when the student lies down avoids it.
+
+**Teaching it.** Do the calculation with one volunteer, then let students compare tall and short people, or arms up and arms down.
+
+**Some numbers.** If a 60 kg student on a 1.8 m plank adds 32 kg to the scale reading, their centre of gravity is $1.8 \times 32/60 \approx 0.96$ m from their heels.
+
+[*AI has been used to help make this a readable and sensible summary for non-specialists.*]{.plain-terms-note}
+::::
+:::
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Plank (2m long)
+
+-   Bathroom scales
+
+-   Metre rule
+
+-   Brick or wood block
+
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS4: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS5: {{< fa star >}}
+
+
+:::
+::::::
+:::::::
+
+**Idea from:** *A Potpourri of Physics Teaching Ideas*, ed. Donna A. Berry (AAPT, 1987), a collection of notes from *The Physics Teacher* ("Center of gravity of a student").
+
+#### Bear on bike
+
+Lots of toys show why tightrope walkers stretch out their arms or carry a long pole. One is a bear on a unicycle, riding along a string, holding a pole with a wooden ball on each end. The balls hang down below the string, so the centre of mass is below the point of support, and the bear rides along with no trouble at all.
+
+
+**Idea from:** a classic lecture demonstration; see [UPenn Demo Lab: Center of Mass Demonstration--High Wire Cyclist](https://www.physics.upenn.edu/demolab/manumech/vs5.html).
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Bear on a unicycle or something similar
+
+-   Taught string
+
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS4: {{< fa star >}}
+
+KS5: {{< fa star >}}
+
+
+:::
+::::::
+:::::::
+
+#### Door wars
+
+A tug of war on a door. The smallest student in the class pushes on the handle edge of the door with one finger, trying to shut it. The teacher pushes the other way, as hard as they like, but with their hand right next to the hinges. The student usually wins.
+
+Then ask a student to shut the door by pushing on the handle with their arm at a shallow angle to the door, rather than at right angles. It's much harder. That is why the moment of a force is defined using the *perpendicular* distance from the pivot to the line of the force.
+
+
+**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Pupil and door
+
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS4: {{< fa star >}}
+
+KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+
+:::
+::::::
+:::::::
+
+#### Weighing a broom with a piece of string
+
+Tie a loop of string round the handle of a broom, somewhere near the middle, and hang it up. The head end drops, because the centre of mass is on that side. Hang slotted masses from the handle end until the broom hangs level. Then take the masses off and slide the string along until the broom balances on its own: that's its centre of mass.
+
+**Theory:** with the masses on, moments about the string give $$W_{\text{masses}} \times d_1 = W_{\text{broom}} \times d_2$$ where $d_1$ is the distance of the masses from the string and $d_2$ the distance from the string to the broom's centre of mass. Everything except the broom's weight is known. Check the answer on bathroom scales.
+
+::: {.content-visible when-profile="plain"}
+:::: {.callout-tip .plain-terms collapse="true" icon="false"}
+## In plain terms
+
+**The idea.** A balance point is where the turning effects on each side are equal. Use known masses on one side to balance the broom about a string, then find where the broom balances on its own. With two distances and one known weight, you can work out the broom's weight.
+
+**Watch out for.** Students mix up distances from the string and distances from the ends. Measure everything from the pivot.
+
+**Teaching it.** Give groups different brooms or long objects and check their answers on a balance.
+
+**Some numbers.** If 300 g hung 60 cm from the string balances a broom whose centre of mass is 30 cm from the string on the other side, the broom is $300 \times 60/30 = 600$ g.
+
+[*AI has been used to help make this a readable and sensible summary for non-specialists.*]{.plain-terms-note}
+::::
+:::
+
+
+**Idea from:** a classic centre-of-mass method; for a related demonstration with a mop, see [Vanderbilt Physics Demo 064](https://www.vanderbilt.edu/physicsdemonstration/davesdemos/demonstrations/demo064.htm).
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Retort stand and clamp
+
+-   String
+
+-   Broom
+
+-   Slotted masses
+
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS4: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS5: {{< fa star >}}
+
+
+:::
+::::::
+:::::::
+
+#### Cut it at the balance point: which piece is heavier?
+
+Find the balance point of a wooden spoon (or an old cricket bat, or a broom) by sliding two fingers together underneath it. Mark the point, saw it in two there, and fit a short dowel so the halves can be joined again. Ask the class: which piece weighs more?
+
+Almost everyone says they're equal, because "it balanced". Weigh them: the bowl end is clearly heavier. What balanced was the moments, not the masses. The bowl's mass is concentrated close to the balance point, while the handle's mass is spread far away from it, so a small mass at a large distance balances a large mass at a small distance.
+
+
+**Idea from:** a widely used lecture demonstration with a baseball bat; see [UT Austin demo 1J10.20](https://lecturedemos.ph.utexas.edu/demo/306) and [Vanderbilt Physics Demo 064](https://www.vanderbilt.edu/physicsdemonstration/davesdemos/demonstrations/demo064.htm).
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Wooden spoon cut through its centre of mass and fitted with a dowel rod
+
+-   Top pan balance
+
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS4: {{< fa star >}}
+
+KS5: {{< fa star >}}
+
+
+:::
+::::::
+:::::::
+
+#### A tin that rolls uphill
+
+Take a large, shallow round tin (a cake or biscuit tin about 30 cm across) and stick a heavy lump of Plasticine inside it, against the rim. Put the lid on. Place it on a gentle slope with the lump just uphill of the lowest point, and let go: it rolls *up* the slope until the hidden mass reaches the bottom. Challenge students to explain it without picking up the tin.
+
+The tin isn't defying gravity: the centre of mass of the whole tin is near the lump, and that centre of mass is moving downwards even as the tin rolls up the slope. A larger tin, and a heavier lump, give more uphill travel. Two discs of thick polystyrene glued together with the mass hidden in a hollow between them make an even more mysterious version.
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Plank to act as a ramp
+
+-   Large tin with lid and lump of plasticine
+
+-   Polystyrene
+
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS4: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+
+:::
+::::::
+:::::::
+
+**Idea from:** a classic lecture demonstration; see [UW Physics Lecture Demos 1K10.50: Loaded Disc Rolling Uphill](https://phys-office.phys.washington.edu/lectdemo/catalog.aspx?area=1).
+
+#### Sliding your fingers together under a ruler
+
+Rest a metre rule (or a broom handle) across your two index fingers, with your fingers at different distances from the ends. Slowly slide your fingers towards each other. However you start, they meet at the middle of the rule. With something non-uniform, such as a snooker cue, they meet under the centre of mass instead; that's a quick way to find it.
+
+![Sliding your fingers together under a ruler.](images/fingers-ruler.png){fig-align="center" width="60%" fig-alt="A ruler balanced on two fingers at different distances from its centre; arrows show the fingers sliding together."}
+
+**Theory:** the finger further from the centre of mass supports less of the weight, so the friction on it is smaller and that is the finger that slides. As it moves in, it takes more of the weight, until it is the nearer one and the other finger starts sliding instead. The fingers take turns, and close in on the centre of mass. Tape a 250 g mass to one end of the rule and predict where they'll meet now. Two round pencils, one in each hand, often slide more smoothly than fingers.
+
+::: {.content-visible when-profile="plain"}
+:::: {.callout-tip .plain-terms collapse="true" icon="false"}
+## In plain terms
+
+**The idea.** Whichever finger is closer to the balance point carries more weight, so it grips harder. The ruler slides over the other finger until that finger takes over, and so on. They take it in turns until they meet under the balance point.
+
+**Watch out for.** Students expect the fingers to meet in the middle of the ruler. They meet under the centre of mass, which is in the middle only for a uniform ruler.
+
+**Teaching it.** Let students try with a ruler, then a snooker cue or a broom. Ask why the meeting point changes.
+
+**Some numbers.** With $\mu_s \approx 0.5$ and $\mu_k \approx 0.4$, a finger only starts to slide when it carries less than about 0.8 of the load on the other.
+
+[*AI has been used to help make this a readable and sensible summary for non-specialists.*]{.plain-terms-note}
+::::
+:::
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Metre ruler or other long uniform rod
+
+-   Two round pencils
+
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+
+:::
+::::::
+:::::::
+
+**Idea from:** Ed van den Berg, *Two Hundred "Two Minute" Physics Demonstrations and Visualizations with Common Objects* (2025), §2.22 "Static and kinetic friction and center of mass".
+
+#### Pile of leaning blocks!
+
+Stack rectangular blocks (dominoes are ideal) one on top of another, each a little further out than the one below. How far out can the top one go, and where is the centre of mass of the stack?
+
+**Theory:** for blocks of length $L$, the $n$th block from the top can overhang the one below it by at most $L/2n$. So the top block can stick out by half its length, the next by a quarter, the next by a sixth, and so on. The total overhang is $\frac{L}{2}\left(1 + \frac{1}{2} + \frac{1}{3} + \dots\right)$, which for a large number $N$ of blocks is about $\frac{L}{2}(\ln N + 0.577)$. It grows without limit, but very slowly: with four blocks, the top one is already completely beyond the edge of the table.
+
+::: {.content-visible when-profile="plain"}
+:::: {.callout-tip .plain-terms collapse="true" icon="false"}
+## In plain terms
+
+**The idea.** Each block can stick out as far as its balance point lets it, with the blocks above counted in. The top block can overhang by half its length, the next by a quarter, then a sixth, and so on. Add enough blocks and the top can sit completely beyond the table edge.
+
+**Watch out for.** Students think you can't overhang a whole block length. Four blocks are enough.
+
+**Teaching it.** Challenge students with dominoes to get the top domino past the table edge. Then show the pattern.
+
+**Some numbers.** With four blocks of length 5 cm, the top overhangs $2.5 \times (1 + \tfrac12 + \tfrac13 + \tfrac14) \approx 5.2$ cm: more than a whole block.
+
+[*AI has been used to help make this a readable and sensible summary for non-specialists.*]{.plain-terms-note}
+::::
+:::
+
+![A stack of five blocks: overhangs of L/2, L/4, L/6, L/8 and L/10 from the top.](images/leaning-blocks.png){fig-align="center" width="60%" fig-alt="Five blocks stacked so each overhangs the one below, the top one most; the top block lies entirely beyond the table edge."}
+>
+
+
+
+**Idea from:** [*Showing Physics* 20.2: Making a slanting tower stacking blocks](https://interactivetextbooks.tudelft.nl/showthephysics/demos/demo04/demo04.html), TU Delft.
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   A number of dominoes or other suitable blocks
+
+-   Ruler!
+
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS4: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+
+:::
+::::::
+:::::::
+
+#### Balancing puzzles: a finger in the water, and a candle seesaw
+
+**(a) A finger in the water.** Balance two beakers of water on a beam balance, then dip a finger into one of them without touching the glass. That side goes down. The water pushes up on your finger (upthrust), so by Newton's third law your finger pushes down on the water by the same amount. It works just as well with one beaker on a top-pan balance; see the section on Archimedes.
+
+**(b) The candle seesaw.** Push a needle through the middle of a candle that's been trimmed so both ends have a wick, rest the needle across the rims of two glasses, and light both ends. Wax drips mostly from whichever end is lower, so that end gets lighter and rises, then the other end drips, and the candle starts to rock. The surprise is that the rocking grows over time rather than dying away. Martin Gardner wrote it up for *The Physics Teacher* [@gardner1993], and two papers in the *American Journal of Physics* explain the growth [@theodorakis2009; @tjossem2019]. Put a tray or foil underneath.
+
+
+**Idea from:** the candle seesaw; Martin Gardner, "The Candle See-Saw", *The Physics Teacher* [@gardner1993].
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Balance
+
+-   Beaker of water
+
+-   Taper
+
+-   Straw
+
+-   Candle
+
+-   Pin and cork
+
+-   Retort stand, boss and clamp
+
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS4: {{< fa star >}}
+
+KS5: {{< fa star >}}
+
+
+:::
+::::::
+:::::::
+
+##### The toy that always gets up
+
+A wobbly "roly-poly" toy (a weighted, round-bottomed figure) is the simplest possible demonstration of stability. Its centre of mass is so low, close to the bottom of its curved base, that whichever way you tip it, its weight has a moment that rolls it back upright. Compare it with the same shape with the weight removed, or ask students to design a cup that can't be knocked over.
+
+
+**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Roly-poly toy
+
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}}
+
+KS4: {{< fa star >}}
+
+KS5: {{< fa star >}}
+
+
+:::
+::::::
+:::::::
+
+##### Moving a weight without changing its moment
+
+A neat way to show that the moment depends on the *perpendicular* distance to the line of the force, not just the distance from the pivot. Stick a grid onto an old CD and mount it on a horizontal axle through the centre hole (a pencil or glass rod), so it can turn. Small button magnets, clamped in pairs on either side of the disc, make movable weights. Put one pair either side of the centre at equal distances so the disc balances.
+
+![Moving one pair of magnets straight down does not change its perpendicular distance from the axle.](images/cd-moments.png){fig-align="center" width="70%" fig-alt="Two CDs with grids, each balanced on a central axle with magnets either side. On the second, one pair has been moved straight down; dashed lines show the perpendicular distances are unchanged."}
+
+Now slide one pair straight down the grid. It is now further from the axle, but the vertical line of its weight is the same distance from the axle as before, and the disc still balances. Slide it sideways instead and the balance is lost straight away.
+
+
+**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   CD
+
+-   Paper grid
+
+-   Four button magnets
+
+-   Retort stand and boss
+
+-   Rod
+
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS4: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS5: {{< fa star >}}
+
+
+:::
+::::::
+:::::::
+
+##### Which way will the cotton reel roll?
+
+Use a big cable drum or a large cotton reel, with string wound round its axle. Pull the string horizontally from the *top* of the axle: the reel rolls towards you, as everyone expects. Now rewind the string so it comes off the *bottom* of the axle and pull horizontally again. Ask the class to predict: most say it will roll away. It still rolls towards you.
+
+Now raise the angle of the string gradually. At one particular angle the reel just slides without rolling, and above that it rolls away from you. The changeover happens when the line of the string passes through the point where the reel touches the floor: taking moments about that point shows which way the reel must turn.
+
+![Follow the line of the string to the floor: which side of the contact point does it meet?](images/cotton-reel-lines.png){fig-align="center" width="80%" fig-alt="Three reels pulled at different angles. A shallow pull rolls it towards you, a steep one away, and in between it slides."}
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Cable spool
+
+-   String
+
+-   Adhesive tape
+
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}}
+
+KS4: {{< fa star >}}
+
+KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+
+:::
+::::::
+:::::::
+
+**Idea from:** [*Showing Physics* 20.10: Pulling a spool](https://interactivetextbooks.tudelft.nl/showthephysics/demos/demo56/demo56.html), TU Delft.
+
+### One finger against two hands
+
+Invite your strongest volunteer to push a classroom door open, but with both hands flat on the door right next to the hinges. You stand on the other side and hold it shut with one finger on the handle edge. You win, comfortably.
+
+The turning effect of a force is the force multiplied by its perpendicular distance from the pivot. A small force a long way from the hinges beats a big one very close to them. Ask the class where they would push to open a heavy door: they already know, which is why handles are always on the far side from the hinges.
+
+**Safety:** keep the volunteer's fingers well away from the gap at the hinges.
+
+::: {.content-visible when-profile="plain"}
+:::: {.callout-tip .plain-terms collapse="true" icon="false"}
+## In plain terms
+
+**The idea.** How much a force turns a door depends on how hard you push and how far from the hinge you push. A small push far from the hinge can beat a big push right next to it.
+
+**Watch out for.** Students think the stronger person always wins. Leverage decides it.
+
+**Teaching it.** Pick your strongest student and a door. The class always enjoys this one.
+
+**Some numbers.** Your finger pushing 20 N at 80 cm from the hinge beats a 200 N push only 7 cm from the hinge ($16 > 14$ N m).
+
+[*AI has been used to help make this a readable and sensible summary for non-specialists.*]{.plain-terms-note}
+::::
+:::
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   A door
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS4: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS5: {{< fa star >}} {{< fa star >}}
+:::
+::::::
+:::::::
+
+
+
+### A ruler held up by a hammer
+
+Tie a loop of string round a ruler near one end and hang a hammer from it, with the end of the hammer's handle wedged against the end of the ruler and the head hanging down underneath. The ruler can now rest with just a short length on the edge of the table while the rest sticks out into space, apparently held up by nothing.
+
+![The heavy hammer head puts the centre of mass back under the table.](images/hammer-ruler.png){fig-align="center" width="68%" fig-alt="A ruler sticking out from a table with a hammer hung from it; the hammer head is back under the table."}
+
+The heavy hammer head hangs below and slightly back under the table edge, which puts the centre of mass of the whole ruler–string–hammer system below the point where the ruler rests on the table. Gravity has no unbalanced moment to tip it. It still looks impossible even after it's been explained, and trying to analyse the forces on the ruler and hammer separately gets complicated fast. A good challenge: how far out over the edge can the ruler go?
+
+**Safety:** keep feet out from under the hammer, especially if students try it.
+
+::: {.content-visible when-profile="plain"}
+:::: {.callout-tip .plain-terms collapse="true" icon="false"}
+## In plain terms
+
+**The idea.** Something balances if its centre of mass is directly above or below the point of support. The heavy hammer head hangs below the table, pulling the overall balance point under the edge, so the ruler balances even though it looks impossible.
+
+**Watch out for.** Students think the ruler is 'held up' by something hidden. It isn't; the balance point has moved.
+
+**Teaching it.** Set it up out of view, reveal it, and ask how it works. Then let students try.
+
+**Some numbers.** A 500 g hammer with its head 15 cm below the table moves the combined centre of mass well under the support, even with a 30 g ruler sticking out.
+
+[*AI has been used to help make this a readable and sensible summary for non-specialists.*]{.plain-terms-note}
+::::
+:::
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Hammer
+-   Metre ruler
+-   String
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS4: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}}
+:::
+::::::
+:::::::
+
+
+
+### A drinks can on its rim
+
+Take two identical empty drinks cans. Secretly pour a little water into one, then tilt it onto the narrow bevelled rim at the bottom and let go: it stays there at an angle. Hand the other can to a volunteer and invite them to do the same. It won't stay.
+
+Give the class time to work out how you cheated. The water collects in the bottom of your can, lowering its centre of mass and moving it to sit directly above the small patch of rim in contact with the table. With the line of action of the weight inside that tiny base, there is no toppling moment. The empty can's centre of mass is higher and further over, so its weight falls outside the base and tips it.
+
+::: {.content-visible when-profile="plain"}
+:::: {.callout-tip .plain-terms collapse="true" icon="false"}
+## In plain terms
+
+**The idea.** An empty can's balance point is in the middle, so when it tilts onto its edge, the weight acts outside that small edge and it topples. A little water sinks to the lowest point and drags the balance point down and over the edge, so it stays up.
+
+**Watch out for.** Students think the water 'grips' the table. It's all about where the balance point sits.
+
+**Teaching it.** Do the trick, then let students try with their own cans and find the right amount of water.
+
+**Some numbers.** Most 330 ml cans balance with about 100–150 ml of water.
+
+[*AI has been used to help make this a readable and sensible summary for non-specialists.*]{.plain-terms-note}
+::::
+:::
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Two empty drinks cans
+-   Water
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS4: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS5: {{< fa star >}} {{< fa star >}}
+:::
+::::::
+:::::::
+
+**Idea from:** [Alom Shaha: the magical balancing can](https://alomshaha.com/portfolio/magical-balancing-can/).
+
+### Tipping three bottles
+
+Stand three identical plastic bottles on a tray: one empty, one full of water and one half-full (all with their caps on). Tilt the tray slowly and ask the class to predict which will topple first and which last. The empty and full bottles go over together; the half-full one stays standing the longest.
+
+An empty bottle and a full one both have their centre of mass halfway up. A half-full bottle has it much lower. A bottle topples when its centre of mass passes outside the edge of its base, and the lower the centre of mass, the further it can tilt before that happens. Real buses are tilt-tested in exactly this way, with weights on the top deck to simulate passengers.
+
+::: {.content-visible when-profile="plain"}
+:::: {.callout-tip .plain-terms collapse="true" icon="false"}
+## In plain terms
+
+**The idea.** Full and empty bottles both have their balance point halfway up. Half-full, it's much lower, so you can tip the bottle further before the balance point moves past the edge of the base.
+
+**Watch out for.** Students expect the full bottle to topple first (it's heaviest) or last (it's most stable). Mass doesn't matter; position does.
+
+**Teaching it.** Ask for predictions before tilting. Linking it to buses and lorries with heavy loads high up works well.
+
+**Some numbers.** A 6 cm-wide bottle with its centre of mass 12 cm up topples at $\tan^{-1}(3/12) \approx 14°$. Lower the centre of mass to 6 cm and it tips at 27°.
+
+[*AI has been used to help make this a readable and sensible summary for non-specialists.*]{.plain-terms-note}
+::::
+:::
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Three identical square-ish bottles
+-   Water
+-   Tray with a ridge (a Gratnells tray works)
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS4: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}}
+:::
+::::::
+:::::::
+
+**Idea from:** [IOP Spark: toppling bottles](https://spark.iop.org/toppling-bottles).
+
+### The floating table: tensegrity
+
+A tensegrity structure is held together by struts that are only ever squashed and cords that are only ever stretched, with no strut touching another. Cheap "floating" tensegrity tables and kits are easy to find, and they look impossible: the top seems to hover with nothing holding it up except a few strings. Ask students to identify which parts are in tension and which in compression, and then to explain why the top doesn't fall.
+
+The key cords are pulled tight by the weight of the top and the shape of the frame, and the forces and moments on each piece balance. The baby toy called the Skwish is a tensegrity structure, and engineers have studied tensegrity frames for robots and lightweight bridges.
+
+::: {.content-visible when-profile="plain"}
+:::: {.callout-tip .plain-terms collapse="true" icon="false"}
+## In plain terms
+
+**The idea.** Tensegrity structures hold themselves up with a balance of pushes and pulls. The rigid parts are pushed apart and the strings pull them back together. Get the balance right and the whole thing seems to float.
+
+**Watch out for.** Students think the strings are just decoration. Cut one and the whole thing collapses.
+
+**Teaching it.** Give students a tensegrity table and ask them to label every part as in tension or compression.
+
+**Some numbers.** The simplest tensegrity table needs only one central string to carry the load, often several kilograms.
+
+[*AI has been used to help make this a readable and sensible summary for non-specialists.*]{.plain-terms-note}
+::::
+:::
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Tensegrity table toy (or a home-made one from wood or Lego)
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}} {{< fa star >}}
+
+KS4: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+:::
+::::::
+:::::::
+
+
+
+### Which is heavier?
+
+Pass round pairs of objects: a long block of light wood and a small, dense metal cylinder, with the wood made a few grams *lighter* than the metal. Almost the whole class will say the wood is heavier. Then put them on a balance.
+
+**Theory:** We judge weight partly by size: we expect big things to be heavy and brace ourselves accordingly, so a large light object feels heavier than a small heavy one (the size-weight illusion). A nice reminder of why we measure instead of trusting our senses.
+
+::: {.content-visible when-profile="plain"}
+:::: {.callout-tip .plain-terms collapse="true" icon="false"}
+## In plain terms
+
+**The idea.** We judge how heavy something is partly from how big it looks. A big object that's lighter than expected surprises our muscles, which have braced for something heavy, so it feels lighter. A small, dense object feels heavier than it is.
+
+**Watch out for.** Students trust their senses. The size–weight illusion shows why measurement matters.
+
+**Teaching it.** Hand round the pair and get every student to write down which is heavier. Then use the balance.
+
+**Some numbers.** Even when the wood is 5 g lighter than the metal, most people judge it heavier.
+
+[*AI has been used to help make this a readable and sensible summary for non-specialists.*]{.plain-terms-note}
+::::
+:::
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Block of pine or balsa
+-   Small metal cylinder (or a tube filled with lead shot / sand)
+-   Balance
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS4: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS5: {{< fa star >}} {{< fa star >}}
+:::
+::::::
+:::::::
+
+**Idea from:** @sutton1938, demonstration M-2.
+
+### Lifting the unliftable: swigging a rope
+
+Run a rope from a heavy load over a pulley high up, back down under a pulley fixed low down, and on to a cleat. One student pulls *sideways* on the vertical section of rope between the pulleys and lets go; a second takes up the slack round the cleat each time. Two light students can raise a load the strongest person can't lift by pulling straight down. Sailors call it "swigging" a halyard.
+
+**Theory:** When a taut rope is almost straight, a small sideways pull produces a very large tension: the two halves of the rope are nearly in line, so their components that balance the sideways force are tiny compared with the tension itself.
+
+::: {.content-visible when-profile="plain"}
+:::: {.callout-tip .plain-terms collapse="true" icon="false"}
+## In plain terms
+
+**The idea.** A rope pulled almost straight can't resist a sideways pull without a huge tension. So a small sideways pull creates a big tension along the rope, much bigger than the pull itself. Take in the slack each time and the load rises.
+
+**Watch out for.** Students think the heavier person must win. With the right geometry, a light person can produce a large force.
+
+**Teaching it.** Try it with a load on a pulley. Then link it back to the 'Vectors and a rope' demo.
+
+**Some numbers.** Pulling sideways with 100 N on a rope bent by just 5° produces a tension of $100 / (2\sin 5°) \approx 570$ N.
+
+[*AI has been used to help make this a readable and sensible summary for non-specialists.*]{.plain-terms-note}
+::::
+:::
+
+**Safety:** Keep everyone clear of the load; use rope and fixings rated for it.
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Strong rope
+-   Two pulleys (one high, one fixed low)
+-   Cleat or stout hook
+-   Heavy load (e.g. a sandbag)
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS4: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+:::
+::::::
+:::::::
+
+**Idea from:** @sutton1938, demonstration M-17.
+
+### The rolling wedge
+
+Make a light triangular 'wedge' from three rollers held between two triangular end plates. Let it roll down a sloping board, under a second board hinged above it that carries a heavy weight. The little wedge lifts the heavy board as it rolls down.
+
+**Theory:** A wedge is an inclined plane in motion: a small force along its length produces a large force at right angles. The rollers remove almost all the friction.
+
+::: {.content-visible when-profile="plain"}
+:::: {.callout-tip .plain-terms collapse="true" icon="false"}
+## In plain terms
+
+**The idea.** A wedge turns a small push along its length into a big push at right angles. Rolling the wedge under the board lifts a heavy load, and the rollers mean almost none of the effort is lost to friction.
+
+**Watch out for.** Students think wedges only split things. They're inclined planes, and they can lift too.
+
+**Teaching it.** Ask how the Egyptians might have lifted stone blocks. Then show the rolling wedge.
+
+**Some numbers.** A wedge with a 1:5 slope lifts a 50 N load with a push of about 10 N, ignoring friction.
+
+[*AI has been used to help make this a readable and sensible summary for non-specialists.*]{.plain-terms-note}
+::::
+:::
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Three dowels or rollers
+-   Two triangular plywood end pieces and a long bolt
+-   Inclined board and a hinged board
+-   Weight
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS4: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}}
+:::
+::::::
+:::::::
+
+**Idea from:** @sutton1938, demonstration M-19.
+
+### The bridge and the truck
+
+Rest a plank across two kitchen scales on small wooden pivots and zero the scales. Put a loaded toy truck at one end, then hide the dials and pull the truck a third of the way across. The class calculates what each scale should read before you reveal them.
+
+![A toy truck a third of the way across a plank resting on two scales.](images/bridge-truck.png){fig-align="center" width="60%" fig-alt="A plank on two scales with a toy truck a third of the way from scale A; the support force at A is larger than at B."}
+
+**Theory:** Taking moments about each support gives the two support forces; they always add up to the total weight but share it in inverse proportion to the truck's distance from each support.
+
+::: {.content-visible when-profile="plain"}
+:::: {.callout-tip .plain-terms collapse="true" icon="false"}
+## In plain terms
+
+**The idea.** A plank resting on two scales shares its load between them. The support nearer the truck takes more. Taking moments about each support gives you exactly how the load is shared.
+
+**Watch out for.** Students think each scale reads half the weight whatever the position. They only do when the truck is in the middle.
+
+**Teaching it.** Calculate the readings before uncovering the scales.
+
+**Some numbers.** A 3 kg truck a third of the way across a 1.5 kg plank: the nearer scale reads $2 + 0.75 = 2.75$ kg, the further one $1 + 0.75 = 1.75$ kg.
+
+[*AI has been used to help make this a readable and sensible summary for non-specialists.*]{.plain-terms-note}
+::::
+:::
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Plank marked every 10 cm
+-   Two kitchen or bathroom scales
+-   Two triangular wooden pivots
+-   Toy truck loaded with masses
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}} {{< fa star >}}
+
+KS4: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+:::
+::::::
+:::::::
+
+**Idea from:** @sutton1938, demonstration M-23.
+
+### Which way will the bicycle go?
+
+Hold a bicycle upright with one pedal at the bottom of its circle and tie a rope to that pedal. Ask: if I pull the rope backwards, does the bike go forwards or backwards, and which way do the pedal and wheel turn? Then pull. The bike moves *backwards*, and the pedal goes backwards relative to the ground but forwards relative to the bike.
+
+**Theory:** The pull produces a torque on the crank that would drive the bike forwards, but through the gears that torque is much smaller than the backward pull of the rope itself on the bike. Analysing it needs careful free-body diagrams; it's a lovely puzzle for able students.
+
+::: {.content-visible when-profile="plain"}
+:::: {.callout-tip .plain-terms collapse="true" icon="false"}
+## In plain terms
+
+**The idea.** Pulling backwards on the lower pedal turns the crank one way, which would drive the bike forward. But through the low gearing, the forward push at the tyre is smaller than the rope's backward pull on the bike. The backwards pull wins.
+
+**Watch out for.** Most people predict the bike goes forwards. It goes backwards.
+
+**Teaching it.** Take votes, then do it. A free-body diagram on the board afterwards rewards the most able students.
+
+**Some numbers.** With 17 cm cranks, a 35 cm wheel, and a 44-tooth chainring driving a 22-tooth sprocket, a 50 N backward pull gives a forward push at the tyre of only $50 \times (0.17/0.35) \times (22/44) \approx 12$ N, so the bike is pushed backwards by about 38 N overall.
+
+[*AI has been used to help make this a readable and sensible summary for non-specialists.*]{.plain-terms-note}
+::::
+:::
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Bicycle (low gear works best)
+-   Rope
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}} {{< fa star >}}
+
+KS4: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+:::
+::::::
+:::::::
+
+**Idea from:** @sutton1938, demonstration M-25.
+
+### Practicum: Beams in equilibrium
+
+This is a *practicum* (see *Exploratories and practicums* in the Scientific Enquiry chapter): the whole class must agree on one prediction, and you pick who explains it.
+
+**The challenge:** A metre rule hangs level from two angled strings, with a mass hung off-centre. One string goes to a spring balance whose scale is covered. Calculate what it reads.
+
+**What the class may measure:** The positions of the clips, the angles of the strings, the mass of the rule, clips and hanging mass.
+
+**Theory:** For equilibrium, the resultant force and the resultant moment are both zero. Taking moments about the point where the other string is attached removes its unknown tension: the vertical component of the covered tension, $T\sin\theta$, times its distance, must equal the sum of the moments of the weights.
+
+::: {.content-visible when-profile="plain"}
+:::: {.callout-tip .plain-terms collapse="true" icon="false"}
+## In plain terms
+
+**The idea.** For something to stay still, the forces must cancel and the turning effects must cancel. Taking moments about one string's attachment point removes that string from the calculation, leaving one unknown to find.
+
+**Watch out for.** Students forget the rule's own weight, or use the full string tension instead of its vertical part.
+
+**Teaching it.** Cover the spring balance, let groups calculate, then reveal. It's a quick, self-checking exam-style problem.
+
+**Some numbers.** For a 100 g rule with a 200 g mass 70 cm from one string, and the other string at 90 cm and 60° to the horizontal: the vertical part of its pull is $(0.98 \times 0.5 + 1.96 \times 0.7)/0.9 \approx 2.07$ N, so the tension is about 2.4 N.
+
+[*AI has been used to help make this a readable and sensible summary for non-specialists.*]{.plain-terms-note}
+::::
+:::
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Two metre rules and four clips
+-   String and two retort stands
+-   500 g mass
+-   Spring balance (scale covered)
+-   Protractor and balance
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}} {{< fa star >}}
+
+KS4: {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+:::
+::::::
+:::::::
+
+**Idea from:** George Amann, *Exploring Physics in the Classroom: an AAPT/PTRA Manual* (AAPT, 2005); practicum developed by John O'Leary.

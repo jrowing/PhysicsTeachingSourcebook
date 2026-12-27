@@ -1,0 +1,15 @@
+\documentclass[tikz,border=6pt]{standalone}
+\usepackage[T1]{fontenc}\usepackage{helvet}\renewcommand{\familydefault}{\sfdefault}
+\input{stickstyle.tex}
+\begin{document}
+\begin{tikzpicture}
+\fill[pattern=north east lines,pattern color=ink] (-0.7,0) rectangle (0.7,0.2); \draw[ln] (-0.7,0) -- (0.7,0);
+\draw[dsh,draw=ptred] (-3,-3.06) -- (3,-3.06); \node[s,text=ptred,anchor=south] at (-1.0,-3.06) {same height};
+\draw[ln,line width=0.8pt] (0,0) -- (-2.57,-3.06); \draw[ln,line width=0.8pt,draw=ptgrey] (0,0) -- (2.57,-3.06);
+\draw[ln,line width=0.8pt] (0,0) -- (0,-1.33) -- (2.03,-3.06);
+\draw[dsh] (-2.57,-3.06) arc[start angle=230,end angle=270,radius=4]; \draw[dsh,draw=ptgrey] (0,-4) arc[start angle=270,end angle=310,radius=4]; \draw[dsh,draw=ptblue,line width=1pt] (0,-4) arc[start angle=270,end angle=319.6,radius=2.67];
+\shade[ball color=ptred!70] (-2.57,-3.06) circle (0.18); \shade[ball color=ptgrey!50] (2.57,-3.06) circle (0.18); \shade[ball color=ptblue!60] (2.03,-3.06) circle (0.18);
+\fill[ink] (0.07,-1.33) circle (0.08); \node[s,anchor=west] at (0.2,-1.2) {peg};
+\node[s] at (-2.6,-3.55) {release}; \node[s,text=ptblue,anchor=south] at (1.0,-3.03) {with peg}; \node[s,anchor=west] at (2.3,-3.5) {no peg};
+\end{tikzpicture}
+\end{document}

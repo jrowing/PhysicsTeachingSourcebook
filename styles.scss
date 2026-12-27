@@ -1,0 +1,167 @@
+/*-- scss:defaults --*/
+
+// jrowing.com design system: Lora for reading, Inter for navigation, JetBrains Mono for labels.
+// Tokens mirror assets/css/main.css on jrowing.com so the book sits inside the site.
+@import url('https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600;1,700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400&display=swap');
+
+$font-family-sans-serif: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+$font-family-serif: "Lora", Georgia, serif;
+$font-family-base: $font-family-serif;
+$font-family-monospace: "JetBrains Mono", SFMono-Regular, Menlo, monospace;
+$font-size-root: 17px;
+$line-height-base: 1.65;
+$headings-font-family: $font-family-serif;
+$headings-font-weight: 400;
+
+/*-- scss:rules --*/
+
+
+
+// ─── Navbar: matches the jrowing.com nav bar ─────────────────────────────
+.navbar {
+  border-bottom: 0.5px solid var(--tpt-border);
+  box-shadow: none;
+  min-height: 52px;
+  padding-top: 0;
+  padding-bottom: 0;
+  font-family: $font-family-sans-serif;
+}
+.navbar .navbar-nav .nav-link {
+  font-size: 13px;
+  color: var(--tpt-secondary);
+  padding: 0 0.8rem;
+  line-height: 50px;
+  border-bottom: 2px solid transparent;
+  transition: color 0.15s, border-color 0.15s;
+}
+.navbar .navbar-nav .nav-link:hover,
+.navbar .navbar-nav .nav-link.active {
+  color: $body-color;
+  border-bottom-color: var(--tpt-border-strong);
+}
+// First left item is the "J. Rowing" brand link back to the site
+.navbar .navbar-nav.me-auto > .nav-item:first-child .nav-link {
+  font-family: $font-family-serif;
+  font-size: 17px;
+  color: $body-color;
+  padding-left: 0;
+  padding-right: 1rem;
+  border-bottom-color: transparent;
+}
+.navbar .navbar-nav.me-auto > .nav-item:first-child .menu-text { font-style: italic; }
+// Right-hand "Support" button
+.navbar .navbar-nav.ms-auto .nav-link {
+  font-size: 12px;
+  line-height: 1.4;
+  margin: 0.6rem 0;
+  padding: 0.3rem 0.7rem;
+  border: 0.5px solid var(--tpt-border);
+  border-radius: 8px;
+  color: var(--tpt-muted);
+}
+.navbar .navbar-nav.ms-auto .nav-link:hover { border-color: var(--tpt-border-strong); }
+.quarto-color-scheme-toggle .bi { color: var(--tpt-secondary); }
+
+// ─── Headings ─────────────────────────────────────────────────────────────
+h1, h2, h3, h4, h5, h6 { font-weight: 400; letter-spacing: -0.005em; }
+h1.title { font-weight: 400; }
+// Section headings (Basic Theory, Stories, Practical work...): heavier, with a rule under them
+h2 { margin-top: 2.8rem; font-weight: 600; padding-bottom: 0.3rem;
+     border-bottom: 1.5px solid var(--tpt-border-strong); }
+// Topic and demo headings: semibold, with a hairline above so each one starts a new block
+h3, h4, h5 { font-weight: 600; font-style: italic; padding-top: 0.9rem;
+             border-top: 0.5px solid var(--tpt-border-strong); }
+h3 { margin-top: 2.4rem; font-size: 1.6rem; }
+h4 { margin-top: 2.2rem; font-size: 1.35rem; }
+h5 { margin-top: 2rem;  font-size: 1.2rem; }
+// Headings inside callouts (Practical Info, In plain terms) keep their plain look
+.callout h2, .callout h3, .callout h4, .callout h5 { border: none; padding: 0; margin-top: 0; }
+.header-section-number {
+  font-family: $font-family-monospace;
+  font-size: 0.7em;
+  font-style: normal;
+  color: var(--tpt-accent);
+  margin-right: 0.4em;
+}
+
+// ─── Sidebar, TOC, page furniture in the sans ────────────────────────────
+.sidebar, .sidebar-navigation, #TOC, .nav-footer, .page-navigation,
+.quarto-title-meta, .breadcrumb { font-family: $font-family-sans-serif; font-size: 0.8rem; }
+.sidebar-title { font-family: $font-family-serif; font-weight: 400; font-size: 1.15rem; }
+.sidebar-navigation .sidebar-item-section > .sidebar-item-container .sidebar-item-text {
+  font-family: $font-family-monospace;
+  font-weight: 400;
+  font-size: 10px;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--tpt-accent);
+}
+#quarto-sidebar { border-right: 0.5px solid var(--tpt-border); }
+#TOC .nav-link.active { font-weight: 500; }
+#toc-title, .quarto-margin-header {
+  font-family: $font-family-monospace;
+  font-size: 10px;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--tpt-accent);
+}
+.sidebar-search .aa-Form, .aa-Form {
+  border: 0.5px solid var(--tpt-border) !important;
+  border-radius: 8px;
+  background: var(--tpt-subtle);
+}
+
+// ─── Footer: like the jrowing.com copyright strip ────────────────────────
+.nav-footer { border-top: 0.5px solid var(--tpt-border); font-size: 12px; color: var(--tpt-muted); }
+.page-navigation { border-top: 0.5px solid var(--tpt-border); }
+
+// ─── Margin content: small sans, like Tufte's sidenotes ──────────────────
+.column-margin, .margin-caption, .footnote, aside, .csl-entry {
+  font-family: $font-family-sans-serif;
+  font-size: 0.74rem;
+  line-height: 1.45;
+  color: var(--tpt-secondary);
+}
+.column-margin p { margin-bottom: 0.4rem; }
+.practical-margin { border-top: 0.5px solid var(--tpt-border-strong); padding-top: 0.35rem; }
+.ks-dots { letter-spacing: 0.05em; color: #8a6d3b; }
+.column-margin img { max-width: 100%; }
+
+// ─── Callouts: card style from jrowing.com, no shadows ───────────────────
+.callout {
+  border-radius: 8px;
+  box-shadow: none;
+  border: 0.5px solid var(--tpt-border) !important;
+  border-left: 2px solid var(--tpt-border-strong) !important;
+  background: var(--tpt-subtle);
+  font-size: 0.95rem;
+}
+.callout .callout-header { font-family: $font-family-sans-serif; font-weight: 500; background: transparent; }
+
+// ─── Figures ─────────────────────────────────────────────────────────────
+.figure img, p > img, .quarto-figure img { border-radius: 4px; }
+figcaption, .figure-caption { font-family: $font-family-sans-serif; font-size: 0.78rem; color: var(--tpt-secondary); }
+.quarto-video { margin: 1.25rem 0; }
+
+// ─── Tables: light rules only ────────────────────────────────────────────
+table { font-size: 0.88rem; font-family: $font-family-sans-serif; }
+table thead th { border-bottom: 0.5px solid var(--tpt-border-strong) !important; font-weight: 500; }
+table td, table th { border-top: none !important; }
+
+code { font-size: 0.85em; }
+
+.unverified {
+  display: block;
+  background: #fff7e6;
+  border-left: 3px solid #f59e0b;
+  padding: 0.45rem 0.75rem;
+  font-size: 0.9em;
+  margin: 0.5rem 0;
+}
+
+// Breadcrumb bar: no filled background
+.quarto-page-breadcrumbs, .quarto-page-breadcrumbs .breadcrumb, .breadcrumb { background: transparent !important; padding-left: 0; }
+
+// "In plain terms" boxes (non-specialist edition)
+.plain-terms-note { display: block; margin-top: 0.6rem; font-size: 0.75rem; opacity: 0.75;
+  font-family: $font-family-sans-serif; }

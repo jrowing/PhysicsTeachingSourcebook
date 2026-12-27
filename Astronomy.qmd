@@ -1,0 +1,1038 @@
+---
+title: "Astronomy"
+format: html
+filters:
+  - diagram
+---
+
+## Basic Astronomy Theory
+
+### Key Definitions
+
+-   **Astronomy** is the study of everything beyond the Earth's atmosphere; **astrophysics** uses the laws of physics to explain what astronomers see.
+
+### Celestial Objects
+
+-   **Stars** are huge balls of hot plasma, powered by nuclear fusion.
+-   **Planets** orbit a star, are massive enough for gravity to have pulled them round, and have cleared their orbit of other objects.
+-   **Moons** are natural satellites of planets.
+-   **Asteroids** and **comets** are small bodies; comets contain ice and dust.
+-   **Galaxies** are huge systems of stars, gas, dust and dark matter held together by gravity.
+
+### The Solar System
+
+-   The **Sun** is a main sequence star.
+-   The **inner planets** (Mercury to Mars) are rocky; the **outer planets** (Jupiter to Neptune) are gas and ice giants.
+-   The orbits are **ellipses**, described by **Kepler's laws**.
+
+### Kepler’s Laws of Planetary Motion
+
+1.  **Kepler's first law:** each planet moves in an ellipse with the Sun at one focus.
+2.  **Kepler's second law:** the line joining the planet to the Sun sweeps out equal areas in equal times, so planets move faster when they're closer to the Sun.
+3.  **Kepler's third law:** $$
+    \frac{r^3}{T^2} = \text{constant}
+    $$ where $r$ is the semi-major axis of the orbit and $T$ the period.
+
+### Newton’s Law of Gravitation
+
+The gravitational force between two masses is $$
+F = \frac{G m_1 m_2}{r^2}
+$$
+
+-   where $G = 6.67 \times 10^{-11}$ N m² kg⁻² is the gravitational constant. The force is always attractive and acts along the line joining the two masses.
+
+### Orbits and Circular Motion
+
+For a circular orbit around a mass $M$:
+
+-   orbital speed $v = \sqrt{GM/r}$
+
+-   orbital period $T = \dfrac{2\pi r}{v} = 2\pi \sqrt{\dfrac{r^3}{GM}}$
+
+### Light and Observation
+
+-   **Spectroscopy** tells us what stars are made of and how they're moving.
+-   Light from objects moving away from us is **redshifted** to longer wavelengths: $$
+    z = \frac{\lambda_{\text{observed}} - \lambda_{\text{emitted}}}{\lambda_{\text{emitted}}}
+    $$
+-   For speeds much less than $c$, the **Doppler** shift gives the speed along the line of sight: $$
+    \frac{\Delta \lambda}{\lambda} = \frac{v}{c}
+    $$
+
+### The Expanding Universe
+
+-   **Hubble's law**: galaxies are moving away from us with a speed proportional to their distance, $v = H_0 d$, where $H_0$ is the Hubble constant.
+
+-   The evidence for the **Big Bang** includes:
+
+    -   the redshift of distant galaxies
+    -   the cosmic microwave background radiation (CMB)
+    -   the amounts of the lightest elements, hydrogen and helium
+
+### Life Cycle of Stars
+
+-   **Low-mass stars**: nebula → protostar → main sequence → red giant → white dwarf
+-   **High-mass stars**: nebula → protostar → main sequence → red supergiant → supernova → neutron star or black hole
+
+### Units and Distances
+
+| Quantity | Symbol | Units | Typical Value |
+|-----------------|-----------------|-----------------|--------------------|
+| Astronomical Unit | AU | $1.5 \times 10^{11}$ m | Earth-Sun distance |
+| Light-year | ly | $\approx 9.46 \times 10^{15}$ m | Distance light travels in one year |
+| Parsec | pc | $\approx 3.26$ ly | Used in measuring stellar distances |
+
+## Stories to enrich
+
+### I suppose you think there was a "Big Bang"?
+
+The name "Big Bang" was coined by the British astronomer Fred Hoyle on BBC radio in 1949. Hoyle believed in the rival steady state theory, in which the universe had always existed, and it's often said he meant the name as a put-down for Georges Lemaître's idea that the universe began in a hot, dense state. The historian Helge Kragh argues that Hoyle simply wanted a vivid image for his listeners. Either way, the name stuck, and Hoyle never accepted the theory.
+
+*Sources:* [@kragh2024; @johns_hoyle]
+
+### Mary Somerville
+
+Mary Somerville (1780–1872) was one of the best-known scientists of the 19th century, and one of its finest science writers.
+
+#### Early Life and Education
+
+She was born in Jedburgh in the Scottish Borders, at a time when girls were barely educated. She taught herself algebra and geometry in secret, at night, from borrowed books including Euclid and Newton's *Principia*; her family were worried it would damage her health. In 1831 she published *The Mechanism of the Heavens*, a translation of Laplace's great work on celestial mechanics with so much explanation added that it became a textbook at Cambridge. Her next book, *On the Connexion of the Physical Sciences* (1834), drew together astronomy, physics, chemistry and geology. When William Whewell reviewed it, he coined a new word for people like her: "scientist". She later wrote *Physical Geography* (1848) and *Molecular and Microscopic Science* (1869), the last when she was nearly 90.
+
+#### Recognition and Legacy
+
+In 1835 she and Caroline Herschel became the first two women elected to the Royal Astronomical Society, as honorary members. She campaigned for women's education and for women's right to vote, and Somerville College, Oxford, founded in 1879, is named after her. She's on the Royal Bank of Scotland £10 note. She married twice; her second husband, William Somerville, was very supportive of her work. As a girl she and her brother refused to take sugar in their tea, in protest against the slave trade.
+
+*Sources:* [@mactutor_somerville]
+
+### Grote Reber
+
+#### Early Life & Career
+
+Grote Reber was born in Wheaton, Illinois, in 1911. He studied electrical engineering, worked for radio manufacturers in Chicago, and was a keen radio ham.
+
+#### Pioneer of Radio Astronomy
+
+In 1932 Karl Jansky, an engineer at Bell Labs tracking down the hiss on transatlantic radio telephone calls, found that some of it came from the Milky Way. Hardly anyone took any notice, but Reber did. In 1937, with his own money, he built a 9 m (31 ft) dish in his back garden, the first purpose-built radio telescope. The neighbours were baffled; local children climbed on it.
+
+#### Breakthrough Work
+
+Working at night, when there was less interference from car engines, he made the first maps of the sky at radio wavelengths. They showed that the strongest radio sources lie towards the centre of the Milky Way, and in Cygnus and Cassiopeia.
+
+#### Legacy and Later Life
+
+For several years he was more or less the world's only radio astronomer. Radio astronomy went on to discover pulsars, quasars and the cosmic microwave background. In 1954 he moved to Tasmania, where at certain times the ionosphere lets very long radio waves through, and he carried on working there, independently and unconventionally, until he died in 2002, two days before his 91st birthday.
+
+*Sources:* [@nrao_reber; @greenbank_reber]
+
+### "White Dielectric Material"
+
+In 1964 Arno Penzias and Robert Wilson, radio astronomers at Bell Labs, were using a large horn antenna in Holmdel, New Jersey, to measure faint radio signals from our galaxy. However hard they tried, they picked up a faint hiss of microwaves coming equally from every direction in the sky, day and night. Looking for the cause, they evicted a pair of pigeons that were nesting in the antenna and cleaned out what Penzias politely called "white dielectric material".
+
+The hiss didn't go away. Meanwhile, a few miles down the road at Princeton, Robert Dicke's group was building an instrument to look for the afterglow of the Big Bang. When they heard about the hiss, Dicke reportedly told his team, "Boys, we've been scooped." Penzias and Wilson won the Nobel Prize in 1978 for discovering the cosmic microwave background.
+
+*Sources:* [@penzias1965; @aps_holmdel; @npr_penzias]
+
+### In space, nobody can hear you snore...
+
+Not true, of course: the International Space Station is full of air (and noisy fans), so you can hear perfectly well. But astronauts do have to sleep near a ventilator. In microgravity there's no convection, so warm breath doesn't rise away. Without air being blown past them, the carbon dioxide they breathe out would build up around their heads.
+
+*Sources:* [@esa_sleep; @csa_sleep]
+
+### Green stars...
+
+Why are there no green stars? A star whose radiation peaked in the green would have a surface temperature of about 5000–6000 K. But a black body that hot also gives out lots of red and blue light, so overall it looks white, or slightly yellow: in fact, that's the Sun. Stars can look red, orange, yellow, white or blue, but never green.
+
+*Sources:* [@sciencefocus_green; @astronomy_green]
+
+### Listen to the stars
+
+Wanda Díaz-Merced lost her sight as a student and developed ways of turning astronomical data into sound, called sonification, so that she could carry on doing astronomy. It's well worth listening to her TED talk: https://www.ted.com/talks/wanda_diaz_merced_how_a_blind_astronomer_found_a_way_to_hear_the_stars
+
+*Sources:* [@ted_diazmerced]
+
+### Vera Rubin and the Case of the Missing Mass
+
+In the 1970s Vera Rubin and Kent Ford measured how fast stars orbit the centres of spiral galaxies. Like planets in the Solar System, the outer stars should have been going round more slowly. They weren't: right out to the edges, they were moving just as fast as the inner ones.
+
+That only made sense if each galaxy contained much more mass than could be seen, spread out in a huge halo around it. Rubin's measurements became the most convincing early evidence for dark matter, which we now think outweighs ordinary matter by about five to one. She never won a Nobel Prize, which many people think she should have. The Vera C. Rubin Observatory in Chile, which took its first images in 2025 and began its ten-year survey of the southern sky in June 2026, is named after her.
+
+*Sources:* [@rubin1970; @aps_rubin]
+
+### When the Universe Was Dark: the Cosmic Dark Ages
+
+About 380 000 years after the Big Bang, the Universe had cooled to about 3000 K, cool enough for electrons and nuclei to combine into neutral atoms, and light could travel freely for the first time. We still see that light today, stretched by the expansion of the Universe, as the cosmic microwave background. At first it glowed a dull orange-red, but as the Universe kept expanding the radiation was stretched into the infrared and there was no visible light. The Universe went dark.
+
+It stayed dark until the first stars started fusing hydrogen, probably somewhere between 100 and 400 million years after the Big Bang. Their ultraviolet light then began to split the hydrogen gas between the galaxies back into ions and electrons ("reionisation"), a process that was largely complete by about one billion years.
+
+*Sources:* [@esa_cosmiceras; @nasa_firststars]
+
+### The Star That Blinked – Tabby’s Star
+
+The Kepler space telescope found that one star, KIC 8462852 ("Tabby's star", after the astronomer Tabetha Boyajian), dimmed every so often in a completely irregular way, once by as much as 22%. A planet would block about 1%, at regular intervals.
+
+People suggested all sorts of explanations, including, briefly, a giant alien "megastructure". In 2017, observations paid for partly by a Kickstarter campaign caught new dips, and showed that blue light was blocked more than red: the signature of fine dust, not a solid object. The details are still argued about.
+
+*Sources:* [@boyajian2016; @uw_tabby]
+
+### The Voyager Golden Record
+
+Voyagers 1 and 2, launched in 1977, each carry a gold-plated copper record with sounds and pictures from Earth: greetings in 55 languages, music from Bach to Chuck Berry, a baby crying, whale song and a kiss. The cover has instructions for playing it, and a map showing where the Sun is relative to 14 pulsars.
+
+Voyager 1 is now the most distant human-made object, over 160 times as far from the Sun as the Earth. The chances of anyone ever finding the records are tiny, but students love designing their own.
+
+*Sources:* [@nasa_golden; @nasa_golden_greetings]
+
+## Practical work and Demos
+
+### Toilet Paper Solar System
+
+This shows students just how empty the Solar System is. Unroll a toilet roll along a corridor (or the playground) and mark the planets at the scaled distances from the table below. On this scale most of the planets are too small to see, so we've cheated and drawn them 100 times bigger than they should be. On the same scale as the distances, the Moon would be only about a millimetre from the Earth, and Neptune ends up about 16 m away (with sheets 11 cm long).
+
+If the Sun were a 60 cm beach ball:
+
+| Planet  | Diameter | Colour                      | Number of Sheets from Sun |
+|---------|----------|-----------------------------|---------------------------|
+| Mercury | 2 mm     | Brown                       | 2                         |
+| Venus   | 5 mm     | White                       | 3.5                       |
+| Earth   | 5 mm     | Blue and green              | 5                         |
+| Mars    | 3 mm     | Red                         | 7.5                       |
+| Jupiter | 62 mm    | Brown stripes with red spot | 26                        |
+| Saturn  | 50 mm    | Brown with rings            | 47.5                      |
+| Uranus  | 20 mm    | Light blue                  | 95                        |
+| Neptune | 20 mm    | Dark blue                   | 149                       |
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   60cm Beach ball
+-   Toilet Roll
+-   Card
+-   Scissors
+-   Colouring pens
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS4: {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS5: {{< fa star >}} {{< fa star >}}
+:::
+::::::
+:::::::
+
+### Craters from a pan of porridge
+
+Not every crater on the Moon and planets was made by an impact; some are volcanic. A thick liquid heated from below makes a messy but memorable model. Warm a pan of thick custard or porridge slowly on a hot plate and watch the surface: bubbles of steam and air push up, burst, and leave little rimmed pits behind as the surface sets around them. Compare their shapes with impact craters made in sand.
+
+**Safety:** hot, thick liquids spit; keep faces back and use eye protection.
+
+
+**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Pan
+-   Stove
+-   Custard
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS4: {{< fa star >}}
+
+KS5: {{< fa star >}}
+:::
+::::::
+:::::::
+
+### Rotation period of the Moon
+
+Two students show why the Moon always keeps the same face towards the Earth. One stands still as the Earth. The other, the Moon, walks round them in a circle, always facing them. Ask the class: how many times did the Moon turn round? Once, in one orbit. The Moon's rotation has been slowed down by the Earth's tides until it turns exactly once each orbit, so it's "tidally locked". The same tides are slowly making our days longer.
+
+
+**Idea from:** Ed van den Berg, *Two Hundred "Two Minute" Physics Demonstrations and Visualizations with Common Objects* (2025), §10.4 "Visualizing rotation of the Moon".
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Three students
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS4: {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS5: {{< fa star >}}
+:::
+::::::
+:::::::
+
+### Build a comet
+
+Comets are dirty snowballs of frozen gases, rock and dust, a few kilometres across. When a comet's orbit brings it close to the Sun, it warms up and gives off gas and dust, forming a glowing head (the coma) that can be bigger than a planet. The solar wind and the pressure of sunlight push the gas and dust out into tails millions of kilometres long, always pointing away from the Sun.
+
+Line a bowl with a strong plastic bag. Put in some water, a handful of soil, some cornflour, a little syrup, a splash of vinegar and a little alcohol. Explain as you go: the soil is the dust and rock; the cornflour holds it together; the syrup stands for the dark organic material in comets; the vinegar and alcohol stand for some of the organic molecules found in comets (too much alcohol stops it freezing). Now add crushed dry ice, wearing gloves, and stir. Pick up the sides of the bag and squeeze the mixture into a lump. It thickens as the dry ice freezes the water; add more water if it won't hold together. Take your comet out and put it on a balance, and record its mass every five minutes: you'll see jets of gas coming off it. If it falls apart, that's fine: comets often do. For extra effect, point a torch (the Sun) and a hairdryer (the solar wind) at it and watch the jets being blown away.
+
+**Safety:** dry ice causes burns. Wear insulated gloves and eye protection, never let students handle it, and use it in a well-ventilated room.
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   2.5 Kilogrammes of dry ice - finely crushed
+-   Insulated container to hold the dry ice
+-   Thick gloves to handle the dry ice (welding gloves are ideal)
+-   Goggles
+-   Mallet to crush the dry ice
+-   Large plastic bowl
+-   Towel or pillowcase (it will get very dirty)
+-   Several large plastic garbage bags - 12 gallons or larger, heavy strength
+-   Flat tray
+-   1 liter of water
+-   About 2 cups of dirt (clean out twigs and little pebbles)
+-   1 tablespoon or less of corn starch
+-   1 tablespoon or less of dark corn syrup or soda
+-   1 tablespoon or less of vinegar
+-   1 tablespoon or less of alcohol (wine is good and can replace the dirt)
+-   Hairdryer
+-   Torch
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**A note on safety**
+
+-   Make sure you wear the heavy gloves to avoid cold burns.
+
+-   Work in a well-ventilated area and avoid storing dry ice in confined spaces or airtight containers.
+
+**Age range / Keystage**
+
+KS3: {{< fa star >}}
+
+KS4: {{< fa star >}}
+
+KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+:::
+::::::
+:::::::
+
+### Making impact craters
+
+Fill a deep tray with fine dry sand, smooth it flat, and dust the top with a thin layer of flour or cocoa powder so the ejected material shows up. Drop ball bearings or marbles from measured heights and measure each crater: its diameter, depth and the height of the rim, and how far the bright ejecta rays spread.
+
+The gravitational energy of the ball before it falls, $mgh$, is the energy of the impact, so students can plot crater diameter against impact energy and look for a pattern. Try different masses at the same energy, angled impacts (roll the ball down a tube aimed into the sand), and damp sand as a different kind of surface. Real impactors arrive so fast that almost every crater comes out round, whatever the angle, which is a nice surprise to discuss.
+
+
+**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Trays
+-   Marbles
+-   Calipers/rulers
+-   Tube
+-   Sand/flour
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS4: {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS5: {{< fa star >}}
+:::
+::::::
+:::::::
+
+### Model lunar craters
+
+To show how we work out the shapes of things on the Moon from their shadows (and to take apart claims like the "face on Mars"), get students to make a clay model of a crater and light it with a torch clamped to a retort stand as the Sun. Raise and lower the torch and watch how the shadows change with the height of the "Sun".
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Plasticine
+-   Torch for oblique lighting
+-   Ruler to measure shadows
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS4: {{< fa star >}} {{< fa star >}}
+
+KS5: {{< fa star >}}
+:::
+::::::
+:::::::
+
+### Expansion of the Universe
+
+Three models of the expansion of the universe:
+
+(a) A balloon with dots drawn on it for galaxies. As you blow it up, every dot moves away from every other dot, and no dot is the centre.
+
+(b) Draw a wave on a latex exercise band. Stretch the "universe" and the wavelength stretches too, just as the background radiation has been stretched into microwaves.
+
+(c) Thread three or four large polystyrene balls on a length of elastic, fix one end to a hook on the wall, and pull the other end: all the balls move apart from each other, and the further apart they are, the faster they separate.
+
+The point about all of these is that it's the space between the galaxies that's stretching, not the galaxies flying apart through space. Where the models fall down is that the balloon and the elastic are expanding into a room that's already there; the universe isn't expanding into anything.
+
+### Some simple Observational Astronomy
+
+-   measure the diameter of the projected image of the Sun through the year, to show that the Earth's distance from the Sun changes
+-   make a sundial (see below)
+-   photograph star trails with an exposure of an hour or more
+-   photograph stars with an exposure of a few minutes
+-   observe sunspots on a projected image of the Sun (never look at the Sun directly)
+-   measure the length of the noon shadow of a stick at two places on the same north–south line to find the size of the Earth, as Eratosthenes did
+
+::: {.callout-warning title="Danger!"}
+Never look directly at the sun ***especially*** through a telescope, binoculars or other lens.
+
+Solar filters are available for events like eclipses however I do not recommend their use in schools. It is better to view a projected image of the Sun when studying sunspots or a solar eclipse. If you can use a smart telescope like the seestar S50 or S30 that's even better!
+
+https://store.seestar.com/products/seestar-s50
+:::
+
+### Seasons tubes
+
+Use cylinders of yellow foam rubber to represent beams of sunlight. Cut the ends off at the angles of the noonday Sun in midwinter and midsummer.
+
+In Taunton the noonday Sun reaches only about 15.5° above the horizon in midwinter, and 62.5° in midsummer. The angled ends of the foam cylinders show clearly how the same beam of sunlight is spread over a much bigger area in winter.
+
+![The same beam of sunlight covers more than three times as much ground in midwinter.](images/sunlight-tubes.png){fig-align="center" width="80%" fig-alt="Two equal beams of sunlight hitting the ground, one at 15.5 degrees and one at 62.5 degrees."}
+
+Seasons happen because the Earth's axis is tilted, so the same sunlight is spread over a bigger area of the ground in winter than in summer (and the days are shorter). Show it with a projector as the Sun, a board that can be tilted as the Earth's surface, and an LDR to measure how the light intensity changes. A bigger area for the same light means less energy on each square metre, so it's colder.
+
+
+**Idea from:** IOP Spark quick activity *Seasons: Torch and board* ([spark.iop.org/quick](https://spark.iop.org/quick)).
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Three students
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS4: {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS5: {{< fa star >}}
+:::
+::::::
+:::::::
+
+### The minimum age of the Universe
+
+You can get a minimum age for the Universe from the elements around us. Massive stars fuse lighter elements into heavier ones as far as iron, and there it stops, because fusing iron takes energy in instead of giving it out. Heavier elements are built up by adding neutrons: slowly, inside old giant stars, and very quickly in collisions between neutron stars and in some supernova explosions. So the Universe has to be old enough for several generations of stars to have lived, died and scattered those elements about, before our Solar System formed from the debris 4.6 billion years ago.
+
+### Astronomical distances - simplified
+
+If we call the distance from the Earth to the Sun one unit, the Solar System looks like this:
+
+| Sun to: | Scale factor |
+|---------|--------------|
+| Mercury | 1/3          |
+| Venus   | 2/3          |
+| Earth   | 1            |
+| Mars    | 1.5          |
+| Jupiter | 5            |
+| Saturn  | 10           |
+| Uranus  | 20           |
+| Neptune | 30           |
+| Pluto   | 40           |
+
+Distances in the Universe are best thought of in terms of how long light, travelling at 300 000 km per second, takes to cover them:
+
+| Distance                                 | Travel Time          |
+|------------------------------------------|----------------------|
+| Earth - Sun                              | 8 minutes            |
+| Across the solar system                  | 11 hours             |
+| To the nearest star                      | 4 years              |
+| Across the galaxy                        | 100 000 years        |
+| To the next big galaxy (Andromeda)       | 2.5 million years    |
+| To the "edge" of the observable Universe | 13 800 million years |
+
+(These times are approximate!)
+
+### Make a sundial
+
+1.  **Make the dial.** A disc of stiff card, or a whole sheet of A4 mounted on board, will do.
+2.  **Fit the gnomon.** Push a straw or pencil through the centre and fix it so it leans at an angle to the dial equal to your latitude (51° in London, about 4.5° in Seychelles). That makes it parallel to the Earth's axis. Check the angle with a protractor and tape it firmly.
+3.  **Line it up.** Put the dial on a level surface outside with the gnomon pointing to true north (south in the southern hemisphere). A compass gets you close; allow for the local magnetic declination.
+4.  **Mark the hours.** Every hour on the hour, mark where the shadow of the gnomon falls and label it.
+
+Start just before midday and carry on through the afternoon. Older students can work out the angles of the hour lines in advance and then check them, and can compare sundial time with clock time over a few weeks.
+
+
+**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment** - Sturdy cardboard or thick paper (A4 or larger) - Drinking straw or sharpened pencil (to be the gnomon) - Protractor - Ruler - Compass (for direction, or use a smartphone compass app) - Glue or tape - Scissors - Optional: watch or clock for calibration
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS4: {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS5: {{< fa star >}} {{< fa star >}}
+:::
+::::::
+:::::::
+
+
+### The umbrella model of the sky
+
+Paint or stick a star pattern on the inside of an old umbrella. Cut the spike off short and make a hole in the fabric for the handle of a second, larger umbrella to pass through; hang a small polystyrene ball (a planet, or the Sun) on one of the outer umbrella's spokes at the rim. Tilt the two shafts about 23½° to each other. Spinning the inner umbrella carries the outer one round with it: the daily turning of the sky. Slowly turning the outer umbrella from west to east moves the planet round the ecliptic against the stars.
+
+**Theory:** This is the Pythagorean picture of the heavens: the stars fixed on a sphere that turns once a day, with the Sun and planets on their own slowly moving spheres. The 23½° tilt between the two axes is the tilt of the ecliptic to the celestial equator, which is why the Sun is higher in summer than in winter.
+
+::: {.content-visible when-profile="plain"}
+:::: {.callout-tip .plain-terms collapse="true" icon="false"}
+## In plain terms
+
+**The idea.** Before people knew the Earth spins, they pictured the stars on a giant turning dome, with the Sun and planets creeping slowly round it. The umbrellas make that picture real.
+
+**Watch out for.** Students think the ancient models were just wrong. They explained the observations very well; they were replaced because better observations needed a better model.
+
+**Teaching it.** Turn the inner umbrella to show a day, then the outer one to show a year. Ask how this model would have to change for the Earth to be spinning instead.
+
+**Some numbers.** The Sun moves about 1° a day against the stars, round the full 360° in a year.
+
+[*AI has been used to help make this a readable and sensible summary for non-specialists.*]{.plain-terms-note}
+::::
+:::
+
+**Safety:** Watch out for umbrella spokes near eyes.
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Two umbrellas (one with its spike cut short)
+-   Star stickers or paint
+-   Small polystyrene ball
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS4: {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}}
+:::
+::::::
+:::::::
+
+**Adapted from:** *Nuffield Physics: Guide to Experiments V* (Nuffield Foundation), experiment 39a.
+
+### Precession with a gyroscope
+
+Hang a large gyroscope's frame from a long thread, ideally from the ceiling. Spin the flywheel fast (an electric drill or motor-driven wheel held against it does this easily) and set it with its axis at about 45° to the vertical. Then slip a rubber band over the frame to pull the axis sideways: the axis doesn't tip over but starts to swing slowly round in a cone. Take the band off and the precession stops at once.
+
+**Theory:** The rubber band exerts a torque that tries to tip the axis. For a spinning wheel, a torque changes the direction of the angular momentum, swinging the axis round sideways rather than tipping it. The Earth is a spinning top too: the pull of the Sun and Moon on its equatorial bulge makes its axis trace out a circle every 26 000 years, the precession of the equinoxes.
+
+::: {.content-visible when-profile="plain"}
+:::: {.callout-tip .plain-terms collapse="true" icon="false"}
+## In plain terms
+
+**The idea.** A spinning wheel resists being tipped. Push on it and its axis swings round slowly in a circle instead. The Earth's axis does the same, very slowly.
+
+**Watch out for.** Students expect the gyroscope to fall over. It swings round instead.
+
+**Teaching it.** Show the gyroscope without the band, then with it. Explain that Polaris won't always be the North Star.
+
+**Some numbers.** In about 12 000 years the Earth's axis will point near Vega instead of Polaris.
+
+[*AI has been used to help make this a readable and sensible summary for non-specialists.*]{.plain-terms-note}
+::::
+:::
+
+**Safety:** Keep fingers away from the spinning flywheel and the drill.
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Large gyroscope and frame
+-   Long thread
+-   Rubber band
+-   Drill or motor to spin the flywheel
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}} {{< fa star >}}
+
+KS4: {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+:::
+::::::
+:::::::
+
+**Adapted from:** *Nuffield Physics: Guide to Experiments V* (Nuffield Foundation), experiment 70.
+
+### Walking round the class: parallax
+
+Walk slowly round the edge of the class and ask students to imagine they're you. As you move, the pattern of students changes: those nearby slide across past those further away, and groups change shape as you get nearer or further. Now explain that if the Earth goes round the Sun, the pattern of nearer stars should shift in the same way during the year.
+
+![Parallax: a nearby star seems to move against the distant ones (hugely exaggerated).](images/parallax.png){fig-align="center" width="45%" fig-alt="The Earth in January and July looking past a nearby star at different distant stars."}
+
+**Theory:** The Greeks rejected Aristarchus's Sun-centred system partly because they could see no such shift in the stars. The shift, stellar parallax, is real but tiny because the stars are so far away; it wasn't measured until 1838, by Friedrich Bessel.
+
+::: {.content-visible when-profile="plain"}
+:::: {.callout-tip .plain-terms collapse="true" icon="false"}
+## In plain terms
+
+**The idea.** When you move, nearby things seem to shift against the background. The stars ought to do this as the Earth goes round the Sun, but the effect is so small that nobody could see it for two thousand years.
+
+**Watch out for.** Students think the Greeks rejected a moving Earth out of ignorance. Their argument from the missing parallax was a good one; the stars were just much further away than anyone imagined.
+
+**Teaching it.** Then do the thumb trick: look at your thumb at arm's length with one eye, then the other.
+
+**Some numbers.** The nearest star, Proxima Centauri, shifts by only 0.77 arcseconds: the width of a coin seen from 6 km away.
+
+[*AI has been used to help make this a readable and sensible summary for non-specialists.*]{.plain-terms-note}
+::::
+:::
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   A class of students
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS4: {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}}
+:::
+::::::
+:::::::
+
+**Adapted from:** *Nuffield Physics: Guide to Experiments V* (Nuffield Foundation), experiment 43.
+
+### Measuring the Earth with another school
+
+Team up with a school a long way due north or south of you. On an agreed day, both schools set up a vertical pole of known height (check with a plumb line) on level ground and measure the length of its shadow at local noon. Swap measurements, find the distance between the schools from a map, and use geometry to work out the size of the Earth.
+
+![The difference in the Sun's angle equals the angle between the schools at the Earth's centre.](images/eratosthenes.png){fig-align="center" width="45%" fig-alt="Parallel sunlight falls on two poles on the Earth; the angle of the shadow equals the angle at the centre."}
+
+**Theory:** At noon, the angle of the Sun from the vertical is $\tan^{-1}(\text{shadow}/\text{pole})$. The difference between the two schools' angles is the angle at the Earth's centre between them, so the circumference is $360°/\Delta\theta \times$ the distance between the schools. This is Eratosthenes' method, using Syene and Alexandria.
+
+::: {.content-visible when-profile="plain"}
+:::: {.callout-tip .plain-terms collapse="true" icon="false"}
+## In plain terms
+
+**The idea.** The Sun's rays reach the Earth parallel. Because the Earth is curved, the shadows in two places are different lengths, and the difference tells you how curved it is, and so how big.
+
+**Watch out for.** Students think you'd need to go into space to measure the Earth. It can be done with two sticks and a map.
+
+**Teaching it.** Have students do the calculation from the other school's data. Then compare with Eratosthenes' result.
+
+**Some numbers.** Two schools 500 km apart north-south find a difference of about 4.5° in the Sun's angle, giving a circumference of about 40 000 km.
+
+[*AI has been used to help make this a readable and sensible summary for non-specialists.*]{.plain-terms-note}
+::::
+:::
+
+**Safety:** Never look directly at the Sun.
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Vertical pole (about 1-2 m) and plumb line
+-   Tape measure
+-   A partner school far to the north or south
+-   Map or online distance tool
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS4: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+:::
+::::::
+:::::::
+
+**Adapted from:** *Nuffield Physics: Guide to Experiments V* (Nuffield Foundation), experiment 46.
+
+### How far away is the Moon? Ask an eclipse
+
+Take an enlarged photograph of a partial eclipse of the Moon (or use a good published one). Measure the radius of the curved edge of the Earth's shadow on the Moon, and the radius of the Moon itself. Their ratio gives the size of the Moon compared with the Earth. Then measure the angle the Moon takes up in the sky (cover it with a coin held at a measured distance) to find how far away it is.
+
+![The Moon passing through the edge of the Earth's shadow (not to scale).](images/eclipse-shadow.png){fig-align="center" width="80%" fig-alt="Sunlight from the left, the Earth, its narrowing shadow, and the Moon partly inside it."}
+
+**Theory:** The Earth's shadow at the Moon's distance is about $D_E - D_M$ across (the Sun's rays converge slightly), so $D_M/(D_E - D_M) = r_{\text{Moon}}/r_{\text{shadow}}$. With the Moon's diameter known, its distance is its diameter divided by its angular size in radians. Aristarchus used the same idea over 2000 years ago.
+
+::: {.content-visible when-profile="plain"}
+:::: {.callout-tip .plain-terms collapse="true" icon="false"}
+## In plain terms
+
+**The idea.** The curve of the Earth's shadow on the Moon during an eclipse shows how big the Earth is compared with the Moon. Knowing how big the Moon is, and how big it looks, tells you how far away it is.
+
+**Watch out for.** Students think the Moon's phases are caused by the Earth's shadow. Only eclipses are; phases are just how much of the sunlit half we see.
+
+**Teaching it.** Let students measure the photo themselves, then combine their result with the size of the Earth.
+
+**Some numbers.** The shadow is about 2.7 Moons across, giving $D_M \approx 12\,700/3.7 \approx 3400$ km, and a distance of $3400/0.009 \approx 380\,000$ km.
+
+[*AI has been used to help make this a readable and sensible summary for non-specialists.*]{.plain-terms-note}
+::::
+:::
+
+**Safety:** Never look at the Sun; a lunar eclipse is completely safe to watch.
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Photograph of a partial lunar eclipse
+-   Ruler and compasses
+-   Coin and metre rule
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}} {{< fa star >}}
+
+KS4: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+:::
+::::::
+:::::::
+
+**Adapted from:** *Nuffield Physics: Guide to Experiments V* (Nuffield Foundation), experiment 48.
+
+## A note on telescopes
+
+There's a lot to be said for observing with a traditional telescope: setting it up and finding things yourself is half the fun. But for getting real images and data in a school, it's hard to beat the new "smart" telescopes. Of those, the Seestar S50 is, in my view, the best value. It's a small all-in-one imaging telescope that brings astrophotography into the classroom without the steep learning curve.
+
+It aligns itself, tracks the sky and stacks images automatically, all controlled from a phone or tablet app. Students choose a target, from planets to nebulae, the telescope finds it, and the image gets clearer as more frames are stacked: a nice live demonstration of signal-to-noise ratio.
+
+The real strength for teaching is that it gives students their own data. They can save FITS files and analyse them with free software, measure the brightness of variable stars, follow Jupiter's moons, or, with a cheap diffraction grating over the front, record the spectra of bright stars.
+
+#### Astronomy with the SeeStar S50 Smart Telescope
+
+##### Educational Goals and Learning Outcomes
+
+With a Seestar, students can plan and image targets (the Moon, planets, stars, nebulae, and the Sun with a proper filter), measure the brightness of stars, and record simple spectra. Along the way they meet the inverse square law, the random noise in counting photons, and the energy levels that make spectral lines.
+
+They also learn to use astronomy software for planning and analysis, to calibrate images, and to measure brightness and identify spectral lines.
+
+##### Getting Started: The SeeStar S50
+
+The S50 is a 50 mm f/5 refractor (focal length 250 mm) with a built-in camera, filters and controller. It can image the Moon, planets, deep-sky objects, landscapes, and the Sun with its solar filter. The teacher sets up the tripod and switches it on; students then use the app to choose targets and take images, under supervision.
+
+##### Power on and align:
+
+Put the S50 on its tripod outside, switch it on, connect your phone or tablet to its Wi-Fi and open the Seestar app. It aligns itself, with a little help from the on-screen prompts if needed.
+
+##### Select a target:
+
+Choose an object from the app's sky map or database (the Moon, a planet, a bright star, a nebula). The telescope slews to it and starts tracking.
+
+##### Focus and exposure:
+
+Use the app to adjust the focus if the stars look fuzzy. Bright objects like the Moon and planets need exposures under a second; faint nebulae need 10 seconds or more, stacked. Save images as FITS files for analysis, because they keep the raw data. Talk about why faint objects need long exposures: the light from a star spreads out, so its brightness falls with the square of its distance.
+
+##### Solar observations
+
+With the solar filter fitted, students can count sunspots and follow the Sun's rotation over a couple of weeks. Never look at the Sun, or point any other telescope at it, without a proper solar filter.
+
+##### Photometry: Measuring Star Brightness
+
+Photometry means measuring how bright things look. For example, to follow a variable star: choose a target star, and one or two steady comparison stars of similar brightness in the same field (Stellarium or a star catalogue will tell you which). Take a series of short exposures, saving the raw FITS files.
+
+###### Calibrate images.
+
+(Optional at GCSE.) Take dark frames (same exposure, with the lens covered) to correct for the sensor's own noise. Then load the images into AstroImageJ, which is free.
+
+###### Perform aperture photometry.
+
+Click on the target and comparison stars to place measuring apertures round them; the software adds up the counts in each and subtracts the sky background. Comparing the target with the comparison stars cancels out changes in the sky and the atmosphere. Plot the difference against time to get a light curve, and compare it with published data, for example from the AAVSO.
+
+There's lots of physics in this. The brightness of a star depends on its luminosity and its distance, $F = L/4\pi d^2$, and astronomers measure it on a logarithmic scale of magnitudes. And because light comes in photons, counting them has a random uncertainty: if you count $N$ photons, the uncertainty is about $\sqrt{N}$. Collect 10 000 photons and the signal-to-noise ratio is about 100. Stacking more frames collects more photons and improves it, but only as the square root: four times as many frames only doubles the signal-to-noise ratio. Even from a light-polluted town, the S50 can measure stars down to about 15th or 16th magnitude.
+
+From a dark site you can go fainter still, and even track asteroids. It's capable of real science.
+
+**A student investigation:** Algol is an eclipsing binary star that dips in brightness for a few hours every 2.87 days. Observe it through an eclipse, taking images every few minutes, and plot its brightness against time. What does the depth of the dip tell you about the two stars?
+
+#### Basic Spectroscopy with a Diffraction Grating
+
+A diffraction grating spreads starlight out into a spectrum, showing dark absorption lines or bright emission lines. With a simple grating over the front, such as a Star Analyser 100 (100 lines per mm), the S50 can do this without a slit.
+
+###### Attach a grating.
+
+Fix the grating securely in front of the lens; you may need to make a holder.
+
+###### Point at a bright target.
+
+Choose a bright star such as Vega or Sirius. You'll see the star itself (the zero-order image) and its spectrum spread out to one side (the first order).
+
+###### Capture the spectrum.
+
+Take an exposure long enough for the spectrum to show clearly, and save it as a FITS file.
+
+###### Analyse the spectrum
+
+Use software such as the free VisualSpec to extract the spectrum. Calibrate the wavelength scale using lines you can identify, such as the hydrogen-alpha line at 656 nm.
+
+###### Identify elements.
+
+Look for the characteristic lines. Many stars show the hydrogen Balmer lines (Hα 656.3 nm, Hβ 486.1 nm, Hγ 434.0 nm). By matching the lines to known wavelengths, students can work out which elements are in the star's atmosphere.
+
+Each line comes from electrons moving between energy levels in an atom, so each line's wavelength is a fingerprint of a particular element.
+
+**A student investigation:** take the spectrum of a bright star and label at least three absorption lines using a spectral atlas. Vega, an A-type star, shows very strong hydrogen lines. Compare it with a cooler star such as Arcturus, and talk about how the spectrum tells you the star's temperature.
+
+##### Software and Data Analysis Tools
+
+Useful free or cheap software:
+
+-   **Stellarium**: a planetarium program for planning what's up and when
+-   **AstroImageJ**: for photometry and light curves
+-   **Siril**: for stacking and processing images
+-   **FITS Liberator**: for turning FITS files into ordinary images
+-   **VisualSpec**: for extracting and calibrating spectra
+-   **Clear Outside** or a similar weather app: for checking cloud cover before you go out
+
+#### Student Investigations and Experiments
+
+Some projects for students:
+
+**Variable stars:** follow a variable star such as Algol, a Delta Scuti star or a Mira variable over days or weeks, and find its period. Compare your light curve with the AAVSO's.
+
+##### Exoplanet transit observation:
+
+With very careful photometry and a good night, a class can even detect the tiny dip in brightness as a known exoplanet passes in front of its star.
+
+##### Colour and temperature
+
+Image stars of different spectral types and compare their brightness in the red, green and blue channels of the camera to estimate their colours, and so their temperatures.
+
+##### Inverse-square demonstration:
+
+In the lab, measure the intensity of a lamp at different distances with a light meter to check the inverse square law.
+
+##### Photon noise measurement:
+
+Take lots of images of the same star and measure its brightness in each. Is the spread in the readings close to $\sqrt{N}$?
+
+##### Spectral classification:
+
+Take spectra of several stars and sort them by their lines, then link it to the Hertzsprung–Russell diagram.
+
+###### Lunar/planetary studies:
+
+Image the Moon and the planets: the phases of Venus, the belts on Jupiter. From the focal length and the size of the pixels, students can measure the sizes of craters on the Moon.
+
+Every project should start with a clear question, such as "what is the period of this star?", and use the data to answer it.
+
+#### Underlying Physics Concepts
+
+The physics behind all of this:
+
+-   **Inverse square law:** the intensity of light falls with the square of the distance, which is why faint stars need long exposures.
+
+-   **Photons:** the camera counts photons, and the random uncertainty in a count of $N$ is about $\sqrt{N}$. Four times as many photons doubles the signal-to-noise ratio.
+
+-   **Diffraction gratings:** $d\sin\theta = n\lambda$ spreads the light out by wavelength.
+
+-   **Atomic spectra:** atoms absorb and emit only certain wavelengths, so the dark lines in a star's spectrum tell you what's in its atmosphere.
+
+-   **Magnitudes:** a difference of 1 magnitude is a factor of about 2.512 in brightness, so 5 magnitudes is a factor of 100.
+
+### Measuring the Sun with a pinhole
+
+Fix a square of black card with a pinhole in its centre to one end of a metre rule, and a square of graph paper to the other end, with Blu Tack. Point the card at the Sun around midday (through a window is fine) so the pinhole's image falls on the graph paper in the card's shadow. The faint disc is about 0.9 cm across. Ask students to use similar triangles to find the Sun's diameter, given that it is about 150 million km away.
+
+![Similar triangles either side of the pinhole (not to scale).](images/pinhole-sun.png){fig-align="center" width="68%" fig-alt="Rays from the edges of the Sun cross at a pinhole and form a small image."}
+
+**Theory:** The image and the Sun subtend the same angle at the pinhole: $D_{Sun}/150\,000\,000\text{ km} = 0.9\text{ cm}/100\text{ cm}$, giving about $1.35\times10^6$ km (the accepted value is $1.39\times10^6$ km). Gaps between leaves under a tree in sunshine make the same round images.
+
+::: {.content-visible when-profile="plain"}
+:::: {.callout-tip .plain-terms collapse="true" icon="false"}
+## In plain terms
+
+**The idea.** A pinhole makes a tiny picture of the Sun. The light from opposite edges of the Sun crosses at the pinhole, so the picture and the Sun make the same angle at the hole. A small, close image and a huge, distant Sun are in exactly the same proportion: if you know three of the four numbers, you can work out the fourth.
+
+**Watch out for.** Students think the image is the shape of the hole. It isn't: a square or triangular pinhole still gives a round Sun, as long as the hole is small. Never let anyone look at the Sun directly, even through the pinhole.
+
+**Teaching it.** Ask first how anyone could measure something 150 million km away with a metre rule. Then sketch the two similar triangles meeting at the pinhole. A colander or a sieve on a sunny day gives dozens of little Suns at once, which is a nice hook.
+
+**Some numbers.** With a 100 cm rule and a 0.9 cm image, the ratio is 0.009. Multiply by 150 000 000 km and you get 1 350 000 km, very close to the true 1 390 000 km: about 109 Earths across.
+
+[*AI has been used to help make this a readable and sensible summary for non-specialists.*]{.plain-terms-note}
+::::
+:::
+
+**Safety:** Never look directly at the Sun, even through the pinhole.
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Metre rule
+-   Black card with a pinhole
+-   Graph paper
+-   Blu Tack
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS4: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+:::
+::::::
+:::::::
+
+**Idea from:** *Physics Ideas and Experiments*, compiled by Randal Henly (ASE, 2006), a collection of notes from *School Science Review* (note by Alan Ward).

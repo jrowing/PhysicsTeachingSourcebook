@@ -1,0 +1,12 @@
+\documentclass[tikz,border=6pt]{standalone}
+\usepackage[T1]{fontenc}\usepackage{helvet}\renewcommand{\familydefault}{\sfdefault}
+\input{stickstyle.tex}
+\begin{document}
+\begin{tikzpicture}
+\newcommand{\boat}[2]{\fill[ptblue!15] (-2,-1.3) rectangle (2,0); \draw[ptblue,line width=0.9pt] (-2,0) -- (2,0); \begin{scope}[rotate=-18]\draw[ln,fill=brown!35] (-1.1,0.5) -- (-0.85,-0.6) -- (0.85,-0.6) -- (1.1,0.5) -- cycle; \draw[ln,line width=0.8pt] (0,-0.5) -- (0,#1); \fill[ink] (0,#1) circle (0.12); \coordinate (G) at (0,#1);\end{scope} \node[s,anchor=#2] at ($(G)+(0,0.32)$) {G};\draw[motion,draw=ink!70,line width=1.3pt] (G) -- ++(0,-1.0);
+ \fill[ptred] (0.28,-0.32) circle (0.07); \draw[force,line width=1.5pt] (0.28,-0.32) -- (0.28,0.85);}
+\boat{-0.35}{south} \node[s] at (0,-1.7) {G low: weight and upthrust\\turn it back upright};
+\draw[motion,draw=ptgreen] (1.5,1.0) arc[start angle=25,end angle=75,radius=1.5];
+\begin{scope}[xshift=4.8cm]\boat{1.45}{west} \node[s] at (0,-1.7) {G high: they tip it\\further over}; \draw[motion,draw=ptred] (0.5,1.95) arc[start angle=75,end angle=25,radius=1.5];\end{scope}
+\end{tikzpicture}
+\end{document}

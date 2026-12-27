@@ -1,0 +1,13 @@
+\documentclass[tikz,border=6pt]{standalone}
+\usepackage[T1]{fontenc}\usepackage{helvet}\renewcommand{\familydefault}{\sfdefault}
+\input{stickstyle.tex}
+\begin{document}
+\begin{tikzpicture}
+\draw[ln] (-3.7,0) -- (0,0); \draw[dsh] (0,0) -- (3.7,0);
+\draw[stick,line width=1.8pt] (-3,2.55) -- (-3,1.3) (-3.35,0) -- (-3,1.3) -- (-2.65,0) (-3.4,1.6) -- (-3,2.3) -- (-2.6,1.6); \head{-3,2.98}{0.42} \fill[ink] (-2.75,3.1) circle (0.05);
+\begin{scope}[opacity=0.3]\draw[stick,line width=1.8pt] (3,2.55) -- (3,1.3) (3.35,0) -- (3,1.3) -- (2.65,0) (3.4,1.6) -- (3,2.3) -- (2.6,1.6); \draw[stick] (3,2.98) circle (0.42);\end{scope}
+\draw[line width=4pt,draw=ptblue!60] (0,1.55) -- (0,3.25);
+\draw[ray] (-2.9,3.4) -- (0,3.25) -- (-2.75,3.1); \draw[rayto] (-2.65,0) -- (-1.3,0.79); \draw[ray] (-1.3,0.79) -- (0,1.55); \draw[rayto] (0,1.55) -- (-2.7,3.07); \draw[dsh,draw=ptred] (0,1.55) -- (2.65,0) (0,3.25) -- (2.9,3.4);
+\draw[dim] (-4.0,0) -- (-4.0,3.4); \node[s,anchor=east] at (-4.05,1.7) {\(H\)}; \draw[dim] (0.3,1.55) -- (0.3,3.25); \node[s,anchor=west] at (0.35,2.35) {\(\dfrac{H}{2}\)}; \node[s,text=ptblue] at (0,3.6) {mirror}; \node[s] at (3,3.65) {image};
+\end{tikzpicture}
+\end{document}

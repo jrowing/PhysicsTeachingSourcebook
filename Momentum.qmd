@@ -1,0 +1,1839 @@
+---
+title: "Momentum"
+format: html
+---
+
+## Basic Theory
+
+Momentum is one of those quantities that students think they understand long before they actually do. The everyday meaning ("the team has momentum") is close enough to be helpful and far enough away to cause trouble, mostly because the everyday version has no direction.
+
+### Momentum ($p$)
+
+-   Momentum is the product of mass and velocity: $$
+    p = mv
+    $$ Where:
+
+    -   $p$ = momentum (kg m/s)
+
+    -   $m$ = mass (kg)
+
+    -   $v$ = velocity (m/s)
+
+-   Momentum is a **vector**: direction matters, and a change of direction is a change of momentum.
+
+### Newton's Second Law (momentum form)
+
+-   The resultant force on a body is equal to its rate of change of momentum: $$
+    F = \frac{\Delta p}{\Delta t}
+    $$ Where:
+
+    -   $F$ = resultant force (N)
+
+    -   $\Delta p$ = change in momentum (kg m/s)
+
+    -   $\Delta t$ = time over which the change happens (s)
+
+-   This is how Newton actually wrote it, and it is more general than $F = ma$ because it copes with things whose mass changes: rockets, conveyor belts, falling sand.
+
+### Impulse
+
+-   Impulse is the product of force and the time for which it acts, and equals the change in momentum: $$
+    \text{Impulse} = F\Delta t = \Delta p = mv - mu
+    $$ Where:
+
+    -   $u$ = initial velocity (m/s)
+
+    -   $v$ = final velocity (m/s)
+
+-   Impulse is the **area under a force–time graph**.
+
+-   Units: N s (which is the same as kg m/s).
+
+-   For a fixed change in momentum, the longer the time, the smaller the force. Crumple zones, airbags, bending your knees and catching an egg are all this one idea.
+
+### Conservation of Momentum
+
+-   In a closed system (no external resultant force) the total momentum stays the same: $$
+    \sum p_{\text{before}} = \sum p_{\text{after}}
+    $$
+
+-   This applies to **all** collisions and explosions, whether or not kinetic energy is conserved.
+
+### Types of Collision
+
+#### Elastic
+
+-   Momentum conserved.
+-   Kinetic energy conserved.
+
+#### Inelastic
+
+-   Momentum conserved.
+-   Kinetic energy **not** conserved: some is transferred to internal energy, sound and deformation.
+
+#### Explosions and Recoil
+
+-   The total momentum is zero before, so it is zero after: $$
+    m_1 v_1 = -m_2 v_2
+    $$
+
+### Momentum in Two Dimensions
+
+-   Momentum is conserved **separately in each direction**. Resolve every momentum into components and apply: $$
+    \sum p_x^{\text{before}} = \sum p_x^{\text{after}}, \qquad \sum p_y^{\text{before}} = \sum p_y^{\text{after}}
+    $$
+
+### Centre of Mass
+
+-   With no external force acting, the centre of mass of a system moves at constant velocity, whatever the parts are doing to each other.
+
+### Worked Examples
+
+1.  A 2 kg trolley moving at 3 m/s collides with and sticks to a stationary 1 kg trolley. What is their common velocity?
+
+    $$
+    (2)(3) + (1)(0) = (2 + 1)v \Rightarrow v = 2 \text{ m/s}
+    $$
+
+2.  A 0.5 kg ball hits a wall at 10 m/s and bounces back at 8 m/s. What is the impulse on the ball?
+
+    $$
+    \Delta p = m(v - u) = 0.5(-8 - 10) = -9 \text{ N s}
+    $$
+
+    Students who get 1 N s here have forgotten that momentum has a direction.
+
+### Summary Table
+
+| Concept | Formula | Units |
+|------------------|------------------|------------------|
+| Momentum | $p = mv$ | kg m/s |
+| Newton's Second Law | $F = \frac{\Delta p}{\Delta t}$ | N |
+| Impulse | $F\Delta t = mv - mu$ | N s |
+| Conservation | $\sum p_{\text{before}} = \sum p_{\text{after}}$ | kg m/s |
+| Recoil | $m_1 v_1 = -m_2 v_2$ | kg m/s |
+
+To put it simply:
+
+-   Momentum = mass × velocity, and it has a direction.
+
+-   Momentum is conserved in every collision, elastic or not. It's the kinetic energy that may or may not survive.
+
+-   If you give an object an impulse (force × time) its momentum changes: $Ft = mv - mu$.
+
+## Stories to enrich
+
+### Descartes, Leibniz and the Argument over "Quantity of Motion"
+
+Long before anyone had a word for energy, the great minds of the 17th century argued about what it was that a moving body "has". René Descartes said it was the *quantity of motion*, which he measured as size × speed, and he insisted that the total amount in the universe was fixed by God. Gottfried Leibniz disagreed. He argued the true measure was mass × speed squared, which he called *vis viva*, the "living force".
+
+The row rumbled on for decades and spilled into the bitter Newton–Leibniz feud. The embarrassing truth is that both sides were partly right. Descartes' quantity, once you give it a direction, becomes momentum. Leibniz's is (twice) kinetic energy. They are both conserved in elastic collisions, but only momentum survives an inelastic one.
+
+*Sources:* [@leibniz_visviva]
+
+### "Lacks the Knowledge Ladled Out Daily in High Schools"
+
+In 1920 Robert Goddard published a paper suggesting that a rocket could, in principle, reach the Moon. On 13th January the *New York Times* ran an editorial mocking him. A rocket couldn't possibly work in a vacuum, it explained, because there would be nothing for the exhaust to push against. Professor Goddard, it said, seemed to lack the knowledge ladled out daily in high schools.
+
+Goddard was a shy man and the ridicule stung. He went on to launch the world's first liquid-fuelled rocket in 1926 and kept working largely out of the public eye. The *Times* finally printed a correction on 17th July 1969, the day after Apollo 11 left for the Moon. It noted, rather drily, that it is now definitely established that a rocket can function in a vacuum as well as in an atmosphere, and that the *Times* regretted the error.
+
+The physics is momentum in its purest form. A rocket doesn't push on the air. It throws its own exhaust backwards, and the exhaust's backward momentum is matched by the rocket's forward momentum.
+
+*Sources:* [@aps_goddard_nyt]
+
+### Chadwick and the Invisible Particle
+
+In the early 1930s, physicists bombarding beryllium with alpha particles found it gave off a penetrating radiation that nobody could explain. It knocked protons out of paraffin wax with surprising speed. Most people assumed it was very energetic gamma radiation.
+
+James Chadwick at the Cavendish Laboratory wasn't convinced. He let the radiation hit different targets (hydrogen and nitrogen) and measured the speeds of the recoiling nuclei. Using nothing more exotic than conservation of momentum and energy for the collisions, he showed that the mystery radiation had to be a neutral particle with about the same mass as a proton. That was the neutron, discovered in 1932. Chadwick won the Nobel Prize in 1935.
+
+It's a lovely example to use with A-level students, because the analysis is exactly the elastic-collision algebra they're already doing with trolleys.
+
+*Sources:* [@chadwick1932]
+
+### The Man Who Designed Cars to Fall Apart
+
+Early car designers assumed that a strong car was a safe car: build it rigid and it will protect you. The trouble is that a rigid car stops very quickly in a crash, and so do the people inside it.
+
+Béla Barényi, a Hungarian-Austrian engineer working for Mercedes-Benz, turned the idea on its head. In the early 1950s he patented the design of a rigid passenger cell with deliberately weak "crumple zones" at the front and back. The first production car built that way arrived in 1959. Barényi was hugely prolific (he's often credited with well over a thousand patents) and the crumple zone is now standard on every car on the road.
+
+The physics is pure impulse. The car's momentum has to go to zero whatever happens. Crumpling makes that take longer, and so the force on the occupants is smaller. The car is sacrificed to save the people inside it.
+
+*Sources:* [@dpma_barenyi]
+
+### Robins and the pendulum that caught bullets
+
+In the early 1700s nobody knew how fast a musket ball travelled; it was far too quick to time. In 1742 the English mathematician Benjamin Robins published a brilliantly simple answer in his *New Principles of Gunnery*: fire the ball into a heavy wooden block hanging as a pendulum. The ball stops inside the block, and the block swings up.
+
+From the height of the swing he could work out the block's speed just after impact, and then, using conservation of momentum, the speed of the ball. No clock was needed, just masses and distances. Robins found speeds of several hundred metres per second, far higher than gunners had assumed. Ballistic pendulums were used for well over a century, and they are still a favourite in physics classrooms.
+
+*Sources:* [@robins1742; @mactutor_robins]
+
+### The deaf schoolteacher who worked out how to reach space
+
+Konstantin Tsiolkovsky lost most of his hearing after scarlet fever as a child and was largely self-taught. While working as a schoolteacher in the small Russian town of Kaluga, he worked out the mathematics of how a rocket gains speed by throwing its exhaust backwards. In 1903 he published what is now called the rocket equation, which shows how a rocket's final speed depends on its exhaust speed and on how much of its starting mass is fuel.
+
+The equation explains why rockets are mostly fuel, and why they are built in stages that are thrown away as they empty. Tsiolkovsky also imagined space stations, airlocks and space elevators, decades before anyone could build them.
+
+*Sources:* [@nasa_tsiolkovsky; @wiki_tsiolkovsky]
+
+## Practical work and Demos
+
+### A collision without contact
+
+Real collisions always waste a little energy, because the two objects have to squash each other to bounce. Take the squashing away and you get much closer to the textbook ideal. Hang two bar magnets (or two cylindrical magnets) side by side as pendulums, each on a V of thread at both ends so it can only swing in one plane, with like poles facing a centimetre or so apart. Hold one still, pull the other back a few centimetres and let both go. The moving magnet slows, stops, and the other one swings away: an "elastic collision" in which nothing touches.
+
+Two things are worth pointing out. First, the magnetic version behaves almost exactly like a pair of steel balls on a Newton's cradle for the first swing or two. Second, it soon stops behaving like that, and the motion turns into a slow exchange of swinging between the two pendulums. Kagan and Gaffney measured the motion of both systems and explain why: the magnets are always interacting, so they are really a pair of coupled pendulums, and the hard-sphere "collision" picture only works while the interaction is brief [@kagan2002].
+
+The same idea on an air track (magnets on the ends of two gliders) is a good analogy for gas molecules, which interact through fields rather than by squashing each other.
+
+
+**Idea from:** [Purdue Physics Demo 1N-05, Elastic Collision (Magnets)](https://www.physics.purdue.edu/demos/display_page.php?item=1N-05); David Kagan and Chris Gaffney, *The Physics Teacher* [@kagan2002].
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Two strong bar magnets
+-   Thread
+-   Two retort stands, bosses and clamps
+
+optional:
+
+-   Wooden clamps, to avoid the iron stand interfering
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}}
+
+KS4: {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+:::
+::::::
+:::::::
+
+### Newton's cradle
+
+A beautiful and well-loved example of collisions. Pull back one ball and one flies out of the other end. Pull back two and two come out, and so on, however many you choose (up to one fewer than the total). Pull one ball back at *each* end and release them together, and the two end balls bounce in and out while the middle stays still.
+
+![Newton's cradle: one ball in, one ball out.](images/newtons-cradle.png){fig-align="center" width="50%" fig-alt="A Newton's cradle with one ball swinging in from the left and one swinging out on the right."}
+
+The question to ask is why, when you release one ball, you never get two balls coming out at half the speed. That would conserve momentum perfectly well. It wouldn't conserve kinetic energy, though: two balls at half the speed carry only half the energy. Because the collisions are very nearly elastic, that rules it out.
+
+For a keen class, there's a catch. With three or more balls, the two laws on their own still allow other results: one ball in could bounce back at a third of its speed while the other two leave together at two thirds. (Check it: it works.) What settles it is that the balls collide one pair at a time. In each collision between equal masses, the moving ball stops and hands everything on to the next, all the way down the line.
+
+Slow-motion video on a phone is well worth the effort here, because you can see the tiny movements of the "stationary" balls in the middle.
+
+
+**Idea from:** a classic lecture demonstration; see [Caltech Physics Demonstration Archive 10406: Newton's Cradle](https://physicsdemos.caltech.edu).
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Newton's cradle
+
+optional:
+
+-   Phone or camera with slow-motion video
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}} {{< fa star >}}
+
+KS4: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+:::
+::::::
+:::::::
+
+### Building a Newton's cradle from snooker balls
+
+A Newton's cradle looks like magic until you build one on the bench. Line up snooker balls in contact along a straight edge and roll one ball into the end of the row. With two balls, the moving one stops and the other leaves at the same speed. Add a third, a fourth, a fifth: each time the striker stops and only the ball at the far end leaves. Then roll two balls in together and two leave.
+
+Once students have seen the bench version, the cradle is just the same row of equal-mass, nearly elastic collisions with strings attached. The rolling balls also show the imperfections that the cradle hides: the striker often creeps forward a little after impact because it is spinning, and the far ball doesn't quite get all the speed.
+
+For able students, two follow-ups: why can't one ball in give two balls out at half speed (momentum would be conserved, but kinetic energy wouldn't), and what happens in a cradle made of "unhappy" (very inelastic) balls? Kagan's short article on happy and unhappy balls in a cradle is a lovely extension [@kagan2010].
+
+
+**Idea from:** David Kagan, "Happy Balls, Unhappy Balls, and Newton's Cradle", *The Physics Teacher* [@kagan2010]; Colin Gauld, "Using Colliding Pendulums to Teach Newton's Third Law", *The Physics Teacher* [@gauld1999].
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Snooker or pool balls
+-   Smooth bench
+
+optional:
+
+-   Snooker table, if you have access to one!
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}}
+
+KS4: {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+:::
+::::::
+:::::::
+
+### Bounce or splat?
+
+This one makes an excellent starter, because almost everyone predicts it wrongly.
+
+Stand a wooden block on its end on the bench. Hang a bouncy ball on a thread so that it just touches the block, pull it back, and let it swing into the block. It bounces off and the block topples over.
+
+Now replace the ball with a lump of plasticine of the same mass and release it from the same height. It hits the block and sticks, and the block stays standing.
+
+The bouncing ball reverses direction, so its change of momentum is roughly twice as big as that of the plasticine, which just stops. With similar contact times, that means roughly twice the force on the block.
+
+Theory: $$
+F = \frac{\Delta p}{t}, \qquad \Delta p_{\text{bounce}} \approx 2mu, \qquad \Delta p_{\text{splat}} = mu
+$$ where:
+
+-   $m$ is the mass of the ball
+
+-   $u$ is its speed just before impact
+
+-   $t$ is the contact time
+
+
+**Idea from:** a classic lecture demonstration; see [Vanderbilt Physics Demo 003: Ball hitting a brick, with and without clay](https://www.vanderbilt.edu/physicsdemonstration/davesdemos/demonstrations/demo003.htm).
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Bouncy ball
+-   Plasticine (same mass as the ball)
+-   Wooden block
+-   Thread
+-   Retort stand, boss and clamp
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}} {{< fa star >}}
+
+KS4: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+:::
+::::::
+:::::::
+
+### The 90° rule
+
+Any snooker or pool player knows that after a cue ball strikes an object ball off-centre, the two balls separate at a right angle. Physics students can check it, and then prove it.
+
+A smooth bench and a set of balls is all you need; a table is nice but not necessary. Film from directly overhead with a phone, at high frame rate if you can, and measure the angle between the two paths after impact. For a clean head-on hit the striker stops and the target moves off at the same speed; for a glancing hit the angle between the paths comes out close to 90°.
+
+The proof uses both conservation laws. With equal masses and one at rest, momentum conservation gives $\vec{u} = \vec{v}_1 + \vec{v}_2$, and kinetic energy conservation gives $u^2 = v_1^2 + v_2^2$. The only way both can be true is if $\vec{v}_1$ and $\vec{v}_2$ are at right angles (Pythagoras in reverse). The same right angles show up in bubble-chamber photographs of protons hitting protons at rest.
+
+![For equal masses the paths separate at 90°.](images/ninety-rule.png){fig-align="center" width="45%" fig-alt="One ball strikes another off-centre and they leave at right angles; below, the velocity vectors form a right-angled triangle."}
+
+Real balls spin, and the cue ball's roll after impact bends its path, so the measured angle drifts above or below 90° depending on how the ball was struck. DeWeerd's article on oblique billiard-ball collisions deals with this nicely [@deweerd2024], and Fuller and Derby analyse a classic slow-motion film of a head-on collision and find it isn't quite as simple as the textbooks say [@fuller1999].
+
+
+**Idea from:** Alan J. DeWeerd, "Oblique Collisions Between Billiard Balls for Introductory Physics", *The Physics Teacher* [@deweerd2024]; Robert G. Fuller and Norman F. Derby, "Reality and theory in a collision", *The Physics Teacher* [@fuller1999].
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Snooker or pool balls
+-   Cue (or a length of dowel)
+-   Smooth bench
+
+optional:
+
+-   Phone on a clamp for an overhead video
+-   Protractor and large sheet of paper
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}}
+
+KS4: {{< fa star >}} {{< fa star >}}
+
+KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+:::
+::::::
+:::::::
+
+### Stacked ball drop
+
+You can buy this as a demonstration kit, but two bouncy balls, one large and one small, work just as well. Hold the small ball on top of the large one and drop them together. The small one leaves the floor at an alarming speed, so find somewhere with a high ceiling and nothing breakable nearby. Pushing a needle into the bottom ball with a thread through the top ball keeps the stack lined up. Adding more balls makes it even better.
+
+![The stacked ball drop: the small ball leaves at $3u$ and rises nine times higher.](images/stacked-balls.png){fig-align="center" width="60%" fig-alt="A small ball on a large ball: falling together, the large ball bouncing up to meet the falling small ball, then the small ball shooting upwards."}
+
+Theory:
+
+Assume both balls hit the ground at speed $u$, and that the large ball is much heavier than the small one. The large ball rebounds upwards at $u$ and meets the small ball, still coming down at $u$, at a relative speed of $2u$. In an elastic collision the small ball leaves at $2u$ relative to the large ball, so at $3u$ relative to the ground. The height it reaches is $$
+h = \frac{(3u)^2}{2g} = 9 \times \frac{u^2}{2g}
+$$
+
+and since $u^2/2g$ is just the height it was dropped from, the small ball (ideally) goes **nine times higher**.
+
+There's a lovely bit of staffroom folklore that a stack of a dozen balls would send the top one into space. In the ideal case the top ball of a stack of $n$ leaves at $(2^n - 1)u$. For 12 balls dropped from 1 m that's about 4000 × 4.4 m/s ≈ 18 km/s, comfortably faster than Earth's escape velocity. Needless to say, losses, wobble and air resistance get in the way long before that!
+
+
+**Idea from:** *A Potpourri of Physics Teaching Ideas*, ed. Donna A. Berry (AAPT, 1987), a collection of notes from *The Physics Teacher* ("Superball problem").
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   One large and one small bouncy ball (or a commercial stacked-ball kit)
+-   Clear space well away from faces, lights and windows. The top ball goes fast and not always straight up
+
+optional:
+
+-   Needle and thread to keep the stack aligned
+-   More balls!
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS4: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+:::
+::::::
+:::::::
+
+### Pendulum on a trolley
+
+Hang a small pendulum from a mast on a low-friction dynamics trolley (or on a glider on a linear air track). With the trolley initially at rest, set the pendulum swinging and watch the trolley.
+
+It jiggles back and forth in the opposite direction to the bob. The total horizontal momentum of the system has to stay at zero, so every time the bob moves one way the trolley has to move the other. The centre of mass of the whole thing stays put. A heavy bob and a light trolley make the effect most obvious.
+
+
+**Idea from:** [*Showing Physics* 17.6: Self-propelling car](https://interactivetextbooks.tudelft.nl/showthephysics/demos/demo15/demo15.html), TU Delft.
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Linear air track and glider, or low-friction dynamics trolley
+-   Small pendulum on a mast
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}}
+
+KS4: {{< fa star >}} {{< fa star >}}
+
+KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+:::
+::::::
+:::::::
+
+### Who felt the bigger force?
+
+Ask two volunteers to stand facing each other. One holds up a flat palm and keeps it still; the other gives it a light slap. Ask the slapper and the slapped which of them felt the bigger force. They usually disagree, and the one who was slapped is sure it was them.
+
+Newton's third law says the forces were equal and opposite, for exactly as long as the hands were in contact. What differs is how each person experienced it: the slapper's arm was moving and chose the moment; the other hand was taken by surprise. Then ask what happens if you punch a brick wall. The wall pushes back on your knuckles with the same force your knuckles put on the wall, which is why it hurts you rather than the wall.
+
+
+**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Two students and their hands. Joking aside, keep this to a light tap and make it clear it's about the physics, not who can smack hardest
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS4: {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS5: {{< fa star >}}
+:::
+::::::
+:::::::
+
+### How hard do you kick a football?
+
+Stand a football on the edge of a bench, kick it off horizontally, and you can find the average force of the kick from two measurements: the contact time and the landing distance.
+
+**Contact time.** The easiest way now is slow-motion video. Film side-on at 240 frames per second and count the frames in which the foot and ball are touching; it's usually around 8 to 10 ms, so only two or three frames, which is a good conversation about measurement uncertainty. The older electrical method still works well: tape kitchen foil to the toe of the shoe and to the ball, connect both with long light leads to a fast timer, and the circuit is closed only while foot and ball touch. Leave enough slack that the leads pull free cleanly.
+
+**Launch speed.** Measure the height of the bench and how far from it the ball lands. The fall time comes from the height, and the horizontal speed from distance ÷ time.
+
+**Theory:** $$h = \tfrac{1}{2}gT^2, \qquad u = \frac{s}{T}, \qquad F = \frac{mu}{t}$$ where $h$ is the bench height, $T$ the fall time, $s$ the horizontal distance, $u$ the launch speed, $m$ the mass of the ball and $t$ the contact time.
+
+A good extension: compare a soft and a hard kick, or a deflated and a fully pumped ball. Kontomaris and Malamou show how to estimate the contact time of a solid sphere hitting a wall from its elastic properties, which gives the A-level students something to compare with [@kontomaris2021].
+
+
+**Idea from:** the impact-time demonstration with an electrical contact timer, [Purdue Physics Demo 1N-01](https://www.physics.purdue.edu/demos/display_page.php?item=1N-01); Kontomaris and Malamou, *The Physics Teacher* [@kontomaris2021].
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Football
+-   Electronic timer or data logger
+-   Aluminium foil and tape
+-   Long leads and crocodile clips
+-   10 m tape measure
+
+optional:
+
+-   Hockey ball for outdoor use
+-   Phone with slow-motion video
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}} {{< fa star >}}
+
+KS4: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+:::
+::::::
+:::::::
+
+### Recoil on an air track
+
+Fix a spring-loaded toy gun that fires a table tennis ball (or a foam dart) to a glider on a level air track. Before you fire it, ask the class which will move faster, the ball or the glider, and by how much. When it fires, the ball goes one way and the glider recoils the other, much more slowly.
+
+Weigh the glider-and-gun and the ball, time the glider through a light gate, and students can work back to the speed of the ball. Total momentum was zero before firing, so it is zero afterwards: $$mv = -MV$$ where $m$ and $v$ are the mass and velocity of the ball, and $M$ and $V$ those of the glider and gun.
+
+It's worth asking where the kinetic energy came from, and which object got most of it. Nearly all of it goes to the ball, which is why a rifle's recoil is survivable but its bullet is not.
+
+
+**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Linear air track and glider
+-   Spring-loaded toy gun
+-   Table tennis balls
+
+optional:
+
+-   Light gate and timer
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}} {{< fa star >}}
+
+KS4: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+:::
+::::::
+:::::::
+
+### The speed of an air-rifle pellet
+
+***Teacher demonstration only***, and only where your employer's policy and the current CLEAPSS guidance allow it. Many schools no longer do this at all. CLEAPSS publishes a full procedure (PP120) with a video, and you should follow it, including its rules on securing the rifle, the pellet trap, screens, eye protection and where everyone stands [@cleapssPP120]. If any of that isn't possible, the thrown-ball version further down teaches the same physics.
+
+The method is a **ballistic pendulum**: the pellet is fired into a heavy block (a foam- or plasticine-filled can works) hanging on strings, and sticks in it. Momentum is conserved in the collision, so the block-and-pellet leave with a speed $V$ much smaller than the pellet's, and the height $h$ the block swings up to gives $V$ from energy conservation.
+
+**Theory:** $$mv = (m + M)V, \qquad V = \sqrt{2gh}$$ so $$v = \frac{m + M}{m}\sqrt{2gh}$$ where $m$ is the mass of the pellet, $M$ the mass of the block, $v$ the pellet's speed and $h$ the rise of the block. For small swings, measure the horizontal movement of the block and work out $h$ from the geometry.
+
+If you have a fast timer, a direct check is satisfying: two frames each with a strip of foil across, 1 m apart, wired so that breaking the first starts the timer and breaking the second stops it. The two answers usually agree well, and the discussion of why the kinetic energy doesn't survive the collision (most of it goes into deforming the block) is worth having.
+
+
+**Idea from:** CLEAPSS practical procedure PP120 [@cleapssPP120]; [University of Maryland lecture demonstration C7-51](https://lecdem.physics.umd.edu/c/c7/c7-51.html).
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Air rifle, clamped to a baseboard and bench
+-   Pellet trap
+-   Safety screen and eye protection for everyone
+-   Foil gates and electronic timer
+-   Model railway truck and track
+-   Plasticine
+-   Ruler and stopwatch
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}}
+
+KS4: {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+:::
+::::::
+:::::::
+
+### Helicopters
+
+This is a calculation rather than a demo, but a very good one for A-level students. A hovering helicopter has to push a column of air downwards. Every second it gives a mass of air some downward momentum, and the rate at which it does that is the upward force on the rotors.
+
+The mass of air pushed down each second is $\rho A v$, and each kilogram of it gains a speed $v$, so
+
+$$
+F = \rho A v^2 = mg
+$$ where:
+
+-   $\rho$ is the density of air (about 1.2 kg/m³)
+
+-   $A$ is the area swept out by the rotors
+
+-   $v$ is the downward speed of the air
+
+-   $m$ is the mass of the helicopter
+
+Using the figures for a Lynx helicopter (mass 4500 kg, rotor diameter 12.8 m, so $A \approx 129$ m²):
+
+$$
+v = \sqrt{\frac{mg}{\rho A}} = \sqrt{\frac{4500 \times 9.81}{1.2 \times 129}} \approx 17 \text{ m/s}
+$$
+
+That's around 2.6 tonnes of air every second, heading downwards at about 60 km/h, which anyone who has stood near a landing helicopter will believe. The same approach works for fire hoses, moving walkways and the jet of water from a boat's propeller.
+
+### A pendulum knocks a ball off the bench
+
+This is an excellent open-ended investigation because it needs three separate measurements, and students have to decide which one limits their accuracy.
+
+Hang a steel ball (A) as a pendulum so that, at the bottom of its swing, it hits a second ball (B) resting on the very edge of the bench and knocks it off. Students can vary the masses of the balls and the height A is released from. They need:
+
+-   the drop of A before impact, to find its speed $u_A$ just before;
+-   the height A rises to after impact, to find its speed $v_A$ just after;
+-   the height of the bench and where B lands, to find B's launch speed $v_B$.
+
+Then they test whether momentum was conserved, and whether kinetic energy was.
+
+**Theory:** $$m_A g h = \tfrac{1}{2}m_A u_A^2, \qquad m_A u_A = m_A v_A + m_B v_B$$ where $m_A$ and $m_B$ are the masses of the balls and $h$ is the drop of A. A phone filming the swing against a grid makes the rise of A much easier to measure.
+
+
+**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Two ball bearings
+-   Thread
+-   Retort stand, boss and clamp
+-   Metre rule or tape measure
+
+optional:
+
+-   Carbon paper to mark where B lands
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}}
+
+KS4: {{< fa star >}} {{< fa star >}}
+
+KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+:::
+::::::
+:::::::
+
+### Stopping escalators and bending your knees
+
+Most people have stepped onto an escalator that turned out to be switched off, or missed the bottom step of a staircase in the dark. You expect some give and there isn't any, so your momentum changes in a very short time and you get a nasty jolt through your back.
+
+It's a good way to explain why you should always bend your knees when you land from a jump, and why you can't jump at all without bending them first. In both cases you need time to give yourself the impulse ($F \times t$). For a given change of momentum, a short time means a large force.
+
+### Why cars are designed to crumple
+
+Crash-test organisations publish plenty of slow-motion footage, and a minute of it does more than a page of explanation. Ask students to watch what crumples and what doesn't. The front of the car folds up progressively; the passenger cell keeps its shape. The car has to lose the same momentum whatever happens, so the crumple zone's job is to make that happen over a longer time (and distance), which lowers the force on the people inside.
+
+Then set an egg-drop challenge: groups design a crumple zone from a limited kit of paper, straws and tape to protect a raw egg dropped from a fixed height. The winning designs nearly always stop the egg over the longest distance. See Barényi's story above for the engineer who first patented the idea.
+
+
+**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Slow-motion crash-test footage
+
+optional:
+
+-   Eggs, straws, paper and tape for an egg-drop challenge
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS4: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS5: {{< fa star >}} {{< fa star >}}
+:::
+::::::
+:::::::
+
+### Marbles in a groove
+
+A good first look at collisions with younger classes, before any equations. Give each pair a grooved ruler (or a length of curtain track) and three or four identical marbles, and ask them to find out what happens when they roll one marble into one, one into two, two into one, and so on.
+
+Let them play, then ask for a rule that predicts what will come out of the far end. Most groups find that the number of marbles leaving equals the number that came in. It sets up the Newton's cradle question nicely, and later on you can come back to it and ask *why* nature does it that way.
+
+
+**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Marbles, three per pupil
+
+optional:
+
+-   Grooved rulers or curtain track
+-   Some larger marbles
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS4: {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS5: {{< fa star >}}
+:::
+::::::
+:::::::
+
+### Weighing a falling stream of sand
+
+Stand a beaker on an electronic balance and pour dry sand into it in a steady stream from a fixed height. While the stream is landing, the reading is more than the weight of the sand already in the beaker: the balance is also providing the force that stops the falling sand. This is a nice model of how lots of small impacts add up to a steady push, which is what gas pressure is.
+
+**Theory:** the extra force is the rate at which momentum arrives, $$F = \frac{\Delta m}{\Delta t}\,v, \qquad v = \sqrt{2gh}$$ where $\Delta m/\Delta t$ is the mass of sand landing per second and $h$ is how far it falls. With 20 g/s falling 0.5 m, $v \approx 3.1$ m/s and $F \approx 0.06$ N, an extra 6 g or so on the display.
+
+The best part is the famous hourglass puzzle: does a running hourglass weigh more or less than a stopped one? Sand in mid-air isn't being weighed, but the sand landing pushes down extra hard, and in steady flow the two very nearly cancel. You can test it here: note the reading at the moment you stop pouring and watch it as the last of the stream lands. Careful measurements show that a running hourglass is in fact very slightly *heavier*, because the falling column's centre of mass is decelerating; Sack and Pöschel measured it [@sack2017].
+
+
+**Idea from:** the hourglass problem; [University of Maryland lecture demonstration C5-41](https://lecdem.physics.umd.edu/c/c5/c5-41.html); A. Sack and T. Pöschel, *American Journal of Physics* [@sack2017].
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Dry sand
+-   Plastic beaker
+-   Top pan balance
+
+optional:
+
+-   Water
+-   Funnel or paper cup with a hole, for a steady stream
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}}
+
+KS4: {{< fa star >}} {{< fa star >}}
+
+KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+:::
+::::::
+:::::::
+
+### Collisions and relative masses
+
+The relative masses of the objects involved make a huge difference to what happens in a collision. Here are some thought experiments about elastic collisions. Get the class to predict each one before you discuss it.
+
+(a) Throw a table tennis ball at a stationary train. The train hardly moves, and the ball bounces back with almost the same speed.
+
+(b) Throw it at a train moving towards you. The train carries on almost unchanged, and the ball's velocity *relative to the train* is reversed. Relative to you, it comes back faster than you threw it.
+
+(c) A ball hits a stationary ball of the same mass, as in snooker. The first ball stops and the second moves off with its velocity.
+
+(d) A ball hits a stationary ball ten times heavier. The first ball bounces back at 9/11 of its speed, so it keeps about two thirds of its kinetic energy and gives the rest to the heavy ball.
+
+This has an important bearing on the choice of moderator in a nuclear reactor. The neutrons need slowing down, and they lose the most energy per collision when they hit nuclei of similar mass. Hydrogen is the best of all at that, so most of the world's reactors use ordinary water. The catch is that hydrogen also absorbs some of the neutrons, so those reactors need enriched uranium. Deuterium (in heavy water) and carbon (as graphite) take more collisions to do the job but absorb far fewer neutrons, so they can work with natural or only slightly enriched uranium. Chadwick's discovery of the neutron, above, used exactly this kind of reasoning.
+
+### Catch it or punch it back?
+
+Throw a netball to a student and ask them to catch it. Throw it again and ask them to punch it straight back to you without catching it. Which took the bigger force?
+
+Punching it back does, for two reasons. The change in momentum is bigger: the velocity goes from $u$ to $-u$, so the change is $2mu$ rather than $mu$. And it happens in a shorter time, because a punch is quicker than a catch that gives with the ball. This is a good way to make the vector nature of momentum physical rather than just a sign in an equation.
+
+**Theory:** caught: $\Delta p = mu$; punched back: $\Delta p = mu - (-mu) = 2mu$.
+
+
+**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Netball or football
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS4: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS5: {{< fa star >}} {{< fa star >}}
+:::
+::::::
+:::::::
+
+### Throwing and jumping
+
+There are endless sporting examples of impulse, and students who play sport usually have better ones than you do, so let them lead. The longer you can keep pushing on something while you throw it, the more momentum it gets and the further it goes. The longer you take to stop something when you catch it, by drawing your hands back, the smaller the force. Long jumpers and high jumpers "sink" on their last stride before take-off to give themselves more time to push upwards.
+
+In racket sports and golf everyone talks about follow-through. In cricket, the ball can be hit further by "playing down the line" of the ball, but not because the bat stays in contact for longer: the contact lasts only about a millisecond, whatever the batter does. Swinging along the line of the ball means that a small error in timing still gives a clean hit. In the same way, a good follow-through is a sign that the bat was still moving fast at the moment it hit the ball.
+
+### Angular momentum and the rotating table
+
+**(a) Throwing yourself into a spin.** Someone stands at rest on a low-friction turntable with a 1 kg sandbag held out at arm's length, and lobs it to you sideways. The bag had no angular momentum about the axis and now it has some, so the thrower has to turn the opposite way to balance it.
+
+**(b) The skater's trick.** This time the student begins with both arms spread wide while you set them turning slowly. When they hug their arms to their chest, they speed up, with nobody pushing. Angular momentum is $I\omega$: pulling mass closer to the axis makes $I$ smaller, so $\omega$ has to grow. Repeat with a dumbbell in each hand for a much bigger effect.
+
+Back it up with footage of an ice skater's spin: once students know what to look for, they spot the change in mass distribution straight away.
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Rotating table
+-   1 kg sandbag. Keep the spin slow and have someone ready to steady the student as they step off
+
+optional:
+
+-   A pair of dumbbells or masses for part (b)
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS4: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+:::
+::::::
+:::::::
+
+**Idea from:** a classic lecture demonstration; see [Vanderbilt Physics Demo 122: Throwing a medicine ball from a barber chair](https://www.vanderbilt.edu/physicsdemonstration/davesdemos/demonstrations/demo122.htm).
+
+### How fast can you throw? A box of newspaper
+
+The ballistic pendulum was invented to measure the speed of bullets. This version measures a throw, and uses friction instead of a pendulum. Loosely pack a carton with scrunched-up paper, open side facing the thrower, on a floor it can slide across. A ball thrown straight into the opening gets buried, and box and ball slide on together before stopping.
+
+Weigh the box ($M$) and ball ($m$) beforehand, then record the length $s$ and duration $t$ of the slide. With a steady deceleration, the average speed is half the starting speed, so the slide began at $V = 2s/t$.
+
+**Theory:** momentum is conserved in the catch, $$mv = (M + m)V \quad\Rightarrow\quad v = \frac{M+m}{m}\,\frac{2s}{t}.$$ Filming from the side makes the slide much easier to time, and comparing bowlers (or throwers) gives the class a reason to care about the uncertainty.
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Cricket ball
+-   Cardboard box
+-   Crumpled newspaper or bubble wrap
+-   Balance
+-   Tape measure
+-   Stopwatch
+
+optional:
+
+-   Rounders, tennis, hockey or baseballs to compare
+-   Phone video to time the box
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}} {{< fa star >}}
+
+KS4: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+:::
+::::::
+:::::::
+
+**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
+
+### The force when a ball bounces
+
+The force between a bouncing ball and the floor is large and brief, and finding it needs the contact time. There are now several ways to get it.
+
+-   **Slow-motion video** at 240 fps: count frames of contact. For a tennis ball it is only a few milliseconds, so the frames give a rough value and a good discussion of resolution.
+-   **An electrical contact**: cover the ball and the landing plate with foil, wired to a fast timer that runs only while they touch. This is the classic lecture version with a steel ball and a metal plate ([Purdue Physics Demo 1N-01](https://www.physics.purdue.edu/demos/display_page.php?item=1N-01)).
+-   **A force sensor** on the floor or at the end of a track gives the whole force–time graph, and the area under it is the impulse.
+
+Drop the ball from a known height to get the impact speed, and measure the bounce height to get the speed it leaves with. Remember the velocities have opposite signs, so the change in momentum is bigger than either.
+
+**Theory:** $$F = \frac{mv - mu}{t}$$ where $u$ and $v$ are the velocities before and after the bounce and $t$ is the contact time.
+
+The same idea scales up to a jump: foil on a shoe and on the take-off board, or slow-motion video, gives the contact time of a jump. The phyphox acoustic stopwatch gives bounce timings for the coefficient of restitution, as described by Schwarz and colleagues [@schwarz2013].
+
+
+**Idea from:** [Purdue Physics Demo 1N-01, Impact Time](https://www.physics.purdue.edu/demos/display_page.php?item=1N-01); O. Schwarz, P. Vogt and J. Kuhn, *The Physics Teacher* [@schwarz2013].
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Ball
+-   Aluminium foil
+-   Leads and an electronic timer
+
+optional:
+
+-   Phone with slow-motion video, or phyphox
+-   Sandpaper
+-   Tracker video analysis software
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}}
+
+KS4: {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+:::
+::::::
+:::::::
+
+### Eggs and a sheet
+
+Can you hurl a raw egg as hard as you like and not break it? Yes, if you choose the target well. Two volunteers hold up a bed sheet like a curtain, gathering the lower hem into a trough. Throw the egg at the middle. The cloth billows back, bringing the egg to rest over perhaps half a metre, and it drops into the trough unbroken. (Forget the trough and it breaks on the floor instead.)
+
+Then ask what would happen with a wall for a target. The egg's change of momentum is much the same either way, but a wall stops it within a few millimetres, in a tiny fraction of the time, and so with an enormously bigger force.
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Old bed sheet
+-   Raw eggs. Throw underarm, not too hard, and aim for the middle of the sheet, not the students!
+
+optional:
+
+-   Mop and bucket...
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS4: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}}
+:::
+::::::
+:::::::
+
+**Idea from:** Ed van den Berg, *Two Hundred "Two Minute" Physics Demonstrations and Visualizations with Common Objects* (2025), §2.45 "Collisions and preventing damage".
+
+### Throwing nothing
+
+This seemingly odd title describes something most people have done by accident.
+
+Throw a heavy ball and your arm feels fine. A lot of your arm's momentum is transferred to the ball, so the ball moves off quickly and your arm is left with only a little momentum, which your muscles can easily stop.
+
+Now make the same throwing movement with nothing in your hand. You'd think it would be easier, but this is the bit that damages muscles. There's no ball to take the momentum, so your arm muscles have to stop the whole arm in the same short distance. It's worth discussing rather than doing: please don't ask students to try a full-power "empty" throw! It's also a good way into why throwers and bowlers follow through.
+
+### Which way does a released rubber band go?
+
+A small puzzle that gets students arguing. Knock two nails into a block of wood about 10 cm apart and loop a rubber band round them under a little tension. Stand a scrap of card upright just in front of the front nail. Hook the band off the back nail, stretch it back to about twice its length, hold the block firmly and let go.
+
+Ask for predictions first: nearly everyone says the band will fly backwards. It actually comes forwards off the front nail and flicks the card over.
+
+![The rubber band: set up, pulled back from nail B, and released.](images/rubber-band-stages.png){fig-align="center" width="70%" fig-alt="Three views of a wooden block with nails A and B. 1: band round both nails with a card in front of A. 2: band pulled back past B. 3: band flies forward off A and knocks the card over."}
+
+Two ideas explain it. The front of the band doesn't "know" the back has been released until the disturbance has travelled along the band, so for a moment nothing at the front changes. And as the stretched band contracts, its centre of mass moves forwards, so the whole band ends up with forward momentum. Slow-motion video at 240 fps shows the front end staying put until the back end has caught up with it, exactly like the bottom of a dropped Slinky, which hangs in mid-air until the collapsing top reaches it.
+
+
+**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Wooden block with two large nails hammered in
+-   Rubber band
+-   Piece of light card
+
+optional:
+
+-   Phone with slow-motion video
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}}
+
+KS4: {{< fa star >}} {{< fa star >}}
+
+KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+:::
+::::::
+:::::::
+
+### Balloon and water rockets
+
+Launch a water rocket outside. Indoors, fix a CO₂ capsule (the kind used in soda siphons) to the top of a dynamics trolley, lying flat with its neck pointing backwards, and pierce it: the trolley shoots across the floor. Tie the trolley to a fixed pivot with a couple of metres of cord and it races round in a circle instead. A balloon taped to a straw on a taut string across the lab is the cheap class version. Explain each one with conservation of momentum.
+
+**Theory:** Before launch, total momentum is zero. The rocket pushes gas or water backwards, giving it momentum one way; the rocket gains equal momentum the other way, so the total stays zero.
+
+::: {.content-visible when-profile="plain"}
+:::: {.callout-tip .plain-terms collapse="true" icon="false"}
+## In plain terms
+
+**The idea.** A rocket pushes gas out of the back, and the gas pushes the rocket forwards. Before launch nothing is moving, so the total momentum is zero; afterwards the gas going backwards and the rocket going forwards still add up to zero.
+
+**Watch out for.** Students think a rocket pushes against the air or the ground. It doesn't need to: rockets work best in a vacuum.
+
+**Teaching it.** Ask 'what does the rocket push against?' before launch. A skateboard and a heavy ball thrown backwards makes the same point with a human.
+
+**Some numbers.** A water rocket throwing 0.5 kg of water backwards at 10 m/s gains 5 kg m/s of momentum. With a 0.2 kg body, that's about 25 m/s (ignoring gravity and drag).
+
+[*AI has been used to help make this a readable and sensible summary for non-specialists.*]{.plain-terms-note}
+::::
+:::
+
+**Safety:** Water rockets and CO₂ capsules need a risk assessment and a clear launch area. Pierce capsules only with a proper piercing tool or launcher, never a nail and hammer held by hand, and wear eye protection.
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Water rocket kit and pump
+-   Dynamics trolley, CO₂ capsule and piercing tool or launcher
+-   Cord and a fixed pivot
+-   Long balloons, straw, string and tape
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS4: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}}
+:::
+::::::
+:::::::
+
+**Adapted from:** *Nuffield Physics: Guide to Experiments IV* (Nuffield Foundation), experiment 23. **See also:** [IOP Spark: applications of conservation of momentum](https://spark.iop.org/applications-conservation-momentum).
+
+### Collisions on a cushion of air
+
+Toy hover pucks, which have a small battery fan that lifts them on a film of air, make a cheap two-dimensional air table. Level the bench first, fence the edges with metre rules so nothing escapes, and film from directly above with a phone on a stand or a visualiser. Hold the target puck still until the moment the other one is launched at it, then let go.
+
+Play the clip back frame by frame, or load it into Tracker, and measure the velocities before and after. Momentum should be conserved separately along each direction; adding the momentum vectors head to tail before and after shows the total is nearly the same. Kinetic energy, by contrast, usually isn't, which is worth asking about.
+
+::: {.content-visible when-profile="plain"}
+:::: {.callout-tip .plain-terms collapse="true" icon="false"}
+## In plain terms
+
+**The idea.** Momentum has a direction, so in a 2D collision you have to keep track of it sideways and forwards separately. Add up the arrows before and after the collision, and the total arrow is the same.
+
+**Watch out for.** Students add speeds instead of vectors. The total speed after a glancing collision is usually different; only the vector sum is conserved.
+
+**Teaching it.** Film it from above, then pause the video and draw momentum arrows on the screen. Tip-to-tail on the board makes the 'same total' obvious.
+
+**Some numbers.** Two equal pucks: one at 2 m/s hits the other head-on but off-centre. They often leave at right angles, at about 1.4 m/s each, and $1.4^2 + 1.4^2 \approx 2^2$.
+
+[*AI has been used to help make this a readable and sensible summary for non-specialists.*]{.plain-terms-note}
+::::
+:::
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Two hover pucks or an air-hockey table
+-   Metre rules as barriers
+-   Phone or visualiser above the table
+-   Tracker video-analysis software
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}}
+
+KS4: {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+:::
+::::::
+:::::::
+
+**See also:** [Tracker](https://physlets.org/tracker/).
+
+### The train that turns its own track
+
+Fix a circle of toy train track to a board on a really free turntable (a lazy Susan with good bearings) and use a battery-powered engine, so that there are no trailing wires. With everything still, start the train. The train goes one way and the track goes the other. Stop the train, and the track stops as well. Put it into reverse and both change direction.
+
+Load the engine with some extra mass and repeat, or add mass round the rim of the board, and ask which will now turn faster.
+
+**Theory:** with almost no external torque, the total angular momentum has to stay at zero, so the train and track must have equal and opposite amounts. The one with the smaller moment of inertia turns faster. Spacecraft turn round in this way, without using any fuel: a motor spins up a heavy *reaction wheel* inside, and the whole craft rotates the other way.
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Battery-powered toy train and a circle of track
+-   Light board, and a turntable with very low friction
+-   Small masses and tape
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS4: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+:::
+::::::
+:::::::
+
+**Idea from:** [UPenn Demo Lab: Train Set](https://www.physics.upenn.edu/demolab/manumech/ma7.html).
+
+### The bat and the rotating stool
+
+Stand (carefully) on a turntable or sit on a well-oiled swivel chair, and swing a bat or a heavy book round horizontally. You turn the opposite way.
+
+**Theory:** Angular momentum is conserved: if the bat gains angular momentum one way, you must gain an equal amount the other way. The original book notes that "the result is not conducive to the maintenance of professorial dignity".
+
+::: {.content-visible when-profile="plain"}
+:::: {.callout-tip .plain-terms collapse="true" icon="false"}
+## In plain terms
+
+**The idea.** Angular momentum is the turning version of momentum. If nothing outside twists you, the total stays the same, so when you swing the bat one way, your body has to turn the other way to balance it out.
+
+**Watch out for.** Students expect you to stay still because you 'didn't push anything'. You pushed the bat, and the bat pushed you.
+
+**Teaching it.** Ask a student to predict which way you'll turn, then swing the bat. It's a nice link to the cat that rights itself when it falls.
+
+**Some numbers.** A 1 kg book swung at 3 rad/s on an arm of 0.6 m has an angular momentum of $mr^2\omega \approx 1.1$ kg m²/s. If your body's moment of inertia is about 1.5 kg m², you turn at about 0.7 rad/s, roughly a ninth of a turn per second.
+
+[*AI has been used to help make this a readable and sensible summary for non-specialists.*]{.plain-terms-note}
+::::
+:::
+
+**Safety:** Keep the space around clear.
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Swivel chair or rotating platform
+-   Bat, broom or heavy book
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS4: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+:::
+::::::
+:::::::
+
+**Idea from:** @sutton1938, demonstration M-172.
+
+### How to work up a swing
+
+Hang a heavy ball on a cord that runs up through a smooth hook in the ceiling and down to your hand. Start it swinging gently. Each time it passes through the bottom, pull the cord a few centimetres; at each end of its swing, let it back down. The amplitude grows rapidly. That's exactly how a child pumps a swing by standing up and crouching.
+
+![Pull in at the bottom, let out at the ends.](images/pumping-swing.png){fig-align="center" width="45%" fig-alt="The path of a pendulum bob whose string is shortened at the bottom of the swing and lengthened at the end."}
+
+**Theory:** Pulling the ball inwards at the bottom does work against the large tension there (its weight plus the centripetal force) and, by conservation of angular momentum, speeds it up. Letting it down at the ends costs little energy, because the tension there is small.
+
+::: {.content-visible when-profile="plain"}
+:::: {.callout-tip .plain-terms collapse="true" icon="false"}
+## In plain terms
+
+**The idea.** At the bottom of the swing the ball is moving fastest and the cord is tightest. Pulling it in there means doing work against a big force, which goes into extra speed. Letting it out at the ends, where the cord is slack, gives very little back, so each swing gains energy.
+
+**Watch out for.** Students think you 'push' a swing. Here, as on a real swing, you don't push at all: you change the length at the right moments.
+
+**Teaching it.** Ask how a child gets a swing going with no one pushing. Then show the cord, timing the pull to the bottom of each swing.
+
+**Some numbers.** Pull a 1 kg ball in by 3 cm where the tension is 15 N and you do about 0.45 J of work. Letting it down 3 cm at the ends, where the tension is about 7 N, gives back only 0.2 J, so each swing gains about 0.25 J.
+
+[*AI has been used to help make this a readable and sensible summary for non-specialists.*]{.plain-terms-note}
+::::
+:::
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Heavy ball or bob
+-   Long cord
+-   Smooth hook or ring high up
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}} {{< fa star >}}
+
+KS4: {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+:::
+::::::
+:::::::
+
+**Idea from:** @sutton1938, demonstration M-181.
+
+### Reliable sticky collisions with Velcro
+
+Instead of wax, Plasticine or pins and corks, glue strips of hook-and-loop fastener (Velcro) across the front of each trolley or glider, using a contact adhesive. As long as the centres of the two trolleys are lined up, they stick together on almost every collision, and they can be pulled apart and reused all lesson without any mess. It doesn't matter which trolley gets the hook side and which the loop side.
+
+**Theory:** In a perfectly inelastic collision the objects move off together. Momentum is conserved, $m_1u_1 + m_2u_2 = (m_1+m_2)v$, but kinetic energy is not: compare the kinetic energy before and after.
+
+::: {.content-visible when-profile="plain"}
+:::: {.callout-tip .plain-terms collapse="true" icon="false"}
+## In plain terms
+
+**The idea.** When two trolleys stick together, momentum is still shared out exactly, but some kinetic energy is lost to sound and heating in the Velcro. It's the clearest way to show that momentum and kinetic energy behave differently.
+
+**Watch out for.** Students assume energy must be conserved in the same way as momentum. Total energy is, but kinetic energy isn't.
+
+**Teaching it.** Measure speeds before and after with light gates, then work out momentum and kinetic energy side by side in two columns. The kinetic energy column 'goes wrong', which is the lesson.
+
+**Some numbers.** A 1 kg trolley at 0.6 m/s sticking to a stationary 1 kg trolley: they move off at 0.3 m/s. Momentum: 0.6 before, 0.6 after. Kinetic energy: 0.18 J before, 0.09 J after, so half is lost.
+
+[*AI has been used to help make this a readable and sensible summary for non-specialists.*]{.plain-terms-note}
+::::
+:::
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Dynamics trolleys or air-track gliders
+-   Self-adhesive hook-and-loop strips (or plain strips and contact adhesive)
+-   Light gates or motion sensor
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}} {{< fa star >}}
+
+KS4: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+:::
+::::::
+:::::::
+
+**Idea from:** *A Potpourri of Physics Teaching Ideas*, ed. Donna A. Berry (AAPT, 1987), a collection of notes from *The Physics Teacher*.
+
+### A balloon-powered lawn sprinkler
+
+A rotating lawn sprinkler is a lovely reaction motor, but it's messy indoors. Instead, fix an inflated balloon to the sprinkler's inlet pipe, holding the neck closed with a clothes peg, then let go of the peg. Air rushing out of the nozzles spins the sprinkler round, a little like a set of bagpipes.
+
+**Theory:** Each nozzle pushes air out backwards, so by Newton's third law the air pushes the nozzle forwards, and the arms turn. The same principle drives rockets and jet engines.
+
+::: {.content-visible when-profile="plain"}
+:::: {.callout-tip .plain-terms collapse="true" icon="false"}
+## In plain terms
+
+**The idea.** Each arm of the sprinkler squirts air out sideways. The air is pushed one way, so the arm is pushed the other way, and with arms facing opposite directions, the whole thing spins.
+
+**Watch out for.** Students think the air 'pushes on the room'. The force is between the nozzle and the air leaving it.
+
+**Teaching it.** Ask which way it will spin before letting go. Then link it to the garden sprinkler and to a rocket.
+
+**Some numbers.** Air leaving a nozzle of area 10 mm² at 20 m/s gives a thrust of about $\rho A v^2 \approx 1.2 \times 10^{-5} \times 400 \approx 5$ mN per nozzle: tiny, but enough on a free-spinning bearing.
+
+[*AI has been used to help make this a readable and sensible summary for non-specialists.*]{.plain-terms-note}
+::::
+:::
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Rotating lawn sprinkler (plastic, with low friction)
+-   Balloon
+-   Clothes peg
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS4: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS5: {{< fa star >}} {{< fa star >}}
+
+:::
+::::::
+:::::::
+
+**Idea from:** *Physics Ideas and Experiments*, compiled by Randal Henly (ASE, 2006), a collection of notes from *School Science Review* (note by Alan Ward).
+
+### The soap-bubble motor
+
+Make a hole about 3 cm from the rim of a yoghurt pot, dip the inverted pot in strong washing-up liquid and blow a big bubble hanging from it through a pea-shooter pushed into the hole. Keep a thumb over the hole, then hang the pot from one end of a stiff wire arm balanced on a pivot (a counterweight on the other end), with the hole pointing along the direction of rotation. Let go: as air escapes from the bubble through the hole, the arm turns.
+
+**Theory:** The surface tension of the bubble squeezes the air inside, so it is at slightly higher pressure than the room. As it escapes through the hole it pushes the pot the other way, like a gentle jet engine.
+
+::: {.content-visible when-profile="plain"}
+:::: {.callout-tip .plain-terms collapse="true" icon="false"}
+## In plain terms
+
+**The idea.** A soap bubble's skin is stretched, like a balloon, so it squeezes the air inside to slightly above room pressure. When the air escapes through the hole, it pushes the pot the other way, and the arm turns.
+
+**Watch out for.** Students think the bubble is 'empty' or at the same pressure as the room. The fact that a bubble shrinks when you open the hole shows the air inside is squeezed.
+
+**Teaching it.** Show a bubble shrinking on the end of a straw first, then add the motor. Ask students where the push comes from.
+
+**Some numbers.** Inside a 10 cm bubble the pressure is only about $4\gamma/r = 4 \times 0.025 / 0.05 = 2$ Pa above the room. That's about one fifty-thousandth of atmospheric pressure, yet it turns the arm.
+
+[*AI has been used to help make this a readable and sensible summary for non-specialists.*]{.plain-terms-note}
+::::
+:::
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Yoghurt pot with a 1 cm hole near the rim
+-   Pea-shooter or straw
+-   Strong washing-up liquid
+-   Stiff wire arm, counterweight and a pivot (an upturned bottle works)
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS4: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS5: {{< fa star >}} {{< fa star >}}
+
+:::
+::::::
+:::::::
+
+**Idea from:** *Physics Ideas and Experiments*, compiled by Randal Henly (ASE, 2006), a collection of notes from *School Science Review* (note by Alan Ward).
+
+### Strange collisions: a cart carrying water
+
+Push a spring-buffered dynamics trolley into a wall and watch it rebound. Then fix a half-full bottle of water on top and push it in the same way. It hardly bounces at all.
+
+**Theory:** In the second collision the water sloshes forward, and keeps moving after the trolley has stopped. Its kinetic energy goes into turbulence and heating rather than being returned by the spring, so the collision is much less elastic. Fuel sloshing in tankers is a real problem for the same reason.
+
+::: {.content-visible when-profile="plain"}
+:::: {.callout-tip .plain-terms collapse="true" icon="false"}
+## In plain terms
+
+**The idea.** When the trolley hits the wall and stops, the water inside carries on moving and sloshes against the end of the bottle. Its kinetic energy goes into swirling and warming the water instead of being returned by the spring, so the trolley hardly bounces.
+
+**Watch out for.** Students think the extra mass is why it doesn't bounce. Try the same mass of solid (clay, or a full bottle with no air gap) and it bounces well.
+
+**Teaching it.** Do the empty and half-full bottle runs side by side and ask why they differ. A completely full bottle as a third run nails the explanation.
+
+**Some numbers.** If half the trolley's 1 J of kinetic energy is in 0.5 kg of sloshing water and it all turns into heat, the water warms up by about $0.5 / (0.5 \times 4200) \approx 0.0002$ °C, far too little to measure.
+
+[*AI has been used to help make this a readable and sensible summary for non-specialists.*]{.plain-terms-note}
+::::
+:::
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Two dynamics trolleys with spring plungers
+-   Plastic bottle half full of water
+-   Tape
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS4: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+:::
+::::::
+:::::::
+
+**Idea from:** George Amann, *Exploring Physics in the Classroom: an AAPT/PTRA Manual* (AAPT, 2005).
+
+
+### How hard does it hit the floor?
+
+Drop a ball of Plasticine onto a kitchen balance and watch the reading flick up to far more than the ball's weight. For a better measurement, make a light hinged 'table' held up against a stop by a spring balance, and balance a small steel 'signal' ball on its edge. Adjust the spring balance tension, then drop the Plasticine onto the table from various heights until the table just jolts away from the stop and the signal ball falls off. The spring balance reading then tells you the force of impact.
+
+**Theory:** The Plasticine is stopped in a very short time, so its change of momentum needs a large force: $F = \Delta(mv)/\Delta t$. Dropping it from higher means more momentum to lose and a bigger force. It's the physics of crumple zones, airbags and bending your knees when you land.
+
+::: {.content-visible when-profile="plain"}
+:::: {.callout-tip .plain-terms collapse="true" icon="false"}
+## In plain terms
+
+**The idea.** Stopping a falling object quickly takes a big force, much bigger than its weight. The quicker it stops and the faster it was going, the harder it hits.
+
+**Watch out for.** Students think the balance is showing the ball's weight. While it's being stopped, the force is much larger.
+
+**Teaching it.** Drop it on the kitchen balance first and ask why the reading jumps. Then ask how padding would change it.
+
+**Some numbers.** A 200 g ball falling 1 m hits at 4.4 m/s; if it stops in 0.01 s, the average force is about 90 N, nearly 50 times its weight.
+
+[*AI has been used to help make this a readable and sensible summary for non-specialists.*]{.plain-terms-note}
+::::
+:::
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Ball of Plasticine (about 200 g)
+-   Kitchen balance
+-   For the full version: light wooden board, hooks, two steel rods, a demonstration spring balance and a small steel ball
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS4: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}}
+:::
+::::::
+:::::::
+
+**Adapted from:** *Nuffield Physics: Guide to Experiments IV* (Nuffield Foundation), experiment 34.
+
+### Collisions with magnetic bumpers
+
+Tape strong horseshoe (or neodymium) magnets to the ends of two dynamics trolleys so that like poles face each other. Roll one trolley at the other, or push them towards each other: they bounce apart without ever touching. Try different speeds, and different masses on the trolleys.
+
+**Theory:** The magnets act as perfect springs: the force builds up as the trolleys get close and pushes them apart again with almost no energy lost, so the collisions are very nearly elastic. Momentum is conserved because the two trolleys always push each other with equal and opposite forces (Newton's third law).
+
+::: {.content-visible when-profile="plain"}
+:::: {.callout-tip .plain-terms collapse="true" icon="false"}
+## In plain terms
+
+**The idea.** The trolleys collide without touching: the magnets push them apart. Their total momentum is the same before and after.
+
+**Watch out for.** Students think a collision needs contact. All collisions are really forces acting at a short distance.
+
+**Teaching it.** Roll one trolley at a stationary one of the same mass: they swap velocities. Ask why.
+
+**Some numbers.** In an elastic collision between equal masses, the moving one stops dead and the other moves off with its speed.
+
+[*AI has been used to help make this a readable and sensible summary for non-specialists.*]{.plain-terms-note}
+::::
+:::
+
+**Safety:** Neodymium magnets snap together hard. Keep fingers clear and keep them away from phones and cards.
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Two dynamics trolleys
+-   Two strong magnets
+-   Tape
+-   Runway
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS4: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}}
+:::
+::::::
+:::::::
+
+**Adapted from:** *Nuffield Physics: Guide to Experiments IV* (Nuffield Foundation), experiment 52.
+
+### Collisions with coins on a visualiser
+
+Coins make cheap, flat, low-friction pucks, and a visualiser or a phone clamped overhead puts their collisions on the board for everyone. Flick one coin into a stationary one of the same kind, and the familiar results appear: a head-on hit stops the striker dead, and a glancing hit sends the two coins off at roughly right angles.
+
+Then mix the coins. A small coin flicked at a large one bounces back; a large coin flicked at a small one carries on forwards behind it. Stack two coins and tape them together to double the mass. Rovšek and Žigon used euro coins of four different sizes with 10- and 11-year-olds and showed that even though the collision itself is over in an instant, you can reconstruct what happened from where the coins started and where they ended up: mark the positions before and after on paper and join the dots [@rovsek2021].
+
+With older students, measure the distances slid after the collision. Each coin decelerates at the same rate on the same surface, so the distance is proportional to the speed squared, which lets students test momentum conservation with nothing but a ruler.
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   A selection of coins of different sizes
+-   Smooth, flat surface (glass, laminate or a sheet of card)
+-   Visualiser or phone on a clamp
+-   Paper and pencil for marking positions
+-   Ruler
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS4: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS5: {{< fa star >}} {{< fa star >}}
+:::
+::::::
+:::::::
+
+**Idea from:** Barbara Rovšek and Sašo Žigon, "Collisions of Coins", *The Physics Teacher* [@rovsek2021].
+
+### Practicum: The jumping frame
+
+This is a *practicum* (see *Exploratories and practicums* in the Scientific Enquiry chapter): the whole class must agree on one prediction, and you pick who explains it.
+
+**The challenge:** Two trolleys of different masses sit inside a light frame on rollers, pushed together against a spring. When the spring is released they fly apart and stick (with Velcro) to the ends of the frame. Predict how far, and in which direction, the frame moves, marked by a felt pen on paper.
+
+![The jumping frame.](images/jumping-frame.png){fig-align="center" width="75%" fig-alt="Two carts of unequal mass pushed together against a spring inside a light frame on rollers, with equal gaps to each end of the frame; a felt pen on the frame marks its movement."}
+
+**What the class may measure:** The masses of the two trolleys and of the frame, and the gap between each trolley and its end of the frame (made equal).
+
+**Theory:** No external horizontal force acts, so the centre of mass of the whole system stays still. If each trolley moves a distance $g$ relative to the frame, the frame moves $\Delta = g\,(m_1 - m_2)/(M + m_1 + m_2)$, in the direction the lighter trolley went.
+
+::: {.content-visible when-profile="plain"}
+:::: {.callout-tip .plain-terms collapse="true" icon="false"}
+## In plain terms
+
+**The idea.** When the spring pushes the trolleys apart, nothing outside the frame pushes on the system, so its balance point (centre of mass) can't move. If a heavier trolley goes one way and a lighter one the other, the frame must slide a little to keep the balance point still.
+
+**Watch out for.** Students expect the frame to stay still because 'nothing hit it'. The trolleys hit its ends at different times, giving it a nudge.
+
+**Teaching it.** Let groups predict which way and how far the frame moves before releasing it. The pen line gives a clean measurement to compare.
+
+**Some numbers.** With trolleys of 1.5 kg and 1.0 kg, a 0.5 kg frame and gaps of 20 cm, the frame moves $\Delta = 20 \times (1.5-1.0)/(0.5+2.5) \approx 3.3$ cm.
+
+[*AI has been used to help make this a readable and sensible summary for non-specialists.*]{.plain-terms-note}
+::::
+:::
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Light low-friction frame
+-   Two trolleys, one spring-loaded
+-   Velcro
+-   Bricks or masses to make the trolleys unequal
+-   Felt-tip pen and paper
+-   Metre rule and balance
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}}
+
+KS4: {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+:::
+::::::
+:::::::
+
+**Idea from:** George Amann, *Exploring Physics in the Classroom: an AAPT/PTRA Manual* (AAPT, 2005); practicum developed by Jon Barber and Hank Ryan.

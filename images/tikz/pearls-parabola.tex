@@ -1,0 +1,11 @@
+\documentclass[tikz,border=6pt]{standalone}
+\usepackage[T1]{fontenc}\usepackage{helvet}\renewcommand{\familydefault}{\sfdefault}
+\input{stickstyle.tex}
+\begin{document}
+\begin{tikzpicture}
+\draw[ln,fill=ptgrey!30] (-1.2,-0.12) rectangle (-0.1,0.12); \draw[dsh,draw=ptblue,domain=0:4.3,samples=40] plot (\x,{-0.2*\x*\x});
+\foreach \k in {0,...,4}{\shade[ball color=ptblue!50] (\k,{-0.2*\k*\k}) circle (0.12);} \foreach \k in {1,...,4} \draw[hair,draw=ptgrey] (\k,0.35) -- (\k,{-0.2*\k*\k+0.15});
+\foreach \k in {0,...,3} \draw[dim] (\k,0.45) -- (\k+1,0.45); \node[s] at (2,0.75) {equal steps sideways};
+\foreach \k/\n in {1/1,2/3,3/5,4/7}{\draw[hair,draw=ptgrey] ({\k-0.15},{-0.2*\k*\k}) -- (-1.55,{-0.2*\k*\k}); \draw[dim,draw=ptred] (-1.45,{-0.2*(\k-1)*(\k-1)}) -- (-1.45,{-0.2*\k*\k}); } \node[s,text=ptred,anchor=east] at (-1.6,-0.08) {1}; \node[s,text=ptred,anchor=east] at (-1.6,-0.5) {3}; \node[s,text=ptred,anchor=east] at (-1.6,-1.3) {5}; \node[s,text=ptred,anchor=east] at (-1.6,-2.5) {7};
+\end{tikzpicture}
+\end{document}

@@ -1,0 +1,10 @@
+\documentclass[tikz,border=6pt]{standalone}
+\usepackage[T1]{fontenc}\usepackage{helvet}\renewcommand{\familydefault}{\sfdefault}
+\input{stickstyle.tex}
+\begin{document}
+\begin{tikzpicture}
+\foreach \x/\t in {0/{room temperature},4.6/{hot}}{\begin{scope}[xshift=\x cm]\draw[ln,fill=ptgrey!50] (-0.5,-0.5) rectangle (0,0.5); \node[s] at (1.4,-1.4) {\t};\end{scope}}
+\fill[orange!55] (0,0) rectangle (3,0.14); \fill[ptgrey!80!ink] (0,-0.14) rectangle (3,0); \draw[hair] (0,-0.14) rectangle (3,0.14); \node[s] at (1.5,0.35) {brass}; \node[s] at (1.5,-0.38) {iron};
+\begin{scope}[xshift=4.6cm]\draw[line width=4pt,draw=orange!55] (0,0.07) arc[start angle=90,end angle=48,radius=4.07]; \draw[line width=4pt,draw=ptgrey!80!ink] (0,-0.07) arc[start angle=90,end angle=48,radius=3.93]; \node[s,anchor=west] at (1.6,0.45) {brass expands more,\\so it's on the outside};\end{scope}
+\end{tikzpicture}
+\end{document}

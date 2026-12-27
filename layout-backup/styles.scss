@@ -1,0 +1,67 @@
+/*-- scss:defaults --*/
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono&display=swap');
+
+$font-family-sans-serif: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+$font-family-monospace: "JetBrains Mono", SFMono-Regular, Menlo, monospace;
+$font-size-root: 16px;
+$line-height-base: 1.65;
+$headings-font-weight: 650;
+
+$primary: #2563eb;
+$link-color: $primary;
+$callout-color-note: $primary;
+
+/*-- scss:rules --*/
+
+// Headings: documentation-style section breaks
+h2 {
+  margin-top: 2.5rem;
+  padding-bottom: 0.35rem;
+  border-bottom: 1px solid rgba(127, 127, 127, 0.25);
+}
+h3 { margin-top: 2rem; }
+
+// Sidebar: part titles as small caps labels, tighter chapter list
+.sidebar-navigation .sidebar-item-section > .sidebar-item-container .sidebar-item-text {
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  opacity: 0.75;
+}
+.sidebar-navigation .sidebar-link { padding-top: 0.15rem; padding-bottom: 0.15rem; }
+.sidebar-navigation .sidebar-link.active .menu-text { font-weight: 600; }
+
+// Right-hand "On this page" table of contents
+#TOC .nav-link.active { font-weight: 600; }
+
+// Callouts, including the collapsible Practical Info boxes
+.callout {
+  border-radius: 8px;
+  border-left-width: 4px !important;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.06);
+}
+.callout .callout-header { font-weight: 600; }
+.callout .columns { gap: 0.5rem; }
+
+// Figures
+.figure img, p > img, .quarto-figure img {
+  border-radius: 6px;
+}
+
+// Embedded videos
+.quarto-video { margin: 1.25rem 0; border-radius: 8px; overflow: hidden; }
+
+// Tables
+table { font-size: 0.92rem; }
+
+.unverified {
+  display: block;
+  background: #fff7e6;
+  border-left: 4px solid #f59e0b;
+  padding: 0.5rem 0.8rem;
+  border-radius: 6px;
+  font-size: 0.95em;
+  margin: 0.5rem 0;
+}

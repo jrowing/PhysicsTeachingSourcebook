@@ -1,0 +1,17 @@
+\documentclass[tikz,border=6pt]{standalone}
+\usepackage[T1]{fontenc}\usepackage{helvet}\renewcommand{\familydefault}{\sfdefault}
+\input{stickstyle.tex}
+\begin{document}
+\begin{tikzpicture}
+\draw[stick,line width=3pt,draw=ptgrey!70!ink] (-2.2,1) -- (2.2,1); \draw[stick,line width=3pt,draw=ptgrey!70!ink] (0,1) -- (0,0);
+\fill[ptblue!12] (-2.2,1) ++(-1.15,0) circle (1.15); \draw[ptblue,line width=1.4pt] (-3.35,1) circle (1.15);
+\fill[ptblue!12] (2.55,1) circle (0.4); \draw[ptblue,line width=1.4pt] (2.55,1) circle (0.4);
+\foreach \x in {-1.2,1.2} \draw[ink,line width=1.6pt] (\x,0.75) -- (\x,1.25);
+\draw[ink,line width=1.6pt] (-0.25,0.2) -- (0.25,0.2);
+\node[lbl,font=\scriptsize] at (-1.2,1.55) {clip}; \node[lbl,font=\scriptsize] at (1.2,1.55) {clip}; \node[lbl,font=\scriptsize,anchor=west] at (0.35,0.2) {clip (closed)};
+\draw[ptred,line width=1.6pt,-{Stealth[length=6pt]}] (1.8,1.35) -- (0.6,1.35);
+\node[lbl,font=\scriptsize,align=center] at (-3.35,-0.55) {big bubble:\\ lower pressure, grows};
+\node[lbl,font=\scriptsize,align=center] at (2.6,-0.15) {small bubble:\\ higher pressure, shrinks};
+\node[lbl,font=\scriptsize] at (0,2.7) {\(\Delta p = 4T/r\): smaller \(r\), bigger pressure};
+\end{tikzpicture}
+\end{document}

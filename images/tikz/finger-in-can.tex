@@ -1,0 +1,10 @@
+\documentclass[tikz,border=6pt]{standalone}
+\usepackage[T1]{fontenc}\usepackage{helvet}\renewcommand{\familydefault}{\sfdefault}
+\input{stickstyle.tex}
+\begin{document}
+\begin{tikzpicture}
+\draw[ln,fill=yellow!35,rotate=-6] (-2.8,1.0) rectangle (2.8,1.14); \draw[ln,fill=ptgrey!50] (0,1.0) -- (-0.35,0) -- (0.35,0) -- cycle; \draw[ln] (-3.2,0) -- (3.2,0);
+\begin{scope}[rotate=-6]\foreach \x in {-2.2,2.2}{\fill[ptblue!25] (\x-0.45,1.14) rectangle (\x+0.45,2.0); \draw[ln] (\x-0.45,2.35) -- (\x-0.45,1.14) -- (\x+0.45,1.14) -- (\x+0.45,2.35);}\end{scope}
+\draw[line width=8pt,draw=orange!50,line cap=round] (2.4,3.0) -- (2.4,1.45); \draw[force] (3.15,2.0) -- (3.15,1.1); \draw[motion,line width=1.1pt] (2.4,1.3) -- (2.4,1.95); \node[s,anchor=west] at (3.3,1.6) {water is pushed\\down, so this\\side sinks}; \node[s,anchor=east] at (2.2,2.75) {finger, not\\touching the can};
+\end{tikzpicture}
+\end{document}

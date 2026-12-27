@@ -1,0 +1,5064 @@
+[
+ {
+  "id": "abbott2016",
+  "type": "article-journal",
+  "title": "Observation of Gravitational Waves from a Binary Black Hole Merger",
+  "author": [
+   {
+    "family": "Abbott",
+    "given": "B. P."
+   },
+   {
+    "literal": "others"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2016
+    ]
+   ]
+  },
+  "container-title": "Physical Review Letters",
+  "volume": "116",
+  "page": "061102",
+  "DOI": "10.1103/PhysRevLett.116.061102"
+ },
+ {
+  "id": "ahf_slotin",
+  "type": "webpage",
+  "title": "The Death of Louis Slotin",
+  "author": [
+   {
+    "literal": "Atomic Heritage Foundation"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2024
+    ]
+   ]
+  },
+  "URL": "https://ahf.nuclearmuseum.org/ahf/article/death-louis-slotin"
+ },
+ {
+  "id": "aip_helgoland",
+  "type": "webpage",
+  "title": "What Happened on Helgoland?",
+  "author": [
+   {
+    "literal": "American Institute of Physics"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2025
+    ]
+   ]
+  },
+  "URL": "https://www.aip.org/history/what-happened-on-helgoland"
+ },
+ {
+  "id": "allen1938",
+  "type": "article-journal",
+  "title": "Flow of Liquid Helium II",
+  "author": [
+   {
+    "family": "Allen",
+    "given": "J. F."
+   },
+   {
+    "family": "Misener",
+    "given": "A. D."
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     1938
+    ]
+   ]
+  },
+  "container-title": "Nature",
+  "volume": "141",
+  "page": "75",
+  "DOI": "10.1038/141075a0"
+ },
+ {
+  "id": "aps_fission",
+  "type": "webpage",
+  "title": "December 1938: Discovery of Nuclear Fission",
+  "author": [
+   {
+    "literal": "APS News"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2007
+    ]
+   ]
+  },
+  "publisher": "American Physical Society",
+  "URL": "https://www.aps.org/apsnews/2007/12/december-1938-discovery-nuclear-fission"
+ },
+ {
+  "id": "aps_goddard_nyt",
+  "type": "webpage",
+  "title": "New York Times to NASA: You're Right, Rockets DO Work in Space",
+  "author": [
+   {
+    "literal": "Popular Science"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2009
+    ]
+   ]
+  },
+  "URL": "https://www.popsci.com/military-aviation-amp-space/article/2009-07/new-york-times-nasa-youre-right-rockets-do-work-space"
+ },
+ {
+  "id": "aps_heisenberg",
+  "type": "webpage",
+  "title": "June/July 1925: Werner Heisenberg pioneers quantum mechanics",
+  "author": [
+   {
+    "literal": "APS News"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2025
+    ]
+   ]
+  },
+  "publisher": "American Physical Society",
+  "URL": "https://www.aps.org/apsnews/2025/07/werner-heisenberg-pioneers-quantum-mechanics"
+ },
+ {
+  "id": "aps_holmdel",
+  "type": "webpage",
+  "title": "Historic Site: Holmdel Horn Antenna",
+  "author": [
+   {
+    "literal": "American Physical Society"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2008
+    ]
+   ]
+  },
+  "URL": "https://www.aps.org/funding-recognition/historic-sites/holmdel-horn-antenna"
+ },
+ {
+  "id": "aps_joule",
+  "type": "webpage",
+  "title": "December 1840: Joule's Abstract on Converting Mechanical Power Into Heat",
+  "author": [
+   {
+    "literal": "APS News"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2009
+    ]
+   ]
+  },
+  "publisher": "American Physical Society",
+  "URL": "https://www.aps.org/apsnews/2009/12/joule-abstract-converting-mechanical-heat"
+ },
+ {
+  "id": "aps_millikan",
+  "type": "webpage",
+  "title": "August, 1913: Robert Millikan Reports His Oil Drop Results",
+  "author": [
+   {
+    "literal": "APS News"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2006
+    ]
+   ]
+  },
+  "publisher": "American Physical Society",
+  "URL": "https://www.aps.org/publications/apsnews/200608/history.cfm"
+ },
+ {
+  "id": "aps_nrays",
+  "type": "webpage",
+  "title": "September 1904: Robert Wood Debunks N-rays",
+  "author": [
+   {
+    "literal": "APS News"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2007
+    ]
+   ]
+  },
+  "publisher": "American Physical Society",
+  "URL": "https://www.aps.org/apsnews/2007/08/robert-wood-debunks-nrays"
+ },
+ {
+  "id": "aps_reynolds",
+  "type": "webpage",
+  "title": "March 15, 1883: Osborne Reynolds Proposes the Reynolds Number",
+  "author": [
+   {
+    "literal": "APS News"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2020
+    ]
+   ]
+  },
+  "publisher": "American Physical Society",
+  "URL": "https://www.aps.org/apsnews/2020/03/this-month-in-physics-history"
+ },
+ {
+  "id": "aps_rubin",
+  "type": "webpage",
+  "title": "June 1980: Vera Rubin Publishes Paper Hinting at Dark Matter",
+  "author": [
+   {
+    "family": "Joosse",
+    "given": "Tess"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2023
+    ]
+   ]
+  },
+  "publisher": "APS News",
+  "URL": "https://www.aps.org/apsnews/2023/05/vera-rubin-paper-dark-matter"
+ },
+ {
+  "id": "aps_slotin",
+  "type": "webpage",
+  "title": "May 21, 1946: Louis Slotin Becomes Second Victim of \"Demon Core\"",
+  "author": [
+   {
+    "literal": "APS News"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2014
+    ]
+   ]
+  },
+  "publisher": "American Physical Society",
+  "URL": "https://aps.org/apsnews/2014/05/slotin"
+ },
+ {
+  "id": "arute2019",
+  "type": "article-journal",
+  "title": "Quantum Supremacy Using a Programmable Superconducting Processor",
+  "author": [
+   {
+    "family": "Arute",
+    "given": "Frank"
+   },
+   {
+    "literal": "others"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2019
+    ]
+   ]
+  },
+  "container-title": "Nature",
+  "volume": "574",
+  "page": "505–510",
+  "DOI": "10.1038/s41586-019-1666-5"
+ },
+ {
+  "id": "astronomy_green",
+  "type": "webpage",
+  "title": "Why are there no green stars?",
+  "author": [
+   {
+    "literal": "Astronomy Magazine"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2024
+    ]
+   ]
+  },
+  "URL": "https://www.astronomy.com/science/why-are-there-no-green-stars-2/"
+ },
+ {
+  "id": "autumn2000",
+  "type": "article-journal",
+  "title": "Adhesive force of a single gecko foot-hair",
+  "author": [
+   {
+    "family": "Autumn",
+    "given": "Kellar"
+   },
+   {
+    "literal": "others"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2000
+    ]
+   ]
+  },
+  "container-title": "Nature",
+  "volume": "405",
+  "page": "681–685",
+  "DOI": "10.1038/35015073"
+ },
+ {
+  "id": "becquerel1896",
+  "type": "article-journal",
+  "title": "Sur les radiations émises par phosphorescence",
+  "author": [
+   {
+    "family": "Becquerel",
+    "given": "Henri"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     1896
+    ]
+   ]
+  },
+  "container-title": "Comptes Rendus de l'Académie des Sciences",
+  "volume": "122",
+  "page": "420–421"
+ },
+ {
+  "id": "bed_wiki",
+  "type": "webpage",
+  "title": "Banana equivalent dose",
+  "author": [
+   {
+    "literal": "Wikipedia"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2025
+    ]
+   ]
+  },
+  "URL": "https://en.wikipedia.org/wiki/Banana_equivalent_dose"
+ },
+ {
+  "id": "billah1991",
+  "type": "article-journal",
+  "title": "Resonance, Tacoma Narrows Bridge Failure, and Undergraduate Physics Textbooks",
+  "author": [
+   {
+    "family": "Billah",
+    "given": "K. Yusuf"
+   },
+   {
+    "family": "Scanlan",
+    "given": "Robert H."
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     1991
+    ]
+   ]
+  },
+  "container-title": "American Journal of Physics",
+  "volume": "59",
+  "page": "118–124",
+  "DOI": "10.1119/1.16590"
+ },
+ {
+  "id": "block2006",
+  "type": "article-journal",
+  "title": "As Hangs the Flexible Line: Equilibrium of Masonry Arches",
+  "author": [
+   {
+    "family": "Block",
+    "given": "Philippe"
+   },
+   {
+    "family": "DeJong",
+    "given": "Matt"
+   },
+   {
+    "family": "Ochsendorf",
+    "given": "John"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2006
+    ]
+   ]
+  },
+  "container-title": "Nexus Network Journal",
+  "volume": "8",
+  "page": "13–24",
+  "DOI": "10.1007/s00004-006-0015-9"
+ },
+ {
+  "id": "bohr1913",
+  "type": "article-journal",
+  "title": "On the Constitution of Atoms and Molecules",
+  "author": [
+   {
+    "family": "Bohr",
+    "given": "Niels"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     1913
+    ]
+   ]
+  },
+  "container-title": "Philosophical Magazine",
+  "volume": "26",
+  "page": "1–25",
+  "DOI": "10.1080/14786441308634955"
+ },
+ {
+  "id": "boltwood1907",
+  "type": "article-journal",
+  "title": "On the Ultimate Disintegration Products of the Radio-active Elements",
+  "author": [
+   {
+    "family": "Boltwood",
+    "given": "Bertram B."
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     1907
+    ]
+   ]
+  },
+  "container-title": "American Journal of Science",
+  "volume": "23",
+  "page": "77–88"
+ },
+ {
+  "id": "boyajian2016",
+  "type": "article-journal",
+  "title": "Planet Hunters IX. KIC 8462852 – where's the flux?",
+  "author": [
+   {
+    "family": "Boyajian",
+    "given": "T. S."
+   },
+   {
+    "literal": "others"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2016
+    ]
+   ]
+  },
+  "container-title": "Monthly Notices of the Royal Astronomical Society",
+  "volume": "457",
+  "page": "3988–4004",
+  "DOI": "10.1093/mnras/stw218"
+ },
+ {
+  "id": "boyle1662",
+  "type": "book",
+  "title": "A Defence of the Doctrine Touching the Spring and Weight of the Air",
+  "author": [
+   {
+    "family": "Boyle",
+    "given": "Robert"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     1662
+    ]
+   ]
+  },
+  "publisher": "Thomas Robinson, Oxford"
+ },
+ {
+  "id": "britannica_arch",
+  "type": "webpage",
+  "title": "Arch (architecture)",
+  "author": [
+   {
+    "literal": "Encyclopædia Britannica"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2024
+    ]
+   ]
+  },
+  "URL": "https://britannica.com/technology/arch-architecture"
+ },
+ {
+  "id": "britannica_geoid",
+  "type": "webpage",
+  "title": "Geoid: The introduction of triangulation",
+  "author": [
+   {
+    "literal": "Encyclopaedia Britannica"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2024
+    ]
+   ]
+  },
+  "URL": "https://www.britannica.com/science/geoid/The-introduction-of-triangulation"
+ },
+ {
+  "id": "britannica_solids",
+  "type": "webpage",
+  "title": "Mechanics of solids: History",
+  "author": [
+   {
+    "literal": "Encyclopædia Britannica"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2024
+    ]
+   ]
+  },
+  "URL": "https://www.britannica.com/science/mechanics-of-solids/History"
+ },
+ {
+  "id": "brock_forces",
+  "type": "webpage",
+  "title": "Stories from Physics 2: Forces and Motion",
+  "author": [
+   {
+    "family": "Brock",
+    "given": "Richard"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2019
+    ]
+   ]
+  },
+  "publisher": "Institute of Physics",
+  "URL": "https://spark.iop.org/sites/default/files/media/documents/IOP%20Stories%20from%20Physics%20forces-motion%5Bweb%5D_0.pdf"
+ },
+ {
+  "id": "brock_quantum",
+  "type": "webpage",
+  "title": "Stories from Physics 8: Quantum, Nuclear and Particle Physics",
+  "author": [
+   {
+    "family": "Brock",
+    "given": "Richard"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2021
+    ]
+   ]
+  },
+  "publisher": "Institute of Physics",
+  "URL": "https://spark.iop.org/sites/default/files/media/documents/StoriesfromPhysicsQuantumNuclearParticlePhysics.pdf"
+ },
+ {
+  "id": "brock_waves",
+  "type": "webpage",
+  "title": "Stories from Physics 4: Waves: Light, Sound and Other Oscillations",
+  "author": [
+   {
+    "family": "Brock",
+    "given": "Richard"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2020
+    ]
+   ]
+  },
+  "publisher": "Institute of Physics",
+  "URL": "https://spark.iop.org/sites/default/files/media/documents/Stories%20from%20Physics_Waves_21_04_2020_web.pdf"
+ },
+ {
+  "id": "brownlee_pascal",
+  "type": "webpage",
+  "title": "Learning to Contain Underground Nuclear Explosions",
+  "author": [
+   {
+    "family": "Brownlee",
+    "given": "Robert R."
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2002
+    ]
+   ]
+  },
+  "publisher": "Nuclear Weapon Archive",
+  "URL": "https://nuclearweaponarchive.org/Usa/Tests/Brownlee.html"
+ },
+ {
+  "id": "carlson2013",
+  "type": "book",
+  "title": "Tesla: Inventor of the Electrical Age",
+  "author": [
+   {
+    "family": "Carlson",
+    "given": "W. Bernard"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2013
+    ]
+   ]
+  },
+  "publisher": "Princeton University Press"
+ },
+ {
+  "id": "cavendish1798",
+  "type": "article-journal",
+  "title": "Experiments to Determine the Density of the Earth",
+  "author": [
+   {
+    "family": "Cavendish",
+    "given": "Henry"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     1798
+    ]
+   ]
+  },
+  "container-title": "Philosophical Transactions of the Royal Society of London",
+  "volume": "88",
+  "page": "469–526",
+  "DOI": "10.1098/rstl.1798.0022"
+ },
+ {
+  "id": "centauri_manhole",
+  "type": "webpage",
+  "title": "A Manhole Cover Beyond the Solar System?",
+  "author": [
+   {
+    "family": "Gilster",
+    "given": "Paul"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2025
+    ]
+   ]
+  },
+  "publisher": "Centauri Dreams",
+  "URL": "https://centauri-dreams.org/2025/01/07/a-manhole-cover-beyond-the-solar-system"
+ },
+ {
+  "id": "chadwick1932",
+  "type": "article-journal",
+  "title": "Possible Existence of a Neutron",
+  "author": [
+   {
+    "family": "Chadwick",
+    "given": "J."
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     1932
+    ]
+   ]
+  },
+  "container-title": "Nature",
+  "volume": "129",
+  "page": "312",
+  "DOI": "10.1038/129312a0"
+ },
+ {
+  "id": "chang2004",
+  "type": "book",
+  "title": "Inventing Temperature: Measurement and Scientific Progress",
+  "author": [
+   {
+    "family": "Chang",
+    "given": "Hasok"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2004
+    ]
+   ]
+  },
+  "publisher": "Oxford University Press"
+ },
+ {
+  "id": "cnrs_mars",
+  "type": "webpage",
+  "title": "Electric discharges detected on Mars for the first time",
+  "author": [
+   {
+    "literal": "CNRS"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2025
+    ]
+   ]
+  },
+  "URL": "https://www.cnrs.fr/en/press/electric-discharges-detected-mars-first-time"
+ },
+ {
+  "id": "cohen1990",
+  "type": "book",
+  "title": "Benjamin Franklin's Science",
+  "author": [
+   {
+    "family": "Cohen",
+    "given": "I. Bernard"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     1990
+    ]
+   ]
+  },
+  "publisher": "Harvard University Press"
+ },
+ {
+  "id": "colladon_lfw",
+  "type": "webpage",
+  "title": "Colladon's 'light jet' predates Tyndall's 'light pipe'",
+  "author": [
+   {
+    "family": "Hecht",
+    "given": "Jeff"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2006
+    ]
+   ]
+  },
+  "publisher": "Laser Focus World",
+  "URL": "https://www.laserfocusworld.com/home/article/16546267/colladons-light-jet-predates-tyndalls-light-pipe"
+ },
+ {
+  "id": "coulomb1785",
+  "type": "article-journal",
+  "title": "Premier mémoire sur l'électricité et le magnétisme",
+  "author": [
+   {
+    "family": "Coulomb",
+    "given": "Charles-Augustin de"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     1785
+    ]
+   ]
+  },
+  "container-title": "Histoire de l'Académie Royale des Sciences",
+  "page": "569–577"
+ },
+ {
+  "id": "csa_sleep",
+  "type": "webpage",
+  "title": "Sleeping in space",
+  "author": [
+   {
+    "literal": "Canadian Space Agency"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2024
+    ]
+   ]
+  },
+  "URL": "https://asc-csa.gc.ca/eng/astronauts/living-in-space/sleeping-in-space.asp"
+ },
+ {
+  "id": "curie1898",
+  "type": "article-journal",
+  "title": "Sur une nouvelle substance fortement radio-active, contenue dans la pechblende",
+  "author": [
+   {
+    "family": "Curie",
+    "given": "Pierre"
+   },
+   {
+    "family": "Curie",
+    "given": "Marie"
+   },
+   {
+    "family": "Bémont",
+    "given": "Gustave"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     1898
+    ]
+   ]
+  },
+  "container-title": "Comptes Rendus de l'Académie des Sciences",
+  "volume": "127",
+  "page": "1215–1217"
+ },
+ {
+  "id": "daniell1836",
+  "type": "article-journal",
+  "title": "On Voltaic Combinations",
+  "author": [
+   {
+    "family": "Daniell",
+    "given": "J. F."
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     1836
+    ]
+   ]
+  },
+  "container-title": "Philosophical Transactions of the Royal Society of London",
+  "volume": "126",
+  "page": "107–124"
+ },
+ {
+  "id": "davisson1927",
+  "type": "article-journal",
+  "title": "Diffraction of Electrons by a Crystal of Nickel",
+  "author": [
+   {
+    "family": "Davisson",
+    "given": "C."
+   },
+   {
+    "family": "Germer",
+    "given": "L. H."
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     1927
+    ]
+   ]
+  },
+  "container-title": "Physical Review",
+  "volume": "30",
+  "page": "705–740",
+  "DOI": "10.1103/PhysRev.30.705"
+ },
+ {
+  "id": "dchft_dose",
+  "type": "webpage",
+  "title": "X-Ray Imaging Procedures: Background Dose Equivalents",
+  "author": [
+   {
+    "literal": "Dorset County Hospital Medical Physics"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2024
+    ]
+   ]
+  },
+  "URL": "https://dchft.nhs.uk/wp-content/uploads/2026/04/6-2024-Background-Dose-Equivalents-Information-for-display-GENERAL-V6.pdf"
+ },
+ {
+  "id": "dnb_walker",
+  "type": "webpage",
+  "title": "Walker, John (1781?–1859)",
+  "author": [
+   {
+    "family": "Carlyle",
+    "given": "Edward Irving"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     1899
+    ]
+   ]
+  },
+  "publisher": "Dictionary of National Biography",
+  "URL": "https://en.wikisource.org/wiki/Dictionary_of_National_Biography,_1885-1900/Walker,_John_(1781%3F-1859)"
+ },
+ {
+  "id": "dpma_barenyi",
+  "type": "webpage",
+  "title": "Knautschzone: Béla Barényi, Patentschrift Nr. 854 157",
+  "author": [
+   {
+    "literal": "Deutsches Patent- und Markenamt"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2021
+    ]
+   ]
+  },
+  "URL": "https://www.dpma.de/fileadmin/user_upload/Dokumente/Entdecken/Postergalerie/29_knautschzone.pdf"
+ },
+ {
+  "id": "dyson1920",
+  "type": "article-journal",
+  "title": "A Determination of the Deflection of Light by the Sun's Gravitational Field, from Observations Made at the Total Eclipse of May 29, 1919",
+  "author": [
+   {
+    "family": "Dyson",
+    "given": "F. W."
+   },
+   {
+    "family": "Eddington",
+    "given": "A. S."
+   },
+   {
+    "family": "Davidson",
+    "given": "C."
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     1920
+    ]
+   ]
+  },
+  "container-title": "Philosophical Transactions of the Royal Society A",
+  "volume": "220",
+  "page": "291–333",
+  "DOI": "10.1098/rsta.1920.0009"
+ },
+ {
+  "id": "eht2019",
+  "type": "article-journal",
+  "title": "First M87 Event Horizon Telescope Results. I. The Shadow of the Supermassive Black Hole",
+  "author": [
+   {
+    "literal": "Event Horizon Telescope Collaboration"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2019
+    ]
+   ]
+  },
+  "container-title": "The Astrophysical Journal Letters",
+  "volume": "875",
+  "page": "L1",
+  "DOI": "10.3847/2041-8213/ab0ec7"
+ },
+ {
+  "id": "einstein1905",
+  "type": "article-journal",
+  "title": "Über einen die Erzeugung und Verwandlung des Lichtes betreffenden heuristischen Gesichtspunkt",
+  "author": [
+   {
+    "family": "Einstein",
+    "given": "Albert"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     1905
+    ]
+   ]
+  },
+  "container-title": "Annalen der Physik",
+  "volume": "322",
+  "page": "132–148",
+  "DOI": "10.1002/andp.19053220607"
+ },
+ {
+  "id": "epr1935",
+  "type": "article-journal",
+  "title": "Can Quantum-Mechanical Description of Physical Reality Be Considered Complete?",
+  "author": [
+   {
+    "family": "Einstein",
+    "given": "A."
+   },
+   {
+    "family": "Podolsky",
+    "given": "B."
+   },
+   {
+    "family": "Rosen",
+    "given": "N."
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     1935
+    ]
+   ]
+  },
+  "container-title": "Physical Review",
+  "volume": "47",
+  "page": "777–780",
+  "DOI": "10.1103/PhysRev.47.777"
+ },
+ {
+  "id": "esa_cosmiceras",
+  "type": "webpage",
+  "title": "Cosmic eras",
+  "author": [
+   {
+    "literal": "European Space Agency"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2024
+    ]
+   ]
+  },
+  "URL": "https://www.esa.int/Science_Exploration/Space_Science/Cosmic_eras"
+ },
+ {
+  "id": "esa_sleep",
+  "type": "webpage",
+  "title": "Sleeping in space",
+  "author": [
+   {
+    "literal": "European Space Agency"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2024
+    ]
+   ]
+  },
+  "URL": "https://www.esa.int/kids/en/learn/Life_in_Space/Living_in_space/Sleeping_in_space"
+ },
+ {
+  "id": "fall2014",
+  "type": "article-journal",
+  "title": "Sliding Friction on Wet and Dry Sand",
+  "author": [
+   {
+    "family": "Fall",
+    "given": "A."
+   },
+   {
+    "literal": "others"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2014
+    ]
+   ]
+  },
+  "container-title": "Physical Review Letters",
+  "volume": "112",
+  "page": "175502",
+  "DOI": "10.1103/PhysRevLett.112.175502"
+ },
+ {
+  "id": "faraday1832",
+  "type": "article-journal",
+  "title": "Experimental Researches in Electricity",
+  "author": [
+   {
+    "family": "Faraday",
+    "given": "Michael"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     1832
+    ]
+   ]
+  },
+  "container-title": "Philosophical Transactions of the Royal Society of London",
+  "volume": "122",
+  "page": "125–162",
+  "DOI": "10.1098/rstl.1832.0006"
+ },
+ {
+  "id": "feynman1974",
+  "type": "webpage",
+  "title": "Cargo Cult Science",
+  "author": [
+   {
+    "family": "Feynman",
+    "given": "Richard P."
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     1974
+    ]
+   ]
+  },
+  "publisher": "Engineering and Science (Caltech)",
+  "URL": "https://calteches.library.caltech.edu/51/2/CargoCult.htm"
+ },
+ {
+  "id": "fhsc_joule",
+  "type": "webpage",
+  "title": "Brooklands Cemetery: grave of James Prescott Joule",
+  "author": [
+   {
+    "literal": "Family History Society of Cheshire"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2024
+    ]
+   ]
+  },
+  "URL": "https://www.fhsc.org.uk/sale-images/brooklands-cemetery-old-part.html"
+ },
+ {
+  "id": "foote1856",
+  "type": "article-journal",
+  "title": "Circumstances Affecting the Heat of the Sun's Rays",
+  "author": [
+   {
+    "family": "Foote",
+    "given": "Eunice"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     1856
+    ]
+   ]
+  },
+  "container-title": "American Journal of Science and Arts",
+  "volume": "22",
+  "page": "382–383"
+ },
+ {
+  "id": "founders_watt",
+  "type": "webpage",
+  "title": "Benjamin Franklin to James Woodmason, 25 July 1780 (editorial note on Watt's copying press)",
+  "author": [
+   {
+    "literal": "Founders Online"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     1780
+    ]
+   ]
+  },
+  "publisher": "National Archives",
+  "URL": "https://founders.archives.gov/documents/Franklin/01-33-02-0085"
+ },
+ {
+  "id": "fourier1822",
+  "type": "book",
+  "title": "Théorie analytique de la chaleur",
+  "author": [
+   {
+    "family": "Fourier",
+    "given": "Joseph"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     1822
+    ]
+   ]
+  },
+  "publisher": "Firmin Didot, Paris"
+ },
+ {
+  "id": "franklin1749",
+  "type": "webpage",
+  "title": "Benjamin Franklin to Peter Collinson, 29 April 1749",
+  "author": [
+   {
+    "family": "Franklin",
+    "given": "Benjamin"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     1749
+    ]
+   ]
+  },
+  "publisher": "Founders Online, National Archives",
+  "URL": "https://founders.archives.gov/documents/Franklin/01-03-02-0148"
+ },
+ {
+  "id": "galileo1638",
+  "type": "book",
+  "title": "Discorsi e dimostrazioni matematiche intorno a due nuove scienze",
+  "author": [
+   {
+    "family": "Galilei",
+    "given": "Galileo"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     1638
+    ]
+   ]
+  },
+  "publisher": "Elzevir, Leiden"
+ },
+ {
+  "id": "geiger1909",
+  "type": "article-journal",
+  "title": "On a Diffuse Reflection of the alpha-Particles",
+  "author": [
+   {
+    "family": "Geiger",
+    "given": "H."
+   },
+   {
+    "family": "Marsden",
+    "given": "E."
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     1909
+    ]
+   ]
+  },
+  "container-title": "Proceedings of the Royal Society of London A",
+  "volume": "82",
+  "page": "495–500",
+  "DOI": "10.1098/rspa.1909.0054"
+ },
+ {
+  "id": "gilbert1600",
+  "type": "book",
+  "title": "De Magnete",
+  "author": [
+   {
+    "family": "Gilbert",
+    "given": "William"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     1600
+    ]
+   ]
+  },
+  "publisher": "Peter Short, London"
+ },
+ {
+  "id": "gordon2002",
+  "type": "book",
+  "title": "A Thread Across the Ocean: The Heroic Story of the Transatlantic Cable",
+  "author": [
+   {
+    "family": "Gordon",
+    "given": "John Steele"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2002
+    ]
+   ]
+  },
+  "publisher": "Walker"
+ },
+ {
+  "id": "greenbank_reber",
+  "type": "webpage",
+  "title": "Reber Telescope",
+  "author": [
+   {
+    "literal": "Green Bank Observatory"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2024
+    ]
+   ]
+  },
+  "URL": "https://greenbankobservatory.org/about/telescopes/reber-telelescope/"
+ },
+ {
+  "id": "haldane1926",
+  "type": "webpage",
+  "title": "On Being the Right Size",
+  "author": [
+   {
+    "family": "Haldane",
+    "given": "J. B. S."
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     1926
+    ]
+   ]
+  },
+  "note": "First published in Harper's Magazine, March 1926",
+  "URL": "https://www.cs.utexas.edu/~witchel/380L/papers/right-size.html"
+ },
+ {
+  "id": "hecht1999",
+  "type": "book",
+  "title": "City of Light: The Story of Fiber Optics",
+  "author": [
+   {
+    "family": "Hecht",
+    "given": "Jeff"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     1999
+    ]
+   ]
+  },
+  "publisher": "Oxford University Press"
+ },
+ {
+  "id": "heilbron1979",
+  "type": "book",
+  "title": "Electricity in the 17th and 18th Centuries: A Study of Early Modern Physics",
+  "author": [
+   {
+    "family": "Heilbron",
+    "given": "J. L."
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     1979
+    ]
+   ]
+  },
+  "publisher": "University of California Press"
+ },
+ {
+  "id": "heisenberg1927",
+  "type": "article-journal",
+  "title": "Über den anschaulichen Inhalt der quantentheoretischen Kinematik und Mechanik",
+  "author": [
+   {
+    "family": "Heisenberg",
+    "given": "Werner"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     1927
+    ]
+   ]
+  },
+  "container-title": "Zeitschrift für Physik",
+  "volume": "43",
+  "page": "172–198",
+  "DOI": "10.1007/BF01397280"
+ },
+ {
+  "id": "henry1803",
+  "type": "article-journal",
+  "title": "Experiments on the Quantity of Gases Absorbed by Water, at Different Temperatures, and under Different Pressures",
+  "author": [
+   {
+    "family": "Henry",
+    "given": "William"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     1803
+    ]
+   ]
+  },
+  "container-title": "Philosophical Transactions of the Royal Society of London",
+  "volume": "93",
+  "page": "29–274",
+  "DOI": "10.1098/rstl.1803.0004"
+ },
+ {
+  "id": "hero_woodcroft",
+  "type": "book",
+  "title": "The Pneumatics of Hero of Alexandria",
+  "author": [
+   {
+    "literal": "Hero of Alexandria"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     1851
+    ]
+   ]
+  },
+  "publisher": "Taylor Walton and Maberly, London"
+ },
+ {
+  "id": "hertz1893",
+  "type": "book",
+  "title": "Electric Waves",
+  "author": [
+   {
+    "family": "Hertz",
+    "given": "Heinrich"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     1893
+    ]
+   ]
+  },
+  "publisher": "Macmillan"
+ },
+ {
+  "id": "hst_allen",
+  "type": "webpage",
+  "title": "The Hubble Space Telescope Optical Systems Failure Report",
+  "author": [
+   {
+    "family": "Allen",
+    "given": "Lew"
+   },
+   {
+    "literal": "others"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     1990
+    ]
+   ]
+  },
+  "publisher": "NASA",
+  "URL": "https://ntrs.nasa.gov/citations/19910003124"
+ },
+ {
+  "id": "hutchings2016",
+  "type": "article-journal",
+  "title": "Leonardo da Vinci's studies of friction",
+  "author": [
+   {
+    "family": "Hutchings",
+    "given": "Ian M."
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2016
+    ]
+   ]
+  },
+  "container-title": "Wear",
+  "volume": "360–361",
+  "page": "51–66",
+  "DOI": "10.1016/j.wear.2016.04.019"
+ },
+ {
+  "id": "huygens1690",
+  "type": "book",
+  "title": "Traité de la lumière",
+  "author": [
+   {
+    "family": "Huygens",
+    "given": "Christiaan"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     1690
+    ]
+   ]
+  },
+  "publisher": "Pieter van der Aa, Leiden"
+ },
+ {
+  "id": "ieee_capacitors",
+  "type": "webpage",
+  "title": "Leaking Capacitors Muck Up Motherboards",
+  "author": [
+   {
+    "family": "Chiu",
+    "given": "Yu-Tzu"
+   },
+   {
+    "family": "Moore",
+    "given": "Samuel K."
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2003
+    ]
+   ]
+  },
+  "publisher": "IEEE Spectrum",
+  "note": "IEEE Spectrum 40(2), 16–17",
+  "URL": "https://spectrum.ieee.org/leaking-capacitors-muck-up-motherboards"
+ },
+ {
+  "id": "ingenia_pisa",
+  "type": "webpage",
+  "title": "The stabilisation of the Leaning Tower of Pisa",
+  "author": [
+   {
+    "family": "Burland",
+    "given": "John"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2002
+    ]
+   ]
+  },
+  "publisher": "Ingenia, Royal Academy of Engineering",
+  "URL": "https://ingenia.org.uk/articles/the-stabilisation-of-the-leaning-tower-of-pisa/"
+ },
+ {
+  "id": "iop_episode212",
+  "type": "webpage",
+  "title": "Episode 212: Newton's third law of motion",
+  "author": [
+   {
+    "literal": "Institute of Physics"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2010
+    ]
+   ]
+  },
+  "URL": "https://spark.iop.org/sites/default/files/media/documents/Episode%20212%20-%20Newton%E2%80%99s%20third%20law%20of%20motion.doc"
+ },
+ {
+  "id": "isaacson2007",
+  "type": "book",
+  "title": "Einstein: His Life and Universe",
+  "author": [
+   {
+    "family": "Isaacson",
+    "given": "Walter"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2007
+    ]
+   ]
+  },
+  "publisher": "Simon & Schuster"
+ },
+ {
+  "id": "james2010",
+  "type": "book",
+  "title": "Michael Faraday: A Very Short Introduction",
+  "author": [
+   {
+    "family": "James",
+    "given": "Frank A. J. L."
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2010
+    ]
+   ]
+  },
+  "publisher": "Oxford University Press"
+ },
+ {
+  "id": "johns_hoyle",
+  "type": "webpage",
+  "title": "Hoyle on the Radio: Creating the 'Big Bang'",
+  "author": [
+   {
+    "literal": "St John's College, Cambridge"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2024
+    ]
+   ]
+  },
+  "note": "Fred Hoyle: An Online Exhibition",
+  "URL": "https://www.joh.cam.ac.uk/node/3163"
+ },
+ {
+  "id": "johnson1977",
+  "type": "book",
+  "title": "Space Settlements: A Design Study",
+  "author": [
+   {
+    "family": "Johnson",
+    "given": "Richard D."
+   },
+   {
+    "family": "Holbrow",
+    "given": "Charles (eds.)"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     1977
+    ]
+   ]
+  },
+  "publisher": "NASA SP-413"
+ },
+ {
+  "id": "jonnes2003",
+  "type": "book",
+  "title": "Empires of Light: Edison, Tesla, Westinghouse, and the Race to Electrify the World",
+  "author": [
+   {
+    "family": "Jonnes",
+    "given": "Jill"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2003
+    ]
+   ]
+  },
+  "publisher": "Random House"
+ },
+ {
+  "id": "joule1850",
+  "type": "article-journal",
+  "title": "On the Mechanical Equivalent of Heat",
+  "author": [
+   {
+    "family": "Joule",
+    "given": "James Prescott"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     1850
+    ]
+   ]
+  },
+  "container-title": "Philosophical Transactions of the Royal Society of London",
+  "volume": "140",
+  "page": "61–82",
+  "DOI": "10.1098/rstl.1850.0004"
+ },
+ {
+  "id": "kapitza1938",
+  "type": "article-journal",
+  "title": "Viscosity of Liquid Helium below the lambda-Point",
+  "author": [
+   {
+    "family": "Kapitza",
+    "given": "P."
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     1938
+    ]
+   ]
+  },
+  "container-title": "Nature",
+  "volume": "141",
+  "page": "74",
+  "DOI": "10.1038/141074a0"
+ },
+ {
+  "id": "katz2021",
+  "type": "article-journal",
+  "title": "Fermi at Trinity",
+  "author": [
+   {
+    "family": "Katz",
+    "given": "J. I."
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2021
+    ]
+   ]
+  },
+  "container-title": "Nuclear Technology",
+  "volume": "207",
+  "page": "S326–S334",
+  "URL": "https://arxiv.org/abs/2103.05784"
+ },
+ {
+  "id": "katz2021fermi",
+  "type": "article-journal",
+  "title": "Fermi at Trinity",
+  "author": [
+   {
+    "family": "Katz",
+    "given": "J. I."
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2021
+    ]
+   ]
+  },
+  "container-title": "Nuclear Technology",
+  "volume": "207",
+  "page": "S326–S334"
+ },
+ {
+  "id": "kelvin1848",
+  "type": "article-journal",
+  "title": "On an Absolute Thermometric Scale",
+  "author": [
+   {
+    "family": "Thomson",
+    "given": "William"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     1848
+    ]
+   ]
+  },
+  "container-title": "Philosophical Magazine",
+  "volume": "33",
+  "page": "313–317"
+ },
+ {
+  "id": "kragh2024",
+  "type": "article-journal",
+  "title": "How the Big Bang got its name",
+  "author": [
+   {
+    "family": "Kragh",
+    "given": "Helge"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2024
+    ]
+   ]
+  },
+  "container-title": "Nature",
+  "volume": "627",
+  "page": "726–728",
+  "DOI": "10.1038/d41586-024-00894-z"
+ },
+ {
+  "id": "lauterbur1973",
+  "type": "article-journal",
+  "title": "Image Formation by Induced Local Interactions: Examples Employing Nuclear Magnetic Resonance",
+  "author": [
+   {
+    "family": "Lauterbur",
+    "given": "P. C."
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     1973
+    ]
+   ]
+  },
+  "container-title": "Nature",
+  "volume": "242",
+  "page": "190–191",
+  "DOI": "10.1038/242190a0"
+ },
+ {
+  "id": "lehmann1936",
+  "type": "article-journal",
+  "title": "P'",
+  "author": [
+   {
+    "family": "Lehmann",
+    "given": "Inge"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     1936
+    ]
+   ]
+  },
+  "container-title": "Publications du Bureau Central Séismologique International, Série A",
+  "volume": "14",
+  "page": "87–115"
+ },
+ {
+  "id": "leibniz_visviva",
+  "type": "webpage",
+  "title": "Vis viva",
+  "author": [
+   {
+    "literal": "Wikipedia"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2025
+    ]
+   ]
+  },
+  "URL": "https://en.wikipedia.org/wiki/Vis_viva"
+ },
+ {
+  "id": "leidenfrost1756",
+  "type": "book",
+  "title": "De Aquae Communis Nonnullis Qualitatibus Tractatus",
+  "author": [
+   {
+    "family": "Leidenfrost",
+    "given": "Johann Gottlob"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     1756
+    ]
+   ]
+  },
+  "publisher": "Duisburg"
+ },
+ {
+  "id": "lindahall_bose",
+  "type": "webpage",
+  "title": "Scientist of the Day: Georg Bose",
+  "author": [
+   {
+    "literal": "Linda Hall Library"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2023
+    ]
+   ]
+  },
+  "URL": "https://www.lindahall.org/about/news/scientist-of-the-day/georg-bose/"
+ },
+ {
+  "id": "lindahall_maupertuis",
+  "type": "webpage",
+  "title": "Scientist of the Day: Pierre-Louis de Maupertuis",
+  "author": [
+   {
+    "literal": "Linda Hall Library"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2023
+    ]
+   ]
+  },
+  "URL": "https://www.lindahall.org/about/news/scientist-of-the-day/pierre-louis-de-maupertuis-2/"
+ },
+ {
+  "id": "livescience_fish",
+  "type": "webpage",
+  "title": "The Fish That Nearly Sank Isaac Newton's Career",
+  "author": [
+   {
+    "literal": "Live Science"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2012
+    ]
+   ]
+  },
+  "URL": "https://www.livescience.com/19774-flying-fish-history-science-images.html"
+ },
+ {
+  "id": "mactutor_boltzmann",
+  "type": "webpage",
+  "title": "Ludwig Boltzmann",
+  "author": [
+   {
+    "family": "O'Connor",
+    "given": "J. J."
+   },
+   {
+    "family": "Robertson",
+    "given": "E. F."
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2024
+    ]
+   ]
+  },
+  "publisher": "MacTutor, University of St Andrews",
+  "URL": "https://mathshistory.st-andrews.ac.uk/Biographies/Boltzmann/"
+ },
+ {
+  "id": "mactutor_clausius",
+  "type": "webpage",
+  "title": "Rudolf Clausius",
+  "author": [
+   {
+    "literal": "MacTutor History of Mathematics"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2024
+    ]
+   ]
+  },
+  "URL": "https://mathshistory.st-andrews.ac.uk/SH/clausius_sh.pdf"
+ },
+ {
+  "id": "mactutor_dialogue",
+  "type": "webpage",
+  "title": "Galileo's Dialogue",
+  "author": [
+   {
+    "literal": "MacTutor History of Mathematics"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2024
+    ]
+   ]
+  },
+  "publisher": "University of St Andrews",
+  "URL": "https://mathshistory.st-andrews.ac.uk/Extras/Galileo_Dialogue/"
+ },
+ {
+  "id": "mactutor_dsb_archimedes",
+  "type": "webpage",
+  "title": "Archimedes (Dictionary of Scientific Biography)",
+  "author": [
+   {
+    "family": "Clagett",
+    "given": "Marshall"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     1970
+    ]
+   ]
+  },
+  "URL": "https://mathshistory.st-andrews.ac.uk/DSB/Archimedes.pdf"
+ },
+ {
+  "id": "mactutor_haytham",
+  "type": "webpage",
+  "title": "Abu Ali al-Hasan ibn al-Haytham",
+  "author": [
+   {
+    "family": "O'Connor",
+    "given": "J. J."
+   },
+   {
+    "family": "Robertson",
+    "given": "E. F."
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     1999
+    ]
+   ]
+  },
+  "publisher": "MacTutor History of Mathematics, University of St Andrews",
+  "URL": "https://mathshistory.st-andrews.ac.uk/Biographies/Al-Haytham/"
+ },
+ {
+  "id": "mactutor_hooke_quotes",
+  "type": "webpage",
+  "title": "Robert Hooke: Quotations",
+  "author": [
+   {
+    "family": "O'Connor",
+    "given": "J. J."
+   },
+   {
+    "family": "Robertson",
+    "given": "E. F."
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2024
+    ]
+   ]
+  },
+  "publisher": "MacTutor, University of St Andrews",
+  "URL": "https://mathshistory.st-andrews.ac.uk/Biographies/Hooke/quotations/"
+ },
+ {
+  "id": "mactutor_ohm",
+  "type": "webpage",
+  "title": "Georg Simon Ohm",
+  "author": [
+   {
+    "family": "O'Connor",
+    "given": "J. J."
+   },
+   {
+    "family": "Robertson",
+    "given": "E. F."
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2024
+    ]
+   ]
+  },
+  "publisher": "MacTutor, University of St Andrews",
+  "URL": "https://mathshistory.st-andrews.ac.uk/Biographies/Ohm/"
+ },
+ {
+  "id": "mactutor_robins",
+  "type": "webpage",
+  "title": "Benjamin Robins",
+  "author": [
+   {
+    "family": "O'Connor",
+    "given": "J. J."
+   },
+   {
+    "family": "Robertson",
+    "given": "E. F."
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2024
+    ]
+   ]
+  },
+  "publisher": "MacTutor, University of St Andrews",
+  "URL": "https://mathshistory.st-andrews.ac.uk/Biographies/Robins/"
+ },
+ {
+  "id": "mactutor_somerville",
+  "type": "webpage",
+  "title": "Mary Fairfax Greig Somerville",
+  "author": [
+   {
+    "family": "O'Connor",
+    "given": "J. J."
+   },
+   {
+    "family": "Robertson",
+    "given": "E. F."
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2024
+    ]
+   ]
+  },
+  "publisher": "MacTutor, University of St Andrews",
+  "URL": "https://mathshistory.st-andrews.ac.uk/Biographies/Somerville/"
+ },
+ {
+  "id": "mactutor_torricelli",
+  "type": "webpage",
+  "title": "Evangelista Torricelli",
+  "author": [
+   {
+    "family": "O'Connor",
+    "given": "J. J."
+   },
+   {
+    "family": "Robertson",
+    "given": "E. F."
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2024
+    ]
+   ]
+  },
+  "publisher": "MacTutor, University of St Andrews",
+  "URL": "https://mathshistory.st-andrews.ac.uk/Biographies/Torricelli/"
+ },
+ {
+  "id": "mactutor_young",
+  "type": "webpage",
+  "title": "Thomas Young",
+  "author": [
+   {
+    "family": "O'Connor",
+    "given": "J. J."
+   },
+   {
+    "family": "Robertson",
+    "given": "E. F."
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2024
+    ]
+   ]
+  },
+  "publisher": "MacTutor, University of St Andrews",
+  "URL": "https://mathshistory.st-andrews.ac.uk/Biographies/Young_Thomas/"
+ },
+ {
+  "id": "matthews1995",
+  "type": "article-journal",
+  "title": "Tumbling toast, Murphy's Law and the fundamental constants",
+  "author": [
+   {
+    "family": "Matthews",
+    "given": "R. A. J."
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     1995
+    ]
+   ]
+  },
+  "container-title": "European Journal of Physics",
+  "volume": "16",
+  "page": "172–176",
+  "DOI": "10.1088/0143-0807/16/4/005"
+ },
+ {
+  "id": "maxwell1865",
+  "type": "article-journal",
+  "title": "A Dynamical Theory of the Electromagnetic Field",
+  "author": [
+   {
+    "family": "Maxwell",
+    "given": "James Clerk"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     1865
+    ]
+   ]
+  },
+  "container-title": "Philosophical Transactions of the Royal Society of London",
+  "volume": "155",
+  "page": "459–512",
+  "DOI": "10.1098/rstl.1865.0008"
+ },
+ {
+  "id": "maxwell_faraday1861",
+  "type": "webpage",
+  "title": "Letter from James Clerk Maxwell to Michael Faraday, 19 October 1861",
+  "author": [
+   {
+    "family": "Maxwell",
+    "given": "James Clerk"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     1861
+    ]
+   ]
+  },
+  "publisher": "Epsilon: The Faraday Correspondence",
+  "URL": "https://epsilon.ac.uk/view/faraday/letters/Faraday4081"
+ },
+ {
+  "id": "mco1999",
+  "type": "webpage",
+  "title": "Mars Climate Orbiter Mishap Investigation Board Phase I Report",
+  "author": [
+   {
+    "literal": "NASA"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     1999
+    ]
+   ]
+  },
+  "URL": "https://llis.nasa.gov/llis_lib/pdf/1009464main1_0641-mr.pdf"
+ },
+ {
+  "id": "meitner1939",
+  "type": "article-journal",
+  "title": "Disintegration of Uranium by Neutrons: a New Type of Nuclear Reaction",
+  "author": [
+   {
+    "family": "Meitner",
+    "given": "Lise"
+   },
+   {
+    "family": "Frisch",
+    "given": "O. R."
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     1939
+    ]
+   ]
+  },
+  "container-title": "Nature",
+  "volume": "143",
+  "page": "239–240",
+  "DOI": "10.1038/143239a0"
+ },
+ {
+  "id": "middleton1966",
+  "type": "book",
+  "title": "A History of the Thermometer and Its Use in Meteorology",
+  "author": [
+   {
+    "family": "Middleton",
+    "given": "W. E. Knowles"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     1966
+    ]
+   ]
+  },
+  "publisher": "Johns Hopkins Press"
+ },
+ {
+  "id": "mit_opera",
+  "type": "webpage",
+  "title": "The OPERA Experiment and the Value of High-Profile Scientific Blunders",
+  "author": [
+   {
+    "literal": "The MIT Press Reader"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2022
+    ]
+   ]
+  },
+  "URL": "https://thereader.mitpress.mit.edu/?p=2177"
+ },
+ {
+  "id": "mitmuseum_smoot",
+  "type": "webpage",
+  "title": "Oliver R. Smoot Jr. Used as a Unit to Measure Harvard Bridge, 1958",
+  "author": [
+   {
+    "literal": "MIT Museum"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2024
+    ]
+   ]
+  },
+  "URL": "https://mitmuseum.mit.edu/collections/object/GCP-00023939"
+ },
+ {
+  "id": "monticello_press",
+  "type": "webpage",
+  "title": "Copying Press",
+  "author": [
+   {
+    "literal": "Thomas Jefferson Foundation"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2024
+    ]
+   ]
+  },
+  "URL": "https://www.monticello.org/encyclopedia/copying-press"
+ },
+ {
+  "id": "moore2017",
+  "type": "book",
+  "title": "The Radium Girls: The Dark Story of America's Shining Women",
+  "author": [
+   {
+    "family": "Moore",
+    "given": "Kate"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2017
+    ]
+   ]
+  },
+  "publisher": "Sourcebooks"
+ },
+ {
+  "id": "moran2002",
+  "type": "book",
+  "title": "Executioner's Current: Thomas Edison, George Westinghouse, and the Invention of the Electric Chair",
+  "author": [
+   {
+    "family": "Moran",
+    "given": "Richard"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2002
+    ]
+   ]
+  },
+  "publisher": "Knopf"
+ },
+ {
+  "id": "nasa_bernoulli_newton",
+  "type": "webpage",
+  "title": "Bernoulli and Newton",
+  "author": [
+   {
+    "literal": "NASA Glenn Research Center"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2021
+    ]
+   ]
+  },
+  "URL": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/bernoulli-and-newton"
+ },
+ {
+  "id": "nasa_equaltransit",
+  "type": "webpage",
+  "title": "Incorrect Lift Theory: Equal Transit",
+  "author": [
+   {
+    "literal": "NASA Glenn Research Center"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2021
+    ]
+   ]
+  },
+  "URL": "https://www.grc.nasa.gov/WWW/k-12/VirtualAero/BottleRocket/airplane/wrong1.html"
+ },
+ {
+  "id": "nasa_firststars",
+  "type": "webpage",
+  "title": "First Stars: Timeline of the Universe",
+  "author": [
+   {
+    "literal": "NASA"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2023
+    ]
+   ]
+  },
+  "URL": "https://science.nasa.gov/asset/webb/first-stars-timeline-of-the-universe"
+ },
+ {
+  "id": "nasa_golden",
+  "type": "webpage",
+  "title": "The Golden Record",
+  "author": [
+   {
+    "literal": "NASA Science"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2024
+    ]
+   ]
+  },
+  "URL": "https://science.nasa.gov/mission/voyager/voyager-golden-record-overview/"
+ },
+ {
+  "id": "nasa_golden_greetings",
+  "type": "webpage",
+  "title": "Greetings to the Universe in 55 Different Languages",
+  "author": [
+   {
+    "literal": "NASA Science"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2024
+    ]
+   ]
+  },
+  "URL": "https://science.nasa.gov/mission/voyager/golden-record-contents/greetings/"
+ },
+ {
+  "id": "nasa_hammer",
+  "type": "webpage",
+  "title": "The Apollo 15 Hammer-Feather Drop",
+  "author": [
+   {
+    "family": "Williams",
+    "given": "David R."
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2016
+    ]
+   ]
+  },
+  "publisher": "NASA Space Science Data Coordinated Archive",
+  "URL": "https://nssdc.gsfc.nasa.gov/planetary/lunar/apollo_15_feather_drop.html"
+ },
+ {
+  "id": "nasa_hubbleflaw",
+  "type": "webpage",
+  "title": "Hubble's Mirror Flaw",
+  "author": [
+   {
+    "literal": "NASA"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2023
+    ]
+   ]
+  },
+  "URL": "https://science.nasa.gov/mission/hubble/overview/hubbles-mirror-flaw"
+ },
+ {
+  "id": "nasa_mars_sparks",
+  "type": "webpage",
+  "title": "NASA Rover Detects Electric Sparks in Mars Dust Devils, Storms",
+  "author": [
+   {
+    "literal": "NASA Jet Propulsion Laboratory"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2025
+    ]
+   ]
+  },
+  "URL": "https://www.jpl.nasa.gov/news/nasa-rover-detects-electric-sparks-in-mars-dust-devils-storms/"
+ },
+ {
+  "id": "nasa_sputnik",
+  "type": "webpage",
+  "title": "Sputnik and the Dawn of the Space Age",
+  "author": [
+   {
+    "literal": "NASA History Office"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2007
+    ]
+   ]
+  },
+  "URL": "https://www.nasa.gov/history/sputnik/index.html"
+ },
+ {
+  "id": "nasa_tsiolkovsky",
+  "type": "webpage",
+  "title": "Konstantin E. Tsiolkovsky",
+  "author": [
+   {
+    "literal": "NASA"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2024
+    ]
+   ]
+  },
+  "URL": "https://www.nasa.gov/people/konstantin-e-tsiolkovsky/"
+ },
+ {
+  "id": "newton1687",
+  "type": "book",
+  "title": "Philosophiæ Naturalis Principia Mathematica",
+  "author": [
+   {
+    "family": "Newton",
+    "given": "Isaac"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     1687
+    ]
+   ]
+  },
+  "publisher": "Royal Society, London"
+ },
+ {
+  "id": "newtonproject_stukeley",
+  "type": "webpage",
+  "title": "Memoirs of Sir Isaac Newton's Life (1752)",
+  "author": [
+   {
+    "family": "Stukeley",
+    "given": "William"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     1752
+    ]
+   ]
+  },
+  "publisher": "The Newton Project",
+  "URL": "https://www.newtonproject.ox.ac.uk/view/texts/normalized/OTHE00001"
+ },
+ {
+  "id": "noaa_tides",
+  "type": "webpage",
+  "title": "Tides and Water Levels",
+  "author": [
+   {
+    "literal": "NOAA National Ocean Service"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2024
+    ]
+   ]
+  },
+  "URL": "https://oceanservice.noaa.gov/education/tutorial_tides/"
+ },
+ {
+  "id": "nobel1903",
+  "type": "webpage",
+  "title": "The Nobel Prize in Physics 1903",
+  "author": [
+   {
+    "literal": "Nobel Prize Outreach"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2024
+    ]
+   ]
+  },
+  "URL": "https://www.nobelprize.org/prizes/physics/1903/summary/"
+ },
+ {
+  "id": "nobel1909",
+  "type": "webpage",
+  "title": "The Nobel Prize in Physics 1909",
+  "author": [
+   {
+    "literal": "Nobel Prize Outreach"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2024
+    ]
+   ]
+  },
+  "URL": "https://www.nobelprize.org/prizes/physics/1909/summary/"
+ },
+ {
+  "id": "nobel1921",
+  "type": "webpage",
+  "title": "The Nobel Prize in Physics 1921",
+  "author": [
+   {
+    "literal": "Nobel Prize Outreach"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2024
+    ]
+   ]
+  },
+  "URL": "https://www.nobelprize.org/prizes/physics/1921/summary/"
+ },
+ {
+  "id": "nobel2003med",
+  "type": "webpage",
+  "title": "The Nobel Prize in Physiology or Medicine 2003",
+  "author": [
+   {
+    "literal": "Nobel Prize Outreach"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2024
+    ]
+   ]
+  },
+  "URL": "https://www.nobelprize.org/prizes/medicine/2003/summary/"
+ },
+ {
+  "id": "nobel2022",
+  "type": "webpage",
+  "title": "The Nobel Prize in Physics 2022",
+  "author": [
+   {
+    "literal": "Nobel Prize Outreach"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2024
+    ]
+   ]
+  },
+  "URL": "https://www.nobelprize.org/prizes/physics/2022/summary/"
+ },
+ {
+  "id": "nova_galileo",
+  "type": "webpage",
+  "title": "Galileo's Experiments: Inclined Planes",
+  "author": [
+   {
+    "literal": "NOVA, PBS"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2002
+    ]
+   ]
+  },
+  "URL": "https://www.pbs.org/wgbh/nova/galileo/expe_inpl_2.html"
+ },
+ {
+  "id": "npr_penzias",
+  "type": "webpage",
+  "title": "Arno Penzias, who helped confirm the Big Bang theory, dies at 90",
+  "author": [
+   {
+    "literal": "NPR"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2024
+    ]
+   ]
+  },
+  "URL": "https://www.npr.org/2024/01/24/1226572843/arno-penzias-obituary-big-bang-theory"
+ },
+ {
+  "id": "nrao_reber",
+  "type": "webpage",
+  "title": "Grote Reber's First Radio Telescope",
+  "author": [
+   {
+    "literal": "National Radio Astronomy Observatory"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2024
+    ]
+   ]
+  },
+  "URL": "https://public.nrao.edu/?p=2502"
+ },
+ {
+  "id": "nyu_archimedes",
+  "type": "webpage",
+  "title": "Give Me a Place to Stand and I Will Move the Earth",
+  "author": [
+   {
+    "family": "Rorres",
+    "given": "Chris"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2010
+    ]
+   ]
+  },
+  "publisher": "Courant Institute, NYU",
+  "URL": "https://math.nyu.edu/Archimedes/Lever/LeverIntro.html"
+ },
+ {
+  "id": "oersted1820",
+  "type": "article-journal",
+  "title": "Experiments on the Effect of a Current of Electricity on the Magnetic Needle",
+  "author": [
+   {
+    "family": "Oersted",
+    "given": "Hans Christian"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     1820
+    ]
+   ]
+  },
+  "container-title": "Annals of Philosophy",
+  "volume": "16",
+  "page": "273–276"
+ },
+ {
+  "id": "openstax_human",
+  "type": "webpage",
+  "title": "Work, Energy, and Power in Humans",
+  "author": [
+   {
+    "literal": "OpenStax College Physics"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2016
+    ]
+   ]
+  },
+  "URL": "https://courses.lumenlearning.com/suny-physics/chapter/7-8-work-energy-and-power-in-humans/"
+ },
+ {
+  "id": "osti_cp1",
+  "type": "webpage",
+  "title": "CP-1 Goes Critical",
+  "author": [
+   {
+    "literal": "U.S. Department of Energy, Office of History"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2024
+    ]
+   ]
+  },
+  "URL": "https://www.osti.gov/opennet/manhattan-project-history/Events/1942-1944_pu/cp-1_critical.htm"
+ },
+ {
+  "id": "osti_trinity",
+  "type": "webpage",
+  "title": "The Trinity Test",
+  "author": [
+   {
+    "literal": "U.S. Department of Energy, Office of History and Heritage Resources"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2024
+    ]
+   ]
+  },
+  "URL": "https://www.osti.gov/opennet/manhattan-project-history/Events/1945/trinity.htm"
+ },
+ {
+  "id": "ou_tay",
+  "type": "webpage",
+  "title": "Tay Bridge disaster (free course)",
+  "author": [
+   {
+    "literal": "The Open University"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2020
+    ]
+   ]
+  },
+  "URL": "https://www.open.edu/openlearn/science-maths-technology/engineering-technology/tay-bridge-disaster/content-section-5.13"
+ },
+ {
+  "id": "pancaldi2003",
+  "type": "book",
+  "title": "Volta: Science and Culture in the Age of Enlightenment",
+  "author": [
+   {
+    "family": "Pancaldi",
+    "given": "Giuliano"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2003
+    ]
+   ]
+  },
+  "publisher": "Princeton University Press"
+ },
+ {
+  "id": "penzias1965",
+  "type": "article-journal",
+  "title": "A Measurement of Excess Antenna Temperature at 4080 Mc/s",
+  "author": [
+   {
+    "family": "Penzias",
+    "given": "A. A."
+   },
+   {
+    "family": "Wilson",
+    "given": "R. W."
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     1965
+    ]
+   ]
+  },
+  "container-title": "The Astrophysical Journal",
+  "volume": "142",
+  "page": "419–421",
+  "DOI": "10.1086/148307"
+ },
+ {
+  "id": "phys_emdrive",
+  "type": "webpage",
+  "title": "In a comprehensive new test, the EmDrive fails to generate any thrust",
+  "author": [
+   {
+    "family": "Sutter",
+    "given": "Paul M."
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2021
+    ]
+   ]
+  },
+  "publisher": "Phys.org",
+  "URL": "https://phys.org/news/2021-04-comprehensive-emdrive.html"
+ },
+ {
+  "id": "planck1901",
+  "type": "article-journal",
+  "title": "Ueber das Gesetz der Energieverteilung im Normalspectrum",
+  "author": [
+   {
+    "family": "Planck",
+    "given": "Max"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     1901
+    ]
+   ]
+  },
+  "container-title": "Annalen der Physik",
+  "volume": "309",
+  "page": "553–563",
+  "DOI": "10.1002/andp.19013090310"
+ },
+ {
+  "id": "pt_magdeburg",
+  "type": "article-journal",
+  "title": "Magdeburg hemispheres",
+  "author": [
+   {
+    "family": "Mona",
+    "given": "Corinne"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2021
+    ]
+   ]
+  },
+  "container-title": "Physics Today",
+  "volume": "74",
+  "page": "68",
+  "URL": "https://physicstoday.aip.org/backscatter/magdeburg-hemispheres"
+ },
+ {
+  "id": "rhodes1986",
+  "type": "book",
+  "title": "The Making of the Atomic Bomb",
+  "author": [
+   {
+    "family": "Rhodes",
+    "given": "Richard"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     1986
+    ]
+   ]
+  },
+  "publisher": "Simon & Schuster"
+ },
+ {
+  "id": "richter1970",
+  "type": "book",
+  "title": "The Notebooks of Leonardo da Vinci",
+  "author": [
+   {
+    "family": "Richter",
+    "given": "Jean Paul (ed.)"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     1970
+    ]
+   ]
+  },
+  "publisher": "Dover"
+ },
+ {
+  "id": "roberts2011",
+  "type": "article-journal",
+  "title": "Flexible mechanisms: the diverse roles of biological springs in vertebrate movement",
+  "author": [
+   {
+    "family": "Roberts",
+    "given": "Thomas J."
+   },
+   {
+    "family": "Azizi",
+    "given": "Emanuel"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2011
+    ]
+   ]
+  },
+  "container-title": "Journal of Experimental Biology",
+  "volume": "214",
+  "page": "353–361",
+  "DOI": "10.1242/jeb.038588"
+ },
+ {
+  "id": "robins1742",
+  "type": "book",
+  "title": "New Principles of Gunnery",
+  "author": [
+   {
+    "family": "Robins",
+    "given": "Benjamin"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     1742
+    ]
+   ]
+  },
+  "publisher": "J. Nourse, London"
+ },
+ {
+  "id": "royalsoc_fish",
+  "type": "webpage",
+  "title": "De Historia Piscium",
+  "author": [
+   {
+    "literal": "Wikipedia"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2025
+    ]
+   ]
+  },
+  "URL": "https://en.wikipedia.org/wiki/De_Historia_piscium"
+ },
+ {
+  "id": "rubin1970",
+  "type": "article-journal",
+  "title": "Rotation of the Andromeda Nebula from a Spectroscopic Survey of Emission Regions",
+  "author": [
+   {
+    "family": "Rubin",
+    "given": "Vera C."
+   },
+   {
+    "family": "Ford",
+    "given": "W. Kent"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     1970
+    ]
+   ]
+  },
+  "container-title": "The Astrophysical Journal",
+  "volume": "159",
+  "page": "379–403",
+  "DOI": "10.1086/150317"
+ },
+ {
+  "id": "rumford1798",
+  "type": "article-journal",
+  "title": "An Inquiry concerning the Source of the Heat Which Is Excited by Friction",
+  "author": [
+   {
+    "family": "Thompson",
+    "given": "Benjamin (Count Rumford)"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     1798
+    ]
+   ]
+  },
+  "container-title": "Philosophical Transactions of the Royal Society of London",
+  "volume": "88",
+  "page": "80–102",
+  "DOI": "10.1098/rstl.1798.0006"
+ },
+ {
+  "id": "rutherford1899",
+  "type": "article-journal",
+  "title": "Uranium Radiation and the Electrical Conduction Produced by It",
+  "author": [
+   {
+    "family": "Rutherford",
+    "given": "E."
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     1899
+    ]
+   ]
+  },
+  "container-title": "Philosophical Magazine",
+  "volume": "47",
+  "page": "109–163",
+  "DOI": "10.1080/14786449908621245"
+ },
+ {
+  "id": "rutherford1902",
+  "type": "article-journal",
+  "title": "The Cause and Nature of Radioactivity",
+  "author": [
+   {
+    "family": "Rutherford",
+    "given": "E."
+   },
+   {
+    "family": "Soddy",
+    "given": "F."
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     1902
+    ]
+   ]
+  },
+  "container-title": "Philosophical Magazine",
+  "volume": "4",
+  "page": "370–396",
+  "DOI": "10.1080/14786440209462856"
+ },
+ {
+  "id": "rutherford1911",
+  "type": "article-journal",
+  "title": "The Scattering of alpha and beta Particles by Matter and the Structure of the Atom",
+  "author": [
+   {
+    "family": "Rutherford",
+    "given": "E."
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     1911
+    ]
+   ]
+  },
+  "container-title": "Philosophical Magazine",
+  "volume": "21",
+  "page": "669–688",
+  "DOI": "10.1080/14786440508637080"
+ },
+ {
+  "id": "schrodinger1935",
+  "type": "article-journal",
+  "title": "Die gegenwärtige Situation in der Quantenmechanik",
+  "author": [
+   {
+    "family": "Schrödinger",
+    "given": "Erwin"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     1935
+    ]
+   ]
+  },
+  "container-title": "Naturwissenschaften",
+  "volume": "23",
+  "page": "807–812",
+  "DOI": "10.1007/BF01491891"
+ },
+ {
+  "id": "sciam_eddington",
+  "type": "webpage",
+  "title": "The 1919 Solar Eclipse and General Relativity's First Major Triumph",
+  "author": [
+   {
+    "literal": "Scientific American"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2019
+    ]
+   ]
+  },
+  "URL": "https://www.scientificamerican.com/blog/observations/the-1919-solar-eclipse-and-general-relativitys-first-major-triumph/"
+ },
+ {
+  "id": "sciam_opera",
+  "type": "webpage",
+  "title": "Superluminal Neutrino Result Caused by Faulty Connection?",
+  "author": [
+   {
+    "family": "Scharf",
+    "given": "Caleb A."
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2012
+    ]
+   ]
+  },
+  "publisher": "Scientific American",
+  "URL": "https://www.scientificamerican.com/blog/life-unbounded/superluminal-neutrino-result-caused-by-faulty-connection/"
+ },
+ {
+  "id": "sciencefocus_green",
+  "type": "webpage",
+  "title": "Why aren't there any green stars?",
+  "author": [
+   {
+    "literal": "BBC Science Focus"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2023
+    ]
+   ]
+  },
+  "URL": "https://www.sciencefocus.com/space/why-arent-there-any-green-stars"
+ },
+ {
+  "id": "si_stapp",
+  "type": "webpage",
+  "title": "The Man Behind High-Speed Safety Standards",
+  "author": [
+   {
+    "literal": "Smithsonian National Air and Space Museum"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2018
+    ]
+   ]
+  },
+  "URL": "https://airandspace.si.edu/stories/editorial/man-behind-high-speed-safety-standards"
+ },
+ {
+  "id": "smg_ohm",
+  "type": "webpage",
+  "title": "Georg Simon Ohm 1789–1854",
+  "author": [
+   {
+    "literal": "Science Museum Group"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2024
+    ]
+   ]
+  },
+  "URL": "https://collection.sciencemuseumgroup.org.uk/people/cp37605"
+ },
+ {
+  "id": "smu_ruzo",
+  "type": "webpage",
+  "title": "Boiling Point",
+  "author": [
+   {
+    "family": "Ruzo",
+    "given": "Andrés"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2013
+    ]
+   ]
+  },
+  "publisher": "Southern Methodist University / National Geographic",
+  "URL": "https://smu.edu/news/archives/2013/andres-ruzo-natlgeomag-30oct2013"
+ },
+ {
+  "id": "spr_cottin",
+  "type": "webpage",
+  "title": "Angelique Cottin",
+  "author": [
+   {
+    "literal": "Psi Encyclopedia, Society for Psychical Research"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2024
+    ]
+   ]
+  },
+  "URL": "https://psi-encyclopedia.spr.ac.uk/articles/angelique-cottin/"
+ },
+ {
+  "id": "strogatz2005",
+  "type": "article-journal",
+  "title": "Crowd Synchrony on the Millennium Bridge",
+  "author": [
+   {
+    "family": "Strogatz",
+    "given": "Steven H."
+   },
+   {
+    "literal": "others"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2005
+    ]
+   ]
+  },
+  "container-title": "Nature",
+  "volume": "438",
+  "page": "43–44",
+  "DOI": "10.1038/438043a"
+ },
+ {
+  "id": "tankarchives_snow",
+  "type": "webpage",
+  "title": "Tanks in Snow 1941–42",
+  "author": [
+   {
+    "family": "Samsonov",
+    "given": "Peter"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2023
+    ]
+   ]
+  },
+  "publisher": "Tank Archives",
+  "URL": "https://www.tankarchives.com/2023/01/tanks-in-snow-1941-42.html"
+ },
+ {
+  "id": "ted_diazmerced",
+  "type": "webpage",
+  "title": "How a blind astronomer found a way to hear the stars",
+  "author": [
+   {
+    "family": "Díaz-Merced",
+    "given": "Wanda"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2016
+    ]
+   ]
+  },
+  "publisher": "TED",
+  "URL": "https://www.ted.com/talks/wanda_diaz_merced_how_a_blind_astronomer_found_a_way_to_hear_the_stars"
+ },
+ {
+  "id": "thomson1897",
+  "type": "article-journal",
+  "title": "Cathode Rays",
+  "author": [
+   {
+    "family": "Thomson",
+    "given": "J. J."
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     1897
+    ]
+   ]
+  },
+  "container-title": "Philosophical Magazine",
+  "volume": "44",
+  "page": "293–316",
+  "DOI": "10.1080/14786449708621070"
+ },
+ {
+  "id": "tonomura1989",
+  "type": "article-journal",
+  "title": "Demonstration of Single-Electron Buildup of an Interference Pattern",
+  "author": [
+   {
+    "family": "Tonomura",
+    "given": "A."
+   },
+   {
+    "literal": "others"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     1989
+    ]
+   ]
+  },
+  "container-title": "American Journal of Physics",
+  "volume": "57",
+  "page": "117–120",
+  "DOI": "10.1119/1.16104"
+ },
+ {
+  "id": "toureiffel_history",
+  "type": "webpage",
+  "title": "Origins and Construction of the Eiffel Tower",
+  "author": [
+   {
+    "literal": "Société d'Exploitation de la Tour Eiffel"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2024
+    ]
+   ]
+  },
+  "URL": "https://toureiffel.paris/en/the-monument/history"
+ },
+ {
+  "id": "turyshev2012",
+  "type": "article-journal",
+  "title": "Support for the Thermal Origin of the Pioneer Anomaly",
+  "author": [
+   {
+    "family": "Turyshev",
+    "given": "Slava G."
+   },
+   {
+    "literal": "others"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2012
+    ]
+   ]
+  },
+  "container-title": "Physical Review Letters",
+  "volume": "108",
+  "page": "241101",
+  "DOI": "10.1103/PhysRevLett.108.241101"
+ },
+ {
+  "id": "tyndall1861",
+  "type": "article-journal",
+  "title": "On the Absorption and Radiation of Heat by Gases and Vapours",
+  "author": [
+   {
+    "family": "Tyndall",
+    "given": "John"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     1861
+    ]
+   ]
+  },
+  "container-title": "Philosophical Transactions of the Royal Society of London",
+  "volume": "151",
+  "page": "1–36",
+  "DOI": "10.1098/rstl.1861.0001"
+ },
+ {
+  "id": "unsw_bows",
+  "type": "webpage",
+  "title": "Bows and strings",
+  "author": [
+   {
+    "family": "Wolfe",
+    "given": "Joe"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2010
+    ]
+   ]
+  },
+  "publisher": "University of New South Wales",
+  "URL": "https://www.phys.unsw.edu.au/jw/Bows.html"
+ },
+ {
+  "id": "usbr_hoover",
+  "type": "webpage",
+  "title": "Hoover Dam",
+  "author": [
+   {
+    "literal": "U.S. Bureau of Reclamation"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2024
+    ]
+   ]
+  },
+  "URL": "https://www.usbr.gov/lc/hooverdam/"
+ },
+ {
+  "id": "uw_tabby",
+  "type": "webpage",
+  "title": "Space dust, not aliens: Two UW astronomers assist in new research on 'mysterious' star",
+  "author": [
+   {
+    "literal": "University of Washington News"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2018
+    ]
+   ]
+  },
+  "URL": "https://www.washington.edu/news/2018/01/03/space-dust-not-aliens-two-uw-astronomers-assist-in-new-research-on-mysterious-star/"
+ },
+ {
+  "id": "vasamuseet",
+  "type": "webpage",
+  "title": "The disaster",
+  "author": [
+   {
+    "literal": "Vasa Museum"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2024
+    ]
+   ]
+  },
+  "URL": "https://www.vasamuseet.se/en/vasa-history/disaster"
+ },
+ {
+  "id": "visitorlando_starflyer",
+  "type": "webpage",
+  "title": "Orlando StarFlyer Now Open at ICON Park",
+  "author": [
+   {
+    "literal": "Visit Orlando"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2025
+    ]
+   ]
+  },
+  "URL": "https://www.visitorlando.com/blog/post/orlando-starflyer-now-open-at-icon-orlando-360/"
+ },
+ {
+  "id": "vitruvius_morgan",
+  "type": "webpage",
+  "title": "The Ten Books on Architecture (trans. M. H. Morgan), Book I, Chapter 6",
+  "author": [
+   {
+    "literal": "Vitruvius"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     1914
+    ]
+   ]
+  },
+  "publisher": "Harvard University Press / Project Gutenberg",
+  "URL": "https://www.gutenberg.org/ebooks/20239"
+ },
+ {
+  "id": "volta1800",
+  "type": "article-journal",
+  "title": "On the Electricity Excited by the Mere Contact of Conducting Substances of Different Kinds",
+  "author": [
+   {
+    "family": "Volta",
+    "given": "Alessandro"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     1800
+    ]
+   ]
+  },
+  "container-title": "Philosophical Transactions of the Royal Society of London",
+  "volume": "90",
+  "page": "403–431",
+  "DOI": "10.1098/rstl.1800.0018"
+ },
+ {
+  "id": "wiki_2004tsunami",
+  "type": "webpage",
+  "title": "2004 Indian Ocean earthquake and tsunami",
+  "author": [
+   {
+    "literal": "Wikipedia"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2025
+    ]
+   ]
+  },
+  "URL": "https://en.wikipedia.org/wiki/2004_Indian_Ocean_earthquake_and_tsunami"
+ },
+ {
+  "id": "wiki_baghdad",
+  "type": "webpage",
+  "title": "Baghdad Battery",
+  "author": [
+   {
+    "literal": "Wikipedia"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2025
+    ]
+   ]
+  },
+  "URL": "https://en.wikipedia.org/wiki/Baghdad_Battery"
+ },
+ {
+  "id": "wiki_bell",
+  "type": "webpage",
+  "title": "Electric bell",
+  "author": [
+   {
+    "literal": "Wikipedia"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2025
+    ]
+   ]
+  },
+  "URL": "https://en.wikipedia.org/wiki/Electric_bell"
+ },
+ {
+  "id": "wiki_bose",
+  "type": "webpage",
+  "title": "Georg Matthias Bose",
+  "author": [
+   {
+    "literal": "Wikipedia"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2025
+    ]
+   ]
+  },
+  "URL": "https://en.wikipedia.org/wiki/Georg_Matthias_Bose"
+ },
+ {
+  "id": "wiki_capa",
+  "type": "webpage",
+  "title": "Capa vehicle",
+  "author": [
+   {
+    "literal": "Wikipedia"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2025
+    ]
+   ]
+  },
+  "URL": "https://en.wikipedia.org/wiki/Capa_vehicle"
+ },
+ {
+  "id": "wiki_carlson",
+  "type": "webpage",
+  "title": "Chester Carlson",
+  "author": [
+   {
+    "literal": "Wikipedia"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2025
+    ]
+   ]
+  },
+  "URL": "https://en.wikipedia.org/wiki/Chester_Carlson"
+ },
+ {
+  "id": "wiki_charles",
+  "type": "webpage",
+  "title": "Jacques Charles",
+  "author": [
+   {
+    "literal": "Wikipedia"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2025
+    ]
+   ]
+  },
+  "URL": "https://en.wikipedia.org/wiki/Jacques_Charles"
+ },
+ {
+  "id": "wiki_chernobyl",
+  "type": "webpage",
+  "title": "Chernobyl disaster",
+  "author": [
+   {
+    "literal": "Wikipedia"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2025
+    ]
+   ]
+  },
+  "URL": "https://en.wikipedia.org/wiki/Chernobyl_disaster"
+ },
+ {
+  "id": "wiki_coldfusion",
+  "type": "webpage",
+  "title": "Cold fusion",
+  "author": [
+   {
+    "literal": "Wikipedia"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2025
+    ]
+   ]
+  },
+  "URL": "https://en.wikipedia.org/wiki/Cold_fusion"
+ },
+ {
+  "id": "wiki_curieinst",
+  "type": "webpage",
+  "title": "Curie Institute (Paris)",
+  "author": [
+   {
+    "literal": "Wikipedia"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2025
+    ]
+   ]
+  },
+  "URL": "https://en.wikipedia.org/wiki/Curie_Institute_(Paris)"
+ },
+ {
+  "id": "wiki_dcs",
+  "type": "webpage",
+  "title": "Decompression sickness",
+  "author": [
+   {
+    "literal": "Wikipedia"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2025
+    ]
+   ]
+  },
+  "URL": "https://en.wikipedia.org/wiki/Decompression_sickness"
+ },
+ {
+  "id": "wiki_doppler",
+  "type": "webpage",
+  "title": "Doppler effect",
+  "author": [
+   {
+    "literal": "Wikipedia"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2025
+    ]
+   ]
+  },
+  "URL": "https://en.wikipedia.org/wiki/Doppler_effect"
+ },
+ {
+  "id": "wiki_emdrive",
+  "type": "webpage",
+  "title": "EmDrive",
+  "author": [
+   {
+    "literal": "Wikipedia"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2025
+    ]
+   ]
+  },
+  "URL": "https://en.wikipedia.org/wiki/EmDrive"
+ },
+ {
+  "id": "wiki_flash",
+  "type": "webpage",
+  "title": "Flash (photography)",
+  "author": [
+   {
+    "literal": "Wikipedia"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2025
+    ]
+   ]
+  },
+  "URL": "https://en.wikipedia.org/wiki/Flash_(photography)"
+ },
+ {
+  "id": "wiki_flipflap",
+  "type": "webpage",
+  "title": "Flip Flap Railway",
+  "author": [
+   {
+    "literal": "Wikipedia"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2025
+    ]
+   ]
+  },
+  "URL": "https://en.wikipedia.org/wiki/Flip_Flap_Railway"
+ },
+ {
+  "id": "wiki_galileoship",
+  "type": "webpage",
+  "title": "Galileo's ship",
+  "author": [
+   {
+    "literal": "Wikipedia"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2025
+    ]
+   ]
+  },
+  "URL": "https://en.wikipedia.org/wiki/Galileo%27s_ship"
+ },
+ {
+  "id": "wiki_leyden",
+  "type": "webpage",
+  "title": "Leyden jar",
+  "author": [
+   {
+    "literal": "Wikipedia"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2025
+    ]
+   ]
+  },
+  "URL": "https://en.wikipedia.org/wiki/Leyden_jar"
+ },
+ {
+  "id": "wiki_loop",
+  "type": "webpage",
+  "title": "Vertical loop",
+  "author": [
+   {
+    "literal": "Wikipedia"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2025
+    ]
+   ]
+  },
+  "URL": "https://en.wikipedia.org/wiki/Vertical_loop"
+ },
+ {
+  "id": "wiki_pascalbarrel",
+  "type": "webpage",
+  "title": "Pascal's barrel",
+  "author": [
+   {
+    "literal": "Wikipedia"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2025
+    ]
+   ]
+  },
+  "URL": "https://en.wikipedia.org/wiki/Pascal%27s_barrel"
+ },
+ {
+  "id": "wiki_pisa",
+  "type": "webpage",
+  "title": "Galileo's Leaning Tower of Pisa experiment",
+  "author": [
+   {
+    "literal": "Wikipedia"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2025
+    ]
+   ]
+  },
+  "URL": "https://en.wikipedia.org/wiki/Galileo%27s_Leaning_Tower_of_Pisa_experiment"
+ },
+ {
+  "id": "wiki_poiseuille",
+  "type": "webpage",
+  "title": "Hagen–Poiseuille equation",
+  "author": [
+   {
+    "literal": "Wikipedia"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2025
+    ]
+   ]
+  },
+  "URL": "https://en.wikipedia.org/wiki/Hagen%E2%80%93Poiseuille_equation"
+ },
+ {
+  "id": "wiki_rubber",
+  "type": "webpage",
+  "title": "Rubber elasticity",
+  "author": [
+   {
+    "literal": "Wikipedia"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2025
+    ]
+   ]
+  },
+  "URL": "https://en.wikipedia.org/wiki/Rubber_elasticity"
+ },
+ {
+  "id": "wiki_spidersilk",
+  "type": "webpage",
+  "title": "Spider silk",
+  "author": [
+   {
+    "literal": "Wikipedia"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2025
+    ]
+   ]
+  },
+  "URL": "https://en.wikipedia.org/wiki/Spider_silk"
+ },
+ {
+  "id": "wiki_tokamak",
+  "type": "webpage",
+  "title": "Tokamak",
+  "author": [
+   {
+    "literal": "Wikipedia"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2025
+    ]
+   ]
+  },
+  "URL": "https://en.wikipedia.org/wiki/Tokamak"
+ },
+ {
+  "id": "wiki_tribo",
+  "type": "webpage",
+  "title": "Triboelectric effect",
+  "author": [
+   {
+    "literal": "Wikipedia"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2025
+    ]
+   ]
+  },
+  "URL": "https://en.wikipedia.org/wiki/Triboelectric_effect"
+ },
+ {
+  "id": "wiki_tsiolkovsky",
+  "type": "webpage",
+  "title": "Tsiolkovsky rocket equation",
+  "author": [
+   {
+    "literal": "Wikipedia"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2025
+    ]
+   ]
+  },
+  "URL": "https://en.wikipedia.org/wiki/Tsiolkovsky_rocket_equation"
+ },
+ {
+  "id": "wiki_vdg",
+  "type": "webpage",
+  "title": "Van de Graaff generator",
+  "author": [
+   {
+    "literal": "Wikipedia"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2025
+    ]
+   ]
+  },
+  "URL": "https://en.wikipedia.org/wiki/Van_de_Graaff_generator"
+ },
+ {
+  "id": "wiki_youngmod",
+  "type": "webpage",
+  "title": "Young's modulus",
+  "author": [
+   {
+    "literal": "Wikipedia"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2025
+    ]
+   ]
+  },
+  "URL": "https://en.wikipedia.org/wiki/Young%27s_modulus"
+ },
+ {
+  "id": "wiki_zenith",
+  "type": "webpage",
+  "title": "Zénith (balloon)",
+  "author": [
+   {
+    "literal": "Wikipedia"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2025
+    ]
+   ]
+  },
+  "URL": "https://en.wikipedia.org/wiki/Z%C3%A9nith_(balloon)"
+ },
+ {
+  "id": "will2014",
+  "type": "article-journal",
+  "title": "The Confrontation between General Relativity and Experiment",
+  "author": [
+   {
+    "family": "Will",
+    "given": "Clifford M."
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2014
+    ]
+   ]
+  },
+  "container-title": "Living Reviews in Relativity",
+  "volume": "17",
+  "page": "4",
+  "DOI": "10.12942/lrr-2014-4"
+ },
+ {
+  "id": "wood1904",
+  "type": "article-journal",
+  "title": "The N-Rays",
+  "author": [
+   {
+    "family": "Wood",
+    "given": "R. W."
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     1904
+    ]
+   ]
+  },
+  "container-title": "Nature",
+  "volume": "70",
+  "page": "530–531",
+  "DOI": "10.1038/070530a0"
+ },
+ {
+  "id": "wordorigins_battery",
+  "type": "webpage",
+  "title": "battery (electrical)",
+  "author": [
+   {
+    "family": "Wilton",
+    "given": "David"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2020
+    ]
+   ]
+  },
+  "publisher": "Wordorigins.org",
+  "URL": "https://www.wordorigins.org/big-list-entries/battery-electrical"
+ },
+ {
+  "id": "wpafb_stapp",
+  "type": "webpage",
+  "title": "'Fastest Man on Earth' started out as aeromedical researcher",
+  "author": [
+   {
+    "literal": "Wright-Patterson Air Force Base"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2018
+    ]
+   ]
+  },
+  "URL": "https://www.wpafb.af.mil/News/Article-Display/Article/1505044/fastest-man-on-earth-started-out-as-aeromedical-researcher/"
+ },
+ {
+  "id": "yorkpost_penguins",
+  "type": "webpage",
+  "title": "Hull attraction lays on non-slip floor for penguins",
+  "author": [
+   {
+    "literal": "Yorkshire Post"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2013
+    ]
+   ]
+  },
+  "URL": "https://www.yorkshirepost.co.uk/news/latest-health-and-safety-alert-hull-attraction-lays-non-slip-floor-penguins-1825281"
+ },
+ {
+  "id": "young1804",
+  "type": "article-journal",
+  "title": "The Bakerian Lecture: Experiments and Calculations Relative to Physical Optics",
+  "author": [
+   {
+    "family": "Young",
+    "given": "Thomas"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     1804
+    ]
+   ]
+  },
+  "container-title": "Philosophical Transactions of the Royal Society of London",
+  "volume": "94",
+  "page": "1–16",
+  "DOI": "10.1098/rstl.1804.0001"
+ },
+ {
+  "id": "sutton1938",
+  "type": "book",
+  "title": "Demonstration Experiments in Physics",
+  "editor": [
+   {
+    "family": "Sutton",
+    "given": "Richard Manliffe"
+   }
+  ],
+  "publisher": "McGraw-Hill (for the American Association of Physics Teachers)",
+  "publisher-place": "New York",
+  "issued": {
+   "date-parts": [
+    [
+     1938
+    ]
+   ]
+  }
+ },
+ {
+  "id": "penn2010",
+  "type": "article-journal",
+  "title": "Measuring Model Rocket Engine Thrust Curves",
+  "author": [
+   {
+    "family": "Penn",
+    "given": "Kim"
+   },
+   {
+    "family": "Slaton",
+    "given": "William V."
+   }
+  ],
+  "container-title": "The Physics Teacher",
+  "volume": "48",
+  "issue": "9",
+  "page": "591-593",
+  "issued": {
+   "date-parts": [
+    [
+     2010
+    ]
+   ]
+  },
+  "DOI": "10.1119/1.3517023"
+ },
+ {
+  "id": "dooling2007",
+  "type": "article-journal",
+  "title": "An Eight-Parameter Function for Simulating Model Rocket Engine Thrust Curves",
+  "author": [
+   {
+    "family": "Dooling",
+    "given": "Thomas A."
+   }
+  ],
+  "container-title": "The Physics Teacher",
+  "volume": "45",
+  "issue": "5",
+  "page": "280-283",
+  "issued": {
+   "date-parts": [
+    [
+     2007
+    ]
+   ]
+  },
+  "DOI": "10.1119/1.2731273"
+ },
+ {
+  "id": "martell2013",
+  "type": "article-journal",
+  "title": "The Effect of Friction in Pulleys on the Tension in Cables and Strings",
+  "author": [
+   {
+    "family": "Martell",
+    "given": "Eric C."
+   },
+   {
+    "family": "Martell",
+    "given": "Verda Beth"
+   }
+  ],
+  "container-title": "The Physics Teacher",
+  "volume": "51",
+  "issue": "2",
+  "page": "98-100",
+  "issued": {
+   "date-parts": [
+    [
+     2013
+    ]
+   ]
+  },
+  "DOI": "10.1119/1.4775531"
+ },
+ {
+  "id": "kagan2002",
+  "type": "article-journal",
+  "title": "Colliding Magnetic Pendula: When Is a Collision Not Collision-like?",
+  "author": [
+   {
+    "family": "Kagan",
+    "given": "David"
+   },
+   {
+    "family": "Gaffney",
+    "given": "Chris"
+   }
+  ],
+  "container-title": "The Physics Teacher",
+  "volume": "40",
+  "page": "280",
+  "issued": {
+   "date-parts": [
+    [
+     2002
+    ]
+   ]
+  },
+  "issue": "5"
+ },
+ {
+  "id": "kagan2010",
+  "type": "article-journal",
+  "title": "Happy Balls, Unhappy Balls, and Newton's Cradle",
+  "author": [
+   {
+    "family": "Kagan",
+    "given": "David"
+   }
+  ],
+  "container-title": "The Physics Teacher",
+  "volume": "48",
+  "page": "152",
+  "issued": {
+   "date-parts": [
+    [
+     2010
+    ]
+   ]
+  },
+  "issue": "3"
+ },
+ {
+  "id": "gauld1999",
+  "type": "article-journal",
+  "title": "Using Colliding Pendulums to Teach Newton's Third Law",
+  "author": [
+   {
+    "family": "Gauld",
+    "given": "Colin"
+   }
+  ],
+  "container-title": "The Physics Teacher",
+  "volume": "37",
+  "page": "116",
+  "issued": {
+   "date-parts": [
+    [
+     1999
+    ]
+   ]
+  },
+  "issue": "2"
+ },
+ {
+  "id": "deweerd2024",
+  "type": "article-journal",
+  "title": "Oblique Collisions Between Billiard Balls for Introductory Physics",
+  "author": [
+   {
+    "family": "DeWeerd",
+    "given": "Alan J."
+   }
+  ],
+  "container-title": "The Physics Teacher",
+  "volume": "62",
+  "page": "711",
+  "issued": {
+   "date-parts": [
+    [
+     2024
+    ]
+   ]
+  },
+  "issue": "9"
+ },
+ {
+  "id": "fuller1999",
+  "type": "article-journal",
+  "title": "Reality and theory in a collision",
+  "author": [
+   {
+    "family": "Fuller",
+    "given": "Robert G."
+   },
+   {
+    "family": "Derby",
+    "given": "Norman F."
+   }
+  ],
+  "container-title": "The Physics Teacher",
+  "volume": "37",
+  "page": "24-27",
+  "issued": {
+   "date-parts": [
+    [
+     1999
+    ]
+   ]
+  },
+  "issue": "1",
+  "DOI": "10.1119/1.880156"
+ },
+ {
+  "id": "kontomaris2021",
+  "type": "article-journal",
+  "title": "Calculating the Duration of Impact When a Solid Sphere Collides on a Flat Rigid Wall",
+  "author": [
+   {
+    "family": "Kontomaris",
+    "given": "Stylianos Vasileios"
+   },
+   {
+    "family": "Malamou",
+    "given": "Anna"
+   }
+  ],
+  "container-title": "The Physics Teacher",
+  "volume": "59",
+  "page": "696",
+  "issued": {
+   "date-parts": [
+    [
+     2021
+    ]
+   ]
+  },
+  "issue": "9"
+ },
+ {
+  "id": "schwarz2013",
+  "type": "article-journal",
+  "title": "Acoustic measurements of bouncing balls and the determination of gravitational acceleration",
+  "author": [
+   {
+    "family": "Schwarz",
+    "given": "Oliver"
+   },
+   {
+    "family": "Vogt",
+    "given": "Patrik"
+   },
+   {
+    "family": "Kuhn",
+    "given": "Jochen"
+   }
+  ],
+  "container-title": "The Physics Teacher",
+  "volume": "51",
+  "page": "312",
+  "issued": {
+   "date-parts": [
+    [
+     2013
+    ]
+   ]
+  },
+  "issue": "5",
+  "DOI": "10.1119/1.4801369"
+ },
+ {
+  "id": "sack2017",
+  "type": "article-journal",
+  "title": "Weight of an hourglass—Theory and experiment in quantitative comparison",
+  "author": [
+   {
+    "family": "Sack",
+    "given": "Achim"
+   },
+   {
+    "family": "Pöschel",
+    "given": "Thorsten"
+   }
+  ],
+  "container-title": "American Journal of Physics",
+  "volume": "85",
+  "page": "98-107",
+  "issued": {
+   "date-parts": [
+    [
+     2017
+    ]
+   ]
+  },
+  "issue": "2",
+  "DOI": "10.1119/1.4973527"
+ },
+ {
+  "id": "cleapssPP120",
+  "type": "report",
+  "title": "PP120: Using a ballistic pendulum to determine the velocity of an air-rifle pellet",
+  "author": [
+   {
+    "literal": "CLEAPSS"
+   }
+  ],
+  "publisher": "CLEAPSS",
+  "URL": "https://science.cleapss.org.uk/Resource-Info/PP120-Using-a-ballistic-pendulum-to-determine-the-velocity-of-an-air-rifle-pellet.aspx"
+ },
+ {
+  "id": "monteiro2015",
+  "type": "article-journal",
+  "title": "The Atwood machine revisited using smartphones",
+  "author": [
+   {
+    "family": "Monteiro",
+    "given": "Martín"
+   },
+   {
+    "family": "Stari",
+    "given": "Cecilia"
+   },
+   {
+    "family": "Cabeza",
+    "given": "Cecilia"
+   },
+   {
+    "family": "Martí",
+    "given": "Arturo C."
+   }
+  ],
+  "container-title": "The Physics Teacher",
+  "volume": "53",
+  "page": "373-374",
+  "issued": {
+   "date-parts": [
+    [
+     2015
+    ]
+   ]
+  },
+  "issue": "6",
+  "DOI": "10.1119/1.4928357"
+ },
+ {
+  "id": "greenslade1985",
+  "type": "article-journal",
+  "title": "Atwood's machine",
+  "author": [
+   {
+    "family": "Greenslade",
+    "given": "Thomas B."
+   }
+  ],
+  "container-title": "The Physics Teacher",
+  "volume": "23",
+  "page": "24-28",
+  "issued": {
+   "date-parts": [
+    [
+     1985
+    ]
+   ]
+  },
+  "issue": "1",
+  "DOI": "10.1119/1.2341703"
+ },
+ {
+  "id": "lopez2018",
+  "type": "article-journal",
+  "title": "Study of a variable mass Atwood's machine using a smartphone",
+  "author": [
+   {
+    "family": "Lopez",
+    "given": "Dany"
+   },
+   {
+    "family": "Caprile",
+    "given": "Isidora"
+   },
+   {
+    "family": "Corvacho",
+    "given": "Fernando"
+   },
+   {
+    "family": "Reyes",
+    "given": "Orfa"
+   }
+  ],
+  "container-title": "The Physics Teacher",
+  "volume": "56",
+  "page": "182",
+  "issued": {
+   "date-parts": [
+    [
+     2018
+    ]
+   ]
+  },
+  "issue": "3",
+  "DOI": "10.1119/1.5025303"
+ },
+ {
+  "id": "rovsek2021",
+  "type": "article-journal",
+  "title": "Collisions of Coins",
+  "author": [
+   {
+    "family": "Rovšek",
+    "given": "Barbara"
+   },
+   {
+    "family": "Žigon",
+    "given": "Sašo"
+   }
+  ],
+  "container-title": "The Physics Teacher",
+  "volume": "59",
+  "page": "639",
+  "issued": {
+   "date-parts": [
+    [
+     2021
+    ]
+   ]
+  },
+  "issue": "8"
+ },
+ {
+  "id": "gardner1993",
+  "type": "article-journal",
+  "title": "The Candle See-Saw",
+  "author": [
+   {
+    "family": "Gardner",
+    "given": "Martin"
+   }
+  ],
+  "container-title": "The Physics Teacher",
+  "volume": "31",
+  "page": "382",
+  "issued": {
+   "date-parts": [
+    [
+     1993
+    ]
+   ]
+  },
+  "issue": "6"
+ },
+ {
+  "id": "theodorakis2009",
+  "type": "article-journal",
+  "title": "Oscillations of a candle burning at both ends",
+  "author": [
+   {
+    "family": "Theodorakis",
+    "given": "Stavros"
+   },
+   {
+    "family": "Paridi",
+    "given": "K."
+   }
+  ],
+  "container-title": "American Journal of Physics",
+  "volume": "77",
+  "page": "1049-1054",
+  "issued": {
+   "date-parts": [
+    [
+     2009
+    ]
+   ]
+  },
+  "issue": "11",
+  "DOI": "10.1119/1.3192769"
+ },
+ {
+  "id": "tjossem2019",
+  "type": "article-journal",
+  "title": "The candle seesaw",
+  "author": [
+   {
+    "family": "Tjossem",
+    "given": "Paul J. H."
+   },
+   {
+    "family": "Case",
+    "given": "William B."
+   },
+   {
+    "family": "Bass",
+    "given": "Rachel M."
+   }
+  ],
+  "container-title": "American Journal of Physics",
+  "volume": "87",
+  "page": "370-376",
+  "issued": {
+   "date-parts": [
+    [
+     2019
+    ]
+   ]
+  },
+  "issue": "5"
+ },
+ {
+  "id": "rakestraw2023",
+  "type": "article-journal",
+  "title": "Exploring Newton's Second Law and Kinetic Friction Using the Accelerometer Sensor in Smartphones",
+  "author": [
+   {
+    "family": "Rakestraw",
+    "given": "David"
+   },
+   {
+    "family": "Higgins",
+    "given": "Denvir"
+   }
+  ],
+  "container-title": "The Physics Teacher",
+  "volume": "61",
+  "page": "473",
+  "issued": {
+   "date-parts": [
+    [
+     2023
+    ]
+   ]
+  },
+  "DOI": "10.1119/5.0067422"
+ },
+ {
+  "id": "weisskopf1975",
+  "type": "article-journal",
+  "title": "Of Atoms, Mountains, and Stars: A Study in Qualitative Physics",
+  "author": [
+   {
+    "family": "Weisskopf",
+    "given": "Victor F."
+   }
+  ],
+  "container-title": "Science",
+  "volume": "187",
+  "issue": "4177",
+  "page": "605-612",
+  "issued": {
+   "date-parts": [
+    [
+     1975
+    ]
+   ]
+  }
+ },
+ {
+  "id": "lenoxaic2024",
+  "type": "article-journal",
+  "title": "Is There a Buoyant Force That Acts on a Submerged Object with No Liquid Under It?",
+  "author": [
+   {
+    "family": "Le Noxaïc",
+    "given": "Armand"
+   },
+   {
+    "family": "Alglave",
+    "given": "Clémence"
+   }
+  ],
+  "container-title": "The Physics Teacher",
+  "volume": "62",
+  "issue": "8",
+  "page": "682",
+  "issued": {
+   "date-parts": [
+    [
+     2024
+    ]
+   ]
+  },
+  "DOI": "10.1119/5.0150646"
+ },
+ {
+  "id": "monteiro2017",
+  "type": "article-journal",
+  "title": "The polarization of light and Malus' law using smartphones",
+  "author": [
+   {
+    "family": "Monteiro",
+    "given": "Martín"
+   },
+   {
+    "family": "Stari",
+    "given": "Cecilia"
+   },
+   {
+    "family": "Cabeza",
+    "given": "Cecilia"
+   },
+   {
+    "family": "Marti",
+    "given": "Arturo C."
+   }
+  ],
+  "container-title": "The Physics Teacher",
+  "volume": "55",
+  "issue": "5",
+  "page": "264-266",
+  "issued": {
+   "date-parts": [
+    [
+     2017
+    ]
+   ]
+  },
+  "DOI": "10.1119/1.4981030"
+ },
+ {
+  "id": "leike2002",
+  "type": "article-journal",
+  "title": "Demonstration of the exponential decay law using beer froth",
+  "author": [
+   {
+    "family": "Leike",
+    "given": "Arnd"
+   }
+  ],
+  "container-title": "European Journal of Physics",
+  "volume": "23",
+  "issue": "1",
+  "page": "21-26",
+  "issued": {
+   "date-parts": [
+    [
+     2002
+    ]
+   ]
+  },
+  "DOI": "10.1088/0143-0807/23/1/304"
+ }
+]

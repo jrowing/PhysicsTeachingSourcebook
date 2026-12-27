@@ -1,0 +1,4032 @@
+---
+title: "Vibrations and Waves"
+format: html
+---
+
+## Basic Theory
+
+### Key Definitions
+
+-   An **oscillation** is a repeated motion back and forth about an equilibrium position.
+-   A **wave** transfers energy from one place to another, through a medium or (for electromagnetic waves) through empty space, without transferring matter.
+
+### Types of Waves
+
+-   In **transverse** waves the vibrations are at right angles to the direction the wave travels (light, waves on a string, water waves, roughly).
+-   In **longitudinal** waves the vibrations are along the direction the wave travels (sound).
+
+### Wave Properties
+
+| Property | Symbol | Definition | Units |
+|----|----|----|----|
+| Wavelength | $\lambda$ | Distance between two identical points on a wave | metres (m) |
+| Frequency | $f$ | Number of oscillations per second | hertz (Hz) |
+| Period | $T$ | Time for one full oscillation | seconds (s) |
+| Wave Speed | $v$ | Speed at which the wave travels | m/s |
+| Amplitude | $A$ | Maximum displacement from equilibrium | metres (m) |
+
+The wave equation: $$
+v = f \lambda
+$$
+
+Period and frequency: $$
+T = \frac{1}{f}
+$$
+
+### Phase and Phase Difference
+
+-   **Phase** describes where in its cycle an oscillation is.
+-   **Phase difference** is measured in degrees or radians: $360^\circ = 2\pi$ rad.
+
+### Superposition
+
+-   **Superposition**: when two waves meet, their displacements add.
+    -   In phase, they reinforce: **constructive interference**.
+    -   In antiphase, they cancel: **destructive interference**.
+
+### Reflection, Refraction, Diffraction
+
+-   **Reflection**: the angle of incidence equals the angle of reflection.
+-   **Refraction**: waves change direction when they change speed at a boundary.
+-   **Diffraction**: waves spread out through gaps and round obstacles.
+
+### Standing (Stationary) Waves
+
+-   A **standing wave** is formed when two identical waves travelling in opposite directions overlap.
+-   **Nodes** are points that don't move; **antinodes** are points of maximum amplitude.
+
+The fundamental frequency of a string fixed at both ends is $$
+f = \frac{1}{2L} \sqrt{\frac{T}{\mu}}
+$$ where $L$ is the length, $T$ the tension and $\mu$ the mass per unit length.
+
+### Sound Waves
+
+-   Sound is a longitudinal wave made by vibrating objects.
+-   It travels faster in solids than in liquids, and faster in liquids than in gases (about 340 m s⁻¹ in air).
+-   Young people can hear from about 20 Hz to about 20 000 Hz; the top end drops as you get older.
+
+### Summary Table
+
+| Quantity   | Symbol    | Formula           | Units |
+|------------|-----------|-------------------|-------|
+| Wave speed | $v$       | $v = f \lambda$   | m/s   |
+| Frequency  | $f$       | $f = \frac{1}{T}$ | Hz    |
+| Period     | $T$       | $T = \frac{1}{f}$ | s     |
+| Wavelength | $\lambda$ | —                 | m     |
+| Amplitude  | $A$       | —                 | m     |
+
+## Stories to enrich
+
+### Huygens’ Principle and the Wave Theory of Light
+
+In 1690 the Dutch physicist Christiaan Huygens published his *Treatise on Light*, in which he imagined every point on a wavefront as a tiny source of new spherical wavelets. The new wavefront is the line that touches all the wavelets. With that one idea he could explain reflection and refraction, and it still underlies how we explain diffraction. Newton's particle theory won the argument for the next century, mostly because Newton was Newton.
+
+*Sources:* [@huygens1690]
+
+### Young’s Double-Slit Experiment: The Wave Nature of Light
+
+Between 1801 and 1803 Thomas Young showed that light passing through two narrow slits makes a pattern of bright and dark fringes, which he explained as waves reinforcing and cancelling each other. Particles couldn't do that. He even worked out the wavelengths of the different colours from the spacing of the fringes. (See the optics chapter for more on Young.)
+
+*Sources:* [@young1804]
+
+### The Mystery of Sound Waves: From Vibrations to Hearing
+
+The story goes that Pythagoras, passing a blacksmith's forge, noticed that some hammers rang together pleasantly and others clashed. Whatever the truth, the Pythagoreans did find that a string half as long sounds an octave higher, and one two-thirds as long sounds a fifth higher: musical harmony comes from simple whole-number ratios. It was one of the first times anyone had described nature with mathematics.
+
+*Sources:* [@brock_waves]
+
+### The Discovery of Electromagnetic Waves
+
+In the 1860s James Clerk Maxwell's equations predicted waves of electric and magnetic fields travelling at the speed of light, and in 1886–88 Heinrich Hertz made and detected them in his lab in Karlsruhe. Light, radio and everything in between turned out to be the same kind of wave. (There's more on both of them in the electromagnetism chapter.)
+
+*Sources:* [@maxwell1865; @hertz1893]
+
+### Seismology: Waves Revealing Earth’s Interior
+
+Earthquakes send waves through the whole Earth, and seismometers around the world record when they arrive. P-waves (longitudinal) and S-waves (transverse) travel at different speeds and bend as they pass through layers of different density. S-waves can't travel through liquid, and in 1906 Richard Oldham found that waves passing close to the Earth's centre arrived much later than expected: the Earth has a core. In 1926 Harold Jeffreys showed that the core must be liquid. Ten years later the Danish seismologist Inge Lehmann explained the faint P-waves arriving where none should be by proposing that there is another, inner core inside the liquid one. We now know that it's solid. Nobody has ever been there; everything we know about the inside of the Earth comes from waves.
+
+*Sources:* [@lehmann1936]
+
+### The Doppler Effect: Changing Pitch and Colour
+
+In 1842 the Austrian physicist Christian Doppler predicted that the frequency of a wave depends on whether the source is moving towards or away from you. In 1845 the Dutch scientist C. H. D. Buys Ballot tested it with musicians playing a steady note on an open railway carriage near Utrecht, while trained listeners on the platform judged the pitch as they went past. It worked. The same effect, with light, tells astronomers how fast stars and galaxies are moving towards or away from us.
+
+*Sources:* [@wiki_doppler]
+
+### Water Waves and Tsunamis: The Power of Waves in Nature
+
+On 26 December 2004 an earthquake off Sumatra lifted the sea floor by several metres, setting off a tsunami that crossed the Indian Ocean. In deep water a tsunami travels at the speed of a jet plane, around 800 km/h, but is only a few tens of centimetres high, so ships barely notice it. As it reaches shallow water it slows down, the waves bunch up, and they grow to many metres high. It's the same refraction and slowing down that students see in a ripple tank, on a terrible scale.
+
+*Sources:* [@wiki_2004tsunami]
+
+### The Quantum Wave: Matter’s Strange Behaviour
+
+In 1924 Louis de Broglie suggested in his PhD thesis that if light waves can behave like particles, perhaps particles such as electrons can behave like waves, with a wavelength $\lambda = h/p$. His examiners weren't sure whether to pass him, and asked Einstein, who said it was right. In 1927 Clinton Davisson and Lester Germer fired electrons at a nickel crystal and found them diffracted, exactly as de Broglie predicted. Schrödinger built his whole wave mechanics on the idea.
+
+*Sources:* [@davisson1927]
+
+### The Invention of Radio: Harnessing Electromagnetic Waves
+
+On 12 December 1901 Guglielmo Marconi, sitting in a hut on Signal Hill in Newfoundland with an aerial held up by a kite, reported hearing three faint clicks in his earphone: the Morse letter S, sent from Poldhu in Cornwall, 3500 km away. (Some engineers have doubted since then whether he really could have heard it, but he was soon receiving messages across the Atlantic without any question.) Most physicists had said it was impossible, because radio waves travel in straight lines and the Earth is curved. They hadn't known about the ionosphere, which reflects radio waves back down.
+
+*Sources:* [@nobel1909]
+
+### Resonance and Natural Frequencies: When Waves Amplify
+
+Everything has natural frequencies at which it likes to vibrate. Push it at one of those frequencies and the vibrations build up: resonance. A singer can shatter a wine glass this way. On its opening day in 2000, London's Millennium Bridge began to sway sideways under the crowds, and it had to be closed for nearly two years while dampers were fitted. The usual explanation is that people fell into step with the wobble and drove it at resonance; more recent work suggests it was started by each walker adjusting their steps to keep their balance, and that falling into step came later. (The famous 1940 collapse of the Tacoma Narrows Bridge is often blamed on simple resonance, but it was really caused by a self-sustaining wind-driven flutter.)
+
+*Sources:* [@billah1991; @strogatz2005]
+
+## Practical work and Demos
+
+**General theory for this section:**
+
+The number of vibrations per second is the **frequency**, measured in hertz (Hz): 1 Hz is one vibration per second. For high frequencies we use kilohertz (1 kHz = 1000 Hz) and megahertz (1 MHz = 1 000 000 Hz). Middle C on a piano is about 262 Hz (older physics books used 256 Hz), and FM radio stations broadcast at around 100 MHz.
+
+Big, heavy or slack things vibrate slowly, with a low frequency. Small, light or tight things vibrate quickly, with a high frequency.
+
+### A skipping rope only likes certain speeds
+
+Two students hold the ends of a skipping rope (or a long piece of rubber tubing, which is easier to control) and try to turn it. They soon find that it only behaves at certain speeds: the single big loop of ordinary skipping, then, if they turn faster, a rope with two loops and a still point in the middle, then three loops. Between those speeds the rope just flails. Moving the ends in small circles, as in real skipping, helps.
+
+![The first three modes of a skipping rope or rubber tube.](images/skipping-rope-harmonics.png){fig-align="center" width="70%" fig-alt="Three standing waves between fixed ends: half a wavelength, one wavelength and one and a half wavelengths."}
+
+These are standing waves. In the lowest mode the rope is half a wavelength long; in the higher modes it fits a whole number of half wavelengths. A rope fixed at both ends can only vibrate at those particular frequencies.
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Skipping rope
+
+-   Rubber tubing (Bunsen burner tubing is fine)
+
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}}
+
+KS4: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+
+:::
+::::::
+:::::::
+
+**Idea from:** a classic lecture demonstration; see [Caltech Physics Demonstration Archive 20609: Wiggling Rope](https://physicsdemos.caltech.edu).
+
+### Standing waves on plates - the drum
+
+Fix a metal plate (or even stiff card) on top of a vibration generator, sprinkle some sand on it, and slowly change the frequency. At certain frequencies the sand collects along the lines that aren't moving, making beautiful Chladni patterns. With the vibration generator switched off, put a musical box on the plate: you'll hear the plate resonating at certain notes.
+
+
+**Idea from:** Ernst Chladni's vibrating plates (1787). More: [Harvard Natural Sciences Lecture Demonstrations: Chladni Plates](https://sciencedemonstrations.fas.harvard.edu/presentations/chladni-Plates).
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Drum or stretched membrane
+
+-   Vibration generator
+
+-   Metal plate
+
+-   Dust or talcum powder
+
+-   Musical box
+
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}}
+
+KS4: {{< fa star >}}
+
+KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+
+:::
+::::::
+:::::::
+
+### Why waves line up with the beach
+
+Water waves are a good model for the refraction of light. Waves slow down as the water gets shallower, just as light slows down entering glass. As they run up a sloping beach their speed drops and their wavelength shortens, while their frequency stays the same. If a wavefront arrives at an angle, the end that reaches shallow water first slows first, so the wavefront swings round. That's why waves end up arriving almost parallel to the shore, whatever direction they came from out at sea.
+
+![The waves slow down in shallow water and swing round towards the beach.](images/beach-refraction.png){fig-align="center" width="68%" fig-alt="Slanting wavefronts become closer together and more nearly parallel to the shore in shallow water."}
+
+A rolling model makes the same point: roll a toy car (or a pair of wheels on an axle) at an angle from a smooth surface onto a patch of sand or carpet. The wheel that hits the rough patch first slows down first, and the car turns, just as the wavefront does.
+
+
+**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Toy car
+
+-   Perspex sheet
+
+-   Sand
+
+-   Visualiser (optional)
+
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS4: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS5: {{< fa star >}}
+
+
+:::
+::::::
+:::::::
+
+### Standing waves on your desk
+
+A small-scale standing-wave set-up for ultrasound or high audio frequencies: point a piezo sounder at a flat reflector (a glass slide works), so that the outgoing and reflected waves overlap. Move a tiny microphone, connected to an oscilloscope, slowly along the gap between them and you'll find positions of loud and quiet sound, the antinodes and nodes, half a wavelength apart. Slide the reflector and watch the pattern move with it.
+
+
+**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Piezoelectric buzzer
+
+-   Microscope slide
+
+-   Stands
+
+-   Microphone
+
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}}
+
+KS4: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+
+:::
+::::::
+:::::::
+
+### Seeing a tuning fork's vibration on an oscilloscope
+
+Tape three or four bar magnets together, like poles together, and stand them in a coil of a few thousand turns connected to an oscilloscope or a data logger. Strike a steel tuning fork and hold it just above the magnets. The fork is magnetised by the magnets, so as its prongs vibrate they change the flux through the coil and induce a p.d., and a clean sine wave appears on the screen. Hold two forks of slightly different frequencies over the magnets together and you can see beats as well as hear them.
+
+
+**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Four strong bar magnets
+
+-   Tape
+
+-   Oscilloscope
+
+-   3000 turn coil
+
+-   Leads
+
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}}
+
+KS4: {{< fa star >}}
+
+KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+
+:::
+::::::
+:::::::
+
+
+### Reflections from a fixed end and a free end
+
+Use two long ropes or springs. Tie the far end of one firmly to a post; tie the far end of the other to a light ring that can slide freely up and down a vertical rod. Send a single upward pulse along each. From the fixed end, the pulse comes back upside down, a crest returning as a trough: a phase change of 180°. From the free end, it comes back the right way up. Water waves reflecting from a harbour wall behave like the free end: the water at the wall is free to rise and fall, so there's no inversion.
+
+![A pulse before and after reflection.](images/pulse-reflections.png){fig-align="center" width="80%" fig-alt="A pulse on a rope returns upside down from a fixed end and the same way up from a free end."}
+
+
+**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Ropes
+
+-   Broom handles
+
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}}
+
+KS4: {{< fa star >}}
+
+KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+
+:::
+::::::
+:::::::
+
+##### Standing waves and a toothbrush
+
+An electric toothbrush is a pocket-money vibration generator. Pull off the head, knot some thin elastic round the metal shaft, and fix the handle in a clamp. Hold the elastic out sideways, turn on the brush, and slowly change how hard you pull.
+
+At certain tensions the blur settles into clear loops. Ease off a little and two loops become three; pull harder and you're back to one. The frequency of the brush is fixed, so students can reason out that changing the tension changes the wave speed, and therefore the wavelength. If yours has two settings, repeat with the other one.
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Electric toothbrush
+
+-   Elastic thread
+
+-   Retort stand boss and clamp (optional)
+
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS4: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS5: {{< fa star >}}
+
+
+:::
+::::::
+:::::::
+
+**Idea from:** [*Showing Physics* 15.9: Standing wave with an electric toothbrush](https://interactivetextbooks.tudelft.nl/showthephysics/demos/demo77/demo77.html), TU Delft.
+
+##### Standing waves on white elastic
+
+Flat white elastic (the kind sold for sewing) shows standing waves particularly clearly. Tie one end to a vibration generator driven by a signal generator, run the elastic over a pulley, and hang a mass on the end to set the tension. Adjust the frequency until a steady pattern of nodes and loops appears. Lit by a stroboscope at nearly the same frequency, the elastic appears to move in slow motion. Adding masses changes the tension, and the pattern changes with it.
+
+**Theory:** for the $n$th harmonic, $f = \dfrac{n}{2L}\sqrt{\dfrac{T}{\mu}}$, where $L$ is the vibrating length, $T$ the tension and $\mu$ the mass per unit length.
+
+**Safety:** stroboscopes can trigger seizures in people with photosensitive epilepsy; ask beforehand and let anyone affected leave.
+
+::: {.content-visible when-profile="plain"}
+:::: {.callout-tip .plain-terms collapse="true" icon="false"}
+## In plain terms
+
+**The idea.** A stretched elastic band only vibrates neatly at certain frequencies, when a whole number of half-waves fits along it. Tighten it and the waves travel faster, so every one of those special frequencies goes up.
+
+**Watch out for.** Students think any frequency will make a standing wave. Only particular ones do; in between, you just get a messy wobble.
+
+**Teaching it.** Find the first few harmonics with the class, then add a mass and ask what will happen to them.
+
+**Some numbers.** Elastic 1 m long with $\mu = 5$ g/m under 4 N tension has $v = \sqrt{4/0.005} \approx 28$ m/s, so its fundamental is about 14 Hz.
+
+[*AI has been used to help make this a readable and sensible summary for non-specialists.*]{.plain-terms-note}
+::::
+:::
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Vibration generator
+
+-   White elastic
+
+-   Stroboscope
+
+-   Slotted masses
+
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}}
+
+KS4: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+
+:::
+::::::
+:::::::
+
+**Idea from:** Franz Melde's vibrating string (1859). More: [IOP Spark, Teaching Advanced Physics episode 324](https://spark.iop.org/sites/default/files/media/documents/Episode%20324%20-%20Stationary%20or%20standing%20waves.doc).
+
+### A twanging ruler
+
+Hold a ruler flat on the bench with part of it sticking out over the edge, and twang the free end: it buzzes with a note. Slide it so that more or less sticks out and the pitch changes; a wooden and a plastic ruler of the same size give different notes because they're different stiffnesses.
+
+It also makes a good investigation of a vibrating cantilever. Clamp a metre rule to the bench, load its end with masses, and time the oscillations. Plotting $\log T$ against $\log M$ (mass on the end) and against $\log L$ (length sticking out) lets students find the power laws for themselves.
+
+
+**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Rulers of different thicknesses and materials
+
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS4: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS5: {{< fa star >}}
+
+
+:::
+::::::
+:::::::
+
+### Standing waves on a hanging Slinky
+
+Hang a metal Slinky from a beam or a high clamp and attach its bottom end to a vibration generator. Because a Slinky is so floppy, only a few hertz are needed, and as you raise the frequency slowly, a series of beautiful standing waves appears, with more and more loops. Stick coloured tape on the coils at the nodes to make them easy to see and measure. Then try a plastic Slinky and compare the frequencies needed for the same patterns.
+
+**Theory:** neighbouring nodes are half a wavelength apart.
+
+::: {.content-visible when-profile="plain"}
+:::: {.callout-tip .plain-terms collapse="true" icon="false"}
+## In plain terms
+
+**The idea.** In a standing wave some points (nodes) never move, and the points in between swing the most. Neighbouring nodes are half a wavelength apart, so you can measure the wavelength straight off the slinky.
+
+**Watch out for.** Students mix up node-to-node distance with a full wavelength. It's half.
+
+**Teaching it.** Mark the nodes with coloured tape, then ask students to work out the wavelength and, with the frequency, the wave speed.
+
+**Some numbers.** If nodes are 40 cm apart at 3 Hz, the wavelength is 80 cm and the wave speed is $0.8 \times 3 = 2.4$ m/s.
+
+[*AI has been used to help make this a readable and sensible summary for non-specialists.*]{.plain-terms-note}
+::::
+:::
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Vibration generator
+
+-   Signal generator
+
+-   Slinky spring
+
+-   Coloured sticky tape
+
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}}
+
+KS4: {{< fa star >}}
+
+KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+
+:::
+::::::
+:::::::
+
+**Idea from:** a classic lecture demonstration; see [UT Austin Lecture Demos 3B22.50: Slinky Standing Waves](https://lecturedemos.ph.utexas.edu/demo/126).
+
+### Racing waves along two ropes
+
+A race between two pulses. Set up a pair of matching heavy ropes next to each other, fixed at one side of the lab and passing over pulleys at the other, with a much larger load on one than on the other. Balance a folded card, like a little tent, on each rope near the pulley end as a finishing post. Bring a broom handle down across both ropes at the start, so that the two pulses set off together. The tent on the tighter rope is thrown off first.
+
+**Theory:** the speed of a wave on a rope is $v = \sqrt{T/\mu}$, where $T$ is the tension and $\mu$ is the rope's mass per metre. If $\mu = 0.1$ kg m⁻¹, tensions of 50 N and 20 N give about 22 and 14 m s⁻¹. To double the speed you need four times the load.
+
+::: {.content-visible when-profile="plain"}
+:::: {.callout-tip .plain-terms collapse="true" icon="false"}
+## In plain terms
+
+**The idea.** A wave on a rope travels faster when the rope is tighter, and slower when the rope is heavier. Hit both ropes at once and the wave on the tighter one arrives first.
+
+**Watch out for.** Students think a harder hit makes a faster wave. The speed depends only on the rope and its tension.
+
+**Teaching it.** Hit both ropes, then swap which is tighter. Ask students to predict which card falls first.
+
+**Some numbers.** For a rope of 0.1 kg/m, 50 N tension gives $\sqrt{500} \approx 22$ m/s; 20 N gives about 14 m/s.
+
+[*AI has been used to help make this a readable and sensible summary for non-specialists.*]{.plain-terms-note}
+::::
+:::
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Two lengths of thick rope
+
+-   Two pulleys Masses
+
+-   Card
+
+-   Broom handle
+
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}}
+
+KS4: {{< fa star >}}
+
+KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+
+:::
+::::::
+:::::::
+
+**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
+
+### Rubens' flame tube
+
+A spectacular way to see a standing sound wave. A long metal pipe has a row of small holes drilled along its top, a loudspeaker sealed into one end and a gas supply connected to the other. Fill the pipe with gas, light the jets along the top, and switch on the loudspeaker from a signal generator. At the right frequencies a standing wave forms inside the pipe, and the flames rise and fall in a regular pattern: tallest where the pressure varies most (the pressure antinodes) and shortest at the pressure nodes. The distance between two tall flames is half a wavelength, so students can work out the speed of sound in the gas. Play music through it and the flames dance.
+
+![Standing waves shown by gas flames (Rubens' tube).](images/rubens-tube.png){fig-align="center" width="80%" fig-alt="A horizontal pipe with a loudspeaker and signal generator at one end and a gas supply at the other; flames along the top rise and fall in a regular pattern."}
+
+**Safety:** teacher demonstration only, with a careful risk assessment: gas, flames and a hot pipe. Make sure the room is well ventilated.
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Metal pipe about 3 cm in diameter and 2 m long
+
+-   Drill with 1.5 mm bit for the holes
+
+-   Small loudspeaker and signal generator
+
+-   Connector for the gas supply
+
+-   Leads
+
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}}
+
+KS4: {{< fa star >}}
+
+KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+
+:::
+::::::
+:::::::
+
+**Idea from:** Heinrich Rubens's flame tube (1905). (Keith Gibbs credits his version to Eilish.)
+
+### A float in a bouncing bottle
+
+Cut the top off a large plastic drinks bottle, make two holes near the rim and hang it by a loop of string from a long spring. Half fill it with water, and float a small plastic pot (or an old film canister) weighted with sand so that it floats upright, with a line painted at its water level when everything is still.
+
+Set the bottle bouncing on the spring and ask the class: at the bottom of each bounce, does the canister float (a) at the same depth, (b) higher, or (c) lower? The answer is (a): it always floats at the same depth.
+
+**Theory:** how deep the canister floats is set by the balance between its weight and the upthrust, which equals the weight of water it displaces. When the bottle accelerates, the effective weight of the canister and of the water change in exactly the same proportion, so the balance point doesn't move. Near the bottom of each bounce the bottle is accelerating upwards, as if gravity were stronger; near the top it accelerates downwards, as if gravity were weaker. Accelerating and changing the strength of gravity are indistinguishable from inside the bottle, which is the starting point of general relativity. (There's a similar demonstration in the gravity chapter.) (Keith Gibbs credits this idea to Martin.)
+
+::: {.content-visible when-profile="plain"}
+:::: {.callout-tip .plain-terms collapse="true" icon="false"}
+## In plain terms
+
+**The idea.** How deep something floats depends on its weight compared with the weight of water it pushes aside. When the bottle speeds up or slows down, both change in exactly the same proportion, so the canister floats at the same depth.
+
+**Watch out for.** Students expect it to sink lower at the bottom of the bounce (when it feels heavier). The water feels heavier too, by the same proportion.
+
+**Teaching it.** Take a class vote on the three options, then film in slow motion.
+
+**Some numbers.** Even at the bottom of a bounce where everything feels 50% heavier, a canister floating half-submerged stays half-submerged.
+
+[*AI has been used to help make this a readable and sensible summary for non-specialists.*]{.plain-terms-note}
+::::
+:::
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Long helical spring
+
+-   2 litre plastic drinks bottle
+
+-   String
+
+-   Small plastic pot with sand or plasticine
+
+-   Water
+
+-   Scissors or knife for cutting bottle
+
+-   Straw loaded with plasticene as an alternative to the canister
+
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}}
+
+KS4: {{< fa star >}}
+
+KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+
+:::
+::::::
+:::::::
+
+**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
+
+### DOPPLER EFFECT
+
+**General theory for this section:** when a source of waves and an observer are moving towards or away from each other, the observer receives a different frequency from the one the source gives out. For speeds much less than the wave speed, the change is $\Delta f = fv/c$, where $v$ is their relative speed and $c$ the speed of the waves.
+
+If the source is coming towards you, the waves are squashed up and the wavelength is shorter: sound sounds higher, and light is shifted towards the blue. If it's going away, the waves are stretched out: sound sounds lower, and light is shifted towards the red.
+
+The effect is much easier to notice with sound than with light, because the speed of sound is so much smaller.
+
+#### Whirling a buzzer round your head
+
+Solder a small piezo buzzer to a pair of long wires (a metre and a half or more), tape the joints, hold the battery in your hand and whirl the buzzer round your head in a horizontal circle. The class hears the pitch rise and fall each time it swings towards and away from them. Ask whether the person doing the whirling hears the change (they don't, since the buzzer is always the same distance from them). Try listeners at different distances. A phone playing a steady tone, held very firmly at arm's length and swung round, sounds like bagpipes.
+
+**Theory:** a 300 Hz buzzer going round a circle of radius 1 m twice a second moves at about 12.6 m s⁻¹, which shifts the frequency by about 11 Hz each way, a clearly audible wobble.
+
+**Safety:** tie a strong cord to the buzzer as well as the wires, so it can't fly off if a joint breaks, and keep the class well clear.
+
+::: {.content-visible when-profile="plain"}
+:::: {.callout-tip .plain-terms collapse="true" icon="false"}
+## In plain terms
+
+**The idea.** When the buzzer swings towards you, its sound waves get squashed together and you hear a higher note; when it swings away, they're stretched out and the note drops. Round and round, the note wobbles up and down.
+
+**Watch out for.** Students think the buzzer gets louder and quieter, not higher and lower. Listen carefully: the pitch changes.
+
+**Teaching it.** Swing the buzzer, then let students take turns. Ask how this might tell an astronomer that a star is moving.
+
+**Some numbers.** A 300 Hz buzzer moving at 12.6 m/s shifts by about $300 \times 12.6/340 \approx 11$ Hz each way.
+
+[*AI has been used to help make this a readable and sensible summary for non-specialists.*]{.plain-terms-note}
+::::
+:::
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Piezoelectric buzzer
+
+-   Power supply or battery pack
+
+-   String
+
+-   Two 2m leads
+
+-   Electrical tape
+
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}}
+
+KS4: {{< fa star >}}
+
+KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+
+:::
+::::::
+:::::::
+
+**Idea from:** *A Potpourri of Physics Teaching Ideas*, ed. Donna A. Berry (AAPT, 1987), a collection of notes from *The Physics Teacher* ("A classroom apparatus for demonstrating the Doppler effect").
+
+#### A microwave Doppler speed gun
+
+A school 2.8 cm microwave kit makes a working Doppler radar. Put the transmitter and receiver side by side, both facing the same way, and connect the receiver's output to an amplifier and loudspeaker. Stand a sheet of card upright a little way in front of them, and move a metal sheet back and forth beyond the card: the loudspeaker gives a note whose pitch rises with the speed. Swishing a metre rule works especially well. In a room with good reflections, a waving hand is enough. Police speed guns use microwaves of a similar wavelength, around 3 cm.
+
+Replace the loudspeaker with an oscilloscope and it becomes very sensitive: even small movements in front of the card show up clearly.
+
+**Theory:** some microwaves reflect straight back from the card, and some pass through and reflect off the moving object, returning with their frequency shifted up (if it's approaching) or down (if it's receding). The receiver combines the two signals and you hear the difference frequency, a beat. For a reflected wave the shift is doubled: $\Delta f = 2fv/c$.
+
+::: {.content-visible when-profile="plain"}
+:::: {.callout-tip .plain-terms collapse="true" icon="false"}
+## In plain terms
+
+**The idea.** Some microwaves bounce straight back off the card, and some bounce off the moving object. The ones from the moving object come back at a slightly different frequency. The two mix and make beats, which you can hear or see on the oscilloscope.
+
+**Watch out for.** Students think the detector measures speed directly. It measures a frequency difference, which depends on speed.
+
+**Teaching it.** Wave your hand slowly and then quickly in front of the receiver. Ask why the beat frequency changes. Link it to police speed guns.
+
+**Some numbers.** Microwaves at 10 GHz reflected off a hand moving at 0.5 m/s are shifted by $2fv/c = 2 \times 10^{10} \times 0.5/3\times10^8 \approx 33$ Hz.
+
+[*AI has been used to help make this a readable and sensible summary for non-specialists.*]{.plain-terms-note}
+::::
+:::
+
+
+**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   2.8 cm microwave transmitter and receiver
+
+-   Power supply
+
+-   Loudspeaker
+
+-   Amplifier unit
+
+-   A4 cardboard sheet mounted vertically in a base clamp
+
+-   Metre ruler and metal plate
+
+-   Oscilloscope
+
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}}
+
+KS4: {{< fa star >}}
+
+KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+
+:::
+::::::
+:::::::
+
+#### A clockwork duck in a ripple tank
+
+Real ducks do this on every pond. Set a clockwork bath duck paddling along a ripple tank and project the ripples. In front of the duck the wave crests are squashed together, and behind it they're stretched out: the Doppler effect, frozen in a single picture. Use the longest tank you have, and film from above so you can pause it and measure the two wavelengths.
+
+![The Doppler effect, by duck.](images/doppler-duck.png){fig-align="center" width="68%" fig-alt="A duck swimming to the right with ripples crowded together in front of it and spread out behind."}
+
+From those measurements students can work out the duck's speed as a fraction of the wave speed. Then ask what the pattern would look like if the duck could swim faster than its own waves.
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Water tank
+
+-   Visualiser or camera
+
+-   Clockwork plastic duck
+
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}}
+
+KS4: {{< fa star >}}
+
+KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+
+:::
+::::::
+:::::::
+
+**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
+
+#### Hearing the Doppler shift as beats
+
+Connect two small loudspeakers to two signal generators set to almost the same frequency, so you hear slow beats. Put one speaker on a dynamics trolley (or an air-track glider) and push it along. While it moves, the beat frequency changes, faster or slower depending on the direction, because the moving speaker's frequency is Doppler-shifted. This is the principle of a police speed gun, done with sound.
+
+
+**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Two small loudspeakers
+
+-   Dynamics trolley or Linear air track
+
+-   Leads
+
+-   Two signal generators
+
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}}
+
+KS4: {{< fa star >}}
+
+KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+
+:::
+::::::
+:::::::
+
+#### Applications of the Doppler Effect
+
+1.  The redshift of galaxies: the lines in the spectra of galaxies moving away from us are shifted towards the red.
+
+2.  The temperature of a plasma: fast-moving atoms broaden the spectral lines.
+
+3.  Burglar alarms: a moving person shifts the frequency of reflected microwaves or ultrasound.
+
+4.  The rotation of the Sun: one edge is coming towards us and the other going away.
+
+5.  Speed guns: the shift in frequency of microwaves reflected from a moving car.
+
+6.  Blood flow: the shift in frequency of ultrasound reflected from moving blood cells.
+
+#### A swinging tuning fork
+
+The quickest Doppler demonstration there is. Sound a tuning fork on its resonance box, then sweep it at arm's length towards the class and back, over and over. The note wavers, sharper as it comes and flatter as it goes. Someone sitting off to the side hears much less of a change, which is worth asking about.
+
+Then do the sum. At an arm speed of 5 m s⁻¹, the frequency changes by about 1.5% each way, a quarter of a semitone. Record it on a phone, read off the highest and lowest frequencies, and work backwards to find how fast you were waving.
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Mounted tuning fork
+
+-   Striker
+
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}}
+
+KS4: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+
+:::
+::::::
+:::::::
+
+**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
+
+### RESONANCE AND DAMPING
+
+**General theory for this section:** resonance and damping.
+
+Anything that can oscillate, such as a child's swing, has a natural frequency. If you push it at that frequency, the amplitude builds up: resonance. In other words, resonance happens when the driving frequency equals the natural frequency of the system.
+
+**Damping** is the loss of energy from an oscillating system, which makes the amplitude get smaller. It can come from:
+
+(a) inside the object itself (internal damping)
+
+(b) outside, such as air resistance or a surrounding liquid (external damping)
+
+With **light** damping, the oscillations die away slowly. With **critical** damping, the object returns to equilibrium as quickly as possible without oscillating at all (a car's suspension is designed to come close to this). With **heavy** damping, it creeps slowly back to equilibrium without oscillating.
+
+#### A hacksaw blade at resonance
+
+Clamp a hacksaw blade upright in a heavy base, stick a lump of Plasticine on its top end, and press a vibration generator against the blade near the bottom. Slowly sweep the frequency: at one value, typically 10 to 20 Hz, the top of the blade suddenly swings wildly. Change the size of the lump and the resonant frequency changes. Weigh down the vibration generator and the clamp (or clamp both to the bench) so they don't walk.
+
+Mounted horizontally on the vibration generator instead, the blade behaves like a ruler twanged over the edge of a bench.
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Vibration generator
+
+-   Signal generator
+
+-   Hacksaw blade
+
+-   Two large masses or G clamps
+
+-   Two base clamps
+
+-   Plasticine
+
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}}
+
+KS4: {{< fa star >}}
+
+KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+
+:::
+::::::
+:::::::
+
+**Idea from:** *Physics Ideas and Experiments*, compiled by Randal Henly (ASE, 2006), a collection of notes from *School Science Review* (note by David Moore).
+
+##### Coupled pendulums --- Barton's pendulums
+
+String a line across the room, or between two stands, and hang from it one heavy pendulum (the driver) and a row of light ones, all of different lengths. Make sure that one of the light ones exactly matches the driver. Pull back the driver, release it, and ask everyone to choose a light pendulum to watch.
+
+![Barton's pendulums: the one that matches the driver swings furthest.](images/barton.png){fig-align="center" width="65%" fig-alt="A heavy driver pendulum and five light ones of different lengths hanging from one string."}
+
+Within a minute the answer is obvious. They all twitch at the driver's rhythm, but the matching one swings wildest. Look at the timing as well: the shorter ones move almost in step with the driver, the longer ones are nearly opposite, and the matching one lags by a quarter of a cycle. Paper cones were the traditional light bobs; polystyrene balls are easier.
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Five light pendulums
+
+-   One heavy pendulum
+
+-   String
+
+-   Two retort stands
+
+-   Two G clamps
+
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}}
+
+KS4: {{< fa star >}}
+
+KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+
+:::
+::::::
+:::::::
+
+**Idea from:** Edwin Barton's pendulums (1918); [*Showing Physics* 20.3: Magic with pendulums](https://interactivetextbooks.tudelft.nl/showthephysics/demos/demo07/demo07.html), TU Delft.
+
+#### Measuring air damping
+
+How quickly does an oscillation die away, and what does air have to do with it? Set a mass bouncing on a spring and it goes on for ages. Now fit a wide card disc flat beneath the spring, clamped between the slotted masses, and start it again from 20 cm or so below its rest position. The bounces shrink noticeably with every cycle. Film it against a ruler to record each amplitude, then try a disc with a different area.
+
+At A-level, plot $\ln A$ against the number of cycles $n$. If the points lie on a straight line, the amplitude is falling by the same fraction each time, $A = A_0e^{-kn}$, and you can compare $k$ for different discs. In practice the line often curves a little at large amplitudes, since drag isn't simply proportional to speed.
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Helical spring
+
+-   Slotted masses
+
+-   Cardboard disc about 30 cm in diameter
+
+-   Ruler in a base clamp
+
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}}
+
+KS4: {{< fa star >}}
+
+KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+
+:::
+::::::
+:::::::
+
+**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
+
+#### Resonance between buildings
+
+Sound travels well through the structure of a building. In semi-detached houses, music played in one living room can be heard loudly next door, carried through the joining walls and beams, and the bass notes are the worst, resonating in a large room.
+
+##### Driving a spring and mass at resonance
+
+Hang a vibration generator upside down from a clamp, drive it from a signal generator, and suspend a spring with a mass beneath it. Slowly change the frequency: at one particular frequency the mass suddenly oscillates with a large amplitude. That's its resonant frequency; change the mass and it moves. Compare it with the natural frequency calculated from $T = 2\pi\sqrt{m/k} = 2\pi\sqrt{e/g}$, where $e$ is the extension of the spring when the mass hangs still.
+
+Alternatively, hang the spring and mass from a fixed stand and connect the bottom of the mass by a thread over a pulley to a vibration generator on the bench.
+
+
+**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Pulley
+
+-   Vibration generator
+
+-   Signal generator
+
+-   Thread
+
+-   Helical spring
+
+-   Slotted masses and hanger
+
+-   Retort stand and clamps
+
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}}
+
+KS4: {{< fa star >}}
+
+KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+
+:::
+::::::
+:::::::
+
+###### Resonance in a rod
+
+You can get a piercing note out of a plain metal rod, without hitting it. Pinch a 1 m rod, about 5 mm thick, exactly at its midpoint. Dust the fingertips of your other hand with rosin and draw them slowly, and firmly, from the middle towards one end. After a few strokes it begins to sing, and the note builds until it's almost painful.
+
+It's a longitudinal standing wave: your pinching fingers are at a node, and the two ends, free to move, are antinodes. So the rod is half a wavelength long. With sound travelling at about 5000 m s⁻¹ in steel, a 1 m rod sings at about 2.5 kHz. Measure the frequency with a phone and turn the calculation round to find the speed of sound in the metal. Touch either end and the note stops dead.
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Aluminium rod 1m long and 0.5 cm in diameter
+
+-   Rosin
+
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS4: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+
+:::
+::::::
+:::::::
+
+**Idea from:** [*Showing Physics* 15.12: Singing rod](https://interactivetextbooks.tudelft.nl/showthephysics/demos/demo81/demo81.html), TU Delft.
+
+##### Modelling buildings in an earthquake
+
+Two models of how buildings respond to an earthquake:
+
+(a) Push dowel rods or hacksaw blades of different lengths, each topped with a lump of Plasticine, into holes in a board, and shake the board from side to side. At any given shaking frequency, some "buildings" sway violently while others hardly move. Change the frequency and different ones resonate.
+
+(b) Glue loops of paper of different sizes upright onto a piece of card and shake it back and forth: the loop whose natural frequency matches the shaking sways wildly. Try loops of card and of foil, as buildings made of different materials.
+
+
+**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Dowel rods
+
+-   Plasticine
+
+-   Board
+
+-   Card
+
+-   Paper
+
+-   Aluminium foil Resonance and Damping
+
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}}
+
+KS4: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+
+:::
+::::::
+:::::::
+
+###### A spring driven from below
+
+Hang a spring from a stand with a mass on it, and attach a second spring below the mass, connected at its lower end to a vibration generator. Switch on and slowly adjust the frequency until the mass swings with its largest amplitude: resonance.
+
+
+**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Vibration generator
+
+-   Signal generator
+
+-   50g mass
+
+-   Two short helical springs (3 cm x 1 cm unextended)
+
+-   Retort stand, boss and clamp
+
+-   G clamps
+
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}}
+
+KS4: {{< fa star >}}
+
+KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+
+:::
+::::::
+:::::::
+
+##### Tacoma Narrows --- resonance in bridges
+
+The film of the Tacoma Narrows Bridge twisting itself apart in 1940 is a must for every physics department (look out for the man abandoning his car). It's often described as resonance, but it was really aeroelastic flutter: the wind and the twisting of the deck fed energy into each other. London's Millennium Bridge had a different problem when it opened in 2000. It swayed sideways because of the people on it, and had to be fitted with dampers (there's more about it in the stories at the start of this chapter).
+
+Resonance can be a problem for any suspension bridge, especially light footbridges: a few people walking across in step at the right speed can set one swinging. That's why soldiers are ordered to break step when they cross a bridge.
+
+
+**Idea from:** a classic lecture demonstration; see [UW Physics Lecture Demos 3A60.10: Tacoma Narrows Bridge Collapse](https://phys-office.phys.washington.edu/lectdemo/catalog.aspx?area=3).
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Film of the Tacoma Narrows Bridge collapse
+
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS4: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+
+:::
+::::::
+:::::::
+
+###### Two tambourines
+
+One tambourine plays another, with nothing but air between them. Hold the first firmly in a clamp, its skin upright, with a bead of polystyrene hanging on a thread and resting against the skin. Now face it with a matching tambourine, a hand's width away, and give that one a tap. The bead leaps off.
+
+Put a sheet of card between the two and try again. Then loosen the skin of one, or use a different size. The bead hardly stirs, because the second tambourine only responds strongly to a note that matches its own natural frequency.
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Polystyrene ball on thread
+
+-   Two tambourines
+
+-   Retort stand, boss and clamp
+
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS4: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+
+:::
+::::::
+:::::::
+
+**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
+
+##### Sharp and broad resonances
+
+Compare a milk bottle and a tuning fork. Blow across the bottle and the note dies away almost at once: it's heavily damped, and it will respond to a fairly wide range of frequencies. Strike a tuning fork and it rings for a long time: it's lightly damped, and it responds only at one precise frequency. Light damping gives a tall, narrow resonance curve; heavy damping a low, broad one. Record the decay of each note with a microphone and data logger to compare.
+
+
+**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Milk bottles
+
+-   Tuning fork mounted on a resonant box
+
+-   Microphone
+
+-   Storage oscilloscope or computer sensor
+
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}}
+
+KS4: {{< fa star >}}
+
+KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+
+:::
+::::::
+:::::::
+
+##### Feedback
+
+Feedback is when part of the output of a system is fed back into its input. You'll have heard it at sports days and school plays: point a microphone at the loudspeaker it's connected to, and the slightest sound is amplified, comes out of the speaker, goes back into the microphone, is amplified again, and builds up into a piercing howl.
+
+Two analogies: one for positive feedback, where the feedback makes the output grow, and one for negative feedback, where it reduces it.
+
+Positive feedback: a snowball rolling down a snowy hill picks up more snow the bigger it gets, so it grows faster and faster.
+
+Negative feedback: a central heating thermostat. The warmer the room gets, the less the heating comes on, so the temperature stays steady.
+
+##### The Wilberforce pendulum
+
+A Wilberforce pendulum is a mass hanging on a long spring that can both bounce up and down and twist about the spring's axis. Because stretching a spring also twists it slightly, the two motions are coupled. If the bouncing and twisting frequencies are tuned to be equal, the energy swaps back and forth between them: the mass bounces, gradually stops bouncing and starts twisting, then stops twisting and bounces again.
+
+To tune the twisting frequency without changing the mass, use a disc with four bolts sticking out sideways, each carrying a nut. Moving the nuts outwards increases the moment of inertia, slowing the twisting, while the mass stays the same.
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Spring
+
+-   Slotted masses
+
+-   Wooden disc with four bolts and nuts fitted as described
+
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}}
+
+KS4: {{< fa star >}}
+
+KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+
+:::
+::::::
+:::::::
+
+**Idea from:** a classic lecture demonstration; see [UT Austin Lecture Demos 3A70.10: Wilberforce Pendulum](https://lecturedemos.ph.utexas.edu/demo/117).
+
+#### Resonating plank
+
+Imagine walking across a field with a long plank on your shoulder. At each step the plank flexes a little and its ends wobble up and down (a). Start to trot and the plank bounces up and down more (b). At one particular speed your steps resonate with the plank, and the ends flap up and down wildly.
+
+### SOUND
+
+**General theory for this section:** sound travels through the air as the air molecules vibrate back and forth along the direction the sound is going, so sound is a longitudinal wave. The faster the vibration, the higher the pitch; the bigger the vibration, the louder the sound.
+
+On the Moon, with almost no air, sound can't travel from one place to another. You could see an explosion but not hear it.
+
+#### Making a wine glass sing
+
+Put a little water in a thin wine glass, hold its base firmly on the bench, wet your finger (a dab of meths removes grease) and run it steadily round the rim. With the right pressure the glass begins to sing. Look at the water surface: it shivers with tiny ripples near the rim, and you can feel the vibration in your finger. Your finger is exciting the glass by stick-slip, and the glass rings at its natural frequency.
+
+Adding more water lowers the note, and a row of glasses filled to different levels can play a tune.
+
+**Safety:** press gently but steadily; too hard and the glass can break.
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Wine glass
+
+-   Meths (or a little violin or cello rosin)
+
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS4: {{< fa star >}}
+
+KS5: {{< fa star >}}
+
+
+:::
+::::::
+:::::::
+
+**Idea from:** a classic lecture demonstration; see [Caltech Physics Demonstration Archive 10703: Shattering Wine Glass](https://physicsdemos.caltech.edu).
+
+#### Continually rising pitch that gets nowhere
+
+A wonderful demonstration of how our hearing works: a Shepard tone, a note that seems to keep rising forever without ever getting any higher. It's made by playing a set of notes an octave apart, all rising together, with the top ones fading out and new ones fading in at the bottom. You can find recordings online.
+
+##### Sea shell amplification
+
+Hold a sea shell to your ear and you hear the "sea". It's really the faint background sounds around you, resonating inside the shell, which is why different shells give different pitches, and why the "sea" is louder in a noisy room. Don't spoil the magic for young children with too much explanation!
+
+
+**Idea from:** Roger Shepard's endlessly rising tone (1964).
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Sea shell
+
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS4: {{< fa star >}}
+
+KS5: {{< fa star >}}
+
+
+:::
+::::::
+:::::::
+
+##### A scale from wooden blocks
+
+Saw eight blocks of hardwood with the same cross-section (about 3 cm by 0.5 cm), cut to lengths of 30.5, 29.5, 28.3, 27.2, 25.8, 24.2, 22.8 and 22.0 cm. Drop each one flat onto a hard floor, tilted slightly so that one end lands first, and they ring out a musical scale, the longest block giving the lowest note.
+
+
+**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Wooden blocks cut to size
+
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS4: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+
+:::
+::::::
+:::::::
+
+##### A hosepipe that plays a scale
+
+Fit a clarinet or saxophone mouthpiece into one end of a length of garden hose and blow: it plays a low note. Mark the hose at the lengths needed for a scale (work them out first, or find them by ear with a spare piece), and cut off a section at each mark with loppers while someone plays. The pitch steps up each time. As an instrument it has one serious drawback: it only goes up.
+
+
+**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Length of marked hose pipe
+
+-   Clarinet mouthpiece
+
+-   Loppers
+
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS4: {{< fa star >}}
+
+KS5: {{< fa star >}}
+
+
+:::
+::::::
+:::::::
+
+##### The musical saw
+
+An ordinary wood saw can be played like a violin. Hold the handle between your knees, bend the blade into a gentle S-shape with one hand, and draw a violin bow across the smooth back edge. Changing how much you bend the blade changes the note, and with practice you can play simple tunes. The large blade sets a lot of air moving, so it needs no amplification: the sound is loud and eerie.
+
+**Safety:** cover the teeth with thick tape before you start.
+
+
+**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Saw
+
+-   Cello bow
+
+-   Towel as protection for your legs
+
+-   Rosin!
+
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS4: {{< fa star >}}
+
+KS5: {{< fa star >}}
+
+
+:::
+::::::
+:::::::
+
+##### Listening under water
+
+To show that sound travels through water, seal a small loudspeaker inside a glass funnel with cling film stretched over the mouth, and put a microphone inside a sealed plastic bag. Lower both into a tank of water and listen through the microphone's amplifier. Check that every connection is fully insulated and keep mains equipment well away from the water.
+
+
+**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Small speaker in a glass funnel
+
+-   Thin plastic membrane
+
+-   Tank of water
+
+-   Microphone in plastic bag
+
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS4: {{< fa star >}}
+
+KS5: {{< fa star >}}
+
+
+:::
+::::::
+:::::::
+
+##### Singing tubes
+
+**(a) The whirly tube.** Hold one end of a corrugated plastic tube and whirl it round your head. Air flowing over the ridges sets the air in the tube resonating, and it plays a note. Whirl it faster and it jumps to higher harmonics.
+
+**(b) The Rijke tube.** Fix a disc of copper gauze inside a wide metal pipe, a metre or so long, a quarter of the way up, and clamp the pipe vertically. Play a Bunsen flame on the gauze from below until it's red hot, then remove the flame. After a moment the pipe booms, loudly enough to make people jump, and carries on for several seconds until the gauze cools. The pipe itself must stay fairly cool for this to work, so leave time between attempts. A close-fitting sleeve that slides along the top end lets you tune the note.
+
+**Theory:** air rising through the tube is heated as it passes the gauze. With the gauze in the lower half, the heat is delivered in step with the pressure oscillations of the tube's own standing wave, which feeds the wave like well-timed pushes on a swing. Usually you get the fundamental, with the tube half a wavelength long; sometimes a harmonic appears. Put the gauze in the upper half, or turn the tube horizontal, and it won't sing.
+
+::: {.content-visible when-profile="plain"}
+:::: {.callout-tip .plain-terms collapse="true" icon="false"}
+## In plain terms
+
+**The idea.** Hot gauze heats the air rising through the tube. Because the gauze is in the lower half, it adds heat at just the right moments to build up the tube's natural sound wave, like pushing a swing at the right time. The tube sings.
+
+**Watch out for.** Students think the noise is from the flame or the gauze. It's the column of air in the tube resonating.
+
+**Teaching it.** Heat the gauze, lift the tube off the flame and wait. Then try a tube with the gauze in the upper half: no sound.
+
+**Some numbers.** A 1 m tube open at both ends sings at about $v/2L = 340/2 \approx 170$ Hz.
+
+[*AI has been used to help make this a readable and sensible summary for non-specialists.*]{.plain-terms-note}
+::::
+:::
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   (a)
+
+-   Plastic tube (b)
+
+-   Glass tube
+
+-   Copper gauze
+
+-   Bunsen
+
+-   Retort stand and clamp
+
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS4: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+
+:::
+::::::
+:::::::
+
+Extensions:
+
+Double up the gauze: two layers store more heat, so the note lasts longer.
+
+Once it's singing, tip the tube slowly towards the horizontal. The note fades out, and comes back when you stand the tube upright again, because the sound depends on the draught of warm air up through the gauze.
+
+**Idea from:** Petrus Rijke's singing tube (1859).
+
+##### A bottle that sings higher as it fills
+
+Hold a tall bottle under a running tap and listen as it fills. The note rises steadily. The column of air left above the water resonates, and as the water rises the air column gets shorter, so its resonant frequency goes up. With practice you can tell how full a bottle is by ear.
+
+
+**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Milk bottle and a supply of water
+
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS4: {{< fa star >}}
+
+KS5: {{< fa star >}}
+
+
+:::
+::::::
+:::::::
+
+#### Sharp and flat!
+
+Wind instruments go sharp in a warm concert hall. The speed of sound goes up with temperature, so the frequency of the pipe goes up too.
+
+The type of gas has no effect on the pitch of a stringed instrument, though, because the note is set by the string.
+
+##### The clucking chicken
+
+Cover one end of a short cardboard tube (about 5 cm long and 5 cm across) with tracing paper or a stretched balloon, and fix a length of string through a hole in the middle. Glue a cut-out chicken to the tube for fun. Put a little rosin (or wet your fingers) and pull them down the string in short jerks. The string vibrates by stick-slip, the paper picks up the vibration, and the tube amplifies it into a loud cluck. A cheap toy that brings together friction, vibration and resonance.
+
+
+**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Chicken made from cardboard tube and tracing paper
+
+-   Rosin
+
+-   Thread
+
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+
+:::
+::::::
+:::::::
+
+##### Skiffle instruments
+
+The skiffle bands of the 1950s made music with two home-made instruments, both of which make good demonstrations. The tea-chest bass is an upturned wooden box with a broom handle standing on one edge and a single string from the top of the handle to the middle of the box's top. Pull the handle back to tighten the string and raise the note; the box's large volume of air resonates and makes it loud. The washboard is played by running thimbles or a wooden stick across its ridges for a rhythm.
+
+
+**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Tea chest
+
+-   Broom handle
+
+-   String
+
+-   Washboard
+
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS4: {{< fa star >}}
+
+KS5: {{< fa star >}}
+
+
+:::
+::::::
+:::::::
+
+##### Musical jars
+
+Fill a row of jars or bottles with different amounts of water and play a scale, then a tune. You get better with practice!
+
+##### The speed of sound from an echo
+
+Find a large flat wall outside, ideally about 200 m away across a playing field. Bang two blocks of wood together (or use clapper boards) and time how long the echo takes to come back; the sound travels 400 m there and back. A long distance gives a time long enough to measure, and because the sound goes both ways, the effect of any wind largely cancels. A neat way to improve the timing: clap in rhythm so that each clap coincides with the echo of the previous one, then time 20 claps. It also keeps the whole class together in one place.
+
+Discuss the result and how it depends on the air temperature.
+
+**Theory:** sound is passed on by collisions between molecules, so its speed is linked to their speed. For an ideal gas, $$v = \sqrt{\frac{\gamma RT}{M}},$$ where $T$ is the absolute temperature, $M$ the molar mass and $\gamma$ about 1.4 for air. Sound is faster in warmer air and in gases of lighter molecules: about 340 m s⁻¹ in air at 20 °C, nearly 1000 m s⁻¹ in helium.
+
+**Safety:** use ear defenders with anything loud. Starting pistols that look like real guns are not allowed in schools.
+
+::: {.content-visible when-profile="plain"}
+:::: {.callout-tip .plain-terms collapse="true" icon="false"}
+## In plain terms
+
+**The idea.** Sound is carried by air molecules bumping into each other, so it travels at roughly the speed of the molecules themselves. Warmer air has faster molecules, so sound travels faster.
+
+**Watch out for.** Students think sound is faster in denser air. Temperature, not density, controls it in air.
+
+**Teaching it.** Measure the speed outside with clapper boards and a wall, then compare with the textbook value and the air temperature.
+
+**Some numbers.** At 20 °C, sound travels at about $331 + 0.6 \times 20 = 343$ m/s. An echo from a wall 50 m away comes back after about 0.29 s.
+
+[*AI has been used to help make this a readable and sensible summary for non-specialists.*]{.plain-terms-note}
+::::
+:::
+
+
+**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Long measuring tape
+
+-   Stop clocks
+
+-   Clapper boards
+
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS4: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+
+:::
+::::::
+:::::::
+
+##### String telephones
+
+Make a small hole in the bottom of each of two paper or plastic cups, thread a few metres of string through them and knot or tape the ends inside. Pull the string taut, speak into one cup and listen at the other. Your voice vibrates the bottom of the first cup, which vibrates the string, which vibrates the second cup, which drives the air in it. Students can test different lengths, tensions, and string versus wire, and find that a slack string doesn't work at all. Cross two telephone lines so the strings touch and four people can share a call.
+
+To lead into loudspeakers: stand a large empty tin on a vibration generator connected to a signal generator or music player. The tin acts as a sounding board and makes the sound much louder.
+
+
+**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Paper or plastic drinking cups or two small tins
+
+-   Thread
+
+-   Coffee tin
+
+-   Vibration generator
+
+-   Radio
+
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS4: {{< fa star >}}
+
+KS5: {{< fa star >}}
+
+
+:::
+::::::
+:::::::
+
+##### Difference tones
+
+Superposition of sound: blow a referee's whistle with a hole on each side, or an old police whistle. You hear two notes together. Slowly cover one hole with your finger to cut out that note, and listen to the pitch change.
+
+**Theory:** add two waves of the same amplitude, $y_1 = a\sin(2\pi f_1 t)$ and $y_2 = a\sin(2\pi f_2 t)$, and you get $$y = 2a\cos\big(\pi(f_1 - f_2)t\big)\sin\big(\pi(f_1 + f_2)t\big)$$ a note at the average frequency $\tfrac{1}{2}(f_1+f_2)$ whose amplitude rises and falls at the beat frequency $f_1 - f_2$.
+
+::: {.content-visible when-profile="plain"}
+:::: {.callout-tip .plain-terms collapse="true" icon="false"}
+## In plain terms
+
+**The idea.** Two notes played together add up into one note at their average pitch, getting louder and softer. If the two pitches are far apart, the ear hears a third, lower note at the difference between them.
+
+**Watch out for.** Students think two notes always just sound like two notes. Close together, they beat; further apart, you may hear a difference tone.
+
+**Teaching it.** Blow a two-holed whistle and slowly cover one hole. Listen for the pitch change.
+
+**Some numbers.** Notes at 2000 Hz and 2400 Hz together can produce a faint difference tone at 400 Hz.
+
+[*AI has been used to help make this a readable and sensible summary for non-specialists.*]{.plain-terms-note}
+::::
+:::
+
+
+**Idea from:** Giuseppe Tartini's 'third tones' (1714).
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Two-hole referee's whistle or police whistle
+
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS4: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+
+:::
+::::::
+:::::::
+
+##### Whispering across the room with two dishes
+
+Point two large concave dishes at each other across the room. Put a small loudspeaker (or a ticking watch) at the focus of one and a microphone, or your ear, at the focus of the other: the sound seems to be right next to you, even though the source is metres away. On an oscilloscope via an amplifier, the signal drops sharply if you move the microphone off the focus.
+
+![Sound from one focus ends up at the other.](images/whispering-dishes.png){fig-align="center" width="65%" fig-alt="Two concave dishes facing each other; sound from the focus of one crosses in parallel lines to the focus of the other."}
+
+A simpler version: hold a large concave mirror in front of your face and talk. Move it until your mouth is at its centre of curvature and your voice comes back loudly.
+
+
+**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Two large concave mirrors - diameter around 45 cm
+
+-   Microphone
+
+-   Amplifier
+
+-   Oscilloscope
+
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS4: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS5: {{< fa star >}}
+
+
+:::
+::::::
+:::::::
+
+##### Listening in the bath
+
+Next time you're in the bath, tap the side of the bath below the water line with your foot or a piece of wood, first with both ears out of the water, then with one ear under the water. The tap is much louder through the water: sound travels better through the water than through the air, and the water couples it straight into your ear.
+
+
+**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Bath
+
+-   Water
+
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS4: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS5: {{< fa star >}}
+
+
+:::
+::::::
+:::::::
+
+##### Bell in bell jar
+
+To show that sound needs something to travel through, hang an electric bell in a bell jar and pump out the air: the sound fades away, though you can still see the hammer hitting the bell. The trouble is that some sound gets out along the connecting wires and through the base. Standing the base plate on foam rubber helps.
+
+Or hang a buzzer and a battery on threads inside the bell jar.
+
+It would be nice to do the experiment in a container you could empty just by letting water run out of it.
+
+
+**Idea from:** *A Potpourri of Physics Teaching Ideas*, ed. Donna A. Berry (AAPT, 1987), a collection of notes from *The Physics Teacher* ("Sound in a vacuum demonstration").
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Bell
+
+-   Bell jar
+
+-   Vacuum pump
+
+-   Sheet of foam rubber
+
+-   Piezo-electric buzzer
+
+-   Wire and battery
+
+-   Thread
+
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS4: {{< fa star >}}
+
+KS5: {{< fa star >}}
+
+
+:::
+::::::
+:::::::
+
+**Safety:** wear eye protection. Only use bell jars designed to be evacuated, and check that there are no cracks or chips, which could make the jar implode. Use safety screens.
+
+##### A one-string balloon guitar
+
+Hammer a nail into each end of a strip of wood and tie a string loosely between them. Push a partly inflated balloon under the string near one end: it lifts and tightens the string and acts as a sound box. Pluck the string for a note, then press it down onto the wood at different points along its length. The shorter the vibrating length, the higher the note. The balloon makes the sound louder, just as the body of a guitar does.
+
+
+**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Balloon
+
+-   Piece of wood
+
+-   Two nails
+
+-   String
+
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS4: {{< fa star >}}
+
+KS5: {{< fa star >}}
+
+
+:::
+::::::
+:::::::
+
+##### The refraction of sound
+
+A balloon filled with carbon dioxide acts as a lens for sound. Put a speaker connected to a signal generator on one side and a microphone connected to an oscilloscope on the other, and move the microphone to find where the sound is loudest. Sound travels more slowly in carbon dioxide than in air, so the balloon focuses it, just as a glass lens focuses light.
+
+
+**Idea from:** Karl Sondhauss's gas-filled sound lens (1852).
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Carbon dioxide cylinder
+
+-   Balloon
+
+-   Signal generator
+
+-   Loudspeaker
+
+-   Microphone
+
+-   Oscilloscope
+
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}}
+
+KS4: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS5: {{< fa star >}}
+
+
+:::
+::::::
+:::::::
+
+##### Dominoes and sound transmission
+
+Dominoes make an analogy for sound travelling faster in some materials than others. Set up two lines, one with the dominoes close together and one with them further apart. Knock over the first in each line at the same moment and watch how fast the "pulse" travels.
+
+
+**Idea from:** a classic lecture demonstration; see [UPenn Demo Lab: Dominoes](https://www.physics.upenn.edu/demolab/manumech/wh12.html).
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Set of dominoes
+
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS4: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS5: {{< fa star >}}
+
+
+:::
+::::::
+:::::::
+
+##### A drinking-straw oboe
+
+Flatten about 2 cm at one end of a plastic drinking straw and cut the flattened end into a point on both sides, to make a double reed. Put that end in your mouth with your lips just past the cuts, and blow hard: with a bit of practice you get a buzzing, oboe-like note. (A real oboe also has a double reed.) Now have a partner snip pieces off the other end while you keep blowing: the pitch rises with each cut, and halving the length should raise it by an octave.
+
+![Making a straw oboe.](images/straw-oboe.png){fig-align="center" width="60%" fig-alt="A drinking straw with one end flattened and cut to a point; a dashed line shows where to cut to shorten it."}
+
+Mark the cutting points on a practice straw first if you want to play a scale. A slightly wider straw, or a tube of paper, slid over the end makes a slide, so you can play tunes.
+
+
+**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Plastic straws
+
+-   Scissors
+
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS4: {{< fa star >}}
+
+KS5: {{< fa star >}}
+
+
+:::
+::::::
+:::::::
+
+##### Reflection of sound (2)
+
+Light obeys the law of reflection, but does sound? You need a quiet room, a ticking kitchen timer and two long cardboard tubes from the middle of a carpet roll. Lay the tubes in a V on the bench, pointing at an upright hardboard sheet, with the timer inside the far end of one. Listen at the far end of the other, and block the direct sound with a cushion between the tubes.
+
+Leave the first tube where it is and swing the second until the ticks are clearest. Draw round the tubes, take them away, and measure the angles to the normal: they match. Then swap the hardboard for a curtain and listen to the difference.
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Two large diameter cardboard tubes
+
+-   Sheet of hardboard
+
+-   Protractor
+
+-   Clockwork watch, clockwork
+
+-   egg timer' or small electric buzzer
+
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS4: {{< fa star >}}
+
+KS5: {{< fa star >}}
+
+
+:::
+::::::
+:::::::
+
+**Idea from:** *A Potpourri of Physics Teaching Ideas*, ed. Donna A. Berry (AAPT, 1987), a collection of notes from *The Physics Teacher* ("Demonstrations of reflection and diffraction of sound").
+
+##### Sound --- a set of simple experiments
+
+A set of simple experiments showing that sound is made by vibrating objects.
+
+They can be done as a circus of activities, or as demonstrations with students coming up to try them.
+
+1.  Put some small bits of paper or rice on a drum and hit it. The paper and rice jump about.
+
+2.  Strike a cymbal and hold it close to your ear. If you touch it gently with your ear, you can feel it vibrating.
+
+3.  Hit a cymbal, then grip the edge between your finger and thumb. As you grip harder you feel the vibrations stop, and the sound stops too.
+
+4.  Stop a ringing cymbal by pressing its edge against your chest: the sound stops. Link it to why rooms with soft furnishings sound "dead" and stone churches echo.
+
+5.  Touch the surface of a bowl of water, or the edge of a shallow tray of it, with a vibrating tuning fork: ripples spread across the water.
+
+6.  Play a comb and paper: you can feel the vibrations in your lips.
+
+7.  Hold a ruler down on the table so that it sticks out over the edge, and twang it. You can see it vibrate, and as you make the overhanging part shorter, the pitch goes up.
+
+8.  Hold your hand in front of a powerful speaker: you can feel the air vibrating. If you have an old speaker with no cover, lay it face up with some polystyrene beads on the cone and play loud music through it: the beads dance.
+
+9.  Put your hand on a cello, a double bass or a piano while it's being played: you can feel the wood vibrating.
+
+10. Twang a rubber band: you can hear it and see it vibrate.
+
+11. Knock the side of a 2 litre plastic bottle of water with your knuckles, halfway down: you hear the sound and see a lovely pattern of ripples on the surface.
+
+12. Hold a strip of thin card between your thumbs and blow on its edge: it makes a note, and you can feel the vibration in your thumbs.
+
+13. Get someone who plays a brass instrument to play it: they can feel the vibrations in their lips. Even the mouthpiece on its own works.
+
+14. Get students to walk away from a sound source and stop when they can't hear it any more.
+
+15. Whispering shows that quiet sounds are harder to hear than loud ones.
+
+16. Cover your ears with ear defenders or big headphones: you can hardly hear someone else making a noise.
+
+17. Hang a metal oven shelf from two strings, hold the ends in your ears and get someone to tap it (see *Refrigerator-grate bells*, later in this chapter).
+
+18. Put a small folded piece of paper on a guitar, violin or cello string and pluck or bow it: the paper jumps off. Or make a simple "guitar" from a rubber band stretched between two nails in a piece of wood.
+
+##### Making a musical box louder
+
+Play a small wind-up musical box held in the air: it's quiet. Now hold it against the bottom of an empty tin can, or stand it on a wooden table: it's much louder, because the large surface of the can or table vibrates with it and moves much more air. Fixing the box to the can with small bolts helps. A glass held mouth-against-a-wall with your ear to its base works the same way, which is why it lets you hear through walls. (Keith Gibbs credits this idea to Ruth.)
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Small musical box
+
+-   Tin can
+
+-   Glass
+
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS4: {{< fa star >}}
+
+KS5: {{< fa star >}}
+
+
+:::
+::::::
+:::::::
+
+
+**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
+
+##### Musical notes
+
+The frequencies of musical notes are in precise ratios, and it's those ratios that make combinations of notes sound pleasant. Going up an octave doubles the frequency. Starting from one note, you can build up the whole scale. The notes shown are part of the equally tempered scale, in which each semitone is a factor of $2^{1/12}$ higher than the one before.
+
+(The frequencies on the keys are based on A = 440 Hz.)
+
+##### How precisely can you locate a sound?
+
+Tape two corrugated plastic tubes (or lengths of garden hose) together end to end to make one long tube. A blindfolded listener holds the two free ends to their ears, while a partner taps or scratches the tube a few centimetres to one side of the middle. The listener can usually say which side, even though the extra distance to the farther ear is only about 3 cm, so the sound arrives about 0.0001 s later. Your brain uses that tiny time difference to locate sounds.
+
+
+**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Two plastic ridged whirling tubes
+
+-   Tape
+
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS4: {{< fa star >}}
+
+KS5: {{< fa star >}}
+
+
+:::
+::::::
+:::::::
+
+###### Sound travelling through different materials
+
+How well does sound travel through different materials, and which ones would make good soundproofing?
+
+The hard part isn't making the sound (a radio will do) but measuring how much gets through. A sound level meter is ideal, and phone apps (phyphox has one) work well.
+
+Or record the sound with a microphone and compare the recordings.
+
+(a) Put a battery radio in a cardboard box lined with thick polystyrene, with one side open, and cover the open side with different materials. Either let students judge which absorbs the most sound or measure it.
+
+(b) Put your ear against a table while someone else taps it: you hear the sound through the table. Try different tables (the stainless steel ones in the school kitchen?). Link it to soundproofing buildings with foam or fibreglass.
+
+(c) Seal a battery radio in a box and put it under water: you can still hear it, because the sound travels through the water. Talk about whales and dolphins calling to each other underwater.
+
+(d) Wrap up a phone and listen to its ringtone with different kinds and numbers of layers of wrapping.
+
+###### Reverberation time in a concert hall
+
+The reverberation time of a room is the time it takes a sound to die away to a millionth of its intensity (a drop of 60 dB). For orchestral music, about 2 s is ideal. For comparison, Boston's Symphony Hall, famous for its sound, has a reverberation time of roughly 1.9 s with an audience in.
+
+Symphony Hall in Birmingham is perhaps even cleverer. Behind the walls of the hall are huge empty "reverberation chambers", with large doors that can be opened or closed. Opening the doors adds the volume of the chambers to the hall, so the reverberation time gets longer, which suits a big choir or an organ; closing them makes it shorter, which suits speech or chamber music.
+
+###### A tuning fork kicks a ball
+
+The prongs of a sounding tuning fork move too little to see. To show that they are vibrating, with plenty of energy, hang a small polystyrene ball (or a table-tennis ball) on a thread, strike the fork, and touch one prong gently to the ball. The ball is flung violently away. Touch the fork to the surface of a glass of water for an equally convincing splash.
+
+
+**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Small (0.5 cm diameter) polystyrene ball
+
+-   Thread
+
+-   Support
+
+-   Tuning fork
+
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS4: {{< fa star >}}
+
+KS5: {{< fa star >}}
+
+
+:::
+::::::
+:::::::
+
+### A jelly-baby wave machine
+
+Lay a long strip of duct tape sticky side up, press wooden kebab skewers across it at regular intervals so they stick at their middles, and push a jelly baby onto each end of every skewer. Hang the tape horizontally between two clamp stands, slightly taut. Twist one end and a slow, very visible wave rolls along the line of skewers, reflects at the far end and comes back.
+
+Ask students to point in the direction the wave is moving. Then ask them to pick one jelly baby and point in the direction it moves. They're different: the jelly babies only bob up and down, while the wave travels along. The question "so what *is* travelling?" leads straight to energy transfer. It's also a good model for transverse waves and for reflection.
+
+::: {.content-visible when-profile="plain"}
+:::: {.callout-tip .plain-terms collapse="true" icon="false"}
+## In plain terms
+
+**The idea.** In a wave, energy travels along, but the material itself only moves backwards and forwards on the spot. The jelly babies go up and down; the wave goes along.
+
+**Watch out for.** Students think the material travels with the wave. It doesn't, as the jelly babies show.
+
+**Teaching it.** Ask students to point in the direction the wave moves, then in the direction one jelly baby moves.
+
+**Some numbers.** A wave travelling 1 m along the machine in 2 s moves each jelly baby only a few centimetres up and down.
+
+[*AI has been used to help make this a readable and sensible summary for non-specialists.*]{.plain-terms-note}
+::::
+:::
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   About 50 wooden skewers
+-   Jelly babies
+-   Wide duct tape
+-   Two clamp stands
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS4: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS5: {{< fa star >}} {{< fa star >}}
+:::
+::::::
+:::::::
+
+**Idea from:** [Simon Poliakoff, teachphysics.org](https://www.teachphysics.org/home/waves-ideas). **See also:** [STEM Learning: wave machine](https://www.stem.org.uk/resources/elibrary/resource/27031/wave-machine).
+
+### A howling balloon
+
+Drop a hexagonal nut into a balloon, blow it up and tie it. Swirl the balloon in a circle until the nut starts rolling round the inside, then hold it steady. The nut keeps going and gives an eerie howl that rises as it speeds up and falls as it slows. Filmed in slow motion, you can see the balloon's skin being buzzed by each corner of the nut.
+
+Each corner of the nut knocks the skin as it rolls past, so the faster it goes, the more knocks per second and the higher the pitch: a direct link between frequency of vibration and pitch.
+
+**Safety:** eye protection, and point the balloon away from people in case it bursts.
+
+::: {.content-visible when-profile="plain"}
+:::: {.callout-tip .plain-terms collapse="true" icon="false"}
+## In plain terms
+
+**The idea.** The corners of the nut hit the balloon's skin many times a second, making it vibrate. The faster the nut goes round, the more hits each second, so the higher the pitch.
+
+**Watch out for.** Students think the howl comes from the air rushing. It's the corners hitting the skin.
+
+**Teaching it.** Hand out balloons with nuts and let students vary the speed. Ask what controls the pitch.
+
+**Some numbers.** A six-sided nut going round 30 times a second makes $6 \times 30 = 180$ hits a second: a note near F below middle C.
+
+[*AI has been used to help make this a readable and sensible summary for non-specialists.*]{.plain-terms-note}
+::::
+:::
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Balloons
+-   Hexagonal nuts (M8 or so)
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS4: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS5: {{< fa star >}} {{< fa star >}}
+:::
+::::::
+:::::::
+
+**Idea from:** [Simon Poliakoff, teachphysics.org](https://www.teachphysics.org/home/waves-ideas).
+
+### The Mosquito: a sound only teenagers can hear
+
+The "Mosquito" is a device sold to keep young people from loitering, by emitting an annoying tone at around 17 kHz that most people over 25 can't hear. Students once used similar sounds as ringtones that teachers couldn't hear.
+
+**Theory:** The upper limit of hearing falls with age. Play a frequency sweep and see who drops out first, then debate the ethics, including the effect on babies and small children who can't walk away.
+
+::: {.content-visible when-profile="plain"}
+:::: {.callout-tip .plain-terms collapse="true" icon="false"}
+## In plain terms
+
+**The idea.** As we get older, the tiny hairs that detect high-pitched sounds in our ears wear out, so the highest note we can hear falls. A tone at 17 kHz is heard easily by most teenagers but not by most adults.
+
+**Watch out for.** Students think hearing loss only affects old people. It starts in your twenties, and loud music speeds it up.
+
+**Teaching it.** Play a frequency sweep and ask students to put their hands down when they can't hear it. The teacher usually drops out first.
+
+**Some numbers.** Young children can often hear up to about 20 kHz; many 50-year-olds only up to about 12 kHz.
+
+[*AI has been used to help make this a readable and sensible summary for non-specialists.*]{.plain-terms-note}
+::::
+:::
+
+**Safety:** Keep the volume moderate.
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Signal generator and loudspeaker (or an online tone generator)
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS4: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS5: {{< fa star >}} {{< fa star >}}
+:::
+::::::
+:::::::
+
+**See also:** [Wikipedia: The Mosquito](https://en.wikipedia.org/wiki/The_Mosquito).
+
+### Levitating beads with sound
+
+Small ultrasonic levitators, sold cheaply online (buy one ready-assembled unless you fancy the soldering), hold tiny polystyrene beads floating in mid-air between two arrays of transducers. Place a few beads with tweezers and they sit at regularly spaced positions.
+
+The two arrays send ultrasound towards each other, setting up a standing wave, and the beads are trapped at the pressure nodes, half a wavelength apart. Students measure the spacing of several beads to find the wavelength, calculate the frequency from the speed of sound, and check it against the transducer frequency on an oscilloscope.
+
+**Safety:** keep ears at least 30 cm away.
+
+::: {.content-visible when-profile="plain"}
+:::: {.callout-tip .plain-terms collapse="true" icon="false"}
+## In plain terms
+
+**The idea.** Two sound waves travelling in opposite directions make a standing wave, with still points (nodes) half a wavelength apart. Tiny polystyrene beads get trapped at the nodes, where the pressure barely changes.
+
+**Watch out for.** Students think the sound is 'blowing' the beads up. They're held between the pressure pushes of the standing wave.
+
+**Teaching it.** Measure the spacing of the beads and use it to find the wavelength and the frequency. Then check the frequency on an oscilloscope.
+
+**Some numbers.** At 40 kHz, the wavelength in air is about $343/40000 \approx 8.6$ mm, so the beads sit 4.3 mm apart.
+
+[*AI has been used to help make this a readable and sensible summary for non-specialists.*]{.plain-terms-note}
+::::
+:::
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Ultrasonic levitator (buy it ready-assembled)
+-   Polystyrene beads
+-   Plastic tweezers
+-   Ruler or calipers
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS4: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+:::
+::::::
+:::::::
+
+**See also:** [Wikipedia: acoustic levitation](https://en.wikipedia.org/wiki/Acoustic_levitation).
+
+### Making a seismic shadow zone
+
+Draw a large circle for the Earth and stand a beaker of water in the middle for the core. Shine a bright torch through it from one side: refraction bends the light and leaves a shadow zone on the far side. Wrap the beaker in black paper (S-waves can't pass through liquid) and the shadow becomes much bigger.
+
+![The core bends P-waves and leaves a shadow zone (simplified).](images/seismic-shadow.png){fig-align="center" width="68%" fig-alt="Curved P-wave paths through the Earth from an earthquake, with shadow zones on both sides."}
+
+**Theory:** P-waves are refracted at the core boundary, producing a shadow zone; S-waves can't travel through the liquid outer core at all. This is how we know the outer core is liquid.
+
+::: {.content-visible when-profile="plain"}
+:::: {.callout-tip .plain-terms collapse="true" icon="false"}
+## In plain terms
+
+**The idea.** Earthquake waves bend as they pass into the Earth's core, leaving areas on the other side of the Earth where no direct P-waves arrive. S-waves can't pass through liquid at all, so they leave a much bigger shadow. That's how we know the outer core is liquid.
+
+**Watch out for.** Students think the Earth's core is solid all the way through. The outer core is liquid; the inner core is solid.
+
+**Teaching it.** Show the beaker and torch, then a map of real earthquake shadow zones.
+
+**Some numbers.** The P-wave shadow zone lies between about 104° and 140° from the earthquake.
+
+[*AI has been used to help make this a readable and sensible summary for non-specialists.*]{.plain-terms-note}
+::::
+:::
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Large circle on paper
+-   Beaker of water
+-   Bright LED torch or ray box
+-   Black paper
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS4: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}}
+:::
+::::::
+:::::::
+
+**See also:** [Earth Learning Idea: Shadowlands](https://www.earthlearningidea.com/PDF/423_Shadowlands.pdf).
+
+### Why trucks slow down on ice roads
+
+In the far north of Canada, lorries drive across frozen lakes on roads made of ice. A heavy truck pushes a wave through the ice ahead of it. Drivers are told to slow right down when they pass another truck coming the other way. Ask the class why.
+
+Where the waves from the two trucks meet, they superpose: if two crests coincide, the displacements add, and the combined flexing can be enough to crack the ice. A memorable everyday case of superposition.
+
+::: {.content-visible when-profile="plain"}
+:::: {.callout-tip .plain-terms collapse="true" icon="false"}
+## In plain terms
+
+**The idea.** A heavy truck pushes a wave in the ice ahead of it. Where two trucks pass, their waves meet and add up. If two crests coincide, the combined bulge can be big enough to crack the ice.
+
+**Watch out for.** Students think the ice breaks under the weight of the trucks alone. Superposing waves can make it much worse.
+
+**Teaching it.** Ask why the trucks must slow down when they pass. Then show a ripple tank with two sources.
+
+**Some numbers.** Ice road truckers often have to stay below about 25 km/h to avoid building up a dangerous wave.
+
+[*AI has been used to help make this a readable and sensible summary for non-specialists.*]{.plain-terms-note}
+::::
+:::
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Discussion
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}} {{< fa star >}}
+
+KS4: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+:::
+::::::
+:::::::
+
+**Idea from:** [Simon Poliakoff, teachphysics.org](https://www.teachphysics.org/home/waves-ideas).
+
+### Measuring the speed of light with chocolate
+
+Remove the turntable from a microwave oven (so the food doesn't rotate) and put in a plate covered with grated cheese, a flat bar of chocolate, or a poppadom. Heat it on low power for a few seconds at a time until you see melted (or puffed) spots. Measure the distance between neighbouring spots, which is half a wavelength, and multiply the wavelength by the frequency on the oven's label (usually 2.45 GHz). The answer should come out close to $3 \times 10^8$ m s⁻¹.
+
+The oven contains a standing wave, and the hot spots are the antinodes. Measure across several spots to reduce the uncertainty. Paper coloured with heat-erasable ink also shows the hot spots, and it makes a good homework task.
+
+::: {.content-visible when-profile="plain"}
+:::: {.callout-tip .plain-terms collapse="true" icon="false"}
+## In plain terms
+
+**The idea.** Inside a microwave oven there's a standing wave, with hot spots (antinodes) half a wavelength apart. Measure the spacing of the melted spots in some cheese or chocolate, and with the frequency on the label you can work out the speed of light.
+
+**Watch out for.** Students think microwaves heat food evenly. That's why ovens have turntables.
+
+**Teaching it.** Take the turntable out, put in a tray of chocolate and heat it briefly. Measure the spots.
+
+**Some numbers.** If the hot spots are 6.1 cm apart, the wavelength is 12.2 cm, and $c = 0.122 \times 2.45\times10^9 \approx 3.0\times10^8$ m/s.
+
+[*AI has been used to help make this a readable and sensible summary for non-specialists.*]{.plain-terms-note}
+::::
+:::
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Microwave oven
+-   Chocolate, cheese, poppadom or paper coloured with friction-erasable pen
+-   Ruler
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}} {{< fa star >}}
+
+KS4: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+:::
+::::::
+:::::::
+
+**See also:** [Showing Physics demo 49](https://interactivetextbooks.tudelft.nl/showthephysics/demos/demo49/demo49.html).
+
+### Sand pendulum pictures
+
+Hang a funnel of sand from a 'Y'-shaped double string so that it can swing in two directions with different periods, and let it trace patterns as you pull a sheet of dark paper underneath at a steady speed, or leave it still to draw Lissajous figures.
+
+**Theory:** With the paper moving, a single swing traces a sine wave. Two perpendicular oscillations with a simple frequency ratio trace Lissajous figures. Moving the knot of the Y changes the ratio: when one swing is effectively four times as long as the other, its period is twice as long, and you get a figure of eight.
+
+::: {.content-visible when-profile="plain"}
+:::: {.callout-tip .plain-terms collapse="true" icon="false"}
+## In plain terms
+
+**The idea.** A swinging pendulum drawing on moving paper traces out a wave shape. A pendulum that swings in two directions at different rates draws curves called Lissajous figures, whose shape depends on the ratio of the two rates.
+
+**Watch out for.** Students think the sine curve is drawn by the pendulum alone. The paper's motion turns time into distance.
+
+**Teaching it.** Let the sand flow onto still paper first, then onto moving paper. Ask what's changed.
+
+**Some numbers.** If the two swings have periods of 1.0 s and 1.5 s (a 3:2 ratio), the pattern repeats every 3 s.
+
+[*AI has been used to help make this a readable and sensible summary for non-specialists.*]{.plain-terms-note}
+::::
+:::
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Funnel or cup with a small hole
+-   Fine dry sand or salt
+-   String and two supports
+-   Large sheet of dark paper or card
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS4: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+:::
+::::::
+:::::::
+
+**Idea from:** @sutton1938, demonstration S-42.
+
+### A slow spring telephone
+
+Speak into a paper cup fixed to one end of a long, loose spring (a 'Slinky' or a long fine coil). The listener at the far end, with their ear to a second cup, hears your words noticeably later, with spooky echoey effects.
+
+**Theory:** Sound travels through the spring as a longitudinal wave, very slowly compared with air. Toy 'spring telephones' and the sci-fi blaster noise from struck springs use the same effect.
+
+::: {.content-visible when-profile="plain"}
+:::: {.callout-tip .plain-terms collapse="true" icon="false"}
+## In plain terms
+
+**The idea.** Sound travels along a loose spring as a squashing-and-stretching wave, much more slowly than through air. You hear the words noticeably late, with strange echoes as different frequencies travel at different speeds.
+
+**Watch out for.** Students think sound always travels at 340 m/s. Its speed depends entirely on what it's travelling through.
+
+**Teaching it.** Let pairs try it across the lab. Then play a sci-fi 'blaster' sound and explain where it comes from.
+
+**Some numbers.** Sound might travel through a long, loose spring at only a few metres per second.
+
+[*AI has been used to help make this a readable and sensible summary for non-specialists.*]{.plain-terms-note}
+::::
+:::
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Long fine spring or toy spring telephone
+-   Paper cups
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS4: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}}
+:::
+::::::
+:::::::
+
+**Idea from:** @sutton1938, demonstration S-54.
+
+### A beam of sound
+
+Put a ticking clock or a phone playing clicks at the focus of a large concave reflector (a satellite dish or salad bowl) and sweep the 'beam' of sound across the room. A second dish across the room focuses it onto a listener's ear: a 'whispering dish'.
+
+**Theory:** Sound reflects from curved surfaces just as light does; at the focus, waves arrive in phase and add up.
+
+::: {.content-visible when-profile="plain"}
+:::: {.callout-tip .plain-terms collapse="true" icon="false"}
+## In plain terms
+
+**The idea.** A curved reflector focuses sound just as a mirror focuses light. Waves from the focus bounce off the dish into a parallel beam; a second dish collects them and brings them to its own focus, where they add up.
+
+**Watch out for.** Students think sound can't be aimed. It can, as long as the dish is large compared with the wavelength.
+
+**Teaching it.** Set up two dishes across the room and whisper. Then remove the second dish and try again.
+
+**Some numbers.** A 60 cm dish works well for clicks, whose wavelengths are a few centimetres.
+
+[*AI has been used to help make this a readable and sensible summary for non-specialists.*]{.plain-terms-note}
+::::
+:::
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Two large concave reflectors (old satellite dishes, woks or bowls)
+-   Ticking clock or phone
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS4: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}}
+:::
+::::::
+:::::::
+
+**Idea from:** @sutton1938, demonstration S-93.
+
+### Savart's wheel
+
+Hold a stiff card against the teeth of a spinning cog (on a drill or the spokes of a bicycle wheel). Faster spinning gives a higher note; wheels with more teeth give higher notes at the same speed. Irregular teeth give just a whirr.
+
+**Theory:** Pitch depends on frequency: (number of teeth) × (revolutions per second) clicks per second.
+
+::: {.content-visible when-profile="plain"}
+:::: {.callout-tip .plain-terms collapse="true" icon="false"}
+## In plain terms
+
+**The idea.** Each tooth flicks the card once. More flicks per second means a higher note. Spin faster or use a wheel with more teeth and the pitch goes up.
+
+**Watch out for.** Students think pitch depends on how hard the card is hit. It depends on how often.
+
+**Teaching it.** Hold a card against a bike wheel's spokes and spin it at different speeds. Ask students to predict the note.
+
+**Some numbers.** A 36-spoke bike wheel turning 10 times a second gives 360 clicks per second, about F sharp above middle C.
+
+[*AI has been used to help make this a readable and sensible summary for non-specialists.*]{.plain-terms-note}
+::::
+:::
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Gear wheels or a bicycle wheel
+-   Drill or hand rotation
+-   Stiff card
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS4: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}}
+:::
+::::::
+:::::::
+
+**Idea from:** @sutton1938, demonstration S-121.
+
+### The bull-roarer
+
+Whirl a thin wooden slat about 30 cm long on a long cord round your head. As it spins it twists the cord, unwinds and twists the other way, making a loud roaring hum. Bull-roarers have been used for thousands of years in Australia and elsewhere.
+
+**Theory:** The slat spins about its own long axis (autorotation) in the airflow, shedding eddies that produce the sound. Faster whirling gives a higher pitch.
+
+::: {.content-visible when-profile="plain"}
+:::: {.callout-tip .plain-terms collapse="true" icon="false"}
+## In plain terms
+
+**The idea.** As the slat whirls round, it also spins about its own length, shedding little swirls of air (eddies) that make a roaring sound. The faster it goes, the higher the pitch.
+
+**Watch out for.** Students think it's just like a whistle. It's the spinning slat that makes the sound.
+
+**Teaching it.** Take it outside (and make sure everyone stands well back). Ask why the sound comes in waves.
+
+**Some numbers.** Whirled on a 1 m cord at two turns a second, the slat moves at about $2\pi \times 1 \times 2 \approx 12.6$ m/s.
+
+[*AI has been used to help make this a readable and sensible summary for non-specialists.*]{.plain-terms-note}
+::::
+:::
+
+**Safety:** Plenty of space; outdoors is best.
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Thin wooden slat with rounded ends
+-   Strong cord
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS4: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}}
+:::
+::::::
+:::::::
+
+**Idea from:** @sutton1938, demonstration S-143.
+
+### A conveyor-belt Doppler model
+
+Run a long loop of string or a paper strip round two pulleys at a steady speed. One student drops paper 'wave crests' onto it at regular beats of a metronome; another picks them off at the other end. Now let the dropper walk towards the receiver, or the receiver walk towards the dropper, and count how often the crests arrive.
+
+**Theory:** Moving the source changes the spacing of the waves (wavelength); moving the observer changes how fast they meet the waves. Both change the frequency received, but for different reasons.
+
+::: {.content-visible when-profile="plain"}
+:::: {.callout-tip .plain-terms collapse="true" icon="false"}
+## In plain terms
+
+**The idea.** Moving a source of waves squashes the waves together in front of it, shortening the wavelength. Moving an observer means meeting the waves more often. Either way, the frequency received changes, but for different reasons.
+
+**Watch out for.** Students think a moving observer changes the wavelength. It doesn't: only the source's motion does that.
+
+**Teaching it.** Do it with a conveyor belt (or a corridor) and a metronome. Count the arrivals in each version.
+
+**Some numbers.** If crests are dropped every second and the dropper walks towards the receiver at a quarter of the belt speed, crests arrive every 0.75 s.
+
+[*AI has been used to help make this a readable and sensible summary for non-specialists.*]{.plain-terms-note}
+::::
+:::
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Long loop of string or paper on two pulleys (or a model railway)
+-   Paper riders
+-   Metronome
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS4: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+:::
+::::::
+:::::::
+
+**Idea from:** @sutton1938, demonstration S-151.
+
+### Fooling your ears
+
+Put small funnels over each ear, connected by rubber tubes to a T-piece, with one tube about half as long again as the other. Tap the open end of the T. The sound seems to come from the side with the shorter tube.
+
+**Theory:** For low-pitched sounds, the brain locates the source from the tiny difference in arrival time (phase) at the two ears.
+
+::: {.content-visible when-profile="plain"}
+:::: {.callout-tip .plain-terms collapse="true" icon="false"}
+## In plain terms
+
+**The idea.** Your brain works out where a sound comes from by comparing when it arrives at each ear. Lengthen the tube to one ear and the sound arrives there later, so your brain thinks it came from the other side.
+
+**Watch out for.** Students think we locate sounds only by loudness. For low sounds, the tiny time difference matters more.
+
+**Teaching it.** Let students try it with eyes closed. Then ask why owls have lopsided ears.
+
+**Some numbers.** A difference of just 10 cm in path length is a delay of about 0.3 ms, which your brain can easily detect.
+
+[*AI has been used to help make this a readable and sensible summary for non-specialists.*]{.plain-terms-note}
+::::
+:::
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Two funnels
+-   Rubber tubing of two lengths
+-   T-piece
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS4: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+:::
+::::::
+:::::::
+
+**Idea from:** @sutton1938, demonstration S-152.
+
+### Metronomes that fall into step
+
+Set three or more wind-up metronomes to the same tempo and start them deliberately out of time. On a solid bench they stay a mess. Now lift them onto a light board resting on two empty drinks cans, so that the board can roll from side to side. Within a few minutes they're ticking as one.
+
+Watch the board, not the metronomes. Each swinging arm nudges it a little, and the moving board nudges every other metronome, speeding up those that lag and slowing those that lead. Lift the board off the cans while they're in step, and they slowly drift apart again.
+
+**Theory:** this is *synchronisation* between weakly coupled oscillators. Christiaan Huygens noticed it in 1665, in two pendulum clocks hanging from the same beam. Many of the walkers on London's wobbling Millennium Bridge in 2000 ended up in step with its sideways sway in the same way.
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Three or more clockwork metronomes, all of the same model
+-   Light, stiff board (foam board is good)
+-   Two empty drinks cans
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS4: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+:::
+::::::
+:::::::
+
+**Idea from:** [Caltech Physics Demonstration Archive 20207: Metronome Synchronization](https://physicsdemos.caltech.edu).
+
+### A whipped-cream pendulum
+
+A memorable twist on the sand pendulum. Hang an aerosol can of whipped cream nozzle-down from a Y-shaped (Blackburn) suspension so that it can swing with different periods in two directions, and fix the nozzle open with a simple spring clip released just before you start it swinging. The stream of cream draws Lissajous figures on a tray below. It makes a spectacular end to a lesson, and students are happy to help clear up the pattern with spoons, as long as the tray was clean to start with.
+
+**Theory:** The bob performs two simple harmonic motions at right angles, with periods set by the effective lengths of the two parts of the Y. Their combination traces a Lissajous figure whose shape depends on the ratio of the two frequencies and their phase difference.
+
+::: {.content-visible when-profile="plain"}
+:::: {.callout-tip .plain-terms collapse="true" icon="false"}
+## In plain terms
+
+**The idea.** The bob swings in two directions at once, at different rates. The cream records the combined motion as a Lissajous figure, whose shape depends on the ratio of the two rates.
+
+**Watch out for.** Students think the pattern is random. Change the lengths and you can predict the shape.
+
+**Teaching it.** Use it as an end-of-topic treat. Ask students to predict the shape for different string lengths first.
+
+**Some numbers.** If one length is four times the other, the periods are in the ratio 2:1, giving a figure-of-eight.
+
+[*AI has been used to help make this a readable and sensible summary for non-specialists.*]{.plain-terms-note}
+::::
+:::
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Aerosol can of whipped cream
+-   Y-shaped bifilar suspension from a high support
+-   Clip or spring to hold the nozzle open
+-   Large clean tray
+-   Disposable spoons
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS4: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+:::
+::::::
+:::::::
+
+**Idea from:** *A Potpourri of Physics Teaching Ideas*, ed. Donna A. Berry (AAPT, 1987), a collection of notes from *The Physics Teacher*.
+
+### Shattering a wine glass with sound
+
+The singer who breaks a glass can be reproduced in the lab, though it takes care. Tap a thin wine glass to find its natural frequency roughly, then fine-tune a signal generator while listening and watching the rim under a strobe. Drive a compact horn-type speaker driver (or a powerful speaker behind a board with a 5 cm hole) a centimetre or two from the rim, and slowly turn up an amplifier. At exactly the right frequency the rim vibrates visibly in a pattern with four nodes, and eventually the glass shatters. A few hertz off resonance and nothing happens, which is the real lesson.
+
+**Theory:** A system driven at its natural frequency absorbs energy each cycle, so its amplitude grows until damping balances the energy input, or until it breaks. A glass has a very sharp resonance (low damping), so the frequency must be matched to within a hertz or so. One reported goblet broke at 721 Hz.
+
+::: {.content-visible when-profile="plain"}
+:::: {.callout-tip .plain-terms collapse="true" icon="false"}
+## In plain terms
+
+**The idea.** Every object has a natural frequency at which it likes to vibrate. Push it at exactly that frequency and each push adds to the vibration, until it's big enough to break the glass. Even a few hertz off and nothing happens.
+
+**Watch out for.** Students think a loud enough sound will break any glass. It must be the right frequency.
+
+**Teaching it.** Find the glass's note by tapping it, then use a signal generator at that frequency. Use safety screens.
+
+**Some numbers.** A wine glass might ring at around 500 Hz; you need to match it within about 1 Hz.
+
+[*AI has been used to help make this a readable and sensible summary for non-specialists.*]{.plain-terms-note}
+::::
+:::
+
+**Safety:** Very loud: everyone, including you, needs ear protection, and the glass must be behind a safety screen. Keep exposure short.
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Thin wine glasses (several)
+-   Signal generator and powerful audio amplifier
+-   Horn-speaker driver
+-   Stroboscope (optional)
+-   Safety screen
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS4: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+:::
+::::::
+:::::::
+
+**Idea from:** *A Potpourri of Physics Teaching Ideas*, ed. Donna A. Berry (AAPT, 1987), a collection of notes from *The Physics Teacher*.
+
+### Sending music along a beam of light
+
+Feed the output of a phone or music player, through a simple transistor or op-amp driver, into an LED or small lamp so that its brightness follows the sound. Point it at a solar cell or photodiode across the room, connected to an amplifier and speaker, and the music plays from the far side. Put your hand in the beam and it stops; wave a comb through it and you hear a buzz. The beam can also be sent along an optical fibre. This is a good way into how information is carried by modulating a wave.
+
+**Theory:** The audio signal modulates the intensity of the light (amplitude modulation). The detector converts the varying light back into a varying voltage. A filament lamp responds more slowly than an LED, so treble is lost, because the filament cannot heat and cool fast enough. The soundtracks on old cinema film worked in the same way.
+
+::: {.content-visible when-profile="plain"}
+:::: {.callout-tip .plain-terms collapse="true" icon="false"}
+## In plain terms
+
+**The idea.** The music makes the light's brightness go up and down very quickly. The detector turns those changes back into a voltage that drives the speaker. Block the light and the music stops.
+
+**Watch out for.** Students think the light carries the sound itself. It carries a pattern of brightness that encodes the sound.
+
+**Teaching it.** Play music across the room on a light beam, then put your hand in it. Then link it to optical fibre broadband.
+
+**Some numbers.** An LED can change brightness millions of times a second; a filament lamp only a few hundred, so it loses the treble.
+
+[*AI has been used to help make this a readable and sensible summary for non-specialists.*]{.plain-terms-note}
+::::
+:::
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Music source and driver circuit
+-   LED or torch bulb
+-   Solar cell or photodiode
+-   Audio amplifier and speaker
+-   Optical fibre (optional)
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS4: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+:::
+::::::
+:::::::
+
+**Idea from:** *A Potpourri of Physics Teaching Ideas*, ed. Donna A. Berry (AAPT, 1987), a collection of notes from *The Physics Teacher*.
+
+### A harmonica as a frequency source
+
+A chromatic harmonica gives about 40 reliable notes between roughly 200 and 2000 Hz. Write the frequency next to each hole (on a sticker or a strip of tape) and you have a pocket signal generator. Use it to calibrate an oscilloscope or app, hear beats between neighbouring notes or between your voice and a note, and estimate Doppler shifts. A car horn passing at 70 mph drops by several semitones.
+
+**Theory:** Each reed vibrates at its natural frequency. Two notes close together produce beats at the difference frequency. A moving source changes the frequency heard by about two cents (hundredths of a semitone) for every mile per hour.
+
+::: {.content-visible when-profile="plain"}
+:::: {.callout-tip .plain-terms collapse="true" icon="false"}
+## In plain terms
+
+**The idea.** Each reed in a harmonica vibrates at its own fixed frequency, so it's a cheap, reliable source of known notes. Two close notes together make beats, and a moving harmonica changes pitch through the Doppler effect.
+
+**Watch out for.** Students think a harmonica is too crude for physics. Its notes are stable and precise.
+
+**Teaching it.** Play two neighbouring notes and count the beats. Then ask how a moving car horn might sound.
+
+**Some numbers.** A car horn passing at 70 mph (31 m/s) drops by about $(343+31)/(343-31) \approx 1.2$ times in frequency as it goes past, about three semitones.
+
+[*AI has been used to help make this a readable and sensible summary for non-specialists.*]{.plain-terms-note}
+::::
+:::
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Chromatic harmonica
+-   Frequency labels
+-   Oscilloscope or phone spectrum app (optional)
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS4: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+:::
+::::::
+:::::::
+
+**Idea from:** *A Potpourri of Physics Teaching Ideas*, ed. Donna A. Berry (AAPT, 1987), a collection of notes from *The Physics Teacher*.
+
+### Standing waves on a metre rule
+
+Clamp a metre rule at its 50 cm mark to a vibration generator driven by a signal generator and amplifier, and sweep the frequency. At a few particular frequencies the rule resonates strongly, with clear nodes and antinodes. Sprinkle a little light powder along it to see the nodes. One teacher found resonances at about 16.5 Hz, 60 Hz and 137 Hz. Working out why these aren't in a simple 1 : 2 : 3 ratio is a good challenge for A-level students.
+
+**Theory:** A stiff bar is not a stretched string: its stiffness, not tension, provides the restoring force, and its wave speed depends on frequency. So the resonant frequencies of a free bar go roughly as $3^2 : 5^2 : 7^2 \dots$ rather than $1:2:3$, and the ends are antinodes rather than nodes.
+
+::: {.content-visible when-profile="plain"}
+:::: {.callout-tip .plain-terms collapse="true" icon="false"}
+## In plain terms
+
+**The idea.** A stiff bar isn't like a stretched string. Its stiffness provides the restoring force, and its waves travel at different speeds at different frequencies. That makes its resonances far apart, not evenly spaced like a guitar string's.
+
+**Watch out for.** Students expect harmonics in the ratio 1:2:3. A bar's are spaced much more widely.
+
+**Teaching it.** Find the first three resonances with the class, then ask students to explain why they don't fit the string pattern.
+
+**Some numbers.** For a free bar, the first three resonances should be roughly in the ratio $3^2 : 5^2 : 7^2$, which is 1 : 2.8 : 5.4. The values quoted (16.5, 60 and 137 Hz, or 1 : 3.6 : 8.3) are nowhere near 1 : 2 : 3 either; how you hold the rule changes them, which makes a good discussion.
+
+[*AI has been used to help make this a readable and sensible summary for non-specialists.*]{.plain-terms-note}
+::::
+:::
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Metre rule
+-   Vibration generator
+-   Signal generator and power amplifier
+-   Light powder (e.g. lycopodium or talc)
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}} {{< fa star >}}
+
+KS4: {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+:::
+::::::
+:::::::
+
+**Idea from:** *Physics Ideas and Experiments*, compiled by Randal Henly (ASE, 2006), a collection of notes from *School Science Review* (note by W. H. Jarvis).
+
+### Refrigerator-grate bells
+
+Hang the wire shelf from a fridge or oven by two strings, wrap the ends of the strings round your index fingers, and put your fingers in your ears. When a partner strokes or taps the shelf with a pencil you hear deep, booming church bells, while to everyone else it just clinks.
+
+**Theory:** Sound travels much better along the taut string and through the bones of your skull than through the air, and the shelf's low-frequency vibrations, which don't couple well into the air, are carried straight to your inner ear.
+
+::: {.content-visible when-profile="plain"}
+:::: {.callout-tip .plain-terms collapse="true" icon="false"}
+## In plain terms
+
+**The idea.** The shelf's vibrations travel up the strings into your fingers and through your skull bones straight to your ears. Low notes that the shelf can't pass to the air reach you this way, so it sounds like a deep church bell.
+
+**Watch out for.** Students think sound only travels through air. Solids carry it very well, often better.
+
+**Teaching it.** Let pairs try it. Then link it to bone-conduction headphones.
+
+**Some numbers.** Sound travels about 15 times faster in steel than in air.
+
+[*AI has been used to help make this a readable and sensible summary for non-specialists.*]{.plain-terms-note}
+::::
+:::
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Metal fridge or oven shelf
+-   String
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS4: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS5: {{< fa star >}} {{< fa star >}}
+
+:::
+::::::
+:::::::
+
+**Idea from:** George Amann, *Exploring Physics in the Classroom: an AAPT/PTRA Manual* (AAPT, 2005).
+
+### A cup-and-pin gramophone
+
+Push a pin through the bottom of a plastic cup at a shallow angle and let the pin rest in the groove of an old vinyl record on a turntable. Hold the cup lightly, or support it from a clamp: the music comes out of the cup, faint but clear. Switch from 33 to 45 or 78 rpm to hear the pitch rise.
+
+**Theory:** The wavy groove makes the pin vibrate, and the large, light base of the cup acts as a sound board, passing the vibrations to a large mass of air. Turning faster increases all the frequencies by the same ratio.
+
+::: {.content-visible when-profile="plain"}
+:::: {.callout-tip .plain-terms collapse="true" icon="false"}
+## In plain terms
+
+**The idea.** The wavy groove makes the pin vibrate in the same pattern as the original sound. The cup's large base passes the vibrations to the air, which you hear as music.
+
+**Watch out for.** Students think records store sound electronically. The sound is stored as a physical shape in the groove.
+
+**Teaching it.** Play a record with the cup and pin. Then switch speeds and ask why the pitch changes.
+
+**Some numbers.** Going from 33⅓ to 45 rpm raises every note by about a third, roughly five semitones.
+
+[*AI has been used to help make this a readable and sensible summary for non-specialists.*]{.plain-terms-note}
+::::
+:::
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Old record player and records
+-   Plastic or paper cup
+-   Pin
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS4: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+:::
+::::::
+:::::::
+
+**Idea from:** George Amann, *Exploring Physics in the Classroom: an AAPT/PTRA Manual* (AAPT, 2005).
+
+
+### Waves along a line of students
+
+Students link arms in a line: a shake at one end sends a transverse wave or pulse down the line. For longitudinal waves, they stand in a line facing away from you, each with their hands on the shoulders of the person in front and elbows bent. A firm shove on the end student sends a pulse down the line. A really hard one knocks people over and they don't spring back: a good moment to talk about the medium being strained beyond its elastic limit. Then repeat it gently, with everyone cooperating to pass the wave along.
+
+**Theory:** In a wave, each 'particle' (student) moves only a little and returns to where it started, but the disturbance travels the whole length of the line. In a transverse wave they move at right angles to the direction the wave travels; in a longitudinal wave, along it.
+
+::: {.content-visible when-profile="plain"}
+:::: {.callout-tip .plain-terms collapse="true" icon="false"}
+## In plain terms
+
+**The idea.** A wave carries a disturbance, and energy, from one place to another without carrying the stuff itself along. Each student just moves a bit and comes back.
+
+**Watch out for.** Students think the wave carries the medium with it. Ask each person to note where they finish.
+
+**Teaching it.** Try transverse, then longitudinal. Ask students what decides how fast the pulse travels down the line.
+
+**Some numbers.** Sound is a longitudinal wave: in air, during ordinary conversation, each bit of air moves back and forth only about a hundred-thousandth of a millimetre.
+
+[*AI has been used to help make this a readable and sensible summary for non-specialists.*]{.plain-terms-note}
+::::
+:::
+
+**Safety:** Keep the shove gentle, check the space is clear, and agree a stop signal.
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   A class of students
+-   A clear space
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS4: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS5: {{< fa star >}} {{< fa star >}}
+:::
+::::::
+:::::::
+
+**Adapted from:** *Nuffield Physics: Guide to Experiments III* (Nuffield Foundation), experiment 2.
+
+### Water waves seen from the side
+
+Fill a long, narrow glass tank about half full of water and watch the waterline from the side while you make waves at one end with a paddle. To see the motion of the water itself, fill the tank one-third full of water and float coloured lamp oil (paraffin) on top until it's two-thirds full. Make waves at the interface, keeping the paddle immersed. The slower waves at the boundary between the two liquids are much easier to follow.
+
+**Theory:** Water waves are neither purely transverse nor purely longitudinal: each bit of water moves round in a roughly circular path. A light liquid floating on a denser one gives slow, large interface waves, because the restoring force depends on the small difference in density.
+
+::: {.content-visible when-profile="plain"}
+:::: {.callout-tip .plain-terms collapse="true" icon="false"}
+## In plain terms
+
+**The idea.** Water waves look like simple up-and-down waves, but the water actually moves round in small circles. Slow waves between two liquids make this easier to see.
+
+**Watch out for.** Students think water in a wave moves straight up and down. It moves forwards and backwards too.
+
+**Teaching it.** Add a little sawdust or glitter and watch one particle. Ask students to sketch its path.
+
+**Some numbers.** Waves on deep water travel at about $\sqrt{g\lambda/2\pi}$: a 1 m wavelength wave moves at about 1.2 m/s.
+
+[*AI has been used to help make this a readable and sensible summary for non-specialists.*]{.plain-terms-note}
+::::
+:::
+
+**Safety:** Paraffin is flammable: no naked flames nearby. Cooking oil works too but damps the waves more.
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Long, narrow transparent tank
+-   Paddle or wooden block
+-   Water
+-   Coloured lamp oil (paraffin) or cooking oil
+-   Optional: sawdust or glitter
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS4: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}}
+:::
+::::::
+:::::::
+
+**Adapted from:** *Nuffield Physics: Guide to Experiments III* (Nuffield Foundation), experiment 3.
+
+### Practicum: The interference trombone
+
+This is a *practicum* (see *Exploratories and practicums* in the Scientific Enquiry chapter): the whole class must agree on one prediction, and you pick who explains it.
+
+**The challenge:** A loudspeaker plays a fixed frequency (dial hidden) into a U-shaped pipe "trombone" whose two arms start at equal lengths. The sliding arm is pulled out until the sound coming out is quietest. From the slide movement and the room temperature, find the frequency.
+
+![The interference trombone.](images/interference-trombone.png){fig-align="center" width="55%" fig-alt="Sound from a speaker splits between a fixed U-shaped pipe and a sliding U-shaped pipe and recombines at a microphone; pulling the slide out by d adds 2d to one path."}
+
+**What the class may measure:** The distance the slide moved, and the air temperature.
+
+**Theory:** Sound splits between the two arms and recombines. Pulling the slide out by $d$ lengthens one path by $2d$. The first minimum is when the path difference is half a wavelength, so $\lambda = 4d$. With $v \approx 331 + 0.6T$ m/s ($T$ in °C), $f = v/\lambda$.
+
+::: {.content-visible when-profile="plain"}
+:::: {.callout-tip .plain-terms collapse="true" icon="false"}
+## In plain terms
+
+**The idea.** Sound splits into two paths and meets again at the microphone. When one path is longer by half a wavelength, the two waves cancel. Find that point by sliding the 'trombone' and you can work out the wavelength.
+
+**Watch out for.** Students forget that pulling the slide out by $d$ lengthens the path by $2d$.
+
+**Teaching it.** Let groups find the first quiet point, then calculate the frequency and check it on the signal generator.
+
+**Some numbers.** At 20 °C, if the first minimum is at $d = 8.6$ cm, $\lambda = 34$ cm and $f = 343/0.344 \approx 1000$ Hz.
+
+[*AI has been used to help make this a readable and sensible summary for non-specialists.*]{.plain-terms-note}
+::::
+:::
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Interference trombone made from plastic pipe and elbows
+-   Signal generator (dial covered) and amplifier
+-   Loudspeaker
+-   Microphone and oscilloscope, or a sound level meter
+-   Metre rule and thermometer
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}}
+
+KS4: {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+:::
+::::::
+:::::::
+
+**Idea from:** George Amann, *Exploring Physics in the Classroom: an AAPT/PTRA Manual* (AAPT, 2005); practicum developed by George Amann.

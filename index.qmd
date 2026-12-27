@@ -1,0 +1,58 @@
+# Preface {.unnumbered}
+
+:::: {.content-visible when-profile="plain"}
+::: {.callout-important icon="false"}
+## The non-specialist edition
+
+This edition adds an **In plain terms** box after the theory of every demonstration, for teachers working outside their specialism: the idea in everyday language, common misconceptions, how to teach it, and some worked numbers. AI has been used to help make sure each box is a readable and sensible summary for non-specialists. If you spot anything that could be clearer or more accurate, please [let me know](https://github.com/jrowing/PhysicsTeachingSourcebook/issues).
+:::
+::::
+
+This book is a collection of the demonstrations I've gathered over the years: from colleagues, from courses, from the back pages of *Physics Education* and *School Science Review*, and from the odd happy accident in the prep room. A good demo does something a slide never can. Students see the physics happen, they're surprised by it, and they remember it, often for years.
+
+The book started out of frustration. There were lots of collections I wanted to use and look through, but they came in all sorts of formats and structures, and many of them were frustrating to search, or to browse over a cup of tea in the staffroom at break. I wanted them in one place, in one shape. It has since grown out of all recognition.
+
+It comes in three forms. There will be a print-on-demand edition, because it's nice to have a hard copy, and I find a book easier to read and flick through than anything on a screen. There will be an e-book, because some people prefer that. And the website was a happy accident of the way the book is made: I hope it gives you a collection that is much easier to search.
+
+Very few of these ideas are mine. Most were passed from teacher to teacher long before they reached me, and I've tried to say where each one came from. A few people deserve a particular mention.
+
+The **Institute of Physics** has supported physics teachers for as long as I've been one, and the resources it has built up have shaped how a great many of us teach.
+
+**Keith Gibbs**'s *The Resourceful Physics Teacher* (IOP Publishing) and his *schoolphysics* website have been a treasure trove for decades, and many of the demonstrations here have excellent, well-illustrated versions in his book. Many of these demonstrations are classics that have been passed around for a century or more, so wherever I've found the original or an independent source for an idea, that's the one I've credited. The rest are marked *Adapted from: Keith Gibbs*, and I strongly recommend buying a copy of his excellent book.
+
+**David Featonby** has spent years spreading good practical physics around the world, and he often has a piece on one of these demos, or something like it, at the end of *Physics Education*. I highly recommend his work.
+
+**Simon Poliakoff**'s website, [teachphysics.org](https://www.teachphysics.org), is the resource I'd point any physics teacher to first, and I recommend it very highly. He has gathered hundreds of teaching ideas for each topic (demonstrations, practicals, questions, stories and simulations) into free Creative Commons slide packs, one idea per slide, with notes on why to use each one and where it came from. He began the collection as an Ogden Trust Senior Teacher Fellow, and it is just as useful to a non-specialist teaching a topic for the first time as to an experienced teacher looking for something new.
+
+A good number of the demonstrations in this book appear in Simon's collection too. Where I learned an idea from him, or my version follows his closely, it is marked *Idea from: Simon Poliakoff*, with a link to the right pack. Do go and look: his versions often come with videos, photos and extra variations that I haven't had room for here.
+
+**David Cotton** and **Norman Warren** have both shown me, and a great many other teachers, how much difference clear explanation and a bit of enthusiasm make.
+
+This book stands on the shoulders of these giants.
+
+Ok - I can't resist, you'll have to get used to this...
+
+## Standing on the shoulders of giants
+
+The phrase is usually credited to **Isaac Newton**, who wrote to Robert Hooke in February 1675 (1676 by our calendar):
+
+> *"If I have seen further it is by standing on the shoulders of Giants."*
+
+It wasn't his. In the early 1100s the philosopher Bernard of Chartres described scholars as dwarfs perched on the shoulders of giants, able to see further than the giants themselves, not because they were taller but because they'd been lifted up. John of Salisbury recorded the line in 1159, and it was a well-worn saying by Newton's day.
+
+### Was it a dig at Hooke?
+
+Newton and Hooke didn't get on. They argued over light, over gravity and over who had thought of what first, and Hooke was famously short and stooped. So a reference to "giants" in a letter to him has sometimes been read as a sly insult.
+
+Most historians don't buy it. The letter was written to calm a public row, it's polite throughout, and it gives Hooke real credit for his work on thin films. The phrase was already a cliché, and Newton was hardly the type to hide an insult when he could make it openly. Still, it's a good story to tell a class, and it opens a nice discussion about how science actually works: by argument as much as by agreement.
+
+### Why does it matter?
+
+It doesn't specially - but it's a good reminder that nobody works alone. The demonstrations in this book are a good example: each one has been tried, tweaked and improved by a long line of teachers. I hope you'll add your own improvements, and pass them on.
+
+### Further reading
+
+-   Merton, R. K. (1965). *On the Shoulders of Giants: A Shandean Postscript*. Free Press. (A whole, very funny, book chasing the phrase back through history.)
+-   Westfall, R. S. (1980). *Never at Rest: A Biography of Isaac Newton*. Cambridge University Press.
+-   Jardine, L. (2003). *The Curious Life of Robert Hooke: The Man Who Measured London*. HarperCollins. (A particularly good book if you're interested in Hooke.)
+-   John of Salisbury (1159). *Metalogicon*, book III, ch. 4, quoting Bernard of Chartres.

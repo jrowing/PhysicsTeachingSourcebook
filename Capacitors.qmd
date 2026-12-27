@@ -1,0 +1,630 @@
+---
+title: "Capacitors"
+format: html
+---
+
+## General theory for this section
+
+### Definition
+
+A **capacitor** is two conducting plates separated by an insulator (the dielectric). Its **capacitance** tells you how much charge it stores for each volt across it.
+
+$$
+C = \frac{Q}{V}
+$$ where:
+
+- $C$ is the capacitance in farads (F)
+- $Q$ is the charge stored in coulombs (C)
+- $V$ is the potential difference in volts (V)
+
+### Units
+
+$1\,\text{F} = 1\,\text{C V}^{-1}$, which is an enormous capacitance. Most capacitors you'll meet are measured in microfarads, nanofarads or picofarads.
+
+### Energy Stored in a Capacitor
+
+A charged capacitor stores energy in the electric field between its plates:
+
+$$
+E = \frac{1}{2} QV = \frac{1}{2} CV^2 = \frac{Q^2}{2C}
+$$
+
+### Capacitance of a Parallel Plate Capacitor
+
+For two parallel plates:
+
+$$
+C = \frac{\varepsilon_0 \varepsilon_r A}{d}
+$$
+
+where:
+
+- $\varepsilon_0$ = permittivity of free space ($8.85 \times 10^{-12} \, \text{F/m}$)
+- $\varepsilon_r$ = relative permittivity (dimensionless)
+- $A$ = area of the plates (m²)
+- $d$ = separation between the plates (m)
+
+### Combining Capacitors
+
+#### In Parallel:
+
+- **In parallel**, capacitances simply add: $$
+      C_{\text{total}} = C_1 + C_2 + \dots
+      $$
+
+  Each capacitor has the same p.d. across it.
+
+#### In Series:
+
+- **In series**, the reciprocals add: $$
+  \frac{1}{C_{\text{total}}} = \frac{1}{C_1} + \frac{1}{C_2} + \dots
+  $$ Each capacitor stores the same charge. (Students usually notice this is the opposite way round to resistors.)
+
+### Charging and Discharging (RC Circuits)
+
+When a capacitor charges or discharges through a resistance $R$, everything changes exponentially.
+
+#### Charging:
+
+**Charging**, from a supply of p.d. $V_0$: $$
+    V = V_0 \left(1 - e^{-t/RC}\right), \quad Q = Q_0 \left(1 - e^{-t/RC}\right), \quad I = \frac{V_0}{R} e^{-t/RC}
+    $$
+
+#### Discharging:
+
+**Discharging**: $$
+    V = V_0 e^{-t/RC}, \quad Q = Q_0 e^{-t/RC}, \quad I = -\frac{V_0}{R} e^{-t/RC}
+    $$
+
+### Time Constant
+
+The **time constant** $\tau = RC$ is the time for the charge or p.d. to fall to $1/e$, about 37%, of its starting value during discharge. After about $5RC$ a capacitor is, for all practical purposes, fully charged or fully discharged.
+
+### Applications of Capacitors
+
+Capacitors store energy and release it quickly (camera flashes, defibrillators), set the timing in circuits, smooth the output of power supplies, and filter signals.
+
+## Stories to enrich
+
+### The Shocking Leyden Jar (1745) – The First Capacitor
+
+In 1746 Pieter van Musschenbroek, in Leiden, was trying to store static electricity in a glass jar of water with a wire dipping into it. Holding the jar in one hand, he touched the wire with the other, and got a tremendous shock. He'd made one of the first capacitors, the Leyden jar: his hand on the outside of the glass was acting as one plate, and the water as the other.
+
+He wrote to a colleague that he "would not take a second shock for the kingdom of France".
+
+Leyden jars, soon improved with metal foil inside and out, caused a sensation, and electrical demonstrations became a fashionable entertainment all over Europe. One such experiment was to shock prepared frog legs, causing the muscles to twitch, this sparked a tremendous debate over "animal electricity".
+
+*Sources:* [@wiki_leyden; @heilbron1979]
+
+### The Electric Kiss
+
+This party trick is often credited to Benjamin Franklin, but it was made popular in the 1740s by the German professor and showman Georg Matthias Bose. In the "electric kiss" (*Venus electrificata*), a young woman stood on an insulating stand and was charged up from an electrical machine. Any gentleman who tried to kiss her got a painful spark across the lips.
+
+She and her stand were acting as one big capacitor, and the kiss was the discharge.
+
+*Sources:* [@wiki_bose; @lindahall_bose]
+
+### The Camera Flash
+
+If you've ever used an old film camera with a flash, you'll remember the rising whine as it got ready. That's the charging circuit causing tiny magnetic and mechanical vibrations in the transformer and coils as the capacitor that drives the flash is charged.
+
+Press the shutter and the capacitor dumps all its energy into the flash tube in about a thousandth of a second. A small battery can't deliver that much power, but it can charge a capacitor slowly, which can then deliver it all at once. It's a good example of the difference between energy and power.
+
+*Sources:* [@wiki_flash]
+
+### Supercapacitors in Buses and Cars
+
+Supercapacitors can store far more charge than ordinary capacitors. Some buses in Shanghai run on supercapacitors alone, recharging in a few seconds at each stop while passengers get on and off. Supercapacitors are also used to capture energy from regenerative braking, where the motor works as a generator as a vehicle slows down.
+
+They can't store as much energy as a battery of the same size, but they charge and discharge much faster and survive millions of cycles without wearing out.
+
+*Sources:* [@wiki_capa]
+
+### Capacitor Failures: The "Capacitor Plague" (2000s)
+
+Between about 1999 and 2007, millions of computer motherboards and power supplies failed early because of faulty electrolytic capacitors. The story goes that a worker stole the formula for the electrolyte from one Japanese company and sold it to manufacturers in Taiwan, but the copy was incomplete.
+
+The faulty capacitors produced gas inside, bulged at the top and leaked, or burst, and took the boards with them. It became known as the "capacitor plague", and cost manufacturers hundreds of millions of dollars.
+
+If you have an old computer board in the prep room, have a look for capacitors with bulging tops. Some of them may have come from this batch. A really fun thing to do with old electrolytic capacitors (in a fume cabinet, behind a blast screen) is to reverse-bias them. As they breakdown the electrolyte boils and they burst with a loud bang. You can then show students what the insides are made of (wear gloves as some electrolytes are unpleasant)
+
+*Sources:* [@ieee_capacitors]
+
+### Why is it called a "battery"?
+
+Today we use the word *battery* for a set of chemical cells, but it was first used for capacitors. In the late 1740s Benjamin Franklin linked several Leyden jars together so they could be charged and discharged at once to give a much bigger spark. In a letter to his friend Peter Collinson in 1749 he called this an "electrical battery", borrowing the military term for a group of cannon firing together.
+
+In the same letter Franklin describes an "electrical feast" planned for the end of the summer: a turkey killed by an electric shock and roasted on an electrically turned spit, with toasts drunk to famous electricians "under the discharge of guns from the electrical battery". Not enough feasting in modern teaching of electricity.
+
+*Sources:* [@franklin1749; @wordorigins_battery]
+
+## Practical work and Demos
+
+### A leaking bottle as a capacitor
+
+Make a hole near the bottom of a 2 litre plastic bottle, fill it with water and let it drain. It is a good working model of a capacitor discharging through a resistor. The volume of water is the charge; the depth of water is the p.d., because a deeper column pushes harder on the water at the hole; the flow out is the current; and the size of the hole sets the resistance.
+
+As the water level falls, the pressure at the hole drops and the flow slows, just as the current from a capacitor falls as its p.d. drops. That self-slowing is where the exponential shape of the discharge comes from. Compare a tall, narrow container with a short, wide one holding the same volume: the same "charge" stored at a high "p.d." in a small capacitor, or a low "p.d." in a large one.
+
+I like to make a very rough and ready graph by marking the bottle every, say, 10 seconds as it drains. The bottle can then be used to quickly mark a graph, with each bottle width indicating 10s time period.
+
+**Theory:** $Q = CV$, so a fixed charge on a small capacitance gives a large p.d., and on a large capacitance a small one.
+
+:::: {.content-visible when-profile="plain"}
+::: {.callout-tip .plain-terms collapse="true" icon="false"}
+## In plain terms
+
+**The idea.** Think of charge as water and potential difference as the depth of water in the bucket. A narrow bucket (small capacitance) gets very deep with only a little water; a wide one (large capacitance) holds lots of water at a shallow depth. Capacitance is just 'how much charge per volt'.
+
+**Watch out for.** Students often think a capacitor 'stores voltage' or 'stores current'. It stores separated charge (strictly, energy in the field between the plates); the p.d. is a consequence of how much charge is there.
+
+**Teaching it.** Pour the same jug of water into two very different containers and ask which has the greater 'pressure' at the bottom. Then relabel the containers 'capacitor' and the jug 'charge'.
+
+**Some numbers.** A 1000 μF capacitor holding 0.012 C sits at 12 V. Put the same 0.012 C on a 100 μF capacitor and it would be at 120 V.
+
+[*AI has been used to help make this a readable and sensible summary for non-specialists.*]{.plain-terms-note}
+:::
+::::
+
+**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   2 litre plastic bottle with a small hole near the bottom
+-   Water
+-   Marker pen
+-   Stopwatch
+-   Tray or sink
+-   Tall and wide containers to compare
+
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}} {{< fa star >}}
+
+KS4: {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+:::
+::::::
+:::::::
+
+
+
+### A capacitor as a stopwatch
+
+A capacitor, a resistor and a good voltmeter can time events far too quick for a stopwatch: a falling ball, a karate chop, an air-rifle pellet. Connect the capacitor and resistor in parallel across a low-voltage d.c. supply, with a thin strip of aluminium foil in the supply lead (strip 1) and a second strip in series with the resistor (strip 2). With both strips intact, the capacitor sits charged at the supply p.d. $V$. Note: if you want repeatable results measure this with a high resolution multimeter.
+
+The moving object breaks strip 1 first. The capacitor is now cut off from the supply and starts to discharge through the resistor. A moment later the object breaks strip 2, which stops the discharge. The p.d. the capacitor has lost, $\Delta V$, measures the time between the two breaks. For a short interval the discharge current is almost constant at $I = V/R$, so the charge lost is $C\,\Delta V = It$ and $$t = \frac{CR\,\Delta V}{V}.$$ Read the p.d. with a high-resistance digital meter (several megohms) so that the meter itself doesn't drain the capacitor.
+
+Timing the karate-chop of a student works well as you can verify the time using a light-gate and entering the width of the student's hand as the card interrupt width.
+
+**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+- Capacitor
+
+- Aluminium foil
+
+- Low voltage dc supply
+
+- Resistor
+
+- Stop clock
+
+- Digital voltmeter
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}}
+
+KS4: {{< fa star >}}
+
+KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+:::
+::::::
+:::::::
+
+
+### The energy in a charged capacitor
+
+How do you show that a capacitor really stores energy? Turn it into a temperature rise. A two-way switch connects a 10 mF capacitor first to a 30 V supply and then to a small coil of thin constantan wire (2 m of wire about 0.27 mm thick is about right), with a thermocouple tucked into the coil.
+
+![Charge the capacitor from the supply, then switch it to discharge through the heating coil.](images/capacitor-energy-coil.png){fig-align="center" width="70%" fig-alt="Circuit: 30 V supply, two-way switch, 10 mF capacitor and a constantan heating coil with a thermocouple connected to a millivoltmeter."}
+
+Flick the switch and the thermocouple reading jumps. Now test the formula: if the energy is $\tfrac{1}{2}CV^2$, halving the voltage should give a quarter of the temperature rise. A single discharge gives only a small rise, so switching back and forth several times in quick succession gives a bigger reading to work with.
+
+**Theory:** at 30 V the stored energy is $\tfrac{1}{2} \times 0.010 \times 30^2 = 4.5$ J.
+
+**Safety:** don't be tempted by a bigger capacitor at a higher voltage. The shock can be dangerous.
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+- 10 mF capacitor
+
+- Sensitive digital voltmeter or thermocouple reader
+
+- Coil of wire
+
+- 0-30V d.c. power supply
+
+- Voltmeter
+
+- Switch
+
+- Digital temperature probe or copperconstantan thermocouple
+
+- Leads
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}}
+
+KS4: {{< fa star >}}
+
+KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+:::
+::::::
+:::::::
+
+**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
+
+### A capacitor from foil and a bin liner
+
+Make a capacitor from two sheets of kitchen foil with a piece of plastic bin liner between them (two layers if the bag is thin). Connect it to a school EHT supply through a microammeter. When you switch on, the meter flicks: a brief current flows, even though there's a sheet of plastic blocking the circuit. Discharge it and the meter flicks the other way.
+
+Then turn the voltage up. At some point the plastic breaks down with a crack, and you can see the tiny burnt holes afterwards; each breakdown needs a fresh piece of plastic. Find the breakdown voltage beforehand and set the supply just below it for the current demonstration. Charge flows onto one plate and off the other until the p.d. across the plates equals the supply; the plastic only lets charge through when the electric field in it becomes strong enough to break it down.
+
+**Safety:** use only a current-limited school EHT supply, and don't touch any metal while it's switched on.
+
+:::: {.content-visible when-profile="plain"}
+::: {.callout-tip .plain-terms collapse="true" icon="false"}
+## In plain terms
+
+**The idea.** No charge actually crosses the plastic. Electrons pile up on one sheet of foil and are pulled off the other, so a current flows in the wires for a moment, then stops once the foil sheets are at the same p.d. as the supply. The plastic only gives way when the electric field across it gets too strong.
+
+**Watch out for.** The common idea is that 'current flows through a capacitor'. It flows *round* the circuit, onto one plate and off the other; nothing goes through the gap unless it breaks down.
+
+**Teaching it.** Ask students to predict the meter reading before you switch on: most say zero because there's a gap. The brief flick of the needle is the surprise you want them to explain.
+
+**Some numbers.** Two A4 sheets of foil (0.06 m²) separated by 0.03 mm of polythene ($\varepsilon_r \approx 2.3$) give $C = \varepsilon_0\varepsilon_r A/d \approx 40$ nF. Polythene breaks down at roughly 20 MV/m, so about 600 V across that thickness.
+
+[*AI has been used to help make this a readable and sensible summary for non-specialists.*]{.plain-terms-note}
+:::
+::::
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+- Aluminium foil
+- Thin bin liner
+- School EHT supply (current limited)
+- Microammeter
+- Heavy book to press it flat
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}}
+
+KS4: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+:::
+::::::
+:::::::
+
+**See also:** [IOP Spark: bin-bag capacitor](https://spark.iop.org/bin-bag-capacitor).
+
+### A draining burette
+
+Water draining from a burette is a good analogy for a capacitor discharging through a resistor. Film the burette with a stopwatch in shot, then plot height against time and ln(height) against time.
+
+**Theory:** The higher the water, the greater the pressure and the faster it flows, just as a capacitor with more charge has a larger p.d. and drives a larger current. Both give (approximately) exponential decay.
+
+**Idea from:** This is one that's as old as the hills, I remember Norm Warren showing me this when I was a student.
+
+:::: {.content-visible when-profile="plain"}
+::: {.callout-tip .plain-terms collapse="true" icon="false"}
+## In plain terms
+
+**The idea.** Water runs out of a full burette quickly, because there's a lot of pressure pushing it, and then more and more slowly as the level falls. A capacitor does the same: lots of charge means a big p.d., which drives a big current, so it empties quickly at first and then trickles.
+
+**Watch out for.** Students expect the level (or charge) to fall at a steady rate, in a straight line. Rate of loss depending on how much is left is what makes the curve, and the same idea runs through radioactive decay and cooling.
+
+**Teaching it.** Get students to predict the shape of the height–time graph before they film it. Plotting ln(height) against time and getting a straight line is the payoff.
+
+**Some numbers.** If it takes 20 s for the level to halve, it will take about another 20 s to halve again, and so on: after 60 s an eighth is left. A 100 μF capacitor discharging through 100 kΩ halves its charge every 7 s ($t_{1/2} = 0.69RC$).
+
+
+
+[*AI has been used to help make this a readable and sensible summary for non-specialists.*]{.plain-terms-note}
+:::
+::::
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+- Burette and stand
+- Coloured water
+- Phone to film
+- Stopwatch
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}}
+
+KS4: {{< fa star >}} {{< fa star >}}
+
+KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+:::
+::::::
+:::::::
+
+### Modelling discharge one step at a time
+
+Students first calculate a capacitor discharge by hand, in 5 s steps: work out the current, the charge lost in the step, the new charge, and repeat. They then move to a spreadsheet and see how shrinking the time step brings the model closer to the exponential curve.
+
+![With 5 s steps the model falls too fast; smaller steps get closer to the true curve.](images/discharge-steps.png){fig-align="center" width="60%" fig-alt="Graph of p.d. against time: a smooth exponential curve and a stepped model lying below it."}
+
+**Theory:** Iterative (numerical) modelling is on most A-level specifications and is the same method used to model radioactive decay or orbits.
+
+:::: {.content-visible when-profile="plain"}
+::: {.callout-tip .plain-terms collapse="true" icon="false"}
+## In plain terms
+
+**The idea.** Instead of using a formula, you work out what happens in small steps. Work out the current from the charge you have now, assume it stays the same for 5 seconds, take off that much charge, and repeat. The smaller the steps, the closer you get to the real smooth curve.
+
+**Watch out for.** Students sometimes think the step-by-step answer is 'wrong' because it differs from the formula. It's an approximation that gets better as the step gets smaller, which is the whole point.
+
+**Teaching it.** Do the first three steps on the board with the class, then let them build it in a spreadsheet. Changing the time step from 5 s to 1 s and watching the curve move is the key moment.
+
+**Some numbers.** For $C = 1000$ μF, $R = 10$ kΩ ($RC = 10$ s), starting at 10 V: the first step loses $I\Delta t = 1$ mA × 5 s = 5 mC of the 10 mC, so the model says 5 V after 5 s. The true value is 6.1 V; with 1 s steps the model gives 5.9 V.
+
+[*AI has been used to help make this a readable and sensible summary for non-specialists.*]{.plain-terms-note}
+:::
+::::
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+- Worksheet
+- Spreadsheet
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}}
+
+KS4: {{< fa star >}}
+
+KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+:::
+::::::
+:::::::
+
+**See also:** [IOP Spark: one step at a time (Episode 129)](https://spark.iop.org/).
+
+### Measuring the permittivity of paper
+
+Lay a sheet of foil (a little smaller than A4) on the bench, cover it with a stack of sheets of printer paper, put a second sheet of foil on top, and press the stack flat with a pile of books. Measure the capacitance with a multimeter that has a capacitance range. Repeat with different numbers of sheets of paper between the foils.
+
+**Theory:** for parallel plates, $C = \varepsilon_0\varepsilon_r A/d$, so a graph of $C$ against $1/d$ (or against 1/number of sheets) should be a straight line, and its gradient gives the relative permittivity of the paper. Measure the capacitance of the leads on their own first and subtract it from each reading.
+
+:::: {.content-visible when-profile="plain"}
+::: {.callout-tip .plain-terms collapse="true" icon="false"}
+## In plain terms
+
+**The idea.** A capacitor stores more charge per volt if the plates are bigger and closer together, and if the material between them is easily polarised. Adding sheets of paper pushes the foils apart, so the capacitance drops. Plotting against 1/(thickness) turns the curve into a straight line.
+
+**Watch out for.** Students assume a thicker insulator 'holds more charge'. The opposite is true: the further apart the plates, the smaller the capacitance.
+
+**Teaching it.** Let students predict what happens as you add sheets, then measure. Pressing down on the books and watching the reading rise is a nice extra: the gap gets smaller.
+
+**Some numbers.** Two 0.2 m × 0.28 m foil sheets with 10 sheets of paper (1 mm, $\varepsilon_r \approx 3$) between them: $C = 8.85\times10^{-12} \times 3 \times 0.056 / 0.001 \approx 1.5$ nF.
+
+[*AI has been used to help make this a readable and sensible summary for non-specialists.*]{.plain-terms-note}
+:::
+::::
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+- Aluminium foil
+- Printer paper
+- Multimeter with a capacitance range
+- Heavy books
+- Micrometer or ruler
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}}
+
+KS4: {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+:::
+::::::
+:::::::
+
+**See also:** [Science on Stage Ireland 2015 booklet (p. 29)](https://www.science-on-stage.eu/sites/sons-eu/files/material/sons2015_booklet_ireland.pdf#page=29).
+
+### Where is the energy in a Leyden jar?
+
+Charge a dissectible Leyden jar (metal inner and outer cups that lift away from a glass or plastic beaker). Separate the three parts with an insulating rod, touch the two metal cups together (almost no spark), then reassemble the jar and discharge it. It gives a good spark.
+
+**Theory:** Most of the energy and much of the charge is held by the polarised dielectric and the charge that has sprayed onto its surfaces, not just the metal plates. A surprising result that makes you think about what a capacitor really is.
+
+:::: {.content-visible when-profile="plain"}
+::: {.callout-tip .plain-terms collapse="true" icon="false"}
+## In plain terms
+
+**The idea.** We usually say a capacitor stores charge 'on the plates', but in a Leyden jar a lot of it ends up stuck on the surfaces of the glass or plastic in the middle. Take the plates away and the charge stays on the insulator, so when you put the jar back together, it's all still there.
+
+**Watch out for.** Don't tell students that this disproves the textbook model. It shows that the dielectric matters and that charge can sit on insulators; the simple 'charge on the plates' model still works for ordinary capacitors.
+
+**Teaching it.** Do it as a puzzle. Charge the jar, take it apart, short the plates together (no spark) and ask where the energy has gone. Then reassemble it and discharge it.
+
+**Some numbers.** A Leyden jar of about 1 nF charged to 20 kV stores $\tfrac{1}{2}CV^2 = 0.2$ J, which is enough for a painful spark. Keep the earthed discharging rod handy.
+
+[*AI has been used to help make this a readable and sensible summary for non-specialists.*]{.plain-terms-note}
+:::
+::::
+
+**Safety:** Discharge with an earthed discharging rod, not your hand.
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+- Dissectible Leyden jar
+- Van de Graaff or electrophorus to charge it
+- Insulating rod
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}}
+
+KS4: {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+:::
+::::::
+:::::::
+
+**Idea from:** @sutton1938, demonstration E-64.
+
+### Lifting a chain out of a can
+
+Charge an open metal can connected to an electroscope (or a coulombmeter) with a coiled chain inside. Slowly lift the chain out with an insulating rod: the electroscope leaf falls. Lower it back in and the leaf rises again.
+
+**Theory:** The charge stays the same, but lifting the chain out increases the conductor's surface area and so its capacitance. With $V = Q/C$, the potential falls.
+
+:::: {.content-visible when-profile="plain"}
+::: {.callout-tip .plain-terms collapse="true" icon="false"}
+## In plain terms
+
+**The idea.** Charge spreads out over the outside of a conductor. Pull the chain out and the same charge has more room to spread over, so it's less 'crowded' and the potential falls. Bigger conductor, bigger capacitance, lower voltage for the same charge.
+
+**Watch out for.** Students think charge has been lost when the leaf falls. Lower the chain back in and the leaf rises again, so no charge went anywhere.
+
+**Teaching it.** Ask: 'has the charge leaked away?' before lowering the chain back in. It's a neat way into $V = Q/C$ with no formula needed.
+
+**Some numbers.** An isolated sphere of radius 10 cm has a capacitance of about 11 pF. Doubling its effective size roughly doubles $C$, so the same charge sits at half the potential.
+
+[*AI has been used to help make this a readable and sensible summary for non-specialists.*]{.plain-terms-note}
+:::
+::::
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+- Metal can on an insulating base
+- Light chain
+- Insulating rod
+- Electroscope or coulombmeter
+- Charging source
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}}
+
+KS4: {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+:::
+::::::
+:::::::
+
+**Idea from:** @sutton1938, demonstration E-73.

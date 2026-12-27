@@ -1,0 +1,12 @@
+\documentclass[tikz,border=6pt]{standalone}
+\usepackage[T1]{fontenc}\usepackage{helvet}\renewcommand{\familydefault}{\sfdefault}
+\input{stickstyle.tex}
+\begin{document}
+\begin{tikzpicture}
+\draw[ln] (-0.7,0) -- (7.4,0);
+\foreach \x/\o in {0.3/0.45,3.35/0.7,6.4/1}{\begin{scope}[xshift=\x cm,opacity=\o]\draw[ln,fill=ptblue!20] (-0.55,0.25) rectangle (0.55,0.55); \foreach \w in {-0.35,0.35} \draw[ln,fill=white] (\w,0.15) circle (0.14); \draw[ln,fill=ptgrey!40] (-0.16,0.55) rectangle (0.16,0.9);\end{scope}}
+\draw[dsh,draw=ptred,line width=1pt,domain=0:1,samples=40] plot ({0.3+6.1*\x},{1.05+8*\x*(1-\x)});
+\foreach \t in {0,0.166,0.333,0.5,0.667,0.833,1} \shade[ball color=ptred!70] ({0.3+6.1*\t},{1.05+8*\t*(1-\t)}) circle (0.13);
+\draw[dsh,draw=ptgrey] (3.35,0.9) -- (3.35,2.85); \draw[motion] (1.1,0.4) -- (2.1,0.4); \node[s] at (3.35,3.4) {always directly above the launcher};
+\end{tikzpicture}
+\end{document}

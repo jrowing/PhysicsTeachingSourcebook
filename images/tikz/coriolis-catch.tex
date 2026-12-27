@@ -1,0 +1,12 @@
+\documentclass[tikz,border=6pt]{standalone}
+\usepackage[T1]{fontenc}\usepackage{helvet}\renewcommand{\familydefault}{\sfdefault}
+\input{stickstyle.tex}
+\begin{document}
+\begin{tikzpicture}
+\foreach \X/\t in {0/{seen from outside},4.2/{seen from the roundabout}}{\begin{scope}[xshift=\X cm]\draw[ln,fill=ptgrey!15] (0,0) circle (1.6); \draw[ln,fill=ptblue!30] (0,0) circle (0.16); \fill[ink] (0,-1.35) circle (0.13); \node[s,font=\sffamily\scriptsize\bfseries] at (0,2.0) {\t};\end{scope}}
+\draw[motion] (150:1.85) arc[start angle=150,end angle=205,radius=1.85];
+\draw[rayto] (0,-1.35) -- (0.95,1.2); \node[s,text=ptred,anchor=west] at (0.3,-0.75) {straight}; \node[s] at (-0.35,0.3) {bin};
+\begin{scope}[xshift=4.2cm]\draw[rayto] (0,-1.35) .. controls (0.05,-0.5) and (0.4,0.25) .. (1.35,0.55); \node[s,text=ptred,anchor=west] at (0.35,-0.45) {curves};\end{scope}
+\node[s] at (0,-1.85) {thrower};
+\end{tikzpicture}
+\end{document}

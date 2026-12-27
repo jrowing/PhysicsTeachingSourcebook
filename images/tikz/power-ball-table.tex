@@ -1,0 +1,24 @@
+\documentclass[tikz,border=6pt]{standalone}
+\usepackage[T1]{fontenc}\usepackage{helvet}\renewcommand{\familydefault}{\sfdefault}
+\input{stickstyle.tex}
+\begin{document}
+\begin{tikzpicture}
+\fill[ptgrey!30] (-1,-0.2) rectangle (8,0); \draw[stick,line width=1.3pt] (-1,0) -- (8,0); \node[lbl,font=\scriptsize] at (7.3,-0.45) {floor};
+\fill[brown!35] (2,2.6) rectangle (7.5,2.85); \draw[stick,line width=1.3pt] (2,2.6) rectangle (7.5,2.85);
+\draw[stick,line width=1.6pt] (2.2,2.6) -- (2.2,0); \draw[stick,line width=1.6pt] (7.3,2.6) -- (7.3,0);
+\node[lbl,font=\scriptsize] at (4.75,3.15) {table top};
+\draw[ptblue,line width=1.6pt,-{Stealth[length=7pt]}] (-0.6,3.0) -- (1.0,0.15);
+\draw[ptblue,line width=1.6pt,-{Stealth[length=7pt]}] (1.05,0.1) -- (2.55,2.5);
+\draw[ptred,line width=1.6pt,dashed,-{Stealth[length=7pt]}] (2.5,2.5) -- (1.15,0.3);
+\draw[ptred,line width=1.6pt,dashed,-{Stealth[length=7pt]}] (0.95,0.3) -- (-0.45,2.8);
+\draw[ptgrey,line width=1.3pt,dotted,-{Stealth[length=6pt]}] (2.6,2.55) -- (4.0,0.25);
+\node[lbl,font=\scriptsize,align=left,anchor=west] at (3.5,1.7) {expected path (dotted)\\ \textcolor{ptred}{what really happens: it comes back}};
+\shade[ball color=ptred!60] (-0.6,3.0) circle (0.15);
+% inset spin
+\begin{scope}[shift={(-0.5,1.0)}]
+\draw[ink,line width=1.2pt,fill=white] (0,0) circle (0.38);
+\draw[motion,line width=1.3pt] (0.25,0.3) arc[start angle=50,end angle=320,radius=0.38];
+\node[lbl,font=\scriptsize] at (0,-0.65) {spin};
+\end{scope}
+\end{tikzpicture}
+\end{document}

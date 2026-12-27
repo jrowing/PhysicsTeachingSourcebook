@@ -1,0 +1,4518 @@
+---
+title: "Thermal Physics"
+format: html
+---
+
+## Basic Theory
+
+### Key Concepts
+
+-   **Internal energy** is the total kinetic and potential energy of all the particles in something.
+-   **Heating** is energy transferred because of a temperature difference.
+-   **Temperature** is a measure of the average kinetic energy of the particles.
+
+### Specific Heat Capacity
+
+The **specific heat capacity** is the energy needed to raise the temperature of 1 kg of a substance by 1 K (or 1 °C).
+
+$$
+Q = mc\Delta T
+$$
+
+where $Q$ is the energy transferred (J), $m$ the mass (kg), $c$ the specific heat capacity (J kg⁻¹ K⁻¹) and $\Delta T$ the change in temperature.
+
+### Specific Latent Heat
+
+The **specific latent heat** is the energy needed to change the state of 1 kg of a substance without changing its temperature.
+
+#### a) Latent heat of fusion (melting/freezing):
+
+$$
+Q = mL_f
+$$
+
+#### b) Latent heat of vaporisation (boiling/condensation):
+
+$$
+Q = mL_v
+$$
+
+where $L_f$ and $L_v$ are the specific latent heats of fusion and vaporisation (J kg⁻¹).
+
+### Methods of Heat Transfer
+
+#### a) **Conduction**
+
+-   **Conduction**: energy passed on through a material by vibrating particles, and in metals by free electrons. The rate of transfer through a slab of area $A$ and thickness $d$ with a temperature difference $\Delta T$ across it is $$
+    \frac{Q}{t} = \frac{kA\Delta T}{d}
+    $$ where $k$ is the thermal conductivity.
+
+#### b) **Convection**
+
+-   **Convection**: energy carried by a moving fluid. Warmer fluid expands, becomes less dense and rises; cooler, denser fluid sinks.
+
+#### c) **Radiation**
+
+-   **Radiation**: energy carried by electromagnetic waves, mostly infrared. It doesn't need a medium.
+
+**The Stefan-Boltzmann law**: a black body of surface area $A$ at absolute temperature $T$ radiates a power $$
+P = \sigma A T^4
+$$ where $\sigma = 5.67 \times 10^{-8}$ W m⁻² K⁻⁴.
+
+### Ideal Gas Equation
+
+For an ideal gas:
+
+$$
+pV = nRT
+$$
+
+where $p$ is the pressure (Pa), $V$ the volume (m³), $n$ the number of moles, $R = 8.31$ J mol⁻¹ K⁻¹ and $T$ the absolute temperature (K).
+
+### Kinetic Theory of Gases
+
+-   Gas pressure comes from the molecules colliding with the walls.
+-   The average kinetic energy of a molecule is $$
+    \langle E_k \rangle = \frac{3}{2} k T
+    $$ where $k = 1.38 \times 10^{-23}$ J K⁻¹ is the Boltzmann constant.
+
+### First Law of Thermodynamics
+
+Energy is conserved:
+
+$$
+\Delta U = Q - W
+$$
+
+where $\Delta U$ is the increase in internal energy, $Q$ the energy supplied by heating and $W$ the work done *by* the system. (Some books use $W$ for the work done *on* the system, and write $\Delta U = Q + W$.)
+
+### Summary Table
+
+| Quantity                  | Formula                               | Units |
+|---------------------------|---------------------------------------|-------|
+| Heat (temp. change)       | $Q = mc\Delta T$                      | J     |
+| Heat (state change)       | $Q = mL$                              | J     |
+| Ideal Gas Law             | $pV = nRT$                            | Pa·m³ |
+| Avg. kinetic energy       | $\langle E_k \rangle = \frac{3}{2}kT$ | J     |
+| 1st Law of Thermodynamics | $\Delta U = Q - W$                    | J     |
+| Stefan–Boltzmann Law      | $P = \sigma A T^4$                    | W     |
+
+## Stories to enrich
+
+### The Caloric Theory and Its Fall
+
+In the 18th century, most scientists thought heat was an invisible, weightless fluid called "caloric" that flowed from hot things to cold ones. Antoine Lavoisier even put caloric in his list of chemical elements in 1789. It explained a lot: things expand when heated because caloric takes up room, and hot things cool because caloric flows out. What it couldn't explain was why rubbing things together seemed to produce heat without end.
+
+*Sources:* [@chang2004; @rumford1798]
+
+### Rumford’s Cannon-Boring Experiment
+
+In the 1790s Benjamin Thompson, an American who had fled to Europe and become Count Rumford, was in charge of making cannon in Munich. Cannon were cast solid and then bored out by a drill turned by horses. Rumford noticed how hot the brass got, and set up an experiment with a blunt borer in a box of water. After two and a half hours, to the astonishment of the onlookers, the water boiled without any fire. The supply of heat seemed to be limitless, so it couldn't be a fluid stored in the metal. It had to be motion.
+
+*Sources:* [@rumford1798]
+
+### Joule’s Mechanical Equivalent of Heat
+
+James Joule was the son of a Salford brewer, and spent the 1840s measuring how much work it takes to produce a given amount of heat. He found that the same amount of work always gave the same amount of heat, however it was done. The unit of energy is named after him. His paddle wheel, his gravestone and his honeymoon are all in the Work, Energy, & Power chapter.
+
+*Sources:* [@joule1850]
+
+### The Discovery of Absolute Zero
+
+Gases shrink as they cool, and in 1702 Guillaume Amontons noticed that if you extend the line on a graph of the pressure of a gas against temperature, it reaches zero pressure at a definite temperature, which he put at around −240 °C. In 1848 William Thomson (later Lord Kelvin) proposed a temperature scale starting from this absolute zero, now known to be −273.15 °C. It's the lowest temperature possible, and it can never quite be reached.
+
+*Sources:* [@kelvin1848; @chang2004]
+
+### Carnot’s Heat Engine and Efficiency
+
+In 1824 Sadi Carnot, a young French army engineer, published a short book asking how efficient a steam engine could possibly be. He imagined an ideal engine taking in heat at a high temperature and giving some out at a low one, and showed that the maximum efficiency depends only on the two temperatures. Nobody paid much attention, and he died of cholera eight years later, aged 36. Rudolf Clausius built on his ideas in the 1850s and coined the word "entropy" in 1865. Carnot's limit is why power stations run as hot as they can.
+
+*Sources:* [@mactutor_clausius]
+
+### The Strange Behaviour of Superfluids
+
+In 1938 Pyotr Kapitza in Moscow, and John Allen and Don Misener in Cambridge, independently found that below about 2.2 K liquid helium becomes a superfluid, flowing with no viscosity at all. It creeps up the sides of its container and over the top, and can squirt out of a tube as a "fountain" when gently warmed. It can only be explained by quantum physics.
+
+*Sources:* [@kapitza1938; @allen1938]
+
+### The Greenhouse Effect and Climate Science
+
+In 1856 the American scientist Eunice Foote showed that a glass cylinder of carbon dioxide warmed up more in sunlight than one of ordinary air, and suggested that more CO₂ in the atmosphere would mean a warmer Earth. A few years later John Tyndall measured how strongly water vapour and CO₂ absorb infrared radiation. Together their work showed how certain gases trap the heat radiated from the Earth's surface: the greenhouse effect.
+
+*Sources:* [@foote1856; @tyndall1861]
+
+### Fourier’s Heat Equation and Heat Flow
+
+Joseph Fourier went to Egypt with Napoleon, and afterwards was said to keep his rooms so hot that visitors could hardly bear them. In 1822 he published *The Analytical Theory of Heat*, showing how heat spreads through solids. To solve his equations he invented the idea of building up any wave shape from sine waves, now called Fourier analysis and used everywhere from MP3 files to MRI scanners. In 1824 he also asked why the Earth is as warm as it is, and suggested that the atmosphere traps heat: an early idea of the greenhouse effect.
+
+*Sources:* [@fourier1822]
+
+### The Boltzmann Constant and Statistical Mechanics
+
+Ludwig Boltzmann explained temperature, pressure and entropy in terms of the statistics of huge numbers of atoms, at a time when many leading scientists still didn't believe atoms existed. Their attacks wore him down, and he took his own life in 1906, just before experiments on Brownian motion convinced everyone that atoms were real. His equation for entropy, $S = k \log W$, is carved on his tombstone in Vienna.
+
+*Sources:* [@mactutor_boltzmann]
+
+### The Evolution of Thermometers
+
+Galileo made a crude "thermoscope" around 1600, but it had no scale and changed with air pressure. In 1714 Daniel Fahrenheit made the first reliable mercury thermometers. In 1742 Anders Celsius proposed a scale with 100 degrees between the freezing and boiling points of water, though he put 100 at freezing and 0 at boiling; it was turned the right way up after his death. Today a thermometer in your ear reads the infrared radiation from your eardrum.
+
+*Sources:* [@middleton1966; @chang2004]
+
+## Practical work and Demos
+
+### Expansion of solids and liquids
+
+When something gets hotter it expands, because its particles move about more vigorously and need more room.
+
+When a solid is heated, its particles vibrate more and it expands in all directions. How much it expands depends on:
+
+(a) what it's made of
+
+(b) how much its temperature rises
+
+(c) how big it was to start with
+
+Liquids expand much more than solids. Their volume increases as they get hotter, and how the shape changes depends on the container.
+
+### Sagging foil and a puzzle about holes
+
+Stretch a long strip of aluminium kitchen foil tight and horizontal between two clamps, and run a row of lit tea lights or candles underneath it. Within a minute or two it sags visibly as the metal expands. (It's the same principle as the old hot-wire ammeter.)
+
+Then pose a puzzle: if you heat a metal washer, does the hole in the middle get bigger or smaller? Most students say smaller. It gets bigger: every part of the washer expands in proportion, exactly like an enlarged photograph. Heat a ring and a ball that only just fits through it, and check.
+
+Expansion of solids matters everywhere: overhead power lines that sag more in summer, gaps in railway lines and expansion joints in bridges, the tar-filled joints in concrete roads, hot rivets that tighten as they cool, and pendulum clocks that run slow in hot weather.
+
+
+**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Two retort stands, bosses and clamps
+
+-   Candles or Bunsens
+
+-   Strips of aluminium foil
+
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+
+:::
+::::::
+:::::::
+
+### Bimetallic jumping discs
+
+Small bimetallic discs, sold cheaply online as "jumping discs", are two thin layers of different metals bonded together. Press the domed side and the disc clicks inside out, but on its own it snaps straight back. Warm it first (rub it between your fingers, or dip it in hot water) and it stays inside out. Lay it on the bench domed side up: as it cools, it suddenly flips back and leaps into the air.
+
+The two metals expand by different amounts, so the disc's stable shape depends on its temperature. Thermostats, kettle switches and fire alarms all rely on bimetals.
+
+
+**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Bimetallic discs solids liquids
+
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS4: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+
+:::
+::::::
+:::::::
+
+### Projecting the expansion of a steel rod
+
+Metals expand by only a tiny amount when heated, so magnify it. Clamp one end of a steel rod (around 50 cm long and 7 or 8 mm thick) firmly, support the other so that it can slide, and point a visualiser or a phone with a macro lens at the free end. Put the picture on the big screen, as magnified as you can get it. Mark the position of the end of the rod on the screen, heat the middle of the rod strongly with a Bunsen, and watch the end creep along. (An old slide projector does the same job, with the rod's end where the slide would go.) Let the rod cool and it returns to its starting point; don't knock the bench while you wait.
+
+For a quantitative version, find the magnification (width of the rod on the screen ÷ its real width), estimate the average temperature rise, and work out the expansivity of the steel.
+
+**Safety:** keep the flame well away from the camera, and leave the rod to cool completely before you touch it.
+
+**Theory:** a bar of length $L$ heated through $\Delta\theta$ expands by $$\Delta L = L\alpha\Delta\theta,$$ where $\alpha$ is the linear expansivity (about $1.2 \times 10^{-5}$ K⁻¹ for steel). A 50 cm steel rod heated by 200 °C grows by about 1 mm.
+
+::: {.content-visible when-profile="plain"}
+:::: {.callout-tip .plain-terms collapse="true" icon="false"}
+## In plain terms
+
+**The idea.** Metals get longer when they're heated, by a tiny amount for each degree. The camera magnifies the end of the rod so the change becomes visible, and the change is in proportion to the rod's length and its temperature rise.
+
+**Watch out for.** Students think metals only expand when they're very hot. They expand (very slightly) for any rise in temperature.
+
+**Teaching it.** Ask why railway lines and bridges have gaps. Then show the rod growing.
+
+**Some numbers.** A 50 cm steel rod ($\alpha \approx 1.2\times10^{-5}$ K⁻¹) heated by 200 °C grows by $0.5 \times 1.2\times10^{-5} \times 200 = 1.2$ mm.
+
+[*AI has been used to help make this a readable and sensible summary for non-specialists.*]{.plain-terms-note}
+::::
+:::
+
+
+**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Steel rod
+-   Visualiser or phone camera, and a screen
+-   Two retort stands and clamps
+-   Ruler
+-   Bunsen
+
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS4: {{< fa star >}}
+
+KS5: {{< fa star >}}
+
+
+:::
+::::::
+:::::::
+
+### A liquid that dips before it rises
+
+Fill a round-bottomed flask right to the top with coloured water and push in a rubber bung carrying a long, fine capillary tube (1 m or more). The water rises a little way into the tube. Heat the flask and watch the level. It goes *down* slightly before it starts to rise.
+
+The glass is heated first and expands, making the flask slightly bigger, before the heat has had time to pass through the glass into the water. Once the water warms, its expansion, which is much larger than the glass's, takes over and it climbs the tube.
+
+
+**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Round-bottomed flask and bung with hole
+
+-   Capillary tubing
+
+-   Bung
+
+-   Bunsen
+
+-   Tripod
+
+-   Retort stand, boss and clamp
+
+-   Heat-resistant mat
+
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS4: {{< fa star >}}
+
+KS5: {{< fa star >}}
+
+
+:::
+::::::
+:::::::
+
+### Cracking glass with cold water
+
+Why does glass break if you pour boiling water into a cold jar, or cold water into a hot one? Because one surface changes size before the other has had time to.
+
+**(a) To destruction.** Get one end of a glass rod really hot in a roaring flame, then dip it straight into cold water. It cracks or shatters at once.
+
+**(b) A crackle marble.** Do the same with a glass marble held in tongs. The skin shrinks onto a core that is still hot and swollen, and a glittering network of cracks spreads through it, but it normally holds together. Decorative 'crackle glass' is made in a similar way.
+
+Desert rocks suffer the same stress in slow motion, baking by day and chilling at night, although geologists still argue about how much of the cracking needs water as well.
+
+**Safety:** use safety screens, eye protection and a heat-resistant glove, and dispose of broken glass carefully.
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Glass rod
+
+-   Beaker of cold water
+
+-   Safety screen and goggles
+
+-   Marbles
+
+-   Tongs
+
+-   Bunsen
+
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS4: {{< fa star >}}
+
+KS5: {{< fa star >}}
+
+
+:::
+::::::
+:::::::
+
+**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
+
+### A straw pointer that magnifies expansion
+
+Clamp one end of a metal rod firmly and let its other end rest on a needle lying on a flat block, with half a drinking straw pushed onto the needle as a pointer in front of a scale. Note the pointer's position and heat the rod along its length with a Bunsen. As the rod expands, it rolls the needle and the straw swings round.
+
+![A metal rod clamped at one end rests on a needle; as the rod expands the needle rolls and turns the straw pointer.](images/expansion-rod-pointer.png){fig-align="center" width="70%" fig-alt="A metal rod clamped at its left end, heated in the middle by a Bunsen burner. Its right end rests on a needle carrying a straw pointer in front of a scale."}
+
+To estimate the expansion, measure the needle's diameter (often about 3 mm) and so its circumference, and how far round it turned; the rod's end moved that fraction of a circumference.
+
+
+**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Metal rod (one from a retort stand would be suitable)
+
+-   Scissors
+
+-   lkg mass
+
+-   Bunsen burner and two heat-resistant mats
+
+-   Retort stand, boss and clamp
+
+-   G clamp
+
+-   Needle
+
+-   Straw
+
+-   Wood block
+
+-   Piece of card for making a scale
+
+-   Protractor
+
+-   Micrometer screw gauge
+
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS4: {{< fa star >}}
+
+KS5: {{< fa star >}}
+
+
+:::
+::::::
+:::::::
+
+### Bi-metallic strip - heating and cooling
+
+A bimetallic strip, two metals bonded together, shows nicely that different metals expand by different amounts. Heat a brass–iron strip and it bends, with the brass (which expands more) on the outside of the curve. Put it in the freezer, or in ice and water, and it bends the other way, with the brass on the inside: brass contracts more too. It's the change in temperature that matters. It's how old thermostats and fire alarms worked.
+
+![Heated, the strip bends with the brass on the outside.](images/bimetal-strip.png){fig-align="center" width="80%" fig-alt="A straight strip of brass on iron, and the same strip bent downwards when hot."}
+
+
+**Idea from:** *Physics Ideas and Experiments*, compiled by Randal Henly (ASE, 2006), a collection of notes from *School Science Review* (note by Parkin).
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Bi-metallic strip in holder or a pair of tongs
+
+-   Bunsen
+
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS4: {{< fa star >}}
+
+KS5: {{< fa star >}}
+
+
+:::
+::::::
+:::::::
+
+### A ladder of temperatures
+
+A chart of interesting temperatures puts things in perspective: from absolute zero at −273 °C, through liquid nitrogen, the coldest temperature recorded in Antarctica, the freezing and boiling points of water, the melting points of lead and iron, to roughly 5500 °C at the surface of the Sun. Younger students can mark the hottest and coldest temperatures ever recorded around the world on a big map.
+
+**Theory note:** absolute zero, −273.15 °C, is the lowest possible temperature, where the particles of a substance have the least possible energy. The kelvin scale starts there, so 0 °C is 273 K and 100 °C is 373 K.
+
+
+**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Large sheet of paper or a roll of wallpaper
+-   World map (optional)
+
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS4: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+
+:::
+::::::
+:::::::
+
+## CONDUCTION OF HEAT
+
+**General theory for this section:**
+
+Conduction is the transfer of energy through a material by particles passing on vibrations to their neighbours. In metals, free electrons carry energy much faster from hot places to cold ones, which is why metals are such good conductors.
+
+### Does the froth keep coffee hot?
+
+The layer of foam on a cappuccino or an espresso is mostly air, and air is a poor conductor, so it ought to act as a lid. Students can test the claim: pour the same mass of frothy and non-frothy hot milk (or coffee) into identical cups, starting at the same temperature, and compare how fast they cool.
+
+
+**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Frothy coffee
+
+-   Non-frothy coffee!
+
+-   Beakers
+
+-   Thermometers
+
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS4: {{< fa star >}}
+
+KS5: {{< fa star >}}
+
+
+:::
+::::::
+:::::::
+
+### Sweaters and layers
+
+To show insulation, wrap one beaker of hot water in a single thick jumper and an identical one in several thinner layers, and compare how fast they cool. Several thin layers usually insulate better than one thick one, because they trap more still air, which is a poor conductor.
+
+### Boiling water above a block of ice
+
+Boiling water and ice in the same test tube, a few centimetres apart. Trap a piece of ice at the bottom under a scrap of copper gauze, so that it can't float, and cover it with cold water. Slope the tube in a holder and play a small flame on it just below the water level. Soon the top is bubbling away, yet the ice hasn't melted.
+
+Heat has two routes down, and both fail. Water conducts very badly, and convection only carries heat upwards, because the hot water is less dense and is already at the top. Ask what would happen if you heated the bottom and let the ice float. Try it: this time it all warms together.
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Piece of ice
+
+-   Test tube
+
+-   Water
+
+-   Bunsen
+
+-   Tongs
+
+-   Heat resistant mat
+
+-   Metal gauze
+
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS4: {{< fa star >}}
+
+KS5: {{< fa star >}}
+
+
+:::
+::::::
+:::::::
+
+**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
+
+### Baked Alaska
+
+This tasty dessert shows how well the air in meringue insulates. The meringue cooks quickly in a very hot oven, and the trapped air stops the heat reaching the ice cream inside before it's done.
+
+### Comparing conductors with thermochromic paint
+
+The traditional conductivity test, holding rods of different metals in a flame and seeing which one you have to drop first, is better done without the burnt fingers. Paint the rods with thermochromic paint, which changes colour with temperature, hold them in a wooden clamp, heat their ends equally, and watch how fast the colour change creeps along each one.
+
+Heat-sensitive paper (which turns blue when hot) works too: lay a strip on a tripod, rest one end of each rod on it, heat the other ends in a hot Bunsen flame, and see which rod turns its patch of paper blue first.
+
+**Safety:** remind students that minor burns should be cooled under cold running water for several minutes.
+
+
+**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Conductivity rods kit (rods of brass, aluminium, copper, iron, zinc and glass)
+
+-   Bunsen
+
+-   Tripod
+
+-   Heat-resistant mats (2)
+
+-   Thermochromic paint
+
+-   Heat sensitive paper
+
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS4: {{< fa star >}}
+
+KS5: {{< fa star >}}
+
+
+:::
+::::::
+:::::::
+
+### Line of pupils - conduction
+
+An analogy for conduction through a solid. The particles stay where they are and vibrate; it's the energy that travels along. Get a line of students to stand with their arms linked and shake the one at the end: the shaking passes along the line until the one at the far end is moving (don't shake them so hard they fall over). That's conduction in a non-metal. In a metal, free electrons carry most of the energy, which you could model by having some students running about, carrying energy quickly from one end to the other. If you're brave, take them to the sports hall with a lot of footballs, but not in the lab!
+
+#### Air is a poor conductor
+
+Hold your hands either side of a candle flame, at a safe distance: they barely feel warm, because air conducts heat very poorly. Now hold one hand the same distance *above* the flame: it soon feels hot, because convection carries the hot, less dense air straight upwards.
+
+**Safety:** a candle is safer than a Bunsen for this; cool minor burns under cold running water for several minutes.
+
+
+**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Bunsen or candle
+
+-   Heat resistant
+
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS4: {{< fa star >}}
+
+KS5: {{< fa star >}}
+
+
+:::
+::::::
+:::::::
+
+### A flame that can't get through a gauze
+
+Turn on a Bunsen (gas only, air hole closed) and hold a square of copper gauze a few centimetres above the top of the tube. Light the gas *above* the gauze: it burns there, but the flame doesn't pass down through the gauze to the gas below. Light it below instead and the flame stays below. Lift the gauze slowly and you can carry the flame up with it, with unburnt gas streaming through underneath.
+
+The copper conducts heat away from the flame so efficiently that the gas on the other side never reaches its ignition temperature. That's the principle of Humphry Davy's miner's safety lamp (1815), whose flame was enclosed in fine wire gauze so that it couldn't ignite the explosive methane outside.
+
+**Safety:** the gauze gets hot; hold it in tongs.
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Bunsen or candle
+
+-   Piece of copper gauze
+
+-   Heat resistant mat
+
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS4: {{< fa star >}}
+
+KS5: {{< fa star >}}
+
+
+:::
+::::::
+:::::::
+
+**Idea from:** [*Showing Physics* 14.7: Flamecooler](https://interactivetextbooks.tudelft.nl/showthephysics/demos/demo60/demo60.html), TU Delft.
+
+#### Insulation
+
+Ganot's *Physics*, a French textbook from 1850, describes how men protected by a layer of asbestos in their hands could "lift red-hot iron balls without inconvenience". They clearly didn't know about the dangers of asbestos then.
+
+### Paper that won't scorch on copper
+
+Push a wooden rod tightly into the end of a copper tube of the same diameter, and wrap a strip of paper tightly round the join so that half the paper is on wood and half on copper. Heat the paper over the join gently in a Bunsen flame, turning it so it doesn't catch fire. The paper over the wood soon scorches brown; the paper over the copper stays white, because the copper conducts the heat away from it.
+
+A barefoot comparison makes the same point: walk from a carpet onto tiles. Both are at room temperature, but the tiles feel cold because they conduct heat away from your feet much faster.
+
+
+**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Bunsen
+
+-   Heat resistant mat
+
+-   Composite wood/copper rod
+
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS4: {{< fa star >}}
+
+KS5: {{< fa star >}}
+
+
+:::
+::::::
+:::::::
+
+### Good and bad conductors of heat energy
+
+Give students the numbers and let them match each material to a job. Which would you choose for a saucepan base, its handle, a window, a coat?
+
+| Material | Thermal conductivity (W m⁻¹ K⁻¹) |
+|:---------|:-----|
+| Copper | about 400 |
+| Aluminium | about 240 |
+| Steel | about 50 (stainless: about 15) |
+| Glass | about 1 |
+| Water | 0.6 |
+| Wood | 0.1 to 0.2 |
+| Still air | 0.03 |
+
+: Approximate thermal conductivities at room temperature {tbl-colwidths="[40,60]"}
+
+Points to draw out: copper conducts over ten thousand times better than air; most good insulators (wool, foam, feathers) are really ways of trapping air; and stainless steel pans need a copper or aluminium layer in the base to spread the heat.
+
+
+
+### Which tile melts the ice faster?
+
+Take two identical tiles, one of metal and one of wood (or plastic), painted the same matt black so they look alike, and leave them at room temperature. Ask a student to touch both briefly and say which is colder: they'll choose the metal. Then put an ice cube on each, inside a rubber ring to catch the water, and ask which will melt first. The cube on the metal melts startlingly quickly; the other hardly changes.
+
+**Theory:** both effects have the same cause. The metal conducts heat much better, so it draws heat out of your hand quickly (it feels cold) and pours heat from the room into the ice quickly (it melts the ice).
+
+::: {.content-visible when-profile="plain"}
+:::: {.callout-tip .plain-terms collapse="true" icon="false"}
+## In plain terms
+
+**The idea.** Metal and plastic at room temperature are at the same temperature, but metal feels colder because it carries heat away from your hand quickly. For the same reason, it carries heat from the room into the ice quickly, so the ice on metal melts much faster.
+
+**Watch out for.** Almost everyone says the metal is colder. It isn't: it's a better conductor.
+
+**Teaching it.** Ask which block feels colder, then which ice cube will melt first. Most students change their minds halfway through.
+
+**Some numbers.** Aluminium conducts heat about 1000 times better than plastic.
+
+[*AI has been used to help make this a readable and sensible summary for non-specialists.*]{.plain-terms-note}
+::::
+:::
+
+
+**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Two matt black painted tiles
+
+-   Two ice cubes
+
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS4: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS5: {{< fa star >}}
+
+
+:::
+::::::
+:::::::
+
+### CONVECTION
+
+**General theory for this section:**
+
+Convection happens in fluids: liquids and gases.
+
+Everybody knows that hot air rises, but why?
+
+A fluid expands when it's heated, so its density goes down, and the less dense fluid floats up through the denser fluid around it, while cooler fluid sinks to take its place. The result is a convection current, carrying energy with it.
+
+#### A candle-powered carousel
+
+The wooden Christmas decorations with a ring of candles at the base and angled vanes at the top, turning a carousel of figures, are a lovely convection engine: the hot air rising from the candles pushes on the vanes and turns them. A good question to finish with: would it work on the International Space Station?
+
+
+**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Table decoration and candles
+
+-   Matches
+
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+
+:::
+::::::
+:::::::
+
+#### Convection: a cardboard serpent
+
+Draw a spiral on a disc of thin card, cut along it, and you have a coiled snake. A disc 5 cm across with coils about a centimetre wide is plenty; leave a small round 'head' in the centre and hang it from that by a thread. Hold it over a warm radiator or a lamp and it slowly begins to turn. Air heated from below expands, becomes less dense and streams upwards, and the sloping coils are pushed round by it like the blades of a windmill. Let students use theirs to hunt for rising air around the room.
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Paper serpent
+
+-   Thread
+
+-   Stand
+
+-   Light bulb in a holder
+
+-   Thin card
+
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+
+:::
+::::::
+:::::::
+
+**Idea from:** *Physics Ideas and Experiments*, compiled by Randal Henly (ASE, 2006), a collection of notes from *School Science Review* (note by Alan Ward).
+
+#### Heat loss from young animals: the effect of surface area
+
+Compare the surface area to volume ratio of young and adult animals: babies have more surface for their mass, so they lose heat faster. For a given volume, a sphere has the smallest surface area, which is why animals curl up into a ball to keep warm.
+
+Build a tall thin "person" and a short fat one from the same set of wooden blocks: the tall thin one has the bigger surface area, so it would lose heat faster. You can find the surface area of a student roughly by wrapping them in sheets of newspaper.
+
+Boil some potatoes, cut some into small pieces, and measure how quickly they cool. The small pieces have the biggest surface area for their mass, so they cool fastest.
+
+##### Seeing hot air rise
+
+Shine a bright, small light source (a projector or a powerful torch) past a candle flame or a gentle Bunsen flame onto a white wall or screen. The shadow shows wavering streams of hot air rising above the flame, made visible because hot air bends light differently from cold air.
+
+
+**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Bunsen
+
+-   Heat-resistant mat
+
+-   Projector
+
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS4: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS5: {{< fa star >}}
+
+
+:::
+::::::
+:::::::
+
+##### Watching convection in water
+
+Drop one or two small crystals of potassium manganate(VII) into a beaker of water near one side, and let them settle on the bottom. Gently heat the bottom of the beaker under the crystals with a small flame: a purple plume rises from the crystals, spreads across the top and sinks down the far side, tracing out the convection current.
+
+A rectangular glass convection loop (a closed square of tube filled with water) shows it even more clearly: drop a crystal in at the top and heat one lower corner, and the colour circulates round the loop; move the flame to the other corner and the flow reverses. Small amounts of aluminium powder or fine glitter last longer than dye, which soon colours all the water.
+
+**Safety:** potassium manganate(VII) crystals are harmful; avoid skin contact.
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Beaker or rectangular test tube
+
+-   Bunsen
+
+-   Potassium permanganate crystals
+
+-   Heat-resistant mat
+
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS4: {{< fa star >}}
+
+KS5: {{< fa star >}}
+
+
+:::
+::::::
+:::::::
+
+**Idea from:** *Physics Ideas and Experiments*, compiled by Randal Henly (ASE, 2006), a collection of notes from *School Science Review* (note by Ramakrishnayya).
+
+##### Does a candle burn in free fall?
+
+Fix a short lit candle to the bottom of a large tin or a clear plastic box and drop the whole thing onto a cushion. There's plenty of oxygen in there, but during the fall the flame shrinks to a small blue ball, and if the drop is long enough it goes out. Film it in slow motion through the clear box to see it happen. Candles lit on the Space Station burn as small, faint blue spheres.
+
+**Theory:** a flame normally gets fresh air because convection carries its hot, less dense exhaust upwards and draws fresh air in at the bottom. Convection depends on gravity: in free fall, nothing is "up", the hot gases don't rise, and the flame smothers in its own combustion products. Astronauts face the same problem with their own breath: without fans circulating the air, exhaled carbon dioxide would collect around a sleeping astronaut's face.
+
+::: {.content-visible when-profile="plain"}
+:::: {.callout-tip .plain-terms collapse="true" icon="false"}
+## In plain terms
+
+**The idea.** A flame keeps burning because hot waste gases rise and fresh air flows in underneath. When the can falls freely, nothing is heavier than anything else, so the hot gases don't rise. The flame sits in its own waste gases and goes out.
+
+**Watch out for.** Students think the falling motion blows the flame out. The can is closed, so the air moves with it.
+
+**Teaching it.** Film the drop in slow motion and freeze the frames. Then tell Helen Sharman's story about sleeping in a fan's draught on Mir.
+
+**Some numbers.** A fall of 1 m gives only about 0.45 s of free fall, but that's enough for the flame to change shape visibly, and often to go out.
+
+[*AI has been used to help make this a readable and sensible summary for non-specialists.*]{.plain-terms-note}
+::::
+:::
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Tin can
+
+-   Candle
+
+-   Matches
+
+-   Protection for the floor (a piece of old carpet)
+
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS4: {{< fa star >}}
+
+KS5: {{< fa star >}}
+
+
+:::
+::::::
+:::::::
+
+**Idea from:** [*Showing Physics* 20.4: Falling candle](https://interactivetextbooks.tudelft.nl/showthephysics/demos/demo35/demo35.html), TU Delft.
+
+### Chimneys and convection
+
+**(a) A paper-scrap volcano.** Clamp a wide metal pipe upright, 1 to 1.5 m tall, with a flame at its foot. Let go of tiny pieces of tissue near the base. They're whisked in, shoot up the pipe and flutter out of the top. The taller the chimney, the stronger the draught.
+
+**(b) The mine ventilator.** Two chimneys stand on the lid of a glass-fronted box, and a candle burns below one of them. Hold something smoking above the *other* chimney. Surprisingly, the smoke goes down, across the box, and up past the candle. As hot air leaves by one shaft, fresh air has to come in by the other. Coal mines used to be ventilated by a furnace burning at the foot of a shaft.
+
+**(c) Saving a candle.** Cover a burning candle with a tall, wide glass tube, open at the top but sealed against the bench at the bottom. It flickers and dies, even though the top is wide open. Relight it, and this time hang a metal strip down the tube to split it into two channels, stopping just short of the flame. The candle survives, because the divider lets hot gas go up one side while air comes down the other. A wisp of smoke shows which is which.
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Metal chimney
+
+-   Retort stand, boss and clamp
+
+-   Double chimney apparatus
+
+-   Candles
+
+-   Bunsen
+
+-   Matches
+
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS4: {{< fa star >}}
+
+KS5: {{< fa star >}}
+
+
+:::
+::::::
+:::::::
+
+**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
+
+###### Convection in the home
+
+Where convection matters in the home:
+
+-   cooking in boiling water
+
+-   a candle-powered rotating Christmas decoration
+
+-   convector heaters
+
+-   central heating boilers
+
+-   an immersion heater at the bottom of a hot water tank
+
+-   a kettle with its element at the bottom
+
+-   cold air sinking down the inside of windows
+
+-   air currents in cavity walls before foam insulation was put in
+-   "radiators", which mostly heat the room by convection, not radiation
+
+-   chimneys above fires and boilers
+
+-   chest freezers: you can open the lid for a while, because the cold, dense air stays at the bottom
+
+##### The tea-bag rocket
+
+Take a rectangular tea bag, cut off the stapled end, empty out the tea, and open the bag into a hollow cylinder. Stand it upright on a heat-resistant mat and light the top. The flame burns slowly down the tube. Just as it reaches the bottom, the column of hot air rising inside lifts the light, charred remains of the bag off the mat and they float up towards the ceiling.
+
+The burning bag heats the air inside it, which rises; once the bag has burnt down to almost nothing, its weight is less than the upward push of that convection current.
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Rectangular tea bag with a staple
+-   Scissors
+-   Matches
+-   Heat-resistant mat
+
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+
+:::
+::::::
+:::::::
+
+**Idea from:** Ed van den Berg, *Two Hundred "Two Minute" Physics Demonstrations and Visualizations with Common Objects* (2025), §9.25 "Convection: Tea bag rocket".
+
+##### The lava lamp
+
+A lava lamp is convection made beautiful. The lamp in the base heats blobs of wax at the bottom; as they warm, they expand, become less dense than the liquid around them, and rise. At the top they cool, become denser again and sink. Leave one running in the lab and ask students to explain it. It's closely related to the Galileo thermometer (see below), where floats rise and sink as the density of the liquid around them changes.
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Lava lamp
+
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+
+:::
+::::::
+:::::::
+
+**Idea from:** a classic lecture demonstration; see [Caltech Physics Demonstration Archive 10909: Lava Lamp](https://physicsdemos.caltech.edu).
+
+##### Three candles
+
+Stand three candles of very different heights in a dish of water.
+
+Light all three candles, put a large beaker over them, and see which goes out first.
+
+**Theory:** carbon dioxide is denser than air at the same temperature, so you might expect it to collect at the bottom and put out the shortest candle first. But the gases from the flames are hot, so convection carries them to the top of the beaker, and the tallest candle goes out first. It's why you should crawl low in a smoke-filled room.
+
+::: {.content-visible when-profile="plain"}
+:::: {.callout-tip .plain-terms collapse="true" icon="false"}
+## In plain terms
+
+**The idea.** Carbon dioxide is heavier than air when cold, so you might expect it to collect at the bottom. But the gases from a flame are hot, and hot gases rise. They collect at the top of the beaker first, so the tallest candle goes out first.
+
+**Watch out for.** Students predict the shortest candle goes out first. It's usually the tallest.
+
+**Teaching it.** Ask for predictions. Then link it to fire safety: keep low in a smoky room.
+
+**Some numbers.** Hot combustion gases at about 100 °C are about 20% less dense than room-temperature air.
+
+[*AI has been used to help make this a readable and sensible summary for non-specialists.*]{.plain-terms-note}
+::::
+:::
+
+
+**Idea from:** [*Showing Physics* 14.8: Trapped candles](https://interactivetextbooks.tudelft.nl/showthephysics/demos/demo61/demo61.html), TU Delft.
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Three candles
+
+-   Beehive shelf
+
+-   Dish
+
+-   Large beaker
+
+-   Matches
+
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS4: {{< fa star >}}
+
+KS5: {{< fa star >}}
+
+
+:::
+::::::
+:::::::
+
+### HEAT RADIATION
+
+**General theory for this section:** infrared radiation has wavelengths from about 700 nm up to about 1 mm. Glass lets the short wavelengths through but not the long ones. Hot metal starts to glow dull red at about 500 °C.
+
+Matt black surfaces are the best emitters and absorbers of radiation; shiny surfaces are the worst emitters and absorbers, and the best reflectors.
+
+#### A strip that glows where it's shiny
+
+Take a strip of aluminium foil about 1 m long and blacken both sides with soot from a candle, except for a short section (about 5 cm) in the middle that you leave shiny. Pass a large current through it (up to about 8 A). The soot smokes at first; then the shiny middle section glows red and melts through. The blackened parts radiate energy away much better than the shiny part, so they stay cooler.
+
+**Safety:** teacher demonstration only.
+
+
+**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Low voltage power supply
+
+-   Clamps and crocodile clips
+
+-   Long strip of aluminium foil blackened with soot
+
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS4: {{< fa star >}}
+
+KS5: {{< fa star >}}
+
+
+:::
+::::::
+:::::::
+
+#### Infrared from a TV remote
+
+A TV remote control is a handy, safe, pulsed source of infrared, and most phone cameras can see it as a flashing light (try the front-facing camera if the rear one has an infrared filter). Use it to investigate:
+
+(a) which materials let infrared through: glass, different plastics, paper, your hand;
+
+(b) whether infrared reflects from shiny and rough surfaces: bounce the beam off a mirror or a wall to switch on the TV from the wrong direction;
+
+(c) whether it diffracts through a narrow gap (it's worth discussing what "narrow" means for a wavelength of about a micrometre).
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   TV remote controller
+
+-   Glass
+
+-   Plastic
+
+-   Metal sheet
+
+-   Narrow slit
+
+-   Phone camera
+
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}}
+
+KS4: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+
+:::
+::::::
+:::::::
+
+**Idea from:** *Physics Ideas and Experiments*, compiled by Randal Henly (ASE, 2006), a collection of notes from *School Science Review* (note by Hooker).
+
+##### Greenhouse effect
+
+Leave two thermometers side by side in bright sunshine, sheltered from the wind, one of them inside a transparent lunch box with the lid on. Come back in an hour: the boxed one is several degrees hotter. Then ask the awkward question: is this really how the greenhouse effect works?
+
+Mostly, no. The lid's main job is to stop warmed air from floating away, and that's also the main reason why a gardener's greenhouse is warm.
+
+**Theory:** the atmosphere does something different. Sunlight, from a surface at about 5500 °C, peaks at a wavelength near 500 nm and passes easily through the air. The ground, at about 15 to 20 °C, gives out far longer wavelengths, peaking around 10 µm. Water vapour, carbon dioxide and methane absorb some of this infrared and radiate part of it back downwards, so the surface ends up warmer than it would be with no such gases.
+
+::: {.content-visible when-profile="plain"}
+:::: {.callout-tip .plain-terms collapse="true" icon="false"}
+## In plain terms
+
+**The idea.** Sunlight is mostly visible light, which passes easily through glass, plastic and air. It warms the ground. The warm ground gives off infrared, which plastic (and greenhouse gases) absorb and partly send back down, so the temperature rises.
+
+**Watch out for.** Students think greenhouse gases trap heat by being a 'lid'. They absorb and re-emit infrared; in the box, a lot of the warming is because warm air can't escape by convection.
+
+**Teaching it.** Do the box version, then discuss which part of the effect is convection and which is radiation.
+
+**Some numbers.** The Sun's radiation peaks at about 500 nm; the Earth's at about 10 μm, twenty times longer in wavelength.
+
+[*AI has been used to help make this a readable and sensible summary for non-specialists.*]{.plain-terms-note}
+::::
+:::
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Sandwich box
+
+-   Two thermometers
+
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS4: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS5: {{< fa star >}}
+
+
+:::
+::::::
+:::::::
+
+(No sunshine? Use a radiant heater.)
+
+**Idea from:** a classic lecture demonstration; see [UT Austin Lecture Demos 4E40.10: Greenhouse Effect](https://lecturedemos.ph.utexas.edu/demo/172).
+
+#### Crookes radiometer
+
+Four little vanes, each black on one side and silvered on the other, sit on a needle point inside a glass bulb with most of the air pumped out. Bring a lamp close and they whirl round. Ask which way, and why, before you show it: the black sides back away from the light.
+
+It's tempting to say that light is pushing the vanes, but light pressure would turn them the *other* way (silver reflects, so it would get the bigger push). The black faces absorb more radiation and become warmer, and the few remaining gas molecules set up a push from the warm side towards the cool.
+
+Then use it as a crude infrared meter. Compare a candle, a filament lamp and an electric fire, and see how much a pane of glass or a beaker of water slows it down.
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Crookes' radiometer
+
+-   Heat source
+
+-   Glass
+
+-   Beaker of water
+
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS4: {{< fa star >}}
+
+KS5: {{< fa star >}}
+
+
+:::
+::::::
+:::::::
+
+**Idea from:** William Crookes, who invented the radiometer in 1873.
+
+##### Thermoscope - radiation detector
+
+A thermoscope is two glass bulbs (round flasks will do) joined by a tube, partly filled with water. One bulb is painted black and the other silver, and a lamp is put between them. The black bulb absorbs more radiation, so the air in it warms and expands more, and pushes the water along the tube towards the shiny bulb. You used to be able to buy them filled with ether, which works much better because it evaporates so easily, but don't make one up in the lab: ether is extremely flammable and its heavy vapour can be lit by a spark some distance away.
+
+#### Radiation and thermometers
+
+Blacken the bulb of one thermometer with soot or matt black paint, and wrap the bulb of the other snugly in shiny aluminium foil. (Bare glass won't do for the comparison: it looks shiny, but it emits infrared almost as well as soot does.) Put them both in hot water in a thin plastic bag until they read the same, then take them out and clamp them side by side in still air. The black one should cool faster, because black surfaces are better emitters. You can feel the absorption side of it around a swimming pool in the sun: the dark tiles can get too hot to walk on barefoot.
+
+
+**Idea from:** *Physics Ideas and Experiments*, compiled by Randal Henly (ASE, 2006), a collection of notes from *School Science Review* (note by R. L. Page).
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Two identical thermometers
+-   Matt black paint or a candle for soot
+-   Aluminium foil
+-   Thin plastic bag and hot water
+-   Two clamp stands
+
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS4: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS5: {{< fa star >}}
+
+
+:::
+::::::
+:::::::
+
+#### Coffee in the sun
+
+Fill four identical clear plastic beakers with the same volume of coffee made to different strengths, from very strong (nearly black) to very weak. Let them all settle to room temperature, then stand them in strong sunshine (or in front of an infrared heater on a dull day). Record each temperature every few minutes. The darkest coffee warms up fastest, because it absorbs the most radiation.
+
+
+**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Coffee
+
+-   Plastic beakers
+
+-   Thermometer Infra red lamp (optional)
+
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS4: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS5: {{< fa star >}}
+
+
+:::
+::::::
+:::::::
+
+##### Heat radiation ---things to talk about
+
+Things to talk about:
+
+1.  The "radiators" in houses are really convector heaters. They do radiate a bit, but painting them black wouldn't help: ordinary white paint is just as good an emitter of infrared. A shiny metallic paint would make them worse.
+
+    Car radiators are convectors too: the air rushing past the fins carries away most of the heat.
+
+2.  Aluminium foil behind a radiator reflects radiation back into the room instead of into the wall.
+
+3.  A vacuum flask has silvered walls facing the vacuum, to cut down heat loss by radiation.
+
+4.  White clothes reflect sunlight better than dark ones, so they're cooler in summer.
+
+5.  The reflector behind an electric fire should be kept clean and shiny so that it reflects well.
+
+6.  Spacecraft are covered with shiny material to reflect the Sun's radiation.
+
+7.  A highly polished teapot keeps the tea hot longer, because shiny surfaces are poor emitters.
+
+8.  Whitewashed buildings stay cooler in hot weather than dark ones.
+
+
+### Ingen-Hausz: racing heat along different metal rods
+
+Ingen-Hausz apparatus is a box with rods of different metals (copper, aluminium, brass, iron, glass) of the same size sticking out of one side. Coat each rod with a thin, even layer of paraffin wax, put a small slider on each, and pass steam through the box. As each rod warms, the wax melts and the slider moves down it. Leave it to reach a steady state: the further the wax has melted, the better the conductor.
+
+**Theory:** In the steady state, the point where the wax just melts is at the same temperature on every rod. A better conductor keeps more of its length above that temperature. The distances rank the conductivities, though they aren't proportional to them.
+
+::: {.content-visible when-profile="plain"}
+:::: {.callout-tip .plain-terms collapse="true" icon="false"}
+## In plain terms
+
+**The idea.** Some metals carry heat along themselves much better than others. The wax shows how far along each rod has got hot enough to melt it.
+
+**Watch out for.** Students think the first rod to start melting wax is automatically the best conductor. A rod that is also good at storing heat can start slowly. Wait for the steady state.
+
+**Teaching it.** Ask students to predict the order before you start. Copper usually surprises them by how far ahead it is.
+
+**Some numbers.** Thermal conductivities in W/(m K): copper about 400, aluminium 240, brass 110, iron 80, glass about 1.
+
+[*AI has been used to help make this a readable and sensible summary for non-specialists.*]{.plain-terms-note}
+::::
+:::
+
+**Safety:** Hot steam and molten wax. Use steam (or very hot water, if that's all you have) and let things cool before touching.
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Ingen-Hausz apparatus
+-   Paraffin wax
+-   Small sliders or wire rings
+-   Steam generator or very hot water
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS4: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}}
+:::
+::::::
+:::::::
+
+**Adapted from:** *Nuffield Physics: Guide to Experiments II* (Nuffield Foundation), experiment 85.
+
+## HEAT ENERGY
+
+**General theory for this section:**
+
+When you heat something, its temperature rises: $$Q = mc\Delta\theta$$ where $Q$ is the energy (J), $m$ the mass (kg), $c$ the specific heat capacity (J kg⁻¹ K⁻¹) and $\Delta\theta$ the temperature rise.
+
+Changing state also needs energy. The specific latent heat of vaporisation is the energy needed to turn 1 kg of liquid into vapour without changing its temperature; the specific latent heat of fusion is the energy needed to melt 1 kg of solid.
+
+With an electric heater, the energy supplied is $E = Pt = VIt = (V^2/R)t$.
+
+### What is the power of a Bunsen burner?
+
+Everyone knows the power of a kettle, but what about a Bunsen? Ask for guesses first. Then heat a weighed pan of water (1 to 1.5 kg) on a roaring flame for a few minutes by the clock, stir, and see how far the temperature has climbed. Typical answers are a few hundred watts, and groups will disagree.
+
+Use the disagreement. Is your value too high or too low? Where did the rest of the energy go? How would a lid, a draught shield or a different flame change it? You can then compare it with the rate at which gas is being burnt, which gives you an efficiency.
+
+**Theory:** $$P = \frac{(m_w c_w + m_p c_p)\,\Delta\theta}{t},$$ where the subscripts stand for the water and the pan.
+
+::: {.content-visible when-profile="plain"}
+:::: {.callout-tip .plain-terms collapse="true" icon="false"}
+## In plain terms
+
+**The idea.** The energy given out by the Bunsen in a known time goes into warming the water and the pan. Work out the energy gained, divide by the time, and you get the Bunsen's power.
+
+**Watch out for.** Students forget that some heat warms the air. Their answer is always an underestimate.
+
+**Teaching it.** Ask why every group gets a different answer, and why all the answers are too low.
+
+**Some numbers.** Warming 0.5 kg of water by 50 °C needs $0.5 \times 4200 \times 50 = 105$ kJ. If it takes 5 minutes, the power is at least 350 W.
+
+[*AI has been used to help make this a readable and sensible summary for non-specialists.*]{.plain-terms-note}
+::::
+:::
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Bunsen
+
+-   Aluminium saucepan
+
+-   Stop clock
+
+-   Balance
+
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS4: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS5: {{< fa star >}}
+
+
+:::
+::::::
+:::::::
+
+**Safety:** wear eye protection. Make sure the container is small enough to sit steadily on the tripod.
+
+**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
+
+### When do you add the milk?
+
+Two people make identical cups of coffee, and each gets the same splash of cold milk. One adds it at once; the other waits five minutes. At the end of the five minutes, whose is hotter? Take a vote, because most classes split down the middle.
+
+Then test it, with two beakers of hot water, some cold water for the milk, and a temperature probe in each. The cup with the early milk ends up *warmer*.
+
+That gives two different pieces of advice. If you've been called away and want hot coffee when you get back, put the milk in now. If you're late and want to drink it as soon as you can, let it stand black, and add the milk last.
+
+**Theory:** by Newton's law of cooling, the rate of loss of energy depends on how far the drink is above room temperature. The black coffee is hotter, so it loses energy faster throughout those five minutes. The early milk keeps the drink cooler, and so it loses less.
+
+::: {.content-visible when-profile="plain"}
+:::: {.callout-tip .plain-terms collapse="true" icon="false"}
+## In plain terms
+
+**The idea.** Hot things cool faster when they're much hotter than their surroundings. If you want the coffee to cool quickly, leave it hot for as long as possible and add the cold milk at the end.
+
+**Watch out for.** Students think the order doesn't matter, since the same amount of milk goes in. It does matter, because the cooling rate changes with temperature.
+
+**Teaching it.** Do it with two cups of hot water and data loggers. Plot both cooling curves on one graph.
+
+**Some numbers.** Coffee at 80 °C in a 20 °C room loses heat twice as fast as coffee at 50 °C.
+
+[*AI has been used to help make this a readable and sensible summary for non-specialists.*]{.plain-terms-note}
+::::
+:::
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Beaker of hot water
+
+-   Beaker of cold water
+
+-   Thermometer
+
+-   Stop clock
+
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS4: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+
+:::
+::::::
+:::::::
+
+**Idea from:** *A Potpourri of Physics Teaching Ideas*, ed. Donna A. Berry (AAPT, 1987), a collection of notes from *The Physics Teacher* ("Newton's law of cooling or is ten minutes enough time for a coffee break?"); Robert Ehrlich, *Why Toast Lands Jelly-Side Down*, via Simon Poliakoff's collection at [teachphysics.org](https://www.teachphysics.org/home/thermal-and-matter-ideas).
+
+### Designing the best immersion heater
+
+Give students lengths of resistance wire of different lengths and thicknesses, a fixed-voltage low-voltage supply, and about 75 g of water in a small beaker. Which wire heats the water fastest? Most predict long, thick coils. The answer is short, thick wires, with the lowest resistance, which makes a good investigation and a good surprise.
+
+**Theory:** at a fixed voltage the power is $P = V^2/R$, so the lower the resistance, the greater the power. With $R = \rho L/A$, $P = V^2A/\rho L$. In a time $t$, if all the energy goes into the water, the temperature rise is $$\Delta\theta = \frac{V^2At}{\rho L m c},$$ where $m$ is the mass of water and $c$ its specific heat capacity.
+
+::: {.content-visible when-profile="plain"}
+:::: {.callout-tip .plain-terms collapse="true" icon="false"}
+## In plain terms
+
+**The idea.** For a fixed voltage, a lower resistance lets more current flow and gives more power. Short, thick wires have the lowest resistance, so they make the best heaters (as long as they don't overheat the supply).
+
+**Watch out for.** Students think a longer wire makes more heat because there's more wire. At a fixed voltage, it's the opposite.
+
+**Teaching it.** Let groups test different wires and plot temperature rise against length. The inverse relationship is a nice surprise.
+
+**Some numbers.** At 6 V, a 2 Ω wire gives $36/2 = 18$ W, a 4 Ω wire only 9 W.
+
+[*AI has been used to help make this a readable and sensible summary for non-specialists.*]{.plain-terms-note}
+::::
+:::
+
+
+**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Ammeter
+
+-   Voltmeter
+
+-   Wires of different types and diameters
+
+-   Beaker
+
+-   Leads
+
+-   12V Power supply
+
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}}
+
+KS4: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS5: {{< fa star >}}
+
+
+:::
+::::::
+:::::::
+
+### Temperature isn't the same as energy
+
+Students often confuse temperature with the amount of internal energy something has. Compare a match flame with a bucket of hot water. The flame is far hotter (around 800 °C against 60 °C), but you can pinch it out with wet fingers, while you'd be unwise to keep your hand in hot water for long. The flame has a tiny mass, so it holds very little energy.
+
+**Safety:** demonstrate pinching out the flame yourself, quickly and with wet fingers; don't let students try it.
+
+**Theory:** a match flame of mass about a milligram, with specific heat capacity around 2000 J kg⁻¹ K⁻¹, cooling from 800 °C to room temperature gives out less than 2 J. A bucket of 4 kg of water cooling from 60 °C to room temperature gives out about 670 kJ, hundreds of thousands of times as much.
+
+::: {.content-visible when-profile="plain"}
+:::: {.callout-tip .plain-terms collapse="true" icon="false"}
+## In plain terms
+
+**The idea.** A flame is very hot but there's hardly any of it, so it holds very little energy. Hot water is much cooler but there's a lot of it, so it holds enormous amounts of energy. Temperature isn't the same as energy.
+
+**Watch out for.** Students think a higher temperature always means more energy. It depends on the mass too.
+
+**Teaching it.** Pass a lit match quickly through a finger (you, not students!). Then ask why a bath of 60 °C water would be far more dangerous.
+
+**Some numbers.** A match flame gives out less than 2 J cooling to room temperature. A 4 kg bucket of water at 60 °C gives out about 670 kJ.
+
+[*AI has been used to help make this a readable and sensible summary for non-specialists.*]{.plain-terms-note}
+::::
+:::
+
+
+**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Candle
+
+-   Bucket of hot water (60
+
+-   C)
+
+-   Stop clock
+
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS4: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS5: {{< fa star >}}
+
+
+:::
+::::::
+:::::::
+
+### How much energy is in a candle?
+
+Which is the cheaper way to heat water, candles or the mains? Find out. Weigh a candle, use it to warm a drinks can holding a known mass of water (about 250 g) through 20 °C or so, blow it out, and weigh it again. You now know how many joules reached the water for each gram of wax burnt. Scale that up to the whole candle, look at what you paid for it, and work out the price of a kilowatt-hour of candle. It's shockingly high.
+
+The measured energy per gram will be well below the data-book figure of around 42 kJ. Challenge students to find the missing energy, and to redesign the experiment (foil shields, a lid, a lower can) to catch more of it.
+
+Useful values: specific heat capacity of water 4200 J kg⁻¹ K⁻¹, aluminium 900 J kg⁻¹ K⁻¹.
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Candle
+
+-   Calorimeter
+
+-   Aluminium foil
+
+-   Balance
+
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}}
+
+KS4: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS5: {{< fa star >}}
+
+
+:::
+::::::
+:::::::
+
+**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
+
+### Is the jam really hotter than the sponge?
+
+Bite into a hot jam pudding and the sponge is fine, but the jam takes the roof off your mouth. Is the jam hotter? Heat a tinned pudding thoroughly in boiling water, open it, and push one temperature probe into the jam and another into the sponge.
+
+To start with they're nearly the same, close to 100 °C. A minute later the sponge can be 10 °C cooler. Sponge is mostly trapped air, with little mass to store energy, while jam is dense, wet and sticky: it holds much more energy in each spoonful and stays pressed against your tongue while it gives it up. So the jam burns you for three reasons, and only one of them is temperature.
+
+Keen students can go on to find the specific heat capacity of jam electrically, as they would for water.
+
+**Safety:** open the tin carefully, away from faces: trapped steam can spray hot jam.
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Tinned steamed pudding
+
+-   Two thermometers
+
+-   Saucepan
+
+-   Tripod
+
+-   Bunsen burner
+
+-   Heat resistant mat!
+
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}}
+
+KS4: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS5: {{< fa star >}}
+
+
+:::
+::::::
+:::::::
+
+**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
+
+### Melting, boiling and evaporation
+
+### Latent heat with a kettle on a balance
+
+You can measure the latent heat of vaporisation of water with kitchen equipment. Put a half-full electric kettle on a balance that can take its mass, prop the lid open so that it doesn't cut out, and wait until it's boiling hard. Then start timing. Every second, the element delivers a known energy, and the only place for it to go is into turning water to steam, so the balance reading falls steadily. Three minutes gives a good, large change.
+
+**Theory:** $Pt = \Delta m\,L$, with the power $P$ from the label on the base (or, better, a plug-in power meter). At 1.5 kW you should lose about 40 g a minute. Polished kettles give better results than dull ones, because they radiate less. Ask whether heat losses make the answer for $L$ too big or too small.
+
+**Safety:** steam scalds. Keep hands and faces well clear of the open lid, and the lead away from the edge of the bench.
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Shiny kettle of known wattage
+
+-   Stop clock
+
+-   Top pan balance
+
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}}
+
+KS4: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS5: {{< fa star >}}
+
+
+:::
+::::::
+:::::::
+
+**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
+
+### Freezing water lifts a lid
+
+In the days of doorstep milk deliveries, milk left out on a frosty morning would freeze and push the foil top up off the bottle. Recreate it: fill a small bottle to the brim with water, cover it with foil held on tightly with a rubber band, and leave it in the freezer. The foil is pushed up into a dome as the water freezes, because ice takes up more space than the water it came from.
+
+
+**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Milk bottle
+
+-   Aluminium foil
+
+-   Rubber band or electrical tape
+
+-   Access to a freezer
+
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS4: {{< fa star >}}
+
+KS5: {{< fa star >}}
+
+
+:::
+::::::
+:::::::
+
+### Will melting ice make the glass overflow?
+
+Float an ice cube in a beaker of water, mark the water level on a paper scale on the side, and ask: when the ice melts, will the level rise, fall or stay the same? It stays the same. Floating ice displaces its own weight of water, and when it melts it becomes exactly that amount of water.
+
+Then try it in salty water: the level rises slightly as fresh ice melts into denser salt water. The link to climate change is direct: melting sea ice that's already floating barely changes sea level, but melting ice sheets on land, in Greenland and Antarctica, add water to the sea and raise it.
+
+
+**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Ice block
+
+-   Beaker of water (parallel-sided plastic container if possible)
+
+-   Ruler
+
+-   Visualiser or camera (optional)
+
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS4: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+
+:::
+::::::
+:::::::
+
+### Cooling by evaporation
+
+Put a drop of surgical spirit (or perfume) on the back of a student's hand. It feels distinctly cold as it evaporates: the fastest-moving molecules escape, and the energy they take with them comes from the skin. Wrap a thermometer bulb in cotton wool soaked in spirit and the reading falls several degrees, though the hand is more memorable.
+
+
+**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Perfume
+
+-   Surgical spirit BP
+
+-   Thermometer (optional)
+
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS4: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS5: {{< fa star >}}
+
+
+:::
+::::::
+:::::::
+
+### Regelation and the ice block
+
+Make a block of ice the size of a shoebox and rest it between two stools on some paper towels. Hang two 1 kg masses from a thin copper wire looped over it. Over an hour or so the wire cuts right through the block, but the ice freezes again above it, so the block stays in one piece. The pressure under the wire lowers the melting point of the ice, though only by a tiny amount, so it only works if the ice is already close to 0 °C. Some of the melting is simply heat from the room conducted in along the wire. The water flows round the wire and refreezes above it, giving out its latent heat, which the copper conducts back down to melt more ice below. Try it with string instead: it hardly works, because string can't conduct the heat. It's called regelation. It plays a part in how glaciers slide over rock; ice skating, it turns out, is mostly down to a thin slippery layer on the ice surface and friction heating.
+
+
+**Idea from:** *A Potpourri of Physics Teaching Ideas*, ed. Donna A. Berry (AAPT, 1987), a collection of notes from *The Physics Teacher* ("Regelation made easier").
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Block of ice
+
+-   Two 1 kg masses
+
+-   Copper wire
+
+-   Tray to catch the melted water
+
+-   Two lab stools as supports
+
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS4: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS5: {{< fa star >}}
+
+
+:::
+::::::
+:::::::
+
+
+#### Boiling warm water in a syringe
+
+Draw some warm water (50 to 60 °C) into a large plastic syringe until it's about a fifth full, push out the air, cap the nozzle firmly with your finger or a cap, and pull the plunger out sharply. The water boils vigorously even though it's nowhere near 100 °C, because the pressure above it has dropped and with it the boiling point. Push the plunger back and the boiling stops.
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Syringe
+
+-   Hot water
+
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS4: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS5: {{< fa star >}}
+
+
+:::
+::::::
+:::::::
+
+**Idea from:** a classic lecture demonstration; see [UW Physics Lecture Demos 4C30.10: Boil Water Under Reduced Pressure](https://phys-office.phys.washington.edu/lectdemo/catalog.aspx?area=4).
+
+### Colder than ice: a freezing mixture
+
+Mix crushed ice with plenty of salt and stir: the temperature drops well below 0 °C. Reaching −10 °C is easy, and with care you can approach −20 °C. Salt water freezes at a lower temperature than pure water, so the ice melts, and the energy needed to melt it comes from the mixture itself. It's why salt is spread on icy roads: salty water stays liquid well below 0 °C.
+
+
+**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Beaker
+
+-   Ice
+
+-   Salt
+
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS4: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS5: {{< fa star >}}
+
+
+:::
+::::::
+:::::::
+
+#### How much bigger is a gas?
+
+Put a small piece of dry ice into a small plastic pot with a snap-on lid (an old film canister is perfect, and you can still buy them online), snap the lid on, stand it upside down on the bench and surround it with a clear plastic screen. Wait. The dry ice sublimes straight into gas, which takes up hundreds of times more volume; the pressure builds until the lid blows off and the pot shoots up into the air.
+
+**Safety:** use only small plastic pots with push-on lids (never glass, or anything with a screw cap), handle dry ice with gloves and tongs, and keep everyone behind the screen.
+
+
+**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Small plastic pot with a snap-on lid, or a film canister
+-   Cylindrical clear plastic screen
+-   Solid carbon dioxide (dry ice)
+-   Tongs, gloves and eye protection
+
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}}
+
+KS4: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS5: {{< fa star >}}
+
+
+:::
+::::::
+:::::::
+
+#### Freezing water cracks iron
+
+Fill a small cast-iron bottle completely with water, screw its cap on tightly, and stand it in a plastic container of freezing mixture (crushed ice and salt in layers). After a while there's a sharp crack: the water has expanded as it froze and split the iron. That's why water pipes burst in winter, and why car radiators need antifreeze. A safer version: fill a small plastic bottle to the brim, cap it, and leave it in the freezer between one lesson and the next.
+
+
+**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Plastic beaker
+
+-   Cast iron flask
+
+-   Freezing mixture
+
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS4: {{< fa star >}}
+
+KS5: {{< fa star >}}
+
+
+:::
+::::::
+:::::::
+
+#### Measuring the shrinkage when ice melts
+
+Pack a conical flask with crushed melting ice and a little water, and push in a bung carrying a burette (or a long graduated tube) partly filled with light oil on top of the water. As the ice melts it contracts, and the oil level in the tube falls; read off the change in volume. Alternatively, fill the flask with water, stand it in freezing mixture, and measure the expansion as it freezes. Bottles of milk bulge in the freezer for the same reason.
+
+
+**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Burette
+
+-   Oil
+
+-   Freezing mixture
+
+-   Conical flask
+
+-   Bung
+
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS4: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+
+:::
+::::::
+:::::::
+
+#### A home-made air conditioner
+
+Ice makes a good store of 'cold', and here's how to blow it at the class. The night before, put some big drinks bottles of water in the freezer, leaving a gap at the top because water expands as it freezes. In the lesson, line them up in front of a desk fan and let students feel the breeze on each side of the bottles.
+
+Then ask how long it will last. Melting 2 kg of ice takes about 670 kJ, enough to absorb around 190 W for a whole hour. The follow-up question is a good one: does this cool the *world*? No: the freezer released even more heat into the kitchen while it was making the ice.
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Large plastic drinks bottles of frozen water
+-   Desk fan
+-   Tray to catch the condensation
+
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS4: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+
+:::
+::::::
+:::::::
+
+**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
+
+#### Fish in a freezing pond
+
+Diagrams of fish in a freezing pond show why the density of water matters. Ice is less dense than water, so it floats, and water is densest at 4 °C, so the water at the bottom stays at 4 °C. Ponds and lakes freeze from the top down, and the fish survive underneath. If ice sank, lakes, and even the oceans, would freeze from the bottom up.
+
+![Ice floats; the densest water, at 4 °C, sinks to the bottom where the fish survive.](images/freezing-pond.png){fig-align="center" width="60%" fig-alt="A pond with a layer of ice on top, cold water below, and the densest 4 °C water at the bottom with fish in it."}
+
+#### Lagging and heat loss
+
+Calculations of heating usually assume that no heat is lost, which is never true. Some energy always goes into the surroundings, so the temperature rise is less than we'd expect. Lagging helps. Plot temperature against time for two identical beakers of water being heated, one lagged and one not, and the lagged one climbs faster. Both graphs level off when the water boils.
+
+(A graph for heating a metal block would also level off, but at its melting point, not its boiling point.)
+
+## THERMAL EFFECTS AND MOLECULES
+
+**General theory for this section:** the temperature of a gas depends on the average kinetic energy of its molecules:
+
+$$\langle E_k\rangle = \frac{3}{2}kT$$ where $k = R/N_A = 1.38 \times 10^{-23}$ J K⁻¹ is the Boltzmann constant.
+
+### Brownian motion and the luminous elephant
+
+The smoke cell, where you see smoke particles jiggling about under a microscope, is an excellent way of showing the random motion of air molecules. The kinetic theory model, with ball bearings in a cylinder that you can shake, is a good simulation: shaking harder is like raising the temperature. There are also lots of analogies. Here's one!
+
+Imagine an elephant (the smoke particle) painted with luminous paint, in a dark sports hall. The hall is also full of children (the air molecules), dressed in black so that they're invisible to someone looking down through a skylight. The children run around at random, bumping into each other, the walls and the elephant.
+
+What does the watcher see? Just a glowing elephant, jiggling about as it's knocked this way and that by some invisible force.
+
+### Two jellies that blend into each other
+
+Diffusion slow enough to be homework. Set some yellow jelly in a glass dish. Make up red jelly, wait until it's only just runny so that it won't melt what's beneath, and spoon it gently over the yellow. Chill it straight away. To begin with there's a knife-edge between the colours. Take a photo each day: within a few days the edge has turned to an orange blur.
+
+Jelly is a good choice because it's mostly water, but can't flow, so there are no currents to stir it. Only the random motion of the dye molecules can mix the colours.
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Jellies
+
+-   Crystallising dish
+
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+
+:::
+::::::
+:::::::
+
+**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
+
+### A random walk with a dice
+
+Model the motion of a gas molecule being knocked about by its neighbours. On isometric (triangular) paper, every point has six directions to move, so a dice can choose one at random each step. Students take a few dozen steps each and measure how far their "molecule" ends up from where it started. Pooling the class's results shows that the average distance grows with the square root of the number of steps, not in proportion to it: the drunkard's walk, and the reason diffusion is slow.
+
+
+**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Isometric paper
+-   Dice
+-   Pencils and rulers
+
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}}
+
+KS4: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS5: {{< fa star >}}
+
+
+:::
+::::::
+:::::::
+
+### Graham's law with a porous pot
+
+A porous pot shows that light gases diffuse faster than heavy ones. Fit a bung and a glass tube into an unglazed porous pot. Fill the pot with natural gas from the gas tap, turn it upside down and dip the end of the tube into a beaker of water. Gas diffuses out through the walls of the pot faster than air diffuses in, so the pressure inside falls and water climbs the tube.
+
+Then reverse it: hold a beaker full of gas over the upright pot. Now gas diffuses *in* faster than air diffuses out, the pressure inside rises, and bubbles stream from the end of the tube in the water.
+
+**Theory:** Graham's law: the rate at which a gas diffuses is inversely proportional to the square root of its density. Methane, the main part of natural gas, is lighter than air.
+
+::: {.content-visible when-profile="plain"}
+:::: {.callout-tip .plain-terms collapse="true" icon="false"}
+## In plain terms
+
+**The idea.** Gas molecules wander through the tiny holes in the pot. Light molecules wander faster than heavy ones. Put a light gas outside, and it gets in faster than the air gets out, so the pressure inside rises and bubbles come out.
+
+**Watch out for.** Students think the gas is 'pushed' through. It's just random molecular motion, faster for light molecules.
+
+**Teaching it.** Do both versions, gas over the pot and air over the pot, and ask why the water moves one way and then the other.
+
+**Some numbers.** Methane molecules (mass 16) move about $\sqrt{29/16} \approx 1.35$ times faster than average air molecules (mass 29).
+
+[*AI has been used to help make this a readable and sensible summary for non-specialists.*]{.plain-terms-note}
+::::
+:::
+
+
+**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Porous pot
+
+-   Beaker
+
+-   Bung and tube
+
+-   Beaker of water
+
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS4: {{< fa star >}}
+
+KS5: {{< fa star >}}
+
+
+:::
+::::::
+:::::::
+
+### Seeing molecular bombardment
+
+Hang a tiny mirror (a scrap of aluminium foil) on a very fine fibre inside a bell jar, reflect a light beam off it onto the far wall of the lab, and pump out most of the air. At low pressure (below about 1000 Pa, a hundredth of atmospheric) the spot of light jiggles irregularly. With so few molecules left, the numbers hitting the two sides of the mirror at any moment are no longer equal, and the mirror is nudged randomly to and fro, a large-scale version of Brownian motion.
+
+
+**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Bell jar
+
+-   Vacuum pump
+
+-   Small mirror or piece of rigid aluminium foil
+
+-   Fine thread
+
+-   Light beam (laser pin pointer)
+
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS4: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+
+:::
+::::::
+:::::::
+
+### Camphor grains dancing on water
+
+Sprinkle a few small grains of camphor onto clean water in a glass dish on a visualiser. The camphor dissolves unevenly, lowering the surface tension around each grain by different amounts, so the grains dart about at random like molecules in a gas. As they dissolve and get smaller, they slow down, like a gas cooling.
+
+
+**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Visualiser
+-   Camphor crystals
+-   Dish of clean water
+
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS4: {{< fa star >}}
+
+KS5: {{< fa star >}}
+
+
+:::
+::::::
+:::::::
+
+### 100 ml + 100 ml = less than 200 ml
+
+Ask for the answer to 100 + 100, then prove the class wrong. Measure 100 ml of water and 100 ml of ethanol as carefully as you can, combine them in one 250 ml cylinder, stir, and read the level. About 5 ml has gone missing. Weigh everything before and after to show that no mass has been lost.
+
+If liquids were continuous, volumes would simply add. They're made of molecules, and water and ethanol molecules fit together more snugly than either kind does alone. For a model you can see, pour sand into a jar of dried peas: the sand disappears into the gaps.
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   200 ml measuring cylinder
+
+-   100 ml measuring cylinder
+
+-   Alcohol
+
+-   Water
+
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS4: {{< fa star >}}
+
+KS5: {{< fa star >}}
+
+
+:::
+::::::
+:::::::
+
+**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
+
+### Thermal effects and molecules
+
+### Gases spreading out
+
+**(a) By nose.** Release some perfume in one corner and have everyone put up a hand when the smell reaches them. A wave of hands crosses the room in a minute or two. Is that diffusion? Mainly not: molecules on their own would take hours, so draughts must be doing most of the carrying.
+
+**(b) By racing two gases.** Now take away the draughts. Clamp a long, dry glass tube level. At the same moment, plug one end with cotton wool dampened with concentrated ammonia solution and the other with cotton wool dampened with concentrated hydrochloric acid, and stopper both. The two gases creep towards each other, and where they meet they form a white ring of ammonium chloride. The ring isn't in the middle. It's nearer to the acid, because light NH₃ molecules (17) travel faster than heavy HCl ones (36.5).
+
+**(c) In a hurry.** Bring the open bottles close together and white smoke appears between them.
+
+**Safety:** concentrated ammonia and hydrochloric acid are corrosive and their fumes are toxic. Use a fume cupboard, eye protection and gloves.
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Bottle of perfume
+
+-   Concentrated solutions of ammonia and hydrochloric acid
+
+-   Metre-long glass tube
+
+-   Cotton wool
+
+-   Two retort stands, bosses and clamps
+
+-   Dropping pipettes
+
+-   Two protective saucers
+
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS4: {{< fa star >}}
+
+KS5: {{< fa star >}}
+
+
+:::
+::::::
+:::::::
+
+**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
+
+### A model damp-proof course
+
+Look for the thin dark line, a few bricks above the ground, that runs round most houses. What's it for? Model it with sugar-cube bricks. Build two little walls side by side in a shallow dish, slipping a piece of polythene under the second course of one. Add some water with food colouring and watch. In the unprotected wall the colour climbs from brick to brick; in the other it gets no further than the polythene.
+
+Sugar cubes, like bricks, are full of tiny gaps, and water is drawn up them by capillary action. The first wall will soon collapse as the sugar dissolves, which is not quite what happens to houses.
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Sugar cubes
+-   Shallow dish
+-   Strip of polythene
+-   Water and food colouring
+
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}}
+
+KS4: {{< fa star >}}
+
+KS5: {{< fa star >}}
+
+
+:::
+::::::
+:::::::
+
+**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
+
+### Listening to the difference: marbles, peas, sand and water
+
+Have four clear plastic containers three-quarters full of marbles, dried peas, sand and water, and one empty one. Pour each in turn slowly into the empty container. The marbles clatter one by one, the peas patter, the sand hisses and sounds almost continuous, and the water just flows.
+
+**Theory:** The sand is still made of separate grains, but there are so many, and they're so small, that it behaves almost like a liquid. Water is just the same idea taken much further: it's made of particles far too small and numerous to hear, so it sounds and looks perfectly smooth.
+
+::: {.content-visible when-profile="plain"}
+:::: {.callout-tip .plain-terms collapse="true" icon="false"}
+## In plain terms
+
+**The idea.** Things that look smooth and continuous, like water, can still be made of separate particles. The sand shows the in-between stage: it's grainy, but it already pours like a liquid.
+
+**Watch out for.** Students think 'made of particles' must mean 'lumpy'. Particles small enough and numerous enough behave like a smooth fluid.
+
+**Teaching it.** Close your eyes and listen to each pour. Ask what would happen with flour, and then with something whose particles are a billion times smaller.
+
+**Some numbers.** A grain of sand is about 0.5 mm across; a water molecule is about 0.3 nm, more than a million times smaller.
+
+[*AI has been used to help make this a readable and sensible summary for non-specialists.*]{.plain-terms-note}
+::::
+:::
+
+**Safety:** Use plastic containers: the marbles can break glass.
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Five clear plastic containers
+-   Marbles
+-   Dried peas
+-   Dry sand
+-   Water
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS4: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS5: {{< fa star >}} {{< fa star >}}
+:::
+::::::
+:::::::
+
+**Adapted from:** *Nuffield Physics: Guide to Experiments I* (Nuffield Foundation), experiment 62.
+
+### A solid made of students
+
+Students stand in a regular grid, arms stretched out to hold their neighbours' shoulders. Start at 'absolute zero': everyone still. Then 'warm up' the solid: everyone jiggles on the spot, a little at first, then more. Keep raising the 'temperature' until the grid can no longer hold together and the solid 'melts'. For a liquid, they let go, fold their arms and keep moving about close together as a crowd.
+
+**Theory:** In a solid the particles vibrate about fixed positions, held by the bonds between them. Heating makes the vibrations bigger until the bonds can no longer keep the particles in place and the structure breaks up into a liquid, where the particles are still close together but can move past each other.
+
+::: {.content-visible when-profile="plain"}
+:::: {.callout-tip .plain-terms collapse="true" icon="false"}
+## In plain terms
+
+**The idea.** Heating a solid makes its particles shake harder. Shake them hard enough and they break free of their places: the solid melts into a liquid.
+
+**Watch out for.** Students think particles in a solid are completely still. They vibrate all the time; heating makes them vibrate more.
+
+**Teaching it.** Ask the class what changes and what stays the same when the solid melts. Then try 'evaporation': one student escapes from the edge of the crowd.
+
+**Some numbers.** At room temperature the atoms in a metal vibrate about $10^{13}$ times a second.
+
+[*AI has been used to help make this a readable and sensible summary for non-specialists.*]{.plain-terms-note}
+::::
+:::
+
+**Safety:** Keep the jiggling gentle and the space clear of furniture.
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   A clear space
+-   A class of students
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS4: {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS5: {{< fa star >}}
+:::
+::::::
+:::::::
+
+**Adapted from:** *Nuffield Physics: Guide to Experiments IV* (Nuffield Foundation), experiment 69.
+
+### Sparks make clouds in a jet of steam
+
+Boil water in a flask connected by a long rubber tube to a glass jet a metre or so from the Bunsen, so the steam comes out of the jet into the room. Throw a shadow of the steam jet onto the wall with a bright, compact lamp. Then set up two wire electrodes, about 5 mm apart, just above the jet and run a stream of small sparks from a Van de Graaff or induction coil through it. The shadow suddenly grows much darker as the cloud thickens.
+
+**Theory:** Steam cooling as it leaves the jet is supersaturated: it would like to condense but needs something to condense onto. The sparks make ions, which act as condensation nuclei, so many more droplets form. The same physics makes the tracks in a cloud chamber.
+
+::: {.content-visible when-profile="plain"}
+:::: {.callout-tip .plain-terms collapse="true" icon="false"}
+## In plain terms
+
+**The idea.** Water vapour needs a speck to condense onto before it can form a droplet. Sparks make charged particles that do this job, so the cloud suddenly gets thicker.
+
+**Watch out for.** Students think the visible 'steam' is the gas. The cloud is tiny water droplets; the gas itself is invisible.
+
+**Teaching it.** Show the shadow first, then switch the sparks on and off. Link it to cloud chambers and to how real clouds form on dust.
+
+**Some numbers.** Cloud droplets are about 0.01 mm across; it takes around a million of them to make one raindrop.
+
+[*AI has been used to help make this a readable and sensible summary for non-specialists.*]{.plain-terms-note}
+::::
+:::
+
+**Safety:** Hot steam scalds. Clamp everything firmly and keep the jet pointing away from people.
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   500 ml flask with bung and glass tube
+-   1.5 m of rubber tubing and a glass jet
+-   Bunsen, tripod and gauze
+-   Clamp stands
+-   Compact bright lamp
+-   Two wire electrodes
+-   Van de Graaff generator or induction coil
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}} {{< fa star >}}
+
+KS4: {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+:::
+::::::
+:::::::
+
+**Adapted from:** *Nuffield Physics: Guide to Experiments I* (Nuffield Foundation), experiment 79b.
+
+## MISCELLANEOUS HEAT
+
+### At what temperature does paper burn?
+
+Ray Bradbury called his novel *Fahrenheit 451* after the temperature at which paper supposedly catches fire (about 233 °C). Test it: heat a strip of paper slowly with a thermocouple probe touching it and record the temperature at which it starts to char and then ignite. Do it outside or in a fume cupboard.
+
+
+**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   needed:
+
+-   Temperature probe
+
+-   Paper
+
+-   Metal plate
+
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS4: {{< fa star >}}
+
+KS5: {{< fa star >}}
+
+
+:::
+::::::
+:::::::
+
+### Galileo's thermometer
+
+A beautiful (if fairly expensive) demonstration of density and floating. Glass bulbs of coloured liquid float in a tall cylinder of clear liquid with almost the same density. Each bulb has a slightly different mass, set by a little metal tag. As the liquid warms up, it expands and becomes less dense, so the upthrust on the bulbs falls and they sink one by one. When it's cold, more bulbs float at the top. The lowest of the floating bulbs shows the temperature.
+
+You can make your own with small Christmas tree baubles (about 1 cm across), loaded with plasticine so that they only just float in a tall beaker of water. Warm the water gently and they sink.
+
+**Idea from:** the thermometers of the Accademia del Cimento, Florence (17th century).
+
+### Heat and vibrations: an iron rod on dry ice
+
+Rest one end of an iron rod on a piece of dry ice and the other on the bench. Give it a nudge and it squeals with a high-pitched note: the bit touching the dry ice turns it to gas, which lifts the rod slightly, it falls back, and so on. A baking tray of gravy on a hot cooker ring can do the same thing, though the frequency is too low to hear.
+
+### Boiling water in a paper cup
+
+Half-fill a paper cup (or a paper bag) with water and heat it over a Bunsen or on a tripod. The water boils, but the paper doesn't burn, at least below the water line. While there's water in contact with it, the paper can't get much above 100 °C, which is far below the temperature at which paper ignites.
+
+
+**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Bunsen burner
+
+-   Paper cup and paper bag
+
+-   Heat resistant mat
+
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS4: {{< fa star >}}
+
+KS5: {{< fa star >}}
+
+
+:::
+::::::
+:::::::
+
+### A rubber band that shrinks when heated
+
+Almost everything expands when it's heated. Rubber under tension doesn't. Hang a mass from a long rubber band inside a wide glass tube, so that you can surround it with a water bath, and set up a pointer against a scale. Warm the water and the mass goes *up*. Plot length against temperature, and repeat with a different load.
+
+A bigger effect needs a longer band, so join a few together. A tangle of long molecules has been pulled straight by the load, and the hotter they are, the harder they jostle to tangle up again (there's more about this in the elasticity chapter).
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Long thin rubber band
+
+-   Glass tube (diameter 5 cm length 0.5 m)
+
+-   Tall beaker
+
+-   Bung
+
+-   Bunsen burner
+
+-   Tripod
+
+-   Heat-resistant mat
+
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}}
+
+KS4: {{< fa star >}}
+
+KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+
+:::
+::::::
+:::::::
+
+**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
+
+#### Clouds in a bell jar
+
+See *A cloud in a bottle* in the Gas Laws chapter. It works just as well in a bell jar or a flask: warming the vessel first helps the water evaporate, and without a puff of smoke hardly any cloud forms.
+
+### Toys that change colour
+
+Mugs, bath toys and spoons printed with thermochromic ink change colour when they get hot, and you can buy sheets of thermochromic film that show the warm print left by your hand. There are dinosaurs that change from brown to green when warmed, and little plastic dogs with a red "poorly paw" that appears in icy water. Rub the paw to "make it better", it warms up, and the red mark disappears!
+
+### Cooling a stretched rubber band
+
+Hang a rubber band with slotted masses on the bottom so it's well stretched, then spray short sections of it with freezer spray. Compare the cooled sections with the warm ones: the cold rubber is stiffer, and behaves differently when the load is changed, which ties in with the entropy explanation of rubber elasticity.
+
+
+**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Rubber band
+
+-   Slotted masses
+
+-   Freezer spray
+
+-   Retort stand, boss and clamp
+
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}}
+
+KS4: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+
+:::
+::::::
+:::::::
+
+### Measuring cloudiness with an LDR
+
+A model of monitoring river pollution. Each group has a large beaker of clear water, a low-voltage lamp on one side and a light-dependent resistor (LDR) connected to a meter on the other. They add milk a drop at a time and record the LDR's resistance. It doesn't take much milk to cut the light dramatically, just as silt makes a river cloudy. Plotting a calibration graph lets them find the milk concentration in an unknown sample, which makes a good assessed investigation. Milk is far less messy than mud.
+
+
+**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Light dependent resistor and ohm meter
+
+-   Calibration graph
+
+-   Beaker of water
+
+-   Milk and dropper
+
+-   Low voltage power supply
+
+-   Bulb
+
+-   Leads
+
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}}
+
+KS4: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS5: {{< fa star >}}
+
+
+:::
+::::::
+:::::::
+
+### Big ears and cooling
+
+Show how surface area affects cooling with three cups: one plain, one with "ears" of aluminium foil sticking out from the sides, and one with the same ears folded flat against the cup. Fill them all with hot water and record how fast each cools. Painting the ears black helps further. Elephants' ears, the fins on an air-cooled motorbike engine and the heat sinks in computers all work the same way.
+
+Animals show the opposite effect too: an Arctic fox has small ears that lose little heat, while the desert fennec fox has enormous ones.
+
+
+**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Three cups or mugs
+
+-   Aluminium foil
+
+-   Thermometers
+
+-   Hot water
+
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS4: {{< fa star >}}
+
+KS5: {{< fa star >}}
+
+
+:::
+::::::
+:::::::
+
+### Why polystyrene feels warm
+
+Polystyrene, like carpet, is a very poor conductor. Touch a block of polystyrene and a block of metal that have been in the same room for hours: the polystyrene feels warm and the metal cold, though they're at the same temperature. The metal conducts heat away from your skin quickly, so your skin cools; the polystyrene hardly takes any heat at all.
+
+To show it with numbers, stand identical beakers of hot water on a slab of polystyrene and a slab of metal, and compare how fast they cool.
+
+::: {.content-visible when-profile="plain"}
+:::: {.callout-tip .plain-terms collapse="true" icon="false"}
+## In plain terms
+
+**The idea.** Polystyrene and metal in the same room are at the same temperature. But metal carries heat away from your skin quickly, so your skin cools and the metal feels cold. Polystyrene barely conducts, so it feels warm.
+
+**Watch out for.** Students think materials have their own temperatures. Everything in a room ends up at room temperature.
+
+**Teaching it.** Let students touch both, then measure them with a thermometer: the same temperature.
+
+**Some numbers.** Polystyrene conducts heat about 1500 times worse than steel.
+
+[*AI has been used to help make this a readable and sensible summary for non-specialists.*]{.plain-terms-note}
+::::
+:::
+
+
+**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Slab of polystyrene foam
+
+-   Large slab of metal the same size as the polystyrene if possible
+
+-   Thermometers
+
+-   Beakers
+
+-   Stopclock
+
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS4: {{< fa star >}}
+
+KS5: {{< fa star >}}
+
+
+:::
+::::::
+:::::::
+
+### Entropy increase
+
+Entropy, or disorder, always increases. Play a video of a pile of blocks being knocked over backwards: everyone can tell it's backwards, because the blocks leaping back into a neat stack would mean disorder decreasing. Link it to the likely fate of the Universe: everything eventually spread out at the same lukewarm temperature, with no hot spots left.
+
+### Absolute zero
+
+One of the laws of thermodynamics says you can never quite reach absolute zero (−273.15 °C). It gets harder and harder to remove energy as the temperature drops. It's like going down an escalator whose steps get smaller and smaller towards the bottom, and never end.
+
+### Why penguins huddle
+
+Heat seven or eight test tubes of water to the same temperature in a water bath, then stand one on its own in a rack and bunch the rest together, held with a rubber band. Record the temperature of the lone tube and of one in the middle of the bundle. The lone tube cools much faster, because all of its surface is exposed; the middle tube is surrounded by warm neighbours. Penguins, and many other animals, huddle for the same reason.
+
+For an extension, fill balloons with hot water, put a temperature probe in each, and compare: (a) round balloons of different sizes; (b) round and sausage-shaped balloons holding the same mass of water; (c) identical balloons, one in air and one in a bucket of room-temperature water.
+
+
+**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Test tubes with little or no flange at the top
+
+-   Water bath
+
+-   Thermometers
+
+-   Suitable method of holding a group of test tubes
+
+-   Various balloons
+
+-   Bucket
+
+-   Thermometer probe
+
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS4: {{< fa star >}}
+
+KS5: {{< fa star >}}
+
+
+:::
+::::::
+:::::::
+
+### Turning work into heating
+
+Two quick ways to show mechanical work heating things up:
+
+(a) Saw through a metal bolt, then drop the hot pieces into a small plastic beaker of water and measure the temperature rise. Feel the hacksaw blade too.
+
+(b) Hammer a lump of lead hard on an anvil several times and measure its temperature rise with a thermocouple.
+
+
+**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Lead
+
+-   Hammer
+
+-   Hacksaw
+
+-   Plastic beaker of water
+
+-   Bolt
+
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}}
+
+KS4: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS5: {{< fa star >}}
+
+
+:::
+::::::
+:::::::
+
+### A bin-bag hot air balloon
+
+The thinnest, biggest bin bag you can find makes a respectable hot air balloon. Tape a loop of fine wire round the opening to hold it apart, support the bag upright, and fill it from below with a hairdryer on its hottest setting. When you feel it tugging, let go and it sails to the ceiling.
+
+Students can work out whether it ought to fly. A 100-litre bag holds about 120 g of air at 20 °C. Warm that to 60 °C and about 15 g of it is pushed out, so bag, tape and wire together must come to less than 15 g. There's no need for a candle underneath: hairdryers don't set fire to polythene.
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Large plastic bag (bin liner)
+
+-   Wire
+
+-   Hair dryer
+
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+
+:::
+::::::
+:::::::
+
+**Idea from:** *Physics Ideas and Experiments*, compiled by Randal Henly (ASE, 2006), a collection of notes from *School Science Review* (note by Alan Ward).
+
+### Floating bubbles
+
+Which lasts longer, a drop of water on a hot plate or on a *very* hot plate? Use a gas ring to heat a thick metal plate, about 10 cm across, evenly all over. Flick drops of water on as it warms up. At first they sizzle and vanish in a second or so. Then, somewhere around 200 °C, their behaviour flips: they gather into silvery beads that skate about for a minute or more.
+
+A bead that hot is riding on its own steam. The layer of vapour beneath it is thin, but it's a very poor conductor, so heat gets into the drop only slowly. Feed the drop from a pipette and it grows into a wobbling disc a couple of centimetres wide. Let the plate cool, and at some point the film collapses and the whole disc boils away in an instant.
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Gas burner
+
+-   Dropper
+
+-   Metal plate
+
+-   Visualiser or camera, if available
+
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS4: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+
+:::
+::::::
+:::::::
+
+**Idea from:** Johann Gottlob Leidenfrost (1756).
+
+### Heat-sensitive mat - liquid crystals
+
+Heat-sensitive mats, with a layer of liquid crystals under clear plastic, are sold in gift shops. Put a mug of hot drink on one, or just lay your hand on it, for some lovely colours. Students can compare how warm their hands are from the colours they make.
+
+### A fridge made of two clay pots
+
+The zeer pot, or pot-in-pot cooler, keeps food cool with no electricity at all. A glazed clay pot sits inside a larger unglazed, porous one, with the gap between them packed with wet sand, and a damp cloth over the top. Water seeps through the outer pot and evaporates from its surface; evaporation removes the most energetic water molecules, so the outer pot, the sand and the inner pot all cool. Food inside can stay many degrees below the air temperature.
+
+![Inside a zeer pot.](images/zeer-pot.png){fig-align="center" width="60%" fig-alt="Cross-section of a small pot inside a larger one with wet sand between them and water evaporating from the outside."}
+
+It works best in hot, dry air, where evaporation is fast, which is exactly where it's most needed. Students can build a small one with plant pots and compare the temperature inside with a control pot kept dry.
+
+::: {.content-visible when-profile="plain"}
+:::: {.callout-tip .plain-terms collapse="true" icon="false"}
+## In plain terms
+
+**The idea.** Water seeping through the outer pot evaporates. The fastest-moving water molecules escape, so the ones left behind are slower: cooler. That cools the pot and the food inside, with no electricity at all.
+
+**Watch out for.** Students think evaporation needs heating. It happens at any temperature, and it cools whatever is left behind.
+
+**Teaching it.** Make a zeer pot with two flowerpots and wet sand. Compare the temperature inside with the room.
+
+**Some numbers.** In dry, hot air, a zeer pot can keep food 10 °C or more below the outside temperature.
+
+[*AI has been used to help make this a readable and sensible summary for non-specialists.*]{.plain-terms-note}
+::::
+:::
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Two clay plant pots of different sizes
+-   Sand
+-   Water
+-   Thermometers
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS4: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}}
+:::
+::::::
+:::::::
+
+**See also:** [Wikipedia: pot-in-pot refrigerator](https://en.wikipedia.org/wiki/Pot-in-pot_refrigerator).
+
+### How hot is a red-hot nail?
+
+Heat an iron nail (held in tongs) in a roaring Bunsen flame until it glows, then drop it straight into 50 cm³ of water in an insulated cup and record the temperature rise. Using the specific heat capacities of iron and water, students calculate the nail's starting temperature.
+
+**Theory:** Energy lost by the nail = energy gained by the water: $m_n c_{\text{iron}}(T - T_f) = m_w c_{\text{water}}(T_f - T_0)$. Results around 700-800 °C are typical, matching the colour of the glow.
+
+::: {.content-visible when-profile="plain"}
+:::: {.callout-tip .plain-terms collapse="true" icon="false"}
+## In plain terms
+
+**The idea.** The hot nail gives its energy to the water until they reach the same temperature. Measure how much the water warms up, and you can work back to how hot the nail must have been.
+
+**Watch out for.** Students forget that the nail's own temperature drop is huge, while the water's rise is small.
+
+**Teaching it.** Ask students to estimate the temperature from the glow first. Then calculate it.
+
+**Some numbers.** A 10 g iron nail dropped into 50 g of water warms it by about 15 °C if it started at about 700 °C.
+
+[*AI has been used to help make this a readable and sensible summary for non-specialists.*]{.plain-terms-note}
+::::
+:::
+
+**Safety:** Galvanised nails give off zinc fumes. Tongs stay hot.
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Steel or iron nail (not galvanised)
+-   Tongs
+-   Bunsen burner
+-   Polystyrene cup
+-   Thermometer
+-   Balance
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}}
+
+KS4: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+:::
+::::::
+:::::::
+
+**Idea from:** [Simon Poliakoff, teachphysics.org](https://www.teachphysics.org/home/thermal-and-matter-ideas).
+
+
+### Cooking an egg in a paper pan
+
+Fold the edges of a sheet of A4 paper up to make a shallow tray, set it on a gauze on a tripod, and crack an egg into it so that the egg covers the whole base. Heat it from below with a moderate blue Bunsen flame. The egg fries, and the paper under it doesn't burn.
+
+The egg is mostly water, which has a high specific heat capacity and can't get much above 100 °C while it's still wet, so it keeps the paper below the temperature at which paper catches fire (well over 200 °C). Any part of the paper not covered by egg chars almost at once, which makes the point nicely.
+
+**Safety:** teacher demonstration; nothing cooked in the lab should be eaten.
+
+::: {.content-visible when-profile="plain"}
+:::: {.callout-tip .plain-terms collapse="true" icon="false"}
+## In plain terms
+
+**The idea.** Water can't get much hotter than 100 °C while it's liquid. The egg is mostly water, so it keeps the paper beneath it below about 100 °C, far below the temperature at which paper burns.
+
+**Watch out for.** Students think paper always burns in a flame. Paper with water on it can't get hot enough.
+
+**Teaching it.** Heat an empty paper tray first (it chars), then the one with the egg.
+
+**Some numbers.** Paper ignites at about 230 °C, more than twice the boiling point of water.
+
+[*AI has been used to help make this a readable and sensible summary for non-specialists.*]{.plain-terms-note}
+::::
+:::
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   A4 paper
+-   Tripod and gauze
+-   Bunsen burner
+-   Egg
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS4: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS5: {{< fa star >}} {{< fa star >}}
+:::
+::::::
+:::::::
+
+**Idea from:** Jenny Daly, via [Simon Poliakoff, teachphysics.org](https://www.teachphysics.org/home/thermal-and-matter-ideas).
+
+### Water that freezes when you tap it
+
+Cool an unopened plastic bottle of pure, still water to about −8 °C, either in a freezer (time it carefully beforehand: too long and it simply freezes) or in a bath of ice and salt. With luck, it is still liquid. Take it out and bang it sharply on the bench: a wave of white ice shoots through the bottle in a couple of seconds.
+
+Very clean water with nothing for crystals to start growing on can be cooled below 0 °C without freezing: it is supercooled. The knock creates tiny bubbles that act as nucleation sites. As the ice forms, latent heat is released, which warms the slushy mixture back up to 0 °C, so the bottle doesn't freeze solid.
+
+::: {.content-visible when-profile="plain"}
+:::: {.callout-tip .plain-terms collapse="true" icon="false"}
+## In plain terms
+
+**The idea.** Very pure, still water can stay liquid below 0 °C because nothing starts the crystals off. A tap gives the crystals a starting point, and the ice spreads through the bottle in seconds.
+
+**Watch out for.** Students think water always freezes at 0 °C. It needs somewhere to start.
+
+**Teaching it.** Practise first, because freezer timings vary. Then bang the bottle in front of the class.
+
+**Some numbers.** As the water freezes, it releases latent heat and warms itself back up to 0 °C.
+
+[*AI has been used to help make this a readable and sensible summary for non-specialists.*]{.plain-terms-note}
+::::
+:::
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Bottles of purified water
+-   Freezer or ice and salt
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS4: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}}
+:::
+::::::
+:::::::
+
+**See also:** [Steve Spangler: instant freeze](https://stevespangler.com/experiments/instant-freeze-soda-ice/).
+
+### Making water boil by cooling it
+
+Boil a little water in a round-bottomed flask, take it off the heat, and seal it with a bung while it's still steaming. Turn the flask upside down and pour cold water over it (or hold ice against it). The water inside starts to boil again, even though it's now well below 100 °C.
+
+![Cooling the steam lowers the pressure, and the water boils again.](images/reboiling-flask.png){fig-align="center" width="45%" fig-alt="An upside-down sealed flask of water bubbling as cold water is poured over it."}
+
+**Theory:** cooling the flask condenses some of the steam inside, lowering the pressure above the water, and the boiling point of water falls as the pressure falls.
+
+**Safety:** inspect the flask for cracks, use safety screens and beware of steam. A bung with a short tube closed by a clip is safer, because you can close the clip rather than forcing a bung into a steaming flask.
+
+::: {.content-visible when-profile="plain"}
+:::: {.callout-tip .plain-terms collapse="true" icon="false"}
+## In plain terms
+
+**The idea.** Boiling point depends on pressure. Cooling the flask condenses some of the steam inside, which lowers the pressure, so the water starts to boil again even though it's cooler.
+
+**Watch out for.** Students think boiling always means very hot. Water can boil at room temperature if the pressure is low enough.
+
+**Teaching it.** Ask students what will happen when you pour cold water over the flask. Most predict the bubbling will stop.
+
+**Some numbers.** At a pressure of 0.3 atmospheres, water boils at about 70 °C.
+
+[*AI has been used to help make this a readable and sensible summary for non-specialists.*]{.plain-terms-note}
+::::
+:::
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Round-bottomed flask (check for cracks)
+-   Bung with a clip-closed tube
+-   Heat source
+-   Cold water or ice
+-   Safety screens
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}}
+
+KS4: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+:::
+::::::
+:::::::
+
+**Idea from:** Keith Gibbs; Julien Sprott, *Physics Demonstrations*. More: [Showing Physics 18.5: boiling by cooling](https://interactivetextbooks.tudelft.nl/showthephysics/).
+
+### Feel a rubber band get warm
+
+Stretch a wide rubber band quickly against your lip and it feels warm; let it contract and it feels cool. It's in the Elasticity chapter (*A rubber band on your lip*).
+
+### The Trevelyan rocker
+
+Heat a small brass or copper rocker with a grooved base and lay it on a cool lead block. It rocks rapidly by itself, often humming audibly, for several minutes.
+
+**Theory:** Where the hot rocker touches the lead, the lead expands suddenly, tipping the rocker onto its other edge, which then heats and expands the lead there. The rocking is driven by thermal expansion.
+
+::: {.content-visible when-profile="plain"}
+:::: {.callout-tip .plain-terms collapse="true" icon="false"}
+## In plain terms
+
+**The idea.** The hot rocker touches the lead and the lead expands suddenly at that point, tipping the rocker onto its other edge. That edge then heats the lead there, and so on, and the rocker keeps rocking.
+
+**Watch out for.** Students think the rocker is moved by the heat 'pushing' it. It's the cold lead expanding underneath.
+
+**Teaching it.** Heat the rocker, place it on the lead and listen. Ask what's moving.
+
+**Some numbers.** Lead expands more than twice as much as iron for each degree, and it's soft and a poor conductor, so the heat stays where the rocker touches.
+
+[*AI has been used to help make this a readable and sensible summary for non-specialists.*]{.plain-terms-note}
+::::
+:::
+
+**Safety:** Wash hands after handling lead.
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Trevelyan rocker
+-   Lead block
+-   Bunsen burner
+-   Tongs
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}} {{< fa star >}}
+
+KS4: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+:::
+::::::
+:::::::
+
+**Idea from:** @sutton1938, demonstration H-24.
+
+### Prince Rupert's drops
+
+Glass drops made by dripping molten glass into cold water can survive a hammer blow on the round head, but snap the thin tail and the whole drop explodes into powder.
+
+**Theory:** The outside cools and solidifies first; as the inside cools and shrinks, it pulls the outer layer into strong compression, which resists cracks. Breaking the tail releases the stored strain energy at once. Toughened glass in car windows uses the same idea.
+
+::: {.content-visible when-profile="plain"}
+:::: {.callout-tip .plain-terms collapse="true" icon="false"}
+## In plain terms
+
+**The idea.** When the drop is made, the outside cools first and goes hard. As the inside cools, it shrinks, pulling the outside into a strong squeeze. That squeeze stops cracks starting, so the head is very tough. Break the tail and the stored energy is released all at once.
+
+**Watch out for.** Students think glass is always fragile. It can be very tough if it's under compression.
+
+**Teaching it.** Show the video (they're best on video for safety). Then link it to toughened glass in car windows.
+
+**Some numbers.** The compressive stress in the surface of a Prince Rupert's drop is about 700 MPa, much higher than in ordinary glass.
+
+[*AI has been used to help make this a readable and sensible summary for non-specialists.*]{.plain-terms-note}
+::::
+:::
+
+**Safety:** Wrap the drop in cloth or enclose it; wear eye protection.
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Prince Rupert's drops (available to buy)
+-   Cloth bag or clear container
+-   Hammer or pliers
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}} {{< fa star >}}
+
+KS4: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+:::
+::::::
+:::::::
+
+**Idea from:** @sutton1938, demonstration H-26.
+
+### The pulse glass (hand boiler)
+
+Hold one bulb of a 'hand boiler' toy in your hand: the coloured liquid bubbles furiously up into the other bulb.
+
+**Theory:** There is no air inside, only the liquid and its vapour. The warmth of your hand raises the vapour pressure in that bulb, which pushes the liquid across. It looks like boiling, but the liquid is barely above room temperature.
+
+::: {.content-visible when-profile="plain"}
+:::: {.callout-tip .plain-terms collapse="true" icon="false"}
+## In plain terms
+
+**The idea.** The bulbs contain only liquid and its vapour, no air. Your hand warms one bulb slightly, which raises the vapour pressure there and pushes the liquid into the other bulb. It looks like boiling, but the liquid is barely warm.
+
+**Watch out for.** Students think it shows how 'hot' they are. Anyone's hand works; it's the difference between the two bulbs that matters.
+
+**Teaching it.** Let students hold it, then explain. Ask what would happen in a fridge.
+
+**Some numbers.** A warming of only a few degrees raises the vapour pressure enough to drive the liquid across.
+
+[*AI has been used to help make this a readable and sensible summary for non-specialists.*]{.plain-terms-note}
+::::
+:::
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Hand boiler (pulse glass) toy
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS4: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+:::
+::::::
+:::::::
+
+**Idea from:** @sutton1938, demonstration H-72.
+
+### A model geyser
+
+A tall metal tube full of water, heated at the bottom, will erupt every few minutes, throwing water high into the air before refilling from a catch basin around the top.
+
+**Theory:** Water at the bottom is under extra pressure from the column above, so it can get above 100 °C without boiling. When some of it finally boils, the steam pushes water out of the top, the pressure drops, and the superheated water flashes into steam all at once.
+
+::: {.content-visible when-profile="plain"}
+:::: {.callout-tip .plain-terms collapse="true" icon="false"}
+## In plain terms
+
+**The idea.** Water at the bottom of a tall tube is under the weight of the water above it, so it can get hotter than 100 °C without boiling. When it finally boils, steam pushes water out, the pressure drops, and all the hot water flashes into steam at once.
+
+**Watch out for.** Students think geysers are 'pressure cookers' with a valve. They're more like a cycle of build-up and sudden release.
+
+**Teaching it.** Show a video of Old Faithful first, then the model.
+
+**Some numbers.** At the bottom of a 2 m column of water, the pressure is about 1.2 atmospheres, raising the boiling point to about 105 °C.
+
+[*AI has been used to help make this a readable and sensible summary for non-specialists.*]{.plain-terms-note}
+::::
+:::
+
+**Safety:** A real model throws scalding water; only build one with a full risk assessment.
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Video of a model or real geyser (building one is a major project)
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS4: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+:::
+::::::
+:::::::
+
+**Idea from:** @sutton1938, demonstration H-79.
+
+### Starting a fire with ice
+
+Freeze boiled (so bubble-free) water in two shallow, curved dishes to make two plano-convex lenses of ice, put them flat sides together, and use the lens to focus sunlight on a match head or black paper.
+
+**Theory:** Infrared and visible radiation pass through ice and are focused, while the ice stays frozen because it absorbs little of the energy. A great paradox to discuss.
+
+::: {.content-visible when-profile="plain"}
+:::: {.callout-tip .plain-terms collapse="true" icon="false"}
+## In plain terms
+
+**The idea.** Ice is clear, so it lets light and infrared through and can be shaped into a lens. The lens focuses sunlight to a small hot spot, while the ice itself absorbs very little of the energy and stays frozen.
+
+**Watch out for.** Students think ice can't make anything hot. A lens works because of its shape, not its temperature.
+
+**Teaching it.** Show it outside on a sunny day. Ask how the ice stays frozen while the paper burns.
+
+**Some numbers.** A 10 cm-diameter ice lens can collect about 8 W of sunlight and focus it onto a spot a few millimetres across.
+
+[*AI has been used to help make this a readable and sensible summary for non-specialists.*]{.plain-terms-note}
+::::
+:::
+
+**Safety:** Supervise fire-starting; have water ready.
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Two shallow watch glasses or curved bowls
+-   Boiled, cooled water
+-   Freezer
+-   Sunlight
+-   Black paper or match
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS4: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}}
+:::
+::::::
+:::::::
+
+**Idea from:** @sutton1938, demonstration H-152.
+
+### Heating lead shot by tipping it
+
+Seal a kilogram or two of lead shot in a long cardboard tube. Measure its temperature, invert the tube 100 times so that the shot falls the length of the tube each time, and measure the temperature again.
+
+**Theory:** Each fall converts $mgh$ of gravitational potential energy into internal energy. Comparing $100\,mgh$ with $mc\Delta T$ gives a reasonable value for the specific heat capacity of lead, or a check on the conservation of energy.
+
+::: {.content-visible when-profile="plain"}
+:::: {.callout-tip .plain-terms collapse="true" icon="false"}
+## In plain terms
+
+**The idea.** Each time the shot falls the length of the tube, its potential energy turns into heat as it hits the bottom. After a hundred falls, the shot is measurably warmer.
+
+**Watch out for.** Students think the shot warms up because of friction with the tube. It's mainly the impact at the bottom.
+
+**Teaching it.** Let students take turns inverting the tube and keeping count. Then do the calculation together.
+
+**Some numbers.** 100 falls of 1 m give $100 \times 9.8 \times 1 = 980$ J per kilogram. For lead ($c = 130$ J/kg K), that's a rise of about 7.5 °C.
+
+[*AI has been used to help make this a readable and sensible summary for non-specialists.*]{.plain-terms-note}
+::::
+:::
+
+**Safety:** Wash hands after handling lead.
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Long sturdy cardboard tube with end caps
+-   1-2 kg lead shot (or copper shot)
+-   Digital thermometer
+-   Metre rule
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}} {{< fa star >}}
+
+KS4: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+:::
+::::::
+:::::::
+
+**Idea from:** @sutton1938, demonstration H-176.
+
+### How does the drinking bird work?
+
+The drinking bird toy is two glass bulbs joined by a tube and partly filled with a very volatile liquid, pivoted on legs, with a felt-covered head. Keep the beak dipped in water and the bird bobs down to "drink" over and over again. Is it perpetual motion? Let students watch it for a while and argue about it, then try to explain it step by step.
+
+![The drinking bird: a heat engine that runs on evaporation.](images/drinking-bird.png){fig-align="center" width="80%" fig-alt="Two pictures of a drinking bird: upright with liquid rising up its neck, and tipped over with its beak in the water."}
+
+Now test the explanation:
+
+-   **Warm the bottom instead of cooling the top.** Sit the body of a dry bird in a dish of warm water. It starts to dip with a completely dry head. What matters is the temperature *difference*.
+-   **Change the drink.** Alcohol evaporates more readily than water, so the bird speeds up.
+-   **Stop the evaporation.** Put a bell jar over it. The air inside becomes saturated and the bird slows to a halt.
+
+**Theory:** Water evaporating from the wet felt cools the head, so the vapour pressure in the head falls below that in the warmer body. The higher pressure in the body pushes liquid up the tube, raising the centre of gravity above and in front of the pivot, so the bird tips forward. When tipped, the bottom of the tube comes clear of the liquid, the vapour pressures equalise, the liquid runs back and the bird swings upright. It is a heat engine running on the temperature difference made by evaporation, so it slows or stops in humid air.
+
+::: {.content-visible when-profile="plain"}
+:::: {.callout-tip .plain-terms collapse="true" icon="false"}
+## In plain terms
+
+**The idea.** Water evaporating from the felt cools the bird's head. The vapour pressure in the head drops, and the warmer body's higher pressure pushes liquid up the neck. The bird becomes top-heavy and tips over, then the liquid runs back and it bobs up again.
+
+**Watch out for.** Students think it's a perpetual motion machine. It's a heat engine, running on the difference between the wet head and the warmer room.
+
+**Teaching it.** Let students watch it for a while and try to explain it step by step. Then ask what would happen in humid air.
+
+**Some numbers.** A drinking bird works on a temperature difference of only a few degrees.
+
+[*AI has been used to help make this a readable and sensible summary for non-specialists.*]{.plain-terms-note}
+::::
+:::
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Drinking bird toy
+-   Glass of water
+-   Dish of warm water
+-   Meths (optional; keep it away from flames)
+-   Bell jar (optional)
+
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS4: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+:::
+::::::
+:::::::
+
+**Idea from:** *Physics Ideas and Experiments*, compiled by Randal Henly (ASE, 2006), a collection of notes from *School Science Review* (note by Alan Ward).
+
+### Why balloons go down: diffusion through rubber
+
+Stick a piece of clear tape on an inflated balloon and fix it, neck up, over the top of a deep container with a little strong ammonia solution in the bottom, in a fume cupboard. After about an hour, take it away and carefully push a needle through the tape: hold damp red litmus paper near the hole and it turns blue. A control balloon that hasn't been over ammonia does nothing. Gas molecules can get through the rubber, which is also why balloons go down after a day or two. Prepare several, as some will burst.
+
+**Theory:** Rubber is not a perfect barrier: small molecules diffuse slowly between its long polymer chains. Ammonia molecules diffuse in, and the air inside slowly diffuses out (helium, with its very small atoms, escapes fastest).
+
+::: {.content-visible when-profile="plain"}
+:::: {.callout-tip .plain-terms collapse="true" icon="false"}
+## In plain terms
+
+**The idea.** Rubber looks solid, but its long molecules leave tiny gaps. Small gas molecules can wriggle through them slowly. That's why balloons go down after a day or two, and why helium balloons go down fastest.
+
+**Watch out for.** Students think balloons go down because the knot leaks. Even a perfectly sealed balloon goes down.
+
+**Teaching it.** Show the ammonia test, then compare helium and air balloons over a few days.
+
+**Some numbers.** A helium balloon can lose half its volume in about a day; an air-filled one takes several days.
+
+[*AI has been used to help make this a readable and sensible summary for non-specialists.*]{.plain-terms-note}
+::::
+:::
+
+**Safety:** Concentrated ammonia is corrosive and its vapour is harmful: teacher only, in a fume cupboard, with eye protection, following CLEAPSS guidance.
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Balloons and clear sticky tape
+-   Deep container with a little 0.880 ammonia solution
+-   Fume cupboard
+-   Needle
+-   Red litmus paper
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS4: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS5: {{< fa star >}} {{< fa star >}}
+
+:::
+::::::
+:::::::
+
+**Idea from:** *Physics Ideas and Experiments*, compiled by Randal Henly (ASE, 2006), a collection of notes from *School Science Review* (note by C. Smith).
+
+### The blackest thing in the room
+
+Cut a hole about 1 cm across in the lid of a shoebox. Paint round the hole with the blackest paint you have. The hole looks blacker than the paint. Shine a torch at it: still black. Now open the lid to reveal that the inside is *white*.
+
+Caltech uses three boxes, lined with foil, white paint and dark paint, and asks which hole is which. From outside you can't tell.
+
+**Theory:** light that enters the hole bounces from wall to wall and loses a little at each reflection, so almost none finds its way out again. A small hole in a box is therefore nearly a perfect absorber, a *black body*, whatever the box is made of. Heated until it glows, it's also a perfect emitter, and trying to explain the spectrum from just such a hole led Max Planck to the quantum in 1900. The pupil of your eye, and a window seen from across the street in daylight, look black for the same reason.
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Three identical boxes with lids
+-   Foil, white paint and matt black paint for the linings
+-   Torch
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS4: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+:::
+::::::
+:::::::
+
+**Idea from:** [Caltech Physics Demonstration Archive 22401: Blackbody Boxes](https://physicsdemos.caltech.edu).
+
+### An engine that runs both ways
+
+Stand a low-temperature-difference Stirling engine on a mug of hot water, give the flywheel a flick, and it runs. Then stand it on a bowl of ice. It runs again, in the opposite direction. It isn't heat that an engine needs, but a temperature *difference*.
+
+Now reverse the roles. Turn the flywheel yourself, steadily, for a few minutes (a small motor or a drill on low speed helps), with a temperature probe on each plate. One plate warms and the other cools. You've turned an engine into a fridge.
+
+**Theory:** a sealed amount of gas is shuttled between a hot plate, where it expands and pushes the piston out, and a cold plate, where it contracts. More work is done in expanding hot gas than is needed to compress cold gas, and the difference turns the wheel. Drive it backwards and you put work in to move heat from cold to hot. The maximum efficiency is $1 - T_c/T_h$: between 90 °C and 20 °C, that's only about 19%.
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Low-temperature-difference Stirling engine
+-   Mug of hot water and a bowl of ice
+-   Two temperature probes, and a motor or hand drill to drive it
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS4: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+:::
+::::::
+:::::::
+
+**Idea from:** [Caltech Physics Demonstration Archive 22902: Stirling Engine and Generator](https://physicsdemos.caltech.edu).
+
+### Memory metal
+
+Give students a piece of shape-memory alloy (nitinol) wire or strip that has been bent out of shape, held in wooden tongs. Blow hot air from a hair dryer on it, or dip it in hot water, and it springs back to its original shape. Cool it in iced water and it can be bent again. Ask where this might be useful: spectacle frames, stents, thermostatic valves, and so on.
+
+**Theory:** Nitinol has two crystal structures. Below its transition temperature it is soft and easily deformed. When warmed above it, the atoms rearrange back into the higher-temperature structure, which has a remembered shape.
+
+::: {.content-visible when-profile="plain"}
+:::: {.callout-tip .plain-terms collapse="true" icon="false"}
+## In plain terms
+
+**The idea.** Nitinol has two ways of arranging its atoms. When cool, it's soft and easy to bend. When warmed, its atoms snap back into their high-temperature arrangement, which has a 'remembered' shape.
+
+**Watch out for.** Students think the metal is elastic, like a spring. It stays bent until it's heated.
+
+**Teaching it.** Bend a nitinol wire, then dip it in hot water. Ask students where this might be useful.
+
+**Some numbers.** Nitinol can recover strains of up to about 8%, compared with about 0.5% for ordinary spring steel.
+
+[*AI has been used to help make this a readable and sensible summary for non-specialists.*]{.plain-terms-note}
+::::
+:::
+
+**Safety:** Take care with hot water.
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Nitinol wire or strip
+-   Hair dryer or beaker of hot water
+-   Beaker of iced water
+-   Wooden tongs
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS4: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+:::
+::::::
+:::::::
+
+**Idea from:** George Amann, *Exploring Physics in the Classroom: an AAPT/PTRA Manual* (AAPT, 2005).
+
+### Heat radiation through glass
+
+Set a glowing electric heater element behind a heatproof board with a hole in it. Students hold a cheek about 25 cm from the hole and feel the radiation. Then slip a sheet of glass between their cheek and the hole: most of the warmth disappears, even though they can still see the glowing element clearly. Try two sheets. If you can get a slab of rock salt, try that too: the warmth comes straight through.
+
+**Theory:** Most of the energy from a hot element is infrared. Ordinary glass lets visible light through but absorbs much of the infrared, so you see the element but don't feel it. Rock salt is transparent to infrared, which is why it was used for the prisms in early infrared spectrometers.
+
+::: {.content-visible when-profile="plain"}
+:::: {.callout-tip .plain-terms collapse="true" icon="false"}
+## In plain terms
+
+**The idea.** A hot object gives off light you can see and infrared you can only feel. Glass lets the visible light through but blocks most of the infrared.
+
+**Watch out for.** Students think anything transparent lets all 'heat' through. Transparency depends on the wavelength.
+
+**Teaching it.** Link it to greenhouses and to why you can feel the Sun through an open window but less through a closed one.
+
+**Some numbers.** An element at about 1000 K gives out most of its energy at around 3 µm, well into the infrared; ordinary glass absorbs strongly beyond about 3 µm.
+
+[*AI has been used to help make this a readable and sensible summary for non-specialists.*]{.plain-terms-note}
+::::
+:::
+
+**Safety:** Keep a safe distance from the element and don't let students touch it or the board.
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Electric heater element
+-   Heatproof board with a hole
+-   Glass plates
+-   Slab of rock salt (optional)
+-   Clamp stand
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS4: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}}
+:::
+::::::
+:::::::
+
+**Adapted from:** *Nuffield Physics: Guide to Experiments II* (Nuffield Foundation), experiments 90 to 92.
+

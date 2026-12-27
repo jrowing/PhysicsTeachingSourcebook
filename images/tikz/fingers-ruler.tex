@@ -1,0 +1,14 @@
+\documentclass[tikz,border=6pt]{standalone}
+\usepackage[T1]{fontenc}\usepackage{helvet}\renewcommand{\familydefault}{\sfdefault}
+\input{stickstyle.tex}
+\begin{document}
+\begin{tikzpicture}
+\draw[stick,line width=1.3pt,fill=brown!25] (0,1) rectangle (8,1.3);
+\foreach \x in {0.5,1,...,7.5} \draw[ink,line width=0.6pt] (\x,1.3) -- (\x,1.18);
+\fill[ink] (4,1.15) circle (0.06); \node[lbl,font=\scriptsize] at (4,1.6) {centre of mass};
+\draw[stick,fill=orange!25,line width=1.3pt] (1.2,1) .. controls (1.0,0.6) and (1.0,0.2) .. (1.3,-0.4) -- (1.7,-0.4) .. controls (1.9,0.2) and (1.8,0.6) .. (1.6,1) -- cycle;
+\draw[stick,fill=orange!25,line width=1.3pt] (5.6,1) .. controls (5.4,0.6) and (5.4,0.2) .. (5.7,-0.4) -- (6.1,-0.4) .. controls (6.3,0.2) and (6.2,0.6) .. (6.0,1) -- cycle;
+\draw[motion] (1.9,0.45) -- (3.4,0.45); \draw[motion] (5.3,0.45) -- (4.6,0.45);
+\node[lbl,font=\scriptsize,align=center] at (4,-0.75) {the finger further from the centre carries less weight, so it slips;\\ the fingers always meet under the centre of mass};
+\end{tikzpicture}
+\end{document}

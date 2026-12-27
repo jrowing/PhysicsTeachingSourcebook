@@ -1,0 +1,12 @@
+\documentclass[tikz,border=6pt]{standalone}
+\usepackage[T1]{fontenc}\usepackage{helvet}\renewcommand{\familydefault}{\sfdefault}
+\input{stickstyle.tex}
+\begin{document}
+\begin{tikzpicture}
+\fill[ptblue!18] (-0.4,-2.2) rectangle (4.6,0); \draw[ptblue,line width=1pt] (-0.4,0) -- (4.6,0); \draw[ln,fill=brown!45] (-1.6,-2.2) -- (-1.6,0.25) -- (-0.4,0.25) -- (-0.4,-2.2) -- cycle; \node[s] at (-1.0,-0.5) {bank};
+\newcommand{\fish}[3]{\begin{scope}[shift={(#1,#2)}]\draw[ln,line width=0.9pt,#3] (-0.4,0) .. controls (-0.2,0.25) and (0.15,0.22) .. (0.3,0) -- (0.5,0.17) -- (0.5,-0.17) -- (0.3,0) .. controls (0.15,-0.22) and (-0.2,-0.25) .. (-0.4,0);\end{scope}}
+\fish{3}{-1.5}{fill=orange!70}\fish{3}{-0.89}{dashed,draw=ptgrey!80!ink}
+\draw[rayto] (3,-1.5) -- (2.4,-0.643); \draw[ray] (2.4,-0.643) -- (1.95,0); \draw[rayto] (1.95,0) -- (0.3,1.4); \draw[dsh,draw=ptred] (1.95,0) -- (3,-0.89); \draw[dsh] (1.95,-0.5) -- (1.95,0.6);
+\draw[ln,fill=white] (0.12,1.55) circle (0.17); \fill[ink] (0.2,1.5) circle (0.06); \node[s] at (0.12,1.95) {eye}; \node[s,anchor=west] at (3.6,-0.89) {appears\\here}; \node[s,anchor=west] at (3.6,-1.6) {really\\here};
+\end{tikzpicture}
+\end{document}

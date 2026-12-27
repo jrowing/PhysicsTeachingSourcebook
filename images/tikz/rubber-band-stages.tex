@@ -1,0 +1,24 @@
+\documentclass[tikz,border=6pt]{standalone}
+\usepackage[T1]{fontenc}\usepackage{helvet}\renewcommand{\familydefault}{\sfdefault}
+\input{stickstyle.tex}
+\begin{document}
+\begin{tikzpicture}
+\foreach \y/\t in {0/1. Set up,-2.2/2. Pulled back,-4.4/3. Released} {
+  \fill[ptgrey!25] (-0.6,\y-0.45) rectangle (6.3,\y+0.45); \draw[stick,line width=1.2pt] (-0.6,\y-0.45) rectangle (6.3,\y+0.45);
+  \node[lbl,anchor=west,font=\sffamily\bfseries\small] at (-0.6,\y+0.85) {\t};
+  \fill[ink] (4,\y) circle (0.12) node[below=3pt,lbl,font=\sffamily\scriptsize]{A};
+  \fill[ink] (2,\y) circle (0.12) node[below=3pt,lbl,font=\sffamily\scriptsize]{B};
+}
+% card in front of A
+\foreach \y in {0,-2.2} \fill[ptblue!60] (4.35,\y-0.05) rectangle (4.45,\y+0.75);
+\draw[line width=2pt,draw=ptred] (2,0.1) -- (4,0.1); \draw[line width=2pt,draw=ptred] (2,-0.1) -- (4,-0.1);
+\draw[line width=2pt,draw=ptred] (0,-2.2) -- (4,-2.1); \draw[line width=2pt,draw=ptred] (0,-2.2) -- (4,-2.3);
+\draw[stick,line width=1.5pt] (0,-2.2) -- (-0.3,-2.2); \node[lbl,font=\sffamily\scriptsize] at (-0.1,-2.85) {pull};
+\draw[motion] (1.4,-2.85) -- (0.3,-2.85);
+% stage 3: band leaves A, card knocked forward
+\draw[line width=2pt,draw=ptred] (4.6,-4.3) .. controls (5.0,-4.0) and (5.4,-4.2) .. (5.6,-4.4) .. controls (5.4,-4.6) and (5.0,-4.8) .. (4.6,-4.5);
+\begin{scope}[shift={(5.9,-4.45)},rotate=-60] \fill[ptblue!60] (0,0) rectangle (0.1,0.8); \end{scope}
+\draw[motion] (4.6,-3.85) -- (5.8,-3.85);
+\node[lbl,font=\sffamily\scriptsize,align=center] at (4.9,-5.25) {band flies forward off nail A and knocks the card over};
+\end{tikzpicture}
+\end{document}

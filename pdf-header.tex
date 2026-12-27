@@ -1,0 +1,86 @@
+% ---- PDF styling for The Physics Teaching Sourcebook (Tufte-inspired) ----
+\usepackage{fontawesome5}
+\usepackage{xcolor}
+\usepackage{tcolorbox}
+\tcbuselibrary{skins,breakable}
+
+\definecolor{ptblue}{HTML}{2563EB}
+\definecolor{ptstar}{HTML}{8A6D3B}
+\definecolor{ptpanel}{HTML}{F3F6FC}
+
+% Margin notes that never fall off the page.
+% Quarto places margin content with \marginnote, which is pinned to the line where
+% it is called and so can run off the bottom of the page. marginfix lets \marginpar
+% notes slide up or down, and on to the next page, so they never overlap or overrun.
+% Inside boxes (where \marginpar is not allowed) the original \marginnote is kept.
+\usepackage{marginfix}
+\setlength{\marginparpush}{6pt}
+% Full-width pages: title page, contents, Preface and "How to use this book" at the front, and the
+% appendices at the back. The Tufte margin layout (set in _quarto.yml) runs from the
+% first \part to the appendix. In full-width pages there is no margin, so any margin
+% notes (e.g. the Preface's references) are set in the text in small type instead.
+\newif\ifptfullwidth
+\newcommand{\ptfullwidthlayout}{%
+  \newgeometry{top=22mm, bottom=25mm, left=25mm, right=25mm,
+               marginparsep=0mm, marginparwidth=0mm}%
+  \global\ptfullwidthtrue}
+\newcommand{\ptmarginlayout}{%
+  \restoregeometry
+  \global\ptfullwidthfalse}
+\AddToHook{begindocument/end}{\ptfullwidthlayout}
+\AtBeginDocument{%
+  \let\ptoriginalmarginnote\marginnote
+  \renewcommand{\marginnote}[2][]{%
+    \ifptfullwidth
+      \par{\footnotesize\sffamily #2\par}\medskip
+    \else
+      \ifinner\ptoriginalmarginnote{#2}\else\marginpar{#2}\fi
+    \fi}%
+}
+% Switch to the margin layout at the first \part, and back to full width for appendices
+\AddToHook{cmd/part/before}{\ifptfullwidth\ptmarginlayout\fi}
+\AddToHook{cmd/appendix/after}{\ptfullwidthlayout}
+
+% Margin notes made from the "Practical Info" boxes (filters/tufte-margin.lua)
+\newcommand{\practicalmargin}{\sffamily\scriptsize\raggedright}
+
+% Kept so that filters/compact-practical.lua still works if you switch back
+\newenvironment{practicalinfo}{%
+  \par\smallskip
+  \begin{tcolorbox}[colback=ptpanel, colframe=ptblue!45, boxrule=0.4pt,
+    leftrule=2pt, arc=1pt, left=5pt, right=5pt, top=3pt, bottom=3pt,
+    fontupper=\footnotesize\sffamily]%
+}{%
+  \end{tcolorbox}\smallskip
+}
+
+% Headings in the Tufte manner: roman, italic, black, no numbers clutter
+\setkomafont{disposition}{\normalfont\rmfamily}
+\setkomafont{part}{\Huge\itshape}
+\setkomafont{chapter}{\Huge\itshape}
+\setkomafont{section}{\Large\bfseries\itshape}
+\setkomafont{subsection}{\large\bfseries\itshape}
+\setkomafont{subsubsection}{\large\bfseries\itshape}
+\setkomafont{paragraph}{\normalsize\bfseries\itshape}
+\RedeclareSectionCommand[beforeskip=2.2ex plus .6ex, afterskip=.8ex]{subsection}
+\RedeclareSectionCommand[beforeskip=1.8ex plus .5ex, afterskip=.6ex]{subsubsection}
+\setkomafont{caption}{\small\sffamily}
+\setkomafont{captionlabel}{\small\sffamily\bfseries}
+
+% Tighter lists
+\usepackage{enumitem}
+\setlist{itemsep=1pt, topsep=3pt}
+
+% Old-style figures in the text, lining figures in maths (fontspec does the rest)
+\usepackage{ragged2e}
+
+% "Check" notes for the editor (see filters/tufte-margin.lua)
+\definecolor{ptcheck}{HTML}{B45309}
+\newenvironment{checknote}{%
+  \begin{tcolorbox}[colback=orange!8, colframe=orange!70!black, boxrule=0.6pt,
+    leftrule=3pt, arc=1pt, left=5pt, right=5pt, top=3pt, bottom=3pt, fontupper=\small\sffamily]%
+}{\end{tcolorbox}}
+
+% ---- Index (entries added by filters/pdf-index.lua; printed by pdf-index-end.tex) ----
+\usepackage{imakeidx}
+\makeindex[intoc, columns=2, title=Index]

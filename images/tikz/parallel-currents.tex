@@ -1,0 +1,11 @@
+\documentclass[tikz,border=6pt]{standalone}
+\usepackage[T1]{fontenc}\usepackage{helvet}\renewcommand{\familydefault}{\sfdefault}
+\input{stickstyle.tex}
+\begin{document}
+\begin{tikzpicture}
+\newcommand{\strips}[4]{\draw[line width=3pt,draw=ptgrey!90!ink] (0,3.2) .. controls (#1,1.9) and (#1,1.3) .. (0,0) (1.5,3.2) .. controls (1.5-#1,1.9) and (1.5-#1,1.3) .. (1.5,0); \node[s] at (0.75,-0.35) {#4};}
+\strips{0.55}{0.4}{0.9}{same way: pull together}\draw[motion,line width=1.2pt] (-0.35,0.4) -- (-0.35,1.3);\draw[motion,line width=1.2pt] (1.85,0.4) -- (1.85,1.3); \draw[force] (-0.35,1.7) -- (0.2,1.7); \draw[force] (1.85,1.7) -- (1.3,1.7);
+\begin{scope}[xshift=4.5cm]\strips{-0.55}{0.4}{0.9}{opposite ways: push apart}\draw[motion,line width=1.2pt] (0.25,0.6) -- (0.25,1.5); \draw[motion,line width=1.2pt] (1.25,1.5) -- (1.25,0.6); \draw[force] (-0.55,1.7) -- (-1.1,1.7); \draw[force] (2.05,1.7) -- (2.6,1.7);\end{scope}
+\node[s,text=ptblue,anchor=east] at (-0.45,0.8) {current};
+\end{tikzpicture}
+\end{document}

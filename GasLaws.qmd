@@ -1,0 +1,1235 @@
+---
+title: "Gas Laws"
+format: html
+---
+
+## Basic Theory
+
+### Pressure ($P$)
+
+-   **Pressure** is the force per unit area that the gas molecules exert on the walls of their container.
+-   It's measured in pascals: $1 \text{ Pa} = 1 \text{ N m}^{-2}$.
+
+### Volume ($V$)
+
+-   **Volume** is the space the gas fills, in m³ (or litres, but convert them).
+
+### Temperature ($T$)
+
+-   **Temperature** is a measure of the average kinetic energy of the molecules.
+-   Always use **kelvin** in gas law calculations: $T(\text{K}) = T(°\text{C}) + 273.15$.
+
+### Number of Moles ($n$)
+
+-   **Amount** of gas is measured in moles: 1 mole is $6.02 \times 10^{23}$ particles.
+
+### Boyle’s Law (Constant $T$, $n$)
+
+At constant temperature, pressure is inversely proportional to volume: $$
+P \propto \frac{1}{V} \quad \Rightarrow \quad P V = \text{constant}
+$$
+
+### Charles’s Law (Constant $P$, $n$)
+
+At constant pressure, volume is proportional to absolute temperature: $$
+V \propto T \quad \Rightarrow \quad \frac{V}{T} = \text{constant}
+$$
+
+### Gay-Lussac’s Law (Constant $V$, $n$)
+
+At constant volume, pressure is proportional to absolute temperature: $$
+P \propto T \quad \Rightarrow \quad \frac{P}{T} = \text{constant}
+$$
+
+### Combined Gas Law (Constant $n$)
+
+Put the three together and you get $$
+\frac{P V}{T} = \text{constant}
+$$
+
+or, comparing two states of the same gas, $$
+\frac{P_1 V_1}{T_1} = \frac{P_2 V_2}{T_2}
+$$
+
+### Ideal Gas Law
+
+Including the amount of gas: $$
+PV = nRT
+$$ where $R = 8.31$ J mol⁻¹ K⁻¹ is the gas constant. Real gases behave like this unless the pressure is very high or the temperature very low.
+
+### Kinetic Theory of Gases (Basic Points)
+
+-   A gas is a huge number of tiny particles moving randomly.
+-   Their collisions with each other and with the walls are elastic.
+-   The pressure comes from the collisions with the walls.
+-   The average kinetic energy of the particles is proportional to the absolute temperature: $$
+    \frac{1}{2} m \overline{c^2} = \frac{3}{2} kT
+    $$
+
+### Root Mean Square Speed
+
+The root-mean-square speed of the molecules is $$
+c_{\text{rms}} = \sqrt{\frac{3RT}{M}}
+$$ where $M$ is the molar mass in kg mol⁻¹. For nitrogen at room temperature it's about 500 m s⁻¹.
+
+### Diffusion and Effusion
+
+-   **Diffusion** is gas particles spreading out through a space.
+-   **Effusion** is gas particles escaping through a tiny hole.
+
+Graham's law says that lighter gases diffuse and effuse faster: $$
+\frac{\text{rate}_1}{\text{rate}_2} = \sqrt{\frac{M_2}{M_1}}
+$$
+
+### Summary Table
+
+| Law              | Formula                           | Condition         |
+|------------------|-----------------------------------|-------------------|
+| Boyle’s law      | $P V = \text{constant}$           | $T$, $n$ constant |
+| Charles’s law    | $\frac{V}{T} = \text{constant}$   | $P$, $n$ constant |
+| Gay-Lussac’s law | $\frac{P}{T} = \text{constant}$   | $V$, $n$ constant |
+| Combined gas law | $\frac{P V}{T} = \text{constant}$ | $n$ constant      |
+| Ideal gas law    | $P V = n R T$                     | General case      |
+
+**General theory for this section:** when a gas is squashed or expanded without its temperature changing (an isothermal change), its pressure times its volume stays constant, $P_1V_1 = P_2V_2$. That's Boyle's law. To keep the temperature constant, heat has to flow in as the gas expands and out as it's compressed.
+
+For any change, the ideal gas equation $PV = nRT$ applies, where $n$ is the number of moles, $R$ the gas constant and $T$ the absolute temperature ($T$ = temperature in °C + 273). At constant volume, the pressure is proportional to the absolute temperature; at constant pressure, the volume is.
+
+## Stories to enrich
+
+### The Sealed Fountain of Hero of Alexandria
+
+Hero of Alexandria, in the first century AD, described all sorts of gadgets worked by air and steam: temple doors that opened when a fire was lit on the altar, fountains that played when the Sun warmed a sealed globe of air and water, and the aeolipile, a spinning steam-powered ball. He didn't have any gas laws, but he certainly knew that heating air or water in a closed container pushes things about.
+
+*Sources:* [@hero_woodcroft]
+
+### Torricelli and the 10-Metre Wall of Air
+
+In 1643 Evangelista Torricelli turned a tube full of mercury upside down in a dish of mercury, and found that the column always fell to about 76 cm above the dish. He argued that the weight of the air pressing on the mercury in the dish was holding it up. The same atmosphere will hold up about 10 m of water, which is why no suction pump, however good, can lift water higher than that. There's more about Torricelli's barometer in the Fluids chapter.
+
+*Sources:* [@mactutor_torricelli]
+
+### Boyle and the Bending Air
+
+In 1662 Robert Boyle, with his assistant Robert Hooke, trapped some air in the closed short arm of a J-shaped glass tube by pouring mercury into the long arm. Every time he added mercury the trapped air was squashed further, and when he tabulated the results he found that doubling the pressure halved the volume. Boyle's law was one of the first mathematical laws found by experiment rather than by argument.
+
+*Sources:* [@boyle1662]
+
+### Von Guericke’s Vacuum Spectacle and the Collapsing Can
+
+Otto von Guericke, the mayor of Magdeburg, pumped the air out of two copper hemispheres, and two teams of eight horses couldn't pull them apart (the story is in the Forces and Newton's Laws chapter). The collapsing can is the classroom version: boil a little water in a can, turn it upside down into cold water, and the steam condenses and the atmosphere crushes the can instantly.
+
+*Sources:* [@pt_magdeburg]
+
+### The Tragic Flight of the Zénith (1875)
+
+In April 1875 three Frenchmen, Joseph Crocé-Spinelli, Théodore Sivel and Gaston Tissandier, set out in the balloon *Zénith* to reach a record height. They carried bags of oxygen-rich air, but as they climbed above 8000 m and the pressure fell, they passed out before they could use them. Only Tissandier survived; the other two died from lack of oxygen. At that height the air pressure is only about a third of its value at sea level, and so is the amount of oxygen in each breath.
+
+*Sources:* [@wiki_zenith]
+
+### Charles’s Flight and the Expanding Balloon
+
+In August 1783 Jacques Charles launched the first hydrogen balloon in Paris; it rose into the clouds and came down in a village 20 km away, where the terrified locals attacked it with pitchforks. On his first crewed flight, that December, Charles had to let gas out through a valve as he rose, to stop the balloon bursting. Most of the expansion was because the air pressure outside fell with height (Boyle's law); the Sun warming the gas added to it (Charles's law).
+
+*Sources:* [@wiki_charles]
+
+### The Deep-Sea Diver and the Bends
+
+Divers and tunnel workers who came up too fast from working under high pressure got terrible pains in their joints, and some of them died. As William Henry had shown in 1803, the amount of gas that dissolves in a liquid is proportional to the pressure. Under pressure, extra nitrogen dissolves in the blood, and if the pressure drops too quickly it comes out as bubbles, like opening a bottle of fizzy drink. Paul Bert showed in 1878 that the bubbles were nitrogen, and in 1908 John Scott Haldane worked out the staged decompression stops that divers still use.
+
+*Sources:* [@henry1803; @wiki_dcs]
+
+## Practical work and Demos
+
+### A giant air thermometer
+
+Pour coloured water into a large round-bottomed flask until it's about a third full. Push a long glass tube (1.5 m or more) through a rubber bung so that a short length sticks out below, and fit the bung firmly so the end of the tube dips under the water. Now cup your hands round the flask. The air above the water warms and expands, pushing water a surprisingly long way up the tube.
+
+Hands alone usually give a big rise, so students can compete to see whose hands are warmest. Calibrate the tube against a thermometer and it becomes a working, very sensitive air thermometer, much like the ones Galileo's contemporaries built.
+
+
+**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Large round bottomed flask
+
+-   Bunsen burner
+
+-   Large bore capillary tube (to make the expansion easily visible)
+
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS4: {{< fa star >}}
+
+KS5: {{< fa star >}}
+
+
+:::
+::::::
+:::::::
+
+### Heating a balloon until it bursts
+
+Blow up a balloon, tie it, and hold it well above a Bunsen flame on a long stick (too close and the rubber simply melts through). As the air inside warms, it expands, the balloon swells, and eventually it bursts with a bang.
+
+**Safety:** eye protection for everyone, and keep students at least 2 m away; because the balloon is held up high, a bench safety screen gives no protection.
+
+
+**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Balloon
+
+-   Bunsen
+
+-   Eye protection
+
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS4: {{< fa star >}}
+
+KS5: {{< fa star >}}
+
+
+:::
+::::::
+:::::::
+
+### A flask that blows its own bubble
+
+Chill an empty round-bottomed flask in the fridge, then dip its neck into strong bubble solution so a film forms across the opening. Hold the flask in both hands: as the air inside warms and expands, the film bulges out into a growing bubble. Let it cool and the bubble shrinks back to a flat film, or even dips inwards. A gentle Bunsen flame works faster, but it's easy to burst the bubble.
+
+
+**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Large round-bottomed flask
+
+-   Soap solution
+
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS4: {{< fa star >}}
+
+KS5: {{< fa star >}}
+
+
+:::
+::::::
+:::::::
+
+### Popcorn: a gas under pressure
+
+Each popcorn kernel is a little sealed pressure vessel: a hard shell with a trace of water inside. Cover the bottom of a tall beaker with cooking oil, add a single layer of kernels, put a saucer on top and heat it gently over a Bunsen so the class can watch through the glass. As each kernel heats, its water turns to steam and the pressure builds until the shell splits and the starch inside puffs up into foam.
+
+**Safety:** nothing made in the lab should be eaten. In a food technology room with proper cooking equipment, the popcorn can be.
+
+
+**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Popcorn (uncooked)
+
+-   Tall 1 litre beaker
+
+-   Saucer to cover the beaker
+
+-   Cooking oil
+
+-   Bunsen
+
+-   Tripod
+
+-   Gauze
+
+-   Heat-resistant mat
+
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS4: {{< fa star >}}
+
+KS5: {{< fa star >}}
+
+
+:::
+::::::
+:::::::
+
+### Blowing the lid off a tin
+
+Put a few drops of water into an empty tin with a press-on lid (a cocoa or treacle tin), press the lid on firmly and heat the tin on a tripod behind a safety screen. As the water boils, the pressure of steam and hot air inside rises until it blows the lid off with a loud bang.
+
+**Safety:** use only a few drops of water, keep everyone behind the screen, and never use a screw-top container, which could burst far more violently.
+
+
+**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Metal tin with a tight fitting lid
+
+-   Bunsen
+
+-   Safety screen
+
+-   Tripod
+
+-   Heat-resistant mat
+
+-   Eye protection
+
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+
+:::
+::::::
+:::::::
+
+### Gas that cools as it escapes
+
+When a compressed gas expands quickly, it does work pushing back the surrounding air and cools down. You can see it in the frost that forms round the valve of a gas cylinder as gas escapes. Carbon dioxide escaping from a high-pressure cylinder cools so much that some of it freezes into dry ice "snow". The small CO₂ capsules used in soda siphons show the effect on a bench: pierce one with a proper capsule piercer and it becomes icy cold as the gas rushes out. Hold the capsule in a beaker of water with wooden tongs and watch ice form on it.
+
+**Safety:** make dry ice only with a proper dry-ice attachment on a siphon-type cylinder, or into a thick cloth bag. Wear eye protection and leather gloves, and don't let students handle dry ice.
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Carbon dioxide cylinder and cloth
+
+-   Soda siphon bulb
+
+-   Sharp point to puncture the bulb (a pair of compasses or dividers is ideal)
+
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS4: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS5: {{< fa star >}}
+
+
+:::
+::::::
+:::::::
+
+**Idea from:** a classic lecture demonstration; see [UW Physics Lecture Demos 4B70.40: CO2 Cartridge Adiabatic Cooling](https://phys-office.phys.washington.edu/lectdemo/catalog.aspx?area=4).
+
+### Bicycle pump - adiabatic and isothermal changes!
+
+Squashing the air in a bicycle pump quickly warms it up, as anyone who has pumped up a tyre will know; reverse the washer and let the air expand quickly and it cools. These are adiabatic changes: they happen too fast for heat to flow in or out. Do it slowly enough and the heat has time to flow, so the temperature stays the same: an isothermal change.
+
+
+**Idea from:** a classic lecture demonstration; see [UW Physics Lecture Demos 4B70.31: Temperature Change with Compression](https://phys-office.phys.washington.edu/lectdemo/catalog.aspx?area=4).
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Bicycle pump
+
+-   Thermometer or thermistor
+
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS4: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+
+:::
+::::::
+:::::::
+
+### The coin that taps on a bottle
+
+Chill an empty glass bottle in the fridge. Take it out, wet a coin and lay it over the mouth of the bottle to seal it, and then leave it alone and listen. Every so often the coin lifts with a little click and drops back.
+
+The cold air inside slowly warms up, and since its volume is fixed, its pressure rises. When the pressure is enough to lift the coin, a puff of air escapes, the coin drops, and the cycle starts again. For faster results, stand a room-temperature bottle with its coin in a bowl of hot water.
+
+
+**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Wine bottle
+
+-   Coin
+
+-   Fridge, freezer or a bowl of hot water
+
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS4: {{< fa star >}}
+
+KS5: {{< fa star >}}
+
+
+:::
+::::::
+:::::::
+
+### A soap-film pressure gauge
+
+Dip the end of a wide glass tube in soap solution so that a film forms across it. Holding the tube vertically, push the filmed end down into a tall jar of water. The film is pushed up inside the tube and curves upwards; the deeper you go, the higher it rises and the more it bulges, showing that the pressure of the water increases with depth while the trapped air is squashed.
+
+
+**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Soap solution
+
+-   Water
+
+-   Beaker
+
+-   Glass tube
+
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS4: {{< fa star >}}
+
+KS5: {{< fa star >}}
+
+
+:::
+::::::
+:::::::
+
+### Weighing air
+
+Weigh a 1-litre round-bottomed flask complete with its bung, pressure tubing and Hoffman clip. Connect it to a vacuum pump, pump it out, close the clip and weigh it again. To find the volume of air you took out, put the end of the tubing under water and open the clip: water rushes in to take the air's place. Measure that water with a 1000 ml measuring cylinder, or simply weigh the flask again. Density = mass lost ÷ volume, giving about 1.2 kg/m³.
+
+**Theory:** Air has mass and weight; we don't notice because we are immersed in it.
+
+::: {.content-visible when-profile="plain"}
+:::: {.callout-tip .plain-terms collapse="true" icon="false"}
+## In plain terms
+
+**The idea.** Air feels like nothing, but it has mass. A litre of air weighs about the same as a sugar cube. We don't notice because we're surrounded by it, like a fish doesn't notice the water.
+
+**Watch out for.** Students think air has no weight, or that a pumped-up ball 'weighs less because air is light'.
+
+**Teaching it.** Ask how much the air in the classroom weighs. Then do the flask and calculate it.
+
+**Some numbers.** A 1 litre flask holds about 1.2 g of air. A classroom of 8 m × 7 m × 3 m holds about 200 kg of air.
+
+[*AI has been used to help make this a readable and sensible summary for non-specialists.*]{.plain-terms-note}
+::::
+:::
+
+**Safety:** Never use a conical flask; use screens and eye protection; check the flask for chips and cracks.
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   1 L round-bottomed flask with bung, glass tube, pressure tubing and Hoffman clip
+-   Vacuum pump
+-   Balance (0.01 g)
+-   Trough of water
+-   1000 ml measuring cylinder
+-   Safety screens
+-   Cork ring
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}} {{< fa star >}}
+
+KS4: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+:::
+::::::
+:::::::
+
+**Adapted from:** *Nuffield Physics: Guide to Experiments IV* (Nuffield Foundation), experiment 79a. **See also:** [IOP Spark](https://spark.iop.org/).
+
+### The egg in the bottle
+
+Drop a burning splint into a conical flask and sit a peeled hard-boiled egg on the neck. As the flame goes out and the air cools, the egg is pushed into the flask with a satisfying plop. To get it out, upend the flask so the egg is in the neck and pour hot water over it.
+
+**Theory:** The heated air expands and some escapes. When the remaining air cools, its pressure falls below atmospheric, and the atmosphere pushes the egg in. Reheating raises the pressure inside and pushes it out again.
+
+::: {.content-visible when-profile="plain"}
+:::: {.callout-tip .plain-terms collapse="true" icon="false"}
+## In plain terms
+
+**The idea.** The flame heats the air, some of which escapes. When it cools, there's less air in the flask, at lower pressure than outside. The atmosphere outside pushes the egg in.
+
+**Watch out for.** Students say the egg is 'sucked in'. Nothing sucks; the higher pressure outside pushes.
+
+**Teaching it.** Ask how to get the egg out again, and let students suggest reheating or blowing in.
+
+**Some numbers.** A pressure drop of just 10% (10 kPa) across a 3 cm-diameter neck gives a push of about 7 N on the egg.
+
+[*AI has been used to help make this a readable and sensible summary for non-specialists.*]{.plain-terms-note}
+::::
+:::
+
+**Safety:** Use heatproof gloves when handling the hot flask.
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Conical flask
+-   Peeled hard-boiled egg
+-   Splint and matches
+-   Hot water
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS4: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS5: {{< fa star >}} {{< fa star >}}
+:::
+::::::
+:::::::
+
+**Idea from:** CLEAPSS.
+
+### Finding absolute zero with a jolly bulb
+
+Connect a 250 ml round-bottomed flask of dry air (or a jolly bulb) to a Bourdon gauge or pressure sensor with a short length of rubber tubing. Clamp it firmly in a deep beaker so that the water comes right up to the bung. Start in iced water, with some ice trapped under the flask and more on top, and record the temperature and the pressure. Then heat the water, and at intervals take the Bunsen away, stir well and take another pair of readings, up to nearly boiling. Plot pressure against temperature and extend the line back to zero pressure. Good stirring before every reading is what makes it work.
+
+![The line hits zero pressure at about −273 °C.](images/absolute-zero.png){fig-align="center" width="65%" fig-alt="Pressure against temperature: readings from 0 to 100 °C with the line extended back to −273 °C."}
+
+**Theory:** At constant volume, $p \propto T$ in kelvin. The extrapolation lands somewhere near −273 °C, and discussing how much the result depends on the long extrapolation is half the fun.
+
+::: {.content-visible when-profile="plain"}
+:::: {.callout-tip .plain-terms collapse="true" icon="false"}
+## In plain terms
+
+**The idea.** Gas pressure drops steadily as the temperature falls. Plot the line and carry it on to where the pressure would reach zero. That temperature, around −273 °C, is absolute zero: as cold as anything can get.
+
+**Watch out for.** Students think the gas would really reach zero pressure. It would turn to liquid long before; the extrapolation is a model.
+
+**Teaching it.** Ask students to estimate the answer from just two points (ice and boiling water) first, then improve it with more.
+
+**Some numbers.** If the pressure is 100 kPa at 0 °C and 136.6 kPa at 100 °C, the line hits zero at $0 - 100 \times 100/36.6 \approx -273$ °C.
+
+[*AI has been used to help make this a readable and sensible summary for non-specialists.*]{.plain-terms-note}
+::::
+:::
+
+**Safety:** Eye protection, in case the flask shatters.
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   250 ml round-bottomed flask (or jolly bulb), bung, glass tube and rubber tubing
+-   Bourdon gauge or pressure sensor
+-   Deep beaker, ice, Bunsen, tripod and gauze
+-   Clamp stand
+-   Thermometer and stirrer
+-   Silica gel sachet to keep the air dry
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}} {{< fa star >}}
+
+KS4: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+:::
+::::::
+:::::::
+
+**Adapted from:** *Nuffield Physics: Guide to Experiments III* (Nuffield Foundation), experiment 77. **See also:** [IOP Spark: gas laws and absolute zero](https://spark.iop.org/collections/gas-laws-and-absolute-zero).
+
+### Lighting cotton wool by squashing air
+
+A fire piston is a thick-walled clear tube with a close-fitting plunger. Put a tiny wisp of dry cotton wool (or char cloth) in the bottom, put the plunger in, and ram it down as hard and fast as you can. There's a bright orange flash inside the tube as the cotton wool ignites.
+
+Ramming the plunger in does a lot of work on the air very quickly, faster than heat can escape, so the air's internal energy and temperature rise sharply, well above the ignition temperature of cotton. Diesel engines use exactly this: there are no spark plugs, and the fuel ignites in air heated by compression.
+
+**Safety:** eye protection for the demonstrator and anyone close by, and use a safety screen in case the tube cracks.
+
+::: {.content-visible when-profile="plain"}
+:::: {.callout-tip .plain-terms collapse="true" icon="false"}
+## In plain terms
+
+**The idea.** Squashing a gas quickly does work on it, and that energy has nowhere to go, so the gas gets hot. Hot enough, in a fire piston, to set cotton wool alight.
+
+**Watch out for.** Students think friction heats the gas. It's the work done compressing it.
+
+**Teaching it.** Ask how a diesel engine ignites its fuel with no spark plugs. Then show the piston.
+
+**Some numbers.** Squashing air quickly to a fifteenth of its volume raises its temperature from 20 °C to around 600 °C (870 K).
+
+[*AI has been used to help make this a readable and sensible summary for non-specialists.*]{.plain-terms-note}
+::::
+:::
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Fire piston
+-   Dry cotton wool (kept in a sealed bag)
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS4: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+:::
+::::::
+:::::::
+
+**See also:** [RSC: fire pistons](https://edu.rsc.org/exhibition-chemistry/fire-pistons/2020053.article).
+
+### Boyle's law with a syringe and masses
+
+Draw some air into a gas syringe, seal the nozzle with a short length of rubber tubing and a clip, and clamp the syringe upside down with the plunger hanging below. Hang masses from the plunger: each one pulls the plunger out a little, reducing the pressure of the trapped air and increasing its volume. Record the volume for each load.
+
+The pressure inside is atmospheric pressure minus the extra pull per unit area: $p = p_{\text{atm}} - mg/A$, where $A$ is the cross-sectional area of the plunger (measure its diameter). You'll need the day's atmospheric pressure from a barometer or a weather website. Many exam boards use this as a required practical.
+
+**Theory:** for a fixed mass of gas at constant temperature, $pV$ is constant, so a graph of $V$ against $1/p$ is a straight line through the origin.
+
+**Safety:** eye protection in case the syringe cracks; wrapping syringes in clear sticky-backed plastic reduces the risk.
+
+::: {.content-visible when-profile="plain"}
+:::: {.callout-tip .plain-terms collapse="true" icon="false"}
+## In plain terms
+
+**The idea.** Take some pressure off a trapped gas and it spreads out into a bigger volume. Halve the pressure and the volume doubles: pressure × volume stays the same.
+
+**Watch out for.** Students expect a straight line of volume against pressure. It's a curve; plotting against $1/p$ straightens it.
+
+**Teaching it.** Collect the data, plot $V$ against $p$, then ask how to make it a straight line.
+
+**Some numbers.** A plunger of 2 cm² with 1 kg hung on it reduces the pressure by about $9.8 / 0.0002 \approx 49$ kPa, roughly halving it.
+
+[*AI has been used to help make this a readable and sensible summary for non-specialists.*]{.plain-terms-note}
+::::
+:::
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Gas syringe with clip-sealed tubing
+-   Slotted masses and hanger
+-   Clamp stand
+-   Barometer reading
+-   Vernier calipers (to measure plunger diameter)
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}}
+
+KS4: {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+:::
+::::::
+:::::::
+
+**See also:** [Science in School: teaching gas pressure with a syringe balance](https://scienceinschool.org/article/2026/teaching-gas-pressure-with-a-syringe-balance/).
+
+### A cloud in a bottle
+
+Put a few cm³ of water in a large flask or aspirator bottle and fit a bung with a glass tube and a short length of rubber tubing. Blow down the tubing to raise the pressure, pinch it shut, then let the air expand suddenly by pulling out the bung: a cloud appears. Put the bung back and blow in again, and the cloud disappears. Light it brightly from the side against a dark background. After a few goes the clouds get feeble, because the droplets have carried the dust down with them. Drop in a lit match, or some smoke from a smouldering splint, and good clouds come straight back. A large plastic bottle that you squeeze and release makes a quick class version.
+
+**Theory:** When the gas expands quickly it does work and cools; water vapour condenses into tiny droplets on the smoke particles, which act as nucleation sites. Real clouds form in rising, expanding air in the same way.
+
+::: {.content-visible when-profile="plain"}
+:::: {.callout-tip .plain-terms collapse="true" icon="false"}
+## In plain terms
+
+**The idea.** When the squeezed air in the bottle suddenly expands, it does work and cools. Cool air can't hold as much water vapour, so the vapour condenses onto the smoke particles as tiny droplets: a cloud.
+
+**Watch out for.** Students think the cloud is smoke. Without water vapour, you only get smoke; without smoke, no cloud forms.
+
+**Teaching it.** Try it without smoke first. Then add the smoke and see the cloud.
+
+**Some numbers.** A sudden 10% drop in pressure cools the air by about 8 °C, enough to make it saturated.
+
+[*AI has been used to help make this a readable and sensible summary for non-specialists.*]{.plain-terms-note}
+::::
+:::
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Large round-bottomed flask or aspirator bottle, with bung, glass tube and rubber tubing
+-   Bright lamp and a dark background
+-   Water
+-   Splint and matches
+-   Large clear plastic bottle (class version)
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS4: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+:::
+::::::
+:::::::
+
+**Adapted from:** *Nuffield Physics: Guide to Experiments I* (Nuffield Foundation), experiment 80. **See also:** [RSC: forming a cloud in a bottle](https://edu.rsc.org/).
+
+### Pouring a gas
+
+Balance two beakers on a balance, then 'pour' carbon dioxide from a third beaker into one of them: that side goes down. Pour the invisible gas over a row of tea lights and watch them go out one by one.
+
+**Theory:** Carbon dioxide is about 1.5 times as dense as air, so it flows downhill and collects at the bottom of containers.
+
+::: {.content-visible when-profile="plain"}
+:::: {.callout-tip .plain-terms collapse="true" icon="false"}
+## In plain terms
+
+**The idea.** Carbon dioxide is heavier than air. Pour it from a beaker and it flows down like an invisible liquid, collecting in low places.
+
+**Watch out for.** Students think gases always rise. Dense gases sink.
+
+**Teaching it.** Pour the gas over a row of tea lights and let them go out one by one. Then link it to the dangers of CO₂ in cellars and the Lake Nyos disaster.
+
+**Some numbers.** CO₂ has a density of about 1.8 kg/m³, against 1.2 kg/m³ for air.
+
+[*AI has been used to help make this a readable and sensible summary for non-specialists.*]{.plain-terms-note}
+::::
+:::
+
+**Safety:** Ventilate the room; handle dry ice with gloves.
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Source of CO₂ (dry ice, or bicarbonate and vinegar in a flask)
+-   Beakers
+-   Balance
+-   Tea lights
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS4: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS5: {{< fa star >}} {{< fa star >}}
+:::
+::::::
+:::::::
+
+**Idea from:** @sutton1938, demonstration M-316.
+
+### A gas siphon
+
+Fill a beaker on a stand with carbon dioxide, then siphon it through a tube into a lower beaker containing a lit candle. The candle goes out.
+
+![Carbon dioxide siphons downhill like a liquid.](images/gas-siphon.png){fig-align="center" width="45%" fig-alt="Carbon dioxide flowing through a tube from a raised beaker to a lower one containing a candle."}
+
+**Theory:** A dense gas flows just like a liquid, so siphoning works for the same reason.
+
+::: {.content-visible when-profile="plain"}
+:::: {.callout-tip .plain-terms collapse="true" icon="false"}
+## In plain terms
+
+**The idea.** A dense gas behaves like a liquid. Fill a tube with it and it flows over the edge and down into the lower beaker, just as water in a siphon does.
+
+**Watch out for.** Students think a siphon needs a liquid. It just needs something denser than the surroundings.
+
+**Teaching it.** Show a water siphon first, then the gas siphon with the candle.
+
+**Some numbers.** A 250 ml beaker of carbon dioxide is usually enough to put out several tea lights.
+
+[*AI has been used to help make this a readable and sensible summary for non-specialists.*]{.plain-terms-note}
+::::
+:::
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   CO₂ source
+-   Two beakers
+-   Rubber tubing
+-   Tea light
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS4: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}}
+:::
+::::::
+:::::::
+
+**Idea from:** @sutton1938, demonstration M-318.
+
+### Air buoys things up
+
+Balance a large, light object (a big cork or a sealed empty flask) against a small brass mass on a simple balance inside a bell jar. Pump out the air and the large object sinks.
+
+**Theory:** Air gives everything an upthrust equal to the weight of air displaced. The large object displaced more air, so it was being buoyed up more; take the air away and the balance shows its true, heavier weight.
+
+::: {.content-visible when-profile="plain"}
+:::: {.callout-tip .plain-terms collapse="true" icon="false"}
+## In plain terms
+
+**The idea.** Air gives everything a small upthrust, like water does. A big, light object pushes aside more air than a small heavy one, so it's buoyed up more. Remove the air and the big object's true weight shows.
+
+**Watch out for.** Students think the vacuum somehow makes things heavier. It just removes the upthrust.
+
+**Teaching it.** Ask what would happen to a big balloon and a small brass weight balanced in air if you took the air away.
+
+**Some numbers.** A 1 litre object gets about 0.012 N of upthrust from air, which is the weight of about 1.2 g.
+
+[*AI has been used to help make this a readable and sensible summary for non-specialists.*]{.plain-terms-note}
+::::
+:::
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Bell jar and vacuum pump
+-   Small beam balance
+-   Large cork or sealed flask
+-   Small brass mass
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}} {{< fa star >}}
+
+KS4: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+:::
+::::::
+:::::::
+
+**Idea from:** @sutton1938, demonstration M-327.
+
+### Archimedes meets Charles
+
+Show a helium balloon and explain why it floats, then ask how you could make it sink: by making it smaller. Somebody usually suggests cooling it. Lower the balloon into liquid nitrogen. It shrinks to about a quarter of its volume, which is a satisfying check of Charles's law. Then put the shrunken balloon on the bench. As it warms it swells again and, with suitable ceremony, rises off the table.
+
+**Theory:** At constant pressure $V \propto T$. Cooling from about 293 K to 77 K reduces the volume to about $77/293 \approx 0.26$ of its original value, so the upthrust drops below the balloon's weight. As the helium warms, the volume and the upthrust recover.
+
+::: {.content-visible when-profile="plain"}
+:::: {.callout-tip .plain-terms collapse="true" icon="false"}
+## In plain terms
+
+**The idea.** Gases shrink when cooled. Cool a helium balloon in liquid nitrogen and it shrinks to about a quarter of its size, pushing aside much less air and so getting much less upthrust. It sinks. As it warms, it swells and rises again.
+
+**Watch out for.** Students think the helium has escaped. It's all still in there; it has just shrunk.
+
+**Teaching it.** Lower the balloon into liquid nitrogen in front of the class, then put it on the bench and wait.
+
+**Some numbers.** From 293 K to 77 K the volume drops to about $77/293 \approx 0.26$, about a quarter.
+
+[*AI has been used to help make this a readable and sensible summary for non-specialists.*]{.plain-terms-note}
+::::
+:::
+
+**Safety:** Liquid nitrogen causes cold burns: use cryogenic gloves, eye protection, tongs, and a well-ventilated room, following CLEAPSS guidance.
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Helium-filled balloon (inflate on the day; helium leaks through rubber)
+-   Liquid nitrogen in a Dewar
+-   Tongs, paper clip ballast if needed
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS4: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+:::
+::::::
+:::::::
+
+**Idea from:** *A Potpourri of Physics Teaching Ideas*, ed. Donna A. Berry (AAPT, 1987), a collection of notes from *The Physics Teacher*.
+
+### Pressure from a stream of balls
+
+Turn the pan of a kitchen or lever-arm balance upside down so that balls bounce off it instead of collecting. Pour a steady stream of steel balls or marbles onto it from about 30 cm above, with a tray (or a wall of books) round the balance to catch them. The balance shows a steady reading while the stream keeps up, and a bigger reading if you pour faster or from higher.
+
+**Theory:** Each ball gives the pan a tiny impulse as it bounces. The heavy pan and balance can't respond to each one separately, so they average the impulses into a steady push, just as a wall averages the impacts of gas molecules into a steady pressure. More balls per second, or faster balls, give a bigger force.
+
+::: {.content-visible when-profile="plain"}
+:::: {.callout-tip .plain-terms collapse="true" icon="false"}
+## In plain terms
+
+**The idea.** Gas pressure is the steady push from countless tiny molecules hitting a wall. Here the balls play the part of the molecules, and the balance shows that lots of separate hits add up to a smooth, steady force.
+
+**Watch out for.** Students imagine gas molecules pushing on a wall by leaning on it. The force comes from collisions, and it depends on how many hit each second and how fast they are moving.
+
+**Teaching it.** Pour slowly, then faster, then from higher, and ask students to predict the reading each time. Link 'faster' to higher temperature.
+
+**Some numbers.** Fifty 5 g balls a second, each arriving at 2.4 m/s (dropped 30 cm) and bouncing back up at about the same speed, give a force of about $50 \times 0.005 \times 4.8 \approx 1.2$ N.
+
+[*AI has been used to help make this a readable and sensible summary for non-specialists.*]{.plain-terms-note}
+::::
+:::
+
+**Safety:** Collect stray balls before anyone treads on them.
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Kitchen or lever-arm balance with the pan turned upside down
+-   Several hundred steel balls or marbles
+-   Large tray or books to catch them
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS4: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}}
+:::
+::::::
+:::::::
+
+**Adapted from:** *Nuffield Physics: Guide to Experiments IV* (Nuffield Foundation), experiment 82a.
+
+### Why the atmosphere thins out with height
+
+Use a three-dimensional kinetic theory model: a tall transparent tube with a vibrating base that throws small beads around. Take out the piston or lid so that the beads are free to rise as far as they like. With the vibrator running, the beads crowd near the bottom and get sparser and sparser higher up the tube: a model atmosphere.
+
+**Theory:** The 'molecules' are pulled down by gravity but kept moving by collisions. Lower down, each layer has to hold up the weight of all the layers above it, so it is compressed more and is denser. The real atmosphere thins out in the same way, halving in density roughly every 5.5 km.
+
+::: {.content-visible when-profile="plain"}
+:::: {.callout-tip .plain-terms collapse="true" icon="false"}
+## In plain terms
+
+**The idea.** Gravity pulls the air down, but the moving molecules keep bouncing up again. The result is a crowd near the ground that thins out the higher you go. The beads in the tube do exactly this.
+
+**Watch out for.** Students think the atmosphere stops at a sharp edge. It gets gradually thinner and thinner, with no clear top.
+
+**Teaching it.** Turn the vibrator up (hotter gas) and the beads spread higher. Ask why mountaineers need extra oxygen.
+
+**Some numbers.** Air pressure at the top of Everest (8.8 km) is about a third of its value at sea level.
+
+[*AI has been used to help make this a readable and sensible summary for non-specialists.*]{.plain-terms-note}
+::::
+:::
+
+**Safety:** Keep fingers away from the vibrator.
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Three-dimensional kinetic theory model with vibrator
+-   Variable power supply for the vibrator
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS4: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}}
+:::
+::::::
+:::::::
+
+**Adapted from:** *Nuffield Physics: Guide to Experiments IV* (Nuffield Foundation), experiment 81.
+
+### Following one marble: the mean free path
+
+Put a few marbles in a tray, one of them a different colour, and keep the tray horizontal while you shake it gently. Students concentrate on the odd-coloured marble and watch the path it follows: short straight runs, sudden changes of direction at each collision, and no steady progress anywhere. Add more marbles and the straight runs get shorter.
+
+![The marked marble's zigzag path between collisions.](images/mean-free-path.png){fig-align="center" width="45%" fig-alt="A tray of marbles with the zigzag path of one red marble marked."}
+
+**Theory:** The average distance a molecule travels between collisions is its mean free path. In air at room temperature it's about 70 nm, a few hundred times the size of a molecule, which is why smells spread slowly even though the molecules move at hundreds of metres per second.
+
+::: {.content-visible when-profile="plain"}
+:::: {.callout-tip .plain-terms collapse="true" icon="false"}
+## In plain terms
+
+**The idea.** A gas molecule zooms along in a straight line until it hits another one, then shoots off in a new direction. Watching one marble shows how jerky and random its path is.
+
+**Watch out for.** Students think fast molecules should carry a smell across a room in a fraction of a second. All those collisions mean the molecule keeps being knocked back.
+
+**Teaching it.** Ask students to sketch the path of the coloured marble. Then add more marbles and ask them to predict how the path changes.
+
+**Some numbers.** Air molecules move at about 500 m/s but travel only about 70 nm between collisions: around 7 billion collisions every second.
+
+[*AI has been used to help make this a readable and sensible summary for non-specialists.*]{.plain-terms-note}
+::::
+:::
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Shallow trays
+-   Marbles, including one of a different colour in each tray
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS4: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}}
+:::
+::::::
+:::::::
+
+**Adapted from:** *Nuffield Physics: Guide to Experiments IV* (Nuffield Foundation), experiment 100.
+

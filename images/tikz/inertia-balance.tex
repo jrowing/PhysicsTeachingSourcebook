@@ -1,0 +1,23 @@
+\documentclass[tikz,border=6pt]{standalone}
+\usepackage[T1]{fontenc}\usepackage{helvet}\renewcommand{\familydefault}{\sfdefault}
+\input{stickstyle.tex}
+\begin{document}
+\begin{tikzpicture}
+% bench and clamp
+\fill[ptgrey!30] (-0.6,-0.4) rectangle (1.0,1.3); \node[lbl,font=\scriptsize] at (-0.1,1.55) {bench edge};
+\fill[ptgrey!70] (0,0) rectangle (0.9,0.9); \draw[stick,line width=1.3pt] (0,0) rectangle (0.9,0.9);
+\node[lbl,font=\scriptsize] at (0.45,-0.7) {clamp};
+% strips (bent slightly) and tray
+\draw[ink,line width=2pt] (0.9,0.65) .. controls (2.5,0.7) and (3.5,0.85) .. (5,0.9);
+\draw[ink,line width=2pt] (0.9,0.25) .. controls (2.5,0.3) and (3.5,0.45) .. (5,0.5);
+\node[lbl,font=\scriptsize] at (2.9,1.25) {springy steel strips};
+\fill[ptgrey!40] (5,0.3) rectangle (7.2,1.1); \draw[stick,line width=1.4pt] (5,0.3) rectangle (7.2,1.1);
+\foreach \x in {5.55,6.1,6.65} \draw[ink,line width=1pt,fill=white] (\x,0.7) circle (0.17);
+\fill[ink] (6.1,0.88) rectangle (6.4,1.45); \node[lbl,font=\scriptsize] at (6.25,1.7) {1 kg};
+\node[lbl,font=\scriptsize] at (6.1,-0.05) {tray (seen from above)};
+% oscillation arrow
+\draw[motion,{Stealth[length=6pt]}-{Stealth[length=6pt]}] (7.5,0.2) -- (7.5,1.2);
+
+\node[lbl,font=\scriptsize,anchor=west] at (7.7,0.7) {tray oscillates from side to side};
+\end{tikzpicture}
+\end{document}

@@ -1,0 +1,12 @@
+\documentclass[tikz,border=6pt]{standalone}
+\usepackage[T1]{fontenc}\usepackage{helvet}\renewcommand{\familydefault}{\sfdefault}
+\input{stickstyle.tex}
+\begin{document}
+\begin{tikzpicture}
+\shade[ball color=white] (-1.0,0) circle (0.28); \draw[ln,line width=0.8pt] (-1.0,0) circle (0.28); \draw[motion] (-0.7,0) -- (0.6,0) node[s,midway,above] {\(\vec u\)};
+\draw[dsh] (1.0,0) circle (0.28); \draw[ln,line width=0.8pt,fill=ptred!60] (1.46,-0.32) circle (0.28);
+\draw[motion] (1.0,0) -- (1.86,1.23) node[s,above] {\(\vec v_1\)}; \draw[motion,draw=ptred] (1.46,-0.32) -- (3.1,-1.46) node[s,right] {\(\vec v_2\)};
+\draw[hair,rotate around={-35:(1.0,0)}] (1.0,0.2) -- (1.2,0.2) -- (1.2,0); \node[s] at (1.75,0.28) {90°};
+\begin{scope}[shift={(0.1,-2.6)}]\draw[motion] (0,0) -- (3,0) node[s,midway,below] {\(\vec u\)}; \draw[motion] (0,0) -- (0.987,1.41) node[s,midway,left] {\(\vec v_1\)}; \draw[motion,draw=ptred] (0.987,1.41) -- (3,0) node[s,midway,above right] {\(\vec v_2\)}; \draw[hair,rotate around={-35:(0.987,1.41)}] (0.987,1.21) -- (1.187,1.21) -- (1.187,1.41);\end{scope}
+\end{tikzpicture}
+\end{document}

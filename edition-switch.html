@@ -1,0 +1,39 @@
+<style>
+.edition-toggle { display: flex; margin: 0 0 0.9rem 0; border: 0.5px solid var(--tpt-border-strong, rgba(0,0,0,.2));
+  border-radius: 8px; overflow: hidden; font-family: Inter, system-ui, sans-serif; font-size: 0.78rem; }
+.edition-toggle a { flex: 1; text-align: center; padding: 0.4rem 0.3rem; text-decoration: none;
+  color: var(--tpt-secondary, #5c5c58); line-height: 1.25; }
+.edition-toggle a + a { border-left: 0.5px solid var(--tpt-border-strong, rgba(0,0,0,.2)); }
+.edition-toggle a.active { background: var(--tpt-accent, #8a6d3b); color: #fff; font-weight: 600; }
+.edition-toggle-label { font-family: Inter, system-ui, sans-serif; font-size: 10px; letter-spacing: 0.1em;
+  text-transform: uppercase; color: var(--tpt-accent, #8a6d3b); margin: 0 0 0.3rem 0; }
+</style>
+<script>
+// Edition switch: a Standard / Non-specialist toggle at the top of the sidebar, plus the
+// "Edition" menu in the navbar. Both go to the same page in the other edition.
+document.addEventListener('DOMContentLoaded', function () {
+  var path = location.pathname;
+  var plain = path.indexOf('/plain-terms/') !== -1;
+  var dir = path.substring(0, path.lastIndexOf('/') + 1);
+  var page = path.substring(path.lastIndexOf('/') + 1) || 'index.html';
+  var stdUrl = plain ? dir.replace(/plain-terms\/$/, '') + page : path || page;
+  var plainUrl = plain ? path : dir + 'plain-terms/' + page;
+  stdUrl += location.hash; plainUrl += location.hash;
+
+  // navbar menu items
+  document.querySelectorAll('a[href$="/PhysicsTeachingSourcebook/"]').forEach(function (a) { a.href = stdUrl; if (!plain) a.classList.add('active'); });
+  document.querySelectorAll('a[href$="/PhysicsTeachingSourcebook/plain-terms/"]').forEach(function (a) { a.href = plainUrl; if (plain) a.classList.add('active'); });
+
+  // sidebar toggle
+  var host = document.querySelector('#quarto-sidebar .sidebar-menu-container') || document.querySelector('#quarto-sidebar');
+  if (!host) return;
+  var wrap = document.createElement('div');
+  wrap.innerHTML = '<div class="edition-toggle-label">Edition</div>' +
+    '<div class="edition-toggle">' +
+    '<a href="' + stdUrl + '"' + (plain ? '' : ' class="active"') + '>Standard</a>' +
+    '<a href="' + plainUrl + '"' + (plain ? ' class="active"' : '') + ' title="Adds an ‘In plain terms’ box after every demo’s theory">Non-specialist</a>' +
+    '</div>' +
+    (plain ? '<p style="font-size:0.7rem;line-height:1.35;opacity:0.75;margin:-0.4rem 0 0.9rem;font-family:Inter,system-ui,sans-serif;">AI has been used to help make the \u2018In plain terms\u2019 boxes readable, sensible summaries for non-specialists.</p>' : '');
+  host.insertBefore(wrap, host.firstChild);
+});
+</script>

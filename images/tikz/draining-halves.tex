@@ -1,0 +1,10 @@
+\documentclass[tikz,border=6pt]{standalone}
+\usepackage[T1]{fontenc}\usepackage{helvet}\renewcommand{\familydefault}{\sfdefault}
+\input{stickstyle.tex}
+\begin{document}
+\begin{tikzpicture}
+\draw[ax] (0,0) -- (5.4,0) node[s,below left,yshift=-10pt] {time}; \draw[ax] (0,0) -- (0,3.8) node[s,above] {water level}; \draw[ptblue,line width=1.4pt,domain=0:5,samples=60] plot (\x,{3.2*exp(-\x*0.6931/1.2)});
+\foreach \k/\h/\l in {1/1.6/{\(h_0/2\)},2/0.8/{\(h_0/4\)},3/0.4/{\(h_0/8\)}}{\draw[dsh] (0,\h) -- ({1.2*\k},\h) -- ({1.2*\k},0); \fill[ptred] ({1.2*\k},\h) circle (0.06); \node[s,anchor=east] at (-0.05,\h) {\l};} \node[s,anchor=east] at (-0.05,3.2) {\(h_0\)};
+\foreach \k in {0,1,2} \draw[dim,draw=ptred] ({1.2*\k},-0.22) -- ({1.2*\k+1.2},-0.22); \node[s,text=ptred] at (1.8,-0.48) {equal times};
+\end{tikzpicture}
+\end{document}

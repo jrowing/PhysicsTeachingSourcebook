@@ -1,0 +1,23 @@
+.Rproj.user
+.Rhistory
+.RData
+.Ruserdata
+
+/.quarto/
+
+# build output
+/_book/
+/_book 2/
+/_book.zip
+/site_libs/
+*.aux
+*.log
+*.toc
+/The-Physics-Teacher.tex
+.DS_Store
+/.quarto/
+/_transfer.tgz
+/_deleted.txt
+/The-Physics-Teaching-Sourcebook.tex
+/_book-plain/
+/The-Physics-Teaching-Sourcebook-Non-specialist.tex

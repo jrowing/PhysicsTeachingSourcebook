@@ -1,0 +1,16 @@
+\documentclass[tikz,border=6pt]{standalone}
+\usepackage[T1]{fontenc}\usepackage{helvet}\renewcommand{\familydefault}{\sfdefault}
+\input{stickstyle.tex}
+\begin{document}
+\begin{tikzpicture}
+\draw[ptblue!60,line width=1pt,dashed] (2.2,4) ellipse (2.6 and 0.6);
+\draw[ink,line width=1.2pt] (2.2,4) -- (4.8,4); \shade[ball color=ptred!60] (4.8,4) circle (0.2);
+\node[lbl,font=\scriptsize,anchor=west] at (5.05,4.05) {bung, mass \(m\)};
+\draw[stick,line width=4pt,draw=ptgrey!80] (2.2,4) -- (2.2,2.3); \node[lbl,font=\scriptsize,anchor=east] at (2.05,3.0) {glass tube};
+\draw[ink,line width=1pt] (2.2,2.3) -- (2.2,1.2);
+\draw[ink,line width=1.2pt] (2.12,2.05) -- (2.28,2.05); \node[lbl,font=\scriptsize,anchor=west] at (2.4,2.05) {paper-clip marker};
+\draw[stick,line width=1.3pt,fill=ptgrey!40] (1.9,0.5) rectangle (2.5,1.2); \node[lbl,font=\scriptsize,anchor=west] at (2.6,0.85) {hanging mass \(M\)};
+\draw[force] (4.5,4.35) -- (3.4,4.35); \node[lbl,font=\scriptsize,text=ptred] at (3.3,5.05) {\(Mg = \frac{4\pi^2 m r}{T^2}\)};
+\draw[{Stealth[length=5pt]}-{Stealth[length=5pt]},ink,line width=0.8pt] (2.2,3.7) -- (4.8,3.7); \node[lbl,font=\scriptsize] at (3.5,3.45) {radius \(r\)};
+\end{tikzpicture}
+\end{document}

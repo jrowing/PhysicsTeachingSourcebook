@@ -1,0 +1,31 @@
+---
+title: "Phy-Phox: Physics Phone Experiments"
+format: html
+---
+
+## Introduction
+
+Almost every student now carries a better set of sensors in their pocket than most school labs owned twenty years ago. **phyphox** (say "fee-fox", short for *physical phone experiments*) is a free app from RWTH Aachen University that lets you use them. It runs on Android and iPhone, has no adverts or in-app purchases, and it's very good.
+
+Open it and you'll find a long list of ready-made experiments, each built around one or more of the phone's sensors:
+
+-   **accelerometer:** free fall, pendulums, springs, vibrations, lifts and roller coasters
+-   **gyroscope:** spinning, rolling and anything that rotates
+-   **magnetometer:** fields around magnets and wires, and the Earth's own field
+-   **barometer:** pressure, and so height, up a flight of stairs or in a lift
+-   **microphone and speaker:** frequency, beats, the Doppler effect, sonar, the speed of sound
+-   **light sensor (Android only) and camera:** light intensity, inverse square law, colour
+
+Each experiment shows live graphs, and the app can do some of the analysis for you (integrating, differentiating, Fourier transforms). You can export the data as a spreadsheet for proper analysis at A-level.
+
+## Using it in the lab
+
+A few things I've found worth knowing:
+
+-   **Remote access is the best feature.** Switch it on and the phone shows a web address. Type that into the classroom computer (on the same Wi-Fi) and you can watch, start and stop the experiment on the projector while the phone is spinning on a turntable or swinging on a string.
+-   **Students' own phones are fine.** Most phones from the last five years or so have all the sensors you need. Pairs work well: one phone does the experiment while the other films it.
+-   **Protect the phone.** A phone doing free fall needs a cushion, a phone on a turntable needs tape, and a phone on a pendulum needs a very secure string. Nobody wants to explain to a parent why theirs went through a window.
+-   **The acoustic stopwatch is brilliant.** It starts at one loud sound and stops at the next, which makes timing a falling ball or a pendulum swing very easy.
+-   **You can make your own experiments**, using phyphox's own editor, and share them with a QR code.
+
+Experiments using phyphox appear throughout this book. The [phyphox website](https://phyphox.org) has many more, along with some good teaching ideas.

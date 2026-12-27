@@ -1,0 +1,16 @@
+\documentclass[tikz,border=6pt]{standalone}
+\usepackage[T1]{fontenc}\usepackage{helvet}\renewcommand{\familydefault}{\sfdefault}
+\input{stickstyle.tex}
+\begin{document}
+\begin{tikzpicture}
+\draw[ln,water] (-0.95,2.2) rectangle (0.95,3.1); \draw[ln] (-0.95,2.2) rectangle (0.95,3.7);
+\draw[ln,water] (-0.95,0) rectangle (0.95,0.5); \draw[ln] (-0.95,0) rectangle (0.95,1.5);
+\draw[ln,water] (-1.5,4.4) -- (-1.35,4.25) -- (1.35,4.25) -- (1.5,4.4) -- cycle; \draw[ln] (-1.65,4.65) -- (-1.35,4.25) -- (1.35,4.25) -- (1.65,4.65);
+\draw[line width=2.6pt,draw=ptblue!60] (-1.2,4.25) -- (-1.2,0.9) -- (-0.6,0.9) -- (-0.6,0.2);
+\draw[line width=2.6pt,draw=ptgrey] (0.6,1.35) -- (0.6,3.5);
+\draw[line width=2.6pt,draw=ptblue!60] (0,2.35) -- (0,4.9);
+\draw[ptblue,line width=1.1pt] (0,4.9) .. controls (0,5.7) and (0.55,5.6) .. (0.65,4.5) (0,4.9) .. controls (0,5.7) and (-0.55,5.6) .. (-0.65,4.5);
+\draw[motion,line width=1pt] (-1.45,3.4) -- (-1.45,2.4); \draw[motion,line width=1pt,draw=ink!60] (0.82,1.65) -- (0.82,2.1);
+\node[s,anchor=west] at (1.05,2.9) {full bottle:\\water pushed up\\and out}; \node[s,anchor=west] at (1.05,1.8) {squashed air\\goes up}; \node[s,anchor=west] at (1.05,0.55) {empty bottle:\\water runs in};
+\end{tikzpicture}
+\end{document}

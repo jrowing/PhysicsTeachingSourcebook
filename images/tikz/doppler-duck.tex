@@ -1,0 +1,11 @@
+\documentclass[tikz,border=6pt]{standalone}
+\usepackage[T1]{fontenc}\usepackage{helvet}\renewcommand{\familydefault}{\sfdefault}
+\input{stickstyle.tex}
+\begin{document}
+\begin{tikzpicture}
+\foreach \k in {1,...,6} \draw[ptblue,line width=1pt] (-0.22*\k,0) circle ({0.4*\k});
+\draw[ln,fill=yellow!80] (-0.32,0) .. controls (-0.3,-0.25) and (0.2,-0.25) .. (0.22,0) -- (-0.05,0.02) -- (-0.4,0.13) -- cycle; \draw[ln,line width=0.9pt,fill=yellow!80] (0.15,0.16) circle (0.13); \fill[orange] (0.27,0.2) -- (0.42,0.13) -- (0.27,0.1) -- cycle;
+\draw[motion] (1.3,0) -- (2.2,0); \draw[dim,draw=ptred] (0.54,-0.5) -- (0.9,-0.5); 
+\node[s,anchor=west] at (1.25,-0.75) {crests squashed\\together in front}; \node[s,anchor=east] at (-3.85,0) {stretched out\\behind};
+\end{tikzpicture}
+\end{document}

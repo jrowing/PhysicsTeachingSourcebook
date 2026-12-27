@@ -1,0 +1,23 @@
+\documentclass[tikz,border=6pt]{standalone}
+\usepackage[T1]{fontenc}\usepackage{helvet}\renewcommand{\familydefault}{\sfdefault}
+\input{stickstyle.tex}
+\begin{document}
+\begin{tikzpicture}
+% battery
+\draw[stick,line width=1.5pt,fill=ptgrey!25,rounded corners=3pt] (0,0) rectangle (1.2,3.2);
+\fill[ink] (0.4,3.2) rectangle (0.8,3.4); \node[lbl,font=\scriptsize] at (0.6,1.6) {AA}; \node[lbl,font=\scriptsize] at (0.6,3.65) {+};
+% screw hanging from negative end? standard: screw on + terminal held by magnet at bottom
+\draw[ink,line width=2pt] (0.6,0) -- (0.6,-0.9); \fill[ink] (0.6,-0.9) -- (0.52,-0.75) -- (0.68,-0.75) -- cycle;
+\draw[stick,line width=1.4pt,fill=ptgrey!60] (0.0,-1.25) rectangle (1.2,-0.95); \node[lbl,font=\scriptsize,anchor=east] at (-0.1,-0.7) {screw};
+\draw[stick,line width=1.4pt,fill=ptgrey!80] (-0.2,-1.65) rectangle (1.4,-1.25); \node[lbl,font=\scriptsize,anchor=east] at (-0.3,-1.45) {disc magnet};
+% wire
+\draw[ptred!80!black,line width=1.8pt] (0.6,3.45) .. controls (1.6,4.2) and (2.4,3.2) .. (2.2,0.5) .. controls (2.1,-1.0) and (1.8,-1.45) .. (1.4,-1.45);
+\node[lbl,font=\scriptsize,anchor=west] at (2.4,1.6) {wire touching edge of magnet};
+% arrows
+\draw[ptblue,line width=1.6pt,-{Stealth[length=6pt]}] (0.6,-2.3) -- (0.6,-1.7); \node[lbl,font=\scriptsize,text=ptblue] at (0.6,-2.55) {field \(B\)};
+\draw[ptred,line width=1.6pt,-{Stealth[length=6pt]}] (0.65,-1.12) -- (1.15,-1.12);
+\node[lbl,font=\scriptsize,text=ptred,anchor=west] at (1.5,-2.05) {current across the magnet};
+\draw[ink,line width=1.6pt,-{Stealth[length=6pt]}] (-0.4,-2.0) arc[start angle=200,end angle=340,x radius=1.0,y radius=0.3];
+\node[lbl,font=\scriptsize] at (0.6,-2.95) {magnet and screw spin};
+\end{tikzpicture}
+\end{document}

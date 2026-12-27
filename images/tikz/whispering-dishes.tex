@@ -1,0 +1,10 @@
+\documentclass[tikz,border=6pt]{standalone}
+\usepackage[T1]{fontenc}\usepackage{helvet}\renewcommand{\familydefault}{\sfdefault}
+\input{stickstyle.tex}
+\begin{document}
+\begin{tikzpicture}
+\draw[ln,line width=2pt,domain=-1.3:1.3,samples=30] plot ({\x*\x/3.6},\x); \draw[ln,line width=2pt,domain=-1.3:1.3,samples=30] plot ({7-\x*\x/3.6},\x);
+\foreach \y in {-1.1,-0.6,0.6,1.1}{\draw[ray,draw=ptblue,line width=0.9pt] (0.9,0) -- ({\y*\y/3.6},\y) -- ({7-\y*\y/3.6},\y) -- (6.1,0); \draw[rayto,draw=ptblue,line width=0.9pt] (3.2,\y) -- (3.6,\y);}
+\draw[ln,fill=ptred!50] (0.9,0) circle (0.12); \draw[ln,fill=ptgreen!50] (6.1,0) circle (0.12); \node[s,anchor=west] at (1.1,0) {ticking watch\\at the focus}; \node[s,anchor=east] at (5.9,0) {your ear at\\the other focus};
+\end{tikzpicture}
+\end{document}

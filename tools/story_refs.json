@@ -1,0 +1,1300 @@
+{
+ "CITE": {
+  "Scientific.qmd": {
+   "N-rays": [
+    "aps_nrays",
+    "wood1904"
+   ],
+   "The neutrinos": [
+    "sciam_opera",
+    "mit_opera"
+   ],
+   "Testing Einstein": [
+    "dyson1920",
+    "sciam_eddington"
+   ],
+   "Ravens": [
+    "brock_waves"
+   ]
+  },
+  "BasicPhysics.qmd": {
+   "The Mars Climate": [
+    "mco1999"
+   ],
+   "Fermi": [
+    "katz2021"
+   ],
+   "Drag, Planes": [
+    "aps_reynolds"
+   ],
+   "Galileo Rolls": [
+    "nova_galileo"
+   ],
+   "Maxwell": [
+    "maxwell_faraday1861"
+   ],
+   "Banana": [
+    "bed_wiki",
+    "dchft_dose"
+   ],
+   "The Smoot": [
+    "mitmuseum_smoot"
+   ]
+  },
+  "WorkEnergyPower.qmd": {
+   "Hero": [
+    "vitruvius_morgan"
+   ],
+   "James Joule's Honeymoon": [
+    "aps_joule"
+   ],
+   "James Watt": [
+    "founders_watt",
+    "monticello_press"
+   ],
+   "The Falling Weight": [
+    "fhsc_joule",
+    "aps_joule"
+   ],
+   "The Boiling Amazon": [
+    "smu_ruzo"
+   ],
+   "The Human Body": [
+    "openstax_human"
+   ]
+  },
+  "ForcesNewton.qmd": {
+   "Newton": [
+    "newtonproject_stukeley"
+   ],
+   "The Horse and Cart": [
+    "iop_episode212"
+   ],
+   "The Duel": [
+    "pt_magdeburg"
+   ],
+   "The Nuclear Cannon": [
+    "brownlee_pascal",
+    "centauri_manhole"
+   ]
+  },
+  "Inertia.qmd": {
+   "From": [
+    "brock_forces"
+   ],
+   "The devil": [
+    "brock_forces"
+   ],
+   "A pound": [
+    "brock_forces"
+   ],
+   "Negative mass": [
+    "brock_forces"
+   ]
+  },
+  "Momentum.qmd": {
+   "Descartes": [
+    "leibniz_visviva"
+   ],
+   "\"Lacks": [
+    "aps_goddard_nyt"
+   ],
+   "Chadwick": [
+    "chadwick1932"
+   ],
+   "The Man Who": [
+    "dpma_barenyi"
+   ]
+  },
+  "CircularMotion.qmd": {
+   "Sputnik": [
+    "nasa_sputnik"
+   ],
+   "The World": [
+    "visitorlando_starflyer"
+   ],
+   "The Spinning Space": [
+    "johnson1977"
+   ]
+  },
+  "MiscMechanics.qmd": {
+   "Why cats": [
+    "brock_forces"
+   ],
+   "Murphy": [
+    "matthews1995"
+   ],
+   "The wobbly": [
+    "brock_forces"
+   ],
+   "Yo-yo": [
+    "brock_forces"
+   ]
+  },
+  "optics.qmd": {
+   "Alhazen": [
+    "mactutor_haytham"
+   ],
+   "Thomas Young": [
+    "brock_waves"
+   ],
+   "Polarisation": [
+    "brock_waves"
+   ],
+   "Hubble": [
+    "hst_allen",
+    "nasa_hubbleflaw",
+    "brock_waves"
+   ],
+   "Snell": [
+    "brock_waves"
+   ]
+  },
+  "NuclearPhysics.qmd": {
+   "\"Moonshine": [
+    "brock_quantum"
+   ],
+   "Lise Meitner": [
+    "meitner1939",
+    "aps_fission",
+    "brock_quantum"
+   ],
+   "A nuclear reactor": [
+    "osti_cp1",
+    "brock_quantum"
+   ],
+   "Chadwick": [
+    "brock_quantum"
+   ]
+  },
+  "Friction.qmd": {
+   "The Tragedy on the Rails": [
+    "ou_tay"
+   ],
+   "The Match": [
+    "dnb_walker"
+   ],
+   "The Ice of the Battle": [
+    "tankarchives_snow"
+   ],
+   "Da Vinci": [
+    "hutchings2016"
+   ],
+   "The Ancient Egyptian": [
+    "fall2014"
+   ],
+   "The Ice That Was": [
+    "yorkpost_penguins"
+   ],
+   "The Mystery of the Climbing": [
+    "autumn2000"
+   ],
+   "The Violinist": [
+    "unsw_bows"
+   ]
+  },
+  "Statics.qmd": {
+   "Archimedes": [
+    "nyu_archimedes"
+   ],
+   "The Bridge That": [
+    "britannica_arch"
+   ],
+   "Galileo": [
+    "nova_galileo"
+   ],
+   "Leonardo": [
+    "richter1970"
+   ],
+   "The Eiffel": [
+    "toureiffel_history"
+   ],
+   "The Discovery of Stress": [
+    "britannica_solids"
+   ],
+   "The Tower of Pisa": [
+    "ingenia_pisa"
+   ],
+   "The Mystery of the Hanging": [
+    "block2006"
+   ]
+  },
+  "Elasticity.qmd": {
+   "Hooke": [
+    "mactutor_hooke_quotes"
+   ],
+   "The Mystery of Rubber": [
+    "wiki_rubber"
+   ],
+   "Galileo": [
+    "britannica_solids"
+   ],
+   "The Elastic Limit": [
+    "britannica_solids"
+   ],
+   "From Steel": [
+    "wiki_spidersilk"
+   ],
+   "Elasticity and Human": [
+    "roberts2011"
+   ],
+   "The Discovery of Young": [
+    "mactutor_young",
+    "wiki_youngmod"
+   ],
+   "The History of Stress": [
+    "britannica_solids"
+   ]
+  },
+  "Fluids.qmd": {
+   "Archimedes": [
+    "vitruvius_morgan",
+    "mactutor_dsb_archimedes"
+   ],
+   "Bernoulli": [
+    "nasa_bernoulli_newton",
+    "nasa_equaltransit"
+   ],
+   "The Sinking of the Vasa": [
+    "vasamuseet"
+   ],
+   "Liquid Mirrors": [
+    "brock_waves"
+   ],
+   "Torricelli": [
+    "mactutor_torricelli"
+   ],
+   "Pascal": [
+    "wiki_pascalbarrel"
+   ],
+   "The Sticky Flow": [
+    "newton1687"
+   ],
+   "The Leidenfrost": [
+    "leidenfrost1756"
+   ],
+   "The Dam": [
+    "usbr_hoover"
+   ],
+   "The Curious Case": [
+    "wiki_poiseuille"
+   ]
+  },
+  "ThermalPhysics.qmd": {
+   "Carnot": [
+    "mactutor_clausius"
+   ],
+   "The Caloric": [
+    "chang2004",
+    "rumford1798"
+   ],
+   "Rumford": [
+    "rumford1798"
+   ],
+   "Joule": [
+    "joule1850"
+   ],
+   "The Discovery of Absolute": [
+    "kelvin1848",
+    "chang2004"
+   ],
+   "The Strange Behavior": [
+    "kapitza1938",
+    "allen1938"
+   ],
+   "The Greenhouse": [
+    "foote1856",
+    "tyndall1861"
+   ],
+   "Fourier": [
+    "fourier1822"
+   ],
+   "The Boltzmann": [
+    "mactutor_boltzmann"
+   ],
+   "The Evolution of Thermometers": [
+    "middleton1966",
+    "chang2004"
+   ]
+  },
+  "Quanta.qmd": {
+   "The Birth of Quantum": [
+    "aps_heisenberg",
+    "aip_helgoland"
+   ],
+   "Planck": [
+    "planck1901"
+   ],
+   "Einstein’s Photoelectric": [
+    "einstein1905",
+    "nobel1921"
+   ],
+   "Schrödinger": [
+    "schrodinger1935"
+   ],
+   "Heisenberg’s Uncertainty": [
+    "heisenberg1927"
+   ],
+   "The Double-Slit": [
+    "tonomura1989"
+   ],
+   "Bohr": [
+    "bohr1913"
+   ],
+   "The Quantum Revolution": [
+    "arute2019"
+   ],
+   "The Strange World": [
+    "epr1935",
+    "nobel2022"
+   ]
+  },
+  "GasLaws.qmd": {
+   "The Tragic Balloon": [
+    "wiki_zenith"
+   ],
+   "The Sealed Fountain": [
+    "hero_woodcroft"
+   ],
+   "Torricelli": [
+    "mactutor_torricelli"
+   ],
+   "Boyle": [
+    "boyle1662"
+   ],
+   "The Collapsing Can": [
+    "pt_magdeburg"
+   ],
+   "Charles": [
+    "wiki_charles"
+   ],
+   "The Deep-Sea": [
+    "henry1803",
+    "wiki_dcs"
+   ]
+  },
+  "Capacitors.qmd": {
+   "The Shocking Leyden": [
+    "wiki_leyden",
+    "heilbron1979"
+   ],
+   "Benjamin Franklin": [
+    "wiki_bose",
+    "lindahall_bose"
+   ],
+   "The Camera Flash": [
+    "wiki_flash"
+   ],
+   "Supercapacitors": [
+    "wiki_capa"
+   ],
+   "Capacitor Failures": [
+    "ieee_capacitors"
+   ]
+  },
+  "Electrostatics.qmd": {
+   "The Electric Boy": [
+    "spr_cottin"
+   ],
+   "The Ancient Amber": [
+    "heilbron1979"
+   ],
+   "Gilbert": [
+    "gilbert1600",
+    "heilbron1979"
+   ],
+   "The Sparks That": [
+    "heilbron1979"
+   ],
+   "Benjamin Franklin and the Kite": [
+    "cohen1990",
+    "heilbron1979"
+   ],
+   "Coulomb": [
+    "coulomb1785"
+   ],
+   "The Van de Graaff": [
+    "wiki_vdg"
+   ],
+   "The Shocking Truth": [
+    "wiki_tribo"
+   ],
+   "Static on Mars": [
+    "nasa_mars_sparks",
+    "cnrs_mars"
+   ],
+   "The Photocopier": [
+    "wiki_carlson"
+   ]
+  },
+  "CurrentElectricity.qmd": {
+   "The Murder of Georg": [
+    "mactutor_ohm",
+    "smg_ohm"
+   ],
+   "Volta and the Frog": [
+    "volta1800",
+    "pancaldi2003"
+   ],
+   "The War of the Currents": [
+    "jonnes2003",
+    "moran2002"
+   ],
+   "The Tragic Genius": [
+    "carlson2013"
+   ],
+   "The Longest Electrical": [
+    "gordon2002"
+   ],
+   "The Accidental Discovery": [
+    "thomson1897"
+   ],
+   "The Electric Chair": [
+    "moran2002"
+   ],
+   "The Baghdad": [
+    "wiki_baghdad"
+   ],
+   "Daniell Cell": [
+    "daniell1836"
+   ]
+  },
+  "Astronomy.qmd": {
+   "I suppose": [
+    "kragh2024",
+    "johns_hoyle"
+   ],
+   "Mary Somerville": [
+    "mactutor_somerville"
+   ],
+   "Grote Reber": [
+    "nrao_reber",
+    "greenbank_reber"
+   ],
+   "\"White Dielectric": [
+    "penzias1965",
+    "aps_holmdel",
+    "npr_penzias"
+   ],
+   "In space, nobody": [
+    "esa_sleep",
+    "csa_sleep"
+   ],
+   "Green stars": [
+    "sciencefocus_green",
+    "astronomy_green"
+   ],
+   "Listen to the stars": [
+    "ted_diazmerced"
+   ],
+   "Vera Rubin": [
+    "rubin1970",
+    "aps_rubin"
+   ],
+   "When the Universe": [
+    "esa_cosmiceras",
+    "nasa_firststars"
+   ],
+   "The Star That Blinked": [
+    "boyajian2016",
+    "uw_tabby"
+   ],
+   "The Voyager": [
+    "nasa_golden",
+    "nasa_golden_greetings"
+   ]
+  },
+  "Electromagnetism.qmd": {
+   "Oersted": [
+    "oersted1820"
+   ],
+   "Faraday and the Spinning": [
+    "faraday1832",
+    "james2010"
+   ],
+   "Faraday’s Journey": [
+    "james2010"
+   ],
+   "The Rivalry": [
+    "james2010"
+   ],
+   "Maxwell": [
+    "maxwell1865"
+   ],
+   "Hertz Proves": [
+    "hertz1893"
+   ],
+   "Edison’s Dynamo": [
+    "jonnes2003"
+   ],
+   "The Electric Bell": [
+    "wiki_bell"
+   ],
+   "MRI": [
+    "lauterbur1973",
+    "nobel2003med"
+   ],
+   "Containing the Sun": [
+    "wiki_tokamak"
+   ]
+  },
+  "Gravity.qmd": {
+   "Newton’s Apple": [
+    "newtonproject_stukeley"
+   ],
+   "Cavendish": [
+    "cavendish1798"
+   ],
+   "Einstein’s Elevator": [
+    "isaacson2007"
+   ],
+   "The Mystery of Mercury": [
+    "will2014"
+   ],
+   "The First Gravitational": [
+    "abbott2016"
+   ],
+   "The Falling Feather": [
+    "nasa_hammer"
+   ],
+   "Black Holes": [
+    "eht2019"
+   ],
+   "Galileo’s Tower": [
+    "wiki_pisa"
+   ],
+   "The Earth-Moon": [
+    "noaa_tides"
+   ],
+   "The Pioneer": [
+    "turyshev2012"
+   ]
+  },
+  "VibrationsWaves.qmd": {
+   "Huygens": [
+    "huygens1690"
+   ],
+   "Young’s Double-Slit": [
+    "young1804"
+   ],
+   "The Mystery of Sound": [
+    "brock_waves"
+   ],
+   "The Discovery of Electromagnetic": [
+    "maxwell1865",
+    "hertz1893"
+   ],
+   "Seismology": [
+    "lehmann1936"
+   ],
+   "The Doppler": [
+    "wiki_doppler"
+   ],
+   "Water Waves": [
+    "wiki_2004tsunami"
+   ],
+   "The Quantum Wave": [
+    "davisson1927"
+   ],
+   "The Invention of Radio": [
+    "nobel1909"
+   ],
+   "Resonance": [
+    "billah1991",
+    "strogatz2005"
+   ]
+  },
+  "Radioactivity.qmd": {
+   "Becquerel’s Accidental": [
+    "becquerel1896",
+    "nobel1903"
+   ],
+   "Marie Curie’s Nobel": [
+    "curie1898",
+    "nobel1903"
+   ],
+   "Rutherford’s Gold": [
+    "geiger1909",
+    "rutherford1911"
+   ],
+   "The Radium Girls": [
+    "moore2017"
+   ],
+   "The Manhattan": [
+    "rhodes1986"
+   ],
+   "The Mystery of Alpha": [
+    "rutherford1899"
+   ],
+   "Becquerel’s Photographic": [
+    "becquerel1896"
+   ],
+   "Marie Curie’s Legacy": [
+    "wiki_curieinst"
+   ],
+   "The Discovery of Nuclear": [
+    "rutherford1902",
+    "boltwood1907"
+   ],
+   "The Tragedy and Triumph": [
+    "wiki_chernobyl"
+   ]
+  }
+ },
+ "FIX": {
+  "Astronomy.qmd": {
+   "I suppose": [
+    [
+     "used the term to mock the expansionist theory of Georges Lemaître.",
+     "is often said to have used the term to mock the rival theory of Georges Lemaître, although the historian Helge Kragh argues that Hoyle simply wanted a vivid image for his radio listeners."
+    ]
+   ],
+   "Grote Reber": [
+    [
+     "He initially worked for companies like Radio Corporation of America (RCA) and had",
+     "He worked for radio manufacturers in Chicago and had"
+    ],
+    [
+     "\\#### Pioneer of Radio Astronomy",
+     "\n\n#### Pioneer of Radio Astronomy"
+    ],
+    [
+     "Breakthrough Work Reber mapped",
+     "\n\n#### Breakthrough Work\n\nReber mapped"
+    ]
+   ],
+   "\"White Dielectric": [
+    [
+     "Robert Penzias and Arno Wilson were interested in measuring the intensity of radiation from a supernova remnant and went aboutsetting up a horn antenna",
+     "Arno Penzias and Robert Wilson, radio astronomers at Bell Labs, were using a large horn antenna at Holmdel, New Jersey, to measure faint radio emission from our galaxy. They set up the antenna"
+    ]
+   ],
+   "When the Universe": [
+    [
+     "As the universe cooled down after the Big Bang a point was reached where the temperature was such that the emitted radiation was in the infra-red - in other words there was no visible light. The Universe became dark.",
+     "About 380 000 years after the Big Bang the Universe had cooled to roughly 3000 K, cool enough for electrons and nuclei to combine into neutral atoms, and light could travel freely for the first time. We still see that light today, stretched by the expansion of the Universe, as the cosmic microwave background. At first it glowed a dull orange-red, but as the Universe kept expanding the radiation was stretched into the infra-red: there was no visible light. The Universe became dark."
+    ],
+    [
+     "This was to remain the state until the first stars fused their first hydrogen and this was to happen about one billion years later!",
+     "This was to remain the state until the first stars fused their first hydrogen, probably somewhere between 100 and 400 million years after the Big Bang. Their ultraviolet light then began to split the hydrogen gas between the galaxies back into ions and electrons (\"reionisation\"), a process that was largely complete by about one billion years."
+    ]
+   ],
+   "The Star That Blinked": [
+    [
+     "sometimes dropping up to 20% or more",
+     "once by as much as 22%"
+    ],
+    [
+     "The truth is still unclear—probably dust clouds or fragments from broken-up objects—but the mystery",
+     "In 2017, telescope time paid for partly by a Kickstarter campaign caught new dips, and they showed that blue light was blocked more than red: the signature of fine dust, not a solid structure. The details are still debated, but the mystery"
+    ]
+   ]
+  },
+  "CurrentElectricity.qmd": {
+   "The War of the Currents": [
+    [
+     "Edison launched a campaign to discredit AC, including public animal electrocutions and the invention of the electric chair.",
+     "The real commercial battle was between Edison's company and George Westinghouse, who had bought Tesla's AC patents. The engineer Harold P. Brown, quietly helped by Edison's laboratory, staged public electrocutions of animals using AC and campaigned for it to be used in the new electric chair."
+    ]
+   ],
+   "The Murder of Georg": [
+    [
+     "but his findings were ridiculed during his lifetime. Only after his death was his law widely accepted and celebrated.",
+     "but when he published it in 1827 many German physicists dismissed it, and for years he struggled to find a university post. Recognition did come in his lifetime, though: the Royal Society awarded him its Copley Medal in 1841, and he became a professor in Munich in 1852, two years before he died."
+    ]
+   ],
+   "The Longest Electrical": [
+    [
+     "leading to developments in materials and circuit design.",
+     "leading to developments in materials and circuit design. The first transatlantic cable (1858) failed within weeks after its electrician drove signals through it at high voltage; William Thomson (later Lord Kelvin) showed how tiny currents could be read with a sensitive mirror galvanometer, and the 1866 cable worked."
+    ]
+   ],
+   "The Accidental Discovery": [
+    [
+     "J.J. Thomson used a cathode ray tube to discover the electron, proving that atoms contained smaller, negatively charged particles.",
+     "In 1897 J.J. Thomson deflected cathode rays with electric and magnetic fields and showed that they were streams of negatively charged particles far lighter than even a hydrogen atom: electrons. Atoms had smaller parts after all."
+    ]
+   ],
+   "The Electric Chair": [
+    [
+     "The first use of the electric chair was horrifyingly botched",
+     "The first use of the electric chair, on William Kemmler in New York in August 1890, was horrifyingly botched"
+    ]
+   ]
+  },
+  "Capacitors.qmd": {
+   "Benjamin Franklin": [
+    [
+     "Ben Franklin, fascinated by Leyden jars, used them in all kinds of experiments. In one infamous case, he proposed a romantic (and dangerous) experiment where a man and a woman stood on insulating blocks and exchanged a charged Leyden jar by kissing.",
+     "This party trick is often credited to Benjamin Franklin, but it was popularised in the 1740s by the German professor and showman Georg Matthias Bose. In the \"electric kiss\" (*Venus electrificata*), a young woman stood on an insulating stand and was charged up from an electrical machine; any gentleman who tried to kiss her received a painful spark across the lips."
+    ],
+    [
+     "It worked. The shock delivered through the kiss demonstrated",
+     "The spark demonstrated"
+    ]
+   ],
+   "Supercapacitors": [
+    [
+     "Modern electric vehicles (like Teslas or buses in China) use supercapacitors to assist with regenerative braking.",
+     "Some electric vehicles use supercapacitors to assist with regenerative braking. The best-known examples are the \"capabuses\" in Shanghai, which run on supercapacitors alone and top up at stops along the route; ordinary electric cars such as Teslas use batteries instead."
+    ]
+   ],
+   "Capacitor Failures": [
+    [
+     "made with stolen — but incorrect — electrolyte formulas",
+     "reportedly made with a stolen — but incomplete — electrolyte formula"
+    ]
+   ]
+  },
+  "Electromagnetism.qmd": {
+   "Faraday and the Spinning": [
+    [
+     "He went on to build the first simple electric generator by spinning a magnet inside a coil—what we now call a dynamo.",
+     "He went on to build the first simple electric generator, the \"Faraday disc\": a copper disc spun between the poles of a magnet, which produced a steady current. Every dynamo is descended from it."
+    ]
+   ]
+  },
+  "Electrostatics.qmd": {
+   "Benjamin Franklin and the Kite": [
+    [
+     "He flew a kite with a metal key attached to the string. When lightning struck nearby, sparks jumped from the key—proving that lightning is an electrical phenomenon.",
+     "He flew a kite with a metal key attached to the string. The kite was never struck by lightning (if it had been, Franklin would probably have been killed), but the rain-soaked string carried charge down from the storm cloud, and sparks jumped from the key to his knuckle and could charge a Leyden jar, showing that lightning is an electrical phenomenon. A month earlier, in May 1752, Thomas-François Dalibard had already drawn sparks from a tall iron rod at Marly, near Paris, following a plan Franklin had published."
+    ]
+   ],
+   "The Electric Boy": [
+    [
+     "In the early 1800s, reports spread of a boy in Paris who seemed to generate electric shocks from his body. He could allegedly light candles, spark metal, and repel feathers just by touch. Though some reports were exaggerated, static electricity from clothing, dry air, and friction likely contributed.",
+     "In 1846, reports spread of a young girl from Normandy, Angélique Cottin, around whom furniture was said to jump and move away whenever she came near. She was brought to Paris and examined by the physicist François Arago. The effects soon faded, and a commission of the Academy of Sciences found nothing that could not be explained by trickery, but the case caused a sensation, and static electricity from clothing, dry air and friction was among the explanations offered."
+    ]
+   ],
+   "Static on Mars": [
+    [
+     "Engineers had to design discharge systems and grounding techniques to keep the rovers safe.",
+     "Engineers had to design discharge systems and grounding techniques to keep the rovers safe. In November 2025 scientists reported that the microphone on NASA's Perseverance rover had picked up the crackle of tiny sparks, only a few centimetres long, inside passing dust devils: the first direct evidence of electrical discharges on Mars."
+    ]
+   ],
+   "The Photocopier": [
+    [
+     "It's a perfect application of charge attraction and repulsion.",
+     "It's a perfect application of charge attraction and repulsion. The process was invented by Chester Carlson, a patent lawyer tired of copying documents by hand, who made the first copy in a makeshift laboratory in Astoria, New York, on 22 October 1938. The text he copied was simply \"10-22-38 ASTORIA\"."
+    ]
+   ]
+  },
+  "Gravity.qmd": {
+   "The First Gravitational": [
+    [
+     "In 2015, the LIGO observatory measured",
+     "On 14 September 2015, the twin LIGO detectors in the USA measured"
+    ]
+   ],
+   "The Falling Feather": [
+    [
+     "Apollo 15 astronaut David Scott dropped",
+     "In 1971, Apollo 15 astronaut David Scott dropped"
+    ]
+   ]
+  },
+  "GasLaws.qmd": {
+   "The Collapsing Can": [
+    [
+     "In a later demo, he boiled water in a metal can, sealed it, and dunked it in cold water. The can crumpled instantly",
+     "The collapsing can is today's classroom version of the same idea, though it wasn't one of von Guericke's own demonstrations: boil a little water in a metal can, seal it (or upend it into cold water) and let the steam condense. The can crumples instantly"
+    ]
+   ],
+   "The Tragic Balloon": [
+    [
+     "Three French scientists, determined to reach the highest point in the atmosphere, launched in a hydrogen balloon. As they climbed above 8,000 meters, the external pressure dropped, but they had no oxygen. Only one man survived. The others succumbed to hypoxia and decompression.",
+     "In April 1875 three Frenchmen, Joseph Crocé-Spinelli, Théodore Sivel and Gaston Tissandier, set out in the balloon *Zénith* to reach a record height. They carried bags of oxygen-rich air, but as they climbed above 8,000 metres and the pressure fell, they lost consciousness before they could use them. Only Tissandier survived; the other two died of hypoxia."
+    ]
+   ],
+   "Charles": [
+    [
+     "As it rose, the gas expanded, stretching the fabric. He had to release gas through a valve to prevent it from bursting—a perfect demonstration of Charles’s Law (volume increases with temperature).",
+     "As it rose, the gas expanded, stretching the fabric, and on his first crewed flight (December 1783) Charles had to release gas through a valve to prevent it from bursting. Most of the expansion happened because the outside pressure fell with height (Boyle's Law); warming in the sunshine added to it (Charles's Law: volume increases with temperature)."
+    ]
+   ],
+   "The Deep-Sea": [
+    [
+     "This led to the discovery of Henry’s Law: the amount of gas dissolved in a liquid is proportional to pressure. Decompression stops were invented, saving thousands of lives.",
+     "The physics had already been described by William Henry in 1803 (Henry’s Law: the amount of gas dissolved in a liquid is proportional to pressure), but it took until 1878 for Paul Bert to show that the bubbles were nitrogen. In 1908 John Scott Haldane worked out staged decompression stops, saving thousands of lives."
+    ]
+   ]
+  },
+  "ThermalPhysics.qmd": {
+   "Carnot": [
+    [
+     "by defining maximum possible efficiency and the concept of entropy.",
+     "by defining the maximum possible efficiency of any heat engine (1824). The concept of entropy came later: Rudolf Clausius built on Carnot's ideas and coined the word in 1865."
+    ]
+   ],
+   "Rumford": [
+    [
+     "Benjamin Thompson (Count Rumford) noticed",
+     "In the 1790s, while supervising the boring of cannon at the Munich arsenal, Benjamin Thompson (Count Rumford) noticed"
+    ]
+   ],
+   "The Greenhouse": [
+    [
+     "Scientists discovered that certain gases trap heat radiated from Earth’s surface, warming the planet—key to understanding climate change.",
+     "In 1856 the American scientist Eunice Foote showed that a glass cylinder of carbon dioxide warmed up more in sunlight than one of ordinary air, and suggested that more CO₂ in the atmosphere would mean a warmer Earth. A few years later John Tyndall measured how strongly water vapour and CO₂ absorb infra-red radiation. Together their work showed that certain gases trap heat radiated from Earth’s surface, warming the planet—key to understanding climate change."
+    ]
+   ],
+   "The Strange Behavior": [
+    [
+     "At extremely low temperatures, helium behaves",
+     "In 1938 Pyotr Kapitza in Moscow, and John Allen and Don Misener in Cambridge, independently found that below about 2.2 K, liquid helium behaves"
+    ]
+   ]
+  },
+  "VibrationsWaves.qmd": {
+   "Young’s Double-Slit": [
+    [
+     "Thomas Young’s 1801 experiment",
+     "Thomas Young’s experiments of 1801–1803"
+    ]
+   ],
+   "Seismology": [
+    [
+     "scientists discovered Earth’s core and mantle structure.",
+     "scientists discovered Earth’s core and mantle structure. In 1936 the Danish seismologist Inge Lehmann noticed faint waves arriving where none should be, and deduced that inside the liquid outer core is a solid inner core."
+    ]
+   ],
+   "The Doppler": [
+    [
+     "Christian Doppler explained why",
+     "Christian Doppler predicted in 1842 why"
+    ],
+    [
+     "like a passing ambulance siren.",
+     "like a passing ambulance siren. In 1845 the Dutch scientist C. H. D. Buys Ballot tested the idea with musicians playing a steady note on a moving train, while trained listeners on the platform judged the pitch."
+    ]
+   ],
+   "Resonance": [
+    [
+     "sometimes with dramatic effects, like bridges collapsing or glass shattering.",
+     "sometimes with dramatic effects, like a singer shattering a wine glass, or London's Millennium Bridge, which began to sway on its opening day in 2000 as pedestrians fell into step with its wobble. (The famous 1940 collapse of the Tacoma Narrows Bridge is often blamed on simple resonance, but it was really caused by a self-sustaining wind-driven flutter.)"
+    ]
+   ],
+   "The Quantum Wave": [
+    [
+     "This idea, pioneered by de Broglie and Schrödinger,",
+     "This idea, proposed by Louis de Broglie in 1924, confirmed when Davisson and Germer diffracted electrons from a nickel crystal in 1927, and developed by Schrödinger,"
+    ]
+   ],
+   "The Invention of Radio": [
+    [
+     "In the late 19th century, inventors like Marconi used electromagnetic waves to send signals wirelessly across distances.",
+     "In the late 19th century, inventors like Guglielmo Marconi used electromagnetic waves to send signals wirelessly, and in December 1901 Marconi received a signal (the Morse letter S) sent across the Atlantic from Cornwall to Newfoundland."
+    ]
+   ]
+  },
+  "Quanta.qmd": {
+   "Einstein’s Photoelectric": [
+    [
+     "His insight won the Nobel Prize",
+     "His insight won him the 1921 Nobel Prize"
+    ]
+   ],
+   "The Birth of Quantum": [
+    [
+     "Legend has it that in 1925, Werner Heisenberg worked in a small Danish café, formulating matrix mechanics—one of the earliest quantum theories—while scribbling on napkins. This humble setting birthed a mathematical framework explaining atomic behavior.",
+     "In June 1925 Werner Heisenberg was suffering from hay fever so badly that he left Göttingen for Heligoland, a tiny, almost pollen-free island in the North Sea. Between long walks and reading Goethe, he worked on the puzzle of atomic spectra, and late one night he realised that his new calculations conserved energy. He later recalled climbing a rock to watch the sunrise, too excited to sleep. The paper he wrote on his return laid the foundation of matrix mechanics, one of the first complete quantum theories."
+    ]
+   ],
+   "The Strange World": [
+    [
+     "Experiments confirm entanglement and drive quantum cryptography.",
+     "Experiments confirm entanglement and drive quantum cryptography; Alain Aspect, John Clauser and Anton Zeilinger shared the 2022 Nobel Prize in Physics for them."
+    ]
+   ]
+  },
+  "Radioactivity.qmd": {
+   "Rutherford’s Gold": [
+    [
+     "Ernest Rutherford’s 1911 experiment firing alpha particles at thin gold foil led to a shocking discovery: most particles passed through, but some bounced back.",
+     "In 1909 Hans Geiger and Ernest Marsden, working in Ernest Rutherford’s laboratory in Manchester, fired alpha particles at thin gold foil and made a shocking discovery: most particles passed straight through, but about one in 8000 bounced back. Rutherford explained the result in 1911."
+    ]
+   ],
+   "The Mystery of Alpha": [
+    [
+     "Early researchers classified radioactive emissions into three types:",
+     "In 1899 Ernest Rutherford named the two kinds of radiation he could separate by their penetrating power \"alpha\" and \"beta\"; Paul Villard found a third, much more penetrating kind in 1900, later named gamma. So early researchers classified radioactive emissions into three types:"
+    ]
+   ],
+   "The Discovery of Nuclear": [
+    [
+     "Scientists realized radioactive elements decay",
+     "In 1902 Ernest Rutherford and Frederick Soddy realised that radioactive elements decay"
+    ],
+    [
+     "It opened the field of radiometric dating.",
+     "It opened the field of radiometric dating: in 1907 Bertram Boltwood used the amount of lead in uranium ores to show that some rocks were more than a billion years old."
+    ]
+   ]
+  },
+  "Fluids.qmd": {
+   "Bernoulli": [
+    [
+     "air moves faster over the curved top surface, reducing pressure and lifting the wing.",
+     "air moves faster over the curved top surface, reducing pressure and lifting the wing. (Beware the popular explanation that the air over the top has to \"catch up\" with the air underneath: it doesn't, and in fact it arrives at the back edge first. A full account of lift also needs Newton's third law: the wing pushes air downwards, and the air pushes the wing up.)"
+    ]
+   ],
+   "The Sinking of the Vasa": [
+    [
+     "its hull design didn’t provide enough displacement to counteract the top-heavy weight.",
+     "its hull was too narrow and carried too little ballast low down. When a gust of wind heeled it over, it could not right itself, and water poured in through the open gunports."
+    ]
+   ],
+   "The Leidenfrost": [
+    [
+     "This is the Leidenfrost effect.",
+     "This is the Leidenfrost effect, described by the German doctor Johann Gottlob Leidenfrost in 1756."
+    ]
+   ],
+   "The Curious Case": [
+    [
+     "Poiseuille's law describes",
+     "Poiseuille's law, worked out by the French doctor Jean Poiseuille in the 1830s and 40s, describes"
+    ]
+   ]
+  },
+  "Friction.qmd": {
+   "The Tragedy on the Rails": [
+    [
+     "One stormy night in Scotland,",
+     "On the stormy night of 28 December 1879,"
+    ],
+    [
+     "Investigators later found that oscillations and lack of lateral frictional damping in the bridge design had allowed the wind to amplify motion until the structure gave way. The disaster shocked Victorian engineers. The need to understand not just force, but friction and resistance within joints and tracks, became a central lesson in civil engineering.",
+     "The Court of Inquiry blamed the designer, Sir Thomas Bouch, for not allowing properly for the sideways force of the wind, and found poor-quality cast iron and badly maintained cross-bracing; loose joints let the tall girders sway and work themselves apart in the gale. The disaster shocked Victorian engineers, and wind loading became a standard part of bridge design, starting with the massively strong Forth Bridge that followed."
+    ]
+   ],
+   "The Ice of the Battle": [
+    [
+     "During WWII, German tanks bogged down outside Stalingrad, partly because of brutal cold. The steel tank treads, designed for European mud, couldn’t grip the icy roads. Soviet engineers had reinforced their own equipment with roughened track pads and sandbags for added grip.",
+     "In the winters of 1941–43, German tanks on the Eastern Front struggled in snow and ice. Their tracks were narrow, so they pressed hard into soft snow, sank in, and slid on ice. Soviet tanks such as the T-34 had much wider tracks. German crews were eventually issued wider track extensions, known as *Ostketten* (\"east chains\"), to spread the load and grip the ground."
+    ]
+   ],
+   "The Ancient Egyptian": [
+    [
+     "adding small amounts of water to the sand increased friction’s efficiency by reducing sand displacement and increasing cohesion—making the sled slide more easily.",
+     "wetting the sand by just the right amount stiffens it, so the sled no longer ploughs up a heap of sand in front of it. In a 2014 experiment, the force needed to pull a sled across wet sand was about half that needed on dry sand."
+    ],
+    [
+     "Reflection: How can more friction sometimes make things slide more easily?",
+     "Reflection: Why might adding water make it easier to drag a heavy load across sand?"
+    ]
+   ],
+   "The Mystery of the Climbing": [
+    [
+     "It wasn’t suction or glue—it was molecular friction. Tiny hairs on their feet use van der Waals forces to generate friction at the atomic scale.",
+     "It isn’t suction or glue—it is attraction between molecules. Millions of microscopic hairs on their toes, each splitting into hundreds of even finer tips, get so close to the surface that weak van der Waals forces add up to a strong grip, and that grip in turn gives them enormous friction."
+    ]
+   ]
+  },
+  "BasicPhysics.qmd": {
+   "Drag, Planes": [
+    [
+     "Before computers or wind tunnels, scientists wanted to understand what affects drag on an object. Using only dimensional analysis, they figured out how drag must depend on speed, fluid density, and surface area. This led to the discovery of the Reynolds number — a key idea in fluid dynamics. It all came from playing with units and looking for dimensionless combinations.",
+     "In 1883 the engineer Osborne Reynolds sent water through glass pipes and injected a thin thread of dye. At low speeds the dye stayed in a neat straight line; above a certain speed it suddenly broke up and swirled through the whole pipe. Reynolds showed that the switch from smooth (laminar) to turbulent flow depends not on speed alone but on a combination of density, speed, pipe width and viscosity that has no units at all: what we now call the Reynolds number. Dimensionless numbers like this let engineers test a small model in a wind tunnel or water tank and scale the results up to a full-sized plane or ship."
+    ]
+   ]
+  },
+  "ForcesNewton.qmd": {
+   "The Horse and Cart": [
+    [
+     "When Newton’s Third Law was proposed, critics raised a question: if a horse pulls on a cart, and the cart pulls back equally, how does anything move? This wasn’t just a joke—it sparked a genuine puzzle.",
+     "It is a classic puzzle, posed to generations of physics students: if a horse pulls on a cart, and the cart pulls back equally hard, how does anything move?"
+    ]
+   ],
+   "The Duel of Masks": [
+    [
+     "In 1654, Otto von Guericke, mayor of Magdeburg, staged a spectacle to demonstrate the force of air pressure and inertia.",
+     "On 8 May 1654, before the Imperial Diet at Regensburg, Otto von Guericke, mayor of Magdeburg, staged a spectacle to demonstrate the force of air pressure."
+    ],
+    [
+     "hitched teams of horses to either side",
+     "hitched teams of horses (30 of them, by some accounts) to either side"
+    ],
+    [
+     "What amazed the public was not just the demonstration of pressure, but the indirect implication of Newton’s First Law: the air (or lack of it) was exerting a massive force, even though nothing visible was \"pushing.\"",
+     "What amazed the public was that the invisible air was exerting a massive force, even though nothing visible was \"pushing\". (Newton was only eleven at the time, but the demonstration makes a lovely puzzle about balanced forces: what is holding the hemispheres together?)"
+    ]
+   ],
+   "The Nuclear Cannon": [
+    [
+     "Working from the framerate we conclude that the speed must have been more than 66 km/s.",
+     "Robert Brownlee, who designed the experiment, later estimated from the frame rate that it was travelling at about 66 km/s, six times Earth’s escape velocity, but he stressed that this was a rough back-of-the-envelope figure, and it is often disputed."
+    ]
+   ]
+  },
+  "WorkEnergyPower.qmd": {
+   "James Joule's Honeymoon": [
+    [
+     "may not have been quite as enthusiastic about the experiment.",
+     "may not have been quite as enthusiastic about the experiment. A word of caution: the story comes from William Thomson (later Lord Kelvin), who met the couple at Chamonix, and historians are not sure that Joule ever made the measurement. He certainly did predict that water at the bottom of a waterfall should be slightly warmer than at the top."
+    ]
+   ],
+   "James Watt and the Horsepower": [
+    [
+     "buisness",
+     "business"
+    ],
+    [
+     "He did what any frustrated inventor would do and, along with Joseph Black, Watt invented the first copier.",
+     "He did what any frustrated inventor would do: he invented a copying machine, which he patented in 1780."
+    ],
+    [
+     "Tough the copy",
+     "Though the copy"
+    ],
+    [
+     "Watt patented the device and sold 200 of the copiers in their first year of manufacture including a number to Thomas Jefferson",
+     "The copying press sold well; Thomas Jefferson was one of its enthusiastic users."
+    ]
+   ],
+   "The Boiling Amazon": [
+    [
+     "The average temperature of the water is 86°C and is heated",
+     "In places the water reaches about 94°C. It is heated"
+    ]
+   ]
+  },
+  "Elasticity.qmd": {
+   "Hooke’s Law": [
+    [
+     "In 1660, Robert Hooke discovered a simple but powerful relationship:",
+     "Robert Hooke found a simple but powerful relationship, which he first published in 1676 as a scrambled Latin anagram, *ceiiinosssttuv*, so that no one could steal it, before revealing the answer in 1678:"
+    ]
+   ]
+  },
+  "CircularMotion.qmd": {
+   "The World’s Tallest": [
+    [
+     "nearly 150 meters",
+     "about 130 metres"
+    ]
+   ]
+  },
+  "Statics.qmd": {
+   "The Mystery of the Hanging": [
+    [
+     "which is the ideal shape for arches under uniform load.",
+     "and, turned upside down, the same curve gives the ideal shape for an arch that carries only its own weight. Robert Hooke spotted this in 1675 and, as with his law of springs, hid it in an anagram; the answer was \"as hangs the flexible line, so but inverted will stand the rigid arch\". Christopher Wren used the idea in designing the dome of St Paul's Cathedral."
+    ]
+   ]
+  }
+ },
+ "FLAG": {
+  "BasicPhysics.qmd": {
+   "How many tools": "I couldn't find a reliable source confirming that ISS crews carry separate metric and imperial toolkits for this reason. Check before publishing."
+  },
+  "Statics.qmd": {
+   "The Role of Statics in Space": "This is general background rather than a story, and I couldn't find a source for its specific claims. Consider replacing it with a real event.",
+   "The Origin of the Term": "Etymology not checked against a dictionary source."
+  },
+  "Elasticity.qmd": {
+   "The Role of Elasticity in Musical": "General background rather than a story; no specific source checked.",
+   "Elasticity in Sports": "General background rather than a story; no specific source checked."
+  },
+  "GasLaws.qmd": {
+   "The Tires That Saved": "I couldn't find any source for this story, and the physics is doubtful (nitrogen obeys the same gas laws as air). It looks invented. I recommend deleting or replacing it.",
+   "The Popcorn Effect": "I couldn't find any source for this incident. It looks invented. I recommend deleting or replacing it.",
+   "The Weather Balloon That": "I couldn't find any source for this specific incident (weather balloons are designed to burst). It looks invented. I recommend deleting or replacing it."
+  },
+  "CurrentElectricity.qmd": {
+   "Caroline Herschel": "I couldn't find any evidence that Caroline Herschel worked with Leyden jars or batteries; she was an astronomer. This story looks invented. I recommend deleting it or replacing it with a story about a real early woman in electrical science."
+  }
+ },
+ "NEWTITLE": {
+  "ForcesNewton.qmd": {
+   "The Horse and Cart Debate That Divided Philosophers": "The Horse and Cart Puzzle",
+   "The Duel of Masks and the Vacuum Chamber": "The Horses That Couldn't Win: Magdeburg, 1654"
+  },
+  "Quanta.qmd": {
+   "The Birth of Quantum Mechanics in a Café": "Hay Fever on Heligoland: The Birth of Quantum Mechanics"
+  },
+  "Capacitors.qmd": {
+   "Benjamin Franklin’s Electric Kiss": "The Electric Kiss",
+   "Supercapacitors in Modern Cars": "Supercapacitors in Buses and Cars"
+  },
+  "Electrostatics.qmd": {
+   "The Electric Boy of Paris": "The Electric Girl of Paris"
+  },
+  "Astronomy.qmd": {
+   "When the Universe was dark! 300 000 to one billion years after the Big Bang": "When the Universe Was Dark: the Cosmic Dark Ages"
+  },
+  "CurrentElectricity.qmd": {
+   "The Murder of Georg Ohm’s Reputation": "Georg Ohm’s Slow Road to Recognition",
+   "The Accidental Discovery of the Electron": "J.J. Thomson and the Discovery of the Electron"
+  },
+  "Electromagnetism.qmd": {
+   "Faraday and the Spinning Magnet": "Faraday and the Spinning Disc"
+  },
+  "Gravity.qmd": {
+   "The Falling Feather and the Feather and the Hammer on the Moon": "The Feather and the Hammer on the Moon"
+  },
+  "GasLaws.qmd": {
+   "The Collapsing Can: Otto von Guericke’s Vacuum Spectacle": "Von Guericke’s Vacuum Spectacle and the Collapsing Can",
+   "The Tragic Balloon Race of 1875": "The Tragic Flight of the Zénith (1875)"
+  },
+  "Friction.qmd": {
+   "The Ice of the Battle of Stalingrad": "Tanks on Ice: the Eastern Front"
+  },
+  "BasicPhysics.qmd": {
+   "Drag, Planes, and Pi": "Reynolds’ Dye and the Number with No Units"
+  }
+ },
+ "NEW": {
+  "Capacitors.qmd": [
+   [
+    "Why is it called a \"battery\"?",
+    "Today we use the word *battery* for chemical cells, but it was first used for capacitors. In the late 1740s Benjamin Franklin linked several Leyden jars together so that they could be charged and discharged at once and give a much bigger spark. In a letter to his friend Peter Collinson in 1749 he called this arrangement an \"electrical battery\", borrowing the military term for a group of cannon firing together.\n\nFranklin also described an \"electrical feast\" he planned for the end of the summer, in which a turkey would be killed by an electric shock and roasted on an electrically turned spit, with toasts drunk to famous electricians \"under the discharge of guns from the electrical battery\".\n\n**Reflection:** Linking capacitors in parallel increases the total charge stored for a given voltage. Why would that give a bigger spark?",
+    [
+     "franklin1749",
+     "wordorigins_battery"
+    ]
+   ]
+  ],
+  "Scientific.qmd": [
+   [
+    "Millikan's oil drops and the drift of a number",
+    "Robert Millikan's oil-drop experiment, published in 1913, measured the charge on the electron by balancing tiny charged drops between two plates. It is one of the most beautiful experiments in physics, but his value was slightly too small, largely because he used a wrong value for the viscosity of air.\n\nIn a famous 1974 talk, Richard Feynman pointed out something odd about what happened next. Later measurements of the charge did not jump straight to the right answer: each crept a little higher than the one before. Feynman suggested that when experimenters got a number much higher than Millikan's, they looked hard for a mistake and found one; when they got a number close to Millikan's, they didn't look so hard. \"The first principle,\" he said, \"is that you must not fool yourself.\"\n\n**Reflection:** How could you design an experiment so that your expectations can't nudge the result?",
+    [
+     "aps_millikan",
+     "feynman1974"
+    ]
+   ],
+   [
+    "Cold fusion: science by press conference",
+    "In March 1989, the chemists Martin Fleischmann and Stanley Pons announced at a press conference that they had produced nuclear fusion at room temperature, in a simple electrolysis cell with a palladium electrode. If true, it would have meant almost limitless cheap energy. Laboratories around the world rushed to repeat the experiment.\n\nWithin months it was clear that almost nobody could reproduce the excess heat, and the expected neutrons, which fusion must produce, were missing. The episode is a classic example of why results need to be published in enough detail for others to check, and why one surprising result is not enough.\n\n**Reflection:** Why do scientists value replication so highly? What should you do if your own experiment gives a result that \"breaks physics\"?",
+    [
+     "wiki_coldfusion"
+    ]
+   ]
+  ],
+  "ForcesNewton.qmd": [
+   [
+    "Paid in fish: how the Principia was published",
+    "When Isaac Newton finished the *Principia* in 1686, the book that set out his three laws of motion and the law of gravitation, the Royal Society had promised to publish it. Unfortunately it had just spent its money on a lavishly illustrated *History of Fishes* by Francis Willughby and John Ray, which sold very badly.\n\nSo Edmond Halley, then the Society's clerk, paid for printing the *Principia* out of his own pocket, as well as editing it and coaxing the touchy Newton to finish it. When the Society later found it could not afford Halley's salary, it reportedly paid him in unsold copies of the *History of Fishes*.\n\n**Reflection:** Newton's laws now seem obvious to physicists. Why do you think it took a genius, and a generous friend, to get them into print?",
+    [
+     "livescience_fish",
+     "royalsoc_fish"
+    ]
+   ],
+   [
+    "The engine that pushed on nothing",
+    "Every rocket obeys Newton's third law: to push itself forwards it must throw something backwards. So when, in the 2000s, engineers claimed that a sealed, cone-shaped metal box filled with bouncing microwaves (the \"EmDrive\") produced thrust without expelling anything, physicists were sceptical. In 2016 a team at NASA's Eagleworks laboratory reported a tiny thrust, and the story made headlines.\n\nIn 2021 Martin Tajmar's group in Dresden rebuilt the experiment with a much more careful balance. The \"thrust\" vanished: it had come from the apparatus warming up and the mounting bending slightly. Their measurements ruled out the claimed effect by a factor of at least a thousand.\n\n**Reflection:** Why does a closed box need to throw something out to move itself? How could heating fool a sensitive balance?",
+    [
+     "phys_emdrive",
+     "wiki_emdrive"
+    ]
+   ]
+  ],
+  "Inertia.qmd": [
+   [
+    "Galileo's ship",
+    "In his *Dialogue* of 1632, Galileo asked his readers to shut themselves in a cabin below decks on a large ship, with some flies and butterflies, a bowl of goldfish and a bottle dripping into a basin. With the ship at anchor, watch carefully how everything moves. Then set the ship sailing at a steady speed in calm water. Galileo claimed you would not be able to see the slightest difference: the drops still fall straight down, the fish swim just as easily to the front of the bowl as the back.\n\nHis point was that steady motion can't be detected from inside, which is why we don't feel the Earth hurtling around the Sun. It is the first law in disguise, and the seed of Einstein's relativity three centuries later.\n\n**Reflection:** Would the experiment still work if the ship were speeding up, or turning? What would you notice?",
+    [
+     "mactutor_dialogue",
+     "wiki_galileoship"
+    ]
+   ],
+   [
+    "The fastest man on Earth",
+    "On 10 December 1954, US Air Force doctor John Paul Stapp strapped himself into a rocket sled called *Sonic Wind No. 1* at Holloman Air Force Base in New Mexico. Nine rockets pushed him to 632 mph (over 1000 km/h) in about five seconds; then water brakes stopped him in just over a second. For a moment he experienced a deceleration of about 46 g.\n\nStapp survived with bruises, broken blood vessels in his eyes and temporary blindness, and showed that a well-strapped human can survive far larger decelerations than anyone had believed. His work led directly to better aircraft seats and harnesses, and he campaigned for decades for seat belts in cars.\n\n**Reflection:** In a crash, why does your body keep moving when the car stops? Why does a seat belt that stretches slightly reduce the force on you?",
+    [
+     "si_stapp",
+     "wpafb_stapp"
+    ]
+   ]
+  ],
+  "Momentum.qmd": [
+   [
+    "Robins and the pendulum that caught bullets",
+    "In the early 1700s nobody knew how fast a musket ball travelled; it was far too quick to time. In 1742 the English mathematician Benjamin Robins published a brilliantly simple answer in his *New Principles of Gunnery*: fire the ball into a heavy wooden block hanging as a pendulum. The ball stops inside the block, and the block swings up.\n\nFrom the height of the swing he could work out the block's speed just after impact, and then, using conservation of momentum, the speed of the ball. No clock was needed, just masses and distances. Robins found speeds of several hundred metres per second, far higher than gunners had assumed. Ballistic pendulums were used for well over a century, and they are still a favourite in physics classrooms.\n\n**Reflection:** Why can't you use conservation of kinetic energy to find the bullet's speed from the swing alone?",
+    [
+     "robins1742",
+     "mactutor_robins"
+    ]
+   ],
+   [
+    "The deaf schoolteacher who worked out how to reach space",
+    "Konstantin Tsiolkovsky lost most of his hearing after scarlet fever as a child and was largely self-taught. While working as a schoolteacher in the small Russian town of Kaluga, he worked out the mathematics of how a rocket gains speed by throwing its exhaust backwards. In 1903 he published what is now called the rocket equation, which shows how a rocket's final speed depends on its exhaust speed and on how much of its starting mass is fuel.\n\nThe equation explains why rockets are mostly fuel, and why they are built in stages that are thrown away as they empty. Tsiolkovsky also imagined space stations, airlocks and space elevators, decades before anyone could build them.\n\n**Reflection:** Why does dropping an empty fuel tank help a rocket go faster?",
+    [
+     "nasa_tsiolkovsky",
+     "wiki_tsiolkovsky"
+    ]
+   ]
+  ],
+  "CircularMotion.qmd": [
+   [
+    "Loop-the-loop and the broken necks of Coney Island",
+    "In 1895 Coney Island in New York opened the Flip Flap Railway, one of the first roller coasters to take riders upside down. Its loop was a perfect circle only about 7.6 m across, and to get round the top safely the car had to enter the bottom very fast. The result was a huge centripetal acceleration at the bottom of the loop (by some estimates around 12 g) and riders complained of whiplash and neck injuries. It closed in 1902.\n\nModern coasters solve the problem with a teardrop-shaped (clothoid) loop, popularised by the German engineer Werner Stengel in the 1970s. The curve is gentle at the bottom, where the car is fastest, and tight at the top, where it is slowest, so the force on the riders stays much more even.\n\n**Reflection:** Using $a = v^2/r$, explain why a loop should be tighter at the top than at the bottom.",
+    [
+     "wiki_flipflap",
+     "wiki_loop"
+    ]
+   ],
+   [
+    "Flattening the Earth",
+    "Newton argued that because the Earth spins, material at the equator needs a centripetal force to keep it moving in a circle, so the planet should bulge at the equator and be flattened at the poles. The French astronomers of the Cassini family, measuring France, thought the opposite: that the Earth was stretched at the poles like a lemon.\n\nTo settle the argument, the French Academy sent expeditions to Peru and to Lapland. In 1736–37, Pierre-Louis Maupertuis's team hauled instruments across frozen Swedish and Finnish Lapland to measure the length of one degree of latitude near the Arctic Circle. It was longer than in France, which meant the Earth is flatter near the poles. Newton was right, and Voltaire teased Maupertuis as the \"flattener of the Earth\".\n\n**Reflection:** Why does a spinning object bulge at its equator? Can you think of a demonstration with a flexible hoop?",
+    [
+     "lindahall_maupertuis",
+     "britannica_geoid"
+    ]
+   ],
+   [
+    "The real rotating space stations",
+    "Long before *2001: A Space Odyssey*, engineers had sketched spinning wheels in space. In 1952 Wernher von Braun described a 76 m wheel-shaped station in *Collier's* magazine, and in 1975 a NASA summer study at Stanford designed the \"Stanford torus\", a ring 1.8 km across that would rotate about once a minute to give its 10 000 inhabitants Earth-like gravity on the floor of the rim.\n\nThe physics is straightforward: the floor provides the centripetal force $mv^2/r$ that keeps you moving in a circle, and you feel it as weight. The difficulty is size: a small station would need to spin so fast that your head and feet felt noticeably different \"gravity\", and turning your head could make you dizzy.\n\n**Reflection:** For a ring of radius 900 m, how long should one rotation take to give $g$ at the rim?",
+    [
+     "johnson1977"
+    ]
+   ]
+  ],
+  "MiscMechanics.qmd": [
+   [
+    "Why there are no giants",
+    "In *Two New Sciences* (1638), written while he was under house arrest, Galileo asked why animals and buildings can't simply be scaled up. If you make a creature twice as tall, keeping its shape, its weight goes up eight times but the cross-section of its bones only four times. Each square centimetre of bone has to carry twice the load. Scale it up enough and the bones snap under the creature's own weight.\n\nGalileo drew a bone from a large animal next to a small one, showing that the bigger animal's bones have to be disproportionately thick. It is why elephants have pillar-like legs while gazelles have spindly ones, and why giant insects in films are physically impossible.\n\n**Reflection:** If you scale a model bridge up by a factor of 10, by what factor do its weight and the strength of its beams change?",
+    [
+     "galileo1638"
+    ]
+   ],
+   [
+    "A mouse down a mine shaft",
+    "In 1926 the biologist J. B. S. Haldane wrote a famous essay, \"On Being the Right Size\". In it he pointed out that you can drop a mouse down a thousand-yard mine shaft and, on arriving at the bottom, it gets a slight shock and walks away. A rat would probably be killed, a man killed, and a horse \"splashes\".\n\nThe reason is scaling again. Air resistance depends on surface area, but weight depends on volume. A small animal has a lot of surface for its weight, so its terminal velocity is low; a large one has much less, so it hits the ground far harder. (Please don't test this on a mouse.)\n\n**Reflection:** Use a sheet of paper, then the same sheet crumpled into a ball, to explain Haldane's point.",
+    [
+     "haldane1926"
+    ]
+   ]
+  ],
+  "optics.qmd": [
+   [
+    "Light in a jet of water",
+    "In 1841, the Swiss physicist Daniel Colladon was lecturing in Geneva on how jets of water break up, but his audience couldn't see the jet clearly. So he shone a beam of sunlight through the tank and into the water spout. To everyone's surprise, the light followed the curving jet, trapped inside it, and lit up where the water broke into droplets.\n\nThe light was being totally internally reflected again and again at the water's surface. Colladon's \"light fountain\" was soon used to light up ornamental fountains, including the spectacular coloured fountains of the 1889 Paris Exhibition. John Tyndall repeated the demonstration in London in 1854 and often gets the credit, but Colladon was first. The same physics now carries most of the world's internet traffic down glass optical fibres.\n\n**Reflection:** Why does the light stay in the water instead of escaping into the air? What would happen if the jet were curved too sharply?",
+    [
+     "colladon_lfw",
+     "hecht1999"
+    ]
+   ]
+  ],
+  "NuclearPhysics.qmd": [
+   [
+    "Tickling the dragon's tail",
+    "After the Second World War, a sphere of plutonium about 9 cm across sat in a laboratory at Los Alamos. Scientists used it to measure how close it was to going critical, by surrounding it with neutron-reflecting material. The procedure was so risky it was nicknamed \"tickling the dragon's tail\".\n\nOn 21 May 1946 the physicist Louis Slotin was demonstrating the experiment, holding two beryllium half-shells apart with the tip of a screwdriver. The screwdriver slipped, the shells closed, and the core went briefly supercritical. Witnesses saw a blue flash. Slotin flicked the top shell off with his hand, stopping the reaction, but he had received a fatal dose and died nine days later. The same core had already killed his colleague Harry Daghlian the year before, and it became known as the \"demon core\". After Slotin's death, hands-on criticality experiments were stopped and replaced with remote-controlled ones.\n\n**Reflection:** Why does surrounding a lump of fissile material with a neutron reflector bring it closer to criticality?",
+    [
+     "aps_slotin",
+     "ahf_slotin"
+    ]
+   ],
+   [
+    "Fermi's scraps of paper",
+    "At 5:29 am on 16 July 1945, the first nuclear weapon was tested at Trinity in the New Mexico desert. Enrico Fermi was watching from a base camp about 16 km away. About 40 seconds after the flash, as the blast wave arrived, he dropped small pieces of paper from about head height and watched how far the wind of the blast pushed them, about 2.5 metres.\n\nFrom that single observation he estimated the explosion's energy as equivalent to about 10 000 tonnes of TNT. The careful measurements later gave around 20 000 tonnes, so Fermi was out by only a factor of two, using nothing but paper and physics. It is the most famous example of what physicists now call a \"Fermi estimate\".\n\n**Reflection:** What assumptions would you need to make to turn \"the paper moved 2.5 m\" into an energy?",
+    [
+     "katz2021fermi",
+     "osti_trinity"
+    ]
+   ]
+  ]
+ }
+}

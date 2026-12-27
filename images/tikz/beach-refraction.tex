@@ -1,0 +1,11 @@
+\documentclass[tikz,border=6pt]{standalone}
+\usepackage[T1]{fontenc}\usepackage{helvet}\renewcommand{\familydefault}{\sfdefault}
+\input{stickstyle.tex}
+\begin{document}
+\begin{tikzpicture}
+\fill[ptblue!30] (0,1.6) rectangle (6,4.4); \fill[ptblue!14] (0,0.4) rectangle (6,1.6); \fill[yellow!45] (0,0) rectangle (6,0.4); \draw[dsh] (0,1.6) -- (6,1.6);
+\begin{scope}\clip (0,1.6) rectangle (6,4.4); \foreach \k in {-6,...,9} \draw[white,line width=1.6pt,shift={(\k*1.4,1.6)}] (0,0) -- (30:8);\end{scope}
+\begin{scope}\clip (0,0.4) rectangle (6,1.6); \foreach \k in {-2,...,9} \draw[white,line width=1.6pt,shift={(\k*1.4,1.6)}] (14.5:-6) -- (0,0);\end{scope}
+\draw[rayto] (1.55,4.1) -- (3.0,1.6); \draw[rayto] (3.0,1.6) -- (3.27,0.5); \node[s,anchor=west,align=left] at (6.1,3.0) {deep water:\\fast, long\\wavelength}; \node[s,anchor=west,align=left] at (6.1,1.0) {shallow: slow,\\short wavelength}; \node[s] at (1,0.2) {beach};
+\end{tikzpicture}
+\end{document}
