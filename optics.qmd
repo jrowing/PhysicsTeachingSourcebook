@@ -456,6 +456,64 @@ KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star
 ::::::
 :::::::
 
+#### An arrow reversed by a glass of water
+
+Draw a bold horizontal arrow on a card and prop it up about a hand's width behind an empty, round, straight-sided glass. Look through the glass from a metre or so away and pour in water. As the level passes the arrow, it turns to point the other way. Two arrows, one above the other, are even better: stop pouring halfway, and they point in opposite directions.
+
+**Theory:** a full glass of water is a cylindrical converging lens. Put the card inside its focal length and you see an upright, magnified, virtual image. Move it beyond the focal length and the rays from the two ends of the arrow cross over, giving a real image that is reversed. Because the glass is curved only horizontally, it reverses only left and right. A vertical arrow keeps pointing the same way.
+
+For a cylinder of water of radius $R$, the focal length measured from the centre is
+
+$$ f = \frac{nR}{2(n-1)} \approx 2R $$
+
+so the changeover happens with the card about one radius behind the back of the glass.
+
+::: {.content-visible when-profile="plain"}
+:::: {.callout-tip .plain-terms collapse="true" icon="false"}
+## In plain terms
+
+**The idea.** The water acts as a lens. Light from the left end of the arrow crosses to the right, and the other way round, so you see the arrow pointing backwards.
+
+**Watch out for.** The arrow doesn't reverse at every distance. "Refraction makes it flip" isn't enough: the card has to be further away than the focal point.
+
+**Teaching it.** Show it, then ask what would happen to an arrow pointing up, and to the word MUM (neither changes). Older students can find the changeover distance and use it to estimate $n$.
+
+**Some numbers.** For a glass 7 cm across, $f$ is about 7 cm from the centre, or 3.5 cm behind the glass.
+
+[*AI has been used to help make this a readable and sensible summary for non-specialists.*]{.plain-terms-note}
+::::
+:::
+
+**Idea from:** a popular trick; see [University of Minnesota 6A65.57](https://spademos.umn.edu/6A65.57) and the follow-up to Jo Hermans's article on it in [*Europhysics News* 47(2), 29 (2016)](https://www.europhysicsnews.org/articles/epn/pdf/2016/02/epn2016472p29.pdf).
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Clear, round, straight-sided glass
+-   Jug of water
+-   Card and marker pen
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS4: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}}
+:::
+::::::
+:::::::
+
 #### The silvered bicycle reflector
 
 Paint the back of a clear plastic bicycle reflector (the kind moulded into tiny pyramids) with silver or aluminium paint, then look straight into it. Surprisingly, it looks black. Each pyramid is a corner cube that sends light back exactly the way it came, so the only light reaching your eye is light that set out from your eye, and your pupil is dark. Shine a torch held next to your eye and it lights up brilliantly.
@@ -849,7 +907,7 @@ Some liquids have almost the same refractive index as glass (about 1.5), and gla
 
 Vegetable oil and glycerine (both about 1.47) are a very good match for Pyrex, which is also about 1.47, so a Pyrex rod or test tube vanishes in them. Castor oil is about 1.48. For ordinary soda glass (about 1.52), some clear shower gels come close (about 1.51).
 
-**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
+**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing). **See also:** [UW Physics Lecture Demos 6A40.30: Broken Glass in Oil](https://phys-office.phys.washington.edu/lectdemo/catalog.aspx?area=6).
 
 
 #### Kaleidoscope
@@ -1282,6 +1340,59 @@ KS4: {{< fa star >}}
 KS5: {{< fa star >}}
 
 
+:::
+::::::
+:::::::
+
+#### A coin that vanishes under a glass
+
+Stand a clear, straight-sided glass on top of a dry coin and look at the coin through the side. Now fill the glass with water. The coin disappears. From directly above you can still see it, so cover the top with a saucer if you're doing it as a trick. Lift the glass, wet the coin and put the glass back: the coin can be seen again. It makes a good partner for *The rising coin*, in which water makes a hidden coin appear.
+
+**Theory:** a thin layer of air separates the coin from the glass. Light entering the water from that air, even almost along the surface, is refracted to within the critical angle, about 49°, of the vertical. So it reaches the upright side of the glass at an angle of incidence of at least $90° - 49° = 41°$. Beyond 49° it's totally internally reflected. The small amount that arrives between 41° and 49° does get out, but it's bent steeply upwards, above the audience's heads. A drop of water between coin and glass takes away the air layer, so light can leave the coin at much shallower angles and come out through the side.
+
+::: {.content-visible when-profile="plain"}
+:::: {.callout-tip .plain-terms collapse="true" icon="false"}
+## In plain terms
+
+**The idea.** Light from the coin has to go through a thin layer of air to get into the glass. That bends it upwards so much that it can't come out of the side towards you.
+
+**Watch out for.** Students think that the water is hiding the coin, or that its image has moved somewhere else. The coin really can't be seen from the side at all, but from above it looks perfectly normal.
+
+**Teaching it.** Do the dry version, then the wet one, and ask what's different. Drawing the ray at the side wall makes a good critical angle question for older students.
+
+**Some numbers.** For water, $\sin c = 1/1.33$, so $c \approx 49°$. A ray meeting the side at 41° leaves at about 62° to the horizontal.
+
+[*AI has been used to help make this a readable and sensible summary for non-specialists.*]{.plain-terms-note}
+::::
+:::
+
+**Idea from:** a traditional trick; see the Australian National University's [Coin Illusion Science Magic](https://science.anu.edu.au/coin-illusion-science-magic).
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Clear glass with straight sides and a flat bottom
+-   Coin
+-   Jug of water
+-   Saucer
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS4: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
 :::
 ::::::
 :::::::
@@ -4268,7 +4379,61 @@ KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}}
 ::::::
 :::::::
 
-**Idea from:** @sutton1938, demonstration L-61.
+**Idea from:** David Featonby, [*What happens next...?*](https://www.fisme.science.uu.nl/woudschotennatuurkunde/verslagen/Vrsl2014/werkgroepen/wg_20/wnd_2014_verslag_wg%2020%20verslag%20Featonby.pdf), no. 51. **See also:** the Exploratorium's [Bird in the Cage](https://www.exploratorium.edu/snacks/bird-in-cage), and @sutton1938, demonstration L-61.
+
+### The Pulfrich pendulum
+
+Swing a bright ball or a coin on a thread about a metre long, straight from side to side in front of a plain background. Everyone watches with both eyes open, and with one lens from an old pair of sunglasses over one eye. The bob now seems to travel round an ellipse, coming towards them one way and going away on the other. Move the dark lens to the other eye, and it goes round the other way.
+
+**Theory:** the eye responds more slowly to dim light than to bright light. The covered eye therefore sees the bob slightly late, a little behind its true position. The two eyes report the bob in different places, which is exactly what happens when an object is nearer or further away than the background, and the brain interprets it as depth. The gap between the two positions is the speed times the delay. So it's largest in the middle of the swing, where the bob is fastest, and zero at the ends, where it stops. That's what turns a line into an ellipse. It's named after Carl Pulfrich, who described it in 1922.
+
+**Safety:** remind students never to look at the Sun through sunglasses or filters. Some people have little or no depth vision and won't see the effect.
+
+::: {.content-visible when-profile="plain"}
+:::: {.callout-tip .plain-terms collapse="true" icon="false"}
+## In plain terms
+
+**The idea.** A darkened eye sees things slightly late. The two eyes disagree about where the moving ball is, and the brain explains it by putting the ball at a different distance.
+
+**Watch out for.** Students think that the pendulum has started to swing in a circle. Let someone watch from the side without a lens to confirm that it hasn't.
+
+**Teaching it.** Swap lenses from left to right and ask for predictions. Then ask how you could use the size of the effect to measure the delay.
+
+**Some numbers.** A 1 m pendulum swinging 30 cm each way passes the middle at about 0.9 m/s. With a delay of 10 ms, the two eyes see it about 1 cm apart, and from 2 m away that looks like a shift in depth of about 30 cm.
+
+[*AI has been used to help make this a readable and sensible summary for non-specialists.*]{.plain-terms-note}
+::::
+:::
+
+**Idea from:** the Institute of Physics, [*Physics to Go*](https://spark.iop.org/sites/default/files/media/documents/Physics%20to%20go%20experiments.pdf) (2013), "The swing thing".
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Bright ball or coin on a 1 m thread
+-   Lenses from old sunglasses, or neutral-density filter
+-   Plain background
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS4: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+:::
+::::::
+:::::::
 
 ### A cigar-box spectroscope
 

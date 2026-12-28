@@ -228,7 +228,7 @@ KS5: {{< fa star >}}
 
 **Observation:** The hard-boiled egg stays stopped. The raw egg starts spinning again, because the liquid inside is still going round and drags the shell with it. It's a good way to tell which is which without breaking them.
 
-**Idea from:** David Featonby, [*What happens next...?*](https://www.fisme.science.uu.nl/woudschotennatuurkunde/verslagen/Vrsl2014/werkgroepen/wg_20/wnd_2014_verslag_wg%2020%20verslag%20Featonby.pdf), no. 13.
+**Idea from:** David Featonby, [*What happens next...?*](https://www.fisme.science.uu.nl/woudschotennatuurkunde/verslagen/Vrsl2014/werkgroepen/wg_20/wnd_2014_verslag_wg%2020%20verslag%20Featonby.pdf), no. 13. **See also:** Helen Joyce, ["Hardboiled detectives"](https://plus.maths.org/content/hardboiled-detectives), *Plus* magazine (2002).
 
 ### The pecking woodpecker toy
 
@@ -452,7 +452,116 @@ Tie a 1 kg mass (or a full tin) to a length of thick string and wrap the string 
 
 Friction between rope and pin acts all the way round the wrap, and each turn multiplies the effect. This is the capstan effect, which is the subject of the next demonstration.
 
-**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
+**Idea from:** David Featonby, [*What happens next...?*](https://www.fisme.science.uu.nl/woudschotennatuurkunde/verslagen/Vrsl2014/werkgroepen/wg_20/wnd_2014_verslag_wg%2020%20verslag%20Featonby.pdf), no. 15. **See also:** @sutton1938, demonstration M-52.
+
+### Getting a cork out of a bottle
+
+Push a cork right inside an empty wine bottle and ask how to get it out in one piece. It rattles about, and shaking it into the neck only jams it. Now poke a silk handkerchief or a thin plastic bag into the bottle, keeping hold of one end. Tip and turn the bottle until the cork lies in the fold of the cloth, pointing along the neck. Pull steadily, and cork and cloth slide out together.
+
+**Theory:** a cork stays put because it's squashed into the neck, and pushes back hard on the glass. That large normal force gives a large friction force. The cloth does two jobs. It wraps round the back of the cork, so that pulling on the cloth *pushes* the cork from behind. And it puts a slippery surface against the glass, so there's less friction to beat on the outside than there is between the cloth and the cork.
+
+**Safety:** check the bottle for cracks and chips first. Hold it at the base with a cloth, and pull smoothly instead of jerking.
+
+::: {.content-visible when-profile="plain"}
+:::: {.callout-tip .plain-terms collapse="true" icon="false"}
+## In plain terms
+
+**The idea.** Friction is holding the cork in, but friction can also pull it out. The cloth grips the cork well and slides on the glass easily, so the cork goes with the cloth.
+
+**Watch out for.** Friction isn't always the enemy. Here there are two friction forces, and the trick works because one is bigger than the other.
+
+**Teaching it.** Leave the bottle on the front desk for a week with a prize for the first correct idea. Then ask for a diagram showing the friction on each side of the cloth.
+
+**Some numbers.** A typical wine cork is about 24 mm across, and is squeezed into a neck of about 18.5 mm.
+
+[*AI has been used to help make this a readable and sensible summary for non-specialists.*]{.plain-terms-note}
+::::
+:::
+
+**Idea from:** a classic bar trick; see [Steve Spangler: Cork in a Wine Bottle Challenge](https://stevespangler.com/experiments/cork-wine-bottle/).
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Empty wine bottle
+-   Cork
+-   Silk handkerchief or thin plastic bag
+-   Cloth to hold the bottle
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS4: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}}
+:::
+::::::
+:::::::
+
+### Lifting a bottle of rice with a pencil
+
+Fill a plastic bottle with dry rice, tapping it on the bench and topping it up until no more will go in. Fill a second one by just pouring. Push a pencil about halfway down into each and lift. The loose rice lets the pencil go. The packed rice grips it so well that the whole bottle comes up too, and you can swing it about.
+
+**Theory:** for packed grains to move past each other, they have to ride up over one another, so the pile must take up *more* room. The bottle won't let it. Instead the grains jam together and press outwards, on the pencil and on the walls. The harder they press, the bigger the friction can be. When you pull, the friction between pencil and rice, and between rice and plastic, only has to match the weight of the bottle.
+
+The same effect dries out the wet sand round your foot on a beach: treading on it makes the packed grains spread apart, and the water drains down into the bigger gaps.
+
+::: {.content-visible when-profile="plain"}
+:::: {.callout-tip .plain-terms collapse="true" icon="false"}
+## In plain terms
+
+**The idea.** Packed grains lock together. They squeeze the pencil from all sides, and the friction is enough to lift the bottle.
+
+**Watch out for.** The rice isn't sticky, and nothing has been glued. Pour it out afterwards and it runs as freely as ever.
+
+**Teaching it.** Give out bottles without mentioning the tapping, and let groups find out why some work and some don't. Then test it: how does the load you can lift depend on how deep the pencil goes?
+
+**Some numbers.** Half a litre of rice weighs about 4 N. If $\mu$ is about 0.3, the grains must press on the pencil with a total force of about $4/0.3 \approx 13$ N.
+
+[*AI has been used to help make this a readable and sensible summary for non-specialists.*]{.plain-terms-note}
+::::
+:::
+
+**Idea from:** the University of the Highlands and Islands, ["Powerful pencil"](https://www.uhi.ac.uk/en/t4-media/one-web/university/stem/isf/activity-sheets/floating-pencil.pdf). It's descended from an old stage trick with a knife and a jar of rice.
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Two identical small plastic bottles
+-   Dry rice and a funnel
+-   Two unsharpened pencils
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS4: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+:::
+::::::
+:::::::
 
 ### The falling cup
 
@@ -462,7 +571,7 @@ Friction between rope and pin acts all the way round the wrap, and each turn mul
 
 **Answer:** No - if you get the string length right, it stops well short. As the cup falls, the cork swings down on a shortening string and, because angular momentum is conserved, it speeds up and wraps the string round the pencil. The friction of the string on the pencil then stops the cup.
 
-**Idea from:** David Featonby, [*What happens next...?*](https://www.fisme.science.uu.nl/woudschotennatuurkunde/verslagen/Vrsl2014/werkgroepen/wg_20/wnd_2014_verslag_wg%2020%20verslag%20Featonby.pdf), no. 16.
+**Idea from:** David Featonby, [*What happens next...?*](https://www.fisme.science.uu.nl/woudschotennatuurkunde/verslagen/Vrsl2014/werkgroepen/wg_20/wnd_2014_verslag_wg%2020%20verslag%20Featonby.pdf), no. 16. **See also:** Ed van den Berg, *Two Hundred "Two Minute" Physics Demonstrations and Visualizations with Common Objects* (2025), §2.14 "Rotational inertia 3".
 
 ### Coin and paper drop
 
@@ -478,7 +587,7 @@ Drop a coin and a small piece of paper separately; then drop them side by side w
 
 (d) They land together: the coin keeps the air off the paper.
 
-**Idea from:** David Featonby, [*What happens next...?*](https://www.fisme.science.uu.nl/woudschotennatuurkunde/verslagen/Vrsl2014/werkgroepen/wg_20/wnd_2014_verslag_wg%2020%20verslag%20Featonby.pdf), no. 18.
+**Idea from:** David Featonby, [*What happens next...?*](https://www.fisme.science.uu.nl/woudschotennatuurkunde/verslagen/Vrsl2014/werkgroepen/wg_20/wnd_2014_verslag_wg%2020%20verslag%20Featonby.pdf), no. 18. **See also:** David Featonby and Rute Oliveira, [*Money Matters*](https://www.science-on-stage.eu/material/money-matters-simple-science-experiments), 2.3.
 
 ### Two egg boxes as rough surfaces
 

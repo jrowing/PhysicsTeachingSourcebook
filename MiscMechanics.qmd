@@ -770,7 +770,7 @@ One way to do it is to slide the second stick between the upright one and the ho
 
 Some toy shops sell plastic divers that rise when you blow down a tube and sink when you suck. They're adjustable Cartesian divers.
 
-**Idea from:** a classic lecture demonstration; see [UW Physics Lecture Demos 2B40.30: Cartesian Diver](https://phys-office.phys.washington.edu/lectdemo/catalog.aspx?area=2).
+**Idea from:** David Featonby, [*What happens next...?*](https://www.fisme.science.uu.nl/woudschotennatuurkunde/verslagen/Vrsl2014/werkgroepen/wg_20/wnd_2014_verslag_wg%2020%20verslag%20Featonby.pdf), no. 7. **See also:** the Exploratorium's [Condiment Diver](https://annex.exploratorium.edu/wsw/progress_snacks/snackintro.html); [UW Physics Lecture Demos 2B40.30: Cartesian Diver](https://phys-office.phys.washington.edu/lectdemo/catalog.aspx?area=2).
 
 #### Building bridges competitions
 
@@ -990,7 +990,7 @@ Pull on the rope. If there's no friction, you and the bear both move towards eac
 
 Get a student to stand with their heels against a wall and try to pick up something about half a metre in front of their feet. They can't: as they bend forward, their centre of mass moves out beyond their feet, and with the wall behind them they can't push their bottom back to balance it.
 
-**Idea from:** a classic lecture demonstration; see [UW Physics Lecture Demos 1J11.40: Human Center of Mass](https://phys-office.phys.washington.edu/lectdemo/catalog.aspx?area=1).
+**Idea from:** David Featonby, [*What happens next...?*](https://www.fisme.science.uu.nl/woudschotennatuurkunde/verslagen/Vrsl2014/werkgroepen/wg_20/wnd_2014_verslag_wg%2020%20verslag%20Featonby.pdf), no. 38. **See also:** Ed van den Berg, *Two Hundred "Two Minute" Physics Demonstrations and Visualizations with Common Objects* (2025), §2.33 "Center of mass 2"; [UW Physics Lecture Demos 1J11.40: Human Center of Mass](https://phys-office.phys.washington.edu/lectdemo/catalog.aspx?area=1).
 
 #### Large balloon - mass of air
 
@@ -1041,7 +1041,7 @@ KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star
 ::::::
 :::::::
 
-**Idea from:** Ed van den Berg, *Two Hundred "Two Minute" Physics Demonstrations and Visualizations with Common Objects* (2025), §2.14 "Rotational inertia 3".
+**Idea from:** David Featonby, [*What happens next...?*](https://www.fisme.science.uu.nl/woudschotennatuurkunde/verslagen/Vrsl2014/werkgroepen/wg_20/wnd_2014_verslag_wg%2020%20verslag%20Featonby.pdf), no. 16. **See also:** Ed van den Berg, *Two Hundred "Two Minute" Physics Demonstrations and Visualizations with Common Objects* (2025), §2.14 "Rotational inertia 3".
 
 #### A card windmill as a brake
 
@@ -1740,7 +1740,61 @@ KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star
 ::::::
 :::::::
 
-**Idea from:** @sutton1938, demonstration M-206.
+**Idea from:** a classic lecture demonstration; see [Harvard Natural Sciences Lecture Demonstrations, "Falling Faster than g"](https://sciencedemonstrations.fas.harvard.edu/presentations/falling-faster-g); @sutton1938, demonstration M-206.
+
+### A ring caught by a falling chain
+
+Hang a closed loop of fine chain over your spread finger and thumb. Bring a metal ring up round both strands from below. Drop it level, and it falls off the bottom, just as you'd expect. Now hold the ring between your thumb and two fingers, and let the thumb go first. It ends up knotted into the bottom of the chain.
+
+**Theory:** letting go on one side first gives the ring some angular momentum, so it rotates as it falls between the two strands. By the time it reaches the bottom it has turned roughly on edge. It hits the bottom of the loop and drives the slack chain outwards and up. The chain is light, so it's thrown up fast enough to flip over the top of the ring before the ring has fallen clear, and the ring's own weight then pulls the hitch tight. If the ring is too light, the chain isn't thrown far enough and nothing happens.
+
+Topologically nothing has changed, and there's no break in either loop. Push the ring up and it comes undone.
+
+::: {.content-visible when-profile="plain"}
+:::: {.callout-tip .plain-terms collapse="true" icon="false"}
+## In plain terms
+
+**The idea.** The ring tumbles as it falls. It kicks the end of the chain up, and the chain loops over the ring and catches it.
+
+**Watch out for.** Some students will insist that there's a gap in the ring or the chain. Hand them both over.
+
+**Teaching it.** Show the level drop and the tumbling drop side by side, and ask what's different. Then film it in slow motion on a phone and go through it frame by frame.
+
+**Some numbers.** Falling 30 cm takes only about a quarter of a second, and the ring reaches about 2.4 m/s. A phone filming at 240 frames per second catches about 60 frames.
+
+[*AI has been used to help make this a readable and sensible summary for non-specialists.*]{.plain-terms-note}
+::::
+:::
+
+**Idea from:** a traditional trick; see [MEL Science](https://melscience.com/BG-en/articles/ring-and-chain-magic-trick/) and [Futility Closet](https://www.futilitycloset.com/2018/09/08/magic-4).
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Loop of fine chain, about 60 to 80 cm round
+-   Heavy metal ring, 4 to 5 cm across
+-   Phone with slow-motion video
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS4: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+:::
+::::::
+:::::::
 
 ### The gee-haw whammy-diddle
 

@@ -1698,7 +1698,7 @@ KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star
 ::::::
 :::::::
 
-**Idea from:** [*Showing Physics* 16.7: Induction tubes](https://interactivetextbooks.tudelft.nl/showthephysics/demos/demo86/demo86.html), TU Delft.
+**Idea from:** David Featonby, [*What happens next...?*](https://www.fisme.science.uu.nl/woudschotennatuurkunde/verslagen/Vrsl2014/werkgroepen/wg_20/wnd_2014_verslag_wg%2020%20verslag%20Featonby.pdf), no. 65. **See also:** [*Showing Physics* 16.7: Induction tubes](https://interactivetextbooks.tudelft.nl/showthephysics/demos/demo86/demo86.html), TU Delft.
 
 ### Aluminium plate under a swinging magnet
 

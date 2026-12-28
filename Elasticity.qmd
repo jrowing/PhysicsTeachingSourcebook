@@ -489,6 +489,111 @@ KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star
 
 **Idea from:** Ed van den Berg, *Two Hundred "Two Minute" Physics Demonstrations and Visualizations with Common Objects* (2025), §2.31 "Strength of profiles".
 
+### Passing a big coin through a small hole
+
+Cut a hole the size of a 1p coin in a piece of paper and ask students to get a 2p through it without tearing. When they've given up, fold the paper across the middle of the hole, drop the 2p in the fold, and swing the two ends of the crease upwards towards each other. The coin slips out.
+
+**Theory:** paper bends very easily but hardly stretches at all. That's because of its thickness: a thin sheet only has to stretch by a minute amount on one side to bend, but pulling it longer means stretching all the fibres at once. So the distance *measured along the paper* between any two points stays the same however you fold it, and the length of the edge of the hole never changes. Out of the flat, though, that edge can be straightened into a slit, up to half the circumference of the hole. A coin will go through if $D < \pi d / 2$.
+
+::: {.content-visible when-profile="plain"}
+:::: {.callout-tip .plain-terms collapse="true" icon="false"}
+## In plain terms
+
+**The idea.** The hole looks too small because we think of it as a flat circle. Bend the paper and the same edge becomes a longer, thinner gap, wide enough for the coin.
+
+**Watch out for.** The paper hasn't stretched. Unfold it and the 1p still just fits.
+
+**Teaching it.** Get students to predict the biggest coin that could go through, using half the circumference, and then test it with cardboard discs. They won't quite reach the limit, which makes a good discussion.
+
+**Some numbers.** A 1p is 20.3 mm across, so the slit could be at most $\pi \times 20.3/2 \approx 32$ mm. A 2p is 25.9 mm.
+
+[*AI has been used to help make this a readable and sensible summary for non-specialists.*]{.plain-terms-note}
+::::
+:::
+
+**Idea from:** the Institute of Physics, [*Physics to Go*](https://spark.iop.org/sites/default/files/media/documents/Physics%20to%20go%20experiments.pdf) (2013), "Shrinking coin". **See also:** Tadashi Tokieda putting a [round coaster through a square hole](https://mymodernmet.com/tadashi-tokieda-math-illusion/).
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Paper and scissors
+-   1p and 2p coins, or any two of similar sizes
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS4: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS5: {{< fa star >}} {{< fa star >}}
+:::
+::::::
+:::::::
+
+### A ring that climbs a rubber band
+
+Cut a rubber band to make a strip, thread a finger ring onto it, and hold it stretched on a slope between your hands with the ring at the low end. Keep most of the strip bunched up, out of sight, in your lower hand. Let it slip through your fingers very slowly. The ring seems to climb the slope by itself.
+
+**Theory:** the ring stays on the same bit of rubber the whole time, held by friction. It's the rubber that moves. As you feed out unstretched band at the bottom, the stretched part contracts and every point on it travels towards your upper hand. Points close to the lower hand travel furthest. Put a few ink marks on the band and you can see that the ring keeps up exactly with the mark next to it.
+
+It's a good picture of relative motion, too. The ring moves relative to the room but not relative to the band.
+
+::: {.content-visible when-profile="plain"}
+:::: {.callout-tip .plain-terms collapse="true" icon="false"}
+## In plain terms
+
+**The idea.** The ring is riding on the band like a passenger on an escalator. The band shrinks upwards and takes the ring with it.
+
+**Watch out for.** Students think that the ring is sliding along the band, or that you're tilting it. Check with ink marks.
+
+**Teaching it.** Perform it twice, then hand out bands and rings and let them work it out. Bring in the ink marks last.
+
+**Some numbers.** To hold the ring on a 30° slope, the coefficient of friction between ring and rubber has to be at least $\tan 30° \approx 0.6$, which rubber manages easily.
+
+[*AI has been used to help make this a readable and sensible summary for non-specialists.*]{.plain-terms-note}
+::::
+:::
+
+**Idea from:** a traditional trick; see [One Ahead's instructions](https://www.oneahead.com/easy-kids-beginner-magic-trick-learn-free).
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Rubber bands, cut open
+-   Finger rings or small metal rings
+-   Fine marker pen
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS4: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}}
+:::
+::::::
+:::::::
+
 ### Splitting stretched rubber
 
 Take a strip of rubber (a cut balloon works) and stretch it as far as it will comfortably go. It turns slightly paler as the long, tangled molecules straighten out and line up along the stretch. Now poke a pin into it. Instead of a round hole, you get a split that runs along the direction of stretch.
@@ -535,6 +640,61 @@ KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star
 ::::::
 :::::::
 
+### A coin that passes through rubber
+
+A coin rests on a sheet of thin rubber stretched over a glass. Push it with a finger and it falls into the glass, leaving the sheet whole. The coin was really underneath from the start: pull the rubber as thin as it'll go over the coin, let it spring back so it wraps round behind the coin, then fix the sheet over the glass with an elastic band.
+
+**Theory:** rubber keeps almost the same volume when it's stretched, so if it's pulled to several times its size it must get very much thinner. Thin enough, it's transparent, and the coin looks as if it's on top. The rest of the sheet has relaxed and closes round the edge of the coin like a drawstring bag. That pocket is stable: opening it a little needs a force, because the rubber has to be stretched further and friction has to be overcome. Push hard enough and it reaches the point where it opens by itself, and the stored elastic energy is released as the sheet snaps flat.
+
+**Safety:** check for latex allergies.
+
+::: {.content-visible when-profile="plain"}
+:::: {.callout-tip .plain-terms collapse="true" icon="false"}
+## In plain terms
+
+**The idea.** Stretched rubber is so thin you can see through it. The coin is held in a tight little pocket under the sheet, and pushing it opens the pocket.
+
+**Watch out for.** There's no hole, and the rubber hasn't healed itself. Pass the sheet round to prove it.
+
+**Teaching it.** Do the trick, show that the sheet is undamaged, and let them look from the side. It's a nice example of a system with two stable states, like a light switch or a hair clip.
+
+**Some numbers.** Stretch a sheet to 4 times its length *and* 4 times its width, and it becomes 16 times thinner: 0.2 mm goes down to about 0.013 mm.
+
+[*AI has been used to help make this a readable and sensible summary for non-specialists.*]{.plain-terms-note}
+::::
+:::
+
+**Idea from:** Fanlong Meng, Masao Doi, Zhongcan Ouyang, Xiaoyu Zheng and Peter Palffy-Muhoray, ["The 'coin-through-the-rubber' trick: an elastically stabilized invagination"](https://arxiv.org/abs/1509.06232) (2015), which works out the theory.
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Thin rubber sheet, such as dental dam
+-   Coin
+-   Glass
+-   Elastic band
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS4: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+:::
+::::::
+:::::::
+
 ### A rubber band on your lip
 
 Give every student a wide rubber band. Ask them to stretch it quickly and immediately touch the stretched part to their top lip (lips are very sensitive to temperature). It feels warm. Now hold it stretched for half a minute so it cools to room temperature, then let it contract quickly and touch it to the lip again: it feels cool.
@@ -558,7 +718,7 @@ Stretching straightens out the tangled rubber molecules into a more ordered arra
 :::
 
 
-**Idea from:** a standard thermodynamics demonstration (PIRA 4A30.80); see e.g. the University of Colorado lecture demonstration [T590, "Entropy – Stretching Rubber Bands"](https://www.colorado.edu/lab/lecture-demo-manual/thermochemistry/t590-entropy-stretching-rubber-bands). **See also:** @sutton1938, demonstration H-173.
+**Idea from:** David Featonby, [*What happens next...?*](https://www.fisme.science.uu.nl/woudschotennatuurkunde/verslagen/Vrsl2014/werkgroepen/wg_20/wnd_2014_verslag_wg%2020%20verslag%20Featonby.pdf), no. 53. **See also:** @sutton1938, demonstration H-173; the University of Colorado lecture demonstration [T590, "Entropy – Stretching Rubber Bands"](https://www.colorado.edu/lab/lecture-demo-manual/thermochemistry/t590-entropy-stretching-rubber-bands).
 
 ::::::: {.callout-note collapse="true"}
 ## Practical Info:
@@ -1090,6 +1250,62 @@ KS5: {{< fa star >}} {{< fa star >}}
 :::::::
 
 **Adapted from:** *Nuffield Physics: Guide to Experiments I* (Nuffield Foundation), experiment 9.
+
+### Squeezing an egg
+
+Take off any rings, wrap one hand right round a raw egg, and squeeze as hard as you can. If the squeeze is even, the egg doesn't break. Then tap the same egg on the edge of a bowl, and it cracks at once.
+
+**Theory:** eggshell is a brittle material, like brick or concrete: strong in compression, weak in tension. Cracks open up when something is stretched, not when it's squashed. A force spread evenly over a dome is carried round the curve almost entirely as compression, which is why domes and arches could be built from loose stone. A force at one point bends the shell instead. Bending puts the inside surface into tension there, and that's where the crack starts.
+
+Chicks take advantage of the difference. They can break out from the inside with quite a small tap, while the shell holds up a sitting hen.
+
+**Safety:** check for hairline cracks beforehand, and do it in a sandwich bag over a bowl. Wash hands afterwards.
+
+::: {.content-visible when-profile="plain"}
+:::: {.callout-tip .plain-terms collapse="true" icon="false"}
+## In plain terms
+
+**The idea.** A curved shell passes an even squeeze right round itself, so no one place is stretched enough to crack. A sharp tap puts all the force in one place.
+
+**Watch out for.** The shell isn't strong because of what it's made of. It's thin and brittle, and a flat piece snaps easily. The strength comes from the shape.
+
+**Teaching it.** Let students snap a piece of broken shell between their fingers first. Then ask what an egg, a bridge and a cathedral have in common. It makes a good opener for *Humpty Dumpty*.
+
+**Some numbers.** Pressed between two flat plates, a hen's egg breaks at about 30 to 40 N. An adult's grip is typically 300 to 400 N, so spreading the force really does matter.
+
+[*AI has been used to help make this a readable and sensible summary for non-specialists.*]{.plain-terms-note}
+::::
+:::
+
+**Idea from:** the Institute of Physics, [*Physics to Go*](https://spark.iop.org/sites/default/files/media/documents/Physics%20to%20go%20experiments.pdf) (2013), "One in the hand".
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Raw eggs, checked for cracks
+-   Sandwich bags
+-   Bowl and paper towels
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS4: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}}
+:::
+::::::
+:::::::
 
 ### Practicum: Humpty Dumpty
 

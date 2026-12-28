@@ -171,7 +171,7 @@ KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star
 ::::::
 :::::::
 
-**Idea from:** a classic lecture demonstration; see [Vanderbilt Physics Demo 032: Breaking threads above and below a hanging mass](https://www.vanderbilt.edu/physicsdemonstration/davesdemos/demonstrations/demo032.htm).
+**Idea from:** David Featonby, [*What happens next...?*](https://www.fisme.science.uu.nl/woudschotennatuurkunde/verslagen/Vrsl2014/werkgroepen/wg_20/wnd_2014_verslag_wg%2020%20verslag%20Featonby.pdf), no. 38. **See also:** [Vanderbilt Physics Demo 032](https://www.vanderbilt.edu/physicsdemonstration/davesdemos/demonstrations/demo032.htm).
 
 ###### Which way does a helium balloon lean?
 
@@ -611,7 +611,7 @@ KS5: {{< fa star >}} {{< fa star >}}
 ::::::
 :::::::
 
-**See also:** [She Loves Science: the tablecloth trick](https://shelovesscience.com/the-tablecloth-trick/). For the physics, three short articles in *The Physics Teacher* argue it out: J. Perez, "The tablecloth pull" (vol. 15, p. 242, 1977); H. T. Hudson, "There's more to it than inertia" (vol. 23, p. 163, 1985); and Haber-Schaim and Dodge, "There's more to it than friction" (vol. 29, p. 56, 1991).
+**Idea from:** David Featonby, [*What happens next...?*](https://www.fisme.science.uu.nl/woudschotennatuurkunde/verslagen/Vrsl2014/werkgroepen/wg_20/wnd_2014_verslag_wg%2020%20verslag%20Featonby.pdf), no. 14. **See also:** the argument about how it works in *The Physics Teacher*: J. Perez (15, 242, 1977), H. T. Hudson (23, 163, 1985), and Haber-Schaim and Dodge (29, 56, 1991); [She Loves Science: the tablecloth trick](https://shelovesscience.com/the-tablecloth-trick/).
 
 ### Snatching the paper from under a bottle
 
@@ -663,6 +663,58 @@ KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}}
 :::::::
 
 **Idea from:** @sutton1938, demonstration M-104.
+
+### Rolling a banknote out from under a bottle
+
+Balance a half-full plastic bottle upside down on its cap, in the middle of a banknote on a smooth table. Challenge the class to get the note out without touching the bottle. Pull it steadily and the bottle comes with it, or falls over. But there are two ways to win. One is to whip the note away, as in *Pulling a cloth from under a beaker*. The other is much calmer: roll the note up tightly from one end, and let the roll push the bottle slowly off the far side.
+
+**Theory:** when the note is dragged, friction acts on the cap, right at the bottom, and the centre of mass is well above it. If the drag goes on for long enough, its turning effect tips the bottle. A fast pull uses the same friction for such a short time that the bottle hardly picks up any speed. The roll wins in a different way. It pushes the bottle only a few millimetres above the table, friction from the note pushes back at table level, and the two forces are so nearly in line that they have almost no turning effect.
+
+::: {.content-visible when-profile="plain"}
+:::: {.callout-tip .plain-terms collapse="true" icon="false"}
+## In plain terms
+
+**The idea.** A bottle is easy to tip because it's tall and its cap is narrow. If you push it slowly and very low down, it slides. If its base is dragged while the top stays put, it falls.
+
+**Watch out for.** Students often say the slow method works because "slow means less friction". Friction is about the same either way. What changes is how long it acts for, or where the pushing force is applied.
+
+**Teaching it.** Let them fail by pulling slowly first. Then ask for two different ways to beat the friction: less time, or less turning effect.
+
+**Some numbers.** The cap has a radius of about 1.4 cm, and the centre of mass is about 7 cm up. A steady drag tips the bottle if $\mu$ is more than $1.4/7 = 0.2$. Pushing it 0.5 cm above the table, $\mu$ would have to be nearly 3.
+
+[*AI has been used to help make this a readable and sensible summary for non-specialists.*]{.plain-terms-note}
+::::
+:::
+
+**Idea from:** David Featonby, ["Fantastic feats"](https://scienceinschool.web.cern.ch/article/2017/fantastic-feats), *Science in School* 39 (2017). **See also:** Eric Grundhauser, ["How to Achieve Greatness With 9 Classic Bar Tricks"](https://atlasobscura.com/articles/how-to-achieve-greatness-with-9-classic-bar-tricks), *Atlas Obscura* (2015).
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Banknote, new and dry
+-   Small plastic bottle with a flat cap, half full of water
+-   Smooth table
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS4: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}}
+:::
+::::::
+:::::::
 
 ### The book that refuses to spin cleanly
 

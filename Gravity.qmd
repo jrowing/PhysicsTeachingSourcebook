@@ -163,13 +163,13 @@ The whole Earth is pulling the pen down, and the electromagnetic forces between 
 
 The groan tube is one of those toys that doubles as a physics demo. Turn it upside down and, mid-groan, drop it. In free fall the groan stops, and it starts again when you catch it. It's a great way to show that everything in free fall is weightless, including the little weight inside the tube that makes the noise.
 
-**Idea from:** David Featonby, [*What happens next...?*](https://www.fisme.science.uu.nl/woudschotennatuurkunde/verslagen/Vrsl2014/werkgroepen/wg_20/wnd_2014_verslag_wg%2020%20verslag%20Featonby.pdf), no. 21.
+**Idea from:** David Featonby, [*What happens next...?*](https://www.fisme.science.uu.nl/woudschotennatuurkunde/verslagen/Vrsl2014/werkgroepen/wg_20/wnd_2014_verslag_wg%2020%20verslag%20Featonby.pdf), no. 21. **See also:** [University of Maryland lecture demonstration C4-51](https://lecdem.physics.umd.edu/c/c4/1411-c4-51.html), which does it with a mass on a spring.
 
 ### Dropping Objects of Different Masses
 
 Drop a heavy object and a light one (a large and a small ball bearing, say) side by side. They land together. Ask students to predict first: lots of them won't expect it.
 
-**Idea from:** David Featonby, [*What happens next...?*](https://www.fisme.science.uu.nl/woudschotennatuurkunde/verslagen/Vrsl2014/werkgroepen/wg_20/wnd_2014_verslag_wg%2020%20verslag%20Featonby.pdf), no. 17.
+**Idea from:** David Featonby, [*What happens next...?*](https://www.fisme.science.uu.nl/woudschotennatuurkunde/verslagen/Vrsl2014/werkgroepen/wg_20/wnd_2014_verslag_wg%2020%20verslag%20Featonby.pdf), no. 17. **See also:** Ed van den Berg, *Two Hundred "Two Minute" Physics Demonstrations and Visualizations with Common Objects* (2025), §2.1 "Free fall and independence of mass".
 
 ### Coin and Paper Drop
 
@@ -586,7 +586,7 @@ KS5: {{< fa star >}}
 ::::::
 :::::::
 
-**Idea from:** [*Showing Physics* 19.13: Falling spring](https://interactivetextbooks.tudelft.nl/showthephysics/demos/demo96/demo96.html), TU Delft.
+**Idea from:** David Featonby, [*What happens next...?*](https://www.fisme.science.uu.nl/woudschotennatuurkunde/verslagen/Vrsl2014/werkgroepen/wg_20/wnd_2014_verslag_wg%2020%20verslag%20Featonby.pdf), no. 22. **See also:** R. C. Cross and M. S. Wheatland, "Modeling a falling slinky", *American Journal of Physics* 80, 1051 (2012), and [*Showing Physics* 19.13: Falling spring](https://interactivetextbooks.tudelft.nl/showthephysics/demos/demo96/demo96.html), TU Delft.
 
 ### Monkey and hunter
 
@@ -660,7 +660,7 @@ To extend it:
 
 (ii) make simple parachutes from paper cones and investigate them
 
-**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
+**Idea from:** David Featonby, [*What happens next...?*](https://www.fisme.science.uu.nl/woudschotennatuurkunde/verslagen/Vrsl2014/werkgroepen/wg_20/wnd_2014_verslag_wg%2020%20verslag%20Featonby.pdf), no. 61. **See also:** Ed van den Berg, *Two Hundred "Two Minute" Physics Demonstrations and Visualizations with Common Objects* (2025), §2.3 "Fall and Air Drag".
 
 ### Galileo inclined planes
 
@@ -766,7 +766,7 @@ KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star
 ::::::
 :::::::
 
-**Idea from:** [*Showing Physics* 17.9: Dropping balls and bottles](https://interactivetextbooks.tudelft.nl/showthephysics/demos/demo18/demo18.html), TU Delft.
+**Idea from:** David Featonby, [*What happens next...?*](https://www.fisme.science.uu.nl/woudschotennatuurkunde/verslagen/Vrsl2014/werkgroepen/wg_20/wnd_2014_verslag_wg%2020%20verslag%20Featonby.pdf), no. 19. **See also:** [*Showing Physics* 17.9: Dropping balls and bottles](https://interactivetextbooks.tudelft.nl/showthephysics/demos/demo18/demo18.html), TU Delft.
 
 ### A floating block in a bouncing jar
 
@@ -793,7 +793,7 @@ In an accelerating box, everything behaves as if gravity had a different strengt
 :::
 
 
-**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
+**Idea from:** [University of Maryland lecture demonstration F2-22: Buoyancy Paradox](https://lecdem.physics.umd.edu/f/f2/1705-f2-22.html). **See also:** David Featonby, [*What happens next...?*](https://www.fisme.science.uu.nl/woudschotennatuurkunde/verslagen/Vrsl2014/werkgroepen/wg_20/wnd_2014_verslag_wg%2020%20verslag%20Featonby.pdf), no. 62, which whirls a floating ball round in a bucket instead.
 
 ::::::: {.callout-note collapse="true"}
 ## Practical Info:
@@ -1237,6 +1237,62 @@ KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
 :::::::
 
 **Idea from:** [UPenn Demo Lab: Inclined Plane with Frets](https://www.physics.upenn.edu/demolab/manumech/ma12.html).
+
+### Coins that turn over as they fall
+
+Grip three coins by their edges in a stack, 2p, 1p, 2p, about 25 cm above your other palm. Let the lower two fall. The 1p started on top of the 2p, but it lands underneath. Now ask how high you'd have to go for the pair to turn right over and land the way they started. Take predictions, and try it.
+
+**Theory:** your finger and thumb never release the coins at exactly the same moment, so one side drops first and the pair starts to spin. Once they're clear of your fingers there's no torque on them about their centre of mass (ignoring the air), so they turn at a constant rate, while the fall itself speeds up. The angle turned is proportional to the time, $\theta = \omega t$, but the distance fallen goes as the square of the time, $s = \frac{1}{2} g t^2$. So
+
+$$ s \propto \theta^2 $$
+
+and twice the angle needs four times the height. It's a surprisingly direct way to see $t^2$ with no timer.
+
+::: {.content-visible when-profile="plain"}
+:::: {.callout-tip .plain-terms collapse="true" icon="false"}
+## In plain terms
+
+**The idea.** The coins spin steadily but fall faster and faster. A full turn takes twice as long as a half turn, and in twice the time they fall four times as far.
+
+**Watch out for.** Most people say that a full turn needs twice the height. They're treating falling as if it happened at a steady speed.
+
+**Teaching it.** Get pairs to find the height for half a turn as carefully as they can, predict the height for a full turn, and test it. A slow-motion film settles any arguments.
+
+**Some numbers.** Falling 25 cm takes 0.23 s, so half a turn in that time is about 2.2 turns per second. A full turn takes 0.45 s, in which the coins fall 1.0 m.
+
+[*AI has been used to help make this a readable and sensible summary for non-specialists.*]{.plain-terms-note}
+::::
+:::
+
+**Idea from:** a note in *The Physics Teacher* (April 1980), reprinted in *A Potpourri of Physics Teaching Ideas*, ed. Donna A. Berry (AAPT, 1987); see [Michigan Tech's worksheet version](https://pages.mtu.edu/~raman/SilverI/MiTEP_ESI-2/Day_8_Energy_files/1.Gravitational%20Force%20and%20Acceleration%20Activity.pdf).
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Two 2p coins and one 1p
+-   Metre rule
+-   Phone with slow-motion video (optional)
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS4: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+:::
+::::::
+:::::::
 
 ### Dropping a string of marbles
 

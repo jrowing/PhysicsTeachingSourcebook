@@ -898,7 +898,7 @@ Take two identical tiles, one of metal and one of wood (or plastic), painted the
 :::
 
 
-**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
+**Idea from:** David Featonby, [*What happens next...?*](https://www.fisme.science.uu.nl/woudschotennatuurkunde/verslagen/Vrsl2014/werkgroepen/wg_20/wnd_2014_verslag_wg%2020%20verslag%20Featonby.pdf), no. 44. **See also:** the National STEM Learning Centre's [ice and blocks demonstration](https://www.stem.org.uk/rxu5t); David Featonby, "Ice cubes on drinks cans", [*Physics Education* 51, 057001 (2016)](https://iopscience.iop.org/article/10.1088/0031-9120/51/5/057001/pdf).
 
 ::::::: {.callout-note collapse="true"}
 ## Practical Info:
@@ -1268,7 +1268,7 @@ The burning bag heats the air inside it, which rises; once the bag has burnt dow
 ::::::
 :::::::
 
-**Idea from:** Ed van den Berg, *Two Hundred "Two Minute" Physics Demonstrations and Visualizations with Common Objects* (2025), §9.25 "Convection: Tea bag rocket".
+**Idea from:** David Featonby, [*What happens next...?*](https://www.fisme.science.uu.nl/woudschotennatuurkunde/verslagen/Vrsl2014/werkgroepen/wg_20/wnd_2014_verslag_wg%2020%20verslag%20Featonby.pdf), no. 10. **See also:** Ed van den Berg, *Two Hundred "Two Minute" Physics Demonstrations and Visualizations with Common Objects* (2025), §9.25 "Convection: Tea bag rocket".
 
 ##### The lava lamp
 
@@ -1322,7 +1322,7 @@ Light all three candles, put a large beaker over them, and see which goes out fi
 :::
 
 
-**Idea from:** [*Showing Physics* 14.8: Trapped candles](https://interactivetextbooks.tudelft.nl/showthephysics/demos/demo61/demo61.html), TU Delft.
+**Idea from:** David Featonby, [*What happens next...?*](https://www.fisme.science.uu.nl/woudschotennatuurkunde/verslagen/Vrsl2014/werkgroepen/wg_20/wnd_2014_verslag_wg%2020%20verslag%20Featonby.pdf), no. 11. **See also:** [*Showing Physics* 14.8: Trapped candles](https://interactivetextbooks.tudelft.nl/showthephysics/demos/demo61/demo61.html), TU Delft.
 
 ::::::: {.callout-note collapse="true"}
 ## Practical Info:

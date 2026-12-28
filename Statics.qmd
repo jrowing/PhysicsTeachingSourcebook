@@ -926,7 +926,7 @@ Rest a metre rule (or a broom handle) across your two index fingers, with your f
 ::::::
 :::::::
 
-**Idea from:** Ed van den Berg, *Two Hundred "Two Minute" Physics Demonstrations and Visualizations with Common Objects* (2025), §2.22 "Static and kinetic friction and center of mass".
+**Idea from:** David Featonby, [*What happens next...?*](https://www.fisme.science.uu.nl/woudschotennatuurkunde/verslagen/Vrsl2014/werkgroepen/wg_20/wnd_2014_verslag_wg%2020%20verslag%20Featonby.pdf), no. 26. **See also:** Ed van den Berg, *Two Hundred "Two Minute" Physics Demonstrations and Visualizations with Common Objects* (2025), §2.22 "Static and kinetic friction and center of mass".
 
 #### Pile of leaning blocks!
 
@@ -995,7 +995,7 @@ KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star
 **(b) The candle seesaw.** Push a needle through the middle of a candle that's been trimmed so both ends have a wick, rest the needle across the rims of two glasses, and light both ends. Wax drips mostly from whichever end is lower, so that end gets lighter and rises, then the other end drips, and the candle starts to rock. The surprise is that the rocking grows over time rather than dying away. Martin Gardner wrote it up for *The Physics Teacher* [@gardner1993], and two papers in the *American Journal of Physics* explain the growth [@theodorakis2009; @tjossem2019]. Put a tray or foil underneath.
 
 
-**Idea from:** the candle seesaw; Martin Gardner, "The Candle See-Saw", *The Physics Teacher* [@gardner1993].
+**Idea from:** David Featonby, [*What happens next...?*](https://www.fisme.science.uu.nl/woudschotennatuurkunde/verslagen/Vrsl2014/werkgroepen/wg_20/wnd_2014_verslag_wg%2020%20verslag%20Featonby.pdf), nos. 60 and 39. **See also:** for the finger, [Harvard Natural Sciences Lecture Demonstrations, "Buoyant Force on Finger"](https://sciencedemonstrations.fas.harvard.edu/presentations/buoyant-force-finger); for the see-saw, Martin Gardner in *The Physics Teacher* [@gardner1993], and two careful studies in the *American Journal of Physics* [@theodorakis2009; @tjossem2019].
 
 ::::::: {.callout-note collapse="true"}
 ## Practical Info:
@@ -1277,6 +1277,61 @@ KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}}
 
 
 
+### A bottle hung from a cocktail stick
+
+Hang a small plastic bottle of water over the edge of a table from a single cocktail stick. Lay the stick on the table with its end poking out, hold it there with a book, and hang the bottle from it by a loop of string right beside the edge. Wedge a second stick across the loop a few centimetres down, and stand a third between the middle of that one and the outer end of the first. Take the book away. The bottle stays.
+
+**Theory:** the first stick alone would tip over the edge. The weight of the bottle has a moment about the edge of the table, and nothing on the other side comes close to balancing it. The other two sticks turn everything into one rigid body. The upright stick pushes up on the outer end of the first and down on the crosspiece, which bends the string in under the table. So when the first stick starts to tilt, the whole structure swings, and carries the bottle inwards. It comes to rest when the centre of mass, which is very nearly the bottle's, is directly below the point of support. As the centre of mass is *below* the support, the equilibrium is stable. It's the same physics as *A ruler held up by a hammer*.
+
+**Safety:** use plastic, keep feet clear, and put a tray or a towel underneath.
+
+::: {.content-visible when-profile="plain"}
+:::: {.callout-tip .plain-terms collapse="true" icon="false"}
+## In plain terms
+
+**The idea.** The sticks and string lock together into one object. It hangs so that its balance point is exactly under the edge of the table, so there's nothing left to tip it.
+
+**Watch out for.** The first stick isn't strong enough to act as a counterweight, and there's no hidden glue. Once the book has gone, it's hardly holding anything down.
+
+**Teaching it.** Take out the upright stick (over the towel) to show what it does. Then ask students to mark the centre of mass of the whole thing.
+
+**Some numbers.** With 0.5 kg hanging 1 cm out from the edge, the tipping moment is about 0.05 N m. The weight of the part of the stick on the table gives a moment more than a thousand times smaller.
+
+[*AI has been used to help make this a readable and sensible summary for non-specialists.*]{.plain-terms-note}
+::::
+:::
+
+**Idea from:** a trick that goes round the internet every few months; see [Ray Petelin's version for CBS Pittsburgh](https://www.cbsnews.com/pittsburgh/news/hey-ray-understanding-static-equilibrium).
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Three strong wooden cocktail sticks
+-   String
+-   Small plastic bottle of water
+-   Book, and a towel or tray
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS4: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+:::
+::::::
+:::::::
+
 ### A drinks can on its rim
 
 Take two identical empty drinks cans. Secretly pour a little water into one, then tilt it onto the narrow bevelled rim at the bottom and let go: it stays there at an angle. Hand the other can to a volunteer and invite them to do the same. It won't stay.
@@ -1327,6 +1382,59 @@ KS5: {{< fa star >}} {{< fa star >}}
 :::::::
 
 **Idea from:** [Alom Shaha: the magical balancing can](https://alomshaha.com/portfolio/magical-balancing-can/).
+
+### The leg that won't lift
+
+Stand sideways on to a wall, with the side of one foot and the same shoulder touching it. Try to lift the other leg out to the side and keep it there. You can't. Step away from the wall and try again: it's easy, but watch what the rest of your body does.
+
+**Theory:** you're in equilibrium only while your centre of mass is above the area you're standing on. With both feet down, that area includes everything between them. Lift one, and it shrinks to a single footprint. Normally you shift your hips and shoulders over that foot first, without thinking about it. The wall stops you, so your weight acts outside the footprint, and its moment about the foot tips you back towards the leg you're trying to lift.
+
+**Safety:** clear the space around the volunteer, and have someone beside them.
+
+::: {.content-visible when-profile="plain"}
+:::: {.callout-tip .plain-terms collapse="true" icon="false"}
+## In plain terms
+
+**The idea.** To stand on one leg you have to lean over it. The wall won't let you lean, so the lifted foot comes straight back down.
+
+**Watch out for.** Students say their leg "feels too heavy". The muscles are fine. It's balance that has gone.
+
+**Teaching it.** Everybody can do it at once round the walls of a corridor. Film someone lifting a leg in the open, and look for the lean *before* the foot leaves the ground.
+
+**Some numbers.** If a 60 kg student's centre of mass is 10 cm to the side of the standing foot, the toppling moment is about $60 \times 9.8 \times 0.1 \approx 59$ N m.
+
+[*AI has been used to help make this a readable and sensible summary for non-specialists.*]{.plain-terms-note}
+::::
+:::
+
+**Idea from:** the British Science Association's [Science Busking Demo Pack](https://www.worc.ac.uk/documents/CampusScience.pdf) (science made simple, 2010), no. 21.
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   A wall
+-   Clear floor space
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS4: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS5: {{< fa star >}} {{< fa star >}}
+:::
+::::::
+:::::::
 
 ### Tipping three bottles
 

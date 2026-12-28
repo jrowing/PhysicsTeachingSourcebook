@@ -429,7 +429,7 @@ and since $u^2/2g$ is just the height it was dropped from, the small ball (ideal
 There's a lovely bit of staffroom folklore that a stack of a dozen balls would send the top one into space. In the ideal case the top ball of a stack of $n$ leaves at $(2^n - 1)u$. For 12 balls dropped from 1 m that's about 4000 × 4.4 m/s ≈ 18 km/s, comfortably faster than Earth's escape velocity. Needless to say, losses, wobble and air resistance get in the way long before that!
 
 
-**Idea from:** *A Potpourri of Physics Teaching Ideas*, ed. Donna A. Berry (AAPT, 1987), a collection of notes from *The Physics Teacher* ("Superball problem").
+**Idea from:** David Featonby, [*What happens next...?*](https://www.fisme.science.uu.nl/woudschotennatuurkunde/verslagen/Vrsl2014/werkgroepen/wg_20/wnd_2014_verslag_wg%2020%20verslag%20Featonby.pdf), no. 23. **See also:** [UW Physics Lecture Demos 1N30.60: Double Ball Drop](https://phys-office.phys.washington.edu/lectdemo/catalog.aspx?area=1); *A Potpourri of Physics Teaching Ideas*, ed. Donna A. Berry (AAPT, 1987), "Superball problem".
 
 ::::::: {.callout-note collapse="true"}
 ## Practical Info:
@@ -1117,7 +1117,7 @@ KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}}
 ::::::
 :::::::
 
-**Idea from:** Ed van den Berg, *Two Hundred "Two Minute" Physics Demonstrations and Visualizations with Common Objects* (2025), §2.45 "Collisions and preventing damage".
+**Idea from:** David Featonby, [*What happens next...?*](https://www.fisme.science.uu.nl/woudschotennatuurkunde/verslagen/Vrsl2014/werkgroepen/wg_20/wnd_2014_verslag_wg%2020%20verslag%20Featonby.pdf), no. 28. **See also:** Ed van den Berg, *Two Hundred "Two Minute" Physics Demonstrations and Visualizations with Common Objects* (2025), §2.45 "Collisions and preventing damage".
 
 ### Throwing nothing
 

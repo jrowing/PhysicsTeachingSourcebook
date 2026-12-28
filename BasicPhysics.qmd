@@ -213,7 +213,7 @@ How many of these "half-full" glasses would it take to fill an empty one?
 
 Eight. The volume of a cone goes as the height cubed, so filled to half its height a cone holds only an eighth of its volume. (Filled to half its *volume*, the level is about four fifths of the way up.) It surprises everyone, adults included.
 
-**Idea from:** David Featonby, [*What happens next...?*](https://www.fisme.science.uu.nl/woudschotennatuurkunde/verslagen/Vrsl2014/werkgroepen/wg_20/wnd_2014_verslag_wg%2020%20verslag%20Featonby.pdf), nos. 1 and 59.
+**Idea from:** David Featonby, [*What happens next...?*](https://www.fisme.science.uu.nl/woudschotennatuurkunde/verslagen/Vrsl2014/werkgroepen/wg_20/wnd_2014_verslag_wg%2020%20verslag%20Featonby.pdf), nos. 1 and 59. **See also:** Jean Piaget's experiments on conservation of volume, in which young children say that a taller glass holds more.
 
 ::::::: {.callout-note collapse="true"}
 ## Practical Info:

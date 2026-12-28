@@ -2141,6 +2141,58 @@ KS5: {{< fa star >}} {{< fa star >}}
 
 **Idea from:** *Physics Ideas and Experiments*, compiled by Randal Henly (ASE, 2006), a collection of notes from *School Science Review* (note by D. P. Newton).
 
+### Leading a straw round with your finger
+
+Rub a plastic drinking straw with a dry paper towel, holding it by the middle, and balance it across the cap of a plastic bottle. Bring a finger near one end. The straw swings towards it, and you can lead it round in circles. Bring up a second rubbed straw instead and the first one swings away.
+
+**Theory:** rubbing transfers electrons between towel and straw. Plastic is an insulator, so the charge stays where it's put. Your finger is neutral, but charge can move through you, so the side facing the straw gains the opposite charge and the far side is left with the same sign as the straw. The near charges are closer, so attraction wins. Two rubbed straws carry the same sign, and repel. Compare *The versorium*: there the needle is the neutral conductor and the charged object is held nearby. Here it's the other way round.
+
+::: {.content-visible when-profile="plain"}
+:::: {.callout-tip .plain-terms collapse="true" icon="false"}
+## In plain terms
+
+**The idea.** The rubbed straw is charged. It pulls opposite charge to your fingertip, and opposite charges attract, so the straw follows your finger.
+
+**Watch out for.** Attraction doesn't prove that both things are charged, because a charged object attracts neutral ones too. Repulsion does.
+
+**Teaching it.** Ask how to tell whether an unknown object is charged, using only the straw. Try it with a wooden ruler, a metal spoon and another rubbed straw.
+
+**Some numbers.** A straw is so light that a force of 0.1 mN at one end, about the weight of a 1 cm square of thick paper, turns it through 90° in under a second.
+
+[*AI has been used to help make this a readable and sensible summary for non-specialists.*]{.plain-terms-note}
+::::
+:::
+
+**Idea from:** a standard electrostatics demonstration. **See also:** the Royal Institution's [Static magic](https://www.rigb.org/sites/default/files/attachments/staticmagic_infosheet2_1_1.pdf), for more tricks with straws and balloons.
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Plastic drinking straws (paper ones don't work)
+-   Dry paper towel or woollen cloth
+-   Plastic bottle with a cap
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS4: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}}
+:::
+::::::
+:::::::
+
 ### The electrified hat
 
 Make a crown-shaped paper hat from sugar paper and staple bunches of thin tissue-paper streamers round it. A volunteer standing on an insulating mat puts it on and touches the dome of a Van de Graaff generator as it is switched on. The streamers rise and spread out in all directions, like hair standing on end, but more colourful.

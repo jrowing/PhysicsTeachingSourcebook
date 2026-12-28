@@ -361,7 +361,7 @@ KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star
 ::::::
 :::::::
 
-**Idea from:** *Physics Ideas and Experiments*, compiled by Randal Henly (ASE, 2006), a collection of notes from *School Science Review* (note by Alan Ward). **See also:** Billy Tolar, "Surface Tension", *The Physics Teacher* 26, 586 (1988).
+**Idea from:** David Featonby, [*What happens next...?*](https://www.fisme.science.uu.nl/woudschotennatuurkunde/verslagen/Vrsl2014/werkgroepen/wg_20/wnd_2014_verslag_wg%2020%20verslag%20Featonby.pdf), no. 36. **See also:** Billy Tolar, "Surface Tension", *The Physics Teacher* 26, 586 (1988); *Physics Ideas and Experiments*, compiled by Randal Henly (ASE, 2006), a collection of notes from *School Science Review* (note by Alan Ward).
 
 ### Simulated water drops
 
@@ -1358,6 +1358,63 @@ The solution is a short, sharp puff of air across the top of the full cup, aimed
 ::::::
 :::::::
 
+### Blowing out a candle behind a bottle
+
+Stand a lit candle behind a round bottle and blow at the bottle from the front. The candle goes out. Replace the bottle with a box of about the same width, and it's much harder. Hold a strip of tissue paper at different places round the back to find out where the air is going.
+
+**Theory:** a jet of air drags along the air next to it. Beside a surface, that air can't easily be replaced, so the pressure there drops and the jet is pushed onto the surface. If the surface curves away gently, the jet follows it: this is the Coandă effect. Two streams creep round the bottle and join up behind it. Following a curve needs a centripetal force, which comes from the pressure being higher on the outside of the jet than next to the bottle. At the sharp edge of a box the turn is too tight, and the jet separates and carries straight on.
+
+It works with a narrow jet from your lips. An ordinary wide wind doesn't wrap round nearly as well, which is why you can shelter behind a tree.
+
+**Safety:** tie back long hair and loose sleeves, and use a heatproof mat.
+
+::: {.content-visible when-profile="plain"}
+:::: {.callout-tip .plain-terms collapse="true" icon="false"}
+## In plain terms
+
+**The idea.** A thin stream of air sticks to a smooth curve. It follows the bottle round to the back and puts out the candle.
+
+**Watch out for.** The air doesn't go through the bottle, and it doesn't bounce off. Students also expect the box and the bottle to shelter the candle equally well.
+
+**Teaching it.** Take a vote on bottle and box before you try either. Then ask why lorries have rounded front corners.
+
+**Some numbers.** A jet 1 cm thick, moving at 10 m/s round a bottle of radius 4 cm, needs a pressure difference of only $\rho v^2 \times (1/4) \approx 30$ Pa, about 0.03% of atmospheric pressure.
+
+[*AI has been used to help make this a readable and sensible summary for non-specialists.*]{.plain-terms-note}
+::::
+:::
+
+**Idea from:** a classic demonstration; see the [Japan Society of Mechanical Engineers](https://jsme-fed.org/experiment-e/2014_2/001.html), the [Naked Scientists' version with a box](https://www.thenakedscientists.com/comment/16750), and [University of Iowa 2C40.20](https://instructional-resources.physics.uiowa.edu/demos/2c4020-streamline-flow-blow-out-candle), which traces it to Martin Gardner.
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Candle, matches and heatproof mat
+-   Round bottle
+-   Box of about the same width
+-   Strip of tissue paper
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS4: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}}
+:::
+::::::
+:::::::
+
 ### Blowing two sheets of paper together
 
 Hold two sheets of paper hanging vertically a few centimetres apart and blow hard down the gap between them. Rather than being blown apart, they move together.
@@ -1411,7 +1468,7 @@ KS5: {{< fa star >}}
 ::::::
 :::::::
 
-**Idea from:** Ed van den Berg, *Two Hundred "Two Minute" Physics Demonstrations and Visualizations with Common Objects* (2025), §2.48 "Bernoulli 2".
+**Idea from:** David Featonby, [*What happens next...?*](https://www.fisme.science.uu.nl/woudschotennatuurkunde/verslagen/Vrsl2014/werkgroepen/wg_20/wnd_2014_verslag_wg%2020%20verslag%20Featonby.pdf), no. 31. **See also:** the University of Regina's quickstart ["The Moving Cans"](https://www.cmste.uregina.ca/Quickstarts/movingcans.html); Ed van den Berg, *Two Hundred "Two Minute" Physics Demonstrations and Visualizations with Common Objects* (2025), §2.48 "Bernoulli 2".
 
 ### Falling cake cases
 
@@ -2202,6 +2259,61 @@ KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}}
 :::::::
 
 **Idea from:** *Physics Ideas and Experiments*, compiled by Randal Henly (ASE, 2006), a collection of notes from *School Science Review* (note by Alan Ward).
+
+### Why two straws are worse than one
+
+Challenge someone to drink through two straws at once, with one in the drink and the other hanging outside the glass. They get a mouthful of air. Let them pinch the end of the outside straw, and the drink comes up straight away.
+
+**Theory:** nothing pulls a drink up a straw. You make the pressure in your mouth lower than atmospheric, and the atmosphere, pressing on the surface of the drink, pushes it up. The height it reaches is given by $\Delta p = \rho g h$. An open second straw lets air flow in to fill your mouth almost as fast as you can draw it out, so $\Delta p$ stays too small to lift the drink to the top.
+
+It leads naturally to the question of how long a straw could be. Even with a perfect vacuum in your mouth, the atmosphere can only push water up about 10 m.
+
+**Safety:** use clean straws and don't share them. Don't do it in a lab.
+
+::: {.content-visible when-profile="plain"}
+:::: {.callout-tip .plain-terms collapse="true" icon="false"}
+## In plain terms
+
+**The idea.** The air around us pushes the drink up, but only if the pressure in your mouth is low. The second straw keeps letting air in, so the pressure never gets low enough.
+
+**Watch out for.** "Suction" isn't a force that pulls. Get students to say what is *pushing* on the drink, and where.
+
+**Teaching it.** Do it first, then ask for a drawing with arrows for the pressure on the drink's surface and in the mouth. Follow up with a pinhole in the side of a single straw.
+
+**Some numbers.** Lifting a drink 20 cm needs a pressure difference of about 2 kPa. With that difference across an open straw, air pours in at something like a litre a second.
+
+[*AI has been used to help make this a readable and sensible summary for non-specialists.*]{.plain-terms-note}
+::::
+:::
+
+**Idea from:** a well-known challenge; see [The Happy Scientist](https://www.thehappyscientist.com/node/1185) and the [FLEET Centre's "Two Straws"](https://archive.fleet.org.au/blog/two-straws/).
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Two clean drinking straws per person
+-   Clean cups of water or squash
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS4: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS5: {{< fa star >}} {{< fa star >}}
+:::
+::::::
+:::::::
 
 ### How hard can you blow? Measuring lung pressure
 

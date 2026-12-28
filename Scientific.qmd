@@ -265,7 +265,7 @@ Discuss what the floating objects have in common, and lead into density. Bonus p
 
 (See the melting ice demo in Thermal Physics: the answer surprises them.)
 
-**Idea from:** David Featonby, "Ice cubes on drinks cans", in his "What Happens Next?" column, [*Physics Education* 51, 057001 (2016)](https://iopscience.iop.org/article/10.1088/0031-9120/51/5/057001/pdf).
+**Idea from:** David Featonby, [*What happens next...?*](https://www.fisme.science.uu.nl/woudschotennatuurkunde/verslagen/Vrsl2014/werkgroepen/wg_20/wnd_2014_verslag_wg%2020%20verslag%20Featonby.pdf), no. 44. **See also:** the National STEM Learning Centre's [ice and blocks demonstration](https://www.stem.org.uk/rxu5t); David Featonby, "Ice cubes on drinks cans", [*Physics Education* 51, 057001 (2016)](https://iopscience.iop.org/article/10.1088/0031-9120/51/5/057001/pdf).
 
 ### Balloon Rocket Experiment
 

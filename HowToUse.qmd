@@ -27,7 +27,7 @@ A few other things to look out for:
 
 -   **Practicum:** at the start of a heading marks a whole-class challenge in which the class predicts a result and then tests it once. See *Exploratories and practicums* in the Scientific Enquiry chapter.
 -   **Stories to enrich** sections in each chapter collect history and anecdotes to bring the topic to life.
--   The **Quick Demonstrations** part near the end gathers about ninety short demonstrations with surprising results, and ends with a set of physics bar tricks. They have their own layout: a set-up, a prediction to bet on, what happens, and why.
+-   The **Quick Demonstrations** part near the end gathers more than a hundred short demonstrations with surprising results, and ends with sets of physics bar tricks and magic tricks. They have their own layout: a set-up, a prediction to bet on, what happens, and why.
 
 ## Write in the margins
 
