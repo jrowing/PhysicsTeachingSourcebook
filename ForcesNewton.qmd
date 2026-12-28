@@ -69,6 +69,8 @@ In plain words, Newton's three laws say:
 
 3.  If one object pushes or pulls on another, the second pushes or pulls back on the first with an equal and opposite force.
 
+**Theory section by** Joe Rowing. For a fuller treatment, see Paul Peter Urone and Roger Hinrichs, [*College Physics 2e*](https://openstax.org/details/books/college-physics-2e) (OpenStax, 2022), chapter 4.
+
 ## Stories to enrich
 
 ### Newton’s Apple: A Story of Stillness and Insight
@@ -174,6 +176,8 @@ One odd thing about this experiment is that we take the accelerating force to be
 ::::
 :::
 
+**Idea from:** a standard experiment; see [UW Physics Lecture Demos 1G10.10: Air Track, Constant Acceleration Glider with Weights](https://phys-office.phys.washington.edu/lectdemo/catalog.aspx?area=1).
+
 ::::::: {.callout-note collapse="true"}
 ## Practical Info:
 
@@ -214,6 +218,8 @@ PhET has a brilliant sim for showing this:
 
 [![](images/clipboard-3285692418.png){fig-align="center"}](https://phet.colorado.edu/sims/html/my-solar-system/latest/my-solar-system_all.html)
 
+**Idea from:** Joe Rowing.
+
 ### Skateboards and Newton's Third Law
 
 A simple and effective demo of the third law. Stand two students of about the same mass on skateboards (or make a pair of wheeled trolleys). Ask them to put their hands together and push: they both roll backwards. Then give them each an end of a rope and ask one of them to pull the other in. With good bearings, they meet back at the start. Whoever pulls, the force on each is the same.
@@ -221,6 +227,8 @@ A simple and effective demo of the third law. Stand two students of about the sa
 ![Pushing or pulling, each skateboarder feels an equal and opposite force.](images/skateboards-third-law.png){fig-align="center" width="80%" fig-alt="Two pairs of stick figures on skateboards. Pushing hands, they roll apart; pulling on a rope, they roll towards each other. Red arrows show equal and opposite forces."}
 
 If you have capable skateboarders, or you're confident yourself, you can extend it by standing on the board and pushing yourself along by throwing or catching something heavy, such as a medicine ball or a sandbag.
+
+**Idea from:** Joe Rowing.
 
 ::::::: {.callout-note collapse="true"}
 ## Practical Info:
@@ -260,6 +268,8 @@ Bathroom scales are a lovely way to move on from Newton's laws to impulse. Stude
 
 ![Jumping on bathroom scales.](images/bathroom-scales-jump.png){fig-align="center" width="30%" fig-alt="A smiling stick figure jumping just above a set of bathroom scales with a dial."}
 
+**Idea from:** Joe Rowing.
+
 ::::::: {.callout-note collapse="true"}
 ## Practical Info:
 
@@ -297,6 +307,8 @@ If you have a lift in your building and something like phyphox on a phone, you c
 
 > You're working on a new 1 km tall skyscraper. People want to get to their floor as quickly as possible. How fast could the lift take passengers to the top floor without hurting them, or making them leave the floor of the lift? What about coming down? Is it the same?
 
+**Idea from:** the "Elevator" experiment built into phyphox [@staacks2018]; see [phyphox: Elevator](https://phyphox.org/experiment/elevator/).
+
 ### Simple experiments with forces
 
 Use newton meters (spring balances) to find the force needed to:
@@ -313,6 +325,8 @@ Use newton meters (spring balances) to find the force needed to:
 -   pull a paper clip off a magnet (see how far away the magnet can be and still pick it up)
 
 ![](images/clipboard-1830812909.png){fig-align="center" width="50%"}
+
+**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
 
 ::::::: {.callout-note collapse="true"}
 ## Practical Info:
@@ -1086,6 +1100,8 @@ KS5: {{< fa star >}} {{< fa star >}}
 
 Students often muddle up the first and third laws. The first law is about the forces on *one* object: if they add up to zero, its motion doesn't change. The third law is about *two* objects: the force A exerts on B is equal and opposite to the force B exerts on A. Because the two forces in a third law pair act on different objects, they can never cancel each other out. When you push a wall, the wall pushes back on you just as hard; whether you move depends on all the forces on *you*, including friction from the floor.
 
+**Idea from:** Joe Rowing.
+
 ## Rockets
 
 Rockets are Newton's laws and conservation of momentum in action. The rocket pushes the exhaust gases backwards, and they push the rocket forwards. The faster the exhaust leaves, the more momentum it carries away, and the more momentum the rocket gains.
@@ -1093,6 +1109,8 @@ Rockets are Newton's laws and conservation of momentum in action. The rocket pus
 When the fuel burns in the combustion chamber, it makes hot, high-pressure gas: a huge number of fast-moving molecules bouncing off the walls in all directions. Sideways, the forces on the walls balance, and if the chamber were closed, they'd balance front to back too.
 
 But at the back there's a hole, the nozzle, and gas escapes through it. So there are fewer collisions on the nozzle end than on the front wall. The pressure on the front is greater than on the back, and that's the force that pushes the rocket forwards.
+
+**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
 
 ### Calculating Rocket Velocity with Changing Mass, Gravity, and Air Resistance
 
@@ -1191,6 +1209,8 @@ where $\dot{m}$ is the mass flow rate (fuel used per second).
 
 Because drag depends on $v$, and $\rho$ changes with altitude, we usually solve this **numerically**.
 
+**Idea from:** the ideal rocket equation is Konstantin Tsiolkovsky's, published in 1903; the worked treatment with gravity and drag is by Joe Rowing.
+
 ### Water-powered rockets
 
 The best water rockets, luckily for impoverished departments, are plastic fizzy drink bottles with some fins stuck on and a valve.
@@ -1207,6 +1227,8 @@ It demonstrates:
 -   momentum
 
 It must be launched outside, and you need to think about where the empty rocket will come down.
+
+**Idea from:** a classic lecture demonstration; see [UW Physics Lecture Demos 1N22.20: Water Rocket](https://phys-office.phys.washington.edu/lectdemo/catalog.aspx?area=1).
 
 ::::::: {.callout-note collapse="true"}
 ## Practical Info:
@@ -1245,6 +1267,8 @@ It's tempting to use other fizzy tablets, but ***be careful***: don't use painki
 Stick about a quarter of a tablet to the inside of the lid with Blu-tack. Partly fill the pot with water (hot, cold, mildly acidic...). Gently (!) put the lid on, turn it upside down and step back.
 
 The temperature, volume and acidity of the water make excellent variables for an open-ended investigation. Use lemon juice or similar for the acid: the students will get splashed!
+
+**Idea from:** NASA, ["3-2-1 POP!"](https://www.nasa.gov/pdf/556922main_Adv-RS_321_Pop.pdf).
 
 ::::::: {.callout-note collapse="true"}
 ## Practical Info:

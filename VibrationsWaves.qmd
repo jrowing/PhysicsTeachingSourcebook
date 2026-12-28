@@ -75,6 +75,8 @@ $$ where $L$ is the length, $T$ the tension and $\mu$ the mass per unit length.
 | Wavelength | $\lambda$ | —                 | m     |
 | Amplitude  | $A$       | —                 | m     |
 
+**Theory section by** Joe Rowing. For a fuller treatment, see Paul Peter Urone and Roger Hinrichs, [*College Physics 2e*](https://openstax.org/details/books/college-physics-2e) (OpenStax, 2022), chapters 16 and 17.
+
 ## Stories to enrich
 
 ### Huygens’ Principle and the Wave Theory of Light
@@ -1013,6 +1015,8 @@ KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star
 
 6.  Blood flow: the shift in frequency of ultrasound reflected from moving blood cells.
 
+**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
+
 #### A swinging tuning fork
 
 The quickest Doppler demonstration there is. Sound a tuning fork on its resonance box, then sweep it at arm's length towards the class and back, over and over. The note wavers, sharper as it comes and flatter as it goes. Someone sitting off to the side hears much less of a change, which is worth asking about.
@@ -1206,6 +1210,8 @@ KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star
 #### Resonance between buildings
 
 Sound travels well through the structure of a building. In semi-detached houses, music played in one living room can be heard loudly next door, carried through the joining walls and beams, and the bass notes are the worst, resonating in a large room.
+
+**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
 
 ##### Driving a spring and mass at resonance
 
@@ -1523,6 +1529,8 @@ Positive feedback: a snowball rolling down a snowy hill picks up more snow the b
 
 Negative feedback: a central heating thermostat. The warmer the room gets, the less the heating comes on, so the temperature stays steady.
 
+**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
+
 ##### The Wilberforce pendulum
 
 A Wilberforce pendulum is a mass hanging on a long spring that can both bounce up and down and twist about the spring's axis. Because stretching a spring also twists it slightly, the two motions are coupled. If the bouncing and twisting frequencies are tuned to be equal, the energy swaps back and forth between them: the mass bounces, gradually stops bouncing and starts twisting, then stops twisting and bounces again.
@@ -1567,6 +1575,8 @@ KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star
 #### Resonating plank
 
 Imagine walking across a field with a long plank on your shoulder. At each step the plank flexes a little and its ends wobble up and down (a). Start to trot and the plank bounces up and down more (b). At one particular speed your steps resonate with the plank, and the ends flap up and down wildly.
+
+**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
 
 ### SOUND
 
@@ -1618,6 +1628,8 @@ KS5: {{< fa star >}}
 #### Continually rising pitch that gets nowhere
 
 A wonderful demonstration of how our hearing works: a Shepard tone, a note that seems to keep rising forever without ever getting any higher. It's made by playing a set of notes an octave apart, all rising together, with the top ones fading out and new ones fading in at the bottom. You can find recordings online.
+
+**Idea from:** Roger Shepard, "Circularity in Judgments of Relative Pitch", *Journal of the Acoustical Society of America* 36, 2346 (1964).
 
 ##### Sea shell amplification
 
@@ -1930,6 +1942,8 @@ Wind instruments go sharp in a warm concert hall. The speed of sound goes up wit
 
 The type of gas has no effect on the pitch of a stringed instrument, though, because the note is set by the string.
 
+**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
+
 ##### The clucking chicken
 
 Cover one end of a short cardboard tube (about 5 cm long and 5 cm across) with tracing paper or a stretched balloon, and fix a length of string through a hole in the middle. Glue a cut-out chicken to the tube for fun. Put a little rosin (or wet your fingers) and pull them down the string in short jerks. The string vibrates by stick-slip, the paper picks up the vibration, and the tube amplifies it into a loud cluck. A cheap toy that brings together friction, vibration and resonance.
@@ -2007,6 +2021,8 @@ KS5: {{< fa star >}}
 ##### Musical jars
 
 Fill a row of jars or bottles with different amounts of water and play a scale, then a tune. You get better with practice!
+
+**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
 
 ##### The speed of sound from an echo
 
@@ -2561,6 +2577,8 @@ They can be done as a circus of activities, or as demonstrations with students c
 
 18. Put a small folded piece of paper on a guitar, violin or cello string and pluck or bow it: the paper jumps off. Or make a simple "guitar" from a rubber band stretched between two nails in a piece of wood.
 
+**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
+
 ##### Making a musical box louder
 
 Play a small wind-up musical box held in the air: it's quiet. Now hold it against the bottom of an empty tin can, or stand it on a wooden table: it's much louder, because the large surface of the can or table vibrates with it and moves much more air. Fixing the box to the can with small bolts helps. A glass held mouth-against-a-wall with your ear to its base works the same way, which is why it lets you hear through walls. (Keith Gibbs credits this idea to Ruth.)
@@ -2606,6 +2624,8 @@ KS5: {{< fa star >}}
 The frequencies of musical notes are in precise ratios, and it's those ratios that make combinations of notes sound pleasant. Going up an octave doubles the frequency. Starting from one note, you can build up the whole scale. The notes shown are part of the equally tempered scale, in which each semitone is a factor of $2^{1/12}$ higher than the one before.
 
 (The frequencies on the keys are based on A = 440 Hz.)
+
+**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
 
 ##### How precisely can you locate a sound?
 
@@ -2661,11 +2681,15 @@ Or record the sound with a microphone and compare the recordings.
 
 (d) Wrap up a phone and listen to its ringtone with different kinds and numbers of layers of wrapping.
 
+**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
+
 ###### Reverberation time in a concert hall
 
 The reverberation time of a room is the time it takes a sound to die away to a millionth of its intensity (a drop of 60 dB). For orchestral music, about 2 s is ideal. For comparison, Boston's Symphony Hall, famous for its sound, has a reverberation time of roughly 1.9 s with an audience in.
 
 Symphony Hall in Birmingham is perhaps even cleverer. Behind the walls of the hall are huge empty "reverberation chambers", with large doors that can be opened or closed. Opening the doors adds the volume of the chambers to the hall, so the reverberation time gets longer, which suits a big choir or an organ; closing them makes it shorter, which suits speech or chamber music.
+
+**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
 
 ###### A tuning fork kicks a ball
 

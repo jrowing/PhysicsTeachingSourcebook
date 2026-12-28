@@ -5060,5 +5060,149 @@
    ]
   },
   "DOI": "10.1088/0143-0807/23/1/304"
+ },
+ {
+  "id": "zhang2016liberty",
+  "type": "article-journal",
+  "title": "Technical Problem Identification for the Failures of the Liberty Ships",
+  "author": [
+   {
+    "family": "Zhang",
+    "given": "Wei"
+   }
+  ],
+  "container-title": "Challenges",
+  "volume": "7",
+  "issue": "2",
+  "page": "20",
+  "issued": {
+   "date-parts": [
+    [
+     2016
+    ]
+   ]
+  },
+  "DOI": "10.3390/challe7020020"
+ },
+ {
+  "id": "cued_tipper",
+  "type": "webpage",
+  "title": "Constance Tipper",
+  "author": [
+   {
+    "literal": "University of Cambridge Department of Engineering"
+   }
+  ],
+  "URL": "https://www-g.eng.cam.ac.uk/125/1925-1950/tipper.html"
+ },
+ {
+  "id": "kirkaldy_works",
+  "type": "webpage",
+  "title": "About Kirkaldy's Testing Works",
+  "author": [
+   {
+    "literal": "Kirkaldy's Testing Works"
+   }
+  ],
+  "URL": "https://www.testingworks.org.uk/about"
+ },
+ {
+  "id": "si_doolittle",
+  "type": "webpage",
+  "title": "Lt. James H. \"Jimmy\" Doolittle",
+  "author": [
+   {
+    "literal": "Smithsonian National Air and Space Museum"
+   }
+  ],
+  "container-title": "Pioneers of Flight",
+  "URL": "https://pioneersofflight.si.edu/node/167"
+ },
+ {
+  "id": "box1992",
+  "type": "article-journal",
+  "title": "Teaching Engineers Experimental Design with a Paper Helicopter",
+  "author": [
+   {
+    "family": "Box",
+    "given": "George E. P."
+   }
+  ],
+  "container-title": "Quality Engineering",
+  "volume": "4",
+  "issue": "3",
+  "page": "453-459",
+  "issued": {
+   "date-parts": [
+    [
+     1992
+    ]
+   ]
+  }
+ },
+ {
+  "id": "ford2015",
+  "type": "article-journal",
+  "title": "Simulating Gravity: Dark Matter and Gravitational Lensing in the Classroom",
+  "author": [
+   {
+    "family": "Ford",
+    "given": "Jes"
+   },
+   {
+    "family": "Stang",
+    "given": "Jared"
+   },
+   {
+    "family": "Anderson",
+    "given": "Catherine"
+   }
+  ],
+  "container-title": "The Physics Teacher",
+  "volume": "53",
+  "issue": "9",
+  "page": "557",
+  "issued": {
+   "date-parts": [
+    [
+     2015
+    ]
+   ]
+  },
+  "DOI": "10.1119/1.4935771"
+ },
+ {
+  "id": "staacks2018",
+  "type": "article-journal",
+  "title": "Advanced tools for smartphone-based experiments: phyphox",
+  "author": [
+   {
+    "family": "Staacks",
+    "given": "S."
+   },
+   {
+    "family": "Hütz",
+    "given": "S."
+   },
+   {
+    "family": "Heinke",
+    "given": "H."
+   },
+   {
+    "family": "Stampfer",
+    "given": "C."
+   }
+  ],
+  "container-title": "Physics Education",
+  "volume": "53",
+  "issue": "4",
+  "page": "045009",
+  "issued": {
+   "date-parts": [
+    [
+     2018
+    ]
+   ]
+  }
  }
 ]

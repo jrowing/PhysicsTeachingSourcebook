@@ -97,6 +97,8 @@ where $\Delta U$ is the increase in internal energy, $Q$ the energy supplied by 
 | 1st Law of Thermodynamics | $\Delta U = Q - W$                    | J     |
 | Stefan–Boltzmann Law      | $P = \sigma A T^4$                    | W     |
 
+**Theory section by** Joe Rowing. For a fuller treatment, see Paul Peter Urone and Roger Hinrichs, [*College Physics 2e*](https://openstax.org/details/books/college-physics-2e) (OpenStax, 2022), chapters 13 to 15.
+
 ## Stories to enrich
 
 ### The Caloric Theory and Its Fall
@@ -607,6 +609,8 @@ KS5: {{< fa star >}}
 
 To show insulation, wrap one beaker of hot water in a single thick jumper and an identical one in several thinner layers, and compare how fast they cool. Several thin layers usually insulate better than one thick one, because they trap more still air, which is a poor conductor.
 
+**Idea from:** Joe Rowing.
+
 ### Boiling water above a block of ice
 
 Boiling water and ice in the same test tube, a few centimetres apart. Trap a piece of ice at the bottom under a scrap of copper gauze, so that it can't float, and cover it with cold water. Slope the tube in a holder and play a small flame on it just below the water level. Soon the top is bubbling away, yet the ice hasn't melted.
@@ -659,6 +663,8 @@ KS5: {{< fa star >}}
 ### Baked Alaska
 
 This tasty dessert shows how well the air in meringue insulates. The meringue cooks quickly in a very hot oven, and the trapped air stops the heat reaching the ice cream inside before it's done.
+
+**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
 
 ### Comparing conductors with thermochromic paint
 
@@ -713,6 +719,8 @@ KS5: {{< fa star >}}
 ### Line of pupils - conduction
 
 An analogy for conduction through a solid. The particles stay where they are and vibrate; it's the energy that travels along. Get a line of students to stand with their arms linked and shake the one at the end: the shaking passes along the line until the one at the far end is moving (don't shake them so hard they fall over). That's conduction in a non-metal. In a metal, free electrons carry most of the energy, which you could model by having some students running about, carrying energy quickly from one end to the other. If you're brave, take them to the sports hall with a lot of footballs, but not in the lab!
+
+**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
 
 #### Air is a poor conductor
 
@@ -801,6 +809,8 @@ KS5: {{< fa star >}}
 
 Ganot's *Physics*, a French textbook from 1850, describes how men protected by a layer of asbestos in their hands could "lift red-hot iron balls without inconvenience". They clearly didn't know about the dangers of asbestos then.
 
+**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
+
 ### Paper that won't scorch on copper
 
 Push a wooden rod tightly into the end of a copper tube of the same diameter, and wrap a strip of paper tightly round the join so that half the paper is on wood and half on copper. Heat the paper over the join gently in a Bunsen flame, turning it so it doesn't catch fire. The paper over the wood soon scorches brown; the paper over the copper stays white, because the copper conducts the heat away from it.
@@ -860,6 +870,8 @@ Give students the numbers and let them match each material to a job. Which would
 : Approximate thermal conductivities at room temperature {tbl-colwidths="[40,60]"}
 
 Points to draw out: copper conducts over ten thousand times better than air; most good insulators (wool, foam, feathers) are really ways of trapping air; and stainless steel pans need a copper or aluminium layer in the base to spread the heat.
+
+**See also:** Paul Peter Urone and Roger Hinrichs, [*College Physics 2e*](https://openstax.org/details/books/college-physics-2e) (OpenStax, 2022), chapter 14, for a longer table of conductivities.
 
 
 
@@ -1001,6 +1013,8 @@ Compare the surface area to volume ratio of young and adult animals: babies have
 Build a tall thin "person" and a short fat one from the same set of wooden blocks: the tall thin one has the bigger surface area, so it would lose heat faster. You can find the surface area of a student roughly by wrapping them in sheets of newspaper.
 
 Boil some potatoes, cut some into small pieces, and measure how quickly they cool. The small pieces have the biggest surface area for their mass, so they cool fastest.
+
+**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
 
 ##### Seeing hot air rise
 
@@ -1219,6 +1233,8 @@ Where convection matters in the home:
 -   chimneys above fires and boilers
 
 -   chest freezers: you can open the lid for a while, because the cold, dense air stays at the bottom
+
+**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
 
 ##### The tea-bag rocket
 
@@ -1552,6 +1568,8 @@ KS5: {{< fa star >}}
 
 A thermoscope is two glass bulbs (round flasks will do) joined by a tube, partly filled with water. One bulb is painted black and the other silver, and a lamp is put between them. The black bulb absorbs more radiation, so the air in it warms and expands more, and pushes the water along the tube towards the shiny bulb. You used to be able to buy them filled with ether, which works much better because it evaporates so easily, but don't make one up in the lab: ether is extremely flammable and its heavy vapour can be lit by a spark some distance away.
 
+**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
+
 #### Radiation and thermometers
 
 Blacken the bulb of one thermometer with soot or matt black paint, and wrap the bulb of the other snugly in shiny aluminium foil. (Bare glass won't do for the comparison: it looks shiny, but it emits infrared almost as well as soot does.) Put them both in hot water in a thin plastic bag until they read the same, then take them out and clamp them side by side in still air. The black one should cool faster, because black surfaces are better emitters. You can feel the absorption side of it around a swimming pool in the sun: the dark tiles can get too hot to walk on barefoot.
@@ -1653,6 +1671,8 @@ Things to talk about:
 7.  A highly polished teapot keeps the tea hot longer, because shiny surfaces are poor emitters.
 
 8.  Whitewashed buildings stay cooler in hot weather than dark ones.
+
+**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
 
 
 ### Ingen-Hausz: racing heat along different metal rods
@@ -2531,11 +2551,15 @@ Diagrams of fish in a freezing pond show why the density of water matters. Ice i
 
 ![Ice floats; the densest water, at 4 °C, sinks to the bottom where the fish survive.](images/freezing-pond.png){fig-align="center" width="60%" fig-alt="A pond with a layer of ice on top, cold water below, and the densest 4 °C water at the bottom with fish in it."}
 
+**See also:** for a demonstration of the same effect see [UW Physics Lecture Demos 4A20.35: Density of 4 C Water](https://phys-office.phys.washington.edu/lectdemo/catalog.aspx?area=4).
+
 #### Lagging and heat loss
 
 Calculations of heating usually assume that no heat is lost, which is never true. Some energy always goes into the surroundings, so the temperature rise is less than we'd expect. Lagging helps. Plot temperature against time for two identical beakers of water being heated, one lagged and one not, and the lagged one climbs faster. Both graphs level off when the water boils.
 
 (A graph for heating a metal block would also level off, but at its melting point, not its boiling point.)
+
+**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
 
 ## THERMAL EFFECTS AND MOLECULES
 
@@ -2550,6 +2574,8 @@ The smoke cell, where you see smoke particles jiggling about under a microscope,
 Imagine an elephant (the smoke particle) painted with luminous paint, in a dark sports hall. The hall is also full of children (the air molecules), dressed in black so that they're invisible to someone looking down through a skylight. The children run around at random, bumping into each other, the walls and the elephant.
 
 What does the watcher see? Just a glowing elephant, jiggling about as it's knocked this way and that by some invisible force.
+
+**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
 
 ### Two jellies that blend into each other
 
@@ -3125,6 +3151,8 @@ You can make your own with small Christmas tree baubles (about 1 cm across), loa
 
 Rest one end of an iron rod on a piece of dry ice and the other on the bench. Give it a nudge and it squeals with a high-pitched note: the bit touching the dry ice turns it to gas, which lifts the rod slightly, it falls back, and so on. A baking tray of gravy on a hot cooker ring can do the same thing, though the frequency is too low to hear.
 
+**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
+
 ### Boiling water in a paper cup
 
 Half-fill a paper cup (or a paper bag) with water and heat it over a Bunsen or on a tripod. The water boils, but the paper doesn't burn, at least below the water line. While there's water in contact with it, the paper can't get much above 100 °C, which is far below the temperature at which paper ignites.
@@ -3221,6 +3249,8 @@ See *A cloud in a bottle* in the Gas Laws chapter. It works just as well in a be
 ### Toys that change colour
 
 Mugs, bath toys and spoons printed with thermochromic ink change colour when they get hot, and you can buy sheets of thermochromic film that show the warm print left by your hand. There are dinosaurs that change from brown to green when warmed, and little plastic dogs with a red "poorly paw" that appears in icy water. Rub the paw to "make it better", it warms up, and the red mark disappears!
+
+**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
 
 ### Cooling a stretched rubber band
 
@@ -3422,9 +3452,13 @@ KS5: {{< fa star >}}
 
 Entropy, or disorder, always increases. Play a video of a pile of blocks being knocked over backwards: everyone can tell it's backwards, because the blocks leaping back into a neat stack would mean disorder decreasing. Link it to the likely fate of the Universe: everything eventually spread out at the same lukewarm temperature, with no hot spots left.
 
+**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
+
 ### Absolute zero
 
 One of the laws of thermodynamics says you can never quite reach absolute zero (−273.15 °C). It gets harder and harder to remove energy as the temperature drops. It's like going down an escalator whose steps get smaller and smaller towards the bottom, and never end.
+
+**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
 
 ### Why penguins huddle
 
@@ -3603,6 +3637,8 @@ KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star
 ### Heat-sensitive mat - liquid crystals
 
 Heat-sensitive mats, with a layer of liquid crystals under clear plastic, are sold in gift shops. Put a mug of hot drink on one, or just lay your hand on it, for some lovely colours. Students can compare how warm their hands are from the colours they make.
+
+**Idea from:** a classic lecture demonstration; see [UW Physics Lecture Demos 4A10.50: Liquid Crystal Sheets](https://phys-office.phys.washington.edu/lectdemo/catalog.aspx?area=4).
 
 ### A fridge made of two clay pots
 

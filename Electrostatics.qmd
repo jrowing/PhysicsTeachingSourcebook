@@ -75,6 +75,8 @@ The field strength a distance $r$ from a point charge $Q$ is $E = \dfrac{Q}{4\pi
 
 Between two parallel plates a distance $d$ apart with a p.d. $V$ across them, the field is uniform, with $E = V/d$. The force between two charges is $F = \dfrac{Q_1Q_2}{4\pi\varepsilon_0 r^2}$, and the force on a charge $Q$ in a uniform field is $F = QE = QV/d$.
 
+**Theory section by** Joe Rowing. For a fuller treatment, see Paul Peter Urone and Roger Hinrichs, [*College Physics 2e*](https://openstax.org/details/books/college-physics-2e) (OpenStax, 2022), chapters 18 and 19.
+
 
 ## Stories to enrich
 
@@ -319,6 +321,8 @@ Start by collecting examples that students already know. Good prompts:
 - Have you ever been zapped by a door handle or a car door? What had you been doing just before?
 - Why does a TV screen, or the plastic wrap from a new phone, collect dust and hair?
 
+**Idea from:** Joe Rowing.
+
 
 
 ### Bubbles near a Van de Graaff
@@ -488,6 +492,8 @@ Switch on a radio near a Van de Graaff: each spark gives a crackle, because spar
 
 **Safety:** the Van de Graaff can give unexpected (harmless but startling) shocks. Practise first so you know what to expect.
 
+**Idea from:** a classic lecture demonstration; see [UW Physics Lecture Demos Radio and Charged Rod](https://phys-office.phys.washington.edu/lectdemo/catalog.aspx?area=5).
+
 ### Seeing field lines with semolina
 
 **(a)** Pour a thin layer of cooking oil (or castor oil) into a shallow clear dish on a visualiser, put two electrodes into it, and sprinkle semolina or grass seed on the oil. Connect the electrodes to an EHT supply (about 5 kV). The grains line up along the electric field, giving a picture of the field lines between point electrodes, parallel plates or a point and a plate.
@@ -535,6 +541,8 @@ KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star
 ### A paper flower charged along a wire
 
 Make a paper flower with a foil cake case for its centre. Rub a plastic bottle, and use a wire taped to it to touch the flower and charge it. The petals rise. It shows that static charge can flow along a wire, just like current electricity.
+
+**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
 
 ::::::: {.callout-note collapse="true"}
 ## Practical Info:
@@ -620,6 +628,8 @@ KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
 You can see the field around a charged dome by fixing some cotton wool, or a long-haired wig, on top. The strands all get the same charge, repel each other and stand out along the field lines.
 
 **Safety:** the Van de Graaff can give unexpected (harmless but startling) shocks. Practise first so you know what to expect.
+
+**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
 
 ### Watch glass electrostatic repulsion
 
@@ -799,6 +809,8 @@ KS5: {{< fa star >}}
 There are some lovely old electrostatic toys, such as paper dancers that jump between two plates, and the hunter with ducks. They turn up in antique shops.
 
 As with all physics toys, if you find one and can afford it, buy it. You may never see another.
+
+**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
 
 ### A soap-bubble Millikan experiment
 
@@ -1031,6 +1043,8 @@ You sometimes get a shock as you get out of a car. Here are some (not very serio
 (d) keep the radio aerial up
 
 The real answer: hold on to the metal door frame as you get out, so the charge leaks away gradually.
+
+**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
 
 ### A ball that stands straight up
 

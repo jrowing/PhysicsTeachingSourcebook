@@ -58,6 +58,8 @@ $$ where $m_i$ is each mass and $r_i$ its distance from the axis.
 
 Inertia is an object's reluctance to change how it's moving: things with a large mass are hard to start and hard to stop. The Apollo astronauts found this out on the Moon. Their mass was the same as on Earth, but with weaker gravity there was less friction between their boots and the ground, so it was much harder to stop or change direction. That's partly why they ended up bounding about like kangaroos. Heavy objects "floating" in an orbiting spacecraft are just as hard to stop once they're moving.
 
+**Theory section by** Joe Rowing. For a fuller treatment, see Paul Peter Urone and Roger Hinrichs, [*College Physics 2e*](https://openstax.org/details/books/college-physics-2e) (OpenStax, 2022), chapters 4 and 10.
+
 ## Stories to enrich
 
 ### From "impetus" to the first law
@@ -365,6 +367,8 @@ KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star
 Sprinkle some water on an open umbrella. It needs to be really waterproof for this to work well (if it's old, get it re-proofed or wipe a little oil over it). Now close it sharply: the water stays where it was because of its inertia, and the umbrella comes away much drier.
 
 Think of a parked car shunted from behind: the car jolts forward and the people inside lag behind until their seats push them along.
+
+**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
 
 ###### Inertia of a rod
 

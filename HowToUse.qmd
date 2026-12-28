@@ -21,13 +21,13 @@ Each demonstration starts with its **title** (1). Beside it in the margin is a s
 
 More filled dots means a better fit for that stage. It's a rough guide only: you know your classes.
 
-The **instructions** (3) come first, written so you can set the demonstration up from them. Then a **Theory** paragraph (5) explains the physics, and a **Safety** note is added where it matters. Small diagrams (4) and **sources** (6) sit in the margin; larger diagrams (7) go in the text or across the whole page. Each entry ends with a credit. *Idea from:* names the teacher, book or scientist the idea came from; *Adapted from:* marks a demonstration I've reworked from Keith Gibbs's *The Resourceful Physics Teacher*. Entries with no credit line are ones I've developed myself, or activities so widespread that their origin is impossible to trace.
+The **instructions** (3) come first, written so you can set the demonstration up from them. Then a **Theory** paragraph (5) explains the physics, and a **Safety** note is added where it matters. Small diagrams (4) and **sources** (6) sit in the margin; larger diagrams (7) go in the text or across the whole page. Each entry ends with a credit. *Idea from:* names the teacher, book or scientist the idea came from; *Adapted from:* marks a demonstration I've reworked from Keith Gibbs's *The Resourceful Physics Teacher*. *Idea from: Joe Rowing* means either that I've developed it myself, or that it's so widespread that I couldn't trace where it came from. I wrote the theory sections, and each one ends with a pointer to a free textbook if you want to read more.
 
 A few other things to look out for:
 
 -   **Practicum:** at the start of a heading marks a whole-class challenge in which the class predicts a result and then tests it once. See *Exploratories and practicums* in the Scientific Enquiry chapter.
 -   **Stories to enrich** sections in each chapter collect history and anecdotes to bring the topic to life.
--   The **Quick Demonstrations** part near the end gathers more than sixty starters you can run in a couple of minutes.
+-   The **Quick Demonstrations** part near the end gathers about ninety short demonstrations with surprising results, and ends with a set of physics bar tricks. They have their own layout: a set-up, a prediction to bet on, what happens, and why.
 
 ## Write in the margins
 

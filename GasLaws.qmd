@@ -95,6 +95,8 @@ $$
 
 For any change, the ideal gas equation $PV = nRT$ applies, where $n$ is the number of moles, $R$ the gas constant and $T$ the absolute temperature ($T$ = temperature in °C + 273). At constant volume, the pressure is proportional to the absolute temperature; at constant pressure, the volume is.
 
+**Theory section by** Joe Rowing. For a fuller treatment, see Paul Peter Urone and Roger Hinrichs, [*College Physics 2e*](https://openstax.org/details/books/college-physics-2e) (OpenStax, 2022), chapter 13.
+
 ## Stories to enrich
 
 ### The Sealed Fountain of Hero of Alexandria

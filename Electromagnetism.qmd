@@ -73,6 +73,8 @@ format: html
 
 Like poles repel and unlike poles attract, and the force gets weaker as the magnets get further apart. The common magnetic materials are iron, steel, cobalt and nickel.
 
+**Theory section by** Joe Rowing. For a fuller treatment, see Paul Peter Urone and Roger Hinrichs, [*College Physics 2e*](https://openstax.org/details/books/college-physics-2e) (OpenStax, 2022), chapters 22 and 23.
+
 ## Stories to enrich
 
 ### Oersted’s Accidental Discovery
@@ -233,6 +235,8 @@ KS5: {{< fa star >}}
 
 Glass rods standing upright in a wooden base are a good way to hold ring magnets for levitation experiments. They're not magnetic, and there's very little friction.
 
+**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
+
 ### Three ways to see a magnetic field
 
 **(a) Live, for the whole class.** Put a bar magnet on a visualiser, lay a sheet of clear acetate over it so the filings don't stick to the magnet, and sprinkle iron filings over the top. Tap the acetate gently and the pattern appears on the big screen. Coils set in clear plastic show the fields of electromagnets the same way.
@@ -365,6 +369,8 @@ KS5: {{< fa star >}}
 ### Magnetic field and credit cards
 
 Keep credit cards, hotel key cards and other magnetic-stripe cards away from magnets: even the small magnetic fasteners on bags, wallets and pockets can scramble the information on the stripe.
+
+**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
 
 ### Heating iron until it stops being magnetic
 
@@ -1497,6 +1503,8 @@ The e.m.f. generated is $\varepsilon = BLv\sin\theta$, where $B$ is the flux den
 ::::
 :::
 
+**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
+
 
 ### Measuring thickness with a transformer
 
@@ -2213,6 +2221,8 @@ Stretch a strip of aluminium foil loosely between two clips over a strong magnet
 [*AI has been used to help make this a readable and sensible summary for non-specialists.*]{.plain-terms-note}
 ::::
 :::
+
+**Idea from:** Nuffield Physics. The force on a strip of foil near a magnet is demonstration 7.1a in *Physics Teachers' Guide, Unit 7: Magnetic Fields* (Nuffield Advanced Science, Penguin, 1971).
 
 ::::::: {.callout-note collapse="true"}
 ## Practical Info:

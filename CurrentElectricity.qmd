@@ -70,6 +70,8 @@ format: html
 | Power                | $P$    | $P = VI = I^2R = V^2/R$ | watt (W)       |
 | Energy               | $E$    | $E = VIt$               | joule (J)      |
 
+**Theory section by** Joe Rowing. For a fuller treatment, see Paul Peter Urone and Roger Hinrichs, [*College Physics 2e*](https://openstax.org/details/books/college-physics-2e) (OpenStax, 2022), chapters 20 and 21.
+
 ## Stories to enrich
 
 ### Volta and the Frog’s Legs
@@ -234,6 +236,8 @@ KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star
 
 Why can birds sit on high voltage cables? As long as they only touch one wire, and nothing else, the p.d. between their two feet is tiny, so hardly any current goes through them. It's when a big bird spreads its wings and touches two wires, or a wire and a pylon, that there's trouble.
 
+**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
+
 ### Conductivity of glass
 
 A fascinating demo. In the days before LED's you had to use mains power to make this work - now, not so much. Wind a piece of thick copper wire round a soda glass rod (non pyrex), you want the gap between coils to be about 2cm. Connect them to a lab power supply (25-30V) in series with an LED. Switch the power supply on and nothing happens: glass is an insulator. Now heat the middle of the rod strongly with a Bunsen. As the glass softens and starts to melt it begins to conduct, and the LED comes on.
@@ -243,6 +247,8 @@ A fascinating demo. In the days before LED's you had to use mains power to make 
 The mains version is more dramatic and much more dangerous: once the glass starts to conduct, the current through it is often enough to keep it hot, and you can take the Bunsen away.
 
 **Mains version from:** a classic lecture demonstration; see [UT Austin Lecture Demos 5D20.60: Conduction in Glass at High Temperature](https://lecturedemos.ph.utexas.edu/demo/207).
+
+**Idea from:** a classic lecture demonstration; see [UT Austin Lecture Demos 5D20.60: Conduction in Glass](https://web2.ph.utexas.edu/~phy-demo/demo-txt/5d20-60.html).
 
 ::::::: {.callout-note collapse="true"}
 ## Practical Info:
@@ -290,11 +296,15 @@ KS5: {{< fa star >}}
 
 Students are taught that adding a resistor to a circuit reduces the current, so they're puzzled when two resistors in parallel draw more current than either one alone. Traffic helps: building a bypass round a town means more cars can get through altogether. In the same way, another resistor in parallel gives the current another route. (See also the bath analogy below.)
 
+**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
+
 ### Resistance - conducting putty
 
 Conducting putty (sold for "squishy circuits") lets students mould specimens of different shapes and sizes and see how that affects the resistance. They can even make series and parallel circuits out of it. Press a metal disc, such as a coin, onto each end of the specimen to make good contact.
 
 I think this idea is best attributed to Brian Jones, who published *Resistance Measurements on Play-Doh™* in *The Physics Teacher*, volume 31, page 48 (January 1993).
+
+**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
 
 ::::::: {.callout-note collapse="true"}
 ## Practical Info:
@@ -500,11 +510,15 @@ KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star
 
 How do you use a toy chicken to show children that you must have a complete circuit for electric current to flow? Hold the chicken in your hand. With any luck it will chirrup, but why? There is a battery in the chicken and in the base there are two contacts. If your hand is slightly moist it completes the circuit.
 
+**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
+
 ### Parallel circuit - the bath analogy
 
 Imagine a bath with two plugholes. The water going down them falls into a tank, and a pump sends it back up to the tap. Turn on the tap and the pump and pull out one plug: the water goes round and round and the level in the bath stays the same.
 
 Now pull out the second plug. To keep the level the same, the pump has to work twice as hard: the flow from the tap doubles, but the flow down the first plughole doesn't change. The two plugholes are the branches of a parallel circuit, the pump is the battery, the tap is the wire before it branches, and the height of the water is the potential.
+
+**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
 
 ### A staircase of bulbs
 
@@ -620,6 +634,8 @@ In a transistor, a small current into the base controls a much bigger current th
 In each case one person with very little effort controls a big flow.
 
 <!-- -->
+
+**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
 
 ### Conduction in liquids --- the need for ions
 

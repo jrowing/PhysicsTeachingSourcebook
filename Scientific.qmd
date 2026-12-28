@@ -25,6 +25,8 @@ Good stations are quick to understand, robust, cheap enough not to worry about, 
 
 A first-lesson exploratory for a new physics class, with stations drawn from across the whole course, is a good way to set the tone for the year.
 
+**Idea from:** George Amann, *Exploring Physics in the Classroom: an AAPT/PTRA Manual* (AAPT, 2005).
+
 ### The practicum: let nature do the marking
 
 A *practicum*, devised by Jon Barber and Hank Ryan at Mounds View High School, Minnesota, is a whole-class assessment in which "nature, rather than the teacher, does the marking". The class is given a real piece of apparatus and a challenge: where will the bob land, which pucks will fly off, how far will the frame move. They may take whatever measurements they need, but the outcome is tested only once, in front of everyone.
@@ -86,6 +88,8 @@ $$
 $$
 
 - When quantities are multiplied or divided, their percentage uncertainties add. When a quantity is raised to a power, its percentage uncertainty is multiplied by that power.
+
+**Theory section by** Joe Rowing. For the agreed meanings of these terms in UK schools, see *The Language of Measurement* (Association for Science Education, 2010).
 
 ### Drawing conclusions
 
@@ -171,12 +175,16 @@ Classic investigations for teaching the scientific method.
 
 It's ideal for talking about variables, fair tests, repeats and spotting anomalies, and it's cheap enough for every student to have their own. *Note:* there's a chance here to talk about discrete variables (eg number of paperclips on stem) vs continuous (eg,weight of bluetack on stem)
 
+**Idea from:** George Box, who used it to teach experimental design to engineers [@box1992]; there is a [free copy of his article](https://williamghunter.net/george-box-articles/teaching-engineers-experimental-design-with-a-paper-helicopter).
+
 ### Pendulum Length and Time
 
 - **Question:** does the length of a pendulum change its period?
 - **What to do:** hang a mass on strings of different lengths and time ten swings for each. Plot period against length (and, with older students, period squared against length). 
 
 Get them to make predictions first: most expect the mass to matter, and it doesn't.
+
+**Idea from:** Ed van den Berg, *Two Hundred "Two Minute" Physics Demonstrations and Visualizations with Common Objects* (2025), §5.2 "What affects periods".
 
 ### Dissolving Rate of Sugar
 
@@ -185,12 +193,16 @@ Get them to make predictions first: most expect the mass to matter, and it doesn
 
 This is a good one for talking about control variables - keeping everything else the same.
 
+**Idea from:** Joe Rowing.
+
 ### Plant Growth Under Different Light Colours
 
 - **Question:** do plants grow better under some colours of light than others?
 - **What to do:** grow seedlings in clear cups covered with different coloured cellophane, and measure their height every week. 
 
 A good cross-curricular one, and a long-term investigation that needs careful records.
+
+**Idea from:** Joe Rowing.
 
 ### Paper Towel Absorbency Test
 
@@ -199,10 +211,14 @@ A good cross-curricular one, and a long-term investigation that needs careful re
 
 A nice one for talking about control variables, and about whether the adverts are biased.
 
+**Idea from:** Joe Rowing.
+
 ### Friction of Different Surfaces
 
 - **Question:** how does the surface affect how far a block slides?
 - **What to do:** release a block from the same height on a ramp, and measure how far it slides across different surfaces at the bottom. Repeat each one.
+
+**Idea from:** Joe Rowing.
 
 ### Reaction Times with Ruler Drop
 
@@ -210,6 +226,8 @@ A nice one for talking about control variables, and about whether the adverts ar
 - **What to do:** the ruler-drop test (see Basic Physics). Convert the distances to times with $t = \sqrt{2s/g}$ and plot the results for the class. 
 
 Does practice help? Does the time of day matter? Does drinking caffeine make a difference? (Careful with this one!)
+
+**Idea from:** a classic lecture demonstration; see [UW Physics Lecture Demos 1C30.55: Reaction Time](https://phys-office.phys.washington.edu/lectdemo/catalog.aspx?area=1).
 
 ### Rusting of Iron
 
@@ -220,12 +238,16 @@ Good for hypotheses and evidence, and it links nicely to chemistry.
 
 ------------------------------------------------------------------------
 
+**Idea from:** a standard school practical; see [RSC Education: What causes iron to rust?](https://edu.rsc.org/experiments/what-causes-iron-to-rust/434.article).
+
 ### Insulation Effectiveness
 
 - **Question:** which material insulates best?
 - **What to do:** wrap beakers of hot water in different materials and measure the temperature every minute. Plot cooling curves. 
 
 Discuss how to keep everything else the same: the volume and starting temperature of the water, the thickness of the material.
+
+**Idea from:** Ed van den Berg, *Two Hundred "Two Minute" Physics Demonstrations and Visualizations with Common Objects* (2025), §9.14 "Keeping water warm".
 
 ### Floating and Sinking – Density
 
@@ -234,6 +256,8 @@ Discuss how to keep everything else the same: the volume and starting temperatur
 
 Discuss what the floating objects have in common, and lead into density. Bonus points if you can get hold of a chunk of pumice, students rarely expect rocks to float.
 
+**Idea from:** Ed van den Berg, *Two Hundred "Two Minute" Physics Demonstrations and Visualizations with Common Objects* (2025), §7.2 "Floating and sinking".
+
 ### Melting Ice Blocks
 
 - **Question:** which material melts an ice cube fastest?
@@ -241,10 +265,14 @@ Discuss what the floating objects have in common, and lead into density. Bonus p
 
 (See the melting ice demo in Thermal Physics: the answer surprises them.)
 
+**Idea from:** David Featonby, "Ice cubes on drinks cans", in his "What Happens Next?" column, [*Physics Education* 51, 057001 (2016)](https://iopscience.iop.org/article/10.1088/0031-9120/51/5/057001/pdf).
+
 ### Balloon Rocket Experiment
 
 - **Question:** does the size of the balloon affect how fast a balloon rocket goes?
 - **What to do:** tape balloons blown up to different sizes to a straw on a line stretched across the room, and time them over a fixed distance.
+
+**Idea from:** IOP Spark quick activity *Rocket balloon* ([spark.iop.org/quick](https://spark.iop.org/quick)).
 
 ### Bread Mould Growth
 
@@ -253,15 +281,21 @@ Discuss what the floating objects have in common, and lead into density. Bonus p
 
 A good one for keeping careful records. *Note*- Dispose of the bags carefully afterward.
 
+**Idea from:** a standard primary science investigation; see [*Medicines from Microbes*](https://www.york.ac.uk/ciec/resources/primary/medicines-from-microbes/), Centre for Industry Education Collaboration, University of York.
+
 ### Soundproofing Test
 
 - **Question:** which materials block sound best?
 - **What to do:** put a ticking clock or a phone playing a steady tone in boxes lined with different materials, and listen, or measure the sound level with a phone app (see phyphox).
 
+**Idea from:** Joe Rowing.
+
 ### Paper Strength Test
 
 - **Question:** which kind of paper is strongest?
 - **What to do:** hang masses from strips of different papers, all the same size, and find the largest mass each will hold. Discuss what makes it a fair test.
+
+**Idea from:** Joe Rowing.
 
 ### Hero's Fountain
 

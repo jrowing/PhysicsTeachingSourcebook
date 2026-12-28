@@ -121,6 +121,8 @@ To put it simply:
 
 -   If you give an object an impulse (force × time) its momentum changes: $Ft = mv - mu$.
 
+**Theory section by** Joe Rowing. For a fuller treatment, see Paul Peter Urone and Roger Hinrichs, [*College Physics 2e*](https://openstax.org/details/books/college-physics-2e) (OpenStax, 2022), chapter 8.
+
 ## Stories to enrich
 
 ### Descartes, Leibniz and the Argument over "Quantity of Motion"
@@ -696,6 +698,8 @@ $$
 
 That's around 2.6 tonnes of air every second, heading downwards at about 60 km/h, which anyone who has stood near a landing helicopter will believe. The same approach works for fire hoses, moving walkways and the jet of water from a boat's propeller.
 
+**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
+
 ### A pendulum knocks a ball off the bench
 
 This is an excellent open-ended investigation because it needs three separate measurements, and students have to decide which one limits their accuracy.
@@ -751,6 +755,8 @@ KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star
 Most people have stepped onto an escalator that turned out to be switched off, or missed the bottom step of a staircase in the dark. You expect some give and there isn't any, so your momentum changes in a very short time and you get a nasty jolt through your back.
 
 It's a good way to explain why you should always bend your knees when you land from a jump, and why you can't jump at all without bending them first. In both cases you need time to give yourself the impulse ($F \times t$). For a given change of momentum, a short time means a large force.
+
+**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
 
 ### Why cars are designed to crumple
 
@@ -889,6 +895,8 @@ The relative masses of the objects involved make a huge difference to what happe
 
 This has an important bearing on the choice of moderator in a nuclear reactor. The neutrons need slowing down, and they lose the most energy per collision when they hit nuclei of similar mass. Hydrogen is the best of all at that, so most of the world's reactors use ordinary water. The catch is that hydrogen also absorbs some of the neutrons, so those reactors need enriched uranium. Deuterium (in heavy water) and carbon (as graphite) take more collisions to do the job but absorb far fewer neutrons, so they can work with natural or only slightly enriched uranium. Chadwick's discovery of the neutron, above, used exactly this kind of reasoning.
 
+**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
+
 ### Catch it or punch it back?
 
 Throw a netball to a student and ask them to catch it. Throw it again and ask them to punch it straight back to you without catching it. Which took the bigger force?
@@ -931,6 +939,8 @@ KS5: {{< fa star >}} {{< fa star >}}
 There are endless sporting examples of impulse, and students who play sport usually have better ones than you do, so let them lead. The longer you can keep pushing on something while you throw it, the more momentum it gets and the further it goes. The longer you take to stop something when you catch it, by drawing your hands back, the smaller the force. Long jumpers and high jumpers "sink" on their last stride before take-off to give themselves more time to push upwards.
 
 In racket sports and golf everyone talks about follow-through. In cricket, the ball can be hit further by "playing down the line" of the ball, but not because the bat stays in contact for longer: the contact lasts only about a millisecond, whatever the batter does. Swinging along the line of the ball means that a small error in timing still gives a clean hit. In the same way, a good follow-through is a sign that the bat was still moving fast at the moment it hit the ball.
+
+**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
 
 ### Angular momentum and the rotating table
 
@@ -1116,6 +1126,8 @@ This seemingly odd title describes something most people have done by accident.
 Throw a heavy ball and your arm feels fine. A lot of your arm's momentum is transferred to the ball, so the ball moves off quickly and your arm is left with only a little momentum, which your muscles can easily stop.
 
 Now make the same throwing movement with nothing in your hand. You'd think it would be easier, but this is the bit that damages muscles. There's no ball to take the momentum, so your arm muscles have to stop the whole arm in the same short distance. It's worth discussing rather than doing: please don't ask students to try a full-power "empty" throw! It's also a good way into why throwers and bowlers follow through.
+
+**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
 
 ### Which way does a released rubber band go?
 

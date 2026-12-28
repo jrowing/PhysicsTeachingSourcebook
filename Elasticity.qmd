@@ -61,6 +61,8 @@ format: html
 
 **General theory for this section:** something obeys Hooke's law if its extension is proportional to the force on it. A copper wire stretched by small loads does, for example; how large a load depends on the cross-sectional area of the wire. The Young modulus $E = FL/eA$, where $e$ is the extension, $L$ the original length, $F$ the force and $A$ the cross-sectional area, tells you how stiff the material is. For steel it's about $2 \times 10^{11}$ Pa.
 
+**Theory section by** Joe Rowing. For a fuller treatment, see Paul Peter Urone and Roger Hinrichs, [*College Physics 2e*](https://openstax.org/details/books/college-physics-2e) (OpenStax, 2022), chapter 5.
+
 ## Stories to enrich
 
 ### Hooke’s Law: The Birth of Elasticity
@@ -85,6 +87,8 @@ In his last book, *Two New Sciences* (1638), Galileo turned from the motion of p
 
 During the Second World War the US built more than 2700 Liberty ships to carry supplies across the Atlantic. They were welded instead of riveted, which made them quick to build, but some of them simply cracked in two, a few while tied up in harbour. The steel they were made from became brittle in the cold North Atlantic, and the cracks started at sharp corners in the hatches and welds. Constance Tipper, a metallurgist at Cambridge, showed that the steel had a temperature below which it broke like glass instead of stretching first. It's a good story to tell when students meet ductile and brittle materials.
 
+*Sources:* [@zhang2016liberty; @cued_tipper]
+
 ### From Steel to Spider Silk: Diverse Elastic Materials
 
 Spider dragline silk has a breaking stress similar to high-tensile steel, about 1 GPa, but it's six times less dense and can stretch by about a third of its length before it breaks. Weight for weight it's tougher than Kevlar. People have been trying to make it artificially for decades, including by putting spider genes into goats so that their milk contains silk proteins.
@@ -107,11 +111,15 @@ Tendons are springs. When you run, your Achilles tendons stretch as you land and
 
 In the 1860s David Kirkaldy set up a testing works in Southwark in London, with a huge hydraulic machine for stretching, squashing and bending samples of iron and steel until they broke. Engineers sent him parts from bridges and railways to test. Over the door he put the words "Facts not opinions". The museum is still there, and the machine still works. Plotting the stress-strain curves of different materials, as Kirkaldy did, is the best way to see the difference between elastic, plastic and brittle behaviour.
 
+*Sources:* [@kirkaldy_works]
+
 ## Practical work and Demos
 
 ### Uses of elasticity
 
 Everyday examples to mention when introducing elasticity: a bouncy castle, a space hopper, the elastic in clothes, bridges, trampolines, trainers, cricket bats, aircraft wings, muscles, skin, car bumpers, crash helmets, car and bike suspension, and fishing line. Some mountain bikes even have air suspension forks.
+
+**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
 
 ### Bending of a beam
 
@@ -231,9 +239,13 @@ You'll often hear that old window panes are thicker at the bottom because glass 
 
 A thin glass fibre can be bent into a circle, but a glass block shatters if you try to bend it by more than a tiny angle. For a given bend, the difference in length between the inside and the outside of the curve, and so the strain, is tiny for a fibre and large for a thick block.
 
+**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
+
 ### Energy stored in a rubber band
 
 Cut a large rubber band to make a single long strip (it gives a bigger extension per mass) and hang it from a clamp. Add masses one at a time, recording the extension after each, then take them off one at a time and record again. Stretched well, the band doesn't come back to quite the same length on the way down.
+
+**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
 
 #### Extension
 
@@ -633,6 +645,8 @@ Silly Putty (or one of its many copies) is great stuff, and you can find it in l
 They have the same mechanical properties. Hold a ball of it by one side and it slowly sags; drop it and it bounces; hit it with a hammer and it shatters. Hold a piece in both hands and pull it sharply and it snaps, but pull it slowly and it stretches out into a long string.
 
 **Safety:** eye protection and a safety screen against flying fragments. Only use short-wave UV lamps if the direct radiation is screened from people's eyes by glass or something opaque.
+
+**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
 
 ### Why there's a limit to how big things can be
 

@@ -54,6 +54,8 @@ where:
 
 - $r$ is the radius of the circle
 
+**Theory section by** Joe Rowing. For a fuller treatment, see Paul Peter Urone and Roger Hinrichs, [*College Physics 2e*](https://openstax.org/details/books/college-physics-2e) (OpenStax, 2022), chapter 6.
+
 ## Stories to enrich
 
 ### Sputnik and the Start of Space Orbits (1957)
@@ -132,6 +134,8 @@ $$\frac{mv^{2}}{r} = T \sin \theta$$ Therefore: $$ \tan \theta = \frac{v^{2}}{rg
 
 $$g = \frac{v^{2}}{r \tan \theta} $$
 
+**Idea from:** a popular toy; for the lecture demonstration it copies see [UW Physics Lecture Demos 1D50.25: Conical Pendulum](https://phys-office.phys.washington.edu/lectdemo/catalog.aspx?area=1).
+
 ::::::: {.callout-note collapse="true"}
 ## Practical Info:
 
@@ -167,6 +171,8 @@ The classic centripetal force demo. Pour a cupful or two of water into a plastic
 The water and the bucket need a centripetal force, provided by the handle (and gravity). The water pushes outwards on the bucket and the bucket pulls outwards on your hand: that outward pull on your hand is what people mean by "centrifugal force". There are lots of extensions, such as swinging a tray of beakers on four strings (**See** [Bruce Yeany's centripetal tray videos](https://www.youtube.com/watch?v=vhNfIydKyRQ).)
 
 **Note:** don't swing it so fast that the handle breaks or comes off: you'll get soaked (guess how I know...). Make sure the bucket can't hit the floor at the bottom of the circle (you'll get soaked, guess...), and don't use a metal bucket or too much water.
+
+**Idea from:** a classic lecture demonstration; see [UW Physics Lecture Demos 1D50.40: Bucket of Water](https://phys-office.phys.washington.edu/lectdemo/catalog.aspx?area=1).
 
 ::::::: {.callout-note collapse="true"}
 ## Practical Info:
@@ -204,6 +210,8 @@ A great toy for demonstrating rotation and Newton's laws. You can make one from 
 ![Balloon Helicopter](images/clipboard-662388039.png){fig-align="center" width="50%"}
 
 Blow up the balloon, attach it to the lid and let it go. The air rushes out through the straws. The ends of the straws are angled, so the toy spins, which keeps it stable, and the vertical part of the thrust lifts it high into the air.
+
+**Idea from:** Joe Rowing.
 
 ::::::: {.callout-note collapse="true"}
 ## Practical Info:
@@ -283,6 +291,8 @@ A classic bar trick. Challenge someone to pick up a grape (or a cherry or an oli
 
 - Once it's spinning steadily inside the bowl of the glass, you can lift the glass off the table, as long as you keep circling.
 
+**Idea from:** Joe Rowing.
+
 ::::::: {.callout-note collapse="true"}
 ## Practical Info:
 
@@ -338,11 +348,15 @@ where
 
 So $\tan\theta = v^2/rg$, and the mass cancels: all the chairs swing out by the same angle, whether they're carrying a child or an adult. You can make a model easily with a disc on an electric drill.
 
+**Idea from:** Joe Rowing.
+
 ### The Rotor
 
 {{< video https://www.youtube.com/watch?v=oHokBPq6PVo >}}
 
 The rotor is another fantastic ride for circular motion and friction, very like the wall of death.
+
+**Idea from:** Joe Rowing.
 
 ### Sparkler in a drill
 
@@ -361,6 +375,8 @@ Try different speeds for the best effect. The burning part of the sparkler goes 
 - Indoors, use indoor sparklers.
 - Make sure nobody is in the plane of the spinning sparkler: bits can break off at quite a speed.
 - Handle the used sparkler carefully until it's cool, and dispose of it safely.
+
+**Idea from:** Joe Rowing.
 
 ::::::: {.callout-note collapse="true"}
 ## Practical Info:
@@ -396,6 +412,8 @@ KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}}
 Sit on a swivel chair holding two heavy masses at arm's length and spin slowly. Quickly pull your arms in and you spin much faster; stretch them out again and you slow down. It's conservation of angular momentum.
 
 With a low-friction chair it's extremely impressive. I follow it up with video of ice skaters spinning: once students know what to look for, they can easily spot them moving their mass in and out.
+
+**Idea from:** a classic lecture demonstration; see [UW Physics Lecture Demos 1Q40.10: Rotating Stool and Weights](https://phys-office.phys.washington.edu/lectdemo/catalog.aspx?area=1).
 
 ::::::: {.callout-note collapse="true"}
 ## Practical Info:
@@ -561,11 +579,15 @@ so
 
 $$ T_{string}  = \frac{mv^{2}}{r} - mg $$
 
+**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
+
 #### Bonus story:
 
 In a normal (inside) loop, the pilot is on the inside of the circle and gets pressed into the seat. In an outside loop, the pilot is on the outside, with their head pointing out of the circle, and the forces try to throw them out of the seat. Blood is forced up into the head, and pilots can suffer a "red-out".
 
 The first outside loop was flown in 1927 by the American pilot Jimmy Doolittle in a Curtiss P-1 Hawk biplane, at a time when many people thought it would tear the plane apart. It's a good problem: what speed and radius would give the pilot $-3g$ at the bottom of an outside loop?
+
+*Sources:* [@si_doolittle]
 
 ### Toy cars, loop the loop
 
@@ -706,6 +728,8 @@ The string was the only thing providing the inward force. As soon as it goes sla
 [*AI has been used to help make this a readable and sensible summary for non-specialists.*]{.plain-terms-note}
 :::
 ::::
+
+**Idea from:** research into students' ideas about circular motion: Michael McCloskey, Alfonso Caramazza and Bert Green, "Curvilinear Motion in the Absence of External Forces", *Science* 210, 1139 (1980).
 
 ::::::: {.callout-note collapse="true"}
 ## Practical Info:

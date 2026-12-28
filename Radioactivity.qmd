@@ -77,6 +77,8 @@ $$
 -   Alpha is stopped by paper or skin, beta by a few millimetres of aluminium, and gamma is only reduced by thick lead or concrete.
 -   Handle sources with tongs, keep the time short and the distance large.
 
+**Theory section by** Joe Rowing. For a fuller treatment, see Paul Peter Urone and Roger Hinrichs, [*College Physics 2e*](https://openstax.org/details/books/college-physics-2e) (OpenStax, 2022), chapter 31.
+
 ## Stories to enrich
 
 ### Becquerel’s Accidental Discovery
@@ -689,6 +691,8 @@ Walking past some dog poo, you suffer the smell only while you're near it: that'
 [*AI has been used to help make this a readable and sensible summary for non-specialists.*]{.plain-terms-note}
 ::::
 :::
+
+**Idea from:** a version of the manure analogy used to train emergency responders in the US; see ["Contamination vs. Radiation: Analogy"](https://cdp.dhs.gov/shared/se/courses/default/AWR-923-W%2005122021%201.2-20210512144644/groups/375.html), Center for Domestic Preparedness.
 
 ::::::: {.callout-note collapse="true"}
 ## Practical Info:

@@ -103,6 +103,8 @@ where $u$ is the initial velocity, $v$ the final velocity, $a$ the acceleration,
 | Moment (Torque)     | $\tau = F d$                  |        |
 | SHM                 | $x = A \cos(\omega t + \phi)$ |        |
 
+**Theory section by** Joe Rowing. For a fuller treatment, see Paul Peter Urone and Roger Hinrichs, [*College Physics 2e*](https://openstax.org/details/books/college-physics-2e) (OpenStax, 2022), chapters 2 to 9.
+
 ## Stories to enrich
 
 ### Why cats land on their feet
@@ -241,9 +243,13 @@ KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star
 
 A plastic propeller on a short stick. It shows how a propeller works very well: spin it the right way between your palms and it flies across the lab.
 
+**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
+
 #### Unrolling a carpet - whiplash
 
 Unrolling a roll of carpet sharply gives a whiplash effect. It's a useful introduction to whiplash injuries in car crashes, and why cars have head rests.
+
+**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
 
 #### Cotton reel tank
 
@@ -332,6 +338,8 @@ KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star
 #### Viscosity of air with an oscillating table tennis ball
 
 Use a table tennis ball on a thread as a pendulum and investigate how quickly the swings die away. It's a nice way to show the damping effect of air.
+
+**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
 
 #### Drawing an orbit to scale
 
@@ -449,23 +457,33 @@ KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star
 
 Don't throw a wooden boomerang in the lab, but outside it makes a superb demonstration for talking about air flow. Hold it nearly vertically, with the curved side towards you and the flat side away from you, and throw it with plenty of spin. Make sure there is a lot of clear space, and that everyone is watching it. Polystyrene boomerangs are fine indoors in a hall or gym.
 
+**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
+
 ##### Yo Yo
 
 A good example of conservation of angular momentum, and of rotational energy turning into linear motion and back. Analysing it properly is surprisingly complicated.
+
+**Idea from:** a classic lecture demonstration; see [UW Physics Lecture Demos 1M40.50: Maxwell's Yo-Yo](https://phys-office.phys.washington.edu/lectdemo/catalog.aspx?area=1).
 
 #### Tops
 
 These are just rather nice. Use them for rotation or energy transfers; some play a tune, and some turn themselves upside down. Explaining the tippe top should start a good discussion.
 
+**Idea from:** a classic lecture demonstration; see [UW Physics Lecture Demos 1Q60.30: Tippy Top](https://phys-office.phys.washington.edu/lectdemo/catalog.aspx?area=1).
+
 #### Party popper
 
 A nice example of energy transfers, and just a bit of fun.
+
+**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
 
 #### Planetary orbit
 
 Use a conical pendulum as a model of an orbit, or better still of a satellite's orbit decaying as it meets air resistance in the upper atmosphere.
 
 You can also show an orbit decaying with a large glass funnel: roll a marble round the inside and it spirals in, like a satellite slowed by air resistance in the upper atmosphere.
+
+**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
 
 #### Stabbing a potato with a straw
 
@@ -511,9 +529,13 @@ KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star
 
 Gerard Hoffnung's recording of his speech at the Oxford Union tells the story of a bricklayer with a barrel of bricks at the top of some scaffolding, trying to get it to the ground. The barrel, heavier than him, pulls him up; it hits the ground, bursts and spills the bricks; and then he's heavier than the barrel... It's hilarious, and great material for resultant forces and pulleys with older students.
 
+**Idea from:** Gerard Hoffnung, who told the bricklayer's story to the Oxford Union in December 1958.
+
 #### Racing-car tyres - different kinds of rubber
 
 On a dry track, racing cars use smooth "slick" tyres. Before the start they're warmed up in electric blankets and by weaving from side to side on the parade lap. The warm rubber goes soft and sticky, which gives a very good grip. On a wet track they're useless, and the teams switch to tyres with grooves to clear the water.
+
+**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
 
 #### Measuring your lung capacity
 
@@ -599,6 +621,8 @@ KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star
 #### Creaking furniture - plastic cups
 
 Furniture creaks at night as the house cools down and the wood and joints contract. You can do the reverse, a warming. Glue two plastic cups together rim to rim while they're in the fridge, then bring them into the warm lab: they creak as they expand.
+
+**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
 
 #### Monkey and bananas
 
@@ -698,11 +722,15 @@ You're asked to take down two ropes that hang through two small holes in the cei
 
 One solution: climb up rope A and hang on to it. Cut rope B near the ceiling, keeping hold of the cut piece, and tie it to rope A near the top. Tie a loop in the short stub of rope B left hanging from the ceiling. Thread the free end of the long piece through the loop, and hold it and rope A together. Now cut rope A near the ceiling. Holding both, slide down the doubled rope, then pull it down through the loop.
 
+**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
+
 #### Three coins
 
 Three coins on a table show the same thing as a Newton's cradle. Put two coins touching and hold the nearer one down with your finger. Flick the third coin into the one you're holding down: the third coin stops and the far coin shoots off.
 
 A larger version uses croquet balls. Put two balls together, put your foot on one of them and hit it with the mallet: the other ball shoots off.
+
+**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
 
 #### A balancing challenge with cocktail sticks
 
@@ -742,9 +770,13 @@ One way to do it is to slide the second stick between the upright one and the ho
 
 Some toy shops sell plastic divers that rise when you blow down a tube and sink when you suck. They're adjustable Cartesian divers.
 
+**Idea from:** a classic lecture demonstration; see [UW Physics Lecture Demos 2B40.30: Cartesian Diver](https://phys-office.phys.washington.edu/lectdemo/catalog.aspx?area=2).
+
 #### Building bridges competitions
 
 Bridge-building competitions are great fun and good for teaching structures, moments and resolving forces. Plastic straws work well. Joining them is the hard part; we've even sewn them together.
+
+**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
 
 #### A stretched-sheet model of gravity
 
@@ -835,6 +867,8 @@ KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star
 #### A simple clamp
 
 Two small blocks of wood joined by a bolt and wing nut make a holder for all sorts of things, especially pendulum threads and hacksaw blades. Tighten or loosen the nut to change the grip, so that you can pull a pendulum thread through to change its length while it still holds the bob.
+
+**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
 
 #### Two broom handles and a rope
 
@@ -950,13 +984,19 @@ Imagine you're standing on a frozen lake holding a rope, the other end of which 
 
 Pull on the rope. If there's no friction, you and the bear both move towards each other. The bear has more mass, so it accelerates more slowly than you. Where do you meet? At your common centre of mass, which doesn't move: if your mass is $m$ and you move a distance $d_1$, and the bear's mass is $M$ and it moves $d_2$, then $md_1 = Md_2$.
 
+**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
+
 #### Picking up objects with your back to the wall
 
 Get a student to stand with their heels against a wall and try to pick up something about half a metre in front of their feet. They can't: as they bend forward, their centre of mass moves out beyond their feet, and with the wall behind them they can't push their bottom back to balance it.
 
+**Idea from:** a classic lecture demonstration; see [UW Physics Lecture Demos 1J11.40: Human Center of Mass](https://phys-office.phys.washington.edu/lectdemo/catalog.aspx?area=1).
+
 #### Large balloon - mass of air
 
 Find the mass of the air in a large balloon (one you can blow up to over 30 cm across) by weighing it before and after. A volume of about 0.03 m³ contains about 36 g of air. But there's a catch: the air inside is at a slightly higher pressure than outside, and the balloon also gets an upthrust. What does the balance actually measure?
+
+**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
 
 #### Keys that don't hit the floor
 
@@ -1060,6 +1100,8 @@ For a "magnetic gun" that fires off a ball bearing, see *Magnetic accelerator* i
 #### Water divining - unstable equilibrium
 
 Is dowsing really just people holding twigs in unstable equilibrium? This could make a fascinating investigation.
+
+**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
 
 #### How efficient is a bicycle?
 
@@ -1456,6 +1498,8 @@ The horizontal push doesn't change how the first coin falls. Both coins start wi
 [*AI has been used to help make this a readable and sensible summary for non-specialists.*]{.plain-terms-note}
 ::::
 :::
+
+**Idea from:** a classic; see [NSTA: Independence of Velocity](https://www.nsta.org/resources/independence-velocity).
 
 ::::::: {.callout-note collapse="true"}
 ## Practical Info:

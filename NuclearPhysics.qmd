@@ -108,6 +108,8 @@ Fission of uranium-235: $$
 -   **Ionising radiation** damages tissue and DNA.
 -   Keep exposure time short, distance large, and use shielding such as lead or concrete.
 
+**Theory section by** Joe Rowing. For a fuller treatment, see Paul Peter Urone and Roger Hinrichs, [*College Physics 2e*](https://openstax.org/details/books/college-physics-2e) (OpenStax, 2022), chapters 31 and 32.
+
 ## Stories to enrich
 
 ### "Moonshine" and a traffic light in London
@@ -189,6 +191,8 @@ $$ where $A$ is the nucleon number and $r_0 \approx 1.3 \times 10^{-15}$ m. So t
 [*AI has been used to help make this a readable and sensible summary for non-specialists.*]{.plain-terms-note}
 ::::
 :::
+
+**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
 
 ### Alpha particle scattering - two alternatives
 
@@ -282,6 +286,8 @@ KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star
 ### Rutherford scattering
 
 Hide a row of pins inside a box to stand for the nuclei. Roll ball bearings in through a hole in one side and see where they come out. Students have to work out what sort of obstacles are inside.
+
+**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
 
 ### Plum pudding model
 
@@ -409,13 +415,19 @@ The repulsion between two nuclei, and the short-range nuclear force that takes o
 
 Imagine two people wearing huge inflatable suits, so that each one is in the middle of a giant balloon. If they walk up to each other, the suits stop them getting close enough to hold hands. Only if they run at each other fast enough will the suits squash enough for them to grab hands and "fuse". That's why fusion needs such high temperatures.
 
+**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
+
 ### Strong nuclear force --- attraction and a boomerang
 
 For an attractive force carried by exchanging particles, imagine two people on skateboards, close together but facing away from each other. One throws a boomerang, which curves round and is caught by the other, and the two are pushed together. It's a stretch, but students remember it.
 
+**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
+
 ### Nuclear collisions - watches
 
 To find out what particles are made of, physicists smash them together at high speed: electrons and positrons at the old LEP collider at CERN, and protons at the Large Hadron Collider now. It's a bit like finding out what's inside a watch by throwing two watches at each other and seeing what flies out. The big difference is that in a particle collision some of the bits that fly out weren't there before: they're made from the energy of the collision. That certainly doesn't happen with watches.
+
+**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
 
 #### Swingball cyclotrons and synchrotrons
 

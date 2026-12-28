@@ -79,6 +79,8 @@ format: html
 
 **General theory for this section:** the moment of a force is the force times the perpendicular distance from the pivot to its line of action. When an object balances, the total clockwise moment equals the total anticlockwise moment. The vertical line through its centre of gravity passes through the point of support, and it topples over once that line falls outside its base.
 
+**Theory section by** Joe Rowing. For a fuller treatment, see Paul Peter Urone and Roger Hinrichs, [*College Physics 2e*](https://openstax.org/details/books/college-physics-2e) (OpenStax, 2022), chapter 9.
+
 ## Stories to enrich
 
 ### Archimedes and the Lever
@@ -1187,6 +1189,8 @@ The turning effect of a force is the force multiplied by its perpendicular dista
 ::::
 :::
 
+**Idea from:** Ed van den Berg, *Two Hundred "Two Minute" Physics Demonstrations and Visualizations with Common Objects* (2025), §2.40 "Torque and distance from axis".
+
 ::::::: {.callout-note collapse="true"}
 ## Practical Info:
 
@@ -1240,6 +1244,8 @@ The heavy hammer head hangs below and slightly back under the table edge, which 
 [*AI has been used to help make this a readable and sensible summary for non-specialists.*]{.plain-terms-note}
 ::::
 :::
+
+**Idea from:** a well-known balancing trick; see [*Scientific American*, "Seesaw Science: The Hammer–Ruler Trick"](https://www.scientificamerican.com/article/seesaw-science-the-hammer-ndash-ruler-trick/).
 
 ::::::: {.callout-note collapse="true"}
 ## Practical Info:
@@ -1395,6 +1401,8 @@ The key cords are pulled tight by the weight of the top and the shape of the fra
 [*AI has been used to help make this a readable and sensible summary for non-specialists.*]{.plain-terms-note}
 ::::
 :::
+
+**Idea from:** the tensegrity structures of Kenneth Snelson and Buckminster Fuller; see Seng Kwang Tan, ["Tensegrity Explained"](https://physicslens.com/tensegrity-explained/), PhysicsLens (2022).
 
 ::::::: {.callout-note collapse="true"}
 ## Practical Info:

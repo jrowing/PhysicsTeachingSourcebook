@@ -57,6 +57,8 @@ Physics is about finding the rules that govern matter, energy, space and time, f
 | Temperature      | $T$    | K           | —                   |
 | Energy           | $E$    | J           | 1 kJ = $10^3$ J     |
 
+**Theory section by** Joe Rowing. For a fuller treatment, see Paul Peter Urone and Roger Hinrichs, [*College Physics 2e*](https://openstax.org/details/books/college-physics-2e) (OpenStax, 2022), chapter 1.
+
 ## Stories to enrich
 
 ### The Mars Climate Orbiter Crash
@@ -121,6 +123,8 @@ So for electromagnetic waves
 
 $$ \boxed{c = \frac{1}{\sqrt{\mu_0 \epsilon_0}}} $$
 
+**Idea from:** James Clerk Maxwell, who first made the comparison himself [@maxwell1865].
+
 #### Constants
 
 $$ \mu_0 \approx 4 \pi \times 10^{-7} \text{H/m} $$
@@ -176,6 +180,8 @@ It also helps students to have a physical feel for measurements, which pays off 
 - estimate the height of a tree outside.
 - estimate the number of bricks in the lab wall.
 
+**Idea from:** Enrico Fermi, famous for setting problems like these.
+
 Two demos I like for this:
 
 #### Measuring Cylinders of Different Diameters
@@ -206,6 +212,8 @@ How many of these "half-full" glasses would it take to fill an empty one?
 ###### Answer:
 
 Eight. The volume of a cone goes as the height cubed, so filled to half its height a cone holds only an eighth of its volume. (Filled to half its *volume*, the level is about four fifths of the way up.) It surprises everyone, adults included.
+
+**Idea from:** David Featonby, [*What happens next...?*](https://www.fisme.science.uu.nl/woudschotennatuurkunde/verslagen/Vrsl2014/werkgroepen/wg_20/wnd_2014_verslag_wg%2020%20verslag%20Featonby.pdf), nos. 1 and 59.
 
 ::::::: {.callout-note collapse="true"}
 ## Practical Info:
@@ -254,6 +262,8 @@ It's useful for:
 - converting units, such as {{< si km h-1 >}} to {{< si m s-1 >}}
 - spotting mistakes in students' answers, and in your own
 
+**See also:** William Moebs, Samuel J. Ling and Jeff Sanny, [*University Physics Volume 1*, section 1.4, "Dimensional Analysis"](https://openstax.org/books/university-physics-volume-1/pages/1-4-dimensional-analysis) (OpenStax, 2016).
+
 ### Getting values for the sizes of small quantities
 
 Small lengths and masses are best found by measuring lots of the objects together and dividing by the number. It's one of the few techniques that actually reduces the uncertainty, because the uncertainty is divided by the number too.
@@ -265,6 +275,8 @@ Measure the thickness of a stack of paper rather than a single sheet. If 10 shee
 Line up five marbles against a ruler to find the diameter of one, and then its volume.
 
 Find the mass of a single small ball bearing by weighing a known large number of them.
+
+**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
 
 ::::::: {.callout-note collapse="true"}
 ## Practical Info:
@@ -306,6 +318,8 @@ As an introduction to measurement, get students to measure:
 - the volume of a slotted 100 g mass
 
 Have some large and some small objects ready so that they have to choose the right instrument.
+
+**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
 
 ::::::: {.callout-note collapse="true"}
 ## Practical Info:
@@ -362,6 +376,8 @@ Things to discuss:
   | **Vernier caliper** | ±0.1 mm (0.01 cm) | Measuring external & internal dimensions and depths with moderate precision | Diameter of a pipe, thickness of a metal sheet, inner diameter of a hole |
   | **Micrometer** | ±0.01 mm (0.001 cm) | Measuring very small dimensions with high precision | Thickness of a wire, diameter of a small sphere, thickness of a thin sheet |
 
+**Idea from:** a standard introduction to measurement; see [UW Physics Lecture Demos 1A20.41: Calipers and Micrometers](https://phys-office.phys.washington.edu/lectdemo/catalog.aspx?area=1).
+
 ### Stopwatch Reaction Time
 
 When students time something with a stopwatch, their reaction time adds an uncertainty of something like 0.2 to 0.3 s. The ruler-drop test measures it nicely.
@@ -395,6 +411,8 @@ so
 
 $$t=\sqrt{\frac{2s}{g}}$$​​
 
+**Idea from:** a classic lecture demonstration; see [UW Physics Lecture Demos 1C30.55: Reaction Time](https://phys-office.phys.washington.edu/lectdemo/catalog.aspx?area=1).
+
 ::::::: {.callout-note collapse="true"}
 ## Practical Info:
 
@@ -425,6 +443,8 @@ KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star
 ### Mass and Balance: Using a Top Pan Balance
 
 Students also need to be able to use a top-pan balance (which they'll call "the scales" no matter how many times they're corrected). It's worth spending time on mass and units, on resolution (±0.01 g, say), on zero error, and on taring: setting the reading to zero *after* putting the container on, so that only what goes into it is measured. 
+
+**Idea from:** Joe Rowing.
 
 ::::::: {.callout-note collapse="true"}
 ## Practical Info:
@@ -476,6 +496,8 @@ For example, if the cylinder shows $75\ \text{ml}$, the object's volume is $75\ 
 
 It's nice to give the students a few irregular objects that float, just to see how they solve the issue. 
 
+**Idea from:** Archimedes; see [UW Physics Lecture Demos 2B40.20: Archimedes' Principle and Crown](https://phys-office.phys.washington.edu/lectdemo/catalog.aspx?area=2).
+
 ::::::: {.callout-note collapse="true"}
 ## Practical Info:
 
@@ -512,6 +534,8 @@ At A-level, students need to be able to draw a line of best fit, and lines of ma
 Whenever there's a chance, for example with a simple Hooke's law experiment, have students plot mean values with error bars, taken either from the resolution of their instruments or from the spread of repeated readings.
 
 ![Best-fit, steepest and shallowest lines through the error bars.](images/error-bars.png){fig-align="center" width="65%" fig-alt="A straight-line graph with error bars and three lines: best fit, steepest and shallowest."}
+
+**Idea from:** Joe Rowing.
 
 ### How thick is a sheet of foil?
 

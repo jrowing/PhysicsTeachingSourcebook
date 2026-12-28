@@ -87,6 +87,8 @@ Imagine a line of unit length drawn on the surface of the liquid. The molecules 
 
 The pressure inside a drop or a curved liquid surface of radius $R$ is greater than outside by $2\gamma/R$.
 
+**Theory section by** Joe Rowing. For a fuller treatment, see Paul Peter Urone and Roger Hinrichs, [*College Physics 2e*](https://openstax.org/details/books/college-physics-2e) (OpenStax, 2022), chapters 11 and 12.
+
 ## Stories to enrich
 
 ### Archimedes and the Golden Crown
@@ -216,6 +218,8 @@ Put a few drops of water on a glass block and press a second block on top, sprea
 [*AI has been used to help make this a readable and sensible summary for non-specialists.*]{.plain-terms-note}
 ::::
 :::
+
+**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
 
 ### Detergent opens a hole in a water film
 
@@ -363,6 +367,8 @@ KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star
 
 You can model the shape of a water drop by fixing a thin rubber sheet to a ring clamp (about 10 cm across) and filling it with water. The rubber stretches into the shape of a hanging drop.
 
+**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
+
 ### A soap film on a turntable
 
 Draw a soap film across the top of a crystallising dish (a strong bubble mix helps) and stand the dish on a turntable. As it spins, the film thins in the middle and thickens towards the rim, and bands of interference colour spread out in rings. Project it onto a screen with a camera pointing down at it, lit from above with white light.
@@ -414,6 +420,8 @@ KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star
 Soap bubbles are useful all over school physics: for surface tension, for modelling Millikan's experiment, for estimating the size of a molecule, and for interference. The colours come from light reflected from the front and back of the film interfering.
 
 You can get an upper limit on the size of a soap molecule from the fact that a soap film goes black just before it breaks. The light reflected from the front surface is flipped by half a wavelength and the light from the back isn't, so when the film is much thinner than a wavelength of light the two reflections cancel and the film looks black. So the film, and the molecules in it, must be much thinner than about 100 nm.
+
+**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
 
 ::::::: {.callout-note collapse="true"}
 ## Practical Info:
@@ -910,6 +918,8 @@ KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star
 
 Link the viscosity of air to the way heavy rain falls faster than drizzle, the way dust hangs in the air after building work, and the way fallout from Chernobyl spread across Europe. Heavy rain hurts more, because the drops are bigger and also fall faster. Using Stokes' law for small particles, $6\pi\eta r v = mg = \tfrac{4}{3}\pi r^3\rho g$, students can work out the terminal velocity of particles of different sizes. Polystyrene beads in water show it too.
 
+**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
+
 
 ### Falling through treacle: Stokes' law
 
@@ -1087,6 +1097,8 @@ KS5: {{< fa star >}}
 ### The physics of the frisbee
 
 Throw a frisbee and talk about why it flies: it's a spinning wing.
+
+**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
 
 ### A jar of slow snow
 

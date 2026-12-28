@@ -83,6 +83,8 @@ A projectile has a constant downward acceleration $g$ and, ignoring air resistan
 
 Some of the experiments use a constant head apparatus: just a way of keeping the water level above an outlet constant, so that the flow out of it stays steady.
 
+**Theory section by** Joe Rowing. For a fuller treatment, see Paul Peter Urone and Roger Hinrichs, [*College Physics 2e*](https://openstax.org/details/books/college-physics-2e) (OpenStax, 2022), chapter 6.
+
 ## Stories to enrich
 
 ### Newton’s Apple and the Invisible Pull
@@ -155,13 +157,19 @@ Hold a pen at arm's length. That's it!
 
 The whole Earth is pulling the pen down, and the electromagnetic forces between your fingers and the pen easily hold it up. At A-level you can come back to this: the gravitational attraction between two protons is about $10^{-36}$ times the electrical repulsion between them. Electromagnetism dominates everyday life, while gravity dominates on astronomical scales, where objects are electrically neutral and the masses are enormous.
 
+**Idea from:** Joe Rowing.
+
 ### Groan Tube
 
 The groan tube is one of those toys that doubles as a physics demo. Turn it upside down and, mid-groan, drop it. In free fall the groan stops, and it starts again when you catch it. It's a great way to show that everything in free fall is weightless, including the little weight inside the tube that makes the noise.
 
+**Idea from:** David Featonby, [*What happens next...?*](https://www.fisme.science.uu.nl/woudschotennatuurkunde/verslagen/Vrsl2014/werkgroepen/wg_20/wnd_2014_verslag_wg%2020%20verslag%20Featonby.pdf), no. 21.
+
 ### Dropping Objects of Different Masses
 
 Drop a heavy object and a light one (a large and a small ball bearing, say) side by side. They land together. Ask students to predict first: lots of them won't expect it.
+
+**Idea from:** David Featonby, [*What happens next...?*](https://www.fisme.science.uu.nl/woudschotennatuurkunde/verslagen/Vrsl2014/werkgroepen/wg_20/wnd_2014_verslag_wg%2020%20verslag%20Featonby.pdf), no. 17.
 
 ### Coin and Paper Drop
 
@@ -171,13 +179,19 @@ Drop a coin and a small piece of paper side by side: the coin wins. Then put the
 
 Push one ball off the edge of the bench while dropping another from the same height at the same moment (or use a commercial spring-loaded launcher). Listen: they land together. Horizontal motion doesn't affect vertical motion.
 
+**Idea from:** a classic lecture demonstration; see [Harvard Natural Sciences Lecture Demonstrations, "Shoot-n-Drop"](https://sciencedemonstrations.fas.harvard.edu/presentations/shoot-n-drop).
+
 ### Inclined Plane with Trolley
 
 Measure the acceleration of a trolley down a slope with light gates, and compare it with $g\sin\theta$.
 
+**Idea from:** a standard experiment; for an air-track version see [UW Physics Lecture Demos 1G10.10: Air Track, Constant Acceleration Glider with Weights](https://phys-office.phys.washington.edu/lectdemo/catalog.aspx?area=1).
+
 ### Fabric of space and time
 
 Stretch a sheet of Lycra over a frame, put a heavy ball in the middle, and roll marbles round it. They orbit, spiral in, or swing past and escape, depending on how fast you launch them. It's a model of a gravity well, not of curved spacetime itself (which needs gravity to make it work!), but students love it.
+
+**Idea from:** Dan Burns, whose [spandex Universe](https://thekidshouldseethis.com/post/space-time-warping-diy-classroom-demo-video) made it famous. **See also:** Jes Ford and colleagues, "Simulating Gravity", *The Physics Teacher* [@ford2015].
 
 ::::::: {.callout-note collapse="true"}
 ## Practical Info:
@@ -210,6 +224,8 @@ KS5: {{< fa star >}}
 ### Mass on a String (Vertical Circle)
 
 Whirl a bung on a string in a vertical circle, with a spring balance or force sensor in the string. The tension is biggest at the bottom and smallest at the top, because at the bottom it has to support the weight as well as provide the centripetal force.
+
+**Idea from:** Joe Rowing.
 
 ::::::: {.callout-note collapse="true"}
 ## Practical Info:
@@ -244,6 +260,8 @@ KS5: {{< fa star >}}
 ### Free Fall Apparatus / Drop Timer
 
 An electromagnet holds a steel ball above a trapdoor. Switching off the magnet starts a timer and the ball hitting the trapdoor stops it. Measure the time for several heights and plot $h$ against $t^2$: the gradient is $g/2$.
+
+**Idea from:** Joe Rowing.
 
 ::::::: {.callout-note collapse="true"}
 ## Practical Info:
@@ -394,6 +412,8 @@ KS5: {{< fa star >}}
 ### Vertical acceleration & "Jupiwater"
 
 You can get a feel for the size of $g$ by putting a small object, such as a ball bearing, on your palm and moving your hand down. If your hand accelerates downwards at less than $g$, the ball stays on it; if it accelerates faster than $g$, the ball is left behind. Compare it with going over the top of a loop on a roller coaster, or in a car going over a humpback bridge: go too fast and you leave your seat.
+
+**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
 
 ### Two balls joined by elastic: what happens when you let go?
 
@@ -640,13 +660,19 @@ To extend it:
 
 (ii) make simple parachutes from paper cones and investigate them
 
+**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
+
 ### Galileo inclined planes
 
 A lovely variation of Galileo's diluted gravity. Take a bicycle wheel without its spokes and hold it vertically. Stretch a set of wires from the top of the rim to different points around it, and thread a bead onto each. Let all the beads go from the top together: they stay on a circle as they slide, and they all reach the rim at the same moment.
 
+**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
+
 ### Falling through the Earth
 
 A related puzzle: if you dug a straight frictionless tunnel through the Earth between any two places, an object dropped in would reach the other end in about 42 minutes, whatever the length of the tunnel. (It's an idealised situation, of course, ignoring friction, air and the fact that the Earth's density isn't uniform.) It would make a wonderfully quick transport system. It's simple harmonic motion, and students often find it hard to accept that the acceleration is zero at the middle of the trip.
+
+**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
 
 ### Guinea and feather tube
 

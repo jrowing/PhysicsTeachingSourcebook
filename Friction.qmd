@@ -56,6 +56,8 @@ $$
 | Coefficient of friction | $\mu_s, \mu_k$ | Dimensionless | Depends on surfaces |
 | Normal force | $N$ | Depends on situation | Usually $N = mg$ on flat surface |
 
+**Theory section by** Joe Rowing. For a fuller treatment, see Paul Peter Urone and Roger Hinrichs, [*College Physics 2e*](https://openstax.org/details/books/college-physics-2e) (OpenStax, 2022), chapter 5.
+
 ## Stories to enrich
 
 ### The Tragedy on the Rails: The Tay Bridge Disaster (1879)
@@ -174,6 +176,8 @@ KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star
 
 Clamp the plunger of a glass gas syringe so that it points straight up, and drop the barrel over it. Give the barrel a flick and it spins for a surprisingly long time, riding on a thin film of air trapped between the two glass surfaces. It's a lovely, cheap way to show how an air bearing works. Make sure both parts are clean and dry, and don't drop the barrel: glass syringes aren't cheap to replace!
 
+**Idea from:** Joe Rowing.
+
 ### A washer that spins for ten minutes
 
 Here's a toy for the front of the room. Clamp a strong magnet with one pole facing down, and let a short chain of clean steel ball bearings hang from it, each held to the one above by magnetism. At the bottom, a steel washer about 3 cm across should *just* hang from the last ball. Getting the chain the right length is the fiddly part: too short and the washer clings, too long and it falls.
@@ -223,6 +227,8 @@ KS5: {{< fa star >}}
 **Setup:** Spin a hard-boiled egg and a raw egg on their sides on a table. Touch each one briefly to stop it, then let go.
 
 **Observation:** The hard-boiled egg stays stopped. The raw egg starts spinning again, because the liquid inside is still going round and drags the shell with it. It's a good way to tell which is which without breaking them.
+
+**Idea from:** David Featonby, [*What happens next...?*](https://www.fisme.science.uu.nl/woudschotennatuurkunde/verslagen/Vrsl2014/werkgroepen/wg_20/wnd_2014_verslag_wg%2020%20verslag%20Featonby.pdf), no. 13.
 
 ### The pecking woodpecker toy
 
@@ -456,6 +462,8 @@ Friction between rope and pin acts all the way round the wrap, and each turn mul
 
 **Answer:** No - if you get the string length right, it stops well short. As the cup falls, the cork swings down on a shortening string and, because angular momentum is conserved, it speeds up and wraps the string round the pencil. The friction of the string on the pencil then stops the cup.
 
+**Idea from:** David Featonby, [*What happens next...?*](https://www.fisme.science.uu.nl/woudschotennatuurkunde/verslagen/Vrsl2014/werkgroepen/wg_20/wnd_2014_verslag_wg%2020%20verslag%20Featonby.pdf), no. 16.
+
 ### Coin and paper drop
 
 Drop a coin and a small piece of paper separately; then drop them side by side with the paper edge-on; then drop them with the coin sitting on top of the paper; and finally with the paper on top of the coin (cut it a little smaller than the coin).
@@ -469,6 +477,8 @@ Drop a coin and a small piece of paper separately; then drop them side by side w
 (c) The coin first again, as the paper slips off.
 
 (d) They land together: the coin keeps the air off the paper.
+
+**Idea from:** David Featonby, [*What happens next...?*](https://www.fisme.science.uu.nl/woudschotennatuurkunde/verslagen/Vrsl2014/werkgroepen/wg_20/wnd_2014_verslag_wg%2020%20verslag%20Featonby.pdf), no. 18.
 
 ### Two egg boxes as rough surfaces
 
@@ -542,6 +552,8 @@ At constant speed, the pull on the force meter is equal to the friction. Plot fr
 ::::
 :::
 
+**Idea from:** Joe Rowing.
+
 ::::::: {.callout-note collapse="true"}
 ## Practical Info:
 
@@ -593,6 +605,8 @@ Friction depends on how hard the two surfaces press together. While the plank an
 [*AI has been used to help make this a readable and sensible summary for non-specialists.*]{.plain-terms-note}
 ::::
 :::
+
+**Idea from:** Joe Rowing.
 
 ::::::: {.callout-note collapse="true"}
 ## Practical Info:
@@ -646,6 +660,8 @@ Place an object on a board and slowly raise one end until the object just starts
 [*AI has been used to help make this a readable and sensible summary for non-specialists.*]{.plain-terms-note}
 ::::
 :::
+
+**Idea from:** a standard experiment; see [Stay-at-Home Labs, Lab 2: Friction and Slope](https://ecampusontario.pressbooks.pub/stayhomelabs/?p=33).
 
 ::::::: {.callout-note collapse="true"}
 ## Practical Info:

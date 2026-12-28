@@ -70,6 +70,8 @@ The basic theory for this section is summarised below.
 | Power | $P = \frac{E}{t}$ or $P = F v$ | watt (W) |
 | Efficiency | $\frac{\text{useful}}{\text{input}} \times 100\%$ | percent (%) |
 
+**Theory section by** Joe Rowing. For a fuller treatment, see Paul Peter Urone and Roger Hinrichs, [*College Physics 2e*](https://openstax.org/details/books/college-physics-2e) (OpenStax, 2022), chapter 7.
+
 ## Stories to enrich
 
 ### Hero’s Steam Engine: The First Work Done by Steam
@@ -167,6 +169,8 @@ Using the speed, and so the kinetic energy, at the bottom of the ramp instead me
 
 $$ \text{Kinetic energy} = 1/2 mv^{2} = Fd$$
 
+**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
+
 ::::::: {.callout-note collapse="true"}
 ## Practical Info:
 
@@ -210,6 +214,8 @@ where:
 
 -   $h$ is the height fallen, and
 -   $g$ is the gravitational field strength (9.81 N kg$^{-1}$).
+
+**Adapted from:** Keith Gibbs, [schoolphysics.co.uk: Crumple zones](https://www.schoolphysics.co.uk/age14-16/Mechanics/Forces%20in%20motion/experiments/Crumple%20zones.doc).
 
 ::::::: {.callout-note collapse="true"}
 ## Practical Info:
@@ -267,6 +273,8 @@ P = mgv \approx 5000 \times 8.8 \times 0.4 \approx 18\,\text{kW}
 $$ That's about the same as eight or nine electric kettles, which is impressive for someone his size, but it's a lot less than most students expect. Munroe went on to work out how many homes Yoda could power, which is a nice extension.
 
 **Safety:** Only let one student at a time run up the stairs. A slope is better if you have one. Always give a clear warning about taking care and wearing sensible shoes, and if you think your class will get over-excited and someone will fall, skip it. A good alternative is to lift a mass through a measured height; keep it light enough not to cause injury, never lift above shoulder height, and warn about looking after backs.
+
+**Idea from:** Randall Munroe, who worked out Yoda's power in [*What If?* no. 3, "Yoda"](https://what-if.xkcd.com/3/), combined with the standard experiment of timing yourself up a flight of stairs.
 
 ::::::: {.callout-note collapse="true"}
 ## Practical Info:

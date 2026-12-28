@@ -79,6 +79,8 @@ $$
 -   lasers (stimulated emission)
 -   quantum computing and quantum cryptography
 
+**Theory section by** Joe Rowing. For a fuller treatment, see Paul Peter Urone and Roger Hinrichs, [*College Physics 2e*](https://openstax.org/details/books/college-physics-2e) (OpenStax, 2022), chapters 29 and 30.
+
 ## Stories to enrich
 
 ### Planck’s Quantum Leap
@@ -141,6 +143,8 @@ In June 1925 Werner Heisenberg was suffering from hay fever so badly that he lef
 
 One of the basic results of quantum theory is that only certain energies are allowed. Because the Planck constant is so tiny, we don't usually notice. Think of a man and an ant walking down a flight of stairs. To the man the steps are so small compared with him that he seems to go smoothly down: classical physics. To the ant every step is a big drop: quantum physics. It all depends on your scale.
 
+**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
+
 ### Milk from a tap or by the carton
 
 An analogy for the photoelectric effect. Someone needs exactly a pint of milk. Option one is a tap: milk starts flowing the moment it's turned on, and if the flow is slow it may take ages to fill the jug, but something always arrives straight away. That's the classical wave picture of light delivering energy continuously. Option two is a conveyor belt of pint cartons: you might get one at once or have to wait, but when one comes, you get the whole pint in one go. That's the photon picture. Ask: which picture explains why photoelectrons appear instantly, even in very dim light?
@@ -180,6 +184,8 @@ KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star
 ### When the quantum theory becomes effective
 
 When would quantum effects show up in everyday life? Only if the Planck constant were very much bigger: around 1 J s. Imagine a footballer shooting at a goal behind a defensive wall with gaps in it. Normally he could hit any part of the goal by moving to a different position. But if he found there were some places the ball could never reach, wherever he stood, he'd have entered the world of quantum football: the ball would be diffracting through the gaps in the wall.
+
+**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
 
 ### Hearing photons arrive
 
@@ -232,6 +238,8 @@ KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star
 Imagine walking through a shower of rain. At the end of your walk you'll be wet, but the water didn't all arrive at once. The raindrops hit you one at a time, at random, and you couldn't have predicted when the next one would land.
 
 The raindrops are the quanta. Getting wet overall is what classical physics describes.
+
+**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
 
 ### Standing waves round an orbit
 
@@ -293,6 +301,8 @@ Each photon has a tiny energy, so a 100 W lamp gives out roughly $10^{20}$ photo
 
 ![An electron falling between energy levels emits a photon. A small energy drop gives low frequency radiation; a large drop gives high frequency radiation.](images/energy-levels-photons.png){#fig-energy-level-photons fig-alt="Energy level diagram: a short arrow from the upper level to a middle level emits a long-wavelength photon labelled low frequency; a long arrow from the upper to the lower level emits a short-wavelength photon labelled high frequency." width="80%"}
 
+**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
+
 ### Quantum space
 
 Some physicists think that at very small scales space itself might be "grainy". The size of the grains would be the Planck length.
@@ -304,6 +314,8 @@ $$\text{Planck length} = \sqrt{\frac{G\hbar}{c^3}} = \sqrt{\frac{Gh}{2\pi c^3}} 
 where $G$ is the gravitational constant, $h$ the Planck constant and $c$ the speed of light.
 
 We're unlikely ever to see this graininess directly, but it might show up as tiny differences in the arrival times of high-energy gamma rays from bursts billions of light years away.
+
+**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
 
 ### Electron physics: general theory
 
@@ -387,9 +399,13 @@ KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star
 
 The allowed energy levels in an atom are like the levels you can stand on in a room: the floor, a chair, a table. If you saw someone apparently floating in mid-air, you'd look for the wires. Nobody stays in between levels, any more than an electron does.
 
+**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
+
 ### Energy levels and the escalator
 
 The top steps of an escalator, as they flatten out, are like the energy levels in a hydrogen atom: they get closer and closer together as you approach the top, just as the levels get closer together as you approach ionisation. (It works best if the escalator is switched off.)
+
+**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
 
 ### Hills and pits in the photoelectric effect
 
@@ -399,9 +415,13 @@ Free electrons in a metal are held in a sort of energy pit, like people in a gla
 
 It's the same in the photoelectric effect: an electron needs enough energy from a single photon to escape. And if the collector is made negative, the electrons have to climb a potential hill to reach it, and only those with enough kinetic energy get there. So electrons freed by low-frequency light can be stopped by a small negative p.d., while those freed by higher frequencies need a bigger one.
 
+**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
+
 ### The diode and the depletion layer
 
 A crowd of children in a playground makes a model of a p-n junction. At first they're packed tightly together, with everyone in a red bib in one half and everyone in a blue bib in the other. The interesting things only happen near the line between them: there's some mixing across it, which eventually stops any more movement, and children far from the line aren't affected at all. That's what happens to electrons and holes near the junction between n-type and p-type semiconductor.
+
+**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
 
 ### Photoelectric effect
 
@@ -410,6 +430,8 @@ In the photoelectric effect, photons hit a surface and knock electrons out. If t
 Professor Russell Stannard came up with a lovely model of this for an Open University programme, using a coconut shy. Throw a ping-pong ball at a coconut: nothing happens, because the ball hasn't got enough energy. Throw a whole bowlful of ping-pong balls: still nothing. In the programme, a single bullet then knocked the coconut off at once. The ping-pong balls are low-energy infrared photons, and the bullet is a high-energy ultraviolet photon. These days I'd use a billiard ball.
 
 If you can find the original programme, it's worth watching closely: they had a lot of trouble setting it up. See if students can spot where the model breaks down.
+
+**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
 
 ### Photoelectric effect - zinc plate
 
@@ -469,6 +491,8 @@ KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star
 Have you ever noticed that the X-ray spectrum of a metal looks like a whale spouting several jets of water?
 
 It's not physics, but it might help students remember the shape: a smooth continuous curve with sharp spikes of the characteristic lines on top.
+
+**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
 
 ### Maltese cross
 
@@ -562,6 +586,8 @@ KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star
 A pond full of fish is a good model of what happens at the surface of the hot cathode in a thermionic tube. Every now and then a fish jumps out of the water and falls back in. All the time some are leaving and some are falling back: a dynamic equilibrium. In the same way, in a hot metal, some electrons get enough energy to leave the surface briefly before falling back.
 
 The fish are all identical, so you can't tell which one is in the air and which in the water. Lowering a worm over the water is like the attraction of the anode, and a shark in the pond, making the fish swim more frantically, is like heating the cathode!
+
+**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
 
 ### Planck's constant from LEDs
 

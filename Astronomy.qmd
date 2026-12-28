@@ -82,6 +82,8 @@ For a circular orbit around a mass $M$:
 | Light-year | ly | $\approx 9.46 \times 10^{15}$ m | Distance light travels in one year |
 | Parsec | pc | $\approx 3.26$ ly | Used in measuring stellar distances |
 
+**Theory section by** Joe Rowing. For a fuller treatment, see Andrew Fraknoi, David Morrison and Sidney Wolff, [*Astronomy 2e*](https://openstax.org/books/astronomy-2e/pages/1-introduction) (OpenStax, 2022).
+
 ## Stories to enrich
 
 ### I suppose you think there was a "Big Bang"?
@@ -201,6 +203,8 @@ If the Sun were a 60 cm beach ball:
 | Uranus  | 20 mm    | Light blue                  | 95                        |
 | Neptune | 20 mm    | Dark blue                   | 149                       |
 
+**Idea from:** the Astronomical Society of the Pacific's Family ASTRO programme; see ["Toilet Paper Solar System"](https://upgrade.ras.ac.uk/sites/default/files/2018-06/toiletpaper_solarsystem.pdf), adapted by Suzanne Chippindale (2001).
+
 ::::::: {.callout-note collapse="true"}
 ## Practical Info:
 
@@ -309,6 +313,8 @@ Line a bowl with a strong plastic bag. Put in some water, a handful of soil, som
 
 **Safety:** dry ice causes burns. Wear insulated gloves and eye protection, never let students handle it, and use it in a well-ventilated room.
 
+**Idea from:** Dennis Schatz, ["Making a Comet in the Classroom"](https://skycenter.arizona.edu/sites/default/files/E2_Make_Comet_Classroom.pdf) (Pacific Science Center, 1985).
+
 ::::::: {.callout-note collapse="true"}
 ## Practical Info:
 
@@ -400,6 +406,8 @@ KS5: {{< fa star >}}
 
 To show how we work out the shapes of things on the Moon from their shadows (and to take apart claims like the "face on Mars"), get students to make a clay model of a crater and light it with a torch clamped to a retort stand as the Sun. Raise and lower the torch and watch how the shadows change with the height of the "Sun".
 
+**Idea from:** Joe Rowing.
+
 ::::::: {.callout-note collapse="true"}
 ## Practical Info:
 
@@ -440,6 +448,8 @@ Three models of the expansion of the universe:
 
 The point about all of these is that it's the space between the galaxies that's stretching, not the galaxies flying apart through space. Where the models fall down is that the balloon and the elastic are expanding into a room that's already there; the universe isn't expanding into anything.
 
+**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
+
 ### Some simple Observational Astronomy
 
 -   measure the diameter of the projected image of the Sun through the year, to show that the Earth's distance from the Sun changes
@@ -456,6 +466,8 @@ Solar filters are available for events like eclipses however I do not recommend 
 
 https://store.seestar.com/products/seestar-s50
 :::
+
+**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
 
 ### Seasons tubes
 
@@ -500,6 +512,8 @@ KS5: {{< fa star >}}
 
 You can get a minimum age for the Universe from the elements around us. Massive stars fuse lighter elements into heavier ones as far as iron, and there it stops, because fusing iron takes energy in instead of giving it out. Heavier elements are built up by adding neutrons: slowly, inside old giant stars, and very quickly in collisions between neutron stars and in some supernova explosions. So the Universe has to be old enough for several generations of stars to have lived, died and scattered those elements about, before our Solar System formed from the debris 4.6 billion years ago.
 
+**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
+
 ### Astronomical distances - simplified
 
 If we call the distance from the Earth to the Sun one unit, the Solar System looks like this:
@@ -528,6 +542,8 @@ Distances in the Universe are best thought of in terms of how long light, travel
 | To the "edge" of the observable Universe | 13 800 million years |
 
 (These times are approximate!)
+
+**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
 
 ### Make a sundial
 
@@ -847,6 +863,8 @@ There's a lot to be said for observing with a traditional telescope: setting it 
 It aligns itself, tracks the sky and stacks images automatically, all controlled from a phone or tablet app. Students choose a target, from planets to nebulae, the telescope finds it, and the image gets clearer as more frames are stacked: a nice live demonstration of signal-to-noise ratio.
 
 The real strength for teaching is that it gives students their own data. They can save FITS files and analyse them with free software, measure the brightness of variable stars, follow Jupiter's moons, or, with a cheap diffraction grating over the front, record the spectra of bright stars.
+
+**Idea from:** Joe Rowing, as is the rest of this section on the Seestar.
 
 #### Astronomy with the SeeStar S50 Smart Telescope
 

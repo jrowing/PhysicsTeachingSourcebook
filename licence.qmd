@@ -14,18 +14,9 @@ Many of these demonstrations reached me in several versions, from several source
 
 ## The use of AI
 
-I have used AI in making this book, specifically Claude, made by Anthropic, and I'd like to be clear about how much.
+This is my book: the idea, the theory sections, the choice of what goes in and the final say on every page are mine. I can't afford an editor or a research assistant, and I want the book to stay free, so I've used AI (Claude, made by Anthropic) for some of that work. It has helped me to edit and redraft entries, find demonstrations and trace their sources, draft some of the newer entries, and check for mistakes. The "In plain terms" boxes in the non-specialist edition were drafted by AI, and are marked as such.
 
--   **Rewriting.** Many of the entries, and the stories and theory sections, have been rewritten or redrafted with Claude, working from my own notes and from published sources, so that they are clear, consistent and in the book's own words.
--   **New material.** Claude searched journals and lecture-demonstration catalogues for demonstrations to add, and drafted those entries from what it found. Their sources are credited like any others.
--   **Checking.** Claude has been used to trace earlier sources, check references and credits, look for mistakes and duplicates, and tidy the layout.
--   **The "In plain terms" boxes** in the non-specialist edition were drafted by AI, and are marked as such.
-
-The idea for the book, the choice of what goes in and the final say on every page are mine.
-
-AI can be confidently wrong, and so can I. An entry being in this book doesn't mean that I have tried it myself, so please try everything out before you do it in front of a class, and [tell me](https://github.com/jrowing/PhysicsTeachingSourcebook/issues) if something doesn't work as described.
-
-The main reason for using it is cost. I can't afford an editor, and I want the book to stay free under its Creative Commons licence. Any mistakes that remain are my responsibility.
+I haven't tried every demonstration in here myself, so please test them before you do them in front of a class, and [tell me](https://github.com/jrowing/PhysicsTeachingSourcebook/issues) if something doesn't work as described. Any mistakes that remain are my responsibility.
 
 ## Safety
 

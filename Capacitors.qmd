@@ -84,6 +84,8 @@ The **time constant** $\tau = RC$ is the time for the charge or p.d. to fall to 
 
 Capacitors store energy and release it quickly (camera flashes, defibrillators), set the timing in circuits, smooth the output of power supplies, and filter signals.
 
+**Theory section by** Joe Rowing. For a fuller treatment, see Paul Peter Urone and Roger Hinrichs, [*College Physics 2e*](https://openstax.org/details/books/college-physics-2e) (OpenStax, 2022), chapter 19.
+
 ## Stories to enrich
 
 ### The Shocking Leyden Jar (1745) – The First Capacitor

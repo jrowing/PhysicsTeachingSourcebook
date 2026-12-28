@@ -107,6 +107,8 @@ The orders are further apart for longer wavelengths and for gratings with more l
 -   **Total internal reflection**: optical fibres for endoscopes and the internet
 -   **Diffraction gratings**: spectroscopy, measuring wavelengths
 
+**Theory section by** Joe Rowing. For a fuller treatment, see Paul Peter Urone and Roger Hinrichs, [*College Physics 2e*](https://openstax.org/details/books/college-physics-2e) (OpenStax, 2022), chapters 25 and 27.
+
 ## Stories to enrich
 
 ### Alhazen, the camera obscura and the faked madness
@@ -304,6 +306,8 @@ Two interesting effects:
 
 (b) Make a distorted drawing that's only clear when you look at it from a sharp angle. The famous example is the skull in Holbein's painting *The Ambassadors* in the National Gallery in London.
 
+**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
+
 #### How clear is glass?
 
 Ask a glazier for some offcuts of window glass of different lengths. Shine a lamp into one edge of each strip and measure how much light comes out of the far end with a light meter or an LDR. Look at the colour too: long paths through window glass look green. Plot the transmitted intensity against length to see how quickly the light is absorbed, and compare it with the ultra-pure glass used in optical fibres, which carries light for kilometres.
@@ -388,6 +392,8 @@ KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star
 
 To show that a plane mirror reverses left and right, use a pair of model cars, one British and one continental, with their steering wheels on opposite sides. Put one in front of a mirror next to the other.
 
+**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
+
 #### A lens you can squeeze
 
 A clear plastic bag of water makes a lens. Squeeze it and stretch it and its focal length changes, which is how the eye focuses: muscles change the shape of the lens.
@@ -459,6 +465,8 @@ Paint the back of a clear plastic bicycle reflector (the kind moulded into tiny 
 #### Light reflection in a cube
 
 Light reflected inside the corner of a cube comes straight back in the direction it came from, whatever angle it went in at. Tape three plane mirrors together to make a corner and try it. That's why bike reflectors are made like this: the light from a car's headlights comes straight back to the driver, whatever angle it hits the reflector at. The Apollo astronauts left arrays of corner reflectors on the Moon, and scientists still bounce lasers off them to measure the Moon's distance to within a few millimetres.
+
+**Idea from:** a classic lecture demonstration; see [UW Physics Lecture Demos 6A10.30: Corner Reflector](https://phys-office.phys.washington.edu/lectdemo/catalog.aspx?area=6).
 
 #### Bent pencil in water
 
@@ -540,6 +548,8 @@ KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star
 #### A floating image
 
 Wave a white stick back and forth in mid-air where a projector's image is focused. The picture seems to hang in space, because of persistence of vision.
+
+**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
 
 #### Distortion in a Christmas bauble
 
@@ -839,6 +849,8 @@ Some liquids have almost the same refractive index as glass (about 1.5), and gla
 
 Vegetable oil and glycerine (both about 1.47) are a very good match for Pyrex, which is also about 1.47, so a Pyrex rod or test tube vanishes in them. Castor oil is about 1.48. For ordinary soda glass (about 1.52), some clear shower gels come close (about 1.51).
 
+**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
+
 
 #### Kaleidoscope
 
@@ -886,6 +898,8 @@ KS5: {{< fa star >}}
 Making a shadow-puppet film is a great wide-ranging activity: painting the screen, designing and cutting out the characters, choosing the paper for the screen and the light source, writing the script, and working out why the characters have to be held *against* the screen.
 
 Fix the cardboard characters to thin dowel rods with glue or drawing pins.
+
+**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
 
 #### Is the diamond real?
 
@@ -1000,6 +1014,8 @@ The experiments in this section all show light being trapped inside a transparen
 
 Why do tanned legs look paler under water? Is it a layer of air bubbles? Light reflected inside the water, and from the surface above, adds to the light reaching the legs and makes them look brighter and paler. A good one to investigate.
 
+**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
+
 #### Critical angle - semicircular block
 
 The standard way to measure a critical angle, and the shape of the block is the clever part. Aim the ray through the *curved* face at the midpoint of the straight one. Whatever the angle, it is travelling along a radius, so it meets the curve head-on and goes in without bending. All the interesting refraction happens at the flat face.
@@ -1081,15 +1097,21 @@ Cat's eyes in the road and bike reflectors both send light straight back to wher
 
 But real bike reflectors aren't flat. The back is a mass of little three-sided pyramids, each one the shape of the corner of a cube.
 
+**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
+
 #### Fibre optics
 
 Optical fibres are used for communications, in endoscopes, in security fences (cut a fibre and the signal stops), and for lighting models. A fibre-optic lamp is a cheap and simple way to show the idea.
+
+**Idea from:** a classic lecture demonstration; see [UW Physics Lecture Demos 6A44.40: Light Pipes and Fiber Optics](https://phys-office.phys.washington.edu/lectdemo/catalog.aspx?area=6).
 
 #### Total internal reflection - corner of a glass block
 
 Use a ray box to show that you can't get light to cross the corner of a right-angled glass block. Look across the corner and you'll just see the other face, looking silvered.
 
 The photo of a fish tank shows total internal reflection clearly.
+
+**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
 
 #### Light along a water jet
 
@@ -1217,6 +1239,8 @@ KS5: {{< fa star >}}
 #### Optical wave-guide - prism entry
 
 A prism stuck to the side of a plastic or glass rod is an easy way of getting light into it at the right angle to be trapped by total internal reflection.
+
+**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
 
 #### The rising coin
 
@@ -1382,6 +1406,8 @@ KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star
 #### Diffraction between your fingers
 
 You can see diffraction with nothing more than your fingers. Hold two fingers together upright in front of your eye and look at a light through the narrow gap between them. You'll see fine dark lines in the gap, caused by diffraction. A long, straight, narrow light works best, such as an LED strip or tube.
+
+**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
 
 ::::::: {.callout-note collapse="true"}
 ## Practical Info:
@@ -1568,6 +1594,8 @@ KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star
 Misted-up glasses give lovely diffraction effects: look at a light through the fine droplets on the lenses and you see coloured rings round it.
 
 There's some physics of condensation here too. Warm air can hold more water vapour than cold air. When cold glasses meet the warm, damp air in the bathroom, the air next to them cools and some of the water vapour condenses on them. The same thing happens in a car: the warm, damp air left in it after a drive cools overnight, and the water condenses on the inside of the windscreen.
+
+**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
 
 ::::::: {.callout-note collapse="true"}
 ## Practical Info:
@@ -1762,6 +1790,8 @@ Particles much smaller than the wavelength of light scatter short wavelengths mu
 ::::
 :::
 
+**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
+
 #### Hearing diffraction through a fan
 
 Put a loudspeaker connected to a signal generator behind an electric fan, switch both on, and listen from in front of the fan, so the spinning blades are between you and the speaker. Slowly change the frequency. At high frequencies (short wavelengths) the sound is chopped by the blades and warbles; at low frequencies (long wavelengths) it diffracts round the blades and sounds almost continuous.
@@ -1809,6 +1839,8 @@ KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star
 #### Hologram
 
 Every physics department should have at least one white-light hologram to show. Simple ones are on bank cards, banknotes and passports, and you can buy good big ones.
+
+**Idea from:** a classic lecture demonstration; see [UW Physics Lecture Demos 6Q10.10: Holograms](https://phys-office.phys.washington.edu/lectdemo/catalog.aspx?area=6).
 
 ##### Fringes between two glass plates
 
@@ -2800,9 +2832,13 @@ KS5: {{< fa star >}}
 
 It's worth comparing a 60 W bulb and a school laser as hazards to the eye. If the bulb turned all its energy into light and gave it out equally in all directions, the intensity 1 m away would be $60/4\pi \approx 4.8$ W m⁻². A school laser is only 1 mW, but its beam is only about 2 mm² in area and stays narrow, so its intensity is about 500 W m⁻², a hundred times bigger, and the eye focuses it to a tiny spot on the retina.
 
+**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
+
 #### Binocular vision
 
 Hold your two index fingers end to end in front of your face and look past them into the distance: a little "finger sausage" appears between them. It's because your two eyes see slightly different views, which is how we judge depth.
+
+**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
 
 #### A shadow photometer
 
@@ -2969,11 +3005,15 @@ KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star
 
 Put a ball on a turntable and use a distant lamp to cast its shadow on a screen close by. Turn the table and record the position of the shadow against the angle turned, taking zero with the shadow at the middle (or the end) of its travel. Plot the displacement of the shadow against the sine (or cosine) of the angle: the shadow moves with simple harmonic motion.
 
+**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
+
 #### Ultraviolet experiments - safety considerations vital here
 
 You can get some very nice effects with ultraviolet light, as long as you follow the safety rules. Clean hair has a greenish glow, teeth gleam, and fluorescein glows green. Other things worth collecting, mostly from gift shops: fluorescent T-shirts, Silly Putty, some rocks (they need the right wavelength of UV), a star chart, security markers and an advent calendar.
 
 **Safety:** lamps giving out short-wave UV have clear quartz envelopes and must only be used with a sheet of glass screening everyone's eyes. Lamps with dark glass envelopes are much less hazardous, but keep exposure to any UV as short as possible, because of the risk to eyes and skin.
+
+**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
 
 #### P and S waves simulation
 
@@ -3027,9 +3067,13 @@ Some simple experiments on the physics of the eye. (a) The ability to see fine d
 
 (c) A lens helps you read very close up. (d) Show some optical illusions, just for interest.
 
+**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
+
 ### Aberration of light - rain
 
 An analogy for the aberration of light: walk through rain falling straight down. Standing still under an umbrella you stay dry, but walk and the rain seems to come towards you at an angle, so you have to tilt the umbrella forwards. In the same way, the Earth's motion makes starlight seem to arrive at a slight angle.
+
+**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
 
 #### Coloured shadows
 
@@ -3344,6 +3388,8 @@ KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star
 ### Making writing disappear
 
 Write in red on a white page (or on a white slide on the big screen) and look at it through a red filter. If the reds match, the writing vanishes, because the white paper and the red ink both send red light through the filter.
+
+**Idea from:** a classic lecture demonstration; see [UW Physics Lecture Demos 6F10.20: Color Filters](https://phys-office.phys.washington.edu/lectdemo/catalog.aspx?area=6).
 
 ### Tracing the Sun's path
 
@@ -3769,6 +3815,8 @@ Shine a violet (405 nm) laser into a bottle of tonic water. The quinine fluoresc
 :::
 
 **Safety:** Violet light looks dim but can still damage eyes. Follow laser safety rules.
+
+**Idea from:** the well-known fluorescence of tonic water; see [Swarthmore Physics Demonstrations, "Tonic Water Fluorescence"](https://demos.swarthmore.edu/physics/2016/11/tonic-water-fluorescence/).
 
 ::::::: {.callout-note collapse="true"}
 ## Practical Info:

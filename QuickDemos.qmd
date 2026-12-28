@@ -4,494 +4,1112 @@ title: "Quick Demonstrations"
 
 ## Introduction
 
-Science is full of everyday curiosities just waiting to be explored - and there’s no better way to learn than by doing simple hands-on demonstrations. In the collection that follows, you’ll find over sixty physics-based experiments designed to spark curiosity, encourage playful discovery, and solidify fundamental scientific principles. I’ve collected these demos from all sorts of sources over the years. I ***highly*** recommend the work of David Featonby who often has a piece on one of these demos, or similar at the end of Physics Education, still more can be found in places like *The Resourceful Physics Teacher* by Keith Gibbs, a book I think ought to be required reading on any teacher training programme.
+Everything in this chapter should come out differently from what most people expect. That's the point of it. Each one takes a couple of minutes, uses things you can find in a kitchen or a prep room, and starts with a question the class will feel sure about.
 
-This collection of demos is worth plumbing anytime: [Caltech Physics Demonstration Archive](https://physicsdemos.caltech.edu/)
+The trick is to make them commit. Describe what you're going to do, then stop. Get everyone to vote, or write an answer down, or bet an imaginary fiver on it, *before* you do anything. A student who has said out loud that the big balloon will blow up the small one really wants to know why it didn't. If you skip the vote you've just done a magic trick.
 
-From basic buoyancy tests and inertia tricks to surprising magnetic effects and optical illusions, each demonstration invites you to observe and question what’s happening behind the scenes. You don’t need advanced equipment or specialized laboratories: most setups use everyday items like cups, bottles, balloons, eggs, and simple household objects. The key is that each activity showcases a specific concept, whether it’s gravity, forces and motion, electric charge, magnetism, or properties of fluids.
+So each entry has a **set-up**, a question under **place your bets**, **what happens**, and **why**. Try them yourself first, because a few need a bit of practice, and check for latex allergies before you do anything with balloons or rubber bands.
 
-By rolling, dropping, balancing, lighting, spinning, and observing, your students get an engaging starter and gain intuitive insights into how the physical world really works. Each demo includes a concise explanation of the “why” behind the “wow” - perfect for educators looking to inspire students, parents seeking fun science projects, or curious individuals wanting to understand the principles in action. Dive in, experiment boldly, and be prepared for plenty of “aha!” moments along the way!
+The core of the collection comes from David Featonby, whose workshop handout [*What happens next...? Some ideas and some answers*](https://www.fisme.science.uu.nl/woudschotennatuurkunde/verslagen/Vrsl2014/werkgroepen/wg_20/wnd_2014_verslag_wg%2020%20verslag%20Featonby.pdf) was written for the 2014 Woudschoten physics teaching conference in the Netherlands. Where a credit gives a number, it's the number in his handout. I ***highly*** recommend his work: he often has a piece on something similar at the end of *Physics Education*, and he explains the approach in [*Science in School*](https://scienceinschool.org/article/2007/whathappens/). I've rewritten and regrouped them here, added others, and finished with a set of bar tricks.
 
-## The demonstrations
+For more, try *The Resourceful Physics Teacher* by Keith Gibbs, a book I think ought to be required reading on any teacher training programme, and the [Caltech Physics Demonstration Archive](https://physicsdemos.caltech.edu/).
+
+## How much is in there?
 
 ### Two martini glasses
 
-**Setup:** Fill two martini glasses to 1/2 their volume full of water or any other liquid. They will look 3/4 full.
+**Set-up:** Half-fill two cone-shaped martini glasses. Measure it out, so each really does hold half its volume.
 
-**Question:** What will happen when one is emptied into the other?
+**Place your bets:** Both look about three quarters full. If I pour one into the other, how much ends up on the table?
 
-**Answer:** The glass fills exactly to its full height - a very surprising lesson in shape and volume.
+**What happens:** None. They fill one glass exactly.
+
+**Why:** Most of a cone's volume is near the rim. Half the volume reaches about 80% of the way up, because $0.5^{1/3} \approx 0.79$. It's also a good reason to be suspicious of a cocktail that isn't quite full.
 
 ![A cone half full by volume is filled to about 80% of its height.](images/martini-glasses.png){fig-align="center" width="55%" fig-alt="Two cone-shaped glasses each holding half their volume; the liquid reaches about four fifths of the way up. Poured together they fill one glass exactly."}
 
-### Filling or Spilling Bottles
+**Idea from:** David Featonby, [*What happens next...?*](https://www.fisme.science.uu.nl/woudschotennatuurkunde/verslagen/Vrsl2014/werkgroepen/wg_20/wnd_2014_verslag_wg%2020%20verslag%20Featonby.pdf), no. 1.
 
-**Setup:** Take a selection of bottles and/or beakers. Fill one of them.
+### Which bottle holds the most?
 
-**Question:** Will the liquid fill or spill from the others?
+**Set-up:** Collect five or six bottles and jars of very different shapes. Peel off any labels that give the volume away.
 
-**Discussion:** This can lead to a conversation about packaging and bottle shapes that make one think they’re getting more or less volume than is actually there.
+**Place your bets:** Put them in order, from smallest to largest.
 
-### Floating Orange
+**What happens:** Hardly anyone gets it right. Fill the "biggest" one with water and pour it into its neighbours to show who was fooled.
 
-**Setup:** Float an orange in water.
+**Why:** We judge size by height, and forget that a small change in width counts twice. Packaging designers don't forget. Ask students to bring in the most misleading bottle they can find.
 
-**Question:** What happens once it is peeled?
+**Idea from:** David Featonby, [*What happens next...?*](https://www.fisme.science.uu.nl/woudschotennatuurkunde/verslagen/Vrsl2014/werkgroepen/wg_20/wnd_2014_verslag_wg%2020%20verslag%20Featonby.pdf), no. 2.
 
-**Answer:** The peeled orange sinks, it’s more dense without the aerated peel.
+### The narrow cylinder
 
-### Floating Various Fruits
+**Set-up:** Take two measuring cylinders, one twice as wide as the other. Put a couple of centimetres of water in the wide one and mark the level.
 
-**Setup:** Float different fruits (lemon, lime, apple).
+**Place your bets:** How high will the same water come in the narrow one?
 
-**Observation:** Apples float and lemons float (thick skin, more pith), but limes sink (thin skin, little pith).
+**What happens:** Four times as high. The popular answer is twice.
 
-### Floating Egg in Saltwater
+**Why:** Half the diameter means a quarter of the area. Make sure the narrow cylinder is tall enough before you start pouring.
 
-**Setup:** Float an egg in water.
+**Idea from:** David Featonby, [*What happens next...?*](https://www.fisme.science.uu.nl/woudschotennatuurkunde/verslagen/Vrsl2014/werkgroepen/wg_20/wnd_2014_verslag_wg%2020%20verslag%20Featonby.pdf), no. 59.
 
-**Question:** What happens when a large amount of salt is dissolved in the water?
+### How many times does the coin turn?
 
-**Answer:** The egg floats in the salty water. The salt water is more dense. Compare with floating in the Dead Sea.
+**Set-up:** Put two identical coins side by side with the heads the right way up. Hold one still, and roll the other all the way round its edge without slipping.
 
-### Floating Coke vs. Diet Coke
+**Place your bets:** The two edges are the same length. So how many times does the moving coin rotate on its way round?
 
-**Setup:** Take new, unopened cans of Coke and Diet Coke. Float them in a large tank of cold water.
+**What happens:** Twice. The head is already upright again when it's only half way.
 
-**Question:** What will happen?
+**Why:** Rolling along a straight line of that length would give one turn. Going round a circle gives it one more. For the same reason the Earth spins about 366 times in a 365-day year, once more than the number of sunrises.
 
-**Answer:** The Diet Coke floats higher, the sugar in the non-diet version increases the density.
+**Idea from:** David Featonby and Rute Oliveira, [*Money Matters: Simple Science Experiments*](https://www.science-on-stage.eu/material/money-matters-simple-science-experiments) (Science on Stage), 6.2.
 
-### Cartesian Diver
+## Balance
 
-**Setup:** An individual sauce packet is balanced with paperclips so that it just floats in a 2L pop bottle filled with water. Screw the top on and squeeze the bottle.
+### The broom that finds its own middle
 
-**Question:** What happens?
+**Set-up:** Rest a broom handle across your two index fingers, one near an end and the other about a quarter of the way in. Slowly bring your fingers together.
 
-**Answer:** The diver sinks - Squeezing the bottle compresses the pocket of air in the packet, thereby increasing the density.
+**Place your bets:** It's lopsided, so which side will it fall off?
 
-![Squeeze the bottle and the diver sinks.](images/cartesian-diver.png){fig-align="center" width="45%" fig-alt="A sauce packet floating at the top of a bottle, and the same packet at the bottom when the bottle is squeezed."}
+**What happens:** It doesn't. Your fingers take turns to slide and meet exactly under the centre of mass, however hard you try to cheat.
 
-### Dancing Sultanas in Lemonade
+**Why:** The finger nearer the centre of mass carries more of the weight, so it has more friction and stops. The other one slides in until it's the nearer one, and they swap.
 
-**Setup:** Use a cheap, fizzy lemonade. Drop sultanas in it.
+**Idea from:** David Featonby, [*What happens next...?*](https://www.fisme.science.uu.nl/woudschotennatuurkunde/verslagen/Vrsl2014/werkgroepen/wg_20/wnd_2014_verslag_wg%2020%20verslag%20Featonby.pdf), no. 26.
 
-**Observation:** They sink, then bubbles form on their surface making them rise, the bubbles pop at the surface, and they sink again. The cycle repeats.
+### The broom with a weight on
 
-### Grapes in Lemonade
+**Set-up:** Do the same again, but tape a bag of sand or a 1 kg mass to one end of the handle.
 
-**Setup:** Drop a peeled and an unpeeled grape into lemonade.
+**Place your bets:** Where will your fingers meet now? Get someone to mark the spot with chalk first.
 
-**Observation:** The peeled grape stays at the bottom; the unpeeled grape rises and falls - the surface acts as nucleation sites for the formation of bubbles.
+**What happens:** They meet at the new balance point, a long way towards the heavy end. Once they're together you can hold the whole thing up on one finger.
 
-### Burning Tea Bag
+**Why:** Nothing about the method cares where the centre of mass is. It always finds it.
 
-**Setup:** Use a cylindrical teabag. Unfold, remove the staple, empty its contents. Stand the bag on its end (square-based cylinder).
+**Idea from:** David Featonby, [*What happens next...?*](https://www.fisme.science.uu.nl/woudschotennatuurkunde/verslagen/Vrsl2014/werkgroepen/wg_20/wnd_2014_verslag_wg%2020%20verslag%20Featonby.pdf), no. 27.
 
-**Question:** What happens when it’s set on fire?
+### Which ruler topples first?
 
-**Answer:** The tea bag burns down to the bottom, then the final ashes rise up with the convection currents established by the small fire.
+**Set-up:** Stand two metre rules side by side with their bottom ends against a wall or a bench stop. One has a lump of heavy putty stuck at the top, and the other has the same lump half way up. Lean both at the same angle and let go together.
 
-### Three Candles
+**Place your bets:** Which one hits the bench first?
 
-**Setup:** Arrange 3 candles of different lengths so they fit inside an inverted glass jar. Light them (tallest first), then invert the jar.
+**What happens:** The one with the lump in the middle. Most people back the top-heavy one.
 
-**Question:** Which candle goes out first?
+**Why:** Moving the lump to the top doubles its turning effect, but makes it four times as hard to turn. That's why it's easier to balance a broom on your hand with the heavy end up: it topples more slowly and gives you time to react.
 
-**Answer:** The tallest candle goes out first. Though Carbon dioxide is heavy, *hot* carbon dioxide is less dense than air and displaces the air and oxygen.
+**Idea from:** David Featonby, [*What happens next...?*](https://www.fisme.science.uu.nl/woudschotennatuurkunde/verslagen/Vrsl2014/werkgroepen/wg_20/wnd_2014_verslag_wg%2020%20verslag%20Featonby.pdf), no. 24.
 
-### Inertia with a Toy Truck
+### Does extra weight make it fall faster?
 
-**Setup:** Place an egg on top of a toy truck. Push the truck against a barrier so it stops suddenly.
+**Set-up:** Now race a plain metre rule against the one with the lump half way up.
 
-**Question:** What happens to the egg?
+**Place your bets:** All objects fall at the same rate, so surely this is a dead heat?
 
-**Answer:** It keeps moving forward if not secured - Newton’s first law.
+**What happens:** The weighted rule wins, though not by much, so film it in slow motion.
 
-### Spinning Eggs
+**Why:** A toppling ruler isn't in free fall. A plain ruler behaves as if all its mass were two thirds of the way up. Adding mass at the half-way point brings that down a little, and the lower it is, the quicker it topples.
 
-**Setup:** Spin a hardboiled egg and a raw egg horizontally on a table. Touch each to stop it, then release.
-
-**Observation:** The hardboiled egg stops; the raw egg restarts spinning due to the fluid inside continuing to rotate and dragging on the inside of the shell.
-
-### Tablecloth Trick
-
-**Setup:** Pull a cloth away sharply from under crockery and a teapot on a table.
-
-**Question:** Will the objects stay put?
-
-**Answer:** Yes, they stay put if the cloth is pulled quickly -due to their inertia.
-
-### Lifting a 1kg Mass with Rope on a Cylinder
-
-**Setup:** Tie a 1kg mass (or tin of beans) to thick string. Wrap the string a few times around a rolling pin (or wine bottle).
-
-**Question:** What happens when the rod is lifted?
-
-**Answer:** A few turns of rope hold the mass without slipping - this leads onto the next one beautifully…
-
-### The Falling Cup
-
-**Setup:** About 1m of string is placed over a pencil with a china cup at one end, close to the pencil. The other longer end is tied to a cork. The string is held just below horizontal.
-
-**Question:** Will the cup reach the ground when released?
-
-**Answer:** It stops before it reaches the ground, if the string is measured just right. Conservation of angular momentum causes the cork to increase in angular velocity as the string shortens. The increased velocity causes the cork to wrap the string round the pencil and thereby provide the friction to slow and stop the cup’s descent.
-
-![The falling cup: the cork whips round the pencil and stops the cup.](images/falling-cup.png){fig-align="center" width="55%" fig-alt="A string over a horizontal pencil with a cup on the short end and a cork on the long end held horizontally; when released the cork wraps the string round the pencil."}
-
-### Ball Drop Test
-
-**Setup:** Drop a table tennis ball and a golf ball.
-
-**Question:** Which hits the ground first?
-
-**Answer:** Both at the same time. Unless you drop them from high enough that the lower terminal velocity of the table-tennis ball can come into play.
-
-### Coin and Paper Drop
-
-Drop separately, then drop with paper side-on and next to coin, finally drop with coin on top of paper, but close.
-
-**Observations:**
-
-a) Coin lands first - it has a higher terminal velocity.
-
-b) Both land together, if paper continues to fall edge-on.
-
-c) Coin first, paper slips off.
-
-### Water Jet in Free Fall
-
-**Setup:** A plastic bottle with a hole, water issuing from it. Throw it in the air.
-
-**Observation:** The jet stops in mid-air because the water and the bottle are falling together.
-
-### Straw in a Sealed Bottle
-
-**Setup:** A plastic bottle with a screw top, a vertical straw. Blow air in so the liquid rises in the straw.
-
-**Question:** What happens when you jump off a chair holding the bottle?
-
-**Answer:** The water shoots out of the straw. The weight of the water is no longer balanced by the force from the compressed air in the bottle so the water is propelled out of the straw.
-
-### Groan Tube Drop
-
-**Setup:** Drop a groan tube vertically and catch it.
-
-**Observation:** It stops groaning as it falls, then restarts when caught because the tube and the “groan” part fall together - just how weightlessness in orbit works.
-
-### Slinky Spring Drop
-
-**Setup:** Hold a slinky vertically and drop it. Observe the lowest part. 
-
-**Observation:** The lowest link remains stationary for a moment. The centre of mass of the slinky falls at g but the ends are being drawn into the CoM - the top falls faster!
-
-### Tennis Ball on a Basketball
-
-**Setup:** Place a tennis ball on top of a basketball and drop both together.
-
-**Observation:** The tennis ball rebounds very high - The basket ball bounces and meets the tennis ball as it’s still falling so the second collision happens at twice the velocity. The basket ball transfers energy to the tennis ball and it appears to shoot into the air. There’s a great toy that makes use of this called the “Astroblaster”. The analysis is a great Y12 momentum piece.
-
-### Two Metre Rules with Weights
-
-**Setup:** One metre rule has a heavy weight at the upper end, another at the centre. Hold both at the same angle and drop.
-
-**Question:** Which reaches the ground first?
-
-**Answer:** The one with the weight at the centre reaches first. The lower the centre of mass, the faster the rule topples. See the next one too.
-
-### Comparing Weighted and Unweighted Rules
-
-**Setup:** Again let two rods fall together, one with a weight at the centre, the other with no extra weight.
-
-**Question:** Which reaches the ground first?
-
-**Answer:** The one with the weight at the centre, but it's close. A plain rule topples as if all its mass were two thirds of the way up, so adding a weight at the halfway point speeds it up a little.
-
-### Broom Handle on Fingers
-
-**Setup:** Rest a broom handle horizontally on your fingers, one finger about 1/4 along its length, the other near the opposite end. Move your fingers toward the centre.
-
-**Observation:** They meet at the centre of mass - the friction is linked to the reaction force, which is smaller in one contact point if it is further from the centre of mass.
-
-### Shifting the Centre of Mass
-
-**Setup:** Repeat the broom handle demo above, but tie a weight to one end of the broom handle.
-
-**Observation:** Fingers now meet at the new centre of mass.
-
-### Throwing a Raw Egg at a Sheet
-
-**Setup:** A vertical sheet is held by two people, with a lip at the bottom to catch bits. Throw a raw egg hard at the sheet.
-
-**Question:** Will the egg break?
-
-**Answer:** No, if you hit the sheet. The egg decelerates too gently.
-
-### Spinning a Cadbury’s Cream Egg
-
-**Setup:** Spin it fast horizontally on a rough surface.
-
-**Observation:** It rises up onto one end as it spins, similar to a “tippe top”. see ([Why does a spinning egg rise? - IOPscience](https://iopscience.iop.org/article/10.1088/1361-6404/aa997b))
-
-### Newspaper and Thin Wood Snap
-
-**Setup:** Place a sheet of newspaper on a table covering a half-metre length of thin wood, with one end protruding. Strike the protruding end sharply.
-
-**Observation:** The wood snaps if it’s thin enough and the strike is hard enough. The force required to change the momentum of the air above the paper is significant. Compare $F=ma$ and $F=\Delta mv/t$.
-
-### Blowing Between Paper Strips
-
-**Setup:** Hold two strips of paper vertically at top and bottom. Blow between them.
-
-**Observation:** They move together. The faster moving air is at a lower pressure - the net movement reduces the number of collisions per second on the paper. (Students can find this very conceptually challenging - there are some great videos that animate and explain it well)
-
-### Newton’s Cradle Variations
-
-**Question:** What happens when a piece of metal is placed between stationary balls? Or when one end is struck with a small hammer heavier than all the balls?
-
-**Answer:** If the hammer’s mass is greater, all the balls move.
-
-### Newton’s Cradle with Bowling Balls
-
-**Setup:** Use “spent” bowling balls, e.g., 3 × 6 lb balls plus assorted heavier ones. Roll an 8 lb ball into the three 6 lb ones, etc.
-
-**Observation:** A single 6 lb ball moves away with the 8 lb ball; two move with the 12 and 14 lb ones.
-
-### Waddling Animal on a Slope
-
-**Question:** What happens to the animal’s speed if an extra mass is added? Does placement matter?
-
-**Answer:** Yes, it matters. You can speed it up or slow it down depending on where you place the mass.
-
-### Wine Glass and Cork
-
-**Setup:** Half a cork inside a wine glass. Blow sharply over the top.
-
-**Observation:** The cork jumps out. This is another Bernoulli/Venturi demo.
-
-### Soap-Powered Boat
-
-**Setup:** Shape half a lolly stick into a boat hull. Place it in still water. Drop grains of soap powder on the stern.
-
-**Observation:** The “boat” chugs forward across the water. The soap reduces the surface tension on the rear of the vessel.
-
-### Cocktail Sticks and Soap
-
-**Setup:** Arrange 5–6 cocktail sticks in a circle like radii. Touch the centre with absorbent paper, then touch it with soap.
-
-**Observation:** They move inwards first as a little water is absorbed causing the shift in the surface layer, then outwards, as the soap causes the surface tension to lessen and equilibrium to occur at wider radius.
-
-### Knees Bend Against a Wall
-
-**Setup:** Stand with heels against a vertical wall. Try to bend down.
-
-**Observation:** You fall over - your centre of gravity moves forward.
-
-### Breaking a Suspended Tin of Beans
-
-**Setup:** Tie thread around a tin of beans (one thread on top, one below). Suspend it from the upper thread. Pull the lower thread sharply.
-
-**Observation:** The lower thread breaks if pulled quickly. The upper if pulled slowly - Great demo for demonstrating the importance of time in acceleration.
-
-![Pull slowly and the top thread breaks; pull sharply and the bottom thread breaks.](images/tin-two-threads.png){fig-align="center" width="55%" fig-alt="A tin hanging from a thread, with a second thread tied below it; a sharp pull breaks the lower thread, a slow pull breaks the upper one."}
-
-### Burning a Candle at Both Ends
-
-**Setup:** Put a needle through the centre of a long candle. Shave both ends. Balance it, then light both ends.
-
-**Observation:** It rocks up and down like a seesaw - a lovely little moments demo.
-
-### Mirror Writing (TOM, DICK, HARRY)
-
-**Setup:** Write the names under a mirror. Observe their reflection.
-
-**Observation:** Only “DICK” seems unaltered. Obviously just a trick of shape but surprising how much confusion it causes. A nice one to add to the “how does the mirror know” meme reposts. ([How Can A Mirror See An Object That Is Hidden By A Piece Of Paper? | IFLScience](https://www.iflscience.com/how-can-a-mirror-see-an-object-that-is-hidden-by-a-piece-of-paper-68363))
-
-### The Big Circuit
-
-**Setup:** Arrange a circuit so wires run from a power pack to the back of the room to a bulb, and return.
-
-**Question:** Does the bulb come on immediately when switched on?
-
-**Answer:** Yes, despite the long wires. The filament heating is the main delay, but electrically it’s almost instantaneous. There’s potential here to expand into calculating just how long it would take if the wires went round the Earth. Some interesting comparisons with high frequency trading and where to build the computer that’s making the purchase and sale requests.
-
-### Whacking a Suspended Broom Handle
-
-**Setup:** Suspend a broom handle horizontally by two thin threads at its ends. Whack the centre with another broom handle.
-
-**Question:** Which breaks: one thread, two threads, or the handle?
-
-**Answer:** Another lovely inertia demo this - It’s the broom handle that breaks, if hit hard enough. Beware of fragments.
-
-### Ice Blocks on Different Surfaces
-
-**Setup:** Place identical ice blocks on a plastic box (warm to touch) and an upturned thick frying pan (cold to touch).
-
-**Question:** Will one melt faster?
-
-**Observation:** Ice on the metal melts very quickly, within a minute or so thanks to the thermal conductivity.
-
-### Neodymium Magnet on a Japanese Yen
-
-**Setup:** Place a medium-sized neodymium magnet on top of a few yen coins.
-
-**Question:** What happens if you lift the magnet quickly?
-
-**Answer:** The yen are lifted along with the magnet. - A great Lenz’s law demo.
-
-### Suspended Yen on a Thread
-
-**Setup:** Stick a thread to a yen coin and suspend it. Move a neodymium magnet toward the yen.
-
-**Observation:** The yen moves away. Lenz’s law again
-
-### Floating a Yen on Water
-
-**Setup:** “Float” a yen on still water using surface tension. Add drops of water to the top of the coin till it sinks will allow the surface tension to be measured. a drop of soap added will lessen the surface tension and the coin immediately sinks
-
-### Two Test Tubes
-
-**Setup:** Obtain two test tubes, one just fitting inside the other. Fill the larger with water, float the smaller inside, then invert them.
-
-**Observation:** The smaller tube rises.
-
-### Glass Rod vs. Aluminium Foil Rod Near Magnet
-
-**Setup:** Suspend a small glass rod (3cm) and a rolled foil rod on threads. Hold them beside a strong neodymium magnet.
-
-**Observation:** The glass rod orients at right angles to the magnetic field, while the aluminium foil rod lines up along the field lines.
-
-### Magnet Rolling on a Slope in N–S Direction
-
-**Question:** What happens when a small but strong cylindrical magnet is rolled down a gentle slope north-to-south?
-
-**Answer:** The path is not straight; it curves in a circular arc(!)
-
-### “Eclipse of Mars” Afterimage
-
-**Setup:** Stare at a red disc for 20+ seconds (projected on a screen).
-
-**Observation:** When you look away or the disc is reduced, it appears with a cyan border - afterimage effect.
-
-### Barbeque Skewers Through a Water-Filled Bag
-
-**Setup:** Fill a plastic bag with water and carefully push barbeque skewers or a sharp pencil through it.
-
-**Observation:** It self-seals, so water doesn’t leak. Great trick over someone’s head!
-
-### Elastic Band Temperature
-
-**Setup:** Take an elastic band. Feel its temperature, then stretch and hold it.
-
-**Observation:** The stretched rubber is warm. After a while, let it retract; it cools. Great demo to use when talking about material structure.
-
-### Two Balloons Connected
-
-**Setup:** Inflate two identical balloons, one fairly large, the other just started. Connect them via tubing with taps/clips and a T-piece.
-
-**Question:** When air flows, does the big balloon inflate the small one or vice versa?
-
-**Answer:** The small balloon blows up the bigger one - counterintuitive until you consider the behaviour of a balloon when you’re trying to blow it up. It comes down to force per unit area on the inner surface and how this balances, or not, with the tension in the material surface of the latex.
-
-### Blowing Up Balloons Simultaneously
-
-**Setup:** Connect two balloons to a tube and T-piece. Attempt to inflate them at the same time.
-
-**Observation:** Usually one balloon inflates more; the other remains small for the same reasons as above.
-
-### Floating Beaker in a Bottle
-
-**Setup:** Float a beaker containing a weighty object in a 2L lemonade bottle of water. Then remove the weight and place it in the bottle.
-
-**Observation:** The water level falls when the weight is placed separately.
-
-### Removing a Sealed Glass Jar from a “Boat”
-
-**Setup:** Float a boat with an empty sealed jar in a bowl of water. Then remove the jar and float it separately beside the boat.
-
-**Observation:** No change in water level.
-
-### Paper Clip on Thread Near a Magnet
-
-**Setup:** Lower a paper clip on a thread toward a strong magnet.
-
-**Observation:** It spins one way when lowered, another when raised.
-
-### Measuring Cylinders of Different Diameters
-
-**Setup:** Two measuring cylinders, one with twice the diameter of the other. Pour a certain volume from the larger into the smaller.
-
-**Question:** How high will the liquid be in the smaller cylinder?
-
-**Answer:** 4 times higher, if diameter ratio is 2:1. - Great for pointing out the use of ratio and fractions even in qualitative questions.
-
-### Balancing Tin Cans on a Metre Rule
-
-**Setup:** Fix two tin cans to a metre rule so it balances horizontally.
-
-**Question:** What happens when you lower your finger into one of the cans of water?
-
-**Answer:** That side goes down, even if you don't touch the can. The water pushes up on your finger, so your finger pushes down on the water.
-
-![Dip a finger in and that side goes down.](images/finger-in-can.png){fig-align="center" width="68%" fig-alt="A rule balanced on a pivot with a can of water at each end; the side with a finger in the water has tipped down."}
-
-### Dropping Paper and Book
-
-**Setup:** Drop a small piece of paper and a larger book separately. Then drop them simultaneously with the paper (a) just below the book and (b) on top of the book.
-
-**Question:** What happens?
-
-**Answer:** Separately, the paper flutters down well after the book. Together, they land at the same time: underneath, the paper is pushed along by the book, and on top, the book keeps the air off it.
-
-### Ball in a Whirled Bucket
-
-**Setup:** Use a clear polythene bucket part-filled with water. Float a ball on the surface. Whirl the bucket in a vertical circle.
-
-**Question:** Does the ball stay on the surface or “sink” during the rotation?
-
-**Answer:** It stays on the surface, floating at the same depth. The ball and the water need the same acceleration, so the upthrust changes in step with the ball's apparent weight.
-
-### Floating Orange in a Beaker on Scales
-
-**Setup:** Balance a beaker of water on scales with an orange beside it.
-
-**Question:** What happens to the reading if the orange is then placed in the water to float?
-
-**Answer:** Nothing. The scales are still holding up the same beaker, water and orange (as long as none of the water spills).
-
-### Elastic Collision with Bowling Balls
-
-**Setup:** Place one bowling ball on rails. Roll another into it. The collision is nearly elastic.
-
-**Question:** What happens to the first ball?
-
-**Answer:** It starts rotating and follows the second ball.
-
-### Magnet Falling in Copper Pipe
-
-**Setup:** Compare a magnet falling down a copper pipe vs. wooden dowel. 
-
-**Observation:** The magnet’s fall is slower (eddy currents), while the wood just drops.
-
-### Candle in Water
-
-**Setup:** Place a candle in a beaker, fill with water just up to the top of the candle without wetting the wick. Light it.
-
-**Observation:** The candle continues to burn down into the wax, creating a wall that keeps water out.
-
-### Vanishing test-tubes
-
-**Setup:** Place a small test-tube inside a large beaker. Fill the beaker with baby oil to above the level of the top of the test-tube and it will appear to vanish due to the refractive index matching. I like to set this up beforehand and call it a glass restorative. It’s an easy sleight of hand to lower a broken testtube into the vessel and retrieve the intact one. Done with a bit of style this can really cause a headache to your students.
-
-### Balancing a coin on a £5
-
-**Setup:** You need a reasonably new banknote and a coin.
-
-Challenge the students to balance the coin on the edge of the note without folding it. It’s almost impossible, but if you have steady hands you can gently bend the note, enough to easily balance the coin, and then straighten out the note. Similar to the broomstick on finger trick, the coin will balance itself.
+**Idea from:** David Featonby, [*What happens next...?*](https://www.fisme.science.uu.nl/woudschotennatuurkunde/verslagen/Vrsl2014/werkgroepen/wg_20/wnd_2014_verslag_wg%2020%20verslag%20Featonby.pdf), no. 25.
 
 ### The freefall paradox
 
-Arrange a ball and cup on a stick as shown in the diagram. With the right placement, and if the cup isn’t too tall, the ball will land in the cup every time the apparatus is allowed to fall.
+**Set-up:** Hinge a long stick at one end. Rest a ball on a small tee at the free end, fix a cup to the stick a little closer to the hinge, and prop the stick up at an angle of about 30°. Then knock the prop away.
+
+**Place your bets:** Everything falls with the same acceleration, so will the ball stay above the end of the stick?
+
+**What happens:** The stick drops away from underneath it, and the ball lands in the cup. With the right placing, and a cup that isn't too tall, it works every time.
+
+**Why:** Only the stick's centre of mass is limited by gravity. The free end is a long way from the hinge, so it can accelerate faster than $g$. The ball can't.
 
 ![The freefall paradox: the end of the stick falls faster than g, so the ball drops into the cup.](images/freefall-paradox.png){fig-align="center" width="55%" fig-alt="A stick hinged at one end and propped up at an angle; a ball rests on the free end and a cup is fixed to the stick a little nearer the hinge. When the prop is removed the ball lands in the cup."}
+
+**Idea from:** a classic lecture demonstration; see [Harvard Natural Sciences Lecture Demonstrations, "Falling Faster than g"](https://sciencedemonstrations.fas.harvard.edu/presentations/falling-faster-g).
+
+### You can't pick that up
+
+**Set-up:** Ask a student to stand with their heels and back against a wall. Put a £10 note on the floor about 30 cm in front of their toes.
+
+**Place your bets:** You can keep it if you can pick it up without moving your feet or bending your knees.
+
+**What happens:** Your money is safe.
+
+**Why:** When you bend forward, your bottom normally goes backwards to keep your centre of mass over your feet. The wall won't let it. Stand ready to catch them, because the determined ones do topple.
+
+**Idea from:** David Featonby, [*What happens next...?*](https://www.fisme.science.uu.nl/woudschotennatuurkunde/verslagen/Vrsl2014/werkgroepen/wg_20/wnd_2014_verslag_wg%2020%20verslag%20Featonby.pdf), no. 38.
+
+### Put your finger in the water
+
+**Set-up:** Balance a metre rule on a pivot with a can of water at each end. Get it level.
+
+**Place your bets:** I'm going to dip a finger into one can, without touching the can itself. Does that end go up, go down, or stay where it is?
+
+**What happens:** It goes down.
+
+**Why:** The water pushes up on your finger, so your finger pushes down on the water with the same force. A quick way to say it is that the water gets deeper, so it presses harder on the bottom of the can.
+
+![Dip a finger in and that side goes down.](images/finger-in-can.png){fig-align="center" width="68%" fig-alt="A rule balanced on a pivot with a can of water at each end; the side with a finger in the water has tipped down."}
+
+**Idea from:** David Featonby, [*What happens next...?*](https://www.fisme.science.uu.nl/woudschotennatuurkunde/verslagen/Vrsl2014/werkgroepen/wg_20/wnd_2014_verslag_wg%2020%20verslag%20Featonby.pdf), no. 60.
+
+### The candle see-saw
+
+**Set-up:** Push a needle sideways through the middle of a long candle, trim both ends to show some wick, and rest the needle across two glasses. Once it balances, light both ends.
+
+**Place your bets:** Will it burn evenly and stay level?
+
+**What happens:** It starts to rock, and the swings build up until it's going like a playground see-saw.
+
+**Why:** The lower end has its flame licking up the wax, so it melts and drips faster. That makes it the lighter end, so it swings up, and the other end takes its turn. Put a tray underneath to catch the drips.
+
+**Idea from:** David Featonby, [*What happens next...?*](https://www.fisme.science.uu.nl/woudschotennatuurkunde/verslagen/Vrsl2014/werkgroepen/wg_20/wnd_2014_verslag_wg%2020%20verslag%20Featonby.pdf), no. 39.
+
+### The waddler
+
+**Set-up:** Find one of those wooden animals that waddle down a slope by themselves, and time it over half a metre. Then stick a blob of putty on it.
+
+**Place your bets:** Will the heavier animal be faster or slower?
+
+**What happens:** Either, depending on where you put the blob. In some places it stops altogether.
+
+**Why:** It isn't rolling or sliding; it's rocking from foot to foot, and it can only step as fast as it rocks. Moving the centre of mass changes the timing of the rocking. That makes it a lovely open-ended investigation.
+
+**Idea from:** David Featonby, [*What happens next...?*](https://www.fisme.science.uu.nl/woudschotennatuurkunde/verslagen/Vrsl2014/werkgroepen/wg_20/wnd_2014_verslag_wg%2020%20verslag%20Featonby.pdf), no. 34.
+
+### A coin on the edge of a banknote
+
+**Set-up:** You need a fairly new £5 note and a coin.
+
+**Place your bets:** Can anyone balance the coin on the thin edge of the note, without folding the note?
+
+**What happens:** It looks impossible. So fold the note a little, balance the coin on the point of the V, then very gently pull the note straight. The coin stays there.
+
+**Why:** It's the broom handle again. As the note straightens, friction keeps shuffling the coin so that its centre of mass stays above the edge. You need steady hands and no draughts.
+
+**Idea from:** Joe Rowing.
+
+## Things that would rather stay put
+
+### The egg on the truck
+
+**Set-up:** Sit an egg on top of a toy truck and push the truck gently into a brick.
+
+**Place your bets:** The egg never touches the brick. So what pushes it?
+
+**What happens:** The truck stops and the egg sails on over the brick. Have a tray of sand ready, or use a hard-boiled one.
+
+**Why:** Nothing pushes it, and that's the surprise. It was already moving, and there wasn't enough friction to stop it. Now ask what a seat belt is for.
+
+**Idea from:** David Featonby, [*What happens next...?*](https://www.fisme.science.uu.nl/woudschotennatuurkunde/verslagen/Vrsl2014/werkgroepen/wg_20/wnd_2014_verslag_wg%2020%20verslag%20Featonby.pdf), no. 12.
+
+### The tablecloth
+
+**Set-up:** Lay a smooth, hemless cloth near the edge of a table and set out some crockery, with water in the cups if you're feeling brave. Pull the cloth sharply, downwards over the edge.
+
+**Place your bets:** How much of it will I have to pay for?
+
+**What happens:** Everything stays where it was.
+
+**Why:** There *is* friction on the crockery, but it only acts for a few hundredths of a second, so the plates hardly get moving before they're back on the table. Heavy crockery on a silky cloth is best. Practise with plastic.
+
+**Idea from:** David Featonby, [*What happens next...?*](https://www.fisme.science.uu.nl/woudschotennatuurkunde/verslagen/Vrsl2014/werkgroepen/wg_20/wnd_2014_verslag_wg%2020%20verslag%20Featonby.pdf), no. 14.
+
+### Which thread breaks?
+
+**Set-up:** Hang a tin of beans from a cotton thread, and tie a second piece of the same thread underneath it. You're going to pull on the bottom thread.
+
+**Place your bets:** Which thread will snap: the top one or the bottom one?
+
+**What happens:** Whichever you like. Pull slowly and the top one goes. Jerk it and the bottom one goes.
+
+**Why:** In a slow pull, the top thread carries your pull *and* the beans, so it reaches its limit first. In a sharp tug, the tin is too massive to get moving in time, so the top thread never finds out you pulled. Win a bet, then win the opposite one. Keep your feet out of the way.
+
+![Pull slowly and the top thread breaks; pull sharply and the bottom thread breaks.](images/tin-two-threads.png){fig-align="center" width="55%" fig-alt="A tin hanging from a thread, with a second thread tied below it; a sharp pull breaks the lower thread, a slow pull breaks the upper one."}
+
+**Idea from:** David Featonby, [*What happens next...?*](https://www.fisme.science.uu.nl/woudschotennatuurkunde/verslagen/Vrsl2014/werkgroepen/wg_20/wnd_2014_verslag_wg%2020%20verslag%20Featonby.pdf), no. 38.
+
+### Break the stick, not the thread
+
+**Set-up:** Hang an old broom handle level from two loops of cotton thread, one at each end. Hit it hard in the middle with a metal bar.
+
+**Place your bets:** Which goes first: one thread, both threads, or the stick?
+
+**What happens:** If you hit it hard enough, the stick breaks and the threads are fine.
+
+**Why:** The middle of the stick is knocked down before the ends have had time to follow. The threads are never stretched. Try one gentle hit first, to show that then it *is* the threads that go. Goggles on, and keep the class well back from the bits.
+
+**Idea from:** David Featonby, [*What happens next...?*](https://www.fisme.science.uu.nl/woudschotennatuurkunde/verslagen/Vrsl2014/werkgroepen/wg_20/wnd_2014_verslag_wg%2020%20verslag%20Featonby.pdf), no. 43.
+
+### Karate with a newspaper
+
+**Set-up:** Lay a thin strip of wood on the bench with about a third sticking out over the edge. Cover the rest with one sheet of newspaper, smoothed flat. Bring a stick down hard on the bit that sticks out.
+
+**Place your bets:** Will a single sheet of paper hold the wood down?
+
+**What happens:** The wood snaps and the paper isn't even torn. Press slowly instead, and the paper just lifts.
+
+**Why:** The usual explanation is that air pressure on the paper pins the wood down. It's a nice story, but Héctor Riveros tested it. He used spacers to let air in underneath, and the wood still broke; it broke with no paper at all if the blow was fast enough. It's mostly inertia. Let the class design the test before you tell them. Wear eye protection.
+
+**Idea from:** David Featonby, [*What happens next...?*](https://www.fisme.science.uu.nl/woudschotennatuurkunde/verslagen/Vrsl2014/werkgroepen/wg_20/wnd_2014_verslag_wg%2020%20verslag%20Featonby.pdf), no. 30; the test is from Héctor G. Riveros, ["Popular Explanations of Physical Phenomena"](https://files.eric.ed.gov/fulltext/EJ1052002.pdf), *European Journal of Physics Education* 3(2), 52 (2012).
+
+### Throw an egg as hard as you can
+
+**Set-up:** Two students hold up a bed sheet, with the bottom edge turned up to make a gutter. Someone with a good arm throws a raw egg at it.
+
+**Place your bets:** How hard do you have to throw it to break it?
+
+**What happens:** You can't. As long as it hits the sheet, and lands in the gutter rather than on the floor, the egg survives.
+
+**Why:** The sheet gives way, so the egg takes a long time to stop and the force on it stays small. It's a car's crumple zone, or the way you draw your hands back to catch a cricket ball. The danger is a bad aim, not a hard throw.
+
+**Idea from:** David Featonby, [*What happens next...?*](https://www.fisme.science.uu.nl/woudschotennatuurkunde/verslagen/Vrsl2014/werkgroepen/wg_20/wnd_2014_verslag_wg%2020%20verslag%20Featonby.pdf), no. 28.
+
+### A weight held up by nothing much
+
+**Set-up:** Tie a 1 kg mass to a piece of string. Wrap the string three or four times round a fixed rolling pin or a wine bottle held sideways, and hold the loose end between finger and thumb.
+
+**Place your bets:** How hard will I have to pull to stop it falling?
+
+**What happens:** Hardly at all. With enough turns, the weight of the loose string is enough.
+
+**Why:** Each turn multiplies the grip instead of adding to it, so the force you need drops very quickly. It's how one sailor can hold a ship with a rope round a bollard. This leads beautifully onto *The falling cup*.
+
+**Idea from:** David Featonby, [*What happens next...?*](https://www.fisme.science.uu.nl/woudschotennatuurkunde/verslagen/Vrsl2014/werkgroepen/wg_20/wnd_2014_verslag_wg%2020%20verslag%20Featonby.pdf), no. 15.
+
+## Falling
+
+### Golf ball against table tennis ball
+
+**Set-up:** Hold a golf ball and a table tennis ball level with each other, about a metre up. The golf ball is around 17 times heavier.
+
+**Place your bets:** Which lands first, and by how much?
+
+**What happens:** From a metre, you hear one bang. From a stairwell or a balcony, the golf ball wins easily.
+
+**Why:** Do both. The first shows that weight doesn't matter, and the second shows that air does. The lighter ball reaches its terminal velocity much sooner, but over one metre it isn't going fast enough for that to count.
+
+**Idea from:** David Featonby, [*What happens next...?*](https://www.fisme.science.uu.nl/woudschotennatuurkunde/verslagen/Vrsl2014/werkgroepen/wg_20/wnd_2014_verslag_wg%2020%20verslag%20Featonby.pdf), no. 17.
+
+### Paper that keeps up with a coin
+
+**Set-up:** Cut a paper disc a little smaller than a 2p coin. Drop them side by side. The coin wins, as everyone expects. Now lay the paper on *top* of the coin, hold the coin flat by its edges, and drop them together.
+
+**Place your bets:** Will the paper come off?
+
+**What happens:** They land together, as if they'd been glued. Put the paper *under* the coin and it slides off and flutters away, once it's slipped out from the coin.
+
+**Why:** On top, the paper rides behind the coin where there's no wind to speak of, and falls just as gravity tells it to. It's a vacuum tube experiment for 2p.
+
+**Idea from:** David Featonby, [*What happens next...?*](https://www.fisme.science.uu.nl/woudschotennatuurkunde/verslagen/Vrsl2014/werkgroepen/wg_20/wnd_2014_verslag_wg%2020%20verslag%20Featonby.pdf), no. 18.
+
+### The book and the page
+
+**Set-up:** Drop a book and a sheet of paper cut smaller than the book. Then drop them with the paper resting on top of the book. Then with the paper held flat underneath it.
+
+**Place your bets:** One vote for each of the three.
+
+**What happens:** Apart, the book wins easily. On top, the paper stays with the book all the way. Underneath, it does too.
+
+**Why:** Underneath is easy: the book pushes it. On top is the one that causes arguments, because students say the air holds it there, or that the book is sucking it down. It's simpler than that: with the air out of the way, the paper falls like everything else.
+
+**Idea from:** David Featonby, [*What happens next...?*](https://www.fisme.science.uu.nl/woudschotennatuurkunde/verslagen/Vrsl2014/werkgroepen/wg_20/wnd_2014_verslag_wg%2020%20verslag%20Featonby.pdf), no. 61.
+
+### A leak that stops in mid-air
+
+**Set-up:** Make a hole near the bottom of a plastic bottle and fill it with water, so there's a good jet coming out. Go outside, take the lid off, and throw it up in the air.
+
+**Place your bets:** When does the water stop coming out: on the way up, at the top, on the way down, or never?
+
+**What happens:** It stops the moment it leaves your hand, and doesn't start again until you catch it.
+
+**Why:** The jet is driven by the water above pressing on the water below. Once the bottle is in free fall it's all falling together, and nothing presses on anything. Most people say "on the way down", so the "on the way up" part is worth slow-motion video.
+
+**Idea from:** David Featonby, [*What happens next...?*](https://www.fisme.science.uu.nl/woudschotennatuurkunde/verslagen/Vrsl2014/werkgroepen/wg_20/wnd_2014_verslag_wg%2020%20verslag%20Featonby.pdf), no. 19.
+
+### Jump, and the straw squirts
+
+**Set-up:** Half-fill a plastic bottle, and seal a straw through the lid so that it reaches down into the water. Blow in through the straw. When you stop, water stands part-way up it. Now step off a low, sturdy chair holding the bottle upright.
+
+**Place your bets:** Will the water in the straw go up, go down, or stay put?
+
+**What happens:** It shoots up and out of the top.
+
+**Why:** The air you blew in is still squashed, and is pushing up on the water. While you stand still, the weight of the water in the straw balances that push. In free fall the water is weightless, the push wins, and you get wet.
+
+**Idea from:** David Featonby, [*What happens next...?*](https://www.fisme.science.uu.nl/woudschotennatuurkunde/verslagen/Vrsl2014/werkgroepen/wg_20/wnd_2014_verslag_wg%2020%20verslag%20Featonby.pdf), no. 20.
+
+### Drop the groan tube
+
+**Set-up:** Turn a groan tube over, and in the middle of its groan, drop it. Catch it before it hits the floor.
+
+**Place your bets:** Does the groan get faster, get higher, or just carry on?
+
+**What happens:** It goes silent, then picks up where it left off as you catch it.
+
+**Why:** The noise comes from a weight sliding down inside the tube. If the tube is falling too, the weight has nowhere to slide to. That's what being weightless in orbit means: gravity hasn't gone away, but everything is falling together.
+
+**Idea from:** David Featonby, [*What happens next...?*](https://www.fisme.science.uu.nl/woudschotennatuurkunde/verslagen/Vrsl2014/werkgroepen/wg_20/wnd_2014_verslag_wg%2020%20verslag%20Featonby.pdf), no. 21.
+
+### The Slinky that forgets to fall
+
+**Set-up:** Hold a Slinky by the top and let it hang, stretched and still. Film the bottom end in slow motion while you let go of the top.
+
+**Place your bets:** Which way does the bottom move first?
+
+**What happens:** It doesn't move at all. It hangs there in mid-air until the top crashes down onto it.
+
+**Why:** The bottom coil is held up by the stretched spring above it, and the spring is still stretched until the collapse arrives. The top makes up for it by falling faster than $g$, so the centre of mass falls exactly as it should.
+
+**Idea from:** David Featonby, [*What happens next...?*](https://www.fisme.science.uu.nl/woudschotennatuurkunde/verslagen/Vrsl2014/werkgroepen/wg_20/wnd_2014_verslag_wg%2020%20verslag%20Featonby.pdf), no. 22.
+
+### The tennis ball that goes over the roof
+
+**Set-up:** Drop a tennis ball. Drop a basketball. Neither bounces back to where it started. Now sit the tennis ball on top of the basketball and drop them together, outside.
+
+**Place your bets:** How high will the tennis ball go?
+
+**What happens:** Several times higher than you dropped it from, while the basketball hardly bounces at all.
+
+**Why:** The basketball hits the ground first and comes up to meet a tennis ball that's still on its way down, so they collide at twice the speed. For perfect balls, with the bottom one much heavier, the top one leaves at three times the speed it arrived, which would take it nine times as high. There's a toy that does this with four balls, called the Astroblaster, and the analysis makes a great Year 12 momentum lesson.
+
+**Idea from:** David Featonby, [*What happens next...?*](https://www.fisme.science.uu.nl/woudschotennatuurkunde/verslagen/Vrsl2014/werkgroepen/wg_20/wnd_2014_verslag_wg%2020%20verslag%20Featonby.pdf), no. 23.
+
+### The cup that saves itself
+
+**Set-up:** Tie a china cup to one end of about a metre of string and a cork to the other. Hang the string over a horizontal pencil with the cup up close to it, and hold the cork out to the side, just below level.
+
+**Place your bets:** The cup is far heavier than the cork. If I let go of the cork, how many pieces will there be?
+
+**What happens:** One. The cup drops, then stops dead well above the floor. (Try it over a cushion first, to get the length right.)
+
+**Why:** The cork is swinging on a string that keeps getting shorter, so it speeds up, the way a skater does by pulling in their arms. It whips round the pencil several times, and after that it's *A weight held up by nothing much*.
+
+![The falling cup: the cork whips round the pencil and stops the cup.](images/falling-cup.png){fig-align="center" width="55%" fig-alt="A string over a horizontal pencil with a cup on the short end and a cork on the long end held horizontally; when released the cork wraps the string round the pencil."}
+
+**Idea from:** David Featonby, [*What happens next...?*](https://www.fisme.science.uu.nl/woudschotennatuurkunde/verslagen/Vrsl2014/werkgroepen/wg_20/wnd_2014_verslag_wg%2020%20verslag%20Featonby.pdf), no. 16.
+
+## Collisions and spin
+
+### Hitting a Newton's cradle with a hammer
+
+**Set-up:** Everyone knows that one ball in means one ball out. So take a small hammer that's heavier than all the balls put together, and swing that into the end of the cradle.
+
+**Place your bets:** One ball? All of them? The last one, but faster?
+
+**What happens:** They all move off together.
+
+**Why:** "One in, one out" isn't a law of nature. It only works because the balls all have the same mass, so each can pass on everything it has to the next. A heavy hammer still has momentum left after the first hit, and carries on pushing. As a follow-up, wedge a small steel nut between two of the balls, and ask whether the click still gets through.
+
+**Idea from:** David Featonby, [*What happens next...?*](https://www.fisme.science.uu.nl/woudschotennatuurkunde/verslagen/Vrsl2014/werkgroepen/wg_20/wnd_2014_verslag_wg%2020%20verslag%20Featonby.pdf), no. 32.
+
+### A Newton's cradle on the floor
+
+**Set-up:** Your nearest bowling alley may give you its worn-out balls. Line up three 6 lb balls, touching, in a gutter made from two planks. Roll an 8 lb ball into the end. Then try 12 lb and 14 lb balls.
+
+**Place your bets:** How many balls will move off each time?
+
+**What happens:** The 8 lb ball sends one 6 lb ball off and trundles after it. The 12 lb and 14 lb balls send off two.
+
+**Why:** Two of the light balls add up to 12 lb. Working out how many balls have to go to conserve momentum *and* most of the kinetic energy is a nice bit of maths, and rolling makes it messier.
+
+**Idea from:** David Featonby, [*What happens next...?*](https://www.fisme.science.uu.nl/woudschotennatuurkunde/verslagen/Vrsl2014/werkgroepen/wg_20/wnd_2014_verslag_wg%2020%20verslag%20Featonby.pdf), no. 33.
+
+### The ball that sets off again
+
+**Set-up:** Put one bowling ball at rest on a pair of rails, and roll an identical one into it.
+
+**Place your bets:** Equal masses swap velocities, so the first ball should stop. Does it?
+
+**What happens:** It stops for a moment. Then, with nothing touching it, it starts moving again and follows the second ball down the track.
+
+**Why:** The collision took its forward motion but not its spin. It sits there like a car doing a wheelspin until friction gets a grip. Snooker players call it follow.
+
+**Idea from:** David Featonby, [*What happens next...?*](https://www.fisme.science.uu.nl/woudschotennatuurkunde/verslagen/Vrsl2014/werkgroepen/wg_20/wnd_2014_verslag_wg%2020%20verslag%20Featonby.pdf), no. 64.
+
+### Raw or boiled?
+
+**Set-up:** Spin two eggs on their sides, one hard-boiled and one raw. Stop each one with a finger, then let go straight away.
+
+**Place your bets:** You've stopped them both. Now what?
+
+**What happens:** One stays stopped. The other starts spinning again on its own, and that's the raw one.
+
+**Why:** You stopped the shell, but the liquid inside was still going round, and it drags the shell with it.
+
+**Idea from:** David Featonby, [*What happens next...?*](https://www.fisme.science.uu.nl/woudschotennatuurkunde/verslagen/Vrsl2014/werkgroepen/wg_20/wnd_2014_verslag_wg%2020%20verslag%20Featonby.pdf), no. 13.
+
+### The egg that stands up
+
+**Set-up:** Lay a Cadbury's Creme Egg (still in its foil) or a hard-boiled egg on its side on a slightly rough surface, and spin it as fast as you can.
+
+**Place your bets:** It'll slow down and stop, won't it?
+
+**What happens:** Before it does, it climbs up and spins standing on its end, with its centre of mass *higher* than when it started.
+
+**Why:** Friction where it touches the table slowly tips the spin over, trading some of the spinning energy for height. It's the same surprise as a tippe top. The full story is in ["Why does a spinning egg rise?"](https://iopscience.iop.org/article/10.1088/1361-6404/aa997b), *European Journal of Physics*. Eating the evidence is allowed.
+
+**Idea from:** David Featonby, [*What happens next...?*](https://www.fisme.science.uu.nl/woudschotennatuurkunde/verslagen/Vrsl2014/werkgroepen/wg_20/wnd_2014_verslag_wg%2020%20verslag%20Featonby.pdf), no. 29.
+
+## Floating and sinking
+
+### Take its coat off
+
+**Set-up:** Float an orange in a bowl of water. Then peel it.
+
+**Place your bets:** I've made it lighter. Will it float higher now?
+
+**What happens:** It sinks.
+
+**Why:** The peel is full of air pockets, so it's the orange's life jacket. Without it, what's left is a bit denser than water. Being light doesn't make something float; being light *for its size* does.
+
+**Idea from:** David Featonby, [*What happens next...?*](https://www.fisme.science.uu.nl/woudschotennatuurkunde/verslagen/Vrsl2014/werkgroepen/wg_20/wnd_2014_verslag_wg%2020%20verslag%20Featonby.pdf), no. 3.
+
+### Lemon or lime?
+
+**Set-up:** Hold up an apple, a lemon and a lime over a tank of water.
+
+**Place your bets:** Which will float?
+
+**What happens:** The apple and the lemon float, and the lime usually sinks.
+
+**Why:** Look at a slice of each. A lemon has a thick layer of airy pith, and a lime has hardly any. Test several of each, because fruit doesn't read textbooks and you'll get the odd exception.
+
+**Idea from:** David Featonby, [*What happens next...?*](https://www.fisme.science.uu.nl/woudschotennatuurkunde/verslagen/Vrsl2014/werkgroepen/wg_20/wnd_2014_verslag_wg%2020%20verslag%20Featonby.pdf), no. 4.
+
+### The egg that stops half way
+
+**Set-up:** Put very salty water in the bottom half of a tall glass. Pour fresh water gently on top, over the back of a spoon, so they don't mix. Lower in a raw egg.
+
+**Place your bets:** Eggs sink in water and float in brine. What will this one do?
+
+**What happens:** It stops in the middle of the glass and hovers there.
+
+**Why:** It's denser than the fresh water and less dense than the salt water, so it settles at the boundary. The class can't see that there are two layers, so let them puzzle for a while.
+
+**Idea from:** David Featonby, [*What happens next...?*](https://www.fisme.science.uu.nl/woudschotennatuurkunde/verslagen/Vrsl2014/werkgroepen/wg_20/wnd_2014_verslag_wg%2020%20verslag%20Featonby.pdf), no. 5.
+
+### Coke against Diet Coke
+
+**Set-up:** Take two unopened cans, one Coke and one Diet Coke. Same size, same shape, same volume of drink. Lower them into a tank of water, tipping them to let any trapped bubbles out.
+
+**Place your bets:** What's the difference going to be?
+
+**What happens:** The diet one floats higher. The full-sugar one floats lower or sinks.
+
+**Why:** A can of Coke has about 35 g of sugar dissolved in it. Sweeteners are so strong that Diet Coke needs only a fraction of a gram. Weigh out 35 g of sugar next to the can for a second shock.
+
+**Idea from:** David Featonby, [*What happens next...?*](https://www.fisme.science.uu.nl/woudschotennatuurkunde/verslagen/Vrsl2014/werkgroepen/wg_20/wnd_2014_verslag_wg%2020%20verslag%20Featonby.pdf), no. 6.
+
+### The obedient ketchup sachet
+
+**Set-up:** Find a sauce sachet that just floats (add a paper clip or two if it floats too well). Push it into a two-litre bottle full of water and screw the lid on tight. Hold the bottle by the sides and tell the sachet to sink.
+
+**Place your bets:** How am I doing it?
+
+**What happens:** It sinks when it's told to, and comes back up when it's told to.
+
+**Why:** You're squeezing the bottle. That squashes the air bubble inside the sachet, so it takes up less room and pushes aside less water. Ask the class to work it out by watching you, not the sachet.
+
+![Squeeze the bottle and the diver sinks.](images/cartesian-diver.png){fig-align="center" width="45%" fig-alt="A sauce packet floating at the top of a bottle, and the same packet at the bottom when the bottle is squeezed."}
+
+**Idea from:** David Featonby, [*What happens next...?*](https://www.fisme.science.uu.nl/woudschotennatuurkunde/verslagen/Vrsl2014/werkgroepen/wg_20/wnd_2014_verslag_wg%2020%20verslag%20Featonby.pdf), no. 7.
+
+### Sultanas that can't make up their minds
+
+**Set-up:** Drop a handful of sultanas into a tall glass of cheap, very fizzy lemonade.
+
+**Place your bets:** Float or sink?
+
+**What happens:** Both. They sink, then rise, then sink again, and keep it up for ages.
+
+**Why:** Bubbles form on their wrinkles and lift them like armbands. At the surface the bubbles pop, and down they go again.
+
+**Idea from:** David Featonby, [*What happens next...?*](https://www.fisme.science.uu.nl/woudschotennatuurkunde/verslagen/Vrsl2014/werkgroepen/wg_20/wnd_2014_verslag_wg%2020%20verslag%20Featonby.pdf), no. 8.
+
+### The naked grape
+
+**Set-up:** Drop two grapes into the lemonade, one with its skin on and one peeled.
+
+**Place your bets:** Which one will dance?
+
+**What happens:** The one with its skin on goes up and down. The peeled one stays at the bottom.
+
+**Why:** Bubbles need somewhere to get started. The skin holds on to them and the wet flesh doesn't, so it's the surface that matters, not the grape.
+
+**Idea from:** David Featonby, [*What happens next...?*](https://www.fisme.science.uu.nl/woudschotennatuurkunde/verslagen/Vrsl2014/werkgroepen/wg_20/wnd_2014_verslag_wg%2020%20verslag%20Featonby.pdf), no. 9.
+
+### Throw the anchor overboard
+
+**Set-up:** Float a beaker with a heavy weight in it, inside a larger clear container of water. Mark the water level. Now lift the weight out of the beaker and lower it into the water, so it sinks to the bottom.
+
+**Place your bets:** Does the water level go up, go down, or stay the same?
+
+**What happens:** It goes down.
+
+**Why:** While it was floating, the weight had to push aside its own *weight* of water. On the bottom it only pushes aside its own *volume*, which is much less because it's denser than water. This has fooled some very good physicists.
+
+**Idea from:** David Featonby, [*What happens next...?*](https://www.fisme.science.uu.nl/woudschotennatuurkunde/verslagen/Vrsl2014/werkgroepen/wg_20/wnd_2014_verslag_wg%2020%20verslag%20Featonby.pdf), no. 56.
+
+### Throw the lifebelt overboard
+
+**Set-up:** Now float a toy boat with an empty, sealed jam jar as its cargo. Mark the level. Lift the jar out and float it beside the boat.
+
+**Place your bets:** They've just seen the level go down, so ask again.
+
+**What happens:** Nothing changes.
+
+**Why:** The jar was floating before, by way of the boat, and it's floating now. It pushes aside its own weight of water both times. Doing this straight after *Throw the anchor overboard* sorts out who has understood it.
+
+**Idea from:** David Featonby, [*What happens next...?*](https://www.fisme.science.uu.nl/woudschotennatuurkunde/verslagen/Vrsl2014/werkgroepen/wg_20/wnd_2014_verslag_wg%2020%20verslag%20Featonby.pdf), no. 57.
+
+### Weighing a floating orange
+
+**Set-up:** Put a beaker of water on a balance, with an orange next to it on the same pan. Note the reading. Then move the orange into the water, where it floats.
+
+**Place your bets:** The orange is floating, so does the reading go up, go down, or stay the same?
+
+**What happens:** It stays exactly the same.
+
+**Why:** The balance is still holding up a beaker, some water and an orange. Nothing has been added and nothing has left. Floating doesn't mean weighing nothing.
+
+**Idea from:** David Featonby, [*What happens next...?*](https://www.fisme.science.uu.nl/woudschotennatuurkunde/verslagen/Vrsl2014/werkgroepen/wg_20/wnd_2014_verslag_wg%2020%20verslag%20Featonby.pdf), no. 63.
+
+### The test tube that falls upwards
+
+**Set-up:** Find two test tubes, one of which only just fits inside the other. Fill the bigger one with water, slide the smaller (empty) one a third of the way in, and turn the whole thing upside down over a sink.
+
+**Place your bets:** Obviously the small tube will drop out. Won't it?
+
+**What happens:** Water dribbles out, and the small tube climbs *up* inside the big one.
+
+**Why:** As water runs out round the edge, it leaves a space behind. Air pressure below pushes the small tube up to fill it. If the fit is too loose it does just fall out, so hold a hand underneath.
+
+**Idea from:** David Featonby, [*What happens next...?*](https://www.fisme.science.uu.nl/woudschotennatuurkunde/verslagen/Vrsl2014/werkgroepen/wg_20/wnd_2014_verslag_wg%2020%20verslag%20Featonby.pdf), no. 48.
+
+### The ball in the whirling bucket
+
+**Set-up:** Float a ball in a clear bucket about a third full of water, and whirl it round in a vertical circle.
+
+**Place your bets:** At the bottom of the swing everything feels heavier. Will the ball sit lower in the water?
+
+**What happens:** It floats at just the same depth all the way round.
+
+**Why:** The ball is effectively heavier, but so is the water, and by the same factor. The upthrust goes up exactly as much as the ball's need for it. A film from a phone clamped to the bucket is the best way to see it. For the same reason, a boat would float at the same depth on the Moon.
+
+**Idea from:** David Featonby, [*What happens next...?*](https://www.fisme.science.uu.nl/woudschotennatuurkunde/verslagen/Vrsl2014/werkgroepen/wg_20/wnd_2014_verslag_wg%2020%20verslag%20Featonby.pdf), no. 62.
+
+### The ball that swims up through beans
+
+**Set-up:** Bury a table tennis ball at the bottom of a jar of dried beans, and put a steel ball of the same size on top. Shake the jar gently from side to side.
+
+**Place your bets:** Beans aren't a liquid. Will anything happen?
+
+**What happens:** The steel ball sinks out of sight and the table tennis ball pops up to the surface.
+
+**Why:** Shaking lets the beans move past each other, so they behave like a liquid, with upthrust and everything. Quicksand and grain silos can do the same, which isn't so funny.
+
+**Idea from:** the "Pinto Bean Buoyancy" demonstration in [Idaho State University's States of Matter show](https://isu.edu/physics/physics-outreach/states-of-matter).
+
+### Ice that sinks
+
+**Set-up:** Have two glasses of clear liquid ready, one of water and one of rubbing alcohol. Don't say what they are. Drop an ice cube into each.
+
+**Place your bets:** Everyone knows that ice floats.
+
+**What happens:** In one glass it goes straight to the bottom.
+
+**Why:** Ice is less dense than water, but denser than the alcohol. As it melts you can see streams of cold water sinking away from it. Rubbing alcohol is flammable and poisonous: no flames nearby, label it afterwards, and make sure nobody drinks it.
+
+**Idea from:** Guinevere Kulyan, "Sinking Ice", in a [University of Northern Colorado collection of demonstrations](https://unco.edu/nhs/science/pdf/demos/2001_CSC.PDF) (2001).
+
+## Air, balloons and bubbles
+
+### Two balloons, one tube
+
+**Set-up:** Blow up two identical balloons, one nearly full and one only a little. Pinch the necks and join them with a piece of tube. Then let the air flow between them.
+
+**Place your bets:** Will they end up the same size?
+
+**What happens:** The small one blows up the big one, and gets even smaller.
+
+**Why:** Think about blowing up a balloon: the start is the hard part. A small balloon squeezes its air harder than a big one, because its skin is so tightly curved. Air goes from high pressure to low, so the rich get richer.
+
+**Idea from:** David Featonby, [*What happens next...?*](https://www.fisme.science.uu.nl/woudschotennatuurkunde/verslagen/Vrsl2014/werkgroepen/wg_20/wnd_2014_verslag_wg%2020%20verslag%20Featonby.pdf), no. 54.
+
+### Blow up two at once
+
+**Set-up:** Fix two identical balloons to a T-piece and ask a volunteer with good lungs to blow them both up together.
+
+**Place your bets:** Same balloons, same breath. Will they grow equally?
+
+**What happens:** One takes off and the other sulks.
+
+**Why:** No two balloons are quite the same. Whichever gets past the hard part first becomes the easier one to blow into, so it gets all the rest of the air.
+
+**Idea from:** David Featonby, [*What happens next...?*](https://www.fisme.science.uu.nl/woudschotennatuurkunde/verslagen/Vrsl2014/werkgroepen/wg_20/wnd_2014_verslag_wg%2020%20verslag%20Featonby.pdf), no. 55.
+
+### Blow them apart
+
+**Set-up:** Hold two strips of paper so they hang down a few centimetres apart, and blow hard between them. For a bigger version, stand two empty drinks cans on a bed of drinking straws, so they can roll, and blow between those.
+
+**Place your bets:** How far apart can you blow them?
+
+**What happens:** They come together, and the cans clank.
+
+**Why:** The air speeds up as it squeezes through the gap, and its pressure drops below that of the still air outside, which pushes them together. Students find this very hard to believe, so let them all try it.
+
+**Idea from:** David Featonby, [*What happens next...?*](https://www.fisme.science.uu.nl/woudschotennatuurkunde/verslagen/Vrsl2014/werkgroepen/wg_20/wnd_2014_verslag_wg%2020%20verslag%20Featonby.pdf), no. 31; the cans are from the University of Regina's quickstart ["The Moving Cans"](https://www.cmste.uregina.ca/Quickstarts/movingcans.html).
+
+### The cork that jumps out at you
+
+**Set-up:** Drop half a cork into a wine glass. Challenge someone to get it out by blowing, without touching the glass.
+
+**Place your bets:** Surely blowing down on it can only keep it in?
+
+**What happens:** Blow sharply *across* the top and it hops out.
+
+**Why:** Air rushing over the top of the glass lowers the pressure above the cork, and some of the draught curls round the inside of the bowl and gets underneath it. Keep your face to one side.
+
+**Idea from:** David Featonby, [*What happens next...?*](https://www.fisme.science.uu.nl/woudschotennatuurkunde/verslagen/Vrsl2014/werkgroepen/wg_20/wnd_2014_verslag_wg%2020%20verslag%20Featonby.pdf), no. 35.
+
+### Skewers through a bag of water
+
+**Set-up:** Half-fill a strong polythene bag with water, tie the top, and hold it over a volunteer's head. Push a sharp pencil or a barbecue skewer in one side and out of the other. Then do some more.
+
+**Place your bets:** Who'd like to sit underneath?
+
+**What happens:** Nobody gets wet, until you pull them out.
+
+**Why:** Polythene is made of long, tangled chains that stretch round the skewer and grip it instead of tearing. Practise over a sink, use a round sharp point, and watch where the sharp end comes out.
+
+**Idea from:** David Featonby, [*What happens next...?*](https://www.fisme.science.uu.nl/woudschotennatuurkunde/verslagen/Vrsl2014/werkgroepen/wg_20/wnd_2014_verslag_wg%2020%20verslag%20Featonby.pdf), no. 52.
+
+### A needle through a balloon
+
+**Set-up:** Blow up a balloon, but not all the way. Smear a little washing-up liquid on a long knitting needle or a kebab skewer.
+
+**Place your bets:** I'm going to push this right through. What will you hear?
+
+**What happens:** Nothing, if you go in next to the knot and come out through the dark patch at the opposite end. Then touch the side with it, to prove the needle was sharp.
+
+**Why:** The rubber is stretched least at the two ends, so a hole there doesn't rip open. At the side the rubber is under so much tension that a tiny hole becomes a tear at once.
+
+**Idea from:** Thomas O'Brien, *Brain-Powered Science: Teaching and Learning With Discrepant Events* (NSTA Press, 2010), activity 20.
+
+### A hole that doesn't leak
+
+**Set-up:** Make a small hole in the side of a plastic bottle, near the bottom. Put your finger over it, fill the bottle to the top, and screw the lid on tight. Write DO NOT OPEN on it, and leave it on someone's desk.
+
+**Place your bets:** I'm about to take my finger away. Who's getting wet?
+
+**What happens:** Nothing comes out. Then someone opens the lid.
+
+**Why:** For water to get out, something has to take its place. With the lid on, air pressure pushing in at the hole is more than enough to hold the water back, and surface tension stops air sneaking in past it. Taking off the lid lets the atmosphere push down on the top as well.
+
+**Idea from:** David Featonby, ["Fantastic feats: experimenting with water"](https://scienceinschool.org/article/2021/fantastic-feats-experimenting-water/), *Science in School* (2021).
+
+### The soap-powered boat
+
+**Set-up:** Cut a boat shape out of a lolly stick or a bit of card, and float it in a clean tray of water. Touch the water just behind it with a drop of washing-up liquid.
+
+**Place your bets:** It's got no engine and nobody pushed it. Will it move?
+
+**What happens:** It shoots across the tray. The next go hardly works at all.
+
+**Why:** Water's surface pulls on the boat equally from both ends. Soap weakens the pull at the back, so the front wins. Once there's soap everywhere the pulls are equal again, which is why you need fresh water for each race.
+
+**Idea from:** David Featonby, [*What happens next...?*](https://www.fisme.science.uu.nl/woudschotennatuurkunde/verslagen/Vrsl2014/werkgroepen/wg_20/wnd_2014_verslag_wg%2020%20verslag%20Featonby.pdf), no. 36.
+
+### Sugar and soap
+
+**Set-up:** Float five or six cocktail sticks in a bowl of water, arranged like the spokes of a wheel. Touch the water in the middle with the corner of a sugar lump, or a twist of tissue. Then do it with a bit of soap.
+
+**Place your bets:** Will they go in, or go out?
+
+**What happens:** In for the first, and out for the soap.
+
+**Why:** The sugar or tissue soaks up water, so there's a gentle flow inwards that carries the sticks along. Soap weakens the surface in the middle, and the stronger surface outside pulls them away.
+
+**Idea from:** David Featonby, [*What happens next...?*](https://www.fisme.science.uu.nl/woudschotennatuurkunde/verslagen/Vrsl2014/werkgroepen/wg_20/wnd_2014_verslag_wg%2020%20verslag%20Featonby.pdf), no. 37.
+
+### Float some metal
+
+**Set-up:** Lower a dry Japanese one-yen coin, which is aluminium, flat onto the surface of some water. A fork helps. Then see how much more it can take, by adding water to the top of the coin a drop at a time.
+
+**Place your bets:** Aluminium is nearly three times as dense as water. So what's holding it up?
+
+**What happens:** It floats, sitting in a dent in the surface. A few drops later it sinks, and a touch of soap sinks it at once.
+
+**Why:** It isn't floating like a boat. The surface of the water is behaving like a stretched skin, and the coin is lying on it. Hold a charged rod close and you can tow it round the bowl.
+
+**Idea from:** David Featonby, [*What happens next...?*](https://www.fisme.science.uu.nl/woudschotennatuurkunde/verslagen/Vrsl2014/werkgroepen/wg_20/wnd_2014_verslag_wg%2020%20verslag%20Featonby.pdf), no. 47.
+
+## Hot and cold
+
+### Which one melts the ice?
+
+**Set-up:** Pass round a plastic box and an upturned, thick-bottomed frying pan that have been in the room all day. Everyone agrees that the plastic feels warm and the metal feels cold. Put an ice cube on each.
+
+**Place your bets:** Which one will melt first?
+
+**What happens:** The one on the "cold" metal melts in front of your eyes. The one on the "warm" plastic just sits there.
+
+**Why:** They're both at room temperature. Metal feels cold because it takes heat from your hand quickly, and it gives heat to the ice just as quickly. Your hand doesn't measure temperature; it measures how fast you're losing heat.
+
+**Idea from:** David Featonby, [*What happens next...?*](https://www.fisme.science.uu.nl/woudschotennatuurkunde/verslagen/Vrsl2014/werkgroepen/wg_20/wnd_2014_verslag_wg%2020%20verslag%20Featonby.pdf), no. 44.
+
+### The tea bag that takes off
+
+**Set-up:** Take a tea bag of the folded kind with a string and staple. Remove the staple, empty out the tea, and open it into a tube. Stand it on end on a plate and light the top.
+
+**Place your bets:** What will be left on the plate?
+
+**What happens:** Nothing much. It burns down quietly, and at the last moment the ash takes off and floats up to the ceiling.
+
+**Why:** The flame has been making a column of hot, rising air all along. It's only when the paper has nearly gone that it's light enough to be carried. Do it away from curtains and smoke detectors, and wait for the ash to come down.
+
+**Idea from:** David Featonby, [*What happens next...?*](https://www.fisme.science.uu.nl/woudschotennatuurkunde/verslagen/Vrsl2014/werkgroepen/wg_20/wnd_2014_verslag_wg%2020%20verslag%20Featonby.pdf), no. 10.
+
+### Three candles under a jar
+
+**Set-up:** Stand three candles of different heights close together. Light them all, then lower a big glass jar over them.
+
+**Place your bets:** Which goes out first? Carbon dioxide is heavier than air, so it ought to be the shortest.
+
+**What happens:** The tallest goes out first, then the middle one.
+
+**Why:** Cold carbon dioxide does sink, but this is *hot*. The used-up gases rise to the top of the jar and fill it from the top down. It's worth asking what that means for crawling out of a smoky room.
+
+**Idea from:** David Featonby, [*What happens next...?*](https://www.fisme.science.uu.nl/woudschotennatuurkunde/verslagen/Vrsl2014/werkgroepen/wg_20/wnd_2014_verslag_wg%2020%20verslag%20Featonby.pdf), no. 11.
+
+### A candle that burns under water
+
+**Set-up:** Stick a candle to the bottom of a beaker. Pour in water until it's almost level with the top, without wetting the wick. Light it.
+
+**Place your bets:** How long until it goes out?
+
+**What happens:** Much longer than anyone expects. The flame carries on burning down *below* the level of the water.
+
+**Why:** The water keeps the outside of the candle too cool to melt. So it burns down the middle and leaves a thin wall of wax, which holds the water back.
+
+**Idea from:** David Featonby, [*What happens next...?*](https://www.fisme.science.uu.nl/woudschotennatuurkunde/verslagen/Vrsl2014/werkgroepen/wg_20/wnd_2014_verslag_wg%2020%20verslag%20Featonby.pdf), no. 66.
+
+### A warm rubber band
+
+**Set-up:** Give everyone a thick rubber band. Touch it to your top lip, which is good at sensing small changes in temperature. Stretch it quickly and touch it again. Hold it stretched for half a minute, let it go slack, and try once more.
+
+**Place your bets:** When it goes slack, will it feel warm, cold, or the same?
+
+**What happens:** Stretching warms it up. Letting it relax makes it feel distinctly cold.
+
+**Why:** Stretching lines up the tangled molecules, and they give out heat as they settle into order. When it relaxes they tangle up again, and take that heat back from your lip. Clean bands, one each, and don't let go of one end.
+
+**Idea from:** David Featonby, [*What happens next...?*](https://www.fisme.science.uu.nl/woudschotennatuurkunde/verslagen/Vrsl2014/werkgroepen/wg_20/wnd_2014_verslag_wg%2020%20verslag%20Featonby.pdf), no. 53.
+
+### The balloon that won't burst
+
+**Set-up:** Hold a balloon of air over a candle. Bang. Now put some water in the next balloon, hold it so the flame is under the water, and ask for a volunteer to stand nearby.
+
+**Place your bets:** How long will this one last?
+
+**What happens:** It doesn't burst. It just gets a sooty bottom.
+
+**Why:** Water needs a lot of energy to warm up, and it carries heat away from the rubber as fast as the flame can supply it. The rubber never gets hot enough to melt. Goggles on, and do it over a tray.
+
+**Idea from:** a classic lecture demonstration; see University of Maryland lecture demonstration [I2-28: Water balloon and candle](https://lecdem.physics.umd.edu/component/tags/tag/97.html).
+
+## Magnets and circuits
+
+### Magnetic money
+
+**Set-up:** Show that a one-yen coin isn't attracted to a magnet: it's pure aluminium. Stack up a few, put a strong neodymium magnet on top, then snatch the magnet away upwards.
+
+**Place your bets:** It isn't magnetic, so nothing should happen. Agreed?
+
+**What happens:** One or more of the coins jump up after it.
+
+**Why:** The moving magnet makes currents swirl in the coins, and those currents are always in the direction that opposes the change. The magnet is leaving, so the coins try to follow. Lift it slowly and they stay put. A great Lenz's law demo.
+
+**Idea from:** David Featonby, [*What happens next...?*](https://www.fisme.science.uu.nl/woudschotennatuurkunde/verslagen/Vrsl2014/werkgroepen/wg_20/wnd_2014_verslag_wg%2020%20verslag%20Featonby.pdf), no. 45.
+
+### The shy coin
+
+**Set-up:** Hang a one-yen coin from a thread with a blob of glue, and let it settle. Bring the neodymium magnet up to its face quickly, without touching it.
+
+**Place your bets:** Last time the coin followed the magnet. What about this time?
+
+**What happens:** It backs away.
+
+**Why:** It's Lenz's law again, but now the magnet is arriving instead of leaving, so the coin opposes *that*. If you time it well, you can push and pull the coin into a big swing.
+
+**Idea from:** David Featonby, [*What happens next...?*](https://www.fisme.science.uu.nl/woudschotennatuurkunde/verslagen/Vrsl2014/werkgroepen/wg_20/wnd_2014_verslag_wg%2020%20verslag%20Featonby.pdf), no. 46.
+
+### Glass and foil in a magnetic field
+
+**Set-up:** Hang a short glass rod and a tight roll of aluminium foil, each about 3 cm long, from fine threads. Bring two strong magnets up on either side, with opposite poles facing.
+
+**Place your bets:** Neither of them is magnetic. Will either one do anything?
+
+**What happens:** They both turn, but differently. The foil lines up with the field and the glass sets itself across it.
+
+**Why:** Everything is slightly magnetic. Aluminium is very weakly attracted (paramagnetic) and glass is very weakly repelled (diamagnetic). You'll need still air and plenty of patience.
+
+**Idea from:** David Featonby, [*What happens next...?*](https://www.fisme.science.uu.nl/woudschotennatuurkunde/verslagen/Vrsl2014/werkgroepen/wg_20/wnd_2014_verslag_wg%2020%20verslag%20Featonby.pdf), no. 49.
+
+### The magnet that can't roll straight
+
+**Set-up:** Tilt a smooth board so that it slopes down from north to south, well away from any steel. Roll a small cylindrical neodymium magnet down it. Roll a steel or brass cylinder of the same size first, to show that the board is fair.
+
+**Place your bets:** Where will the magnet hit the bottom edge?
+
+**What happens:** It curves off to one side.
+
+**Why:** It's a compass needle on the move. The Earth's field is trying to turn its axis to point north–south, and as the axis turns, so does the direction it rolls in. Turn the magnet end for end, and ask which way it'll go now.
+
+**Idea from:** David Featonby, [*What happens next...?*](https://www.fisme.science.uu.nl/woudschotennatuurkunde/verslagen/Vrsl2014/werkgroepen/wg_20/wnd_2014_verslag_wg%2020%20verslag%20Featonby.pdf), no. 50.
+
+### The paper clip that spins
+
+**Set-up:** Hang a paper clip on a length of cotton and lower it slowly towards a strong magnet on the bench. Then raise it again.
+
+**Place your bets:** It'll be pulled down. Will it do anything else?
+
+**What happens:** It spins one way as it goes down, and the other way as it comes up.
+
+**Why:** It looks as if the magnet is turning it, but look at the cotton. Thread is made of twisted fibres. When the magnet pulls harder the thread untwists a bit, and when the pull drops it winds itself up again.
+
+**Idea from:** David Featonby, [*What happens next...?*](https://www.fisme.science.uu.nl/woudschotennatuurkunde/verslagen/Vrsl2014/werkgroepen/wg_20/wnd_2014_verslag_wg%2020%20verslag%20Featonby.pdf), no. 58.
+
+### The slowest fall in physics
+
+**Set-up:** Stand a length of copper pipe on end. Show that a magnet doesn't stick to it. Drop a piece of wooden dowel through, then a neodymium magnet of about the same size.
+
+**Place your bets:** The magnet is much heavier. By how much will it win?
+
+**What happens:** The dowel is through in an instant. The magnet drifts down as if the pipe were full of honey. Let someone look down from the top.
+
+**Why:** The falling magnet makes currents in the copper, and they push back against it. The faster it falls, the harder they push, so it reaches a steady speed almost at once.
+
+**Idea from:** David Featonby, [*What happens next...?*](https://www.fisme.science.uu.nl/woudschotennatuurkunde/verslagen/Vrsl2014/werkgroepen/wg_20/wnd_2014_verslag_wg%2020%20verslag%20Featonby.pdf), no. 65.
+
+### Switching on a very long circuit
+
+**Set-up:** Run wires from a power pack right round the room and back to a bulb next to the switch. Remind them that the electrons in a wire only drift along at a fraction of a millimetre a second.
+
+**Place your bets:** The electrons would take hours to get to the bulb. How long before it lights?
+
+**What happens:** It lights straight away.
+
+**Why:** The wires are already full of electrons, and they all start to move at (almost) the same time, like the chain on a bike. The signal travels at close to the speed of light; most of the delay you can see is the filament warming up. Even right round the Earth it would take only about 0.13 s. That sounds quick, but companies that trade shares by computer spend millions to shave off less than a hundredth of that.
+
+**Idea from:** David Featonby, [*What happens next...?*](https://www.fisme.science.uu.nl/woudschotennatuurkunde/verslagen/Vrsl2014/werkgroepen/wg_20/wnd_2014_verslag_wg%2020%20verslag%20Featonby.pdf), no. 41.
+
+## Seeing isn't believing
+
+### TOM, DICK and HARRY
+
+**Set-up:** Write TOM, DICK and HARRY in capitals, one under the other. Stand a mirror along the top edge of the page and look at the reflection.
+
+**Place your bets:** Mirrors turn everything back to front. Will all three be unreadable?
+
+**What happens:** TOM and HARRY are upside down. DICK is perfectly normal.
+
+**Why:** The mirror has done exactly the same to all three. D, I, C and K just happen to look the same when they're flipped top to bottom. It's only a trick of shape, but it causes a surprising amount of confusion. Get students to find the longest word that works. It goes well with the "how does the mirror know?" posts that keep coming round ([IFLScience has an explanation](https://www.iflscience.com/how-can-a-mirror-see-an-object-that-is-hidden-by-a-piece-of-paper-68363)).
+
+**Idea from:** David Featonby, [*What happens next...?*](https://www.fisme.science.uu.nl/woudschotennatuurkunde/verslagen/Vrsl2014/werkgroepen/wg_20/wnd_2014_verslag_wg%2020%20verslag%20Featonby.pdf), no. 40.
+
+### The eclipse of Mars
+
+**Set-up:** Project a big red disc on a white background. Get everyone to stare at the centre, without moving their eyes, for 20 to 30 seconds. Then shrink the disc a little.
+
+**Place your bets:** The screen has only red and white on it. What other colours will you see?
+
+**What happens:** A glowing blue-green ring appears round the edge of Mars. Take the disc away and there's a whole blue-green disc.
+
+**Why:** The part of your retina that was looking at red has got tired of it. When white light lands there, you see white with the red turned down, which is cyan. Nothing on the screen is that colour, so ask where it is.
+
+**Idea from:** David Featonby, [*What happens next...?*](https://www.fisme.science.uu.nl/woudschotennatuurkunde/verslagen/Vrsl2014/werkgroepen/wg_20/wnd_2014_verslag_wg%2020%20verslag%20Featonby.pdf), no. 51.
+
+### Vanishing test tubes
+
+**Set-up:** Before the lesson, stand a small Pyrex test tube in a large beaker and cover it completely with baby oil. It disappears. In front of the class, break another one (wrapped in a cloth), and lower the bits into your "glass restorer".
+
+**Place your bets:** Who thinks I can mend it?
+
+**What happens:** The bits vanish. Reach in with tongs, and pull out a whole test tube. Done with a bit of style, this can really give your students a headache.
+
+**Why:** You see glass because light bends and reflects at its surface. Baby oil bends light by almost exactly the same amount as Pyrex, so light goes straight through as if the glass weren't there. Wear goggles for the breaking, and count the pieces.
+
+**Idea from:** a classic lecture demonstration; see [UW Physics Lecture Demos 6A40.30: Broken Glass in Oil](https://phys-office.phys.washington.edu/lectdemo/catalog.aspx?area=6).
+
+### The picture that drowns
+
+**Set-up:** Draw a picture on card and slip it into a clear plastic bag. Seal it with some air inside. On the outside of the bag, draw something different with a permanent marker, such as the outline of the same picture without the filling in. Push the bag down into a bowl of water, and look at it from above.
+
+**Place your bets:** Water is transparent. What will change?
+
+**What happens:** The picture inside vanishes, and only the drawing on the outside of the bag is left.
+
+**Why:** Light from the card has to cross the air gap in the bag to get into the water. From above, you're looking at that boundary at such a shallow angle that it acts as a mirror: total internal reflection. Change where you look from, and the picture comes back.
+
+**Idea from:** "The liquid of invisibility", in Adrian Allan, David Featonby and colleagues, [*The Science Behind Magic*](https://www.science-on-stage.eu/sites/sons-eu/files/material/the-science-behind-magic.pdf) (Science on Stage).
+
+## Bar tricks
+
+These have won people drinks for generations, and every one of them is a physics lesson. Bet with sweets, stickers or house points, and use coloured water where the original has something stronger in the glass. Two rules make them work: let the other person try first, and never tell them how it's done until they've had a guess at why.
+
+There are more elsewhere in the book: *Wine glass and grape* (Circular Motion), *Balancing forks, and a ruler that won't tip* and *A drinks can on its rim* (Statics), *Snatching the paper from under a bottle* (Inertia), *Keys that don't hit the floor* (Miscellaneous Mechanics), *Friction between books* (Friction) and *The coin that taps on a bottle* (Gas Laws).
+
+### Which is longer: up or round?
+
+**The bet:** Put a pint glass on the table. Is it further from the bottom to the top, or once round the rim? Nearly everyone says it's taller. Stand it on a pack of cards and ask again, then on two.
+
+**The pay-off:** Wrap a piece of string round the rim, then hold it up against the glass. Round is longer, often with room to spare for the cards as well.
+
+**Why:** The distance round is $\pi$ times the width, so a glass has to be more than three times as tall as it's wide to win. We're also bad at judging this, because we overestimate heights. A tube of three tennis balls gives the same result by a whisker, since $\pi$ is just bigger than 3.
+
+**Idea from:** [cs4fn: the glass challenge](https://www.cs4fn.org/mathemagic/glasschallenge.php), Queen Mary University of London.
+
+### Swap the drinks
+
+**The bet:** Two identical shot glasses, both full to the brim: one of whisky, one of water. Swap them over, without using another glass, or your mouth.
+
+**The pay-off:** Put a playing card over the water, turn it upside down, and stand it exactly on top of the whisky. Slide the card out just far enough to open a small gap. Over a few minutes the whisky climbs into the top glass, and the water takes its place.
+
+**Why:** Whisky is about 5% less dense than water, so it floats up through the gap in a thin stream. A small gap is important, because it keeps the two from mixing. In class, use coloured warm water below and cold salty water on top.
+
+**Idea from:** a well-known pub trick; see the Chicago Section of the American Chemical Society's ["magic trick" version](https://chicagoacs.org/articles/207).
+
+### Get the water into the glass
+
+**The bet:** Pour a thin layer of water onto a plate and put a coin in it. Pick up the coin without getting your fingers wet, using only an empty glass, a slice of lemon and a match.
+
+**The pay-off:** Stand the match upright in the lemon next to the coin, light it, and put the glass over the top. As the flame dies, the water rushes into the glass and leaves the coin dry.
+
+**Why:** Everyone will tell you that the flame uses up the oxygen and the water fills the gap. It doesn't work out: burning makes other gases to replace most of it. Watch the timing. The water comes in *after* the flame goes out, because that's when the hot air in the glass cools and shrinks. You may even see bubbles escape under the rim at the start.
+
+**Idea from:** a classic bar trick; see Douglas Main, ["5 Bar Tricks You Can Do With Science"](https://www.popsci.com/article/science/5-bar-tricks-you-can-do-science/), *Popular Science* (2014), and for the real explanation Héctor G. Riveros, ["Popular Explanations of Physical Phenomena"](https://files.eric.ed.gov/fulltext/EJ1052002.pdf), *European Journal of Physics Education* 3(2), 52 (2012).
+
+### Blow the ball into the bottle
+
+**The bet:** Lay an empty bottle on its side, and put a pea-sized ball of paper just inside the neck. All you have to do is blow it in.
+
+**The pay-off:** The harder they blow, the faster it comes back out and hits them on the nose.
+
+**Why:** The bottle isn't empty; it's full of air. Blow more in, and it has to come out again past the paper. To win, use a straw and blow gently on the ball alone.
+
+**Idea from:** a [practical maths and science example from NASA's PUMAS collection](https://pumas.jpl.nasa.gov/sites/default/files/examples/11_28_96_1.pdf) (1996).
+
+### Catch the fiver
+
+**The bet:** Hold a £5 note by one end so it hangs down. The other person holds their finger and thumb either side of the middle, not touching. If they can catch it when you let go, it's theirs.
+
+**The pay-off:** It goes straight through, as long as you don't give any warning.
+
+**Why:** Half a note is only about 6 cm long, and it falls that far in 0.11 s. Human reactions take about 0.2 s. For a second bet, drop a 50 cm rod and let them try to grab that. The way to win is not to grab where the rod is, but to drop your hands straight away and catch it near the floor, where it takes longer to arrive.
+
+**Idea from:** David Featonby and Rute Oliveira, [*Money Matters: Simple Science Experiments*](https://www.science-on-stage.eu/material/money-matters-simple-science-experiments) (Science on Stage), 2.1; the rod is from David Featonby, ["Fantastic feats"](https://scienceinschool.web.cern.ch/article/2017/fantastic-feats), *Science in School* 39 (2017).
+
+### Coins off the elbow
+
+**The bet:** Lift your arm so that your elbow points forwards and your forearm is level, with your hand back by your ear. Put a stack of coins on your elbow. Now catch them all in the same hand.
+
+**The pay-off:** It looks like something you'd need years to learn, and most people can do it by the third go. Start with one coin.
+
+**Why:** Things start falling slowly. In the first tenth of a second the coins drop only about 5 cm, and in that time your hand can swing all the way round to meet them.
+
+**Idea from:** David Featonby and Rute Oliveira, [*Money Matters: Simple Science Experiments*](https://www.science-on-stage.eu/material/money-matters-simple-science-experiments) (Science on Stage), 2.4.
+
+### Drop the card in the hat
+
+**The bet:** Hold a playing card at shoulder height above an upturned hat. Best of ten.
+
+**The pay-off:** Almost everybody holds the card upright and drops it edge first, and it swerves off to the side. You hold yours flat, and it goes straight down into the hat.
+
+**Why:** Edge first looks streamlined, but it's unstable. The slightest tilt makes the card act like a wing, and it glides away. Falling flat is slower but steady, because the air pushes evenly on it.
+
+**Idea from:** David Featonby, ["Further fantastic feats: falling and bouncing"](https://scienceinschool.org/?p=209515), *Science in School* 43 (2018).
+
+### Stand the cork on its end
+
+**The bet:** Drop a wine cork onto the table so that it lands standing up.
+
+**The pay-off:** Dropped upright, it always bounces and falls over. Hold it almost level instead, about one and a half times its own length above the table, and let go. With practice it stands up at least half the time.
+
+**Why:** One end hits first and bounces, which spins the cork and slams the other end down harder. That end bounces more, spins the cork back the other way, and stands it up. Use a real cork on a hard table, and practise in private.
+
+**Idea from:** David Featonby, ["Further fantastic feats: falling and bouncing"](https://scienceinschool.org/?p=209515), *Science in School* 43 (2018).
+
+### Blow the coin into the cup
+
+**The bet:** Put a small, light coin near the edge of the table and a mug tilted on its side a few centimetres behind it. Get the coin into the mug without touching either.
+
+**The pay-off:** Bend down so your mouth is level with the table, and blow hard and fast *across* the top of the coin. It jumps up and into the mug.
+
+**Why:** The fast air above the coin is at a lower pressure than the still air trapped beneath it, and that's enough to lift it. For a 1 g aluminium coin you need air moving at about 7 m/s, which most people can manage. Heavier coins need the lungs of a trombonist.
+
+**Idea from:** David Featonby, ["Fantastic feats: magic with money"](https://scienceinschool.org/?p=223192), *Science in School* 47 (2019).
+
+### How many drops will fit on a penny?
+
+**The bet:** Wash and dry a 1p coin. How many drops of water will it hold before it spills? Five? Ten?
+
+**The pay-off:** With a dropper and a steady hand, around 40.
+
+**Why:** Water molecules pull on each other, and the surface acts like a skin that holds in a great wobbling dome. If someone beats you, wipe the coin with a slightly soapy finger before their next turn, and it'll spill after a few drops.
+
+**Idea from:** David Featonby, ["Fantastic feats: magic with money"](https://scienceinschool.org/?p=223192), *Science in School* 47 (2019).
+
+### The coin and the broken cocktail stick
+
+**The bet:** Bend a wooden cocktail stick in the middle until it cracks but doesn't come apart. Lay the V across the mouth of a bottle, and balance a small coin on it. Get the coin into the bottle without touching the stick, the coin or the bottle.
+
+**The pay-off:** Put one drop of water on the crack. The V slowly opens by itself, and the coin drops in.
+
+**Why:** Dry wood drinks water along its fibres. They swell and straighten, just enough to widen the V. The Egyptians are often said to have split stone by the same method, with wooden wedges.
+
+**Idea from:** David Featonby and Rute Oliveira, [*Money Matters: Simple Science Experiments*](https://www.science-on-stage.eu/material/money-matters-simple-science-experiments) (Science on Stage), 7.4.
+
+### Pick up the ice with a string
+
+**The bet:** Float an ice cube in a glass of water. Lift it out with a piece of string, without touching the ice or tying any knots.
+
+**The pay-off:** Lay the string across the top of the ice, sprinkle on a pinch of salt, and count to sixty. Then lift.
+
+**Why:** Salt melts the ice under the string, which sinks into a little puddle. Melting takes in heat, so the ice gets colder, and as the salt water runs off and is diluted, the puddle freezes again with the string inside it.
+
+**Idea from:** a well-known trick; see Science Buddies, ["Lift Ice Cubes with Chemistry"](https://www.sciencebuddies.org/stem-activities/lift-ice-cubes).
+
+### Balance a dozen nails on one
+
+**The bet:** Hammer one long nail upright into a block of wood. Balance twelve more on its head, so that none of them touches anything else.
+
+**The pay-off:** Lay one nail flat on the table. Lay ten across it, side by side, with their heads resting over it on alternate sides. Lay the last nail along the top, above the first one and pointing the other way. Now lift the whole thing by the first nail, and stand it on the upright one.
+
+**Why:** It looks like a balancing act, but it's very stable. The ten nails lock each other in place and hang down on both sides, so the centre of mass is *below* the point that holds it up, and it swings back if you nudge it.
+
+**Idea from:** a classic puzzle; see [Michigan Tech Mind Trekkers: Nail Puzzle](https://mtu.edu/mindtrekkers/demonstrations/25/index.html).
+
+### The string that picks up a bottle
+
+**The bet:** Drop the end of a piece of soft rope into an empty bottle that you can't see into. Lift the bottle with it.
+
+**The pay-off:** Turn the bottle upside down, give the rope a gentle tug, and turn it back. You can now swing the bottle from the rope. Push the rope in a little, hand it over, and it won't work for anyone else.
+
+**Why:** There's a small rubber ball hidden inside, just narrower than the neck when it's on its own. Upside down, the ball rolls into the neck beside the rope and jams. The harder you pull, the tighter it grips. Doorstops and climbing nuts work the same way.
+
+**Idea from:** a traditional magic trick; see [Trefl's instructions](https://www.trefl.com/lp/?p=9081).
+
+### Foam at the top
+
+**The bet:** There's no bet with this one, just a prank: tap the open top of someone's fizzy drink sharply with the bottom of another bottle.
+
+**The pay-off:** For a moment nothing happens. Then the whole lot turns to foam and pours out over their hand.
+
+**Why:** The tap sends a wave down the glass and into the drink. It makes tiny bubbles collapse and break into clouds of even tinier ones. Those have a huge surface for gas to escape into, so they swell, and rise in plumes that stir up yet more. It's a small version of what drives some volcanic eruptions. Glass can shatter, so do it with plastic bottles, outside, or just show the [team's slow-motion films](https://arxiv.org/abs/1310.3747).
+
+**Idea from:** Javier Rodríguez-Rodríguez, Almudena Casado-Chacón and Daniel Fuster, "Physics of beer tapping", *Physical Review Letters* 113, 214501 (2014).
