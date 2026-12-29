@@ -1,0 +1,2304 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.6.42">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+
+<title>15&nbsp; Astronomy – The Physics Teaching Sourcebook</title>
+<style>
+code{white-space: pre-wrap;}
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: min(4vw, 1.5em);}
+div.column{flex: auto; overflow-x: auto;}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+/* CSS for citations */
+div.csl-bib-body { }
+div.csl-entry {
+  clear: both;
+  margin-bottom: 0em;
+}
+.hanging-indent div.csl-entry {
+  margin-left:2em;
+  text-indent:-2em;
+}
+div.csl-left-margin {
+  min-width:2em;
+  float:left;
+}
+div.csl-right-inline {
+  margin-left:2em;
+  padding-left:1em;
+}
+div.csl-indent {
+  margin-left: 2em;
+}</style>
+
+
+<script src="site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="site_libs/quarto-nav/headroom.min.js"></script>
+<script src="site_libs/clipboard/clipboard.min.js"></script>
+<script src="site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="site_libs/quarto-search/fuse.min.js"></script>
+<script src="site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="./">
+<link href="./CurrentElectricity.html" rel="next">
+<link href="./MiscMechanics.html" rel="prev">
+<script src="site_libs/quarto-html/quarto.js"></script>
+<script src="site_libs/quarto-html/popper.min.js"></script>
+<script src="site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="site_libs/quarto-html/anchor.min.js"></script>
+<link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-b2d9fb69a705f84b18c767c904a7c72d.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-dark-cf07e1fd236fdd1c614a8abb0e8bc14d.css" rel="prefetch" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
+<script src="site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="site_libs/bootstrap/bootstrap-472839ff1ce085c0578413cc052b356b.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-dark-771733b1258a1e6b28731c0899554328.min.css" rel="prefetch" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<script id="quarto-search-options" type="application/json">{
+  "location": "sidebar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "start",
+  "type": "textbox",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "language": {
+    "search-no-results-text": "No results",
+    "search-matching-documents-text": "matching documents",
+    "search-copy-link-title": "Copy link to search",
+    "search-hide-matches-text": "Hide additional matches",
+    "search-more-match-text": "more match in this document",
+    "search-more-matches-text": "more matches in this document",
+    "search-clear-button-title": "Clear",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Cancel",
+    "search-submit-button-title": "Submit",
+    "search-label": "Search"
+  }
+}</script>
+<style>html{ scroll-behavior: smooth; }</style>
+<!-- Keeps the light/dark choice in step with the rest of jrowing.com.
+     jrowing.com stores it as localStorage "theme" = "light" | "dark";
+     Quarto stores it as "quarto-color-scheme" = "default" | "alternate". -->
+<script>
+  (function () {
+    try {
+      var site = localStorage.getItem('theme');
+      if (!site) {
+        site = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+      }
+      localStorage.setItem('quarto-color-scheme', site === 'dark' ? 'alternate' : 'default');
+      document.addEventListener('click', function (e) {
+        if (!e.target.closest('.quarto-color-scheme-toggle')) return;
+        setTimeout(function () {
+          var q = localStorage.getItem('quarto-color-scheme');
+          localStorage.setItem('theme', q === 'alternate' ? 'dark' : 'light');
+        }, 0);
+      });
+    } catch (err) {}
+  })();
+</script>
+
+  <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
+  <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml-full.js" type="text/javascript"></script>
+
+<script type="text/javascript">
+const typesetMath = (el) => {
+  if (window.MathJax) {
+    // MathJax Typeset
+    window.MathJax.typeset([el]);
+  } else if (window.katex) {
+    // KaTeX Render
+    var mathElements = el.getElementsByClassName("math");
+    var macros = [];
+    for (var i = 0; i < mathElements.length; i++) {
+      var texText = mathElements[i].firstChild;
+      if (mathElements[i].tagName == "SPAN") {
+        window.katex.render(texText.data, mathElements[i], {
+          displayMode: mathElements[i].classList.contains('display'),
+          throwOnError: false,
+          macros: macros,
+          fleqn: false
+        });
+      }
+    }
+  }
+}
+window.Quarto = {
+  typesetMath
+};
+</script>
+
+</head>
+
+<body class="nav-sidebar docked nav-fixed slimcontent">
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+    <nav class="navbar navbar-expand-lg " data-bs-theme="dark">
+      <div class="navbar-container container-fluid">
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" role="menu" aria-expanded="false" aria-label="Toggle navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+  <span class="navbar-toggler-icon"></span>
+</button>
+          <div class="collapse navbar-collapse" id="navbarCollapse">
+            <ul class="navbar-nav navbar-nav-scroll me-auto">
+  <li class="nav-item">
+    <a class="nav-link" href="https://www.jrowing.com/"> 
+<span class="menu-text">J. Rowing</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="https://www.jrowing.com/resources.html"> 
+<span class="menu-text">Resources</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="https://www.jrowing.com/writing.html"> 
+<span class="menu-text">Writing</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link active" href="./index.html" aria-current="page"> 
+<span class="menu-text">Physics Teaching Sourcebook</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="https://www.jrowing.com/9702.html"> 
+<span class="menu-text">9702 Physics</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="https://www.jrowing.com/resources/pearls.html"> 
+<span class="menu-text">Pearls of wisdom</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="https://www.jrowing.com/planner.html"> 
+<span class="menu-text">Planner</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="https://www.jrowing.com/cv.html"> 
+<span class="menu-text">CV</span></a>
+  </li>  
+</ul>
+            <ul class="navbar-nav navbar-nav-scroll ms-auto">
+  <li class="nav-item">
+    <a class="nav-link" href="./licence.html"> 
+<span class="menu-text">v0.9 beta</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="https://buymeacoffee.com/jrowing"> 
+<span class="menu-text">☕ Support</span></a>
+  </li>  
+</ul>
+          </div> <!-- /navcollapse -->
+            <div class="quarto-navbar-tools tools-wide">
+    <a href="https://github.com/jrowing/PhysicsTeachingSourcebook" title="Source Code" class="quarto-navigation-tool px-1" aria-label="Source Code"><i class="bi bi-github"></i></a>
+    <a href="./The-Physics-Teaching-Sourcebook.pdf" title="Download PDF" class="quarto-navigation-tool px-1" aria-label="Download PDF"><i class="bi bi-file-pdf"></i></a>
+  <a href="" class="quarto-color-scheme-toggle quarto-navigation-tool  px-1" onclick="window.quartoToggleColorScheme(); return false;" title="Toggle dark mode"><i class="bi"></i></a>
+  <a href="" class="quarto-reader-toggle quarto-navigation-tool px-1" onclick="window.quartoToggleReader(); return false;" title="Toggle reader mode">
+  <div class="quarto-reader-toggle-btn">
+  <i class="bi"></i>
+  </div>
+</a>
+</div>
+      </div> <!-- /container-fluid -->
+    </nav>
+  <nav class="quarto-secondary-nav">
+    <div class="container-fluid d-flex">
+      <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+        <i class="bi bi-layout-text-sidebar-reverse"></i>
+      </button>
+        <nav class="quarto-page-breadcrumbs" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./Astronomy.html">The Earth and Beyond</a></li><li class="breadcrumb-item"><a href="./Astronomy.html"><span class="chapter-number">15</span>&nbsp; <span class="chapter-title">Astronomy</span></a></li></ol></nav>
+        <a class="flex-grow-1" role="navigation" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
+        </a>
+      <button type="button" class="btn quarto-search-button" aria-label="Search" onclick="window.quartoOpenSearch();">
+        <i class="bi bi-search"></i>
+      </button>
+    </div>
+  </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article page-navbar">
+<!-- sidebar -->
+  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation docked overflow-auto">
+        <div class="mt-2 flex-shrink-0 align-items-center">
+        <div class="sidebar-search">
+        <div id="quarto-search" class="" title="Search"></div>
+        </div>
+        </div>
+    <div class="sidebar-menu-container"> 
+    <ul class="list-unstyled mt-1">
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./index.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Preface</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./licence.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Licence and disclaimer</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./HowToUse.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">How to use this book</span></a>
+  </div>
+</li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" role="navigation" aria-expanded="false">
+ <span class="menu-text">Introductions</span></a>
+          <a class="sidebar-item-toggle text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" role="navigation" aria-expanded="false" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-1" class="collapse list-unstyled sidebar-section depth1 ">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./PhyPhox.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">1</span>&nbsp; <span class="chapter-title">Phy-Phox: Physics Phone Experiments</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./PhET.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">2</span>&nbsp; <span class="chapter-title">PhET Interactive Simulations</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./Scientific.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">3</span>&nbsp; <span class="chapter-title">Scientific Enquiry</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-2" role="navigation" aria-expanded="false">
+ <span class="menu-text">The Basics</span></a>
+          <a class="sidebar-item-toggle text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-2" role="navigation" aria-expanded="false" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-2" class="collapse list-unstyled sidebar-section depth1 ">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./BasicPhysics.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">4</span>&nbsp; <span class="chapter-title">Basic Physics</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./WorkEnergyPower.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">5</span>&nbsp; <span class="chapter-title">Work, Energy, &amp; Power</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-3" role="navigation" aria-expanded="false">
+ <span class="menu-text">Mechanics</span></a>
+          <a class="sidebar-item-toggle text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-3" role="navigation" aria-expanded="false" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-3" class="collapse list-unstyled sidebar-section depth1 ">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./ForcesNewton.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">6</span>&nbsp; <span class="chapter-title">Forces and Newton’s Laws</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./Inertia.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">7</span>&nbsp; <span class="chapter-title">Inertia</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./Momentum.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">8</span>&nbsp; <span class="chapter-title">Momentum</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./CircularMotion.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">9</span>&nbsp; <span class="chapter-title">Circular Motion</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./Friction.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">10</span>&nbsp; <span class="chapter-title">Friction</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./Statics.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">11</span>&nbsp; <span class="chapter-title">Statics</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./Elasticity.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">12</span>&nbsp; <span class="chapter-title">Elasticity</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./Fluids.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">13</span>&nbsp; <span class="chapter-title">Fluids</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./MiscMechanics.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">14</span>&nbsp; <span class="chapter-title">Miscellaneous Mechanics</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-4" role="navigation" aria-expanded="true">
+ <span class="menu-text">The Earth and Beyond</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-4" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-4" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./Astronomy.html" class="sidebar-item-text sidebar-link active">
+ <span class="menu-text"><span class="chapter-number">15</span>&nbsp; <span class="chapter-title">Astronomy</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-5" role="navigation" aria-expanded="false">
+ <span class="menu-text">Electricity</span></a>
+          <a class="sidebar-item-toggle text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-5" role="navigation" aria-expanded="false" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-5" class="collapse list-unstyled sidebar-section depth1 ">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./CurrentElectricity.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">16</span>&nbsp; <span class="chapter-title">Current Electricity</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./Capacitors.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">17</span>&nbsp; <span class="chapter-title">Capacitors</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./Electromagnetism.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">18</span>&nbsp; <span class="chapter-title">Electromagnetism</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-6" role="navigation" aria-expanded="false">
+ <span class="menu-text">Fields</span></a>
+          <a class="sidebar-item-toggle text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-6" role="navigation" aria-expanded="false" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-6" class="collapse list-unstyled sidebar-section depth1 ">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./Electrostatics.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">19</span>&nbsp; <span class="chapter-title">Electrostatics</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./Gravity.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">20</span>&nbsp; <span class="chapter-title">Gravity</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-7" role="navigation" aria-expanded="false">
+ <span class="menu-text">Thermal Physics</span></a>
+          <a class="sidebar-item-toggle text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-7" role="navigation" aria-expanded="false" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-7" class="collapse list-unstyled sidebar-section depth1 ">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./GasLaws.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">21</span>&nbsp; <span class="chapter-title">Gas Laws</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./ThermalPhysics.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">22</span>&nbsp; <span class="chapter-title">Thermal Physics</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-8" role="navigation" aria-expanded="false">
+ <span class="menu-text">Waves &amp; Optics</span></a>
+          <a class="sidebar-item-toggle text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-8" role="navigation" aria-expanded="false" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-8" class="collapse list-unstyled sidebar-section depth1 ">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./VibrationsWaves.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">23</span>&nbsp; <span class="chapter-title">Vibrations and Waves</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./optics.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">24</span>&nbsp; <span class="chapter-title">Optics</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-9" role="navigation" aria-expanded="false">
+ <span class="menu-text">Nuclear &amp; Quantum</span></a>
+          <a class="sidebar-item-toggle text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-9" role="navigation" aria-expanded="false" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-9" class="collapse list-unstyled sidebar-section depth1 ">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./Quanta.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">25</span>&nbsp; <span class="chapter-title">Quanta</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./NuclearPhysics.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">26</span>&nbsp; <span class="chapter-title">Nuclear Physics</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./Radioactivity.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">27</span>&nbsp; <span class="chapter-title">Radioactivity</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-10" role="navigation" aria-expanded="false">
+ <span class="menu-text">Quick Demonstrations</span></a>
+          <a class="sidebar-item-toggle text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-10" role="navigation" aria-expanded="false" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-10" class="collapse list-unstyled sidebar-section depth1 ">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./QuickDemos.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">28</span>&nbsp; <span class="chapter-title">Quick Demonstrations</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./references.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">References</span></a>
+  </div>
+</li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-11" role="navigation" aria-expanded="false">
+ <span class="menu-text">Appendices</span></a>
+          <a class="sidebar-item-toggle text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-11" role="navigation" aria-expanded="false" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-11" class="collapse list-unstyled sidebar-section depth1 ">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./MoreResources.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">A</span>&nbsp; <span class="chapter-title">More Resources</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./PictureCredits.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">B</span>&nbsp; <span class="chapter-title">Picture credits</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+    </ul>
+    </div>
+</nav>
+<div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" class="toc-active">
+    <h2 id="toc-title">On this page</h2>
+   
+  <ul>
+  <li><a href="#basic-astronomy-theory" id="toc-basic-astronomy-theory" class="nav-link active" data-scroll-target="#basic-astronomy-theory"><span class="header-section-number">15.1</span> Basic Astronomy Theory</a>
+  <ul class="collapse">
+  <li><a href="#key-definitions" id="toc-key-definitions" class="nav-link" data-scroll-target="#key-definitions"><span class="header-section-number">15.1.1</span> Key Definitions</a></li>
+  <li><a href="#celestial-objects" id="toc-celestial-objects" class="nav-link" data-scroll-target="#celestial-objects"><span class="header-section-number">15.1.2</span> Celestial Objects</a></li>
+  <li><a href="#the-solar-system" id="toc-the-solar-system" class="nav-link" data-scroll-target="#the-solar-system"><span class="header-section-number">15.1.3</span> The Solar System</a></li>
+  <li><a href="#keplers-laws-of-planetary-motion" id="toc-keplers-laws-of-planetary-motion" class="nav-link" data-scroll-target="#keplers-laws-of-planetary-motion"><span class="header-section-number">15.1.4</span> Kepler’s Laws of Planetary Motion</a></li>
+  <li><a href="#newtons-law-of-gravitation" id="toc-newtons-law-of-gravitation" class="nav-link" data-scroll-target="#newtons-law-of-gravitation"><span class="header-section-number">15.1.5</span> Newton’s Law of Gravitation</a></li>
+  <li><a href="#orbits-and-circular-motion" id="toc-orbits-and-circular-motion" class="nav-link" data-scroll-target="#orbits-and-circular-motion"><span class="header-section-number">15.1.6</span> Orbits and Circular Motion</a></li>
+  <li><a href="#light-and-observation" id="toc-light-and-observation" class="nav-link" data-scroll-target="#light-and-observation"><span class="header-section-number">15.1.7</span> Light and Observation</a></li>
+  <li><a href="#the-expanding-universe" id="toc-the-expanding-universe" class="nav-link" data-scroll-target="#the-expanding-universe"><span class="header-section-number">15.1.8</span> The Expanding Universe</a></li>
+  <li><a href="#life-cycle-of-stars" id="toc-life-cycle-of-stars" class="nav-link" data-scroll-target="#life-cycle-of-stars"><span class="header-section-number">15.1.9</span> Life Cycle of Stars</a></li>
+  <li><a href="#units-and-distances" id="toc-units-and-distances" class="nav-link" data-scroll-target="#units-and-distances"><span class="header-section-number">15.1.10</span> Units and Distances</a></li>
+  </ul></li>
+  <li><a href="#stories-to-enrich" id="toc-stories-to-enrich" class="nav-link" data-scroll-target="#stories-to-enrich"><span class="header-section-number">15.2</span> Stories to enrich</a>
+  <ul class="collapse">
+  <li><a href="#i-suppose-you-think-there-was-a-big-bang" id="toc-i-suppose-you-think-there-was-a-big-bang" class="nav-link" data-scroll-target="#i-suppose-you-think-there-was-a-big-bang"><span class="header-section-number">15.2.1</span> I suppose you think there was a “Big Bang”?</a></li>
+  <li><a href="#mary-somerville" id="toc-mary-somerville" class="nav-link" data-scroll-target="#mary-somerville"><span class="header-section-number">15.2.2</span> Mary Somerville</a></li>
+  <li><a href="#grote-reber" id="toc-grote-reber" class="nav-link" data-scroll-target="#grote-reber"><span class="header-section-number">15.2.3</span> Grote Reber</a></li>
+  <li><a href="#white-dielectric-material" id="toc-white-dielectric-material" class="nav-link" data-scroll-target="#white-dielectric-material"><span class="header-section-number">15.2.4</span> “White Dielectric Material”</a></li>
+  <li><a href="#in-space-nobody-can-hear-you-snore" id="toc-in-space-nobody-can-hear-you-snore" class="nav-link" data-scroll-target="#in-space-nobody-can-hear-you-snore"><span class="header-section-number">15.2.5</span> In space, nobody can hear you snore…</a></li>
+  <li><a href="#green-stars" id="toc-green-stars" class="nav-link" data-scroll-target="#green-stars"><span class="header-section-number">15.2.6</span> Green stars…</a></li>
+  <li><a href="#listen-to-the-stars" id="toc-listen-to-the-stars" class="nav-link" data-scroll-target="#listen-to-the-stars"><span class="header-section-number">15.2.7</span> Listen to the stars</a></li>
+  <li><a href="#vera-rubin-and-the-case-of-the-missing-mass" id="toc-vera-rubin-and-the-case-of-the-missing-mass" class="nav-link" data-scroll-target="#vera-rubin-and-the-case-of-the-missing-mass"><span class="header-section-number">15.2.8</span> Vera Rubin and the Case of the Missing Mass</a></li>
+  <li><a href="#when-the-universe-was-dark-the-cosmic-dark-ages" id="toc-when-the-universe-was-dark-the-cosmic-dark-ages" class="nav-link" data-scroll-target="#when-the-universe-was-dark-the-cosmic-dark-ages"><span class="header-section-number">15.2.9</span> When the Universe Was Dark: the Cosmic Dark Ages</a></li>
+  <li><a href="#the-star-that-blinked-tabbys-star" id="toc-the-star-that-blinked-tabbys-star" class="nav-link" data-scroll-target="#the-star-that-blinked-tabbys-star"><span class="header-section-number">15.2.10</span> The Star That Blinked – Tabby’s Star</a></li>
+  <li><a href="#the-voyager-golden-record" id="toc-the-voyager-golden-record" class="nav-link" data-scroll-target="#the-voyager-golden-record"><span class="header-section-number">15.2.11</span> The Voyager Golden Record</a></li>
+  </ul></li>
+  <li><a href="#practical-work-and-demos" id="toc-practical-work-and-demos" class="nav-link" data-scroll-target="#practical-work-and-demos"><span class="header-section-number">15.3</span> Practical work and Demos</a>
+  <ul class="collapse">
+  <li><a href="#toilet-paper-solar-system" id="toc-toilet-paper-solar-system" class="nav-link" data-scroll-target="#toilet-paper-solar-system"><span class="header-section-number">15.3.1</span> Toilet Paper Solar System</a></li>
+  <li><a href="#craters-from-a-pan-of-porridge" id="toc-craters-from-a-pan-of-porridge" class="nav-link" data-scroll-target="#craters-from-a-pan-of-porridge"><span class="header-section-number">15.3.2</span> Craters from a pan of porridge</a></li>
+  <li><a href="#rotation-period-of-the-moon" id="toc-rotation-period-of-the-moon" class="nav-link" data-scroll-target="#rotation-period-of-the-moon"><span class="header-section-number">15.3.3</span> Rotation period of the Moon</a></li>
+  <li><a href="#build-a-comet" id="toc-build-a-comet" class="nav-link" data-scroll-target="#build-a-comet"><span class="header-section-number">15.3.4</span> Build a comet</a></li>
+  <li><a href="#making-impact-craters" id="toc-making-impact-craters" class="nav-link" data-scroll-target="#making-impact-craters"><span class="header-section-number">15.3.5</span> Making impact craters</a></li>
+  <li><a href="#model-lunar-craters" id="toc-model-lunar-craters" class="nav-link" data-scroll-target="#model-lunar-craters"><span class="header-section-number">15.3.6</span> Model lunar craters</a></li>
+  <li><a href="#expansion-of-the-universe" id="toc-expansion-of-the-universe" class="nav-link" data-scroll-target="#expansion-of-the-universe"><span class="header-section-number">15.3.7</span> Expansion of the Universe</a></li>
+  <li><a href="#some-simple-observational-astronomy" id="toc-some-simple-observational-astronomy" class="nav-link" data-scroll-target="#some-simple-observational-astronomy"><span class="header-section-number">15.3.8</span> Some simple Observational Astronomy</a></li>
+  <li><a href="#seasons-tubes" id="toc-seasons-tubes" class="nav-link" data-scroll-target="#seasons-tubes"><span class="header-section-number">15.3.9</span> Seasons tubes</a></li>
+  <li><a href="#the-minimum-age-of-the-universe" id="toc-the-minimum-age-of-the-universe" class="nav-link" data-scroll-target="#the-minimum-age-of-the-universe"><span class="header-section-number">15.3.10</span> The minimum age of the Universe</a></li>
+  <li><a href="#astronomical-distances---simplified" id="toc-astronomical-distances---simplified" class="nav-link" data-scroll-target="#astronomical-distances---simplified"><span class="header-section-number">15.3.11</span> Astronomical distances - simplified</a></li>
+  <li><a href="#make-a-sundial" id="toc-make-a-sundial" class="nav-link" data-scroll-target="#make-a-sundial"><span class="header-section-number">15.3.12</span> Make a sundial</a></li>
+  <li><a href="#the-umbrella-model-of-the-sky" id="toc-the-umbrella-model-of-the-sky" class="nav-link" data-scroll-target="#the-umbrella-model-of-the-sky"><span class="header-section-number">15.3.13</span> The umbrella model of the sky</a></li>
+  <li><a href="#precession-with-a-gyroscope" id="toc-precession-with-a-gyroscope" class="nav-link" data-scroll-target="#precession-with-a-gyroscope"><span class="header-section-number">15.3.14</span> Precession with a gyroscope</a></li>
+  <li><a href="#walking-round-the-class-parallax" id="toc-walking-round-the-class-parallax" class="nav-link" data-scroll-target="#walking-round-the-class-parallax"><span class="header-section-number">15.3.15</span> Walking round the class: parallax</a></li>
+  <li><a href="#measuring-the-earth-with-another-school" id="toc-measuring-the-earth-with-another-school" class="nav-link" data-scroll-target="#measuring-the-earth-with-another-school"><span class="header-section-number">15.3.16</span> Measuring the Earth with another school</a></li>
+  <li><a href="#how-far-away-is-the-moon-ask-an-eclipse" id="toc-how-far-away-is-the-moon-ask-an-eclipse" class="nav-link" data-scroll-target="#how-far-away-is-the-moon-ask-an-eclipse"><span class="header-section-number">15.3.17</span> How far away is the Moon? Ask an eclipse</a></li>
+  </ul></li>
+  <li><a href="#a-note-on-telescopes" id="toc-a-note-on-telescopes" class="nav-link" data-scroll-target="#a-note-on-telescopes"><span class="header-section-number">15.4</span> A note on telescopes</a>
+  <ul class="collapse">
+  <li><a href="#measuring-the-sun-with-a-pinhole" id="toc-measuring-the-sun-with-a-pinhole" class="nav-link" data-scroll-target="#measuring-the-sun-with-a-pinhole"><span class="header-section-number">15.4.1</span> Measuring the Sun with a pinhole</a></li>
+  </ul></li>
+  </ul>
+<div class="toc-actions"><ul><li><a href="https://github.com/jrowing/PhysicsTeachingSourcebook/edit/main/Astronomy.qmd" class="toc-action"><i class="bi bi-github"></i>Edit this page</a></li><li><a href="https://github.com/jrowing/PhysicsTeachingSourcebook/issues/new" class="toc-action"><i class="bi empty"></i>Report an issue</a></li></ul></div></nav>
+    </div>
+<!-- main -->
+<main class="content page-columns page-full" id="quarto-document-content">
+
+<header id="title-block-header" class="quarto-title-block default"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./Astronomy.html">The Earth and Beyond</a></li><li class="breadcrumb-item"><a href="./Astronomy.html"><span class="chapter-number">15</span>&nbsp; <span class="chapter-title">Astronomy</span></a></li></ol></nav>
+<div class="quarto-title">
+<h1 class="title"><span class="chapter-number">15</span>&nbsp; <span class="chapter-title">Astronomy</span></h1>
+</div>
+
+
+
+<div class="quarto-title-meta">
+
+    
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<section id="basic-astronomy-theory" class="level2" data-number="15.1">
+<h2 data-number="15.1" class="anchored" data-anchor-id="basic-astronomy-theory"><span class="header-section-number">15.1</span> Basic Astronomy Theory</h2>
+<section id="key-definitions" class="level3" data-number="15.1.1">
+<h3 data-number="15.1.1" class="anchored" data-anchor-id="key-definitions"><span class="header-section-number">15.1.1</span> Key Definitions</h3>
+<ul>
+<li><strong>Astronomy</strong> is the study of everything beyond the Earth’s atmosphere; <strong>astrophysics</strong> uses the laws of physics to explain what astronomers see.</li>
+</ul>
+</section>
+<section id="celestial-objects" class="level3" data-number="15.1.2">
+<h3 data-number="15.1.2" class="anchored" data-anchor-id="celestial-objects"><span class="header-section-number">15.1.2</span> Celestial Objects</h3>
+<ul>
+<li><strong>Stars</strong> are huge balls of hot plasma, powered by nuclear fusion.</li>
+<li><strong>Planets</strong> orbit a star, are massive enough for gravity to have pulled them round, and have cleared their orbit of other objects.</li>
+<li><strong>Moons</strong> are natural satellites of planets.</li>
+<li><strong>Asteroids</strong> and <strong>comets</strong> are small bodies; comets contain ice and dust.</li>
+<li><strong>Galaxies</strong> are huge systems of stars, gas, dust and dark matter held together by gravity.</li>
+</ul>
+</section>
+<section id="the-solar-system" class="level3" data-number="15.1.3">
+<h3 data-number="15.1.3" class="anchored" data-anchor-id="the-solar-system"><span class="header-section-number">15.1.3</span> The Solar System</h3>
+<ul>
+<li>The <strong>Sun</strong> is a main sequence star.</li>
+<li>The <strong>inner planets</strong> (Mercury to Mars) are rocky; the <strong>outer planets</strong> (Jupiter to Neptune) are gas and ice giants.</li>
+<li>The orbits are <strong>ellipses</strong>, described by <strong>Kepler’s laws</strong>.</li>
+</ul>
+</section>
+<section id="keplers-laws-of-planetary-motion" class="level3" data-number="15.1.4">
+<h3 data-number="15.1.4" class="anchored" data-anchor-id="keplers-laws-of-planetary-motion"><span class="header-section-number">15.1.4</span> Kepler’s Laws of Planetary Motion</h3>
+<ol type="1">
+<li><strong>Kepler’s first law:</strong> each planet moves in an ellipse with the Sun at one focus.</li>
+<li><strong>Kepler’s second law:</strong> the line joining the planet to the Sun sweeps out equal areas in equal times, so planets move faster when they’re closer to the Sun.</li>
+<li><strong>Kepler’s third law:</strong> <span class="math display">\[
+\frac{r^3}{T^2} = \text{constant}
+\]</span> where <span class="math inline">\(r\)</span> is the semi-major axis of the orbit and <span class="math inline">\(T\)</span> the period.</li>
+</ol>
+</section>
+<section id="newtons-law-of-gravitation" class="level3" data-number="15.1.5">
+<h3 data-number="15.1.5" class="anchored" data-anchor-id="newtons-law-of-gravitation"><span class="header-section-number">15.1.5</span> Newton’s Law of Gravitation</h3>
+<p>The gravitational force between two masses is <span class="math display">\[
+F = \frac{G m_1 m_2}{r^2}
+\]</span></p>
+<ul>
+<li>where <span class="math inline">\(G = 6.67 \times 10^{-11}\)</span> N m² kg⁻² is the gravitational constant. The force is always attractive and acts along the line joining the two masses.</li>
+</ul>
+</section>
+<section id="orbits-and-circular-motion" class="level3" data-number="15.1.6">
+<h3 data-number="15.1.6" class="anchored" data-anchor-id="orbits-and-circular-motion"><span class="header-section-number">15.1.6</span> Orbits and Circular Motion</h3>
+<p>For a circular orbit around a mass <span class="math inline">\(M\)</span>:</p>
+<ul>
+<li><p>orbital speed <span class="math inline">\(v = \sqrt{GM/r}\)</span></p></li>
+<li><p>orbital period <span class="math inline">\(T = \dfrac{2\pi r}{v} = 2\pi \sqrt{\dfrac{r^3}{GM}}\)</span></p></li>
+</ul>
+</section>
+<section id="light-and-observation" class="level3" data-number="15.1.7">
+<h3 data-number="15.1.7" class="anchored" data-anchor-id="light-and-observation"><span class="header-section-number">15.1.7</span> Light and Observation</h3>
+<ul>
+<li><strong>Spectroscopy</strong> tells us what stars are made of and how they’re moving.</li>
+<li>Light from objects moving away from us is <strong>redshifted</strong> to longer wavelengths: <span class="math display">\[
+z = \frac{\lambda_{\text{observed}} - \lambda_{\text{emitted}}}{\lambda_{\text{emitted}}}
+\]</span></li>
+<li>For speeds much less than <span class="math inline">\(c\)</span>, the <strong>Doppler</strong> shift gives the speed along the line of sight: <span class="math display">\[
+\frac{\Delta \lambda}{\lambda} = \frac{v}{c}
+\]</span></li>
+</ul>
+</section>
+<section id="the-expanding-universe" class="level3" data-number="15.1.8">
+<h3 data-number="15.1.8" class="anchored" data-anchor-id="the-expanding-universe"><span class="header-section-number">15.1.8</span> The Expanding Universe</h3>
+<ul>
+<li><p><strong>Hubble’s law</strong>: galaxies are moving away from us with a speed proportional to their distance, <span class="math inline">\(v = H_0 d\)</span>, where <span class="math inline">\(H_0\)</span> is the Hubble constant.</p></li>
+<li><p>The evidence for the <strong>Big Bang</strong> includes:</p>
+<ul>
+<li>the redshift of distant galaxies</li>
+<li>the cosmic microwave background radiation (CMB)</li>
+<li>the amounts of the lightest elements, hydrogen and helium</li>
+</ul></li>
+</ul>
+</section>
+<section id="life-cycle-of-stars" class="level3" data-number="15.1.9">
+<h3 data-number="15.1.9" class="anchored" data-anchor-id="life-cycle-of-stars"><span class="header-section-number">15.1.9</span> Life Cycle of Stars</h3>
+<ul>
+<li><strong>Low-mass stars</strong>: nebula → protostar → main sequence → red giant → white dwarf</li>
+<li><strong>High-mass stars</strong>: nebula → protostar → main sequence → red supergiant → supernova → neutron star or black hole</li>
+</ul>
+</section>
+<section id="units-and-distances" class="level3" data-number="15.1.10">
+<h3 data-number="15.1.10" class="anchored" data-anchor-id="units-and-distances"><span class="header-section-number">15.1.10</span> Units and Distances</h3>
+<table class="table">
+<colgroup>
+<col style="width: 23%">
+<col style="width: 23%">
+<col style="width: 23%">
+<col style="width: 28%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Quantity</th>
+<th>Symbol</th>
+<th>Units</th>
+<th>Typical Value</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Astronomical Unit</td>
+<td>AU</td>
+<td><span class="math inline">\(1.5 \times 10^{11}\)</span> m</td>
+<td>Earth-Sun distance</td>
+</tr>
+<tr class="even">
+<td>Light-year</td>
+<td>ly</td>
+<td><span class="math inline">\(\approx 9.46 \times 10^{15}\)</span> m</td>
+<td>Distance light travels in one year</td>
+</tr>
+<tr class="odd">
+<td>Parsec</td>
+<td>pc</td>
+<td><span class="math inline">\(\approx 3.26\)</span> ly</td>
+<td>Used in measuring stellar distances</td>
+</tr>
+</tbody>
+</table>
+<p>For a fuller treatment, see Andrew Fraknoi, David Morrison and Sidney Wolff, <a href="https://openstax.org/books/astronomy-2e/pages/1-introduction"><em>Astronomy 2e</em></a> (OpenStax, 2022).</p>
+</section>
+</section>
+<section id="stories-to-enrich" class="level2 page-columns page-full" data-number="15.2">
+<h2 data-number="15.2" class="anchored" data-anchor-id="stories-to-enrich"><span class="header-section-number">15.2</span> Stories to enrich</h2>
+<section id="i-suppose-you-think-there-was-a-big-bang" class="level3 page-columns page-full" data-number="15.2.1">
+<h3 data-number="15.2.1" class="anchored" data-anchor-id="i-suppose-you-think-there-was-a-big-bang"><span class="header-section-number">15.2.1</span> I suppose you think there was a “Big Bang”?</h3>
+
+<div class="no-row-height column-margin column-container page-columns page-full"><div class="demo-margin beside-h3 page-columns page-full">
+<div class="margin-references">
+<p>Kragh, Helge. 2024. <a href="https://doi.org/10.1038/d41586-024-00894-z"><span>“How the Big Bang Got Its Name.”</span></a> <em>Nature</em> 627: 726–28.</p>
+<p>St John’s College, Cambridge. 2024. <a href="https://www.joh.cam.ac.uk/node/3163"><span>“Hoyle on the Radio: Creating the <span>‘Big Bang’</span>.”</span></a><span class="citation" data-cites="johns_hoyle kragh2024" hidden=""></span></p>
+</div>
+</div></div><p>The name “Big Bang” was coined by the British astronomer Fred Hoyle on BBC radio in 1949. Hoyle believed in the rival steady state theory, in which the universe had always existed, and it’s often said he meant the name as a put-down for Georges Lemaître’s idea that the universe began in a hot, dense state. The historian Helge Kragh argues that Hoyle simply wanted a vivid image for his listeners. Either way, the name stuck, and Hoyle never accepted the theory.</p>
+<div class="quarto-figure quarto-figure-center page-columns page-full">
+<figure class="figure page-columns page-full">
+<p><img src="images/stories/hubble-ultra-deep-field.jpg" class="story-picture in-text img-fluid figure-img" style="width:55.0%"></p>
+<figcaption class="margin-caption">The Hubble Ultra Deep Field: nearly every speck is a galaxy. <em>NASA/ESA, public domain.</em></figcaption>
+</figure>
+</div>
+<p><em>Sources:</em> <span class="citation" data-cites="kragh2024 johns_hoyle">(<a href="#ref-kragh2024" role="doc-biblioref">Kragh 2024</a>; <a href="#ref-johns_hoyle" role="doc-biblioref">St John’s College, Cambridge 2024</a>)</span></p>
+</section>
+<section id="mary-somerville" class="level3 page-columns page-full" data-number="15.2.2">
+<h3 data-number="15.2.2" class="anchored" data-anchor-id="mary-somerville"><span class="header-section-number">15.2.2</span> Mary Somerville</h3>
+<p>Mary Somerville (1780–1872) was one of the best-known scientists of the 19th century, and one of its finest science writers.</p>
+<div class="quarto-figure quarto-figure-center page-columns page-full">
+<figure class="figure page-columns page-full">
+<p><img src="images/stories/mary-somerville.jpg" class="story-picture in-text img-fluid figure-img" style="width:44.0%"></p>
+<figcaption class="margin-caption">Mary Somerville’s self-portrait. <em>Mary Somerville, public domain.</em></figcaption>
+</figure>
+</div>
+<section id="early-life-and-education" class="level4">
+<h4 class="anchored" data-anchor-id="early-life-and-education">Early Life and Education</h4>
+<p>She was born in Jedburgh in the Scottish Borders, at a time when girls were barely educated. She taught herself algebra and geometry in secret, at night, from borrowed books including Euclid and Newton’s <em>Principia</em>; her family were worried it would damage her health. In 1831 she published <em>The Mechanism of the Heavens</em>, a translation of Laplace’s great work on celestial mechanics with so much explanation added that it became a textbook at Cambridge. Her next book, <em>On the Connexion of the Physical Sciences</em> (1834), drew together astronomy, physics, chemistry and geology. When William Whewell reviewed it, he coined a new word for people like her: “scientist”. She later wrote <em>Physical Geography</em> (1848) and <em>Molecular and Microscopic Science</em> (1869), the last when she was nearly 90.</p>
+</section>
+<section id="recognition-and-legacy" class="level4 page-columns page-full">
+<h4 class="anchored" data-anchor-id="recognition-and-legacy">Recognition and Legacy</h4>
+
+<div class="no-row-height column-margin column-container page-columns page-full"><div class="demo-margin beside-h4 page-columns page-full">
+<div class="margin-references">
+<p>O’Connor, J. J., and E. F. Robertson. 2024. <a href="https://mathshistory.st-andrews.ac.uk/Biographies/Somerville/"><span>“Mary Fairfax Greig Somerville.”</span></a> MacTutor, University of St Andrews.<span class="citation" data-cites="mactutor_somerville" hidden=""></span></p>
+</div>
+</div></div><p>In 1835 she and Caroline Herschel became the first two women elected to the Royal Astronomical Society, as honorary members. She campaigned for women’s education and for women’s right to vote, and Somerville College, Oxford, founded in 1879, is named after her. She’s on the Royal Bank of Scotland £10 note. She married twice; her second husband, William Somerville, was very supportive of her work. As a girl she and her brother refused to take sugar in their tea, in protest against the slave trade.</p>
+<p><em>Sources:</em> <span class="citation" data-cites="mactutor_somerville">(<a href="#ref-mactutor_somerville" role="doc-biblioref">O’Connor and Robertson 2024</a>)</span></p>
+</section>
+</section>
+<section id="grote-reber" class="level3 page-columns page-full" data-number="15.2.3">
+<h3 data-number="15.2.3" class="anchored" data-anchor-id="grote-reber"><span class="header-section-number">15.2.3</span> Grote Reber</h3>
+<section id="early-life-career" class="level4 page-columns page-full">
+<h4 class="anchored" data-anchor-id="early-life-career">Early Life &amp; Career</h4>
+<div class="quarto-figure quarto-figure-center page-columns page-full">
+<figure class="figure page-columns page-full">
+<p><img src="images/stories/reber-telescope.png" class="story-picture in-text img-fluid figure-img" style="width:43.0%"></p>
+<figcaption class="margin-caption">Reber’s home-made radio telescope in Wheaton, Illinois. <em>Grote Reber, public domain.</em></figcaption>
+</figure>
+</div>
+<p>Grote Reber was born in Wheaton, Illinois, in 1911. He studied electrical engineering, worked for radio manufacturers in Chicago, and was a keen radio ham.</p>
+</section>
+<section id="pioneer-of-radio-astronomy" class="level4">
+<h4 class="anchored" data-anchor-id="pioneer-of-radio-astronomy">Pioneer of Radio Astronomy</h4>
+<p>In 1932 Karl Jansky, an engineer at Bell Labs tracking down the hiss on transatlantic radio telephone calls, found that some of it came from the Milky Way. Hardly anyone took any notice, but Reber did. In 1937, with his own money, he built a 9 m (31 ft) dish in his back garden, the first purpose-built radio telescope. The neighbours were baffled; local children climbed on it.</p>
+</section>
+<section id="breakthrough-work" class="level4">
+<h4 class="anchored" data-anchor-id="breakthrough-work">Breakthrough Work</h4>
+<p>Working at night, when there was less interference from car engines, he made the first maps of the sky at radio wavelengths. They showed that the strongest radio sources lie towards the centre of the Milky Way, and in Cygnus and Cassiopeia.</p>
+</section>
+<section id="legacy-and-later-life" class="level4 page-columns page-full">
+<h4 class="anchored" data-anchor-id="legacy-and-later-life">Legacy and Later Life</h4>
+
+<div class="no-row-height column-margin column-container page-columns page-full"><div class="demo-margin beside-h4 page-columns page-full">
+<div class="margin-references">
+<p>National Radio Astronomy Observatory. 2024. <a href="https://public.nrao.edu/?p=2502"><span>“Grote Reber’s First Radio Telescope.”</span></a></p>
+<p>Green Bank Observatory. 2024. <a href="https://greenbankobservatory.org/about/telescopes/reber-telelescope/"><span>“Reber Telescope.”</span></a><span class="citation" data-cites="greenbank_reber nrao_reber" hidden=""></span></p>
+</div>
+</div></div><p>For several years he was more or less the world’s only radio astronomer. Radio astronomy went on to discover pulsars, quasars and the cosmic microwave background. In 1954 he moved to Tasmania, where at certain times the ionosphere lets very long radio waves through, and he carried on working there, independently and unconventionally, until he died in 2002, two days before his 91st birthday.</p>
+<p><em>Sources:</em> <span class="citation" data-cites="nrao_reber greenbank_reber">(<a href="#ref-nrao_reber" role="doc-biblioref">National Radio Astronomy Observatory 2024</a>; <a href="#ref-greenbank_reber" role="doc-biblioref">Green Bank Observatory 2024</a>)</span></p>
+</section>
+</section>
+<section id="white-dielectric-material" class="level3 page-columns page-full" data-number="15.2.4">
+<h3 data-number="15.2.4" class="anchored" data-anchor-id="white-dielectric-material"><span class="header-section-number">15.2.4</span> “White Dielectric Material”</h3>
+
+<div class="no-row-height column-margin column-container page-columns page-full"><div class="demo-margin beside-h3 page-columns page-full">
+<div class="margin-references">
+<p>Penzias, A. A., and R. W. Wilson. 1965. <a href="https://doi.org/10.1086/148307"><span>“A Measurement of Excess Antenna Temperature at 4080 Mc/s.”</span></a> <em>The Astrophysical Journal</em> 142: 419–21.</p>
+<p>American Physical Society. 2008. <a href="https://www.aps.org/funding-recognition/historic-sites/holmdel-horn-antenna"><span>“Historic Site: Holmdel Horn Antenna.”</span></a></p>
+<p>NPR. 2024. <a href="https://www.npr.org/2024/01/24/1226572843/arno-penzias-obituary-big-bang-theory"><span>“Arno Penzias, Who Helped Confirm the Big Bang Theory, Dies at 90.”</span></a><span class="citation" data-cites="aps_holmdel npr_penzias penzias1965" hidden=""></span></p>
+</div>
+</div><div class="quarto-figure quarto-figure-center page-columns page-full">
+<figure class="figure page-columns page-full">
+<p><img src="images/stories/holmdel-horn.jpg" class="story-picture img-fluid figure-img" style="width:64.0%"></p>
+<figcaption class="margin-caption">The horn antenna at Holmdel, New Jersey. <em>NASA, restored by Bammesk, public domain.</em></figcaption>
+</figure>
+</div></div>
+<p>In 1964 Arno Penzias and Robert Wilson, radio astronomers at Bell Labs, were using a large horn antenna in Holmdel, New Jersey, to measure faint radio signals from our galaxy. However hard they tried, they picked up a faint hiss of microwaves coming equally from every direction in the sky, day and night. Looking for the cause, they evicted a pair of pigeons that were nesting in the antenna and cleaned out what Penzias politely called “white dielectric material”.</p>
+<p>The hiss didn’t go away. Meanwhile, a few miles down the road at Princeton, Robert Dicke’s group was building an instrument to look for the afterglow of the Big Bang. When they heard about the hiss, Dicke reportedly told his team, “Boys, we’ve been scooped.” Penzias and Wilson won the Nobel Prize in 1978 for discovering the cosmic microwave background.</p>
+<p><em>Sources:</em> <span class="citation" data-cites="penzias1965 aps_holmdel npr_penzias">(<a href="#ref-penzias1965" role="doc-biblioref">Penzias and Wilson 1965</a>; <a href="#ref-aps_holmdel" role="doc-biblioref">American Physical Society 2008</a>; <a href="#ref-npr_penzias" role="doc-biblioref">NPR 2024</a>)</span></p>
+</section>
+<section id="in-space-nobody-can-hear-you-snore" class="level3 page-columns page-full" data-number="15.2.5">
+<h3 data-number="15.2.5" class="anchored" data-anchor-id="in-space-nobody-can-hear-you-snore"><span class="header-section-number">15.2.5</span> In space, nobody can hear you snore…</h3>
+
+<div class="no-row-height column-margin column-container page-columns page-full"><div class="demo-margin beside-h3 page-columns page-full">
+<div class="margin-references">
+<p>European Space Agency. 2024b. <a href="https://www.esa.int/kids/en/learn/Life_in_Space/Living_in_space/Sleeping_in_space"><span>“Sleeping in Space.”</span></a></p>
+<p>Canadian Space Agency. 2024. <a href="https://asc-csa.gc.ca/eng/astronauts/living-in-space/sleeping-in-space.asp"><span>“Sleeping in Space.”</span></a><span class="citation" data-cites="csa_sleep esa_sleep" hidden=""></span></p>
+</div>
+</div></div><p>Not true, of course: the International Space Station is full of air (and noisy fans), so you can hear perfectly well. But astronauts do have to sleep near a ventilator. In microgravity there’s no convection, so warm breath doesn’t rise away. Without air being blown past them, the carbon dioxide they breathe out would build up around their heads.</p>
+<p><em>Sources:</em> <span class="citation" data-cites="esa_sleep csa_sleep">(<a href="#ref-esa_sleep" role="doc-biblioref">European Space Agency 2024b</a>; <a href="#ref-csa_sleep" role="doc-biblioref">Canadian Space Agency 2024</a>)</span></p>
+</section>
+<section id="green-stars" class="level3 page-columns page-full" data-number="15.2.6">
+<h3 data-number="15.2.6" class="anchored" data-anchor-id="green-stars"><span class="header-section-number">15.2.6</span> Green stars…</h3>
+
+<div class="no-row-height column-margin column-container page-columns page-full"><div class="demo-margin beside-h3 page-columns page-full">
+<div class="margin-references">
+<p>BBC Science Focus. 2023. <a href="https://www.sciencefocus.com/space/why-arent-there-any-green-stars"><span>“Why Aren’t There Any Green Stars?”</span></a></p>
+<p>Astronomy Magazine. 2024. <a href="https://www.astronomy.com/science/why-are-there-no-green-stars-2/"><span>“Why Are There No Green Stars?”</span></a><span class="citation" data-cites="astronomy_green sciencefocus_green" hidden=""></span></p>
+</div>
+</div></div><p>Why are there no green stars? A star whose radiation peaked in the green would have a surface temperature of about 5000–6000 K. But a black body that hot also gives out lots of red and blue light, so overall it looks white, or slightly yellow: in fact, that’s the Sun. Stars can look red, orange, yellow, white or blue, but never green.</p>
+<div class="quarto-figure quarto-figure-center page-columns page-full">
+<figure class="figure page-columns page-full">
+<p><img src="images/stories/star-colours.jpg" class="story-picture in-text img-fluid figure-img" style="width:51.0%"></p>
+<figcaption class="margin-caption">The star cluster Messier 15: red, orange, yellow, white and blue stars, but no green ones. <em>NASA/ESA, CC BY 3.0.</em></figcaption>
+</figure>
+</div>
+<p><em>Sources:</em> <span class="citation" data-cites="sciencefocus_green astronomy_green">(<a href="#ref-sciencefocus_green" role="doc-biblioref">BBC Science Focus 2023</a>; <a href="#ref-astronomy_green" role="doc-biblioref">Astronomy Magazine 2024</a>)</span></p>
+</section>
+<section id="listen-to-the-stars" class="level3 page-columns page-full" data-number="15.2.7">
+<h3 data-number="15.2.7" class="anchored" data-anchor-id="listen-to-the-stars"><span class="header-section-number">15.2.7</span> Listen to the stars</h3>
+
+<div class="no-row-height column-margin column-container page-columns page-full"><div class="demo-margin beside-h3 page-columns page-full">
+<div class="margin-references">
+<p>Díaz-Merced, Wanda. 2016. <a href="https://www.ted.com/talks/wanda_diaz_merced_how_a_blind_astronomer_found_a_way_to_hear_the_stars"><span>“How a Blind Astronomer Found a Way to Hear the Stars.”</span></a> TED.<span class="citation" data-cites="ted_diazmerced" hidden=""></span></p>
+</div>
+</div></div><p>Wanda Díaz-Merced lost her sight as a student and developed ways of turning astronomical data into sound, called sonification, so that she could carry on doing astronomy. It’s well worth listening to <a href="https://www.ted.com/talks/wanda_diaz_merced_how_a_blind_astronomer_found_a_way_to_hear_the_stars">her TED talk</a></p>
+<p><em>Sources:</em> <span class="citation" data-cites="ted_diazmerced">(<a href="#ref-ted_diazmerced" role="doc-biblioref">Díaz-Merced 2016</a>)</span></p>
+</section>
+<section id="vera-rubin-and-the-case-of-the-missing-mass" class="level3 page-columns page-full" data-number="15.2.8">
+<h3 data-number="15.2.8" class="anchored" data-anchor-id="vera-rubin-and-the-case-of-the-missing-mass"><span class="header-section-number">15.2.8</span> Vera Rubin and the Case of the Missing Mass</h3>
+
+<div class="no-row-height column-margin column-container page-columns page-full"><div class="demo-margin beside-h3 page-columns page-full">
+<div class="margin-references">
+<p>Rubin, Vera C., and W. Kent Ford. 1970. <a href="https://doi.org/10.1086/150317"><span>“Rotation of the Andromeda Nebula from a Spectroscopic Survey of Emission Regions.”</span></a> <em>The Astrophysical Journal</em> 159: 379–403.</p>
+<p>Joosse, Tess. 2023. <a href="https://www.aps.org/apsnews/2023/05/vera-rubin-paper-dark-matter"><span>“June 1980: Vera Rubin Publishes Paper Hinting at Dark Matter.”</span></a> APS News.<span class="citation" data-cites="aps_rubin rubin1970" hidden=""></span></p>
+</div>
+</div><div class="quarto-figure quarto-figure-center page-columns page-full">
+<figure class="figure page-columns page-full">
+<p><img src="images/stories/andromeda.jpg" class="story-picture img-fluid figure-img"></p>
+<figcaption class="margin-caption">The Andromeda galaxy, one of the first whose rotation Rubin and Ford measured. <em>Adam Evans, CC BY 2.0.</em></figcaption>
+</figure>
+</div></div>
+<p>In the 1970s Vera Rubin and Kent Ford measured how fast stars orbit the centres of spiral galaxies. Like planets in the Solar System, the outer stars should have been going round more slowly. They weren’t: right out to the edges, they were moving just as fast as the inner ones.</p>
+<p>That only made sense if each galaxy contained much more mass than could be seen, spread out in a huge halo around it. Rubin’s measurements became the most convincing early evidence for dark matter, which we now think outweighs ordinary matter by about five to one. She never won a Nobel Prize, which many people think she should have. The Vera C. Rubin Observatory in Chile, which took its first images in 2025 and began its ten-year survey of the southern sky in June 2026, is named after her.</p>
+<p><em>Sources:</em> <span class="citation" data-cites="rubin1970 aps_rubin">(<a href="#ref-rubin1970" role="doc-biblioref">Rubin and Ford 1970</a>; <a href="#ref-aps_rubin" role="doc-biblioref">Joosse 2023</a>)</span></p>
+</section>
+<section id="when-the-universe-was-dark-the-cosmic-dark-ages" class="level3 page-columns page-full" data-number="15.2.9">
+<h3 data-number="15.2.9" class="anchored" data-anchor-id="when-the-universe-was-dark-the-cosmic-dark-ages"><span class="header-section-number">15.2.9</span> When the Universe Was Dark: the Cosmic Dark Ages</h3>
+
+<div class="no-row-height column-margin column-container page-columns page-full"><div class="demo-margin beside-h3 page-columns page-full">
+<div class="margin-references">
+<p>European Space Agency. 2024a. <a href="https://www.esa.int/Science_Exploration/Space_Science/Cosmic_eras"><span>“Cosmic Eras.”</span></a></p>
+<p>NASA. 2023. <a href="https://science.nasa.gov/asset/webb/first-stars-timeline-of-the-universe"><span>“First Stars: Timeline of the Universe.”</span></a><span class="citation" data-cites="esa_cosmiceras nasa_firststars" hidden=""></span></p>
+</div>
+</div><div class="quarto-figure quarto-figure-center page-columns page-full">
+<figure class="figure page-columns page-full">
+<p><img src="images/stories/cmb-planck.jpg" class="story-picture img-fluid figure-img"></p>
+<figcaption class="margin-caption">The cosmic microwave background, light from just before the dark ages, mapped by the Planck satellite. <em>ESA and the Planck Collaboration, CC BY 4.0.</em></figcaption>
+</figure>
+</div></div>
+<p>About 380 000 years after the Big Bang, the Universe had cooled to about 3000 K, cool enough for electrons and nuclei to combine into neutral atoms, and light could travel freely for the first time. We still see that light today, stretched by the expansion of the Universe, as the cosmic microwave background. At first it glowed a dull orange-red, but as the Universe kept expanding the radiation was stretched into the infrared and there was no visible light. The Universe went dark.</p>
+<p>It stayed dark until the first stars started fusing hydrogen, probably somewhere between 100 and 400 million years after the Big Bang. Their ultraviolet light then began to split the hydrogen gas between the galaxies back into ions and electrons (“reionisation”), a process that was largely complete by about one billion years.</p>
+<p><em>Sources:</em> <span class="citation" data-cites="esa_cosmiceras nasa_firststars">(<a href="#ref-esa_cosmiceras" role="doc-biblioref">European Space Agency 2024a</a>; <a href="#ref-nasa_firststars" role="doc-biblioref">NASA 2023</a>)</span></p>
+</section>
+<section id="the-star-that-blinked-tabbys-star" class="level3 page-columns page-full" data-number="15.2.10">
+<h3 data-number="15.2.10" class="anchored" data-anchor-id="the-star-that-blinked-tabbys-star"><span class="header-section-number">15.2.10</span> The Star That Blinked – Tabby’s Star</h3>
+
+<div class="no-row-height column-margin column-container page-columns page-full"><div class="demo-margin beside-h3 page-columns page-full">
+<div class="margin-references">
+<p>Boyajian, T. S. et al. 2016. <a href="https://doi.org/10.1093/mnras/stw218"><span>“Planet Hunters IX. KIC 8462852 – Where’s the Flux?”</span></a> <em>Monthly Notices of the Royal Astronomical Society</em> 457: 3988–4004.</p>
+<p>University of Washington News. 2018. <a href="https://www.washington.edu/news/2018/01/03/space-dust-not-aliens-two-uw-astronomers-assist-in-new-research-on-mysterious-star/"><span>“Space Dust, Not Aliens: Two UW Astronomers Assist in New Research on <span>‘Mysterious’</span> Star.”</span></a><span class="citation" data-cites="boyajian2016 uw_tabby" hidden=""></span></p>
+</div>
+</div></div><p>The Kepler space telescope found that one star, KIC 8462852 (“Tabby’s star”, after the astronomer Tabetha Boyajian), dimmed every so often in a completely irregular way, once by as much as 22%. A planet would block about 1%, at regular intervals.</p>
+<p>People suggested all sorts of explanations, including, briefly, a giant alien “megastructure”. In 2017, observations paid for partly by a Kickstarter campaign caught new dips, and showed that blue light was blocked more than red: the signature of fine dust, not a solid object. The details are still argued about.</p>
+<p><em>Sources:</em> <span class="citation" data-cites="boyajian2016 uw_tabby">(<a href="#ref-boyajian2016" role="doc-biblioref">Boyajian et al. 2016</a>; <a href="#ref-uw_tabby" role="doc-biblioref">University of Washington News 2018</a>)</span></p>
+</section>
+<section id="the-voyager-golden-record" class="level3 page-columns page-full" data-number="15.2.11">
+<h3 data-number="15.2.11" class="anchored" data-anchor-id="the-voyager-golden-record"><span class="header-section-number">15.2.11</span> The Voyager Golden Record</h3>
+
+<div class="no-row-height column-margin column-container page-columns page-full"><div class="demo-margin beside-h3 page-columns page-full">
+<div class="margin-references">
+<p>NASA Science. 2024b. <a href="https://science.nasa.gov/mission/voyager/voyager-golden-record-overview/"><span>“The Golden Record.”</span></a></p>
+<p>NASA Science. 2024a. <a href="https://science.nasa.gov/mission/voyager/golden-record-contents/greetings/"><span>“Greetings to the Universe in 55 Different Languages.”</span></a><span class="citation" data-cites="nasa_golden nasa_golden_greetings" hidden=""></span></p>
+</div>
+</div></div><p>Voyagers 1 and 2, launched in 1977, each carry a gold-plated copper record with sounds and pictures from Earth: greetings in 55 languages, music from Bach to Chuck Berry, a baby crying, whale song and a kiss. The cover has instructions for playing it, and a map showing where the Sun is relative to 14 pulsars.</p>
+<div class="quarto-figure quarto-figure-center page-columns page-full">
+<figure class="figure page-columns page-full">
+<p><img src="images/stories/golden-record.jpg" class="story-picture in-text img-fluid figure-img" style="width:55.0%"></p>
+<figcaption class="margin-caption">The cover of the Voyager Golden Record. <em>NASA/JPL, public domain.</em></figcaption>
+</figure>
+</div>
+<p>Voyager 1 is now the most distant human-made object, over 160 times as far from the Sun as the Earth. The chances of anyone ever finding the records are tiny, but students love designing their own.</p>
+<p><em>Sources:</em> <span class="citation" data-cites="nasa_golden nasa_golden_greetings">(<a href="#ref-nasa_golden" role="doc-biblioref">NASA Science 2024b</a>, <a href="#ref-nasa_golden_greetings" role="doc-biblioref">2024a</a>)</span></p>
+</section>
+</section>
+<section id="practical-work-and-demos" class="level2 page-columns page-full" data-number="15.3">
+<h2 data-number="15.3" class="anchored" data-anchor-id="practical-work-and-demos"><span class="header-section-number">15.3</span> Practical work and Demos</h2>
+<section id="toilet-paper-solar-system" class="level3 page-columns page-full" data-number="15.3.1">
+<h3 data-number="15.3.1" class="anchored" data-anchor-id="toilet-paper-solar-system"><span class="header-section-number">15.3.1</span> Toilet Paper Solar System</h3>
+
+<div class="no-row-height column-margin column-container page-columns page-full"><div class="demo-margin beside-h3 page-columns page-full">
+<div class="equipment-box">
+<p><strong>Equipment:</strong> 60cm Beach ball; Toilet Roll; Card; Scissors; Colouring pens.</p>
+<p>KS3 <span class="ks-dots">●●●●●</span> KS4 <span class="ks-dots">●●●○○</span> KS5 <span class="ks-dots">●●○○○</span></p>
+</div>
+<div class="margin-references">
+<p><em>See also</em> Royal Astronomical Society. n.d. <a href="https://upgrade.ras.ac.uk/sites/default/files/2018-06/toiletpaper_solarsystem.pdf"><span>“Toilet Paper Solar System.”</span></a> (adapted by Suzanne Chippindale 2001).<span class="citation" data-cites="royal_astronomic_toilet_paper_sola" hidden=""></span></p>
+</div>
+</div></div><p>This shows students just how empty the Solar System is. Unroll a toilet roll along a corridor (or the playground) and mark the planets at the scaled distances from the table below. On this scale most of the planets are too small to see, so we’ve cheated and drawn them 100 times bigger than they should be. On the same scale as the distances, the Moon would be only about a millimetre from the Earth, and Neptune ends up about 16 m away (with sheets 11 cm long).</p>
+<p>If the Sun were a 60 cm beach ball:</p>
+<table class="table">
+<colgroup>
+<col style="width: 12%">
+<col style="width: 13%">
+<col style="width: 38%">
+<col style="width: 36%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Planet</th>
+<th>Diameter</th>
+<th>Colour</th>
+<th>Number of Sheets from Sun</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Mercury</td>
+<td>2 mm</td>
+<td>Brown</td>
+<td>2</td>
+</tr>
+<tr class="even">
+<td>Venus</td>
+<td>5 mm</td>
+<td>White</td>
+<td>3.5</td>
+</tr>
+<tr class="odd">
+<td>Earth</td>
+<td>5 mm</td>
+<td>Blue and green</td>
+<td>5</td>
+</tr>
+<tr class="even">
+<td>Mars</td>
+<td>3 mm</td>
+<td>Red</td>
+<td>7.5</td>
+</tr>
+<tr class="odd">
+<td>Jupiter</td>
+<td>62 mm</td>
+<td>Brown stripes with red spot</td>
+<td>26</td>
+</tr>
+<tr class="even">
+<td>Saturn</td>
+<td>50 mm</td>
+<td>Brown with rings</td>
+<td>47.5</td>
+</tr>
+<tr class="odd">
+<td>Uranus</td>
+<td>20 mm</td>
+<td>Light blue</td>
+<td>95</td>
+</tr>
+<tr class="even">
+<td>Neptune</td>
+<td>20 mm</td>
+<td>Dark blue</td>
+<td>149</td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="craters-from-a-pan-of-porridge" class="level3 page-columns page-full" data-number="15.3.2">
+<h3 data-number="15.3.2" class="anchored" data-anchor-id="craters-from-a-pan-of-porridge"><span class="header-section-number">15.3.2</span> Craters from a pan of porridge</h3>
+
+<div class="no-row-height column-margin column-container page-columns page-full"><div class="demo-margin beside-h3 page-columns page-full">
+<div class="equipment-box">
+<p><strong>Equipment:</strong> Pan; Stove; Custard.</p>
+<p>KS3 <span class="ks-dots">●●●●●</span> KS4 <span class="ks-dots">●○○○○</span> KS5 <span class="ks-dots">●○○○○</span></p>
+</div>
+<div class="margin-references">
+<p><em>Adapted from</em> Gibbs, Keith. 1999. <em>The Resourceful Physics Teacher</em>. Institute of Physics Publishing.<span class="citation" data-cites="gibbs1999" hidden=""></span></p>
+</div>
+</div></div><p>Not every crater on the Moon and planets was made by an impact; some are volcanic. A thick liquid heated from below makes a messy but memorable model. Warm a pan of thick custard or porridge slowly on a hot plate and watch the surface: bubbles of steam and air push up, burst, and leave little rimmed pits behind as the surface sets around them. Compare their shapes with impact craters made in sand.</p>
+<p><strong>Safety:</strong> hot, thick liquids spit; keep faces back and use eye protection.</p>
+</section>
+<section id="rotation-period-of-the-moon" class="level3 page-columns page-full" data-number="15.3.3">
+<h3 data-number="15.3.3" class="anchored" data-anchor-id="rotation-period-of-the-moon"><span class="header-section-number">15.3.3</span> Rotation period of the Moon</h3>
+
+<div class="no-row-height column-margin column-container page-columns page-full"><div class="demo-margin beside-h3 page-columns page-full">
+<div class="equipment-box">
+<p><strong>Equipment:</strong> Three students.</p>
+<p>KS3 <span class="ks-dots">●●●○○</span> KS4 <span class="ks-dots">●●●○○</span> KS5 <span class="ks-dots">●○○○○</span></p>
+</div>
+<div class="margin-references">
+<p>Berg, Ed van den. 2025. <em>Two Hundred <span>“Two Minute”</span> Physics Demonstrations and Visualizations with Common Objects</em>. §10.4 “Visualizing rotation of the Moon”.<span class="citation" data-cites="vandenberg2025" hidden=""></span></p>
+</div>
+</div></div><p>Two students show why the Moon always keeps the same face towards the Earth. One stands still as the Earth. The other, the Moon, walks round them in a circle, always facing them. Ask the class: how many times did the Moon turn round? Once, in one orbit. The Moon’s rotation has been slowed down by the Earth’s tides until it turns exactly once each orbit, so it’s “tidally locked”. The same tides are slowly making our days longer.</p>
+<div class="quarto-figure quarto-figure-center page-columns page-full">
+<figure class="figure page-columns page-full">
+<p><img src="images/moon-locked.png" class="img-fluid figure-img" style="width:89.0%" alt="Six positions of the Moon round the Earth, each with a mark that faces the Earth."></p>
+<figcaption class="margin-caption">The Moon turns round once in each orbit.</figcaption>
+</figure>
+</div>
+</section>
+<section id="build-a-comet" class="level3 page-columns page-full" data-number="15.3.4">
+<h3 data-number="15.3.4" class="anchored" data-anchor-id="build-a-comet"><span class="header-section-number">15.3.4</span> Build a comet</h3>
+
+<div class="no-row-height column-margin column-container page-columns page-full"><div class="demo-margin beside-h3 page-columns page-full">
+<div class="equipment-box">
+<p><strong>Equipment:</strong> 2.5 Kilogrammes of dry ice - finely crushed; Insulated container to hold the dry ice; Thick gloves to handle the dry ice (welding gloves are ideal); Goggles; Mallet to crush the dry ice; Large plastic bowl; Towel or pillowcase (it will get very dirty); Several large plastic garbage bags - 12 gallons or larger, heavy strength; Flat tray; 1 liter of water; About 2 cups of dirt (clean out twigs and little pebbles); 1 tablespoon or less of corn starch; 1 tablespoon or less of dark corn syrup or soda; 1 tablespoon or less of vinegar; 1 tablespoon or less of alcohol (wine is good and can replace the dirt); Hairdryer; Torch; <strong>A note on safety</strong>; Make sure you wear the heavy gloves to avoid cold burns; Work in a well-ventilated area and avoid storing dry ice in confined spaces or airtight containers.</p>
+<p>KS3 <span class="ks-dots">●○○○○</span> KS4 <span class="ks-dots">●○○○○</span> KS5 <span class="ks-dots">●●●●●</span></p>
+</div>
+<div class="margin-references">
+<p>Schatz, Dennis. 1985. <a href="https://skycenter.arizona.edu/sites/default/files/E2_Make_Comet_Classroom.pdf"><span>“Making a Comet in the Classroom.”</span></a> Pacific Science Center.<span class="citation" data-cites="schatz1985" hidden=""></span></p>
+</div>
+</div><div class="quarto-figure quarto-figure-center page-columns page-full">
+<figure class="figure page-columns page-full">
+<p><img src="images/stories/hale-bopp.jpg" class="story-picture img-fluid figure-img" style="width:85.0%"></p>
+<figcaption class="margin-caption">Comet Hale–Bopp in 1997, with its two tails. <em>Philipp Salzgeber, CC BY-SA 2.0 Austria.</em></figcaption>
+</figure>
+</div></div>
+<p>Comets are dirty snowballs of frozen gases, rock and dust, a few kilometres across. When a comet’s orbit brings it close to the Sun, it warms up and gives off gas and dust, forming a glowing head (the coma) that can be bigger than a planet. The solar wind and the pressure of sunlight push the gas and dust out into tails millions of kilometres long, always pointing away from the Sun.</p>
+<p>Line a bowl with a strong plastic bag. Put in some water, a handful of soil, some cornflour, a little syrup, a splash of vinegar and a little alcohol. Explain as you go: the soil is the dust and rock; the cornflour holds it together; the syrup stands for the dark organic material in comets; the vinegar and alcohol stand for some of the organic molecules found in comets (too much alcohol stops it freezing). Now add crushed dry ice, wearing gloves, and stir. Pick up the sides of the bag and squeeze the mixture into a lump. It thickens as the dry ice freezes the water; add more water if it won’t hold together. Take your comet out and put it on a balance, and record its mass every five minutes: you’ll see jets of gas coming off it. If it falls apart, that’s fine: comets often do. For extra effect, point a torch (the Sun) and a hairdryer (the solar wind) at it and watch the jets being blown away.</p>
+<p><strong>Safety:</strong> dry ice causes burns. Wear insulated gloves and eye protection, never let students handle it, and use it in a well-ventilated room.</p>
+</section>
+<section id="making-impact-craters" class="level3 page-columns page-full" data-number="15.3.5">
+<h3 data-number="15.3.5" class="anchored" data-anchor-id="making-impact-craters"><span class="header-section-number">15.3.5</span> Making impact craters</h3>
+
+<div class="no-row-height column-margin column-container page-columns page-full"><div class="demo-margin beside-h3 page-columns page-full">
+<div class="equipment-box">
+<p><strong>Equipment:</strong> Trays; Marbles; Calipers/rulers; Tube; Sand/flour.</p>
+<p>KS3 <span class="ks-dots">●●●○○</span> KS4 <span class="ks-dots">●●●○○</span> KS5 <span class="ks-dots">●○○○○</span></p>
+</div>
+<div class="margin-references">
+<p><em>Adapted from</em> Gibbs, Keith. 1999. <em>The Resourceful Physics Teacher</em>. Institute of Physics Publishing.<span class="citation" data-cites="gibbs1999" hidden=""></span></p>
+</div>
+</div></div><p>Fill a deep tray with fine dry sand, smooth it flat, and dust the top with a thin layer of flour or cocoa powder so the ejected material shows up. Drop ball bearings or marbles from measured heights and measure each crater: its diameter, depth and the height of the rim, and how far the bright ejecta rays spread.</p>
+<p>The gravitational energy of the ball before it falls, <span class="math inline">\(mgh\)</span>, is the energy of the impact, so students can plot crater diameter against impact energy and look for a pattern. Try different masses at the same energy, angled impacts (roll the ball down a tube aimed into the sand), and damp sand as a different kind of surface. Real impactors arrive so fast that almost every crater comes out round, whatever the angle, which is a nice surprise to discuss.</p>
+</section>
+<section id="model-lunar-craters" class="level3 page-columns page-full" data-number="15.3.6">
+<h3 data-number="15.3.6" class="anchored" data-anchor-id="model-lunar-craters"><span class="header-section-number">15.3.6</span> Model lunar craters</h3>
+
+<div class="no-row-height column-margin column-container page-columns page-full"><div class="demo-margin beside-h3">
+<div class="equipment-box">
+<p><strong>Equipment:</strong> Plasticine; Torch for oblique lighting; Ruler to measure shadows.</p>
+<p>KS3 <span class="ks-dots">●●●○○</span> KS4 <span class="ks-dots">●●○○○</span> KS5 <span class="ks-dots">●○○○○</span></p>
+</div>
+</div><div class="quarto-figure quarto-figure-center page-columns page-full">
+<figure class="figure page-columns page-full">
+<p><img src="images/stories/copernicus-crater.jpg" class="story-picture img-fluid figure-img" style="width:50.0%"></p>
+<figcaption class="margin-caption">The crater Copernicus, from the Lunar Reconnaissance Orbiter. <em>NASA, public domain.</em></figcaption>
+</figure>
+</div></div>
+<p>To show how we work out the shapes of things on the Moon from their shadows (and to take apart claims like the “face on Mars”), get students to make a clay model of a crater and light it with a torch clamped to a retort stand as the Sun. Raise and lower the torch and watch how the shadows change with the height of the “Sun”.</p>
+</section>
+<section id="expansion-of-the-universe" class="level3 page-columns page-full" data-number="15.3.7">
+<h3 data-number="15.3.7" class="anchored" data-anchor-id="expansion-of-the-universe"><span class="header-section-number">15.3.7</span> Expansion of the Universe</h3>
+
+<div class="no-row-height column-margin column-container page-columns page-full"><div class="demo-margin beside-h3 page-columns page-full">
+<div class="margin-references">
+<p><em>Adapted from</em> Gibbs, Keith. 1999. <em>The Resourceful Physics Teacher</em>. Institute of Physics Publishing.<span class="citation" data-cites="gibbs1999" hidden=""></span></p>
+</div>
+</div></div><p>Three models of the expansion of the universe:</p>
+<ol type="a">
+<li><p>A balloon with dots drawn on it for galaxies. As you blow it up, every dot moves away from every other dot, and no dot is the centre.</p></li>
+<li><p>Draw a wave on a latex exercise band. Stretch the “universe” and the wavelength stretches too, just as the background radiation has been stretched into microwaves.</p></li>
+<li><p>Thread three or four large polystyrene balls on a length of elastic, fix one end to a hook on the wall, and pull the other end: all the balls move apart from each other, and the further apart they are, the faster they separate.</p></li>
+</ol>
+<p>The point about all of these is that it’s the space between the galaxies that’s stretching, not the galaxies flying apart through space. Where the models fall down is that the balloon and the elastic are expanding into a room that’s already there; the universe isn’t expanding into anything.</p>
+</section>
+<section id="some-simple-observational-astronomy" class="level3 page-columns page-full" data-number="15.3.8">
+<h3 data-number="15.3.8" class="anchored" data-anchor-id="some-simple-observational-astronomy"><span class="header-section-number">15.3.8</span> Some simple Observational Astronomy</h3>
+
+<div class="no-row-height column-margin column-container page-columns page-full"><div class="demo-margin beside-h3 page-columns page-full">
+<div class="margin-references">
+<p><em>Adapted from</em> Gibbs, Keith. 1999. <em>The Resourceful Physics Teacher</em>. Institute of Physics Publishing.<span class="citation" data-cites="gibbs1999" hidden=""></span></p>
+</div>
+</div></div><ul>
+<li>measure the diameter of the projected image of the Sun through the year, to show that the Earth’s distance from the Sun changes</li>
+<li>make a sundial (see below)</li>
+<li>photograph star trails with an exposure of an hour or more</li>
+<li>photograph stars with an exposure of a few minutes</li>
+<li>observe sunspots on a projected image of the Sun (never look at the Sun directly)</li>
+<li>measure the length of the noon shadow of a stick at two places on the same north–south line to find the size of the Earth, as Eratosthenes did</li>
+</ul>
+<div class="callout callout-style-default callout-warning callout-titled" title="Danger!">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+Danger!
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>Never look directly at the sun <strong><em>especially</em></strong> through a telescope, binoculars or other lens.</p>
+<p>Solar filters are available for events like eclipses however I do not recommend their use in schools. It is better to view a projected image of the Sun when studying sunspots or a solar eclipse. If you can use a smart telescope like the seestar S50 or S30 that’s even better!</p>
+<p>https://store.seestar.com/products/seestar-s50</p>
+</div>
+</div>
+</section>
+<section id="seasons-tubes" class="level3 page-columns page-full" data-number="15.3.9">
+<h3 data-number="15.3.9" class="anchored" data-anchor-id="seasons-tubes"><span class="header-section-number">15.3.9</span> Seasons tubes</h3>
+
+<div class="no-row-height column-margin column-container page-columns page-full"><div class="demo-margin beside-h3 page-columns page-full">
+<div class="equipment-box">
+<p><strong>Equipment:</strong> Three students.</p>
+<p>KS3 <span class="ks-dots">●●●○○</span> KS4 <span class="ks-dots">●●●○○</span> KS5 <span class="ks-dots">●○○○○</span></p>
+</div>
+<div class="margin-references">
+<p>Institute of Physics. n.d. <a href="https://spark.iop.org/quick"><span>“Quick Activities.”</span></a> IOP Spark. “Seasons: Torch and board”.<span class="citation" data-cites="iop_spark_quick" hidden=""></span></p>
+</div>
+</div></div><p>Use cylinders of yellow foam rubber to represent beams of sunlight. Cut the ends off at the angles of the noonday Sun in midwinter and midsummer.</p>
+<p>In Taunton the noonday Sun reaches only about 15.5° above the horizon in midwinter, and 62.5° in midsummer. The angled ends of the foam cylinders show clearly how the same beam of sunlight is spread over a much bigger area in winter.</p>
+<div class="quarto-figure quarto-figure-center page-columns page-full">
+<figure class="figure page-columns page-full">
+<p><img src="images/sunlight-tubes.png" class="img-fluid figure-img" style="width:80.0%" alt="Two equal beams of sunlight hitting the ground, one at 15.5 degrees and one at 62.5 degrees."></p>
+<figcaption class="margin-caption">The same beam of sunlight covers more than three times as much ground in midwinter.</figcaption>
+</figure>
+</div>
+<p>Seasons happen because the Earth’s axis is tilted, so the same sunlight is spread over a bigger area of the ground in winter than in summer (and the days are shorter). Show it with a projector as the Sun, a board that can be tilted as the Earth’s surface, and an LDR to measure how the light intensity changes. A bigger area for the same light means less energy on each square metre, so it’s colder.</p>
+</section>
+<section id="the-minimum-age-of-the-universe" class="level3 page-columns page-full" data-number="15.3.10">
+<h3 data-number="15.3.10" class="anchored" data-anchor-id="the-minimum-age-of-the-universe"><span class="header-section-number">15.3.10</span> The minimum age of the Universe</h3>
+
+<div class="no-row-height column-margin column-container page-columns page-full"><div class="demo-margin beside-h3 page-columns page-full">
+<div class="margin-references">
+<p><em>Adapted from</em> Gibbs, Keith. 1999. <em>The Resourceful Physics Teacher</em>. Institute of Physics Publishing.<span class="citation" data-cites="gibbs1999" hidden=""></span></p>
+</div>
+</div></div><p>You can get a minimum age for the Universe from the elements around us. Massive stars fuse lighter elements into heavier ones as far as iron, and there it stops, because fusing iron takes energy in instead of giving it out. Heavier elements are built up by adding neutrons: slowly, inside old giant stars, and very quickly in collisions between neutron stars and in some supernova explosions. So the Universe has to be old enough for several generations of stars to have lived, died and scattered those elements about, before our Solar System formed from the debris 4.6 billion years ago.</p>
+</section>
+<section id="astronomical-distances---simplified" class="level3 page-columns page-full" data-number="15.3.11">
+<h3 data-number="15.3.11" class="anchored" data-anchor-id="astronomical-distances---simplified"><span class="header-section-number">15.3.11</span> Astronomical distances - simplified</h3>
+
+<div class="no-row-height column-margin column-container page-columns page-full"><div class="demo-margin beside-h3 page-columns page-full">
+<div class="margin-references">
+<p><em>Adapted from</em> Gibbs, Keith. 1999. <em>The Resourceful Physics Teacher</em>. Institute of Physics Publishing.<span class="citation" data-cites="gibbs1999" hidden=""></span></p>
+</div>
+</div></div><p>If we call the distance from the Earth to the Sun one unit, the Solar System looks like this:</p>
+<table class="table">
+<thead>
+<tr class="header">
+<th>Sun to:</th>
+<th>Scale factor</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Mercury</td>
+<td>1/3</td>
+</tr>
+<tr class="even">
+<td>Venus</td>
+<td>2/3</td>
+</tr>
+<tr class="odd">
+<td>Earth</td>
+<td>1</td>
+</tr>
+<tr class="even">
+<td>Mars</td>
+<td>1.5</td>
+</tr>
+<tr class="odd">
+<td>Jupiter</td>
+<td>5</td>
+</tr>
+<tr class="even">
+<td>Saturn</td>
+<td>10</td>
+</tr>
+<tr class="odd">
+<td>Uranus</td>
+<td>20</td>
+</tr>
+<tr class="even">
+<td>Neptune</td>
+<td>30</td>
+</tr>
+<tr class="odd">
+<td>Pluto</td>
+<td>40</td>
+</tr>
+</tbody>
+</table>
+<p>Distances in the Universe are best thought of in terms of how long light, travelling at 300 000 km per second, takes to cover them:</p>
+<table class="table">
+<thead>
+<tr class="header">
+<th>Distance</th>
+<th>Travel Time</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Earth - Sun</td>
+<td>8 minutes</td>
+</tr>
+<tr class="even">
+<td>Across the solar system</td>
+<td>11 hours</td>
+</tr>
+<tr class="odd">
+<td>To the nearest star</td>
+<td>4 years</td>
+</tr>
+<tr class="even">
+<td>Across the galaxy</td>
+<td>100 000 years</td>
+</tr>
+<tr class="odd">
+<td>To the next big galaxy (Andromeda)</td>
+<td>2.5 million years</td>
+</tr>
+<tr class="even">
+<td>To the “edge” of the observable Universe</td>
+<td>13 800 million years</td>
+</tr>
+</tbody>
+</table>
+<p>(These times are approximate!)</p>
+</section>
+<section id="make-a-sundial" class="level3 page-columns page-full" data-number="15.3.12">
+<h3 data-number="15.3.12" class="anchored" data-anchor-id="make-a-sundial"><span class="header-section-number">15.3.12</span> Make a sundial</h3>
+
+<div class="no-row-height column-margin column-container page-columns page-full"><div class="demo-margin beside-h3 page-columns page-full">
+<div class="equipment-box">
+<p>KS3 <span class="ks-dots">●●●●○</span> KS4 <span class="ks-dots">●●●○○</span> KS5 <span class="ks-dots">●●○○○</span></p>
+</div>
+<div class="margin-references">
+<p><em>Adapted from</em> Gibbs, Keith. 1999. <em>The Resourceful Physics Teacher</em>. Institute of Physics Publishing.<span class="citation" data-cites="gibbs1999" hidden=""></span></p>
+</div>
+</div><div class="quarto-figure quarto-figure-center page-columns page-full">
+<figure class="figure page-columns page-full">
+<p><img src="images/stories/equatorial-sundial.jpg" class="story-picture img-fluid figure-img"></p>
+<figcaption class="margin-caption">A pocket sundial from Augsburg, made to be set for any latitude. <em>Lorenz Grässl, Metropolitan Museum of Art, CC0.</em></figcaption>
+</figure>
+</div></div>
+<div class="quarto-figure quarto-figure-center page-columns page-full">
+<figure class="figure page-columns page-full">
+<p><img src="images/sundial-angle.png" class="img-fluid figure-img" style="width:83.0%" alt="Side view of a dial with a sloping gnomon at the latitude angle, pointing to true north."></p>
+<figcaption class="margin-caption">The gnomon leans at the angle of your latitude.</figcaption>
+</figure>
+</div>
+<ol type="1">
+<li><strong>Make the dial.</strong> A disc of stiff card, or a whole sheet of A4 mounted on board, will do.</li>
+<li><strong>Fit the gnomon.</strong> Push a straw or pencil through the centre and fix it so it leans at an angle to the dial equal to your latitude (51° in London, about 4.5° in Seychelles). That makes it parallel to the Earth’s axis. Check the angle with a protractor and tape it firmly.</li>
+<li><strong>Line it up.</strong> Put the dial on a level surface outside with the gnomon pointing to true north (south in the southern hemisphere). A compass gets you close; allow for the local magnetic declination.</li>
+<li><strong>Mark the hours.</strong> Every hour on the hour, mark where the shadow of the gnomon falls and label it.</li>
+</ol>
+<p>Start just before midday and carry on through the afternoon. Older students can work out the angles of the hour lines in advance and then check them, and can compare sundial time with clock time over a few weeks.</p>
+</section>
+<section id="the-umbrella-model-of-the-sky" class="level3 page-columns page-full" data-number="15.3.13">
+<h3 data-number="15.3.13" class="anchored" data-anchor-id="the-umbrella-model-of-the-sky"><span class="header-section-number">15.3.13</span> The umbrella model of the sky</h3>
+
+<div class="no-row-height column-margin column-container page-columns page-full"><div class="demo-margin beside-h3 page-columns page-full">
+<div class="equipment-box">
+<p><strong>Equipment:</strong> Two umbrellas (one with its spike cut short); Star stickers or paint; Small polystyrene ball.</p>
+<p>KS3 <span class="ks-dots">●●●○○</span> KS4 <span class="ks-dots">●●●○○</span> KS5 <span class="ks-dots">●●●○○</span></p>
+</div>
+<div class="margin-references">
+<p><em>Adapted from</em> Nuffield Foundation. n.d. <em>Nuffield Physics: Guide to Experiments V</em>. Experiment 39a.<span class="citation" data-cites="nuffield_guidev" hidden=""></span></p>
+</div>
+</div></div><p>Paint or stick a star pattern on the inside of an old umbrella. Cut the spike off short and make a hole in the fabric for the handle of a second, larger umbrella to pass through; hang a small polystyrene ball (a planet, or the Sun) on one of the outer umbrella’s spokes at the rim. Tilt the two shafts about 23½° to each other. Spinning the inner umbrella carries the outer one round with it: the daily turning of the sky. Slowly turning the outer umbrella from west to east moves the planet round the ecliptic against the stars.</p>
+<p><strong>Theory:</strong> This is the Pythagorean picture of the heavens: the stars fixed on a sphere that turns once a day, with the Sun and planets on their own slowly moving spheres. The 23½° tilt between the two axes is the tilt of the ecliptic to the celestial equator, which is why the Sun is higher in summer than in winter.</p>
+<p><strong>Safety:</strong> Watch out for umbrella spokes near eyes.</p>
+</section>
+<section id="precession-with-a-gyroscope" class="level3 page-columns page-full" data-number="15.3.14">
+<h3 data-number="15.3.14" class="anchored" data-anchor-id="precession-with-a-gyroscope"><span class="header-section-number">15.3.14</span> Precession with a gyroscope</h3>
+
+<div class="no-row-height column-margin column-container page-columns page-full"><div class="demo-margin beside-h3 page-columns page-full">
+<div class="equipment-box">
+<p><strong>Equipment:</strong> Large gyroscope and frame; Long thread; Rubber band; Drill or motor to spin the flywheel.</p>
+<p>KS3 <span class="ks-dots">●●○○○</span> KS4 <span class="ks-dots">●●●○○</span> KS5 <span class="ks-dots">●●●●○</span></p>
+</div>
+<div class="margin-references">
+<p><em>Adapted from</em> Nuffield Foundation. n.d. <em>Nuffield Physics: Guide to Experiments V</em>. Experiment 70.<span class="citation" data-cites="nuffield_guidev" hidden=""></span></p>
+</div>
+</div></div><p>Hang a large gyroscope’s frame from a long thread, ideally from the ceiling. Spin the flywheel fast (an electric drill or motor-driven wheel held against it does this easily) and set it with its axis at about 45° to the vertical. Then slip a rubber band over the frame to pull the axis sideways: the axis doesn’t tip over but starts to swing slowly round in a cone. Take the band off and the precession stops at once.</p>
+<p><strong>Theory:</strong> The rubber band exerts a torque that tries to tip the axis. For a spinning wheel, a torque changes the direction of the angular momentum, swinging the axis round sideways rather than tipping it. The Earth is a spinning top too: the pull of the Sun and Moon on its equatorial bulge makes its axis trace out a circle every 26 000 years, the precession of the equinoxes.</p>
+<p><strong>Safety:</strong> Keep fingers away from the spinning flywheel and the drill.</p>
+</section>
+<section id="walking-round-the-class-parallax" class="level3 page-columns page-full" data-number="15.3.15">
+<h3 data-number="15.3.15" class="anchored" data-anchor-id="walking-round-the-class-parallax"><span class="header-section-number">15.3.15</span> Walking round the class: parallax</h3>
+
+<div class="no-row-height column-margin column-container page-columns page-full"><div class="demo-margin beside-h3 page-columns page-full">
+<div class="equipment-box">
+<p><strong>Equipment:</strong> A class of students.</p>
+<p>KS3 <span class="ks-dots">●●●●○</span> KS4 <span class="ks-dots">●●●○○</span> KS5 <span class="ks-dots">●●●○○</span></p>
+</div>
+<div class="margin-references">
+<p><em>Adapted from</em> Nuffield Foundation. n.d. <em>Nuffield Physics: Guide to Experiments V</em>. Experiment 43.<span class="citation" data-cites="nuffield_guidev" hidden=""></span></p>
+</div>
+</div></div><p>Walk slowly round the edge of the class and ask students to imagine they’re you. As you move, the pattern of students changes: those nearby slide across past those further away, and groups change shape as you get nearer or further. Now explain that if the Earth goes round the Sun, the pattern of nearer stars should shift in the same way during the year.</p>
+
+<div class="no-row-height column-margin column-container page-columns page-full"><div class="quarto-figure quarto-figure-center page-columns page-full">
+<figure class="figure page-columns page-full">
+<p><img src="images/parallax.png" class="img-fluid figure-img" alt="The Earth in January and July looking past a nearby star at different distant stars."></p>
+<figcaption class="margin-caption">Parallax: a nearby star seems to move against the distant ones (hugely exaggerated).</figcaption>
+</figure>
+</div></div><p><strong>Theory:</strong> The Greeks rejected Aristarchus’s Sun-centred system partly because they could see no such shift in the stars. The shift, stellar parallax, is real but tiny because the stars are so far away; it wasn’t measured until 1838, by Friedrich Bessel.</p>
+</section>
+<section id="measuring-the-earth-with-another-school" class="level3 page-columns page-full" data-number="15.3.16">
+<h3 data-number="15.3.16" class="anchored" data-anchor-id="measuring-the-earth-with-another-school"><span class="header-section-number">15.3.16</span> Measuring the Earth with another school</h3>
+
+<div class="no-row-height column-margin column-container page-columns page-full"><div class="demo-margin beside-h3 page-columns page-full">
+<div class="equipment-box">
+<p><strong>Equipment:</strong> Vertical pole (about 1-2 m) and plumb line; Tape measure; A partner school far to the north or south; Map or online distance tool.</p>
+<p>KS3 <span class="ks-dots">●●●○○</span> KS4 <span class="ks-dots">●●●●○</span> KS5 <span class="ks-dots">●●●●○</span></p>
+</div>
+<div class="margin-references">
+<p><em>Adapted from</em> Nuffield Foundation. n.d. <em>Nuffield Physics: Guide to Experiments V</em>. Experiment 46.<span class="citation" data-cites="nuffield_guidev" hidden=""></span></p>
+</div>
+</div></div><p>Team up with a school a long way due north or south of you. On an agreed day, both schools set up a vertical pole of known height (check with a plumb line) on level ground and measure the length of its shadow at local noon. Swap measurements, find the distance between the schools from a map, and use geometry to work out the size of the Earth.</p>
+
+<div class="no-row-height column-margin column-container page-columns page-full"><div class="quarto-figure quarto-figure-center page-columns page-full">
+<figure class="figure page-columns page-full">
+<p><img src="images/eratosthenes.png" class="img-fluid figure-img" alt="Parallel sunlight falls on two poles on the Earth; the angle of the shadow equals the angle at the centre."></p>
+<figcaption class="margin-caption">The difference in the Sun’s angle equals the angle between the schools at the Earth’s centre.</figcaption>
+</figure>
+</div></div><p><strong>Theory:</strong> At noon, the angle of the Sun from the vertical is <span class="math inline">\(\tan^{-1}(\text{shadow}/\text{pole})\)</span>. The difference between the two schools’ angles is the angle at the Earth’s centre between them, so the circumference is <span class="math inline">\(360°/\Delta\theta \times\)</span> the distance between the schools. This is Eratosthenes’ method, using Syene and Alexandria.</p>
+<p><strong>Safety:</strong> Never look directly at the Sun.</p>
+</section>
+<section id="how-far-away-is-the-moon-ask-an-eclipse" class="level3 page-columns page-full" data-number="15.3.17">
+<h3 data-number="15.3.17" class="anchored" data-anchor-id="how-far-away-is-the-moon-ask-an-eclipse"><span class="header-section-number">15.3.17</span> How far away is the Moon? Ask an eclipse</h3>
+
+<div class="no-row-height column-margin column-container page-columns page-full"><div class="demo-margin beside-h3 page-columns page-full">
+<div class="equipment-box">
+<p><strong>Equipment:</strong> Photograph of a partial lunar eclipse; Ruler and compasses; Coin and metre rule.</p>
+<p>KS3 <span class="ks-dots">●●○○○</span> KS4 <span class="ks-dots">●●●●○</span> KS5 <span class="ks-dots">●●●●○</span></p>
+</div>
+<div class="margin-references">
+<p><em>Adapted from</em> Nuffield Foundation. n.d. <em>Nuffield Physics: Guide to Experiments V</em>. Experiment 48.<span class="citation" data-cites="nuffield_guidev" hidden=""></span></p>
+</div>
+</div></div><p>Take an enlarged photograph of a partial eclipse of the Moon (or use a good published one). Measure the radius of the curved edge of the Earth’s shadow on the Moon, and the radius of the Moon itself. Their ratio gives the size of the Moon compared with the Earth. Then measure the angle the Moon takes up in the sky (cover it with a coin held at a measured distance) to find how far away it is.</p>
+<div class="quarto-figure quarto-figure-center page-columns page-full">
+<figure class="figure page-columns page-full">
+<p><img src="images/eclipse-shadow.png" class="img-fluid figure-img" style="width:80.0%" alt="Sunlight from the left, the Earth, its narrowing shadow, and the Moon partly inside it."></p>
+<figcaption class="margin-caption">The Moon passing through the edge of the Earth’s shadow (not to scale).</figcaption>
+</figure>
+</div>
+<p><strong>Theory:</strong> The Earth’s shadow at the Moon’s distance is about <span class="math inline">\(D_E - D_M\)</span> across (the Sun’s rays converge slightly), so <span class="math inline">\(D_M/(D_E - D_M) = r_{\text{Moon}}/r_{\text{shadow}}\)</span>. With the Moon’s diameter known, its distance is its diameter divided by its angular size in radians. Aristarchus used the same idea over 2000 years ago.</p>
+<p><strong>Safety:</strong> Never look at the Sun; a lunar eclipse is completely safe to watch.</p>
+</section>
+</section>
+<section id="a-note-on-telescopes" class="level2 page-columns page-full" data-number="15.4">
+<h2 data-number="15.4" class="anchored" data-anchor-id="a-note-on-telescopes"><span class="header-section-number">15.4</span> A note on telescopes</h2>
+<p>There’s a lot to be said for observing with a traditional telescope: setting it up and finding things yourself is half the fun. But for getting real images and data in a school, it’s hard to beat the new “smart” telescopes. Of those, the Seestar S50 is, in my view, the best value. It’s a small all-in-one imaging telescope that brings astrophotography into the classroom without the steep learning curve.</p>
+<p>It aligns itself, tracks the sky and stacks images automatically, all controlled from a phone or tablet app. Students choose a target, from planets to nebulae, the telescope finds it, and the image gets clearer as more frames are stacked: a nice live demonstration of signal-to-noise ratio.</p>
+<p>The real strength for teaching is that it gives students their own data. They can save FITS files and analyse them with free software, measure the brightness of variable stars, follow Jupiter’s moons, or, with a cheap diffraction grating over the front, record the spectra of bright stars.</p>
+<section id="astronomy-with-the-seestar-s50-smart-telescope" class="level4">
+<h4 class="anchored" data-anchor-id="astronomy-with-the-seestar-s50-smart-telescope">Astronomy with the SeeStar S50 Smart Telescope</h4>
+<section id="educational-goals-and-learning-outcomes" class="level5">
+<h5 class="anchored" data-anchor-id="educational-goals-and-learning-outcomes">Educational Goals and Learning Outcomes</h5>
+<p>With a Seestar, students can plan and image targets (the Moon, planets, stars, nebulae, and the Sun with a proper filter), measure the brightness of stars, and record simple spectra. Along the way they meet the inverse square law, the random noise in counting photons, and the energy levels that make spectral lines.</p>
+<p>They also learn to use astronomy software for planning and analysis, to calibrate images, and to measure brightness and identify spectral lines.</p>
+</section>
+<section id="getting-started-the-seestar-s50" class="level5">
+<h5 class="anchored" data-anchor-id="getting-started-the-seestar-s50">Getting Started: The SeeStar S50</h5>
+<p>The S50 is a 50 mm f/5 refractor (focal length 250 mm) with a built-in camera, filters and controller. It can image the Moon, planets, deep-sky objects, landscapes, and the Sun with its solar filter. The teacher sets up the tripod and switches it on; students then use the app to choose targets and take images, under supervision.</p>
+</section>
+<section id="power-on-and-align" class="level5">
+<h5 class="anchored" data-anchor-id="power-on-and-align">Power on and align:</h5>
+<p>Put the S50 on its tripod outside, switch it on, connect your phone or tablet to its Wi-Fi and open the Seestar app. It aligns itself, with a little help from the on-screen prompts if needed.</p>
+</section>
+<section id="select-a-target" class="level5">
+<h5 class="anchored" data-anchor-id="select-a-target">Select a target:</h5>
+<p>Choose an object from the app’s sky map or database (the Moon, a planet, a bright star, a nebula). The telescope slews to it and starts tracking.</p>
+</section>
+<section id="focus-and-exposure" class="level5">
+<h5 class="anchored" data-anchor-id="focus-and-exposure">Focus and exposure:</h5>
+<p>Use the app to adjust the focus if the stars look fuzzy. Bright objects like the Moon and planets need exposures under a second; faint nebulae need 10 seconds or more, stacked. Save images as FITS files for analysis, because they keep the raw data. Talk about why faint objects need long exposures: the light from a star spreads out, so its brightness falls with the square of its distance.</p>
+</section>
+<section id="solar-observations" class="level5">
+<h5 class="anchored" data-anchor-id="solar-observations">Solar observations</h5>
+<p>With the solar filter fitted, students can count sunspots and follow the Sun’s rotation over a couple of weeks. Never look at the Sun, or point any other telescope at it, without a proper solar filter.</p>
+</section>
+<section id="photometry-measuring-star-brightness" class="level5">
+<h5 class="anchored" data-anchor-id="photometry-measuring-star-brightness">Photometry: Measuring Star Brightness</h5>
+<p>Photometry means measuring how bright things look. For example, to follow a variable star: choose a target star, and one or two steady comparison stars of similar brightness in the same field (Stellarium or a star catalogue will tell you which). Take a series of short exposures, saving the raw FITS files.</p>
+<section id="calibrate-images." class="level6">
+<h6 class="anchored" data-anchor-id="calibrate-images.">Calibrate images.</h6>
+<p>(Optional at GCSE.) Take dark frames (same exposure, with the lens covered) to correct for the sensor’s own noise. Then load the images into AstroImageJ, which is free.</p>
+</section>
+<section id="perform-aperture-photometry." class="level6">
+<h6 class="anchored" data-anchor-id="perform-aperture-photometry.">Perform aperture photometry.</h6>
+<p>Click on the target and comparison stars to place measuring apertures round them; the software adds up the counts in each and subtracts the sky background. Comparing the target with the comparison stars cancels out changes in the sky and the atmosphere. Plot the difference against time to get a light curve, and compare it with published data, for example from the AAVSO.</p>
+<p>There’s lots of physics in this. The brightness of a star depends on its luminosity and its distance, <span class="math inline">\(F = L/4\pi d^2\)</span>, and astronomers measure it on a logarithmic scale of magnitudes. And because light comes in photons, counting them has a random uncertainty: if you count <span class="math inline">\(N\)</span> photons, the uncertainty is about <span class="math inline">\(\sqrt{N}\)</span>. Collect 10 000 photons and the signal-to-noise ratio is about 100. Stacking more frames collects more photons and improves it, but only as the square root: four times as many frames only doubles the signal-to-noise ratio. Even from a light-polluted town, the S50 can measure stars down to about 15th or 16th magnitude.</p>
+<p>From a dark site you can go fainter still, and even track asteroids. It’s capable of real science.</p>
+<p><strong>A student investigation:</strong> Algol is an eclipsing binary star that dips in brightness for a few hours every 2.87 days. Observe it through an eclipse, taking images every few minutes, and plot its brightness against time. What does the depth of the dip tell you about the two stars?</p>
+</section>
+</section>
+</section>
+<section id="basic-spectroscopy-with-a-diffraction-grating" class="level4">
+<h4 class="anchored" data-anchor-id="basic-spectroscopy-with-a-diffraction-grating">Basic Spectroscopy with a Diffraction Grating</h4>
+<p>A diffraction grating spreads starlight out into a spectrum, showing dark absorption lines or bright emission lines. With a simple grating over the front, such as a Star Analyser 100 (100 lines per mm), the S50 can do this without a slit.</p>
+<section id="attach-a-grating." class="level6">
+<h6 class="anchored" data-anchor-id="attach-a-grating.">Attach a grating.</h6>
+<p>Fix the grating securely in front of the lens; you may need to make a holder.</p>
+</section>
+<section id="point-at-a-bright-target." class="level6">
+<h6 class="anchored" data-anchor-id="point-at-a-bright-target.">Point at a bright target.</h6>
+<p>Choose a bright star such as Vega or Sirius. You’ll see the star itself (the zero-order image) and its spectrum spread out to one side (the first order).</p>
+</section>
+<section id="capture-the-spectrum." class="level6">
+<h6 class="anchored" data-anchor-id="capture-the-spectrum.">Capture the spectrum.</h6>
+<p>Take an exposure long enough for the spectrum to show clearly, and save it as a FITS file.</p>
+</section>
+<section id="analyse-the-spectrum" class="level6">
+<h6 class="anchored" data-anchor-id="analyse-the-spectrum">Analyse the spectrum</h6>
+<p>Use software such as the free VisualSpec to extract the spectrum. Calibrate the wavelength scale using lines you can identify, such as the hydrogen-alpha line at 656 nm.</p>
+</section>
+<section id="identify-elements." class="level6">
+<h6 class="anchored" data-anchor-id="identify-elements.">Identify elements.</h6>
+<p>Look for the characteristic lines. Many stars show the hydrogen Balmer lines (Hα 656.3 nm, Hβ 486.1 nm, Hγ 434.0 nm). By matching the lines to known wavelengths, students can work out which elements are in the star’s atmosphere.</p>
+<p>Each line comes from electrons moving between energy levels in an atom, so each line’s wavelength is a fingerprint of a particular element.</p>
+<p><strong>A student investigation:</strong> take the spectrum of a bright star and label at least three absorption lines using a spectral atlas. Vega, an A-type star, shows very strong hydrogen lines. Compare it with a cooler star such as Arcturus, and talk about how the spectrum tells you the star’s temperature.</p>
+</section>
+<section id="software-and-data-analysis-tools" class="level5">
+<h5 class="anchored" data-anchor-id="software-and-data-analysis-tools">Software and Data Analysis Tools</h5>
+<p>Useful free or cheap software:</p>
+<ul>
+<li><strong>Stellarium</strong>: a planetarium program for planning what’s up and when</li>
+<li><strong>AstroImageJ</strong>: for photometry and light curves</li>
+<li><strong>Siril</strong>: for stacking and processing images</li>
+<li><strong>FITS Liberator</strong>: for turning FITS files into ordinary images</li>
+<li><strong>VisualSpec</strong>: for extracting and calibrating spectra</li>
+<li><strong>Clear Outside</strong> or a similar weather app: for checking cloud cover before you go out</li>
+</ul>
+</section>
+</section>
+<section id="student-investigations-and-experiments" class="level4">
+<h4 class="anchored" data-anchor-id="student-investigations-and-experiments">Student Investigations and Experiments</h4>
+<p>Some projects for students:</p>
+<p><strong>Variable stars:</strong> follow a variable star such as Algol, a Delta Scuti star or a Mira variable over days or weeks, and find its period. Compare your light curve with the AAVSO’s.</p>
+<section id="exoplanet-transit-observation" class="level5">
+<h5 class="anchored" data-anchor-id="exoplanet-transit-observation">Exoplanet transit observation:</h5>
+<p>With very careful photometry and a good night, a class can even detect the tiny dip in brightness as a known exoplanet passes in front of its star.</p>
+</section>
+<section id="colour-and-temperature" class="level5">
+<h5 class="anchored" data-anchor-id="colour-and-temperature">Colour and temperature</h5>
+<p>Image stars of different spectral types and compare their brightness in the red, green and blue channels of the camera to estimate their colours, and so their temperatures.</p>
+</section>
+<section id="inverse-square-demonstration" class="level5">
+<h5 class="anchored" data-anchor-id="inverse-square-demonstration">Inverse-square demonstration:</h5>
+<p>In the lab, measure the intensity of a lamp at different distances with a light meter to check the inverse square law.</p>
+</section>
+<section id="photon-noise-measurement" class="level5">
+<h5 class="anchored" data-anchor-id="photon-noise-measurement">Photon noise measurement:</h5>
+<p>Take lots of images of the same star and measure its brightness in each. Is the spread in the readings close to <span class="math inline">\(\sqrt{N}\)</span>?</p>
+</section>
+<section id="spectral-classification" class="level5">
+<h5 class="anchored" data-anchor-id="spectral-classification">Spectral classification:</h5>
+<p>Take spectra of several stars and sort them by their lines, then link it to the Hertzsprung–Russell diagram.</p>
+<section id="lunarplanetary-studies" class="level6">
+<h6 class="anchored" data-anchor-id="lunarplanetary-studies">Lunar/planetary studies:</h6>
+<p>Image the Moon and the planets: the phases of Venus, the belts on Jupiter. From the focal length and the size of the pixels, students can measure the sizes of craters on the Moon.</p>
+<p>Every project should start with a clear question, such as “what is the period of this star?”, and use the data to answer it.</p>
+</section>
+</section>
+</section>
+<section id="underlying-physics-concepts" class="level4">
+<h4 class="anchored" data-anchor-id="underlying-physics-concepts">Underlying Physics Concepts</h4>
+<p>The physics behind all of this:</p>
+<ul>
+<li><p><strong>Inverse square law:</strong> the intensity of light falls with the square of the distance, which is why faint stars need long exposures.</p></li>
+<li><p><strong>Photons:</strong> the camera counts photons, and the random uncertainty in a count of <span class="math inline">\(N\)</span> is about <span class="math inline">\(\sqrt{N}\)</span>. Four times as many photons doubles the signal-to-noise ratio.</p></li>
+<li><p><strong>Diffraction gratings:</strong> <span class="math inline">\(d\sin\theta = n\lambda\)</span> spreads the light out by wavelength.</p></li>
+<li><p><strong>Atomic spectra:</strong> atoms absorb and emit only certain wavelengths, so the dark lines in a star’s spectrum tell you what’s in its atmosphere.</p></li>
+<li><p><strong>Magnitudes:</strong> a difference of 1 magnitude is a factor of about 2.512 in brightness, so 5 magnitudes is a factor of 100.</p></li>
+</ul>
+</section>
+<section id="measuring-the-sun-with-a-pinhole" class="level3 page-columns page-full" data-number="15.4.1">
+<h3 data-number="15.4.1" class="anchored" data-anchor-id="measuring-the-sun-with-a-pinhole"><span class="header-section-number">15.4.1</span> Measuring the Sun with a pinhole</h3>
+
+<div class="no-row-height column-margin column-container page-columns page-full"><div class="demo-margin beside-h3 page-columns page-full">
+<div class="equipment-box">
+<p><strong>Equipment:</strong> Metre rule; Black card with a pinhole; Graph paper; Blu Tack.</p>
+<p>KS3 <span class="ks-dots">●●●○○</span> KS4 <span class="ks-dots">●●●●○</span> KS5 <span class="ks-dots">●●●○○</span></p>
+</div>
+<div class="margin-references">
+<p>Henly, Randal, ed. 2006. <em>Physics Ideas and Experiments</em>. Association for Science Education. Note by Alan Ward.<span class="citation" data-cites="henly2006" hidden=""></span></p>
+</div>
+</div></div><p>Fix a square of black card with a pinhole in its centre to one end of a metre rule, and a square of graph paper to the other end, with Blu Tack. Point the card at the Sun around midday (through a window is fine) so the pinhole’s image falls on the graph paper in the card’s shadow. The faint disc is about 0.9 cm across. Ask students to use similar triangles to find the Sun’s diameter, given that it is about 150 million km away.</p>
+<div class="quarto-figure quarto-figure-center page-columns page-full">
+<figure class="figure page-columns page-full">
+<p><img src="images/pinhole-sun.png" class="img-fluid figure-img" style="width:68.0%" alt="Rays from the edges of the Sun cross at a pinhole and form a small image."></p>
+<figcaption class="margin-caption">Similar triangles either side of the pinhole (not to scale).</figcaption>
+</figure>
+</div>
+<p><strong>Theory:</strong> The image and the Sun subtend the same angle at the pinhole: <span class="math inline">\(D_{Sun}/150\,000\,000\text{ km} = 0.9\text{ cm}/100\text{ cm}\)</span>, giving about <span class="math inline">\(1.35\times10^6\)</span> km (the accepted value is <span class="math inline">\(1.39\times10^6\)</span> km). Gaps between leaves under a tree in sunshine make the same round images.</p>
+<p><strong>Safety:</strong> Never look directly at the Sun, even through the pinhole.</p>
+
+
+<div id="refs" class="references csl-bib-body hanging-indent" data-entry-spacing="0" role="list">
+<div id="ref-aps_holmdel" class="csl-entry" role="listitem">
+American Physical Society. 2008. <span>“Historic Site: Holmdel Horn Antenna.”</span> 2008. <a href="https://www.aps.org/funding-recognition/historic-sites/holmdel-horn-antenna">https://www.aps.org/funding-recognition/historic-sites/holmdel-horn-antenna</a>.
+</div>
+<div id="ref-astronomy_green" class="csl-entry" role="listitem">
+Astronomy Magazine. 2024. <span>“Why Are There No Green Stars?”</span> 2024. <a href="https://www.astronomy.com/science/why-are-there-no-green-stars-2/">https://www.astronomy.com/science/why-are-there-no-green-stars-2/</a>.
+</div>
+<div id="ref-sciencefocus_green" class="csl-entry" role="listitem">
+BBC Science Focus. 2023. <span>“Why Aren’t There Any Green Stars?”</span> 2023. <a href="https://www.sciencefocus.com/space/why-arent-there-any-green-stars">https://www.sciencefocus.com/space/why-arent-there-any-green-stars</a>.
+</div>
+<div id="ref-boyajian2016" class="csl-entry" role="listitem">
+Boyajian, T. S. et al. 2016. <span>“Planet Hunters IX. KIC 8462852 – Where’s the Flux?”</span> <em>Monthly Notices of the Royal Astronomical Society</em> 457: 3988–4004. <a href="https://doi.org/10.1093/mnras/stw218">https://doi.org/10.1093/mnras/stw218</a>.
+</div>
+<div id="ref-csa_sleep" class="csl-entry" role="listitem">
+Canadian Space Agency. 2024. <span>“Sleeping in Space.”</span> 2024. <a href="https://asc-csa.gc.ca/eng/astronauts/living-in-space/sleeping-in-space.asp">https://asc-csa.gc.ca/eng/astronauts/living-in-space/sleeping-in-space.asp</a>.
+</div>
+<div id="ref-ted_diazmerced" class="csl-entry" role="listitem">
+Díaz-Merced, Wanda. 2016. <span>“How a Blind Astronomer Found a Way to Hear the Stars.”</span> TED. 2016. <a href="https://www.ted.com/talks/wanda_diaz_merced_how_a_blind_astronomer_found_a_way_to_hear_the_stars">https://www.ted.com/talks/wanda_diaz_merced_how_a_blind_astronomer_found_a_way_to_hear_the_stars</a>.
+</div>
+<div id="ref-esa_cosmiceras" class="csl-entry" role="listitem">
+European Space Agency. 2024a. <span>“Cosmic Eras.”</span> 2024. <a href="https://www.esa.int/Science_Exploration/Space_Science/Cosmic_eras">https://www.esa.int/Science_Exploration/Space_Science/Cosmic_eras</a>.
+</div>
+<div id="ref-esa_sleep" class="csl-entry" role="listitem">
+———. 2024b. <span>“Sleeping in Space.”</span> 2024. <a href="https://www.esa.int/kids/en/learn/Life_in_Space/Living_in_space/Sleeping_in_space">https://www.esa.int/kids/en/learn/Life_in_Space/Living_in_space/Sleeping_in_space</a>.
+</div>
+<div id="ref-greenbank_reber" class="csl-entry" role="listitem">
+Green Bank Observatory. 2024. <span>“Reber Telescope.”</span> 2024. <a href="https://greenbankobservatory.org/about/telescopes/reber-telelescope/">https://greenbankobservatory.org/about/telescopes/reber-telelescope/</a>.
+</div>
+<div id="ref-aps_rubin" class="csl-entry" role="listitem">
+Joosse, Tess. 2023. <span>“June 1980: Vera Rubin Publishes Paper Hinting at Dark Matter.”</span> APS News. 2023. <a href="https://www.aps.org/apsnews/2023/05/vera-rubin-paper-dark-matter">https://www.aps.org/apsnews/2023/05/vera-rubin-paper-dark-matter</a>.
+</div>
+<div id="ref-kragh2024" class="csl-entry" role="listitem">
+Kragh, Helge. 2024. <span>“How the Big Bang Got Its Name.”</span> <em>Nature</em> 627: 726–28. <a href="https://doi.org/10.1038/d41586-024-00894-z">https://doi.org/10.1038/d41586-024-00894-z</a>.
+</div>
+<div id="ref-nasa_firststars" class="csl-entry" role="listitem">
+NASA. 2023. <span>“First Stars: Timeline of the Universe.”</span> 2023. <a href="https://science.nasa.gov/asset/webb/first-stars-timeline-of-the-universe">https://science.nasa.gov/asset/webb/first-stars-timeline-of-the-universe</a>.
+</div>
+<div id="ref-nasa_golden_greetings" class="csl-entry" role="listitem">
+NASA Science. 2024a. <span>“Greetings to the Universe in 55 Different Languages.”</span> 2024. <a href="https://science.nasa.gov/mission/voyager/golden-record-contents/greetings/">https://science.nasa.gov/mission/voyager/golden-record-contents/greetings/</a>.
+</div>
+<div id="ref-nasa_golden" class="csl-entry" role="listitem">
+———. 2024b. <span>“The Golden Record.”</span> 2024. <a href="https://science.nasa.gov/mission/voyager/voyager-golden-record-overview/">https://science.nasa.gov/mission/voyager/voyager-golden-record-overview/</a>.
+</div>
+<div id="ref-nrao_reber" class="csl-entry" role="listitem">
+National Radio Astronomy Observatory. 2024. <span>“Grote Reber’s First Radio Telescope.”</span> 2024. <a href="https://public.nrao.edu/?p=2502">https://public.nrao.edu/?p=2502</a>.
+</div>
+<div id="ref-npr_penzias" class="csl-entry" role="listitem">
+NPR. 2024. <span>“Arno Penzias, Who Helped Confirm the Big Bang Theory, Dies at 90.”</span> 2024. <a href="https://www.npr.org/2024/01/24/1226572843/arno-penzias-obituary-big-bang-theory">https://www.npr.org/2024/01/24/1226572843/arno-penzias-obituary-big-bang-theory</a>.
+</div>
+<div id="ref-mactutor_somerville" class="csl-entry" role="listitem">
+O’Connor, J. J., and E. F. Robertson. 2024. <span>“Mary Fairfax Greig Somerville.”</span> MacTutor, University of St Andrews. 2024. <a href="https://mathshistory.st-andrews.ac.uk/Biographies/Somerville/">https://mathshistory.st-andrews.ac.uk/Biographies/Somerville/</a>.
+</div>
+<div id="ref-penzias1965" class="csl-entry" role="listitem">
+Penzias, A. A., and R. W. Wilson. 1965. <span>“A Measurement of Excess Antenna Temperature at 4080 Mc/s.”</span> <em>The Astrophysical Journal</em> 142: 419–21. <a href="https://doi.org/10.1086/148307">https://doi.org/10.1086/148307</a>.
+</div>
+<div id="ref-rubin1970" class="csl-entry" role="listitem">
+Rubin, Vera C., and W. Kent Ford. 1970. <span>“Rotation of the Andromeda Nebula from a Spectroscopic Survey of Emission Regions.”</span> <em>The Astrophysical Journal</em> 159: 379–403. <a href="https://doi.org/10.1086/150317">https://doi.org/10.1086/150317</a>.
+</div>
+<div id="ref-johns_hoyle" class="csl-entry" role="listitem">
+St John’s College, Cambridge. 2024. <span>“Hoyle on the Radio: Creating the <span>‘Big Bang’</span>.”</span> 2024. <a href="https://www.joh.cam.ac.uk/node/3163">https://www.joh.cam.ac.uk/node/3163</a>.
+</div>
+<div id="ref-uw_tabby" class="csl-entry" role="listitem">
+University of Washington News. 2018. <span>“Space Dust, Not Aliens: Two UW Astronomers Assist in New Research on <span>‘Mysterious’</span> Star.”</span> 2018. <a href="https://www.washington.edu/news/2018/01/03/space-dust-not-aliens-two-uw-astronomers-assist-in-new-research-on-mysterious-star/">https://www.washington.edu/news/2018/01/03/space-dust-not-aliens-two-uw-astronomers-assist-in-new-research-on-mysterious-star/</a>.
+</div>
+</div>
+</section>
+</section>
+
+</main> <!-- /main -->
+<script>
+// Margin notes, captions and small diagrams are placed beside the text they belong to.
+// Where two would overlap, this moves the lower one down until there is room.
+(function () {
+  function settle() {
+    // One margin column can hold several things for the same entry (equipment, references, a
+    // picture), so each is moved on its own.
+    var items = [];
+    document.querySelectorAll("main .column-margin").forEach(function (c) {
+      if (c.parentElement.closest(".column-margin")) return;
+      var kids = Array.prototype.slice.call(c.children);
+      items = items.concat(kids.length ? kids : [c]);
+    });
+    document.querySelectorAll("main .margin-caption, main aside").forEach(function (e) {
+      if (!e.closest(".column-margin")) items.push(e);
+    });
+    items = items.filter(function (e, i) { return items.indexOf(e) === i; });
+    items.forEach(function (e) { e.style.position = ""; e.style.top = ""; });
+    if (window.innerWidth < 992) return;
+    var boxes = items.map(function (e) {
+      var r = e.getBoundingClientRect(), pad = parseFloat(getComputedStyle(e).paddingTop) || 0;
+      return { e: e, top: r.top + window.scrollY + pad, height: Math.max(r.height, e.scrollHeight) - pad };
+    }).filter(function (b) { return b.height > 0; });
+    boxes.sort(function (a, b) { return a.top - b.top; });
+    var floor = -Infinity;
+    boxes.forEach(function (b) {
+      var shift = Math.max(0, floor - b.top);
+      if (shift > 1) { b.e.style.position = "relative"; b.e.style.top = shift + "px"; }
+      floor = b.top + shift + b.height + 10;
+    });
+  }
+  var wait;
+  function soon() { clearTimeout(wait); wait = setTimeout(settle, 100); }
+  window.addEventListener("load", settle);
+  window.addEventListener("resize", soon);
+  // pictures load as you scroll, and push things down when they arrive
+  document.addEventListener("load", function (e) { if (e.target.tagName === "IMG") soon(); }, true);
+  if (document.fonts && document.fonts.ready) document.fonts.ready.then(soon);
+})();
+</script>
+<script id="quarto-html-after-body" type="application/javascript">
+window.document.addEventListener("DOMContentLoaded", function (event) {
+  const toggleBodyColorMode = (bsSheetEl) => {
+    const mode = bsSheetEl.getAttribute("data-mode");
+    const bodyEl = window.document.querySelector("body");
+    if (mode === "dark") {
+      bodyEl.classList.add("quarto-dark");
+      bodyEl.classList.remove("quarto-light");
+    } else {
+      bodyEl.classList.add("quarto-light");
+      bodyEl.classList.remove("quarto-dark");
+    }
+  }
+  const toggleBodyColorPrimary = () => {
+    const bsSheetEl = window.document.querySelector("link#quarto-bootstrap");
+    if (bsSheetEl) {
+      toggleBodyColorMode(bsSheetEl);
+    }
+  }
+  toggleBodyColorPrimary();  
+  const disableStylesheet = (stylesheets) => {
+    for (let i=0; i < stylesheets.length; i++) {
+      const stylesheet = stylesheets[i];
+      stylesheet.rel = 'prefetch';
+    }
+  }
+  const enableStylesheet = (stylesheets) => {
+    for (let i=0; i < stylesheets.length; i++) {
+      const stylesheet = stylesheets[i];
+      stylesheet.rel = 'stylesheet';
+    }
+  }
+  const manageTransitions = (selector, allowTransitions) => {
+    const els = window.document.querySelectorAll(selector);
+    for (let i=0; i < els.length; i++) {
+      const el = els[i];
+      if (allowTransitions) {
+        el.classList.remove('notransition');
+      } else {
+        el.classList.add('notransition');
+      }
+    }
+  }
+  const toggleGiscusIfUsed = (isAlternate, darkModeDefault) => {
+    const baseTheme = document.querySelector('#giscus-base-theme')?.value ?? 'light';
+    const alternateTheme = document.querySelector('#giscus-alt-theme')?.value ?? 'dark';
+    let newTheme = '';
+    if(darkModeDefault) {
+      newTheme = isAlternate ? baseTheme : alternateTheme;
+    } else {
+      newTheme = isAlternate ? alternateTheme : baseTheme;
+    }
+    const changeGiscusTheme = () => {
+      // From: https://github.com/giscus/giscus/issues/336
+      const sendMessage = (message) => {
+        const iframe = document.querySelector('iframe.giscus-frame');
+        if (!iframe) return;
+        iframe.contentWindow.postMessage({ giscus: message }, 'https://giscus.app');
+      }
+      sendMessage({
+        setConfig: {
+          theme: newTheme
+        }
+      });
+    }
+    const isGiscussLoaded = window.document.querySelector('iframe.giscus-frame') !== null;
+    if (isGiscussLoaded) {
+      changeGiscusTheme();
+    }
+  }
+  const toggleColorMode = (alternate) => {
+    // Switch the stylesheets
+    const alternateStylesheets = window.document.querySelectorAll('link.quarto-color-scheme.quarto-color-alternate');
+    manageTransitions('#quarto-margin-sidebar .nav-link', false);
+    if (alternate) {
+      enableStylesheet(alternateStylesheets);
+      for (const sheetNode of alternateStylesheets) {
+        if (sheetNode.id === "quarto-bootstrap") {
+          toggleBodyColorMode(sheetNode);
+        }
+      }
+    } else {
+      disableStylesheet(alternateStylesheets);
+      toggleBodyColorPrimary();
+    }
+    manageTransitions('#quarto-margin-sidebar .nav-link', true);
+    // Switch the toggles
+    const toggles = window.document.querySelectorAll('.quarto-color-scheme-toggle');
+    for (let i=0; i < toggles.length; i++) {
+      const toggle = toggles[i];
+      if (toggle) {
+        if (alternate) {
+          toggle.classList.add("alternate");     
+        } else {
+          toggle.classList.remove("alternate");
+        }
+      }
+    }
+    // Hack to workaround the fact that safari doesn't
+    // properly recolor the scrollbar when toggling (#1455)
+    if (navigator.userAgent.indexOf('Safari') > 0 && navigator.userAgent.indexOf('Chrome') == -1) {
+      manageTransitions("body", false);
+      window.scrollTo(0, 1);
+      setTimeout(() => {
+        window.scrollTo(0, 0);
+        manageTransitions("body", true);
+      }, 40);  
+    }
+  }
+  const isFileUrl = () => { 
+    return window.location.protocol === 'file:';
+  }
+  const hasAlternateSentinel = () => {  
+    let styleSentinel = getColorSchemeSentinel();
+    if (styleSentinel !== null) {
+      return styleSentinel === "alternate";
+    } else {
+      return false;
+    }
+  }
+  const setStyleSentinel = (alternate) => {
+    const value = alternate ? "alternate" : "default";
+    if (!isFileUrl()) {
+      window.localStorage.setItem("quarto-color-scheme", value);
+    } else {
+      localAlternateSentinel = value;
+    }
+  }
+  const getColorSchemeSentinel = () => {
+    if (!isFileUrl()) {
+      const storageValue = window.localStorage.getItem("quarto-color-scheme");
+      return storageValue != null ? storageValue : localAlternateSentinel;
+    } else {
+      return localAlternateSentinel;
+    }
+  }
+  const darkModeDefault = false;
+  let localAlternateSentinel = darkModeDefault ? 'alternate' : 'default';
+  // Dark / light mode switch
+  window.quartoToggleColorScheme = () => {
+    // Read the current dark / light value 
+    let toAlternate = !hasAlternateSentinel();
+    toggleColorMode(toAlternate);
+    setStyleSentinel(toAlternate);
+    toggleGiscusIfUsed(toAlternate, darkModeDefault);
+  };
+  // Ensure there is a toggle, if there isn't float one in the top right
+  if (window.document.querySelector('.quarto-color-scheme-toggle') === null) {
+    const a = window.document.createElement('a');
+    a.classList.add('top-right');
+    a.classList.add('quarto-color-scheme-toggle');
+    a.href = "";
+    a.onclick = function() { try { window.quartoToggleColorScheme(); } catch {} return false; };
+    const i = window.document.createElement("i");
+    i.classList.add('bi');
+    a.appendChild(i);
+    window.document.body.appendChild(a);
+  }
+  // Switch to dark mode if need be
+  if (hasAlternateSentinel()) {
+    toggleColorMode(true);
+  } else {
+    toggleColorMode(false);
+  }
+  const icon = "";
+  const anchorJS = new window.AnchorJS();
+  anchorJS.options = {
+    placement: 'right',
+    icon: icon
+  };
+  anchorJS.add('.anchored');
+  const isCodeAnnotation = (el) => {
+    for (const clz of el.classList) {
+      if (clz.startsWith('code-annotation-')) {                     
+        return true;
+      }
+    }
+    return false;
+  }
+  const onCopySuccess = function(e) {
+    // button target
+    const button = e.trigger;
+    // don't keep focus
+    button.blur();
+    // flash "checked"
+    button.classList.add('code-copy-button-checked');
+    var currentTitle = button.getAttribute("title");
+    button.setAttribute("title", "Copied!");
+    let tooltip;
+    if (window.bootstrap) {
+      button.setAttribute("data-bs-toggle", "tooltip");
+      button.setAttribute("data-bs-placement", "left");
+      button.setAttribute("data-bs-title", "Copied!");
+      tooltip = new bootstrap.Tooltip(button, 
+        { trigger: "manual", 
+          customClass: "code-copy-button-tooltip",
+          offset: [0, -8]});
+      tooltip.show();    
+    }
+    setTimeout(function() {
+      if (tooltip) {
+        tooltip.hide();
+        button.removeAttribute("data-bs-title");
+        button.removeAttribute("data-bs-toggle");
+        button.removeAttribute("data-bs-placement");
+      }
+      button.setAttribute("title", currentTitle);
+      button.classList.remove('code-copy-button-checked');
+    }, 1000);
+    // clear code selection
+    e.clearSelection();
+  }
+  const getTextToCopy = function(trigger) {
+      const codeEl = trigger.previousElementSibling.cloneNode(true);
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+  }
+  const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+    text: getTextToCopy
+  });
+  clipboard.on('success', onCopySuccess);
+  if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+    const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+      text: getTextToCopy,
+      container: window.document.getElementById('quarto-embedded-source-code-modal')
+    });
+    clipboardModal.on('success', onCopySuccess);
+  }
+    var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+    var mailtoRegex = new RegExp(/^mailto:/);
+      var filterRegex = new RegExp("^(?:http:|https:)\/\/(?:www\.)?jrowing\.com\/");
+    var isInternal = (href) => {
+        return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+    }
+    // Inspect non-navigation links and adorn them if external
+ 	var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+    for (var i=0; i<links.length; i++) {
+      const link = links[i];
+      if (!isInternal(link.href)) {
+        // undo the damage that might have been done by quarto-nav.js in the case of
+        // links that we want to consider external
+        if (link.dataset.originalHref !== undefined) {
+          link.href = link.dataset.originalHref;
+        }
+          // target, if specified
+          link.setAttribute("target", "_blank");
+          if (link.getAttribute("rel") === null) {
+            link.setAttribute("rel", "noopener");
+          }
+      }
+    }
+  function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+    const config = {
+      allowHTML: true,
+      maxWidth: 500,
+      delay: 100,
+      arrow: false,
+      appendTo: function(el) {
+          return el.parentElement;
+      },
+      interactive: true,
+      interactiveBorder: 10,
+      theme: 'quarto',
+      placement: 'bottom-start',
+    };
+    if (contentFn) {
+      config.content = contentFn;
+    }
+    if (onTriggerFn) {
+      config.onTrigger = onTriggerFn;
+    }
+    if (onUntriggerFn) {
+      config.onUntrigger = onUntriggerFn;
+    }
+    window.tippy(el, config); 
+  }
+  const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+  for (var i=0; i<noterefs.length; i++) {
+    const ref = noterefs[i];
+    tippyHover(ref, function() {
+      // use id or data attribute instead here
+      let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+      try { href = new URL(href).hash; } catch {}
+      const id = href.replace(/^#\/?/, "");
+      const note = window.document.getElementById(id);
+      if (note) {
+        return note.innerHTML;
+      } else {
+        return "";
+      }
+    });
+  }
+  const xrefs = window.document.querySelectorAll('a.quarto-xref');
+  const processXRef = (id, note) => {
+    // Strip column container classes
+    const stripColumnClz = (el) => {
+      el.classList.remove("page-full", "page-columns");
+      if (el.children) {
+        for (const child of el.children) {
+          stripColumnClz(child);
+        }
+      }
+    }
+    stripColumnClz(note)
+    if (id === null || id.startsWith('sec-')) {
+      // Special case sections, only their first couple elements
+      const container = document.createElement("div");
+      if (note.children && note.children.length > 2) {
+        container.appendChild(note.children[0].cloneNode(true));
+        for (let i = 1; i < note.children.length; i++) {
+          const child = note.children[i];
+          if (child.tagName === "P" && child.innerText === "") {
+            continue;
+          } else {
+            container.appendChild(child.cloneNode(true));
+            break;
+          }
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(container);
+        }
+        return container.innerHTML
+      } else {
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        return note.innerHTML;
+      }
+    } else {
+      // Remove any anchor links if they are present
+      const anchorLink = note.querySelector('a.anchorjs-link');
+      if (anchorLink) {
+        anchorLink.remove();
+      }
+      if (window.Quarto?.typesetMath) {
+        window.Quarto.typesetMath(note);
+      }
+      if (note.classList.contains("callout")) {
+        return note.outerHTML;
+      } else {
+        return note.innerHTML;
+      }
+    }
+  }
+  for (var i=0; i<xrefs.length; i++) {
+    const xref = xrefs[i];
+    tippyHover(xref, undefined, function(instance) {
+      instance.disable();
+      let url = xref.getAttribute('href');
+      let hash = undefined; 
+      if (url.startsWith('#')) {
+        hash = url;
+      } else {
+        try { hash = new URL(url).hash; } catch {}
+      }
+      if (hash) {
+        const id = hash.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note !== null) {
+          try {
+            const html = processXRef(id, note.cloneNode(true));
+            instance.setContent(html);
+          } finally {
+            instance.enable();
+            instance.show();
+          }
+        } else {
+          // See if we can fetch this
+          fetch(url.split('#')[0])
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.getElementById(id);
+            if (note !== null) {
+              const html = processXRef(id, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      } else {
+        // See if we can fetch a full url (with no hash to target)
+        // This is a special case and we should probably do some content thinning / targeting
+        fetch(url)
+        .then(res => res.text())
+        .then(html => {
+          const parser = new DOMParser();
+          const htmlDoc = parser.parseFromString(html, "text/html");
+          const note = htmlDoc.querySelector('main.content');
+          if (note !== null) {
+            // This should only happen for chapter cross references
+            // (since there is no id in the URL)
+            // remove the first header
+            if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+              note.children[0].remove();
+            }
+            const html = processXRef(null, note);
+            instance.setContent(html);
+          } 
+        }).finally(() => {
+          instance.enable();
+          instance.show();
+        });
+      }
+    }, function(instance) {
+    });
+  }
+      let selectedAnnoteEl;
+      const selectorForAnnotation = ( cell, annotation) => {
+        let cellAttr = 'data-code-cell="' + cell + '"';
+        let lineAttr = 'data-code-annotation="' +  annotation + '"';
+        const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+        return selector;
+      }
+      const selectCodeLines = (annoteEl) => {
+        const doc = window.document;
+        const targetCell = annoteEl.getAttribute("data-target-cell");
+        const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+        const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+        const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+        const lineIds = lines.map((line) => {
+          return targetCell + "-" + line;
+        })
+        let top = null;
+        let height = null;
+        let parent = null;
+        if (lineIds.length > 0) {
+            //compute the position of the single el (top and bottom and make a div)
+            const el = window.document.getElementById(lineIds[0]);
+            top = el.offsetTop;
+            height = el.offsetHeight;
+            parent = el.parentElement.parentElement;
+          if (lineIds.length > 1) {
+            const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+            const bottom = lastEl.offsetTop + lastEl.offsetHeight;
+            height = bottom - top;
+          }
+          if (top !== null && height !== null && parent !== null) {
+            // cook up a div (if necessary) and position it 
+            let div = window.document.getElementById("code-annotation-line-highlight");
+            if (div === null) {
+              div = window.document.createElement("div");
+              div.setAttribute("id", "code-annotation-line-highlight");
+              div.style.position = 'absolute';
+              parent.appendChild(div);
+            }
+            div.style.top = top - 2 + "px";
+            div.style.height = height + 4 + "px";
+            div.style.left = 0;
+            let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+            if (gutterDiv === null) {
+              gutterDiv = window.document.createElement("div");
+              gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+              gutterDiv.style.position = 'absolute';
+              const codeCell = window.document.getElementById(targetCell);
+              const gutter = codeCell.querySelector('.code-annotation-gutter');
+              gutter.appendChild(gutterDiv);
+            }
+            gutterDiv.style.top = top - 2 + "px";
+            gutterDiv.style.height = height + 4 + "px";
+          }
+          selectedAnnoteEl = annoteEl;
+        }
+      };
+      const unselectCodeLines = () => {
+        const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+        elementsIds.forEach((elId) => {
+          const div = window.document.getElementById(elId);
+          if (div) {
+            div.remove();
+          }
+        });
+        selectedAnnoteEl = undefined;
+      };
+        // Handle positioning of the toggle
+    window.addEventListener(
+      "resize",
+      throttle(() => {
+        elRect = undefined;
+        if (selectedAnnoteEl) {
+          selectCodeLines(selectedAnnoteEl);
+        }
+      }, 10)
+    );
+    function throttle(fn, ms) {
+    let throttle = false;
+    let timer;
+      return (...args) => {
+        if(!throttle) { // first call gets through
+            fn.apply(this, args);
+            throttle = true;
+        } else { // all the others get throttled
+            if(timer) clearTimeout(timer); // cancel #2
+            timer = setTimeout(() => {
+              fn.apply(this, args);
+              timer = throttle = false;
+            }, ms);
+        }
+      };
+    }
+      // Attach click handler to the DT
+      const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+      for (const annoteDlNode of annoteDls) {
+        annoteDlNode.addEventListener('click', (event) => {
+          const clickedEl = event.target;
+          if (clickedEl !== selectedAnnoteEl) {
+            unselectCodeLines();
+            const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+            if (activeEl) {
+              activeEl.classList.remove('code-annotation-active');
+            }
+            selectCodeLines(clickedEl);
+            clickedEl.classList.add('code-annotation-active');
+          } else {
+            // Unselect the line
+            unselectCodeLines();
+            clickedEl.classList.remove('code-annotation-active');
+          }
+        });
+      }
+  const findCites = (el) => {
+    const parentEl = el.parentElement;
+    if (parentEl) {
+      const cites = parentEl.dataset.cites;
+      if (cites) {
+        return {
+          el,
+          cites: cites.split(' ')
+        };
+      } else {
+        return findCites(el.parentElement)
+      }
+    } else {
+      return undefined;
+    }
+  };
+  var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+  for (var i=0; i<bibliorefs.length; i++) {
+    const ref = bibliorefs[i];
+    const citeInfo = findCites(ref);
+    if (citeInfo) {
+      tippyHover(citeInfo.el, function() {
+        var popup = window.document.createElement('div');
+        citeInfo.cites.forEach(function(cite) {
+          var citeDiv = window.document.createElement('div');
+          citeDiv.classList.add('hanging-indent');
+          citeDiv.classList.add('csl-entry');
+          var biblioDiv = window.document.getElementById('ref-' + cite);
+          if (biblioDiv) {
+            citeDiv.innerHTML = biblioDiv.innerHTML;
+          }
+          popup.appendChild(citeDiv);
+        });
+        return popup.innerHTML;
+      });
+    }
+  }
+});
+</script>
+<nav class="page-navigation">
+  <div class="nav-page nav-page-previous">
+      <a href="./MiscMechanics.html" class="pagination-link" aria-label="Miscellaneous Mechanics">
+        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text"><span class="chapter-number">14</span>&nbsp; <span class="chapter-title">Miscellaneous Mechanics</span></span>
+      </a>          
+  </div>
+  <div class="nav-page nav-page-next">
+      <a href="./CurrentElectricity.html" class="pagination-link" aria-label="Current Electricity">
+        <span class="nav-page-text"><span class="chapter-number">16</span>&nbsp; <span class="chapter-title">Current Electricity</span></span> <i class="bi bi-arrow-right-short"></i>
+      </a>
+  </div>
+</nav>
+</div> <!-- /content -->
+<footer class="footer">
+  <div class="nav-footer">
+    <div class="nav-footer-left">
+<p>© 2026 Joe Rowing · <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</a> · <a href="https://www.jrowing.com/">jrowing.com</a></p>
+</div>   
+    <div class="nav-footer-center">
+      &nbsp;
+    <div class="toc-actions d-sm-block d-md-none"><ul><li><a href="https://github.com/jrowing/PhysicsTeachingSourcebook/edit/main/Astronomy.qmd" class="toc-action"><i class="bi bi-github"></i>Edit this page</a></li><li><a href="https://github.com/jrowing/PhysicsTeachingSourcebook/issues/new" class="toc-action"><i class="bi empty"></i>Report an issue</a></li></ul></div></div>
+    <div class="nav-footer-right">
+      <ul class="footer-items list-unstyled">
+    <li class="nav-item compact">
+    <a class="nav-link" href="https://github.com/jrowing">
+      <i class="bi bi-github" role="img">
+</i> 
+    </a>
+  </li>  
+    <li class="nav-item compact">
+    <a class="nav-link" href="https://bsky.app/profile/jrowing.com">
+      <i class="bi bi-megaphone" role="img">
+</i> 
+    </a>
+  </li>  
+    <li class="nav-item compact">
+    <a class="nav-link" href="https://www.jrowing.com">
+      <i class="bi bi-file-earmark" role="img">
+</i> 
+    </a>
+  </li>  
+</ul>
+    </div>
+  </div>
+</footer>
+
+
+
+
+<script src="site_libs/quarto-html/zenscroll-min.js"></script>
+</body></html>

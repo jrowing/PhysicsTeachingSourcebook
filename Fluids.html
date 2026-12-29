@@ -1,0 +1,2480 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.6.42">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+
+<title>13&nbsp; Fluids – The Physics Teaching Sourcebook</title>
+<style>
+code{white-space: pre-wrap;}
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: min(4vw, 1.5em);}
+div.column{flex: auto; overflow-x: auto;}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+/* CSS for citations */
+div.csl-bib-body { }
+div.csl-entry {
+  clear: both;
+  margin-bottom: 0em;
+}
+.hanging-indent div.csl-entry {
+  margin-left:2em;
+  text-indent:-2em;
+}
+div.csl-left-margin {
+  min-width:2em;
+  float:left;
+}
+div.csl-right-inline {
+  margin-left:2em;
+  padding-left:1em;
+}
+div.csl-indent {
+  margin-left: 2em;
+}</style>
+
+
+<script src="site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="site_libs/quarto-nav/headroom.min.js"></script>
+<script src="site_libs/clipboard/clipboard.min.js"></script>
+<script src="site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="site_libs/quarto-search/fuse.min.js"></script>
+<script src="site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="./">
+<link href="./MiscMechanics.html" rel="next">
+<link href="./Elasticity.html" rel="prev">
+<script src="site_libs/quarto-html/quarto.js"></script>
+<script src="site_libs/quarto-html/popper.min.js"></script>
+<script src="site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="site_libs/quarto-html/anchor.min.js"></script>
+<link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-b2d9fb69a705f84b18c767c904a7c72d.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-dark-cf07e1fd236fdd1c614a8abb0e8bc14d.css" rel="prefetch" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
+<script src="site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="site_libs/bootstrap/bootstrap-472839ff1ce085c0578413cc052b356b.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-dark-771733b1258a1e6b28731c0899554328.min.css" rel="prefetch" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<script id="quarto-search-options" type="application/json">{
+  "location": "sidebar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "start",
+  "type": "textbox",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "language": {
+    "search-no-results-text": "No results",
+    "search-matching-documents-text": "matching documents",
+    "search-copy-link-title": "Copy link to search",
+    "search-hide-matches-text": "Hide additional matches",
+    "search-more-match-text": "more match in this document",
+    "search-more-matches-text": "more matches in this document",
+    "search-clear-button-title": "Clear",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Cancel",
+    "search-submit-button-title": "Submit",
+    "search-label": "Search"
+  }
+}</script>
+<style>html{ scroll-behavior: smooth; }</style>
+<!-- Keeps the light/dark choice in step with the rest of jrowing.com.
+     jrowing.com stores it as localStorage "theme" = "light" | "dark";
+     Quarto stores it as "quarto-color-scheme" = "default" | "alternate". -->
+<script>
+  (function () {
+    try {
+      var site = localStorage.getItem('theme');
+      if (!site) {
+        site = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+      }
+      localStorage.setItem('quarto-color-scheme', site === 'dark' ? 'alternate' : 'default');
+      document.addEventListener('click', function (e) {
+        if (!e.target.closest('.quarto-color-scheme-toggle')) return;
+        setTimeout(function () {
+          var q = localStorage.getItem('quarto-color-scheme');
+          localStorage.setItem('theme', q === 'alternate' ? 'dark' : 'light');
+        }, 0);
+      });
+    } catch (err) {}
+  })();
+</script>
+
+  <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
+  <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml-full.js" type="text/javascript"></script>
+
+<script type="text/javascript">
+const typesetMath = (el) => {
+  if (window.MathJax) {
+    // MathJax Typeset
+    window.MathJax.typeset([el]);
+  } else if (window.katex) {
+    // KaTeX Render
+    var mathElements = el.getElementsByClassName("math");
+    var macros = [];
+    for (var i = 0; i < mathElements.length; i++) {
+      var texText = mathElements[i].firstChild;
+      if (mathElements[i].tagName == "SPAN") {
+        window.katex.render(texText.data, mathElements[i], {
+          displayMode: mathElements[i].classList.contains('display'),
+          throwOnError: false,
+          macros: macros,
+          fleqn: false
+        });
+      }
+    }
+  }
+}
+window.Quarto = {
+  typesetMath
+};
+</script>
+
+</head>
+
+<body class="nav-sidebar docked nav-fixed slimcontent">
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+    <nav class="navbar navbar-expand-lg " data-bs-theme="dark">
+      <div class="navbar-container container-fluid">
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" role="menu" aria-expanded="false" aria-label="Toggle navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+  <span class="navbar-toggler-icon"></span>
+</button>
+          <div class="collapse navbar-collapse" id="navbarCollapse">
+            <ul class="navbar-nav navbar-nav-scroll me-auto">
+  <li class="nav-item">
+    <a class="nav-link" href="https://www.jrowing.com/"> 
+<span class="menu-text">J. Rowing</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="https://www.jrowing.com/resources.html"> 
+<span class="menu-text">Resources</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="https://www.jrowing.com/writing.html"> 
+<span class="menu-text">Writing</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link active" href="./index.html" aria-current="page"> 
+<span class="menu-text">Physics Teaching Sourcebook</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="https://www.jrowing.com/9702.html"> 
+<span class="menu-text">9702 Physics</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="https://www.jrowing.com/resources/pearls.html"> 
+<span class="menu-text">Pearls of wisdom</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="https://www.jrowing.com/planner.html"> 
+<span class="menu-text">Planner</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="https://www.jrowing.com/cv.html"> 
+<span class="menu-text">CV</span></a>
+  </li>  
+</ul>
+            <ul class="navbar-nav navbar-nav-scroll ms-auto">
+  <li class="nav-item">
+    <a class="nav-link" href="./licence.html"> 
+<span class="menu-text">v0.9 beta</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="https://buymeacoffee.com/jrowing"> 
+<span class="menu-text">☕ Support</span></a>
+  </li>  
+</ul>
+          </div> <!-- /navcollapse -->
+            <div class="quarto-navbar-tools tools-wide">
+    <a href="https://github.com/jrowing/PhysicsTeachingSourcebook" title="Source Code" class="quarto-navigation-tool px-1" aria-label="Source Code"><i class="bi bi-github"></i></a>
+    <a href="./The-Physics-Teaching-Sourcebook.pdf" title="Download PDF" class="quarto-navigation-tool px-1" aria-label="Download PDF"><i class="bi bi-file-pdf"></i></a>
+  <a href="" class="quarto-color-scheme-toggle quarto-navigation-tool  px-1" onclick="window.quartoToggleColorScheme(); return false;" title="Toggle dark mode"><i class="bi"></i></a>
+  <a href="" class="quarto-reader-toggle quarto-navigation-tool px-1" onclick="window.quartoToggleReader(); return false;" title="Toggle reader mode">
+  <div class="quarto-reader-toggle-btn">
+  <i class="bi"></i>
+  </div>
+</a>
+</div>
+      </div> <!-- /container-fluid -->
+    </nav>
+  <nav class="quarto-secondary-nav">
+    <div class="container-fluid d-flex">
+      <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+        <i class="bi bi-layout-text-sidebar-reverse"></i>
+      </button>
+        <nav class="quarto-page-breadcrumbs" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./ForcesNewton.html">Mechanics</a></li><li class="breadcrumb-item"><a href="./Fluids.html"><span class="chapter-number">13</span>&nbsp; <span class="chapter-title">Fluids</span></a></li></ol></nav>
+        <a class="flex-grow-1" role="navigation" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
+        </a>
+      <button type="button" class="btn quarto-search-button" aria-label="Search" onclick="window.quartoOpenSearch();">
+        <i class="bi bi-search"></i>
+      </button>
+    </div>
+  </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article page-navbar">
+<!-- sidebar -->
+  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation docked overflow-auto">
+        <div class="mt-2 flex-shrink-0 align-items-center">
+        <div class="sidebar-search">
+        <div id="quarto-search" class="" title="Search"></div>
+        </div>
+        </div>
+    <div class="sidebar-menu-container"> 
+    <ul class="list-unstyled mt-1">
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./index.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Preface</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./licence.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Licence and disclaimer</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./HowToUse.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">How to use this book</span></a>
+  </div>
+</li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" role="navigation" aria-expanded="false">
+ <span class="menu-text">Introductions</span></a>
+          <a class="sidebar-item-toggle text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" role="navigation" aria-expanded="false" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-1" class="collapse list-unstyled sidebar-section depth1 ">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./PhyPhox.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">1</span>&nbsp; <span class="chapter-title">Phy-Phox: Physics Phone Experiments</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./PhET.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">2</span>&nbsp; <span class="chapter-title">PhET Interactive Simulations</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./Scientific.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">3</span>&nbsp; <span class="chapter-title">Scientific Enquiry</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-2" role="navigation" aria-expanded="false">
+ <span class="menu-text">The Basics</span></a>
+          <a class="sidebar-item-toggle text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-2" role="navigation" aria-expanded="false" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-2" class="collapse list-unstyled sidebar-section depth1 ">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./BasicPhysics.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">4</span>&nbsp; <span class="chapter-title">Basic Physics</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./WorkEnergyPower.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">5</span>&nbsp; <span class="chapter-title">Work, Energy, &amp; Power</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-3" role="navigation" aria-expanded="true">
+ <span class="menu-text">Mechanics</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-3" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-3" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./ForcesNewton.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">6</span>&nbsp; <span class="chapter-title">Forces and Newton’s Laws</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./Inertia.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">7</span>&nbsp; <span class="chapter-title">Inertia</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./Momentum.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">8</span>&nbsp; <span class="chapter-title">Momentum</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./CircularMotion.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">9</span>&nbsp; <span class="chapter-title">Circular Motion</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./Friction.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">10</span>&nbsp; <span class="chapter-title">Friction</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./Statics.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">11</span>&nbsp; <span class="chapter-title">Statics</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./Elasticity.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">12</span>&nbsp; <span class="chapter-title">Elasticity</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./Fluids.html" class="sidebar-item-text sidebar-link active">
+ <span class="menu-text"><span class="chapter-number">13</span>&nbsp; <span class="chapter-title">Fluids</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./MiscMechanics.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">14</span>&nbsp; <span class="chapter-title">Miscellaneous Mechanics</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-4" role="navigation" aria-expanded="false">
+ <span class="menu-text">The Earth and Beyond</span></a>
+          <a class="sidebar-item-toggle text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-4" role="navigation" aria-expanded="false" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-4" class="collapse list-unstyled sidebar-section depth1 ">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./Astronomy.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">15</span>&nbsp; <span class="chapter-title">Astronomy</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-5" role="navigation" aria-expanded="false">
+ <span class="menu-text">Electricity</span></a>
+          <a class="sidebar-item-toggle text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-5" role="navigation" aria-expanded="false" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-5" class="collapse list-unstyled sidebar-section depth1 ">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./CurrentElectricity.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">16</span>&nbsp; <span class="chapter-title">Current Electricity</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./Capacitors.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">17</span>&nbsp; <span class="chapter-title">Capacitors</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./Electromagnetism.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">18</span>&nbsp; <span class="chapter-title">Electromagnetism</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-6" role="navigation" aria-expanded="false">
+ <span class="menu-text">Fields</span></a>
+          <a class="sidebar-item-toggle text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-6" role="navigation" aria-expanded="false" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-6" class="collapse list-unstyled sidebar-section depth1 ">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./Electrostatics.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">19</span>&nbsp; <span class="chapter-title">Electrostatics</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./Gravity.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">20</span>&nbsp; <span class="chapter-title">Gravity</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-7" role="navigation" aria-expanded="false">
+ <span class="menu-text">Thermal Physics</span></a>
+          <a class="sidebar-item-toggle text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-7" role="navigation" aria-expanded="false" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-7" class="collapse list-unstyled sidebar-section depth1 ">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./GasLaws.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">21</span>&nbsp; <span class="chapter-title">Gas Laws</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./ThermalPhysics.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">22</span>&nbsp; <span class="chapter-title">Thermal Physics</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-8" role="navigation" aria-expanded="false">
+ <span class="menu-text">Waves &amp; Optics</span></a>
+          <a class="sidebar-item-toggle text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-8" role="navigation" aria-expanded="false" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-8" class="collapse list-unstyled sidebar-section depth1 ">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./VibrationsWaves.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">23</span>&nbsp; <span class="chapter-title">Vibrations and Waves</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./optics.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">24</span>&nbsp; <span class="chapter-title">Optics</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-9" role="navigation" aria-expanded="false">
+ <span class="menu-text">Nuclear &amp; Quantum</span></a>
+          <a class="sidebar-item-toggle text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-9" role="navigation" aria-expanded="false" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-9" class="collapse list-unstyled sidebar-section depth1 ">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./Quanta.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">25</span>&nbsp; <span class="chapter-title">Quanta</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./NuclearPhysics.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">26</span>&nbsp; <span class="chapter-title">Nuclear Physics</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./Radioactivity.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">27</span>&nbsp; <span class="chapter-title">Radioactivity</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-10" role="navigation" aria-expanded="false">
+ <span class="menu-text">Quick Demonstrations</span></a>
+          <a class="sidebar-item-toggle text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-10" role="navigation" aria-expanded="false" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-10" class="collapse list-unstyled sidebar-section depth1 ">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./QuickDemos.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">28</span>&nbsp; <span class="chapter-title">Quick Demonstrations</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./references.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">References</span></a>
+  </div>
+</li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-11" role="navigation" aria-expanded="false">
+ <span class="menu-text">Appendices</span></a>
+          <a class="sidebar-item-toggle text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-11" role="navigation" aria-expanded="false" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-11" class="collapse list-unstyled sidebar-section depth1 ">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./MoreResources.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">A</span>&nbsp; <span class="chapter-title">More Resources</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./PictureCredits.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">B</span>&nbsp; <span class="chapter-title">Picture credits</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+    </ul>
+    </div>
+</nav>
+<div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" class="toc-active">
+    <h2 id="toc-title">On this page</h2>
+   
+  <ul>
+  <li><a href="#basic-theory" id="toc-basic-theory" class="nav-link active" data-scroll-target="#basic-theory"><span class="header-section-number">13.1</span> Basic Theory</a>
+  <ul class="collapse">
+  <li><a href="#what-is-a-fluid" id="toc-what-is-a-fluid" class="nav-link" data-scroll-target="#what-is-a-fluid"><span class="header-section-number">13.1.1</span> What is a Fluid?</a></li>
+  <li><a href="#density-rho" id="toc-density-rho" class="nav-link" data-scroll-target="#density-rho"><span class="header-section-number">13.1.2</span> Density (<span class="math inline">\(\rho\)</span>)</a></li>
+  <li><a href="#pressure-p-in-fluids" id="toc-pressure-p-in-fluids" class="nav-link" data-scroll-target="#pressure-p-in-fluids"><span class="header-section-number">13.1.3</span> Pressure (<span class="math inline">\(P\)</span>) in Fluids</a></li>
+  <li><a href="#atmospheric-pressure" id="toc-atmospheric-pressure" class="nav-link" data-scroll-target="#atmospheric-pressure"><span class="header-section-number">13.1.4</span> Atmospheric Pressure</a></li>
+  <li><a href="#pressure-variation-with-depth" id="toc-pressure-variation-with-depth" class="nav-link" data-scroll-target="#pressure-variation-with-depth"><span class="header-section-number">13.1.5</span> Pressure Variation with Depth</a></li>
+  <li><a href="#upthrust-buoyant-force" id="toc-upthrust-buoyant-force" class="nav-link" data-scroll-target="#upthrust-buoyant-force"><span class="header-section-number">13.1.6</span> Upthrust (Buoyant Force)</a></li>
+  <li><a href="#archimedes-principle" id="toc-archimedes-principle" class="nav-link" data-scroll-target="#archimedes-principle"><span class="header-section-number">13.1.7</span> Archimedes’ Principle</a></li>
+  <li><a href="#pascals-principle" id="toc-pascals-principle" class="nav-link" data-scroll-target="#pascals-principle"><span class="header-section-number">13.1.8</span> Pascal’s Principle</a></li>
+  <li><a href="#continuity-equation-for-incompressible-fluids" id="toc-continuity-equation-for-incompressible-fluids" class="nav-link" data-scroll-target="#continuity-equation-for-incompressible-fluids"><span class="header-section-number">13.1.9</span> Continuity Equation (for incompressible fluids)</a></li>
+  <li><a href="#bernoullis-equation-conservation-of-energy" id="toc-bernoullis-equation-conservation-of-energy" class="nav-link" data-scroll-target="#bernoullis-equation-conservation-of-energy"><span class="header-section-number">13.1.10</span> Bernoulli’s Equation (Conservation of Energy)</a></li>
+  <li><a href="#viscosity" id="toc-viscosity" class="nav-link" data-scroll-target="#viscosity"><span class="header-section-number">13.1.11</span> Viscosity</a></li>
+  <li><a href="#reynolds-number-dimensionless" id="toc-reynolds-number-dimensionless" class="nav-link" data-scroll-target="#reynolds-number-dimensionless"><span class="header-section-number">13.1.12</span> Reynolds Number (Dimensionless)</a></li>
+  <li><a href="#summary-table" id="toc-summary-table" class="nav-link" data-scroll-target="#summary-table"><span class="header-section-number">13.1.13</span> Summary Table</a></li>
+  <li><a href="#surface-tension" id="toc-surface-tension" class="nav-link" data-scroll-target="#surface-tension"><span class="header-section-number">13.1.14</span> Surface tension</a></li>
+  </ul></li>
+  <li><a href="#stories-to-enrich" id="toc-stories-to-enrich" class="nav-link" data-scroll-target="#stories-to-enrich"><span class="header-section-number">13.2</span> Stories to enrich</a>
+  <ul class="collapse">
+  <li><a href="#archimedes-and-the-golden-crown" id="toc-archimedes-and-the-golden-crown" class="nav-link" data-scroll-target="#archimedes-and-the-golden-crown"><span class="header-section-number">13.2.1</span> Archimedes and the Golden Crown</a></li>
+  <li><a href="#torricelli-and-the-first-barometer" id="toc-torricelli-and-the-first-barometer" class="nav-link" data-scroll-target="#torricelli-and-the-first-barometer"><span class="header-section-number">13.2.2</span> Torricelli and the First Barometer</a></li>
+  <li><a href="#pascal-and-the-power-of-pressure" id="toc-pascal-and-the-power-of-pressure" class="nav-link" data-scroll-target="#pascal-and-the-power-of-pressure"><span class="header-section-number">13.2.3</span> Pascal and the Power of Pressure</a></li>
+  <li><a href="#bernoulli-and-the-paradox-of-flight" id="toc-bernoulli-and-the-paradox-of-flight" class="nav-link" data-scroll-target="#bernoulli-and-the-paradox-of-flight"><span class="header-section-number">13.2.4</span> Bernoulli and the Paradox of Flight</a></li>
+  <li><a href="#the-sinking-of-the-vasa" id="toc-the-sinking-of-the-vasa" class="nav-link" data-scroll-target="#the-sinking-of-the-vasa"><span class="header-section-number">13.2.5</span> The Sinking of the Vasa</a></li>
+  <li><a href="#the-sticky-flow-of-honey-viscosity-in-action" id="toc-the-sticky-flow-of-honey-viscosity-in-action" class="nav-link" data-scroll-target="#the-sticky-flow-of-honey-viscosity-in-action"><span class="header-section-number">13.2.6</span> The Sticky Flow of Honey: Viscosity in Action</a></li>
+  <li><a href="#the-leidenfrost-effect" id="toc-the-leidenfrost-effect" class="nav-link" data-scroll-target="#the-leidenfrost-effect"><span class="header-section-number">13.2.7</span> The Leidenfrost Effect</a></li>
+  <li><a href="#the-dam-that-spoke-pressure" id="toc-the-dam-that-spoke-pressure" class="nav-link" data-scroll-target="#the-dam-that-spoke-pressure"><span class="header-section-number">13.2.8</span> The Dam That Spoke Pressure</a></li>
+  <li><a href="#the-curious-case-of-blood-flow" id="toc-the-curious-case-of-blood-flow" class="nav-link" data-scroll-target="#the-curious-case-of-blood-flow"><span class="header-section-number">13.2.9</span> The Curious Case of Blood Flow</a></li>
+  <li><a href="#liquid-mirrors-and-spinning-buckets" id="toc-liquid-mirrors-and-spinning-buckets" class="nav-link" data-scroll-target="#liquid-mirrors-and-spinning-buckets"><span class="header-section-number">13.2.10</span> Liquid Mirrors and Spinning Buckets</a></li>
+  </ul></li>
+  <li><a href="#practical-work-and-demos" id="toc-practical-work-and-demos" class="nav-link" data-scroll-target="#practical-work-and-demos"><span class="header-section-number">13.3</span> Practical work and Demos</a>
+  <ul class="collapse">
+  <li><a href="#a-sieve-that-holds-water" id="toc-a-sieve-that-holds-water" class="nav-link" data-scroll-target="#a-sieve-that-holds-water"><span class="header-section-number">13.3.1</span> A sieve that holds water</a></li>
+  <li><a href="#surface-tension---glass-block-with-water-in-between" id="toc-surface-tension---glass-block-with-water-in-between" class="nav-link" data-scroll-target="#surface-tension---glass-block-with-water-in-between"><span class="header-section-number">13.3.2</span> Surface tension - glass block with water in between</a></li>
+  <li><a href="#detergent-opens-a-hole-in-a-water-film" id="toc-detergent-opens-a-hole-in-a-water-film" class="nav-link" data-scroll-target="#detergent-opens-a-hole-in-a-water-film"><span class="header-section-number">13.3.3</span> Detergent opens a hole in a water film</a></li>
+  <li><a href="#making-giant-bubbles-and-long-lived-films" id="toc-making-giant-bubbles-and-long-lived-films" class="nav-link" data-scroll-target="#making-giant-bubbles-and-long-lived-films"><span class="header-section-number">13.3.4</span> Making giant bubbles and long-lived films</a></li>
+  <li><a href="#boat-and-surface-tension" id="toc-boat-and-surface-tension" class="nav-link" data-scroll-target="#boat-and-surface-tension"><span class="header-section-number">13.3.5</span> Boat and surface tension</a></li>
+  <li><a href="#simulated-water-drops" id="toc-simulated-water-drops" class="nav-link" data-scroll-target="#simulated-water-drops"><span class="header-section-number">13.3.6</span> Simulated water drops</a></li>
+  <li><a href="#a-soap-film-on-a-turntable" id="toc-a-soap-film-on-a-turntable" class="nav-link" data-scroll-target="#a-soap-film-on-a-turntable"><span class="header-section-number">13.3.7</span> A soap film on a turntable</a></li>
+  <li><a href="#soap-bubbles" id="toc-soap-bubbles" class="nav-link" data-scroll-target="#soap-bubbles"><span class="header-section-number">13.3.8</span> Soap bubbles</a></li>
+  <li><a href="#floating-a-steel-needle" id="toc-floating-a-steel-needle" class="nav-link" data-scroll-target="#floating-a-steel-needle"><span class="header-section-number">13.3.9</span> Floating a steel needle</a></li>
+  <li><a href="#a-coin-on-a-card-over-a-full-glass" id="toc-a-coin-on-a-card-over-a-full-glass" class="nav-link" data-scroll-target="#a-coin-on-a-card-over-a-full-glass"><span class="header-section-number">13.3.10</span> A coin on a card over a full glass</a></li>
+  <li><a href="#water-held-up-by-a-handkerchief" id="toc-water-held-up-by-a-handkerchief" class="nav-link" data-scroll-target="#water-held-up-by-a-handkerchief"><span class="header-section-number">13.3.11</span> Water held up by a handkerchief</a></li>
+  <li><a href="#two-bubbles-which-one-wins" id="toc-two-bubbles-which-one-wins" class="nav-link" data-scroll-target="#two-bubbles-which-one-wins"><span class="header-section-number">13.3.12</span> Two bubbles: which one wins?</a></li>
+  <li><a href="#diameter-of-a-molecule" id="toc-diameter-of-a-molecule" class="nav-link" data-scroll-target="#diameter-of-a-molecule"><span class="header-section-number">13.3.13</span> Diameter of a molecule</a></li>
+  <li><a href="#an-air-bubble-in-free-fall" id="toc-an-air-bubble-in-free-fall" class="nav-link" data-scroll-target="#an-air-bubble-in-free-fall"><span class="header-section-number">13.3.14</span> An air bubble in free fall</a></li>
+  <li><a href="#how-full-is-a-glass" id="toc-how-full-is-a-glass" class="nav-link" data-scroll-target="#how-full-is-a-glass"><span class="header-section-number">13.3.15</span> How full is a glass?</a></li>
+  <li><a href="#poking-through-a-soap-film" id="toc-poking-through-a-soap-film" class="nav-link" data-scroll-target="#poking-through-a-soap-film"><span class="header-section-number">13.3.16</span> Poking through a soap film</a></li>
+  <li><a href="#seeing-the-flow-round-a-falling-ball" id="toc-seeing-the-flow-round-a-falling-ball" class="nav-link" data-scroll-target="#seeing-the-flow-round-a-falling-ball"><span class="header-section-number">13.3.17</span> Seeing the flow round a falling ball</a></li>
+  <li><a href="#viscosity-and-falling-dust" id="toc-viscosity-and-falling-dust" class="nav-link" data-scroll-target="#viscosity-and-falling-dust"><span class="header-section-number">13.3.18</span> Viscosity and falling dust</a></li>
+  <li><a href="#falling-through-treacle-stokes-law" id="toc-falling-through-treacle-stokes-law" class="nav-link" data-scroll-target="#falling-through-treacle-stokes-law"><span class="header-section-number">13.3.19</span> Falling through treacle: Stokes’ law</a></li>
+  <li><a href="#comparing-runny-and-thick-liquids" id="toc-comparing-runny-and-thick-liquids" class="nav-link" data-scroll-target="#comparing-runny-and-thick-liquids"><span class="header-section-number">13.3.20</span> Comparing runny and thick liquids</a></li>
+  <li><a href="#balancing-balls" id="toc-balancing-balls" class="nav-link" data-scroll-target="#balancing-balls"><span class="header-section-number">13.3.21</span> Balancing balls</a></li>
+  <li><a href="#the-physics-of-the-frisbee" id="toc-the-physics-of-the-frisbee" class="nav-link" data-scroll-target="#the-physics-of-the-frisbee"><span class="header-section-number">13.3.22</span> The physics of the frisbee</a></li>
+  <li><a href="#a-toy-that-throws-rings-of-air" id="toc-a-toy-that-throws-rings-of-air" class="nav-link" data-scroll-target="#a-toy-that-throws-rings-of-air"><span class="header-section-number">13.3.23</span> A toy that throws rings of air</a></li>
+  <li><a href="#a-jar-of-slow-snow" id="toc-a-jar-of-slow-snow" class="nav-link" data-scroll-target="#a-jar-of-slow-snow"><span class="header-section-number">13.3.24</span> A jar of slow snow</a></li>
+  <li><a href="#a-spinning-ruler-that-swerves" id="toc-a-spinning-ruler-that-swerves" class="nav-link" data-scroll-target="#a-spinning-ruler-that-swerves"><span class="header-section-number">13.3.25</span> A spinning ruler that swerves</a></li>
+  <li><a href="#ball-in-funnel" id="toc-ball-in-funnel" class="nav-link" data-scroll-target="#ball-in-funnel"><span class="header-section-number">13.3.26</span> Ball in funnel</a></li>
+  <li><a href="#throwing-a-curve-ball-from-a-tube" id="toc-throwing-a-curve-ball-from-a-tube" class="nav-link" data-scroll-target="#throwing-a-curve-ball-from-a-tube"><span class="header-section-number">13.3.27</span> Throwing a curve ball from a tube</a></li>
+  <li><a href="#a-card-you-cant-blow-off" id="toc-a-card-you-cant-blow-off" class="nav-link" data-scroll-target="#a-card-you-cant-blow-off"><span class="header-section-number">13.3.28</span> A card you can’t blow off</a></li>
+  <li><a href="#moving-a-ball-between-egg-cups-without-touching-it" id="toc-moving-a-ball-between-egg-cups-without-touching-it" class="nav-link" data-scroll-target="#moving-a-ball-between-egg-cups-without-touching-it"><span class="header-section-number">13.3.29</span> Moving a ball between egg cups without touching it</a></li>
+  <li><a href="#blowing-out-a-candle-behind-a-bottle" id="toc-blowing-out-a-candle-behind-a-bottle" class="nav-link" data-scroll-target="#blowing-out-a-candle-behind-a-bottle"><span class="header-section-number">13.3.30</span> Blowing out a candle behind a bottle</a></li>
+  <li><a href="#blowing-two-sheets-of-paper-together" id="toc-blowing-two-sheets-of-paper-together" class="nav-link" data-scroll-target="#blowing-two-sheets-of-paper-together"><span class="header-section-number">13.3.31</span> Blowing two sheets of paper together</a></li>
+  <li><a href="#falling-cake-cases" id="toc-falling-cake-cases" class="nav-link" data-scroll-target="#falling-cake-cases"><span class="header-section-number">13.3.32</span> Falling cake cases</a></li>
+  <li><a href="#a-paper-ring-glider" id="toc-a-paper-ring-glider" class="nav-link" data-scroll-target="#a-paper-ring-glider"><span class="header-section-number">13.3.33</span> A paper ring glider</a></li>
+  <li><a href="#floating-a-boat-on-heavy-gas" id="toc-floating-a-boat-on-heavy-gas" class="nav-link" data-scroll-target="#floating-a-boat-on-heavy-gas"><span class="header-section-number">13.3.34</span> Floating a boat on heavy gas</a></li>
+  <li><a href="#is-there-upthrust-on-the-bottom-of-the-beaker" id="toc-is-there-upthrust-on-the-bottom-of-the-beaker" class="nav-link" data-scroll-target="#is-there-upthrust-on-the-bottom-of-the-beaker"><span class="header-section-number">13.3.35</span> Is there upthrust on the bottom of the beaker?</a></li>
+  <li><a href="#where-does-the-upthrust-go" id="toc-where-does-the-upthrust-go" class="nav-link" data-scroll-target="#where-does-the-upthrust-go"><span class="header-section-number">13.3.36</span> Where does the upthrust go?</a></li>
+  <li><a href="#falling-water-beads" id="toc-falling-water-beads" class="nav-link" data-scroll-target="#falling-water-beads"><span class="header-section-number">13.3.37</span> Falling water beads</a></li>
+  <li><a href="#the-u-tube-with-uneven-levels" id="toc-the-u-tube-with-uneven-levels" class="nav-link" data-scroll-target="#the-u-tube-with-uneven-levels"><span class="header-section-number">13.3.38</span> The U-tube with uneven levels</a></li>
+  <li><a href="#a-balloon-on-a-bed-of-nails" id="toc-a-balloon-on-a-bed-of-nails" class="nav-link" data-scroll-target="#a-balloon-on-a-bed-of-nails"><span class="header-section-number">13.3.39</span> A balloon on a bed of nails</a></li>
+  <li><a href="#the-boat-that-capsizes-when-its-passenger-stands-up" id="toc-the-boat-that-capsizes-when-its-passenger-stands-up" class="nav-link" data-scroll-target="#the-boat-that-capsizes-when-its-passenger-stands-up"><span class="header-section-number">13.3.40</span> The boat that capsizes when its passenger stands up</a></li>
+  <li><a href="#water-hammer" id="toc-water-hammer" class="nav-link" data-scroll-target="#water-hammer"><span class="header-section-number">13.3.41</span> Water hammer</a></li>
+  <li><a href="#throwing-a-tube-with-backspin" id="toc-throwing-a-tube-with-backspin" class="nav-link" data-scroll-target="#throwing-a-tube-with-backspin"><span class="header-section-number">13.3.42</span> Throwing a tube with backspin</a></li>
+  <li><a href="#torricellis-theorem" id="toc-torricellis-theorem" class="nav-link" data-scroll-target="#torricellis-theorem"><span class="header-section-number">13.3.43</span> Torricelli’s theorem</a></li>
+  <li><a href="#the-water-can-paradox" id="toc-the-water-can-paradox" class="nav-link" data-scroll-target="#the-water-can-paradox"><span class="header-section-number">13.3.44</span> The water can paradox</a></li>
+  <li><a href="#perpetual-motion-puzzles-the-archimedes-wheel-and-the-capillary-pump" id="toc-perpetual-motion-puzzles-the-archimedes-wheel-and-the-capillary-pump" class="nav-link" data-scroll-target="#perpetual-motion-puzzles-the-archimedes-wheel-and-the-capillary-pump"><span class="header-section-number">13.3.45</span> Perpetual motion puzzles: the Archimedes wheel and the capillary pump</a></li>
+  <li><a href="#standing-corks-on-water" id="toc-standing-corks-on-water" class="nav-link" data-scroll-target="#standing-corks-on-water"><span class="header-section-number">13.3.46</span> Standing corks on water</a></li>
+  <li><a href="#why-two-straws-are-worse-than-one" id="toc-why-two-straws-are-worse-than-one" class="nav-link" data-scroll-target="#why-two-straws-are-worse-than-one"><span class="header-section-number">13.3.47</span> Why two straws are worse than one</a></li>
+  <li><a href="#how-hard-can-you-blow-measuring-lung-pressure" id="toc-how-hard-can-you-blow-measuring-lung-pressure" class="nav-link" data-scroll-target="#how-hard-can-you-blow-measuring-lung-pressure"><span class="header-section-number">13.3.48</span> How hard can you blow? Measuring lung pressure</a></li>
+  </ul></li>
+  </ul>
+<div class="toc-actions"><ul><li><a href="https://github.com/jrowing/PhysicsTeachingSourcebook/edit/main/Fluids.qmd" class="toc-action"><i class="bi bi-github"></i>Edit this page</a></li><li><a href="https://github.com/jrowing/PhysicsTeachingSourcebook/issues/new" class="toc-action"><i class="bi empty"></i>Report an issue</a></li></ul></div></nav>
+    </div>
+<!-- main -->
+<main class="content page-columns page-full" id="quarto-document-content">
+
+<header id="title-block-header" class="quarto-title-block default"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./ForcesNewton.html">Mechanics</a></li><li class="breadcrumb-item"><a href="./Fluids.html"><span class="chapter-number">13</span>&nbsp; <span class="chapter-title">Fluids</span></a></li></ol></nav>
+<div class="quarto-title">
+<h1 class="title"><span class="chapter-number">13</span>&nbsp; <span class="chapter-title">Fluids</span></h1>
+</div>
+
+
+
+<div class="quarto-title-meta">
+
+    
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<section id="basic-theory" class="level2" data-number="13.1">
+<h2 data-number="13.1" class="anchored" data-anchor-id="basic-theory"><span class="header-section-number">13.1</span> Basic Theory</h2>
+<section id="what-is-a-fluid" class="level3" data-number="13.1.1">
+<h3 data-number="13.1.1" class="anchored" data-anchor-id="what-is-a-fluid"><span class="header-section-number">13.1.1</span> What is a Fluid?</h3>
+<ul>
+<li>A <strong>fluid</strong> is anything that flows and takes the shape of its container: liquids and gases.</li>
+</ul>
+</section>
+<section id="density-rho" class="level3" data-number="13.1.2">
+<h3 data-number="13.1.2" class="anchored" data-anchor-id="density-rho"><span class="header-section-number">13.1.2</span> Density (<span class="math inline">\(\rho\)</span>)</h3>
+<ul>
+<li><strong>Density</strong> is mass per unit volume: <span class="math display">\[
+\rho = \frac{m}{V}
+\]</span> in kg m⁻³.</li>
+</ul>
+</section>
+<section id="pressure-p-in-fluids" class="level3" data-number="13.1.3">
+<h3 data-number="13.1.3" class="anchored" data-anchor-id="pressure-p-in-fluids"><span class="header-section-number">13.1.3</span> Pressure (<span class="math inline">\(P\)</span>) in Fluids</h3>
+<ul>
+<li><strong>Pressure</strong> is force per unit area: <span class="math display">\[
+p = \frac{F}{A}
+\]</span> in pascals: <span class="math inline">\(1\,\text{Pa} = 1\,\text{N m}^{-2}\)</span>.</li>
+<li>At any point in a fluid, the pressure acts equally in all directions.</li>
+</ul>
+</section>
+<section id="atmospheric-pressure" class="level3" data-number="13.1.4">
+<h3 data-number="13.1.4" class="anchored" data-anchor-id="atmospheric-pressure"><span class="header-section-number">13.1.4</span> Atmospheric Pressure</h3>
+<ul>
+<li><strong>Atmospheric pressure</strong>, caused by the weight of the air above us, is about <span class="math inline">\(1.01 \times 10^5\)</span> Pa at sea level.</li>
+</ul>
+</section>
+<section id="pressure-variation-with-depth" class="level3" data-number="13.1.5">
+<h3 data-number="13.1.5" class="anchored" data-anchor-id="pressure-variation-with-depth"><span class="header-section-number">13.1.5</span> Pressure Variation with Depth</h3>
+<ul>
+<li>Pressure increases with depth: <span class="math display">\[
+p = p_0 + \rho g h
+\]</span> where <span class="math inline">\(p_0\)</span> is the pressure at the surface (usually atmospheric), <span class="math inline">\(\rho\)</span> the density of the fluid and <span class="math inline">\(h\)</span> the depth.</li>
+</ul>
+</section>
+<section id="upthrust-buoyant-force" class="level3" data-number="13.1.6">
+<h3 data-number="13.1.6" class="anchored" data-anchor-id="upthrust-buoyant-force"><span class="header-section-number">13.1.6</span> Upthrust (Buoyant Force)</h3>
+<ul>
+<li>Anything in a fluid feels an <strong>upthrust</strong> equal to the weight of the fluid it displaces: <span class="math display">\[
+U = \rho_{\text{fluid}}\, g\, V_{\text{displaced}}
+\]</span></li>
+</ul>
+</section>
+<section id="archimedes-principle" class="level3" data-number="13.1.7">
+<h3 data-number="13.1.7" class="anchored" data-anchor-id="archimedes-principle"><span class="header-section-number">13.1.7</span> Archimedes’ Principle</h3>
+<ul>
+<li>That’s <strong>Archimedes’ principle</strong>.</li>
+</ul>
+</section>
+<section id="pascals-principle" class="level3" data-number="13.1.8">
+<h3 data-number="13.1.8" class="anchored" data-anchor-id="pascals-principle"><span class="header-section-number">13.1.8</span> Pascal’s Principle</h3>
+<ul>
+<li><strong>Pascal’s principle</strong>: pressure applied to a fluid in a closed container is passed on equally to every part of it. It’s how hydraulic brakes and jacks work.</li>
+</ul>
+</section>
+<section id="continuity-equation-for-incompressible-fluids" class="level3" data-number="13.1.9">
+<h3 data-number="13.1.9" class="anchored" data-anchor-id="continuity-equation-for-incompressible-fluids"><span class="header-section-number">13.1.9</span> Continuity Equation (for incompressible fluids)</h3>
+<ul>
+<li><strong>Continuity</strong>: for a liquid flowing along a pipe, the same volume passes every point each second, so <span class="math display">\[
+A_1 v_1 = A_2 v_2
+\]</span> and the liquid speeds up where the pipe narrows.</li>
+</ul>
+</section>
+<section id="bernoullis-equation-conservation-of-energy" class="level3" data-number="13.1.10">
+<h3 data-number="13.1.10" class="anchored" data-anchor-id="bernoullis-equation-conservation-of-energy"><span class="header-section-number">13.1.10</span> Bernoulli’s Equation (Conservation of Energy)</h3>
+<p><strong>Bernoulli’s equation</strong>, for steady flow of a fluid with no viscosity that can’t be compressed: <span class="math display">\[
+p + \frac{1}{2} \rho v^2 + \rho g h = \text{constant}
+\]</span> along a streamline, where <span class="math inline">\(p\)</span> is the pressure, <span class="math inline">\(v\)</span> the flow speed and <span class="math inline">\(h\)</span> the height. Where the fluid goes faster, its pressure is lower.</p>
+</section>
+<section id="viscosity" class="level3" data-number="13.1.11">
+<h3 data-number="13.1.11" class="anchored" data-anchor-id="viscosity"><span class="header-section-number">13.1.11</span> Viscosity</h3>
+<ul>
+<li><strong>Viscosity</strong> is a fluid’s resistance to flowing: the internal friction between layers sliding past each other.</li>
+</ul>
+</section>
+<section id="reynolds-number-dimensionless" class="level3" data-number="13.1.12">
+<h3 data-number="13.1.12" class="anchored" data-anchor-id="reynolds-number-dimensionless"><span class="header-section-number">13.1.12</span> Reynolds Number (Dimensionless)</h3>
+<ul>
+<li>The <strong>Reynolds number</strong> tells you whether flow will be smooth (laminar) or turbulent: <span class="math display">\[
+Re = \frac{\rho v L}{\eta}
+\]</span> where <span class="math inline">\(L\)</span> is a typical size (such as the pipe diameter) and <span class="math inline">\(\eta\)</span> is the viscosity. Below about 2000, flow in a pipe is usually laminar.</li>
+</ul>
+</section>
+<section id="summary-table" class="level3" data-number="13.1.13">
+<h3 data-number="13.1.13" class="anchored" data-anchor-id="summary-table"><span class="header-section-number">13.1.13</span> Summary Table</h3>
+<table class="table">
+<colgroup>
+<col style="width: 25%">
+<col style="width: 25%">
+<col style="width: 25%">
+<col style="width: 25%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Quantity</th>
+<th>Symbol</th>
+<th>Formula</th>
+<th>Notes</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Density</td>
+<td><span class="math inline">\(\rho\)</span></td>
+<td><span class="math inline">\(\rho = \frac{m}{V}\)</span></td>
+<td>kg/m³</td>
+</tr>
+<tr class="even">
+<td>Pressure</td>
+<td><span class="math inline">\(P\)</span></td>
+<td><span class="math inline">\(P = \frac{F}{A}\)</span></td>
+<td>Pa</td>
+</tr>
+<tr class="odd">
+<td>Pressure with depth</td>
+<td><span class="math inline">\(P\)</span></td>
+<td><span class="math inline">\(P = P_0 + \rho g h\)</span></td>
+<td>Fluid at depth <span class="math inline">\(h\)</span></td>
+</tr>
+<tr class="even">
+<td>Upthrust</td>
+<td><span class="math inline">\(F_u\)</span></td>
+<td><span class="math inline">\(F_u = \rho g V\)</span></td>
+<td>Buoyant force</td>
+</tr>
+<tr class="odd">
+<td>Continuity equation</td>
+<td>-</td>
+<td><span class="math inline">\(A_1 v_1 = A_2 v_2\)</span></td>
+<td>Incompressible flow</td>
+</tr>
+<tr class="even">
+<td>Bernoulli’s equation</td>
+<td>-</td>
+<td><span class="math inline">\(P + \frac{1}{2} \rho v^2 + \rho g h = \text{constant}\)</span></td>
+<td>Conservation of energy</td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="surface-tension" class="level3" data-number="13.1.14">
+<h3 data-number="13.1.14" class="anchored" data-anchor-id="surface-tension"><span class="header-section-number">13.1.14</span> Surface tension</h3>
+<p>Surface tension comes from the attraction between molecules at the surface of a liquid, which makes the surface behave like a stretched skin. The force between any two molecules is tiny, so we think about the effect of a whole line of molecules.</p>
+<p>Imagine a line of unit length drawn on the surface of the liquid. The molecules on one side of it pull on the molecules on the other side. The total force across the line, at right angles to it and along the surface, per unit length, is the <strong>surface tension</strong> <span class="math inline">\(\gamma\)</span> of the liquid, in N m⁻¹.</p>
+<p>The pressure inside a drop or a curved liquid surface of radius <span class="math inline">\(R\)</span> is greater than outside by <span class="math inline">\(2\gamma/R\)</span>.</p>
+<p>For a fuller treatment, see Paul Peter Urone and Roger Hinrichs, <a href="https://openstax.org/details/books/college-physics-2e"><em>College Physics 2e</em></a> (OpenStax, 2022), chapters 11 and 12.</p>
+</section>
+</section>
+<section id="stories-to-enrich" class="level2 page-columns page-full" data-number="13.2">
+<h2 data-number="13.2" class="anchored" data-anchor-id="stories-to-enrich"><span class="header-section-number">13.2</span> Stories to enrich</h2>
+<section id="archimedes-and-the-golden-crown" class="level3 page-columns page-full" data-number="13.2.1">
+<h3 data-number="13.2.1" class="anchored" data-anchor-id="archimedes-and-the-golden-crown"><span class="header-section-number">13.2.1</span> Archimedes and the Golden Crown</h3>
+
+<div class="no-row-height column-margin column-container page-columns page-full"><div class="demo-margin beside-h3 page-columns page-full">
+<div class="margin-references">
+<p>Vitruvius. 1914. <a href="https://www.gutenberg.org/ebooks/20239"><span>“The Ten Books on Architecture (Trans. M. H. Morgan), Book I, Chapter 6.”</span></a> Harvard University Press / Project Gutenberg.</p>
+<p>Clagett, Marshall. 1970. <a href="https://mathshistory.st-andrews.ac.uk/DSB/Archimedes.pdf"><span>“Archimedes (Dictionary of Scientific Biography).”</span></a><span class="citation" data-cites="mactutor_dsb_archimedes vitruvius_morgan" hidden=""></span></p>
+</div>
+</div><div class="quarto-figure quarto-figure-center page-columns page-full">
+<figure class="figure page-columns page-full">
+<p><img src="images/stories/archimedes-bath.jpg" class="story-picture img-fluid figure-img" style="width:90.0%"></p>
+<figcaption class="margin-caption">Archimedes in his bath. <em>Unknown artist, public domain.</em></figcaption>
+</figure>
+</div></div>
+<p>The story goes that King Hiero II of Syracuse asked Archimedes to find out whether his new crown was pure gold without damaging it. Getting into a full bath, Archimedes noticed the water spilling over and realised that he could find the volume of the crown by the water it displaced, and so its density. He’s supposed to have run naked through the streets shouting “Eureka!” The story comes from Vitruvius, two centuries later, and Galileo pointed out that the method wouldn’t have been accurate enough. He suggested Archimedes probably weighed the crown in water instead, balancing it against pure gold: if the crown had silver in it, it would have a bigger volume, feel more upthrust and the balance would tip.</p>
+<p><em>Sources:</em> <span class="citation" data-cites="vitruvius_morgan mactutor_dsb_archimedes">(<a href="#ref-vitruvius_morgan" role="doc-biblioref">Vitruvius 1914</a>; <a href="#ref-mactutor_dsb_archimedes" role="doc-biblioref">Clagett 1970</a>)</span></p>
+</section>
+<section id="torricelli-and-the-first-barometer" class="level3 page-columns page-full" data-number="13.2.2">
+<h3 data-number="13.2.2" class="anchored" data-anchor-id="torricelli-and-the-first-barometer"><span class="header-section-number">13.2.2</span> Torricelli and the First Barometer</h3>
+
+<div class="no-row-height column-margin column-container page-columns page-full"><div class="demo-margin beside-h3 page-columns page-full">
+<div class="margin-references">
+<p>O’Connor, J. J., and E. F. Robertson. 2024. <a href="https://mathshistory.st-andrews.ac.uk/Biographies/Torricelli/"><span>“Evangelista Torricelli.”</span></a> MacTutor, University of St Andrews.<span class="citation" data-cites="mactutor_torricelli" hidden=""></span></p>
+</div>
+</div></div><p>In 1643 Evangelista Torricelli filled a glass tube with mercury, turned it upside down into a dish of mercury, and watched the level fall to about 76 cm, leaving an empty space at the top. He argued that the weight of the air pressing on the dish was holding the column up, and noticed that the height changed slightly from day to day as the weather changed. He’d invented the barometer, and shown that a vacuum could exist, which many philosophers thought impossible. Mercury was the key: it’s so dense that the tube only needs to be about a metre long. A water barometer would need a tube over 10 m tall.</p>
+<div class="quarto-figure quarto-figure-center page-columns page-full">
+<figure class="figure page-columns page-full">
+<p><img src="images/stories/torricelli-barometer.jpg" class="story-picture in-text img-fluid figure-img" style="width:37.0%"></p>
+<figcaption class="margin-caption">An early barometer in Torricelli’s <em>Lezioni accademiche</em>. <em>Library of Congress, public domain.</em></figcaption>
+</figure>
+</div>
+<p><em>Sources:</em> <span class="citation" data-cites="mactutor_torricelli">(<a href="#ref-mactutor_torricelli" role="doc-biblioref">O’Connor and Robertson 2024</a>)</span></p>
+</section>
+<section id="pascal-and-the-power-of-pressure" class="level3 page-columns page-full" data-number="13.2.3">
+<h3 data-number="13.2.3" class="anchored" data-anchor-id="pascal-and-the-power-of-pressure"><span class="header-section-number">13.2.3</span> Pascal and the Power of Pressure</h3>
+
+<div class="no-row-height column-margin column-container page-columns page-full"><div class="demo-margin beside-h3 page-columns page-full">
+<div class="margin-references">
+<p>Wikipedia. 2025b. <a href="https://en.wikipedia.org/wiki/Pascal%27s_barrel"><span>“Pascal’s Barrel.”</span></a><span class="citation" data-cites="wiki_pascalbarrel" hidden=""></span></p>
+</div>
+</div><div class="quarto-figure quarto-figure-center page-columns page-full">
+<figure class="figure page-columns page-full">
+<p><img src="images/stories/puy-de-dome.jpg" class="story-picture img-fluid figure-img"></p>
+<figcaption class="margin-caption">Florin Périer reading the barometer near the top of the Puy de Dôme. <em>Yan’ Dargent, Library of Congress, public domain.</em></figcaption>
+</figure>
+</div></div>
+<p>Blaise Pascal showed that pressure applied to a fluid in a closed container is passed on equally to every part of it. In 1648 he persuaded his brother-in-law to carry a barometer up the Puy de Dôme, a mountain in central France, and found that the mercury level dropped by about 8 cm at the top, showing that air pressure is caused by the weight of the air above. There’s also a famous story that he burst a strong wooden barrel by fitting a 10 m tall thin tube into its lid and filling it with water: only a few cupfuls, but the depth gave a huge pressure. It’s a great one to calculate.</p>
+<p><em>Sources:</em> <span class="citation" data-cites="wiki_pascalbarrel">(<a href="#ref-wiki_pascalbarrel" role="doc-biblioref">Wikipedia 2025b</a>)</span></p>
+</section>
+<section id="bernoulli-and-the-paradox-of-flight" class="level3 page-columns page-full" data-number="13.2.4">
+<h3 data-number="13.2.4" class="anchored" data-anchor-id="bernoulli-and-the-paradox-of-flight"><span class="header-section-number">13.2.4</span> Bernoulli and the Paradox of Flight</h3>
+
+<div class="no-row-height column-margin column-container page-columns page-full"><div class="demo-margin beside-h3 page-columns page-full">
+<div class="margin-references">
+<p>NASA Glenn Research Center. 2021a. <a href="https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/bernoulli-and-newton"><span>“Bernoulli and Newton.”</span></a></p>
+<p>NASA Glenn Research Center. 2021b. <a href="https://www.grc.nasa.gov/WWW/k-12/VirtualAero/BottleRocket/airplane/wrong1.html"><span>“Incorrect Lift Theory: Equal Transit.”</span></a><span class="citation" data-cites="nasa_bernoulli_newton nasa_equaltransit" hidden=""></span></p>
+</div>
+</div></div><p>In 1738 Daniel Bernoulli published <em>Hydrodynamica</em>, in which he showed that where a fluid speeds up, its pressure drops. It’s part of the explanation of why a wing gives lift: the air flows faster over the curved top surface, so the pressure there is lower. (Beware the popular explanation that the air over the top has to “catch up” with the air underneath: it doesn’t, and in fact it arrives at the back edge first. A full account of lift also needs Newton’s third law: the wing pushes air downwards, and the air pushes the wing up.)</p>
+<div class="quarto-figure quarto-figure-center page-columns page-full">
+<figure class="figure page-columns page-full">
+<p><img src="images/stories/hydrodynamica.jpg" class="story-picture in-text img-fluid figure-img" style="width:60.0%"></p>
+<figcaption class="margin-caption">An illustration from the first page of Bernoulli’s <em>Hydrodynamica</em>, 1738. <em>Unknown artist, public domain.</em></figcaption>
+</figure>
+</div>
+<p><em>Sources:</em> <span class="citation" data-cites="nasa_bernoulli_newton nasa_equaltransit">(<a href="#ref-nasa_bernoulli_newton" role="doc-biblioref">NASA Glenn Research Center 2021a</a>, <a href="#ref-nasa_equaltransit" role="doc-biblioref">2021b</a>)</span></p>
+</section>
+<section id="the-sinking-of-the-vasa" class="level3 page-columns page-full" data-number="13.2.5">
+<h3 data-number="13.2.5" class="anchored" data-anchor-id="the-sinking-of-the-vasa"><span class="header-section-number">13.2.5</span> The Sinking of the Vasa</h3>
+
+<div class="no-row-height column-margin column-container page-columns page-full"><div class="demo-margin beside-h3 page-columns page-full">
+<div class="margin-references">
+<p>Vasa Museum. 2024. <a href="https://www.vasamuseet.se/en/vasa-history/disaster"><span>“The Disaster.”</span></a><span class="citation" data-cites="vasamuseet" hidden=""></span></p>
+</div>
+</div><div class="quarto-figure quarto-figure-center page-columns page-full">
+<figure class="figure page-columns page-full">
+<p><img src="images/stories/vasa.jpg" class="story-picture img-fluid figure-img" style="width:81.0%"></p>
+<figcaption class="margin-caption">The stern of the <em>Vasa</em>, raised in 1961 and now in her own museum in Stockholm. <em>Jules Verne Times Two, CC BY-SA 4.0.</em></figcaption>
+</figure>
+</div></div>
+<p>On 10 August 1628 the Swedish warship <em>Vasa</em>, the most powerful warship of her day, set off on her maiden voyage from Stockholm. She sailed about 1300 m, heeled over in a gust of wind, and sank, in full view of the crowds on the shore. Her centre of mass was far too high, with two decks of heavy guns, and she had too little ballast low down. When she heeled over she couldn’t right herself, and water poured in through the open gunports. She was raised in 1961 and is now in a museum in Stockholm. A test before launch, with 30 men running from side to side across the deck, had nearly tipped her over, but nobody dared tell the king.</p>
+<p><em>Sources:</em> <span class="citation" data-cites="vasamuseet">(<a href="#ref-vasamuseet" role="doc-biblioref">Vasa Museum 2024</a>)</span></p>
+</section>
+<section id="the-sticky-flow-of-honey-viscosity-in-action" class="level3 page-columns page-full" data-number="13.2.6">
+<h3 data-number="13.2.6" class="anchored" data-anchor-id="the-sticky-flow-of-honey-viscosity-in-action"><span class="header-section-number">13.2.6</span> The Sticky Flow of Honey: Viscosity in Action</h3>
+
+<div class="no-row-height column-margin column-container page-columns page-full"><div class="demo-margin beside-h3 page-columns page-full">
+<div class="margin-references">
+<p>Newton, Isaac. 1687. <em>Philosophiæ Naturalis Principia Mathematica</em>. Royal Society, London.<span class="citation" data-cites="newton1687" hidden=""></span></p>
+</div>
+</div></div><p>Honey flows much more slowly than water because it’s much more viscous: there’s more internal friction between its layers. In the <em>Principia</em> (1687) Newton suggested that the force needed to slide one layer of a fluid over another is proportional to how fast they slide. Fluids that behave like that are still called Newtonian. Plenty don’t: ketchup gets runnier when you shake it, and cornflour in water gets solid when you hit it.</p>
+<div class="quarto-figure quarto-figure-center page-columns page-full">
+<figure class="figure page-columns page-full">
+<p><img src="images/stories/honeycomb.jpg" class="story-picture in-text img-fluid figure-img" style="width:41.0%"></p>
+<figcaption class="margin-caption">Fresh honeycomb, in no hurry to drip. <em>Vraj Acharya, CC BY-SA 4.0.</em></figcaption>
+</figure>
+</div>
+<p><em>Sources:</em> <span class="citation" data-cites="newton1687">(<a href="#ref-newton1687" role="doc-biblioref">Newton 1687</a>)</span></p>
+</section>
+<section id="the-leidenfrost-effect" class="level3 page-columns page-full" data-number="13.2.7">
+<h3 data-number="13.2.7" class="anchored" data-anchor-id="the-leidenfrost-effect"><span class="header-section-number">13.2.7</span> The Leidenfrost Effect</h3>
+
+<div class="no-row-height column-margin column-container page-columns page-full"><div class="demo-margin beside-h3 page-columns page-full">
+<div class="margin-references">
+<p>Leidenfrost, Johann Gottlob. 1756. <em>De Aquae Communis Nonnullis Qualitatibus Tractatus</em>. Duisburg.<span class="citation" data-cites="leidenfrost1756" hidden=""></span></p>
+</div>
+</div><div class="quarto-figure quarto-figure-center page-columns page-full">
+<figure class="figure page-columns page-full">
+<p><img src="images/stories/leidenfrost.jpg" class="story-picture img-fluid figure-img" style="width:54.0%"></p>
+<figcaption class="margin-caption">A drop of water held off a hot surface by its own steam. <em>Dirk8B, CC BY-SA 4.0.</em></figcaption>
+</figure>
+</div></div>
+<p>Drip water onto a very hot pan and the drops skate around for a surprisingly long time instead of boiling away instantly. That’s the Leidenfrost effect, described by the German doctor Johann Gottlob Leidenfrost in 1756. The bottom of the drop boils instantly, and the drop floats on a thin layer of steam, which insulates it from the pan. So, oddly, the drop lasts much longer on a very hot pan than on a merely hot one.</p>
+<p><em>Sources:</em> <span class="citation" data-cites="leidenfrost1756">(<a href="#ref-leidenfrost1756" role="doc-biblioref">Leidenfrost 1756</a>)</span></p>
+</section>
+<section id="the-dam-that-spoke-pressure" class="level3 page-columns page-full" data-number="13.2.8">
+<h3 data-number="13.2.8" class="anchored" data-anchor-id="the-dam-that-spoke-pressure"><span class="header-section-number">13.2.8</span> The Dam That Spoke Pressure</h3>
+
+<div class="no-row-height column-margin column-container page-columns page-full"><div class="demo-margin beside-h3 page-columns page-full">
+<div class="margin-references">
+<p>U.S. Bureau of Reclamation. 2024. <a href="https://www.usbr.gov/lc/hooverdam/"><span>“Hoover Dam.”</span></a><span class="citation" data-cites="usbr_hoover" hidden=""></span></p>
+</div>
+</div><div class="quarto-figure quarto-figure-center page-columns page-full">
+<figure class="figure page-columns page-full">
+<p><img src="images/stories/hoover-dam.jpg" class="story-picture img-fluid figure-img" style="width:62.0%"></p>
+<figcaption class="margin-caption">The Hoover Dam, curved so that the water pushes it into the canyon walls. <em>Mario Roberto Durán Ortiz, CC BY-SA 4.0.</em></figcaption>
+</figure>
+</div></div>
+<p>The Hoover Dam, finished in 1936, holds back Lake Mead, about 180 m deep when it’s full (it has been a lot lower in recent years). It’s about 200 m thick at the bottom and only 14 m thick at the top, because the pressure of the water depends only on its depth. Students are often surprised that it doesn’t matter how much water there is behind a dam, or how far back the lake stretches: only how deep it is.</p>
+<p><em>Sources:</em> <span class="citation" data-cites="usbr_hoover">(<a href="#ref-usbr_hoover" role="doc-biblioref">U.S. Bureau of Reclamation 2024</a>)</span></p>
+</section>
+<section id="the-curious-case-of-blood-flow" class="level3 page-columns page-full" data-number="13.2.9">
+<h3 data-number="13.2.9" class="anchored" data-anchor-id="the-curious-case-of-blood-flow"><span class="header-section-number">13.2.9</span> The Curious Case of Blood Flow</h3>
+
+<div class="no-row-height column-margin column-container page-columns page-full"><div class="demo-margin beside-h3 page-columns page-full">
+<div class="margin-references">
+<p>Wikipedia. 2025a. <a href="https://en.wikipedia.org/wiki/Hagen%E2%80%93Poiseuille_equation"><span>“Hagen–Poiseuille Equation.”</span></a><span class="citation" data-cites="wiki_poiseuille" hidden=""></span></p>
+</div>
+</div><div class="quarto-figure quarto-figure-center page-columns page-full">
+<figure class="figure page-columns page-full">
+<p><img src="images/stories/blood-cells.jpg" class="story-picture img-fluid figure-img" style="width:57.0%"></p>
+<figcaption class="margin-caption">A red blood cell, a platelet and a white blood cell (false colour). <em>National Cancer Institute at Frederick, public domain.</em></figcaption>
+</figure>
+</div></div>
+<p>In the 1830s and 1840s the French doctor Jean Poiseuille, interested in blood flow, measured how fast liquids flow through narrow glass tubes. He found that the flow rate is proportional to the fourth power of the radius: halve the radius of a tube and the flow drops to a sixteenth. That’s why a slight narrowing of an artery has such a big effect on blood flow, and why it puts up blood pressure.</p>
+<p><em>Sources:</em> <span class="citation" data-cites="wiki_poiseuille">(<a href="#ref-wiki_poiseuille" role="doc-biblioref">Wikipedia 2025a</a>)</span></p>
+</section>
+<section id="liquid-mirrors-and-spinning-buckets" class="level3 page-columns page-full" data-number="13.2.10">
+<h3 data-number="13.2.10" class="anchored" data-anchor-id="liquid-mirrors-and-spinning-buckets"><span class="header-section-number">13.2.10</span> Liquid Mirrors and Spinning Buckets</h3>
+
+<div class="no-row-height column-margin column-container page-columns page-full"><div class="demo-margin beside-h3 page-columns page-full">
+<div class="margin-references">
+<p>Brock, Richard. 2020. <a href="https://spark.iop.org/sites/default/files/media/documents/Stories%20from%20Physics_Waves_21_04_2020_web.pdf"><span>“Stories from Physics 4: Waves: Light, Sound and Other Oscillations.”</span></a> Institute of Physics.<span class="citation" data-cites="brock_waves" hidden=""></span></p>
+</div>
+</div></div><p>Spin a bucket of water on a turntable and the surface curves into a paraboloid. Each bit of water needs a centripetal force, provided by the slope of the surface, and the further out it is the more it needs, so the surface gets steeper towards the edge. Astronomers have made telescope mirrors by spinning a dish of mercury: it forms a perfect paraboloid with no grinding or polishing. The Large Zenith Telescope in Canada had a liquid mercury mirror 6 m across.</p>
+<div class="quarto-figure quarto-figure-center page-columns page-full">
+<figure class="figure page-columns page-full">
+<p><img src="images/stories/liquid-mirror.jpg" class="story-picture in-text img-fluid figure-img" style="width:43.0%"></p>
+<figcaption class="margin-caption">A NASA telescope with a spinning mirror of liquid mercury. <em>NASA Orbital Debris Program Office, public domain.</em></figcaption>
+</figure>
+</div>
+<p><em>Sources:</em> <span class="citation" data-cites="brock_waves">(<a href="#ref-brock_waves" role="doc-biblioref">Brock 2020</a>)</span></p>
+</section>
+</section>
+<section id="practical-work-and-demos" class="level2 page-columns page-full" data-number="13.3">
+<h2 data-number="13.3" class="anchored" data-anchor-id="practical-work-and-demos"><span class="header-section-number">13.3</span> Practical work and Demos</h2>
+<section id="a-sieve-that-holds-water" class="level3 page-columns page-full" data-number="13.3.1">
+<h3 data-number="13.3.1" class="anchored" data-anchor-id="a-sieve-that-holds-water"><span class="header-section-number">13.3.1</span> A sieve that holds water</h3>
+
+<div class="no-row-height column-margin column-container page-columns page-full"><div class="demo-margin beside-h3 page-columns page-full">
+<div class="equipment-box">
+<p><strong>Equipment:</strong> Kitchen sieve; Wax; Suitable container in which to heat the wax!.</p>
+<p>KS3 <span class="ks-dots">●●●●●</span> KS4 <span class="ks-dots">●●●●●</span> KS5 <span class="ks-dots">●●●●●</span></p>
+</div>
+<div class="margin-references">
+<p><em>Adapted from</em> Gibbs, Keith. 1999. <em>The Resourceful Physics Teacher</em>. Institute of Physics Publishing.<span class="citation" data-cites="gibbs1999" hidden=""></span></p>
+</div>
+</div></div><p>Coat a cheap metal kitchen sieve with a very thin layer of wax by dipping it quickly into melted candle wax and shaking off the excess, so that the holes stay open. Once it has set, pour water gently into the sieve. It sits there in a shallow pool instead of draining through.</p>
+<p>Water no longer wets the waxed wires, so instead of creeping along them and through the gaps, it forms a curved surface across each hole. Surface tension in those tiny curved surfaces can hold up a few millimetres of water. Touch the underside with a wet finger, or add a drop of detergent, and the water pours through.</p>
+<p><strong>Safety:</strong> melt the wax in a beaker standing in hot water, never directly over a flame.</p>
+</section>
+<section id="surface-tension---glass-block-with-water-in-between" class="level3 page-columns page-full" data-number="13.3.2">
+<h3 data-number="13.3.2" class="anchored" data-anchor-id="surface-tension---glass-block-with-water-in-between"><span class="header-section-number">13.3.2</span> Surface tension - glass block with water in between</h3>
+
+<div class="no-row-height column-margin column-container page-columns page-full"><div class="demo-margin beside-h3 page-columns page-full">
+<div class="margin-references">
+<p><em>Adapted from</em> Gibbs, Keith. 1999. <em>The Resourceful Physics Teacher</em>. Institute of Physics Publishing.<span class="citation" data-cites="gibbs1999" hidden=""></span></p>
+</div>
+</div></div><p>Put a few drops of water on a glass block and press a second block on top, spreading the water into a thin film over the whole surface. Now try to pull them apart. The thin film of water has a very curved surface round its edge, so there’s a large pressure difference across it, and the blocks are very hard to separate (though they’ll slide sideways).</p>
+<p><strong>Theory:</strong> the pressure difference across the curved surface is <span class="math inline">\(\gamma/r\)</span>, where <span class="math inline">\(\gamma\)</span> is the surface tension of water and <span class="math inline">\(r\)</span> is the radius of curvature of the water surface, about half the gap between the blocks. A thinner film means a bigger pressure difference.</p>
+</section>
+<section id="detergent-opens-a-hole-in-a-water-film" class="level3 page-columns page-full" data-number="13.3.3">
+<h3 data-number="13.3.3" class="anchored" data-anchor-id="detergent-opens-a-hole-in-a-water-film"><span class="header-section-number">13.3.3</span> Detergent opens a hole in a water film</h3>
+
+<div class="no-row-height column-margin column-container page-columns page-full"><div class="demo-margin beside-h3 page-columns page-full">
+<div class="equipment-box">
+<p><strong>Equipment:</strong> Tray; Water; Soap solution or meths.</p>
+<p>KS3 <span class="ks-dots">●●●●●</span> KS4 <span class="ks-dots">●●●●●</span> KS5 <span class="ks-dots">●●●●●</span></p>
+</div>
+<div class="margin-references">
+<p><em>Adapted from</em> Gibbs, Keith. 1999. <em>The Resourceful Physics Teacher</em>. Institute of Physics Publishing.<span class="citation" data-cites="gibbs1999" hidden=""></span></p>
+</div>
+</div></div><p>Pour a thin layer of coloured water, about a millimetre deep, into a flat white tray or dish so that it only just covers the bottom. Dip a glass rod in washing-up liquid and touch it to the middle of the water. The water shoots away from the rod in all directions, leaving a dry patch.</p>
+<p>Detergent lowers the surface tension of the water where it lands. The cleaner water all round, with its higher surface tension, pulls the surface outwards, and in such a thin layer it drags the water with it. A drop of meths does the same. On a visualiser this is very striking.</p>
+</section>
+<section id="making-giant-bubbles-and-long-lived-films" class="level3 page-columns page-full" data-number="13.3.4">
+<h3 data-number="13.3.4" class="anchored" data-anchor-id="making-giant-bubbles-and-long-lived-films"><span class="header-section-number">13.3.4</span> Making giant bubbles and long-lived films</h3>
+
+<div class="no-row-height column-margin column-container page-columns page-full"><div class="demo-margin beside-h3 page-columns page-full">
+<div class="equipment-box">
+<p><strong>Equipment:</strong> Bubble bath, 100 ml; Tap water, up to 400 ml (start with a little less); Gelozone (a plant-based gelling agent from health food shops), 200 ml; Glycerine, 50 ml.</p>
+<p>KS3 <span class="ks-dots">●●●●●</span> KS4 <span class="ks-dots">●●●●●</span> KS5 <span class="ks-dots">●●●●●</span></p>
+</div>
+<div class="margin-references">
+<p><em>Adapted from</em> Gibbs, Keith. 1999. <em>The Resourceful Physics Teacher</em>. Institute of Physics Publishing.<span class="citation" data-cites="gibbs1999" hidden=""></span></p>
+</div>
+</div></div><p>A lot of bubble and soap-film work is much easier with a solution that makes films strong and long-lived. A good mix lets you blow bubbles more than 30 cm across, and make square films on a frame of four drinking straws threaded on string that can be set wobbling slowly enough to watch the oscillation. The recipe below gives a solution like that. Make it up the day before; it improves if left to stand overnight.</p>
+</section>
+<section id="boat-and-surface-tension" class="level3 page-columns page-full" data-number="13.3.5">
+<h3 data-number="13.3.5" class="anchored" data-anchor-id="boat-and-surface-tension"><span class="header-section-number">13.3.5</span> Boat and surface tension</h3>
+
+<div class="no-row-height column-margin column-container page-columns page-full"><div class="demo-margin beside-h3 page-columns page-full">
+<div class="equipment-box">
+<p><strong>Equipment:</strong> Long narrow plastic trough; Rectangular aluminium food tray; Water; Washing-up liquid; Camphor and thin card (optional).</p>
+<p>KS3 <span class="ks-dots">●●●●●</span> KS4 <span class="ks-dots">●●●●●</span> KS5 <span class="ks-dots">●●●●●</span></p>
+</div>
+<div class="margin-references">
+<p>Featonby, David. 2014. <a href="https://www.fisme.science.uu.nl/woudschotennatuurkunde/verslagen/Vrsl2014/werkgroepen/wg_20/wnd_2014_verslag_wg%2020%20verslag%20Featonby.pdf"><span>“What Happens Next...? Some Ideas and Some Answers.”</span></a> Woudschoten physics conference. No. 36.</p>
+<p><em>See also</em> Tolar, Billy. 1988. <span>“Surface Tension.”</span> <em>The Physics Teacher</em> 26: 586.</p>
+<p>Henly, Randal, ed. 2006. <em>Physics Ideas and Experiments</em>. Association for Science Education. Note by Alan Ward.<span class="citation" data-cites="featonby2014 henly2006 tolar1988" hidden=""></span></p>
+</div>
+</div></div><p>A boat with no engine, no sail and nobody pushing. Use a foil food tray as the boat, in a long plastic trough (a windowsill planter is ideal) that’s only slightly wider than it is. The water must be fresh and the trough spotless. Put a drop of washing-up liquid on your fingertip and dip it in just behind the stern. The tray surges away down the trough.</p>
+<p>The clean surface at the bow is still pulling as hard as ever, while the soapy surface at the stern has gone slack. It only works once: by then soap is everywhere, and you have to change the water.</p>
+<p><strong>The camphor version.</strong> Cut a small boat from thin card or plastic with a notch at the back, put a tiny piece of camphor in the notch and float it on clean water. It keeps going for much longer, because camphor doesn’t spread over the surface and stay there the way soap does.</p>
+<p><strong>Theory:</strong> the resultant force on the boat is about <span class="math inline">\(L\Delta\gamma\)</span>, where <span class="math inline">\(L\)</span> is the width of the boat and <span class="math inline">\(\Delta\gamma\)</span> is the difference between the surface tension of the clean water in front and the soapy water behind.</p>
+</section>
+<section id="simulated-water-drops" class="level3 page-columns page-full" data-number="13.3.6">
+<h3 data-number="13.3.6" class="anchored" data-anchor-id="simulated-water-drops"><span class="header-section-number">13.3.6</span> Simulated water drops</h3>
+
+<div class="no-row-height column-margin column-container page-columns page-full"><div class="demo-margin beside-h3 page-columns page-full">
+<div class="margin-references">
+<p><em>Adapted from</em> Gibbs, Keith. 1999. <em>The Resourceful Physics Teacher</em>. Institute of Physics Publishing.<span class="citation" data-cites="gibbs1999" hidden=""></span></p>
+</div>
+</div></div><p>You can model the shape of a water drop by fixing a thin rubber sheet to a ring clamp (about 10 cm across) and filling it with water. The rubber stretches into the shape of a hanging drop.</p>
+</section>
+<section id="a-soap-film-on-a-turntable" class="level3 page-columns page-full" data-number="13.3.7">
+<h3 data-number="13.3.7" class="anchored" data-anchor-id="a-soap-film-on-a-turntable"><span class="header-section-number">13.3.7</span> A soap film on a turntable</h3>
+
+<div class="no-row-height column-margin column-container page-columns page-full"><div class="demo-margin beside-h3 page-columns page-full">
+<div class="equipment-box">
+<p><strong>Equipment:</strong> Crystallising dish; Rotating table and suitable power supply; Blu-tack; Soap solution; Camera and screen (optional).</p>
+<p>KS3 <span class="ks-dots">●●●●●</span> KS4 <span class="ks-dots">●●●●●</span> KS5 <span class="ks-dots">●●●●●</span></p>
+</div>
+<div class="margin-references">
+<p><em>Adapted from</em> Gibbs, Keith. 1999. <em>The Resourceful Physics Teacher</em>. Institute of Physics Publishing.<span class="citation" data-cites="gibbs1999" hidden=""></span></p>
+</div>
+</div></div><p>Draw a soap film across the top of a crystallising dish (a strong bubble mix helps) and stand the dish on a turntable. As it spins, the film thins in the middle and thickens towards the rim, and bands of interference colour spread out in rings. Project it onto a screen with a camera pointing down at it, lit from above with white light.</p>
+<p>The colours come from light reflected from the front and back surfaces of the film interfering, so each colour band marks a particular film thickness. Spinning flings the liquid outwards, so you can watch the thickness pattern change.</p>
+</section>
+<section id="soap-bubbles" class="level3 page-columns page-full" data-number="13.3.8">
+<h3 data-number="13.3.8" class="anchored" data-anchor-id="soap-bubbles"><span class="header-section-number">13.3.8</span> Soap bubbles</h3>
+
+<div class="no-row-height column-margin column-container page-columns page-full"><div class="demo-margin beside-h3 page-columns page-full">
+<div class="equipment-box">
+<p><strong>Equipment:</strong> Bubble solution; Blower.</p>
+<p>KS3 <span class="ks-dots">●●●●●</span> KS4 <span class="ks-dots">●●●●●</span> KS5 <span class="ks-dots">●●●●●</span></p>
+</div>
+<div class="margin-references">
+<p><em>Adapted from</em> Gibbs, Keith. 1999. <em>The Resourceful Physics Teacher</em>. Institute of Physics Publishing.<span class="citation" data-cites="gibbs1999" hidden=""></span></p>
+</div>
+</div></div><p>Soap bubbles are useful all over school physics: for surface tension, for modelling Millikan’s experiment, for estimating the size of a molecule, and for interference. The colours come from light reflected from the front and back of the film interfering.</p>
+<p>You can get an upper limit on the size of a soap molecule from the fact that a soap film goes black just before it breaks. The light reflected from the front surface is flipped by half a wavelength and the light from the back isn’t, so when the film is much thinner than a wavelength of light the two reflections cancel and the film looks black. So the film, and the molecules in it, must be much thinner than about 100 nm.</p>
+</section>
+<section id="floating-a-steel-needle" class="level3 page-columns page-full" data-number="13.3.9">
+<h3 data-number="13.3.9" class="anchored" data-anchor-id="floating-a-steel-needle"><span class="header-section-number">13.3.9</span> Floating a steel needle</h3>
+
+<div class="no-row-height column-margin column-container page-columns page-full"><div class="demo-margin beside-h3 page-columns page-full">
+<div class="equipment-box">
+<p><strong>Equipment:</strong> Filter paper (the more absorbent the better); A needle; A razor blade.</p>
+<p>KS3 <span class="ks-dots">●●●●●</span> KS4 <span class="ks-dots">●●●●●</span> KS5 <span class="ks-dots">●●●●●</span></p>
+</div>
+<div class="margin-references">
+<p><em>See also</em> University of Washington. n.d. <a href="https://phys-office.phys.washington.edu/lectdemo/catalog.aspx?area=2"><span>“Physics Lecture Demonstrations, Area 2.”</span></a> 2A10.20: Floating Metals.<span class="citation" data-cites="uw_demos2" hidden=""></span></p>
+</div>
+</div><div class="quarto-figure quarto-figure-center page-columns page-full">
+<figure class="figure page-columns page-full">
+<p><img src="images/stories/pond-skater.jpg" class="story-picture img-fluid figure-img" style="width:94.0%"></p>
+<figcaption class="margin-caption">A pond skater rests on the surface in the same way. <em>Tim McCormack, CC BY-SA 3.0.</em></figcaption>
+</figure>
+</div></div>
+<p>Steel is about eight times denser than water, but a dry needle can still float. Lay it on a small square of tissue or filter paper and lower both gently onto clean water in a beaker. The paper soaks and sinks, leaving the needle resting on the surface, sitting in a little dimple. Touch the water with a drop of washing-up liquid and the needle sinks at once. A razor blade or a paper clip can be floated the same way.</p>
+<p><strong>Theory:</strong> the needle pushes the surface down, and the surface tension pulls up along both sides of it: <span class="math display">\[mg = 2\gamma L\cos\theta\]</span> where <span class="math inline">\(L\)</span> is the needle’s length, <span class="math inline">\(\gamma\)</span> the surface tension, and <span class="math inline">\(\theta\)</span> the angle between the water surface and the vertical where it meets the needle. Pond skaters stand on water the same way.</p>
+</section>
+<section id="a-coin-on-a-card-over-a-full-glass" class="level3 page-columns page-full" data-number="13.3.10">
+<h3 data-number="13.3.10" class="anchored" data-anchor-id="a-coin-on-a-card-over-a-full-glass"><span class="header-section-number">13.3.10</span> A coin on a card over a full glass</h3>
+
+<div class="no-row-height column-margin column-container page-columns page-full"><div class="demo-margin beside-h3 page-columns page-full">
+<div class="equipment-box">
+<p><strong>Equipment:</strong> Glass; Water; Credit card; Coin.</p>
+<p>KS3 <span class="ks-dots">●○○○○</span> KS4 <span class="ks-dots">●○○○○</span> KS5 <span class="ks-dots">●●●●●</span></p>
+</div>
+<div class="margin-references">
+<p><em>Adapted from</em> Gibbs, Keith. 1999. <em>The Resourceful Physics Teacher</em>. Institute of Physics Publishing.<span class="citation" data-cites="gibbs1999" hidden=""></span></p>
+</div>
+</div></div><p>Fill a glass right to the brim, slide a plastic card across the top so that it sticks well out over the edge, and put a coin on the overhanging end. It looks as though the card should tip off, but it stays.</p>
+<p>The card is held down onto the water surface by surface tension (and the water’s adhesion to the plastic), which can supply a surprisingly large force round the wet edge of the contact. Ask students how far out they can put the coin before the card goes, and whether it works with a half-full glass.</p>
+</section>
+<section id="water-held-up-by-a-handkerchief" class="level3 page-columns page-full" data-number="13.3.11">
+<h3 data-number="13.3.11" class="anchored" data-anchor-id="water-held-up-by-a-handkerchief"><span class="header-section-number">13.3.11</span> Water held up by a handkerchief</h3>
+
+<div class="no-row-height column-margin column-container page-columns page-full"><div class="demo-margin beside-h3 page-columns page-full">
+<div class="equipment-box">
+<p><strong>Equipment:</strong> Beer glass; Handkerchief; Plate; Rubber band; Water (or beer).</p>
+<p>KS3 <span class="ks-dots">●●●●●</span> KS4 <span class="ks-dots">●●●●●</span> KS5 <span class="ks-dots">●●●●●</span></p>
+</div>
+<div class="margin-references">
+<p><em>See also</em> Steve Spangler. n.d. <a href="https://stevespangler.com/experiments/anti-gravity-water/"><span>“Anti-Gravity Water.”</span></a><span class="citation" data-cites="steve_anti_gravity_water" hidden=""></span></p>
+</div>
+</div></div><p>Push the centre of a clean cotton handkerchief down into an empty glass and pour water in through the cloth until the glass is about three-quarters full: the water goes straight through. Now pull the handkerchief tight over the rim and hold it at the bottom of the glass. Put your hand over the top, turn the glass upside down, and take your hand away. The water stays put, even though it clearly went through the same cloth a moment ago.</p>
+<p>Water fills each tiny gap in the stretched cloth with a little curved film, and surface tension in those films stops air getting in. With no air getting in, the air pressure outside holds the water up. Tilt the glass too far, or poke the cloth, and the seal breaks.</p>
+</section>
+<section id="two-bubbles-which-one-wins" class="level3 page-columns page-full" data-number="13.3.12">
+<h3 data-number="13.3.12" class="anchored" data-anchor-id="two-bubbles-which-one-wins"><span class="header-section-number">13.3.12</span> Two bubbles: which one wins?</h3>
+
+<div class="no-row-height column-margin column-container page-columns page-full"><div class="demo-margin beside-h3 page-columns page-full">
+<div class="equipment-box">
+<p><strong>Equipment:</strong> T piece; Glass tubing; Rubber tubing; Three tube clips; Soap solution.</p>
+<p>KS3 <span class="ks-dots">●●●●●</span> KS4 <span class="ks-dots">●●●●●</span> KS5 <span class="ks-dots">●●●●●</span></p>
+</div>
+<div class="margin-references">
+<p>Boys, C. V. 1890. <em>Soap Bubbles</em>.</p>
+<p>Sutton, Richard Manliffe, ed. 1938. <em>Demonstration Experiments in Physics</em>. New York: McGraw-Hill (for the American Association of Physics Teachers). Demonstration M-239.</p>
+<p>Harvard University. n.d. <a href="https://sciencedemonstrations.fas.harvard.edu/presentations/double-bubble"><span>“Double Bubble.”</span></a> Natural Sciences Lecture Demonstrations.<span class="citation" data-cites="boys1890 harvard_double_bubble sutton1938" hidden=""></span></p>
+</div>
+</div></div><p>Blow two soap bubbles of different sizes on the two ends of a T-piece (or a tube with a tap in the middle) and keep them apart with clips. Ask the class what will happen when you connect them. Most expect them to even out. Open the connection and the <em>small</em> bubble shrinks and blows up the big one, until all that’s left of it is a little cap.</p>
+<p>The excess pressure inside a bubble is larger the smaller the bubble is: it’s <span class="math inline">\(4\gamma/r\)</span> for a soap bubble, which has two surfaces, where <span class="math inline">\(\gamma\)</span> is the surface tension. So air flows from the small bubble into the large one, and the difference only gets worse as it does. Two balloons blown up to very different sizes do the same thing, for a different reason.</p>
+<div class="quarto-figure quarto-figure-center page-columns page-full">
+<figure class="figure page-columns page-full">
+<p><img src="images/double-bubble.png" class="img-fluid figure-img" style="width:60.0%" alt="A T-piece with a big bubble on one side and a small bubble on the other, with clips on each arm and a closed clip on the stem; air flows from the small bubble to the big one."></p>
+<figcaption class="margin-caption">Two bubbles joined: the small one shrinks and the big one grows.</figcaption>
+</figure>
+</div>
+<p>It links nicely to the lungs, where a surfactant lowers the surface tension in the alveoli so that the small ones don’t collapse into the big ones.</p>
+</section>
+<section id="diameter-of-a-molecule" class="level3 page-columns page-full" data-number="13.3.13">
+<h3 data-number="13.3.13" class="anchored" data-anchor-id="diameter-of-a-molecule"><span class="header-section-number">13.3.13</span> Diameter of a molecule</h3>
+
+<div class="no-row-height column-margin column-container page-columns page-full"><div class="demo-margin beside-h3 page-columns page-full">
+<div class="equipment-box">
+<p><strong>Equipment:</strong> Tray; Water; Powder; Oil; Wire holder; Visualiser, travelling microscope or a scale graduated in half mm; Waxed rods; Ruler.</p>
+<p>KS3 <span class="ks-dots">●●●●○</span> KS4 <span class="ks-dots">●○○○○</span> KS5 <span class="ks-dots">●○○○○</span></p>
+</div>
+<div class="margin-references">
+<p>Benjamin Franklin’s oil on Clapham pond (1773), and later Lord Rayleigh and Agnes Pockels.</p>
+</div>
+</div></div><p>The classic oil-film experiment. You need a shallow tray of very clean water; clean the surface by drawing two waxed rods apart across it from the middle. Sprinkle a light dusting of lycopodium powder (or talc) on the water. Make a drop of oil on a loop of fine wire and measure its diameter, <span class="math inline">\(2r\)</span>, with a magnifier and scale. A camera on a screen makes this much easier than a travelling microscope.</p>
+<p>Touch the drop onto the middle of the water. It spreads out into a round patch, pushing the powder back, and you measure its diameter, <span class="math inline">\(2R\)</span>. From that you can work out the thickness <span class="math inline">\(h\)</span> of the oil film, and the oil molecules can’t be bigger than that.</p>
+<p><strong>Theory:</strong> the volume of the oil film equals the volume of the drop: <span class="math display">\[\pi R^2 h = \tfrac{4}{3}\pi r^3 \quad \Rightarrow \quad h = \frac{4r^3}{3R^2}\]</span> You’ll get something around <span class="math inline">\(10^{-9}\)</span> m.</p>
+</section>
+<section id="an-air-bubble-in-free-fall" class="level3 page-columns page-full" data-number="13.3.14">
+<h3 data-number="13.3.14" class="anchored" data-anchor-id="an-air-bubble-in-free-fall"><span class="header-section-number">13.3.14</span> An air bubble in free fall</h3>
+
+<div class="no-row-height column-margin column-container page-columns page-full"><div class="demo-margin beside-h3 page-columns page-full">
+<div class="equipment-box">
+<p><strong>Equipment:</strong> Small flat sided plastic bottle; Water.</p>
+</div>
+<div class="margin-references">
+<p><em>Adapted from</em> Gibbs, Keith. 1999. <em>The Resourceful Physics Teacher</em>. Institute of Physics Publishing.<span class="citation" data-cites="gibbs1999" hidden=""></span></p>
+</div>
+</div></div><p>Three-quarters fill a small clear plastic bottle with water and screw the top on. Hold it still and the air sits at the top. Now toss it gently up in the air and watch the air while the bottle is in flight: it pulls itself into a rough ball in the middle of the water. Catch the bottle and the air rushes back to the top.</p>
+<p>While the bottle is in flight, water, air and bottle are all falling together, so there is no pressure difference in the water to push the air upwards. With buoyancy switched off, surface tension takes over and pulls the air into the shape with the least surface area for its volume, a sphere. Slow-motion video makes it much easier to see. (Keith Gibbs credits this idea to Randel.)</p>
+</section>
+<section id="how-full-is-a-glass" class="level3 page-columns page-full" data-number="13.3.15">
+<h3 data-number="13.3.15" class="anchored" data-anchor-id="how-full-is-a-glass"><span class="header-section-number">13.3.15</span> How full is a glass?</h3>
+
+<div class="no-row-height column-margin column-container page-columns page-full"><div class="demo-margin beside-h3 page-columns page-full">
+<div class="equipment-box">
+<p><strong>Equipment:</strong> Glass; Water; Sand or lead shot.</p>
+<p>KS3 <span class="ks-dots">●●●●●</span> KS4 <span class="ks-dots">●●●●●</span> KS5 <span class="ks-dots">●●●●●</span></p>
+</div>
+<div class="margin-references">
+<p>Berg, Ed van den. 2025. <em>Two Hundred <span>“Two Minute”</span> Physics Demonstrations and Visualizations with Common Objects</em>. §7.9 “Cohesion”.<span class="citation" data-cites="vandenberg2025" hidden=""></span></p>
+</div>
+</div></div><p>Get a student to fill a glass to the brim with water. Then show that you can add quite a lot more water, or lead shot, before it overflows: the surface bulges up above the rim, held in by surface tension.</p>
+</section>
+<section id="poking-through-a-soap-film" class="level3 page-columns page-full" data-number="13.3.16">
+<h3 data-number="13.3.16" class="anchored" data-anchor-id="poking-through-a-soap-film"><span class="header-section-number">13.3.16</span> Poking through a soap film</h3>
+
+<div class="no-row-height column-margin column-container page-columns page-full"><div class="demo-margin beside-h3 page-columns page-full">
+<div class="equipment-box">
+<p><strong>Equipment:</strong> Soap solution; Wire frame; Water.</p>
+<p>KS3 <span class="ks-dots">●●●●●</span> KS4 <span class="ks-dots">●●●●●</span> KS5 <span class="ks-dots">●●●●●</span></p>
+</div>
+<div class="margin-references">
+<p><em>Adapted from</em> Gibbs, Keith. 1999. <em>The Resourceful Physics Teacher</em>. Institute of Physics Publishing.<span class="citation" data-cites="gibbs1999" hidden=""></span></p>
+</div>
+</div></div><p>Make a soap film on a wire loop (a strong bubble mix helps). Touch it with a dry finger and it bursts instantly. Now wet a finger, or a knife blade, in the soap solution and push it slowly through the film: the film closes round it and survives. Pull it out again and the film heals. Most impressive of all, pour a thin stream of water through the film; it passes through without breaking it.</p>
+<p>A dry finger draws water out of the film where it touches, making a weak spot that tears. A wet finger lets the film meet it smoothly, so there’s no weak spot.</p>
+</section>
+<section id="seeing-the-flow-round-a-falling-ball" class="level3 page-columns page-full" data-number="13.3.17">
+<h3 data-number="13.3.17" class="anchored" data-anchor-id="seeing-the-flow-round-a-falling-ball"><span class="header-section-number">13.3.17</span> Seeing the flow round a falling ball</h3>
+
+<div class="no-row-height column-margin column-container page-columns page-full"><div class="demo-margin beside-h3 page-columns page-full">
+<div class="equipment-box">
+<p><strong>Equipment:</strong> Tall measuring jar; Glycerol; Ink; Pipette; Ball bearing.</p>
+<p>KS3 <span class="ks-dots">●○○○○</span> KS4 <span class="ks-dots">●●●●●</span> KS5 <span class="ks-dots">●●●●●</span></p>
+</div>
+<div class="margin-references">
+<p><em>Adapted from</em> Gibbs, Keith. 1999. <em>The Resourceful Physics Teacher</em>. Institute of Physics Publishing.<span class="citation" data-cites="gibbs1999" hidden=""></span></p>
+</div>
+</div></div><p>Fill a tall measuring cylinder with glycerol and gently float a thin layer of ink (a few millimetres) on top. Drop a ball bearing in through the ink. It carries a coat of ink down with it, and leaves a trail that shows how the glycerol flows around the ball as it falls slowly and steadily. Different-sized ball bearings give different trails and terminal speeds.</p>
+<p>The ink can be carefully pipetted off afterwards, so the glycerol can be reused.</p>
+</section>
+<section id="viscosity-and-falling-dust" class="level3 page-columns page-full" data-number="13.3.18">
+<h3 data-number="13.3.18" class="anchored" data-anchor-id="viscosity-and-falling-dust"><span class="header-section-number">13.3.18</span> Viscosity and falling dust</h3>
+
+<div class="no-row-height column-margin column-container page-columns page-full"><div class="demo-margin beside-h3 page-columns page-full">
+<div class="margin-references">
+<p><em>Adapted from</em> Gibbs, Keith. 1999. <em>The Resourceful Physics Teacher</em>. Institute of Physics Publishing.<span class="citation" data-cites="gibbs1999" hidden=""></span></p>
+</div>
+</div></div><p>Link the viscosity of air to the way heavy rain falls faster than drizzle, the way dust hangs in the air after building work, and the way fallout from Chernobyl spread across Europe. Heavy rain hurts more, because the drops are bigger and also fall faster. Using Stokes’ law for small particles, <span class="math inline">\(6\pi\eta r v = mg = \tfrac{4}{3}\pi r^3\rho g\)</span>, students can work out the terminal velocity of particles of different sizes. Polystyrene beads in water show it too.</p>
+</section>
+<section id="falling-through-treacle-stokes-law" class="level3 page-columns page-full" data-number="13.3.19">
+<h3 data-number="13.3.19" class="anchored" data-anchor-id="falling-through-treacle-stokes-law"><span class="header-section-number">13.3.19</span> Falling through treacle: Stokes’ law</h3>
+
+<div class="no-row-height column-margin column-container page-columns page-full"><div class="demo-margin beside-h3 page-columns page-full">
+<div class="equipment-box">
+<p><strong>Equipment:</strong> Tall measuring cylinder; Glycerol; Stop clock.</p>
+<p>KS3 <span class="ks-dots">●○○○○</span> KS4 <span class="ks-dots">●●●●○</span> KS5 <span class="ks-dots">●●●●●</span></p>
+</div>
+<div class="margin-references">
+<p><em>See also</em> California Institute of Technology. n.d. <a href="https://physicsdemos.caltech.edu"><span>“Physics Demonstration Archive.”</span></a> 10208: Syrup Marbles.<span class="citation" data-cites="caltech_demos" hidden=""></span></p>
+</div>
+</div></div><p>Drop small ball bearings through a tall cylinder of glycerol (or golden syrup) and time them between two marks well below the surface: they fall slowly and steadily at their terminal velocity. Different-sized balls give a good test of how drag depends on radius. Bubbles rising through syrup, glycerol or a bottle of fizzy drink show the same thing upside down.</p>
+<div class="quarto-figure quarto-figure-center page-columns page-full">
+<figure class="figure page-columns page-full">
+<p><img src="images/stokes-ball.png" class="img-fluid figure-img" style="width:61.0%" alt="A ball in a cylinder of glycerol with drag and upthrust upwards and weight downwards, between two timing marks."></p>
+<figcaption class="margin-caption">The forces on a ball falling at its terminal velocity.</figcaption>
+</figure>
+</div>
+<p><strong>Theory:</strong> at terminal velocity <span class="math inline">\(v\)</span>, the viscous drag on a sphere of radius <span class="math inline">\(r\)</span> in a fluid of viscosity <span class="math inline">\(\eta\)</span> balances its weight minus the upthrust: <span class="math display">\[mg - U = 6\pi\eta r v\]</span></p>
+</section>
+<section id="comparing-runny-and-thick-liquids" class="level3 page-columns page-full" data-number="13.3.20">
+<h3 data-number="13.3.20" class="anchored" data-anchor-id="comparing-runny-and-thick-liquids"><span class="header-section-number">13.3.20</span> Comparing runny and thick liquids</h3>
+
+<div class="no-row-height column-margin column-container page-columns page-full"><div class="demo-margin beside-h3 page-columns page-full">
+<div class="equipment-box">
+<p><strong>Equipment:</strong> Various liquids — water, syrup, glycerol; Tin with a hole in the bottom; Glass tubes of various diameters; Stop clock; Filter funnel; Rubber bung with a hole in the centre for attaching the glass tube to the filter funnel; Short length of rubber tubing; Tube clip.</p>
+<p>KS3 <span class="ks-dots">●○○○○</span> KS4 <span class="ks-dots">●●●●●</span> KS5 <span class="ks-dots">●●●●●</span></p>
+</div>
+<div class="margin-references">
+<p><em>Adapted from</em> Gibbs, Keith. 1999. <em>The Resourceful Physics Teacher</em>. Institute of Physics Publishing.<span class="citation" data-cites="gibbs1999" hidden=""></span></p>
+</div>
+</div></div><p>Time how long equal volumes of different liquids take to drain through identical narrow glass tubes (or through the tip of a burette): water, cooking oil, washing-up liquid, syrup. The order is obvious; the size of the differences usually isn’t. Warm the syrup and repeat to show how strongly viscosity depends on temperature.</p>
+<p>A nice challenge from the history of timekeeping: could you make a clock from a tin of golden syrup with a hole in the bottom?</p>
+</section>
+<section id="balancing-balls" class="level3 page-columns page-full" data-number="13.3.21">
+<h3 data-number="13.3.21" class="anchored" data-anchor-id="balancing-balls"><span class="header-section-number">13.3.21</span> Balancing balls</h3>
+
+<div class="no-row-height column-margin column-container page-columns page-full"><div class="demo-margin beside-h3 page-columns page-full">
+<div class="equipment-box">
+<p><strong>Equipment:</strong> Air jet; Retort stand and clamp; Various polystyrene balls; Table tennis ball; Light rubber ball; Beach ball.</p>
+<p>KS3 <span class="ks-dots">●○○○○</span> KS4 <span class="ks-dots">●●●●●</span> KS5 <span class="ks-dots">●○○○○</span></p>
+</div>
+<div class="margin-references">
+<p><em>See also</em> University of Texas at Austin. n.d. <a href="https://lecturedemos.ph.utexas.edu/demo/101"><span>“2C20.30: Floating Ball.”</span></a> Lecture Demonstrations.<span class="citation" data-cites="austin_2c20_30_floating_ball" hidden=""></span></p>
+</div>
+</div></div><p>Balance a table tennis ball or polystyrene ball on a vertical jet of air from a hairdryer or air blower (or water from a tap, but that’s messier). With the air jet you can tilt the jet quite a long way from vertical and the ball stays in it, which shows it isn’t just being held up by the upward push of the air. Try a balloon on the air jet too.</p>
+<p><strong>Theory:</strong> if the ball starts to drift out of the jet, the air flows faster over the side still in the jet, the pressure there is lower, and the ball is pushed back into the middle of the stream.</p>
+</section>
+<section id="the-physics-of-the-frisbee" class="level3 page-columns page-full" data-number="13.3.22">
+<h3 data-number="13.3.22" class="anchored" data-anchor-id="the-physics-of-the-frisbee"><span class="header-section-number">13.3.22</span> The physics of the frisbee</h3>
+
+<div class="no-row-height column-margin column-container page-columns page-full"><div class="demo-margin beside-h3 page-columns page-full">
+<div class="equipment-box">
+<p><strong>Equipment:</strong> Frisbee; Coins and tape; Open space; Phone for slow-motion video (optional).</p>
+<p>KS3 <span class="ks-dots">●●●●○</span> KS4 <span class="ks-dots">●●●●○</span> KS5 <span class="ks-dots">●●●●○</span></p>
+</div>
+<div class="margin-references">
+<p><em>See also</em> Science Buddies. n.d. <a href="https://www.scientificamerican.com/article/bring-science-home-frisbee-aerodynamics/"><span>“Soaring Science: The Aerodynamics of Flying a Frisbee.”</span></a> Scientific American.</p>
+<p><em>See also</em> Pozderac, Preston. 2016. <a href="https://physics.wooster.edu/wp-content/uploads/2021/08/Junior-IS-Thesis-Web_2016_Pozderac.pdf"><span>“Gone With the Wind: An Investigation into the Flight Dynamics of Discs.”</span></a> College of Wooster. (for the full theory).<span class="citation" data-cites="pozderac2016 sciam_frisbee" hidden=""></span></p>
+</div>
+</div></div><p>Go outside with a frisbee and some coins and tape. Throw it four ways, and get a prediction before each one:</p>
+<ul>
+<li>normally, with plenty of spin</li>
+<li>with as little spin as you can manage</li>
+<li>upside down</li>
+<li>with coins taped evenly round the rim, and then with the same coins taped in the middle</li>
+</ul>
+<p>The one without spin tumbles almost at once. The coins add the same weight each time, but at the rim they make the disc steadier, and in the middle they mostly just make it heavier.</p>
+<p><strong>Theory:</strong> A frisbee needs two things, lift and spin. It flies with its front edge tilted up slightly, so it pushes air downwards and the air pushes it up. The lift grows with the square of the speed: <span class="math display">\[L = \tfrac{1}{2}\rho v^2 A C_L,\]</span> where <span class="math inline">\(A\)</span> is the area of the disc and <span class="math inline">\(C_L\)</span> depends on the tilt.</p>
+<p>The trouble is that the lift doesn’t act exactly through the centre, so there’s a torque trying to flip the disc over. Without spin, that’s what happens. With spin, the disc has angular momentum, and the same torque only makes its axis drift slowly round, as with a gyroscope. That drift is why a throw curves off to one side as it slows down. Mass at the rim gives a bigger moment of inertia, so more angular momentum for the same spin, and a slower drift.</p>
+<p><strong>Safety:</strong> Tape the coins down well, and don’t throw a loaded frisbee towards anyone.</p>
+</section>
+<section id="a-toy-that-throws-rings-of-air" class="level3 page-columns page-full" data-number="13.3.23">
+<h3 data-number="13.3.23" class="anchored" data-anchor-id="a-toy-that-throws-rings-of-air"><span class="header-section-number">13.3.23</span> A toy that throws rings of air</h3>
+
+<div class="no-row-height column-margin column-container page-columns page-full"><div class="demo-margin beside-h3 page-columns page-full">
+<div class="equipment-box">
+<p><strong>Equipment:</strong> Toy air launcher, or a bucket, a shower curtain and strong elastic; Paper cups; Stage fog machine (optional); Stopwatch or phone.</p>
+<p>KS3 <span class="ks-dots">●●●●●</span> KS4 <span class="ks-dots">●●●●○</span> KS5 <span class="ks-dots">●●●○○</span></p>
+</div>
+<div class="margin-references">
+<p>Huggins, Elisha. 2011. <span>“Smoke Ring Physics.”</span> <em>The Physics Teacher</em> 49: 488.</p>
+<p><em>See also</em> Purdue University. n.d. <a href="https://www.physics.purdue.edu/demos/display_page.php?item=2C-14"><span>“2C-14: Vortex Generator.”</span></a> Physics Lecture Demonstrations.<span class="citation" data-cites="huggins2011 purdue_2c_14_vortex_generator" hidden=""></span></p>
+</div>
+</div></div><p>Toy air launchers fire an invisible lump of air right across a room. The home-made version is a bucket with a round hole about 10 cm across cut in the bottom, and a piece of shower curtain or a cut balloon stretched tight over the open end. Tap the sheet sharply and aim at a tower of paper cups, or somebody’s fringe.</p>
+<div class="quarto-figure quarto-figure-center page-columns page-full">
+<figure class="figure page-columns page-full">
+<p><img src="images/vortex-launcher.png" class="img-fluid figure-img" style="width:80.0%" alt="A bucket with a stretched sheet across one end and a hole in the other. A tap on the sheet sends out a ring of rolling air towards a candle flame."></p>
+<figcaption class="margin-caption">A tap pushes out a rolling ring of air.</figcaption>
+</figure>
+</div>
+<p>Notice the delay. The thud arrives at once and the puff turns up a second or so later. Then fill the bucket with stage fog and fire again, and you can see what it is: a ring, rolling along like a doughnut turning itself inside out.</p>
+<p>Ask what a square hole will do. The ring comes out square, but it won’t stay that way: it wobbles as it goes.</p>
+<p><strong>Theory:</strong> Air rushing through the hole is held back at the edge, so it curls round into a ring. In the middle of the ring all the air moves forwards, and round the outside it moves backwards, so the ring rolls through the air around it with very little drag. That’s why it travels for metres when an ordinary puff would be gone in one. The ring carries its own air along with it. It isn’t a sound wave, and it’s far slower than one.</p>
+<p><strong>Safety:</strong> Stage fog can set off smoke alarms and can bother people with asthma, so check first and use very little. Don’t fire close to anyone’s ears or eyes.</p>
+</section>
+<section id="a-jar-of-slow-snow" class="level3 page-columns page-full" data-number="13.3.24">
+<h3 data-number="13.3.24" class="anchored" data-anchor-id="a-jar-of-slow-snow"><span class="header-section-number">13.3.24</span> A jar of slow snow</h3>
+
+<div class="no-row-height column-margin column-container page-columns page-full"><div class="demo-margin beside-h3 page-columns page-full">
+<div class="equipment-box">
+<p><strong>Equipment:</strong> Styrocell beads; Jar with screw top lid (the taller the better - plastic bottle will do); Water.</p>
+<p>KS3 <span class="ks-dots">●●●●●</span> KS4 <span class="ks-dots">●○○○○</span> KS5 <span class="ks-dots">●○○○○</span></p>
+</div>
+<div class="margin-references">
+<p><em>Adapted from</em> Gibbs, Keith. 1999. <em>The Resourceful Physics Teacher</em>. Institute of Physics Publishing.<span class="citation" data-cites="gibbs1999" hidden=""></span></p>
+</div>
+</div></div><p>Put a spoonful of small polystyrene beads, or other light particles only slightly denser than water, into a jar of water, close the lid and turn it over. The beads drift down slowly, like a snow globe.</p>
+<p>Each bead quickly reaches its terminal velocity, which is small because its weight is only just bigger than the upthrust and the drag in water is large. Larger beads fall faster, which students can measure. It makes a good seasonal demonstration and a gentle introduction to Stokes’ law.</p>
+</section>
+<section id="a-spinning-ruler-that-swerves" class="level3 page-columns page-full" data-number="13.3.25">
+<h3 data-number="13.3.25" class="anchored" data-anchor-id="a-spinning-ruler-that-swerves"><span class="header-section-number">13.3.25</span> A spinning ruler that swerves</h3>
+
+<div class="no-row-height column-margin column-container page-columns page-full"><div class="demo-margin beside-h3 page-columns page-full">
+<div class="equipment-box">
+<p><strong>Equipment:</strong> 30 cm ruler.</p>
+<p>KS3 <span class="ks-dots">●●●○○</span> KS4 <span class="ks-dots">●●●●●</span> KS5 <span class="ks-dots">●○○○○</span></p>
+</div>
+<div class="margin-references">
+<p><em>Adapted from</em> Gibbs, Keith. 1999. <em>The Resourceful Physics Teacher</em>. Institute of Physics Publishing.<span class="citation" data-cites="gibbs1999" hidden=""></span></p>
+</div>
+</div></div><p>Hold a plastic 30 cm ruler horizontally by one long edge and flick it away so that it spins about its long axis as it flies. Depending on the direction of the spin, it curves upwards and floats, or dives. A strip of card or a piece of polystyrene ceiling tile does the same and is safer to throw at the class.</p>
+<p>A spinning object moving through air drags air round with it, so the flow is faster on one side than the other, and the air is deflected. The reaction on the object pushes it sideways (the Magnus effect). The same physics explains topspin and backspin in table tennis.</p>
+</section>
+<section id="ball-in-funnel" class="level3 page-columns page-full" data-number="13.3.26">
+<h3 data-number="13.3.26" class="anchored" data-anchor-id="ball-in-funnel"><span class="header-section-number">13.3.26</span> Ball in funnel</h3>
+
+<div class="no-row-height column-margin column-container page-columns page-full"><div class="demo-margin beside-h3 page-columns page-full">
+<div class="equipment-box">
+<p><strong>Equipment:</strong> Air blower; Table tennis ball; Glass funnel; Rubber tubing.</p>
+<p>KS3 <span class="ks-dots">●○○○○</span> KS4 <span class="ks-dots">●●●●○</span> KS5 <span class="ks-dots">●●●●●</span></p>
+</div>
+<div class="margin-references">
+<p><em>See also</em> University of Texas at Austin. n.d. <a href="https://lecturedemos.ph.utexas.edu/demo/102"><span>“2C20.35: Ball and Funnel.”</span></a> Lecture Demonstrations.<span class="citation" data-cites="austin_2c20_35_ball_and_funnel" hidden=""></span></p>
+</div>
+</div></div><p>Hand a student a funnel with a table tennis ball sitting in it and dare them to blow the ball out through the stem. They can’t: the harder they blow, the tighter it sits. For the whole class to see, use an air blower. Lower the upturned funnel over a ball on the bench with the blower running, and lift. The ball comes up too, and stays, with the air blowing <em>down</em> on it.</p>
+
+<div class="no-row-height column-margin column-container page-columns page-full"><div class="quarto-figure quarto-figure-center page-columns page-full">
+<figure class="figure page-columns page-full">
+<p><img src="images/ball-in-funnel.png" class="img-fluid figure-img" alt="Air blown down a funnel flows fast around a table tennis ball, lowering the pressure; the higher pressure below pushes the ball up."></p>
+<figcaption class="margin-caption">A table tennis ball held up inside an upside-down funnel.</figcaption>
+</figure>
+</div></div><p>The air has to squeeze through the narrow ring between ball and funnel, where it moves fastest and its pressure is lowest. The ordinary atmosphere beneath the ball is then at a higher pressure and holds it up. Turn off the blower and it drops.</p>
+</section>
+<section id="throwing-a-curve-ball-from-a-tube" class="level3 page-columns page-full" data-number="13.3.27">
+<h3 data-number="13.3.27" class="anchored" data-anchor-id="throwing-a-curve-ball-from-a-tube"><span class="header-section-number">13.3.27</span> Throwing a curve ball from a tube</h3>
+
+<div class="no-row-height column-margin column-container page-columns page-full"><div class="demo-margin beside-h3 page-columns page-full">
+<div class="equipment-box">
+<p><strong>Equipment:</strong> Polystyrene ball or table tennis ball; Cardboard tube about 70 cm long.</p>
+<p>KS3 <span class="ks-dots">●○○○○</span> KS4 <span class="ks-dots">●●●●●</span> KS5 <span class="ks-dots">●●●●●</span></p>
+</div>
+<div class="margin-references">
+<p>The curve-ball launcher (PIRA 2C20.60).</p>
+<p>Barnes, George. 1981. <span>“Demonstration Curved Trajectories of a Spinning Ball.”</span> <em>The Physics Teacher</em> 19: 403.</p>
+<p>Timková, V. 2017. <span>“How Magnus Bends the Flying Ball – Experimenting and Modeling.”</span> <em>The Physics Teacher</em> 55: 112.<span class="citation" data-cites="barnes1981 timkova2017" hidden=""></span></p>
+</div>
+</div></div><p>Make a launcher from a cardboard tube a little wider than a polystyrene or table tennis ball, closed at one end; lining it with sandpaper helps. Drop the ball in, hold the closed end and swing the tube smartly so that the ball rolls along the inside and flies out. Because it rolls along the side of the tube, it leaves spinning, and it bends dramatically across the room. Indoors a metre of swing in ten metres is easy; outside you can do better.</p>
+<p>As the spinning ball moves through the air, it carries air round with it on one side and against the flow on the other. The air is deflected one way and the ball is pushed the other (the Magnus effect). Students can then work out which way the tube must be swung to make the ball curve left or right, and test it.</p>
+<div class="quarto-figure quarto-figure-center page-columns page-full">
+<figure class="figure page-columns page-full">
+<p><img src="images/magnus-ball.png" class="img-fluid figure-img" style="width:60.0%" alt="A spinning ball moving right; the air behind it is deflected downwards and the ball is pushed upwards."></p>
+<figcaption class="margin-caption">The Magnus effect: the spinning ball throws the air one way and is pushed the other.</figcaption>
+</figure>
+</div>
+</section>
+<section id="a-card-you-cant-blow-off" class="level3 page-columns page-full" data-number="13.3.28">
+<h3 data-number="13.3.28" class="anchored" data-anchor-id="a-card-you-cant-blow-off"><span class="header-section-number">13.3.28</span> A card you can’t blow off</h3>
+
+<div class="no-row-height column-margin column-container page-columns page-full"><div class="demo-margin beside-h3 page-columns page-full">
+<div class="equipment-box">
+<p><strong>Equipment:</strong> Cotton reel; Cardboard; Long (2 cm) pin.</p>
+<p>KS3 <span class="ks-dots">●○○○○</span> KS4 <span class="ks-dots">●●●●●</span> KS5 <span class="ks-dots">●●●●●</span></p>
+</div>
+<div class="margin-references">
+<p><em>See also</em> University of Texas at Austin. n.d. <a href="https://lecturedemos.ph.utexas.edu/demo/103"><span>“2C20.46: Lifting a Paper Card.”</span></a> Lecture Demonstrations.<span class="citation" data-cites="austin_2c20_46_lifting_a_paper_car" hidden=""></span></p>
+</div>
+</div></div><p>Push a drawing pin through the centre of a small square of card and put the point of the pin into the hole of a cotton reel, so the card is held loosely against the end of the reel. Blow hard through the other end of the reel, and while you’re blowing, let go of the card. It doesn’t blow away; it clings to the reel. Stop blowing and it falls.</p>
+<div class="quarto-figure quarto-figure-center page-columns page-full">
+<figure class="figure page-columns page-full">
+<p><img src="images/cotton-reel-card.png" class="img-fluid figure-img" style="width:65.0%" alt="A cotton reel in section with a card held under it by a pin; air blown down escapes sideways through the gap."></p>
+<figcaption class="margin-caption">Blowing harder only holds the card on more firmly.</figcaption>
+</figure>
+</div>
+<p>The air escapes sideways through the narrow gap between the card and the reel, moving fast, so the pressure in the gap is lower than atmospheric. The air outside pushes the card against the reel. The pin just keeps the card centred.</p>
+</section>
+<section id="moving-a-ball-between-egg-cups-without-touching-it" class="level3 page-columns page-full" data-number="13.3.29">
+<h3 data-number="13.3.29" class="anchored" data-anchor-id="moving-a-ball-between-egg-cups-without-touching-it"><span class="header-section-number">13.3.29</span> Moving a ball between egg cups without touching it</h3>
+
+<div class="no-row-height column-margin column-container page-columns page-full"><div class="demo-margin beside-h3 page-columns page-full">
+<div class="equipment-box">
+<p><strong>Equipment:</strong> Table tennis balls; Egg cups; Puff!.</p>
+</div>
+<div class="margin-references">
+<p><em>See also</em> University of Regina. n.d. <a href="https://www.cmste.uregina.ca/Quickstarts/leapingppball.html"><span>“Leaping Ping-Pong Ball.”</span></a><span class="citation" data-cites="university_of_re_leaping_ping_pong" hidden=""></span></p>
+</div>
+</div></div><p>Put two egg cups (or small plastic cups) a few centimetres apart, with a table tennis ball in one of them. Challenge the class to get the ball into the other cup without touching the ball or the cups.</p>
+<p>The solution is a short, sharp puff of air across the top of the full cup, aimed slightly at its far rim. The air pushed into the cup behind the ball raises the pressure under it, the fast-moving stream above is at lower pressure, and the ball pops up into the stream, which carries it over into the second cup. It takes a few practice attempts to get the angle right, which is half the fun.</p>
+</section>
+<section id="blowing-out-a-candle-behind-a-bottle" class="level3 page-columns page-full" data-number="13.3.30">
+<h3 data-number="13.3.30" class="anchored" data-anchor-id="blowing-out-a-candle-behind-a-bottle"><span class="header-section-number">13.3.30</span> Blowing out a candle behind a bottle</h3>
+
+<div class="no-row-height column-margin column-container page-columns page-full"><div class="demo-margin beside-h3 page-columns page-full">
+<div class="equipment-box">
+<p><strong>Equipment:</strong> Candle, matches and heatproof mat; Round bottle; Box of about the same width; Strip of tissue paper.</p>
+<p>KS3 <span class="ks-dots">●●●●●</span> KS4 <span class="ks-dots">●●●●○</span> KS5 <span class="ks-dots">●●●○○</span></p>
+</div>
+<div class="margin-references">
+<p><em>See also</em> Japan Society of Mechanical Engineers. n.d. <a href="https://jsme-fed.org/experiment-e/2014_2/001.html"><span>“Blowing Out a Candle Behind a Bottle.”</span></a></p>
+<p>The Naked Scientists. n.d. <a href="https://www.thenakedscientists.com/comment/16750"><span>“Blowing Out a Candle Behind a Box.”</span></a></p>
+<p>University of Iowa. n.d. <a href="https://instructional-resources.physics.uiowa.edu/demos/2c4020-streamline-flow-blow-out-candle"><span>“2C40.20.”</span></a> Physics Lecture Demonstrations. (which traces it to Martin Gardner).<span class="citation" data-cites="iowa_2c40_20 japan_society_of_blowing_out_a_can the_naked_scient_blowing_out_a_can" hidden=""></span></p>
+</div>
+</div></div><p>Stand a lit candle behind a round bottle and blow at the bottle from the front. The candle goes out. Replace the bottle with a box of about the same width, and it’s much harder. Hold a strip of tissue paper at different places round the back to find out where the air is going.</p>
+<div class="quarto-figure quarto-figure-center page-columns page-full">
+<figure class="figure page-columns page-full">
+<p><img src="images/candle-behind-bottle.png" class="img-fluid figure-img" style="width:63.0%" alt="Seen from above, air streams close up behind a bottle and reach a candle, but spread away from a box."></p>
+<figcaption class="margin-caption">The air follows the round bottle but not the square box.</figcaption>
+</figure>
+</div>
+<p><strong>Theory:</strong> a jet of air drags along the air next to it. Beside a surface, that air can’t easily be replaced, so the pressure there drops and the jet is pushed onto the surface. If the surface curves away gently, the jet follows it: this is the Coandă effect. Two streams creep round the bottle and join up behind it. Following a curve needs a centripetal force, which comes from the pressure being higher on the outside of the jet than next to the bottle. At the sharp edge of a box the turn is too tight, and the jet separates and carries straight on.</p>
+<p>It works with a narrow jet from your lips. An ordinary wide wind doesn’t wrap round nearly as well, which is why you can shelter behind a tree.</p>
+<p><strong>Safety:</strong> tie back long hair and loose sleeves, and use a heatproof mat.</p>
+</section>
+<section id="blowing-two-sheets-of-paper-together" class="level3 page-columns page-full" data-number="13.3.31">
+<h3 data-number="13.3.31" class="anchored" data-anchor-id="blowing-two-sheets-of-paper-together"><span class="header-section-number">13.3.31</span> Blowing two sheets of paper together</h3>
+
+<div class="no-row-height column-margin column-container page-columns page-full"><div class="demo-margin beside-h3 page-columns page-full">
+<div class="equipment-box">
+<p><strong>Equipment:</strong> Two sheets of paper.</p>
+<p>KS3 <span class="ks-dots">●●●○○</span> KS4 <span class="ks-dots">●●●●●</span> KS5 <span class="ks-dots">●○○○○</span></p>
+</div>
+<div class="margin-references">
+<p>Featonby, David. 2014. <a href="https://www.fisme.science.uu.nl/woudschotennatuurkunde/verslagen/Vrsl2014/werkgroepen/wg_20/wnd_2014_verslag_wg%2020%20verslag%20Featonby.pdf"><span>“What Happens Next...? Some Ideas and Some Answers.”</span></a> Woudschoten physics conference. No. 31.</p>
+<p><em>See also</em> University of Regina. n.d. <a href="https://www.cmste.uregina.ca/Quickstarts/movingcans.html"><span>“The Moving Cans.”</span></a></p>
+<p>Berg, Ed van den. 2025. <em>Two Hundred <span>“Two Minute”</span> Physics Demonstrations and Visualizations with Common Objects</em>. §2.48 “Bernoulli 2”.<span class="citation" data-cites="featonby2014 university_of_re_the_moving_cans vandenberg2025" hidden=""></span></p>
+</div>
+</div></div><p>Hold two sheets of paper hanging vertically a few centimetres apart and blow hard down the gap between them. Rather than being blown apart, they move together.</p>
+<p><strong>Theory:</strong> where air moves faster in a smooth flow, its pressure is lower (Bernoulli’s principle, 1738). The still air on the outside of the sheets is at a higher pressure than the moving air between them, so the sheets are pushed inwards.</p>
+<p>The same thing pulls two lorries together as they pass close at speed, and has caused ships sailing side by side to collide. It also helps keep the reed of an oboe or clarinet vibrating. Be careful with aircraft wings, though: the faster flow over the top is part of the story of lift, but a wing also works by deflecting air downwards, and the common “equal transit time” explanation is wrong.</p>
+</section>
+<section id="falling-cake-cases" class="level3 page-columns page-full" data-number="13.3.32">
+<h3 data-number="13.3.32" class="anchored" data-anchor-id="falling-cake-cases"><span class="header-section-number">13.3.32</span> Falling cake cases</h3>
+
+<div class="no-row-height column-margin column-container page-columns page-full"><div class="demo-margin beside-h3 page-columns page-full">
+<div class="equipment-box">
+<p><strong>Equipment:</strong> Paper cake cups; Ruler; Stopwatch.</p>
+<p>KS3 <span class="ks-dots">●●●●●</span> KS4 <span class="ks-dots">●●●●●</span> KS5 <span class="ks-dots">●●●●●</span></p>
+</div>
+<div class="margin-references">
+<p>Donald Simanek.</p>
+<p><em>See also</em> University of Pennsylvania. n.d. <a href="https://www.physics.upenn.edu/demolab/manumech/ms7.html"><span>“Falling Coffee Filters.”</span></a> Physics Demonstration Lab. (which uses a motion sensor on the floor to plot the velocity as it levels off).<span class="citation" data-cites="pennsylvania_falling_coffee_filter" hidden=""></span></p>
+</div>
+</div></div><p>Paper cake cases are ideal for studying how mass affects terminal velocity, because you can stack them. Two, three or four nested cases have almost exactly the same shape as one, so only the mass changes. Either drop each stack from the same height and time the fall, or find the heights from which each stack lands at the same moment as a single case.</p>
+<p><strong>Theory:</strong> at terminal velocity the drag balances the weight. For cake cases the drag is roughly proportional to the square of the speed, so <span class="math display">\[mg = kv^2 \quad\Rightarrow\quad v \propto \sqrt{m}.\]</span> They reach terminal velocity almost at once, so the distance fallen is close to <span class="math inline">\(vt\)</span>. A stack of three falls about <span class="math inline">\(\sqrt{3} \approx 1.73\)</span> times as fast as a single case; dropped from the same height, the single case takes about 1.73 times as long. To make them land together, drop them from heights in the ratio of the square roots of their masses.</p>
+</section>
+<section id="a-paper-ring-glider" class="level3 page-columns page-full" data-number="13.3.33">
+<h3 data-number="13.3.33" class="anchored" data-anchor-id="a-paper-ring-glider"><span class="header-section-number">13.3.33</span> A paper ring glider</h3>
+
+<div class="no-row-height column-margin column-container page-columns page-full"><div class="demo-margin beside-h3 page-columns page-full">
+<div class="equipment-box">
+<p><strong>Equipment:</strong> Triangle of paper; Ruler; Stopwatch.</p>
+<p>KS3 <span class="ks-dots">●●●●●</span> KS4 <span class="ks-dots">●●●●●</span> KS5 <span class="ks-dots">●●●●●</span></p>
+</div>
+<div class="margin-references">
+<p><em>Adapted from</em> Gibbs, Keith. 1999. <em>The Resourceful Physics Teacher</em>. Institute of Physics Publishing.<span class="citation" data-cites="gibbs1999" hidden=""></span></p>
+</div>
+</div></div><p>Cut a right-angled isosceles triangle from a sheet of paper. Fold the long edge over twice, about 3 mm each time, to make a stiff, heavy leading edge. Curl the triangle round into a ring, tucking one point into the other, so it looks something like a bishop’s mitre, and turn up the tail slightly. Hold it near the tail and push it gently forwards: it glides for many metres.</p>
+<p>It makes a good open investigation. Students can change the paper, the number of folds, the size of the ring or the angle of the tail and measure how far it flies, and older students can think about where the centre of mass is and why the heavy leading edge matters. (Keith Gibbs credits this idea to Ian.)</p>
+</section>
+<section id="floating-a-boat-on-heavy-gas" class="level3 page-columns page-full" data-number="13.3.34">
+<h3 data-number="13.3.34" class="anchored" data-anchor-id="floating-a-boat-on-heavy-gas"><span class="header-section-number">13.3.34</span> Floating a boat on heavy gas</h3>
+
+<div class="no-row-height column-margin column-container page-columns page-full"><div class="demo-margin beside-h3 page-columns page-full">
+<div class="equipment-box">
+<p><strong>Equipment:</strong> Video clip (SF₆ is expensive to use live).</p>
+<p>KS3 <span class="ks-dots">●●●○○</span> KS4 <span class="ks-dots">●●●●○</span> KS5 <span class="ks-dots">●●●○○</span></p>
+</div>
+<div class="margin-references">
+<p><em>See also</em> Wikipedia. n.d. <a href="https://en.wikipedia.org/wiki/Sulfur_hexafluoride"><span>“Sulfur Hexafluoride.”</span></a><span class="citation" data-cites="wikipedia_sulfur_hexafluoride" hidden=""></span></p>
+</div>
+</div></div><p>There are good videos online of a foil boat floating in the middle of an apparently empty fish tank. The tank has been part-filled with sulfur hexafluoride, a colourless gas about five times denser than air. Show the clip and ask what is holding the boat up.</p>
+<p>The answer is upthrust, exactly as on water. The boat, foil plus the air inside it, has a lower average density than the gas around it, so it displaces its own weight of gas before it is fully submerged. Scooping some gas out with a beaker, or adding weights to the boat until it sinks, makes the link to floating on water explicit. Sulfur hexafluoride is harmless to breathe in small amounts but expensive and a strong greenhouse gas, so this is one to watch rather than do.</p>
+</section>
+<section id="is-there-upthrust-on-the-bottom-of-the-beaker" class="level3 page-columns page-full" data-number="13.3.35">
+<h3 data-number="13.3.35" class="anchored" data-anchor-id="is-there-upthrust-on-the-bottom-of-the-beaker"><span class="header-section-number">13.3.35</span> Is there upthrust on the bottom of the beaker?</h3>
+
+<div class="no-row-height column-margin column-container page-columns page-full"><div class="demo-margin beside-h3 page-columns page-full">
+<div class="equipment-box">
+<p><strong>Equipment:</strong> Force meter; Slotted masses; Large beaker of water.</p>
+<p>KS3 <span class="ks-dots">●●○○○</span> KS4 <span class="ks-dots">●●●●○</span> KS5 <span class="ks-dots">●●●●○</span></p>
+</div>
+<div class="margin-references">
+<p>Le Noxaïc, Armand, and Clémence Alglave. 2024. <a href="https://doi.org/10.1119/5.0150646"><span>“Is There a Buoyant Force That Acts on a Submerged Object with No Liquid Under It?”</span></a> <em>The Physics Teacher</em> 62 (8): 682.</p>
+<p><em>See also</em> Institute of Physics. n.d. <a href="https://spark.iop.org/stories-forces#getting-bottom-archimedes-principle"><span>“IOP Stories from Physics: Getting to the Bottom of Archimedes’ Principle.”</span></a> IOP Spark.<span class="citation" data-cites="institute_iop_stories_from_physics lenoxaic2024" hidden=""></span></p>
+</div>
+</div></div><p>Students are often told that upthrust comes from the water pushing up on the underside of an object, and then ask the obvious question: what about something resting on the bottom? Test it. Hang a metal mass from a force meter, lower it into a beaker of water until it rests on the bottom, and let the string go just slack. Then lift it a millimetre off the bottom and read the meter: the reading is the same as when it’s fully immersed and hanging freely, and lowering it back onto the bottom doesn’t change the force needed to lift it again.</p>
+<p>In practice, water gets under almost anything sitting on a real surface, so the pressure underneath is still there and so is the upthrust. Only if water is completely excluded from underneath (a suction cup on glass, say) does the upward push disappear; a recent experiment in <em>The Physics Teacher</em> measured exactly that case and found no buoyant force <span class="citation" data-cites="lenoxaic2024">(<a href="#ref-lenoxaic2024" role="doc-biblioref">Le Noxaïc and Alglave 2024</a>)</span>.</p>
+</section>
+<section id="where-does-the-upthrust-go" class="level3 page-columns page-full" data-number="13.3.36">
+<h3 data-number="13.3.36" class="anchored" data-anchor-id="where-does-the-upthrust-go"><span class="header-section-number">13.3.36</span> Where does the upthrust go?</h3>
+
+<div class="no-row-height column-margin column-container page-columns page-full"><div class="demo-margin beside-h3 page-columns page-full">
+<div class="equipment-box">
+<p><strong>Equipment:</strong> Top-pan balance; Bowl or beaker of water; Force meter; Object on a thread.</p>
+<p>KS3 <span class="ks-dots">●●○○○</span> KS4 <span class="ks-dots">●●●●○</span> KS5 <span class="ks-dots">●●●●●</span></p>
+</div>
+<div class="margin-references">
+<p><em>See also</em> TU Delft. n.d. <a href="https://interactivetextbooks.tudelft.nl/showthephysics/demos/demo26/demo26.html"><span>“Demo 26, <span>‘Upward and Downward Force’</span>.”</span></a> Showing Physics.<span class="citation" data-cites="tu_demo_26_upward_and_downward_for" hidden=""></span></p>
+</div>
+</div></div><p>Stand a beaker of water on a top-pan balance and zero it. Hang a metal block from a force meter and ask: as I lower the block into the water (without letting it touch the beaker), what will happen to each reading? Then do it. The force meter reading falls, and the balance reading rises, by the same amount.</p>
+
+<div class="no-row-height column-margin column-container page-columns page-full"><div class="quarto-figure quarto-figure-center page-columns page-full">
+<figure class="figure page-columns page-full">
+<p><img src="images/upthrust-balance.png" class="img-fluid figure-img" alt="An object hanging from a force meter is lowered into a bowl of water on a top-pan balance; the upthrust is shown."></p>
+<figcaption class="margin-caption">The force meter reading falls and the balance reading rises by the same amount.</figcaption>
+</figure>
+</div></div><p>The water pushes up on the block (that’s the upthrust), so by Newton’s third law the block pushes down on the water with an equal force, and the balance has to support it. Many students expect the balance reading not to change at all, because “nothing is touching the water except the block”. It’s a good one for older or more able students because it needs resultant forces, upthrust and the third law together.</p>
+</section>
+<section id="falling-water-beads" class="level3 page-columns page-full" data-number="13.3.37">
+<h3 data-number="13.3.37" class="anchored" data-anchor-id="falling-water-beads"><span class="header-section-number">13.3.37</span> Falling water beads</h3>
+
+<div class="no-row-height column-margin column-container page-columns page-full"><div class="demo-margin beside-h3 page-columns page-full">
+<div class="equipment-box">
+<p><strong>Equipment:</strong> Water gel beads (soaked overnight); Tall measuring cylinder; Rubber bands; Stopwatch.</p>
+<p>KS3 <span class="ks-dots">●●●○○</span> KS4 <span class="ks-dots">●●●●○</span> KS5 <span class="ks-dots">●●●●○</span></p>
+</div>
+<div class="margin-references">
+<p>Poliakoff, Simon. n.d. <a href="https://www.teachphysics.org/home/forces-and-motion-ideas"><span>“Forces and Motion Ideas.”</span></a> teachphysics.org.<span class="citation" data-cites="poliakoff_forcesandmot" hidden=""></span></p>
+</div>
+</div></div><p>Water-absorbing gel beads (sold for plant pots and vases) swell up overnight in water to marble size, and end up only slightly denser than water. That makes them ideal for terminal-velocity work without the mess of wallpaper paste or glycerol: they sink slowly enough through a tall measuring cylinder of water to time by hand.</p>
+<p>Put rubber bands round the cylinder every 4 or 5 cm and use the lap or split function on a stopwatch to record the time as the bead passes each band. A distance–time graph shows a short acceleration and then a straight line: the bead has reached terminal velocity, where drag plus upthrust balance its weight. Try beads of different sizes.</p>
+<p><strong>Safety:</strong> dry, unswollen beads can be dangerous if swallowed, because they expand inside the body. Soak them before the lesson, never hand out dry ones, and tell students not to put them in their mouths.</p>
+</section>
+<section id="the-u-tube-with-uneven-levels" class="level3 page-columns page-full" data-number="13.3.38">
+<h3 data-number="13.3.38" class="anchored" data-anchor-id="the-u-tube-with-uneven-levels"><span class="header-section-number">13.3.38</span> The U-tube with uneven levels</h3>
+
+<div class="no-row-height column-margin column-container page-columns page-full"><div class="demo-margin beside-h3 page-columns page-full">
+<div class="equipment-box">
+<p><strong>Equipment:</strong> Small U-tube with cork; Water; Ethanol; Food colouring (optional).</p>
+<p>KS3 <span class="ks-dots">●●○○○</span> KS4 <span class="ks-dots">●●●●○</span> KS5 <span class="ks-dots">●●●●○</span></p>
+</div>
+<div class="margin-references">
+<p>TU Delft. n.d. <a href="https://interactivetextbooks.tudelft.nl/showthephysics/demos/demo38/demo38.html"><span>“Showing Physics Demo 38.”</span></a><span class="citation" data-cites="tu_showing_physics_demo_38" hidden=""></span></p>
+</div>
+</div></div><p>Show a small U-tube containing a clear liquid, with one arm stoppered. The levels in the two arms are the same, as expected. Now remove the stopper: the liquid settles with one side noticeably higher than the other. Ask the class what’s going on.</p>
+<p>The trick is that one arm has a layer of ethanol floating on top of the water. Pressure at the bottom of the U is the same from both sides, and pressure depends on <span class="math inline">\(h\rho g\)</span>, so the less dense column has to be taller to give the same pressure. It works well as a puzzle left with the class until the next lesson.</p>
+
+<div class="no-row-height column-margin column-container page-columns page-full"><div class="quarto-figure quarto-figure-center page-columns page-full">
+<figure class="figure page-columns page-full">
+<p><img src="images/utube-ethanol.png" class="img-fluid figure-img" alt="A U-tube of water with 10 cm of ethanol in one arm balancing 7.9 cm of water in the other."></p>
+<figcaption class="margin-caption">A taller column of ethanol balances a shorter column of water.</figcaption>
+</figure>
+</div></div><p><strong>Safety:</strong> ethanol is flammable, and industrial denatured alcohol is harmful if swallowed.</p>
+</section>
+<section id="a-balloon-on-a-bed-of-nails" class="level3 page-columns page-full" data-number="13.3.39">
+<h3 data-number="13.3.39" class="anchored" data-anchor-id="a-balloon-on-a-bed-of-nails"><span class="header-section-number">13.3.39</span> A balloon on a bed of nails</h3>
+
+<div class="no-row-height column-margin column-container page-columns page-full"><div class="demo-margin beside-h3 page-columns page-full">
+<div class="equipment-box">
+<p><strong>Equipment:</strong> Board with one nail and board with many nails (or drawing pins and card); Balloons; Bathroom scales (optional, to measure force).</p>
+<p>KS3 <span class="ks-dots">●●●●●</span> KS4 <span class="ks-dots">●●●●○</span> KS5 <span class="ks-dots">●●○○○</span></p>
+</div>
+<div class="margin-references">
+<p><em>See also</em> YouTube. n.d. <a href="https://youtu.be/P1zfktn4AzU?t=38"><span>“Lying on a Bed of Nails (Video).”</span></a><span class="citation" data-cites="youtube_lying_on_a_bed_of_nails_vi" hidden=""></span></p>
+</div>
+</div></div><p>Press a balloon gently onto the point of a single nail and it bursts immediately. Press an identical balloon onto a board with a hundred nails sticking up and you can lean on it surprisingly hard before it goes. A cheap class version uses a sheet of laminated card with drawing pins pushed through it from below.</p>
+<p>The force you apply is the same, but spread over many points the pressure at each point, <span class="math inline">\(p = F/A\)</span>, is far smaller, too small to pierce the rubber. The same physics lets a person lie on a full-size bed of nails.</p>
+</section>
+<section id="the-boat-that-capsizes-when-its-passenger-stands-up" class="level3 page-columns page-full" data-number="13.3.40">
+<h3 data-number="13.3.40" class="anchored" data-anchor-id="the-boat-that-capsizes-when-its-passenger-stands-up"><span class="header-section-number">13.3.40</span> The boat that capsizes when its passenger stands up</h3>
+
+<div class="no-row-height column-margin column-container page-columns page-full"><div class="demo-margin beside-h3 page-columns page-full">
+<div class="equipment-box">
+<p><strong>Equipment:</strong> Narrow plastic tub or model boat; Weight on a stick; Tank of water.</p>
+<p>KS3 <span class="ks-dots">●●●●○</span> KS4 <span class="ks-dots">●●●●○</span> KS5 <span class="ks-dots">●●●○○</span></p>
+</div>
+<div class="margin-references">
+<p>Sutton, Richard Manliffe, ed. 1938. <em>Demonstration Experiments in Physics</em>. New York: McGraw-Hill (for the American Association of Physics Teachers). Demonstration M-287.<span class="citation" data-cites="sutton1938" hidden=""></span></p>
+</div>
+</div></div><p>A model boat floats happily with a seated figure in it. When the figure stands up (a spring released by pulling a thread), the boat capsizes. A cheaper version: a narrow plastic tub floating with a heavy weight low down stays upright; lift the weight on a stick and it rolls over.</p>
+<div class="quarto-figure quarto-figure-center page-columns page-full">
+<figure class="figure page-columns page-full">
+<p><img src="images/boat-stability.png" class="img-fluid figure-img" style="width:68.0%" alt="Two tilted boats: with a low centre of gravity the forces turn it back; with a high one they tip it over."></p>
+<figcaption class="margin-caption">Raise the centre of gravity (G) and the same tilt becomes a capsize.</figcaption>
+</figure>
+</div>
+<p><strong>Theory:</strong> Raising the centre of gravity reduces stability: when the boat tilts, the upthrust no longer produces a moment that rolls it back upright. This is the story of the <em>Vasa</em>.</p>
+</section>
+<section id="water-hammer" class="level3 page-columns page-full" data-number="13.3.41">
+<h3 data-number="13.3.41" class="anchored" data-anchor-id="water-hammer"><span class="header-section-number">13.3.41</span> Water hammer</h3>
+
+<div class="no-row-height column-margin column-container page-columns page-full"><div class="demo-margin beside-h3 page-columns page-full">
+<div class="equipment-box">
+<p><strong>Equipment:</strong> Sink tap (or a sealed ‘water hammer’ tube).</p>
+<p>KS3 <span class="ks-dots">●●●○○</span> KS4 <span class="ks-dots">●●●●○</span> KS5 <span class="ks-dots">●●●●○</span></p>
+</div>
+<div class="margin-references">
+<p>Sutton, Richard Manliffe, ed. 1938. <em>Demonstration Experiments in Physics</em>. New York: McGraw-Hill (for the American Association of Physics Teachers). Demonstration M-290.<span class="citation" data-cites="sutton1938" hidden=""></span></p>
+</div>
+</div></div><p>Turn on a tap fully and then shut it off sharply: you’ll often hear a bang in the pipes. Alternatively seal some water in an evacuated glass tube and tip it: with no air to cushion it, the water hits the end with a sharp metallic click.</p>
+<p><strong>Theory:</strong> Suddenly stopping a moving column of water needs a very large force, because its momentum must be destroyed in a very short time. The pressure surge can burst pipes, which is why plumbing has expansion devices.</p>
+</section>
+<section id="throwing-a-tube-with-backspin" class="level3 page-columns page-full" data-number="13.3.42">
+<h3 data-number="13.3.42" class="anchored" data-anchor-id="throwing-a-tube-with-backspin"><span class="header-section-number">13.3.42</span> Throwing a tube with backspin</h3>
+
+<div class="no-row-height column-margin column-container page-columns page-full"><div class="demo-margin beside-h3 page-columns page-full">
+<div class="equipment-box">
+<p><strong>Equipment:</strong> Light card tube (from a roll of wrapping paper or kitchen roll); Ribbon or cloth tape; Rubber bands.</p>
+<p>KS3 <span class="ks-dots">●●●●○</span> KS4 <span class="ks-dots">●●●●●</span> KS5 <span class="ks-dots">●●●●○</span></p>
+</div>
+<div class="margin-references">
+<p>Sutton, Richard Manliffe, ed. 1938. <em>Demonstration Experiments in Physics</em>. New York: McGraw-Hill (for the American Association of Physics Teachers). Demonstration M-298.<span class="citation" data-cites="sutton1938" hidden=""></span></p>
+</div>
+</div></div><p>Wrap a ribbon round a light cardboard tube, fix the free end to a band of rubber bands on the bench, pull the tube back and let go. The ribbon unwinds from underneath, giving the tube both speed and strong spin, and it curves upwards in a loop instead of following a parabola.</p>
+<p><strong>Theory:</strong> The Magnus effect: a spinning object drags air round with it, so air flows faster over one side than the other, producing a sideways (here upward) force. It’s why footballs bend and why table-tennis topspin dips.</p>
+</section>
+<section id="torricellis-theorem" class="level3 page-columns page-full" data-number="13.3.43">
+<h3 data-number="13.3.43" class="anchored" data-anchor-id="torricellis-theorem"><span class="header-section-number">13.3.43</span> Torricelli’s theorem</h3>
+
+<div class="no-row-height column-margin column-container page-columns page-full"><div class="demo-margin beside-h3 page-columns page-full">
+<div class="equipment-box">
+<p><strong>Equipment:</strong> Tall plastic bottle or tank with holes at several heights; Constant water supply (or keep topping up); Tray; Ruler.</p>
+<p>KS3 <span class="ks-dots">●●○○○</span> KS4 <span class="ks-dots">●●●●○</span> KS5 <span class="ks-dots">●●●●●</span></p>
+</div>
+<div class="margin-references">
+<p>Sutton, Richard Manliffe, ed. 1938. <em>Demonstration Experiments in Physics</em>. New York: McGraw-Hill (for the American Association of Physics Teachers). Demonstration M-313.<span class="citation" data-cites="sutton1938" hidden=""></span></p>
+</div>
+</div></div><p>Drill holes at different heights in a tall container kept topped up with water and watch the jets. Measure how far each jet lands, or use a bent tube (a simple Pitot tube) held in the jet to show the water rises to almost the level in the tank.</p>
+<p><strong>Theory:</strong> Water leaves a hole at depth <span class="math inline">\(h\)</span> with speed <span class="math inline">\(v = \sqrt{2gh}\)</span>, the same as if it had fallen freely from the surface. The speed doesn’t depend on the size of the hole.</p>
+</section>
+<section id="the-water-can-paradox" class="level3 page-columns page-full" data-number="13.3.44">
+<h3 data-number="13.3.44" class="anchored" data-anchor-id="the-water-can-paradox"><span class="header-section-number">13.3.44</span> The water can paradox</h3>
+
+<div class="no-row-height column-margin column-container page-columns page-full"><div class="demo-margin beside-h3 page-columns page-full">
+<div class="equipment-box">
+<p><strong>Equipment:</strong> Tall tin or plastic bottle with three or more holes in a vertical line; Tap or jug to keep the level constant; Tray to catch the water.</p>
+<p>KS3 <span class="ks-dots">●●○○○</span> KS4 <span class="ks-dots">●●●●○</span> KS5 <span class="ks-dots">●●●●●</span></p>
+</div>
+<div class="margin-references">
+<p>Berry, Donna A., ed. 1987. <em>A Potpourri of Physics Teaching Ideas</em>. American Association of Physics Teachers.<span class="citation" data-cites="berry1987" hidden=""></span></p>
+</div>
+</div></div><p>Textbooks often show a tall can with three holes in its side, with the bottom jet squirting furthest “because pressure increases with depth”. Try it, with the can standing on the bench and the jets landing on the bench, and it isn’t true. Keep the water level constant (top it up from a tap) and the jets from holes equally far above and below the middle land in the same place, while the middle jet goes furthest. Ask students to predict first.</p>
+<div class="quarto-figure quarto-figure-center page-columns page-full">
+<figure class="figure page-columns page-full">
+<p><img src="images/water-can-paradox.png" class="img-fluid figure-img" style="width:60.0%" alt="A tall can of water with three holes; the jet from the middle hole lands furthest away, and the top and bottom jets land at the same point."></p>
+<figcaption class="margin-caption">The water can paradox: the middle jet goes furthest.</figcaption>
+</figure>
+</div>
+<p><strong>Theory:</strong> Water leaves a hole at depth <span class="math inline">\(H - h\)</span> below the surface with speed <span class="math inline">\(v=\sqrt{2g(H-h)}\)</span>, where <span class="math inline">\(h\)</span> is the hole’s height above the bench and <span class="math inline">\(H\)</span> is the water depth. It then falls a height <span class="math inline">\(h\)</span> in time <span class="math inline">\(t=\sqrt{2h/g}\)</span>, so it lands at <span class="math inline">\(x = vt = 2\sqrt{h(H-h)}\)</span>. This is greatest when <span class="math inline">\(h = H/2\)</span>, and is the same for holes at <span class="math inline">\(h\)</span> and <span class="math inline">\(H-h\)</span>.</p>
+</section>
+<section id="perpetual-motion-puzzles-the-archimedes-wheel-and-the-capillary-pump" class="level3 page-columns page-full" data-number="13.3.45">
+<h3 data-number="13.3.45" class="anchored" data-anchor-id="perpetual-motion-puzzles-the-archimedes-wheel-and-the-capillary-pump"><span class="header-section-number">13.3.45</span> Perpetual motion puzzles: the Archimedes wheel and the capillary pump</h3>
+
+<div class="no-row-height column-margin column-container page-columns page-full"><div class="demo-margin beside-h3 page-columns page-full">
+<div class="equipment-box">
+<p><strong>Equipment:</strong> Diagrams only (do not try the wheel with mercury); A capillary tube in coloured water to show capillary rise.</p>
+<p>KS3 <span class="ks-dots">●●○○○</span> KS4 <span class="ks-dots">●●●○○</span> KS5 <span class="ks-dots">●●●●●</span></p>
+</div>
+<div class="margin-references">
+<p>Berry, Donna A., ed. 1987. <em>A Potpourri of Physics Teaching Ideas</em>. American Association of Physics Teachers.<span class="citation" data-cites="berry1987" hidden=""></span></p>
+</div>
+</div></div><p>Two paper designs that look as if they ought to work, for students to explain. The <em>Archimedes wheel</em> is a large cylinder free to turn on its axle, set in a tank divided by a partition that touches the cylinder, with water on one side and mercury on the other. The upthrust on the mercury side is 13.6 times larger, so surely it turns for ever? The <em>capillary pump</em> is a capillary tube in which water rises above the surface; cut the tube off below the top of the water column and surely it drips water out, endlessly? Neither works.</p>
+<p><strong>Theory:</strong> Fluid pressure always pushes at right angles to the surface of the cylinder, so every one of these forces acts through the axle and none of them has a turning effect. In the capillary, the curved meniscus that pulls the water up simply flattens out at the top of a shortened tube; no drop forms and no energy is extracted.</p>
+<p>A simpler version to start with: a wooden disc on an axle through the side of a tank, half in the water and half out, with a perfect seal. The wet half feels an upthrust, so why doesn’t the disc turn forever?</p>
+</section>
+<section id="standing-corks-on-water" class="level3 page-columns page-full" data-number="13.3.46">
+<h3 data-number="13.3.46" class="anchored" data-anchor-id="standing-corks-on-water"><span class="header-section-number">13.3.46</span> Standing corks on water</h3>
+
+<div class="no-row-height column-margin column-container page-columns page-full"><div class="demo-margin beside-h3 page-columns page-full">
+<div class="equipment-box">
+<p><strong>Equipment:</strong> Seven identical wine corks; Bowl of water.</p>
+<p>KS3 <span class="ks-dots">●●●●○</span> KS4 <span class="ks-dots">●●●●○</span> KS5 <span class="ks-dots">●●●○○</span></p>
+</div>
+<div class="margin-references">
+<p>Henly, Randal, ed. 2006. <em>Physics Ideas and Experiments</em>. Association for Science Education. Note by Alan Ward.<span class="citation" data-cites="henly2006" hidden=""></span></p>
+</div>
+</div></div><p>Challenge someone to float a single wine cork upright in a bowl of water. It always topples onto its side. Then hold seven identical corks together upright in a flower-like bundle (six round one), push them under the water, and let go at the surface: with a little practice the raft floats with every cork upright.</p>
+<p><strong>Theory:</strong> An upright cork is top-heavy for its narrow base, so tipping it lowers its centre of gravity and it falls over. The bundle is much wider than it is tall, so tilting it moves the centre of buoyancy outwards on the low side and produces a turning effect that rights it, just as a wide boat is more stable than a narrow one.</p>
+</section>
+<section id="why-two-straws-are-worse-than-one" class="level3 page-columns page-full" data-number="13.3.47">
+<h3 data-number="13.3.47" class="anchored" data-anchor-id="why-two-straws-are-worse-than-one"><span class="header-section-number">13.3.47</span> Why two straws are worse than one</h3>
+
+<div class="no-row-height column-margin column-container page-columns page-full"><div class="demo-margin beside-h3 page-columns page-full">
+<div class="equipment-box">
+<p><strong>Equipment:</strong> Two clean drinking straws per person; Clean cups of water or squash.</p>
+<p>KS3 <span class="ks-dots">●●●●○</span> KS4 <span class="ks-dots">●●●●○</span> KS5 <span class="ks-dots">●●○○○</span></p>
+</div>
+<div class="margin-references">
+<p><em>See also</em> The Happy Scientist. n.d. <a href="https://www.thehappyscientist.com/node/1185"><span>“Two Straws.”</span></a></p>
+<p>FLEET Centre. n.d. <a href="https://archive.fleet.org.au/blog/two-straws/"><span>“Two Straws.”</span></a><span class="citation" data-cites="fleet_centre_two_straws the_happy_scient_two_straws" hidden=""></span></p>
+</div>
+</div></div><p>Challenge someone to drink through two straws at once, with one in the drink and the other hanging outside the glass. They get a mouthful of air. Let them pinch the end of the outside straw, and the drink comes up straight away.</p>
+<div class="quarto-figure quarto-figure-center page-columns page-full">
+<figure class="figure page-columns page-full">
+<p><img src="images/two-straws.png" class="img-fluid figure-img" style="width:77.0%" alt="Someone drinking through one straw in a glass and another hanging outside it, with air rushing up the outside straw."></p>
+<figcaption class="margin-caption">The second straw lets the air in.</figcaption>
+</figure>
+</div>
+<p><strong>Theory:</strong> nothing pulls a drink up a straw. You make the pressure in your mouth lower than atmospheric, and the atmosphere, pressing on the surface of the drink, pushes it up. The height it reaches is given by <span class="math inline">\(\Delta p = \rho g h\)</span>. An open second straw lets air flow in to fill your mouth almost as fast as you can draw it out, so <span class="math inline">\(\Delta p\)</span> stays too small to lift the drink to the top.</p>
+<p>It leads naturally to the question of how long a straw could be. Even with a perfect vacuum in your mouth, the atmosphere can only push water up about 10 m.</p>
+<p><strong>Safety:</strong> use clean straws and don’t share them. Don’t do it in a lab.</p>
+</section>
+<section id="how-hard-can-you-blow-measuring-lung-pressure" class="level3 page-columns page-full" data-number="13.3.48">
+<h3 data-number="13.3.48" class="anchored" data-anchor-id="how-hard-can-you-blow-measuring-lung-pressure"><span class="header-section-number">13.3.48</span> How hard can you blow? Measuring lung pressure</h3>
+
+<div class="no-row-height column-margin column-container page-columns page-full"><div class="demo-margin beside-h3 page-columns page-full">
+<div class="equipment-box">
+<p><strong>Equipment:</strong> Tall U-tube manometer (1-1.5 m) with water; Individual mouthpiece tubes or a sterilising bath; Bourdon gauge; Foot pump; Paper party blower.</p>
+<p>KS3 <span class="ks-dots">●●●●○</span> KS4 <span class="ks-dots">●●●●○</span> KS5 <span class="ks-dots">●●○○○</span></p>
+</div>
+<div class="margin-references">
+<p><em>Adapted from</em> Nuffield Foundation. n.d. <em>Nuffield Physics: Guide to Experiments I</em>. Experiments 42 and 43.<span class="citation" data-cites="nuffield_guidei" hidden=""></span></p>
+</div>
+</div></div><p>Give each student their own clean mouthpiece tube on a long water-filled U-tube manometer (a metre or more tall, mounted on a board). Ask them to blow as hard as they can and read the difference in water levels. Then let them try a Bourdon gauge on the same tube, and ask how it works: a flattened, curled tube that tries to straighten when the pressure inside rises. A paper party blower is a good model of one to pass round. Finally, use the Bourdon gauge on a foot pump pressed gently, for comparison.</p>
+<div class="quarto-figure quarto-figure-center page-columns page-full">
+<figure class="figure page-columns page-full">
+<p><img src="images/lung-manometer.png" class="img-fluid figure-img" style="width:82.0%" alt="A U-tube of water with someone blowing into one side; the levels differ by h."></p>
+<figcaption class="margin-caption">The difference in levels gives the pressure of your lungs.</figcaption>
+</figure>
+</div>
+<p><strong>Theory:</strong> The difference in levels, <span class="math inline">\(h\)</span>, gives the excess pressure, <span class="math inline">\(\Delta p = \rho g h\)</span>. A metre of water is about 10 kPa, a tenth of atmospheric pressure, which is roughly what most people can manage.</p>
+<p><strong>Safety:</strong> Every student needs their own mouthpiece, or sterilise them between users. Students must blow, not suck.</p>
+
+
+<div id="refs" class="references csl-bib-body hanging-indent" data-entry-spacing="0" role="list">
+<div id="ref-brock_waves" class="csl-entry" role="listitem">
+Brock, Richard. 2020. <span>“Stories from Physics 4: Waves: Light, Sound and Other Oscillations.”</span> Institute of Physics. 2020. <a href="https://spark.iop.org/sites/default/files/media/documents/Stories%20from%20Physics_Waves_21_04_2020_web.pdf">https://spark.iop.org/sites/default/files/media/documents/Stories%20from%20Physics_Waves_21_04_2020_web.pdf</a>.
+</div>
+<div id="ref-mactutor_dsb_archimedes" class="csl-entry" role="listitem">
+Clagett, Marshall. 1970. <span>“Archimedes (Dictionary of Scientific Biography).”</span> 1970. <a href="https://mathshistory.st-andrews.ac.uk/DSB/Archimedes.pdf">https://mathshistory.st-andrews.ac.uk/DSB/Archimedes.pdf</a>.
+</div>
+<div id="ref-lenoxaic2024" class="csl-entry" role="listitem">
+Le Noxaïc, Armand, and Clémence Alglave. 2024. <span>“Is There a Buoyant Force That Acts on a Submerged Object with No Liquid Under It?”</span> <em>The Physics Teacher</em> 62 (8): 682. <a href="https://doi.org/10.1119/5.0150646">https://doi.org/10.1119/5.0150646</a>.
+</div>
+<div id="ref-leidenfrost1756" class="csl-entry" role="listitem">
+Leidenfrost, Johann Gottlob. 1756. <em>De Aquae Communis Nonnullis Qualitatibus Tractatus</em>. Duisburg.
+</div>
+<div id="ref-nasa_bernoulli_newton" class="csl-entry" role="listitem">
+NASA Glenn Research Center. 2021a. <span>“Bernoulli and Newton.”</span> 2021. <a href="https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/bernoulli-and-newton">https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/bernoulli-and-newton</a>.
+</div>
+<div id="ref-nasa_equaltransit" class="csl-entry" role="listitem">
+———. 2021b. <span>“Incorrect Lift Theory: Equal Transit.”</span> 2021. <a href="https://www.grc.nasa.gov/WWW/k-12/VirtualAero/BottleRocket/airplane/wrong1.html">https://www.grc.nasa.gov/WWW/k-12/VirtualAero/BottleRocket/airplane/wrong1.html</a>.
+</div>
+<div id="ref-newton1687" class="csl-entry" role="listitem">
+Newton, Isaac. 1687. <em>Philosophiæ Naturalis Principia Mathematica</em>. Royal Society, London.
+</div>
+<div id="ref-mactutor_torricelli" class="csl-entry" role="listitem">
+O’Connor, J. J., and E. F. Robertson. 2024. <span>“Evangelista Torricelli.”</span> MacTutor, University of St Andrews. 2024. <a href="https://mathshistory.st-andrews.ac.uk/Biographies/Torricelli/">https://mathshistory.st-andrews.ac.uk/Biographies/Torricelli/</a>.
+</div>
+<div id="ref-usbr_hoover" class="csl-entry" role="listitem">
+U.S. Bureau of Reclamation. 2024. <span>“Hoover Dam.”</span> 2024. <a href="https://www.usbr.gov/lc/hooverdam/">https://www.usbr.gov/lc/hooverdam/</a>.
+</div>
+<div id="ref-vasamuseet" class="csl-entry" role="listitem">
+Vasa Museum. 2024. <span>“The Disaster.”</span> 2024. <a href="https://www.vasamuseet.se/en/vasa-history/disaster">https://www.vasamuseet.se/en/vasa-history/disaster</a>.
+</div>
+<div id="ref-vitruvius_morgan" class="csl-entry" role="listitem">
+Vitruvius. 1914. <span>“The Ten Books on Architecture (Trans. M. H. Morgan), Book I, Chapter 6.”</span> Harvard University Press / Project Gutenberg. 1914. <a href="https://www.gutenberg.org/ebooks/20239">https://www.gutenberg.org/ebooks/20239</a>.
+</div>
+<div id="ref-wiki_poiseuille" class="csl-entry" role="listitem">
+Wikipedia. 2025a. <span>“Hagen–Poiseuille Equation.”</span> 2025. <a href="https://en.wikipedia.org/wiki/Hagen%E2%80%93Poiseuille_equation">https://en.wikipedia.org/wiki/Hagen%E2%80%93Poiseuille_equation</a>.
+</div>
+<div id="ref-wiki_pascalbarrel" class="csl-entry" role="listitem">
+———. 2025b. <span>“Pascal’s Barrel.”</span> 2025. <a href="https://en.wikipedia.org/wiki/Pascal%27s_barrel">https://en.wikipedia.org/wiki/Pascal%27s_barrel</a>.
+</div>
+</div>
+</section>
+</section>
+
+</main> <!-- /main -->
+<script>
+// Margin notes, captions and small diagrams are placed beside the text they belong to.
+// Where two would overlap, this moves the lower one down until there is room.
+(function () {
+  function settle() {
+    // One margin column can hold several things for the same entry (equipment, references, a
+    // picture), so each is moved on its own.
+    var items = [];
+    document.querySelectorAll("main .column-margin").forEach(function (c) {
+      if (c.parentElement.closest(".column-margin")) return;
+      var kids = Array.prototype.slice.call(c.children);
+      items = items.concat(kids.length ? kids : [c]);
+    });
+    document.querySelectorAll("main .margin-caption, main aside").forEach(function (e) {
+      if (!e.closest(".column-margin")) items.push(e);
+    });
+    items = items.filter(function (e, i) { return items.indexOf(e) === i; });
+    items.forEach(function (e) { e.style.position = ""; e.style.top = ""; });
+    if (window.innerWidth < 992) return;
+    var boxes = items.map(function (e) {
+      var r = e.getBoundingClientRect(), pad = parseFloat(getComputedStyle(e).paddingTop) || 0;
+      return { e: e, top: r.top + window.scrollY + pad, height: Math.max(r.height, e.scrollHeight) - pad };
+    }).filter(function (b) { return b.height > 0; });
+    boxes.sort(function (a, b) { return a.top - b.top; });
+    var floor = -Infinity;
+    boxes.forEach(function (b) {
+      var shift = Math.max(0, floor - b.top);
+      if (shift > 1) { b.e.style.position = "relative"; b.e.style.top = shift + "px"; }
+      floor = b.top + shift + b.height + 10;
+    });
+  }
+  var wait;
+  function soon() { clearTimeout(wait); wait = setTimeout(settle, 100); }
+  window.addEventListener("load", settle);
+  window.addEventListener("resize", soon);
+  // pictures load as you scroll, and push things down when they arrive
+  document.addEventListener("load", function (e) { if (e.target.tagName === "IMG") soon(); }, true);
+  if (document.fonts && document.fonts.ready) document.fonts.ready.then(soon);
+})();
+</script>
+<script id="quarto-html-after-body" type="application/javascript">
+window.document.addEventListener("DOMContentLoaded", function (event) {
+  const toggleBodyColorMode = (bsSheetEl) => {
+    const mode = bsSheetEl.getAttribute("data-mode");
+    const bodyEl = window.document.querySelector("body");
+    if (mode === "dark") {
+      bodyEl.classList.add("quarto-dark");
+      bodyEl.classList.remove("quarto-light");
+    } else {
+      bodyEl.classList.add("quarto-light");
+      bodyEl.classList.remove("quarto-dark");
+    }
+  }
+  const toggleBodyColorPrimary = () => {
+    const bsSheetEl = window.document.querySelector("link#quarto-bootstrap");
+    if (bsSheetEl) {
+      toggleBodyColorMode(bsSheetEl);
+    }
+  }
+  toggleBodyColorPrimary();  
+  const disableStylesheet = (stylesheets) => {
+    for (let i=0; i < stylesheets.length; i++) {
+      const stylesheet = stylesheets[i];
+      stylesheet.rel = 'prefetch';
+    }
+  }
+  const enableStylesheet = (stylesheets) => {
+    for (let i=0; i < stylesheets.length; i++) {
+      const stylesheet = stylesheets[i];
+      stylesheet.rel = 'stylesheet';
+    }
+  }
+  const manageTransitions = (selector, allowTransitions) => {
+    const els = window.document.querySelectorAll(selector);
+    for (let i=0; i < els.length; i++) {
+      const el = els[i];
+      if (allowTransitions) {
+        el.classList.remove('notransition');
+      } else {
+        el.classList.add('notransition');
+      }
+    }
+  }
+  const toggleGiscusIfUsed = (isAlternate, darkModeDefault) => {
+    const baseTheme = document.querySelector('#giscus-base-theme')?.value ?? 'light';
+    const alternateTheme = document.querySelector('#giscus-alt-theme')?.value ?? 'dark';
+    let newTheme = '';
+    if(darkModeDefault) {
+      newTheme = isAlternate ? baseTheme : alternateTheme;
+    } else {
+      newTheme = isAlternate ? alternateTheme : baseTheme;
+    }
+    const changeGiscusTheme = () => {
+      // From: https://github.com/giscus/giscus/issues/336
+      const sendMessage = (message) => {
+        const iframe = document.querySelector('iframe.giscus-frame');
+        if (!iframe) return;
+        iframe.contentWindow.postMessage({ giscus: message }, 'https://giscus.app');
+      }
+      sendMessage({
+        setConfig: {
+          theme: newTheme
+        }
+      });
+    }
+    const isGiscussLoaded = window.document.querySelector('iframe.giscus-frame') !== null;
+    if (isGiscussLoaded) {
+      changeGiscusTheme();
+    }
+  }
+  const toggleColorMode = (alternate) => {
+    // Switch the stylesheets
+    const alternateStylesheets = window.document.querySelectorAll('link.quarto-color-scheme.quarto-color-alternate');
+    manageTransitions('#quarto-margin-sidebar .nav-link', false);
+    if (alternate) {
+      enableStylesheet(alternateStylesheets);
+      for (const sheetNode of alternateStylesheets) {
+        if (sheetNode.id === "quarto-bootstrap") {
+          toggleBodyColorMode(sheetNode);
+        }
+      }
+    } else {
+      disableStylesheet(alternateStylesheets);
+      toggleBodyColorPrimary();
+    }
+    manageTransitions('#quarto-margin-sidebar .nav-link', true);
+    // Switch the toggles
+    const toggles = window.document.querySelectorAll('.quarto-color-scheme-toggle');
+    for (let i=0; i < toggles.length; i++) {
+      const toggle = toggles[i];
+      if (toggle) {
+        if (alternate) {
+          toggle.classList.add("alternate");     
+        } else {
+          toggle.classList.remove("alternate");
+        }
+      }
+    }
+    // Hack to workaround the fact that safari doesn't
+    // properly recolor the scrollbar when toggling (#1455)
+    if (navigator.userAgent.indexOf('Safari') > 0 && navigator.userAgent.indexOf('Chrome') == -1) {
+      manageTransitions("body", false);
+      window.scrollTo(0, 1);
+      setTimeout(() => {
+        window.scrollTo(0, 0);
+        manageTransitions("body", true);
+      }, 40);  
+    }
+  }
+  const isFileUrl = () => { 
+    return window.location.protocol === 'file:';
+  }
+  const hasAlternateSentinel = () => {  
+    let styleSentinel = getColorSchemeSentinel();
+    if (styleSentinel !== null) {
+      return styleSentinel === "alternate";
+    } else {
+      return false;
+    }
+  }
+  const setStyleSentinel = (alternate) => {
+    const value = alternate ? "alternate" : "default";
+    if (!isFileUrl()) {
+      window.localStorage.setItem("quarto-color-scheme", value);
+    } else {
+      localAlternateSentinel = value;
+    }
+  }
+  const getColorSchemeSentinel = () => {
+    if (!isFileUrl()) {
+      const storageValue = window.localStorage.getItem("quarto-color-scheme");
+      return storageValue != null ? storageValue : localAlternateSentinel;
+    } else {
+      return localAlternateSentinel;
+    }
+  }
+  const darkModeDefault = false;
+  let localAlternateSentinel = darkModeDefault ? 'alternate' : 'default';
+  // Dark / light mode switch
+  window.quartoToggleColorScheme = () => {
+    // Read the current dark / light value 
+    let toAlternate = !hasAlternateSentinel();
+    toggleColorMode(toAlternate);
+    setStyleSentinel(toAlternate);
+    toggleGiscusIfUsed(toAlternate, darkModeDefault);
+  };
+  // Ensure there is a toggle, if there isn't float one in the top right
+  if (window.document.querySelector('.quarto-color-scheme-toggle') === null) {
+    const a = window.document.createElement('a');
+    a.classList.add('top-right');
+    a.classList.add('quarto-color-scheme-toggle');
+    a.href = "";
+    a.onclick = function() { try { window.quartoToggleColorScheme(); } catch {} return false; };
+    const i = window.document.createElement("i");
+    i.classList.add('bi');
+    a.appendChild(i);
+    window.document.body.appendChild(a);
+  }
+  // Switch to dark mode if need be
+  if (hasAlternateSentinel()) {
+    toggleColorMode(true);
+  } else {
+    toggleColorMode(false);
+  }
+  const icon = "";
+  const anchorJS = new window.AnchorJS();
+  anchorJS.options = {
+    placement: 'right',
+    icon: icon
+  };
+  anchorJS.add('.anchored');
+  const isCodeAnnotation = (el) => {
+    for (const clz of el.classList) {
+      if (clz.startsWith('code-annotation-')) {                     
+        return true;
+      }
+    }
+    return false;
+  }
+  const onCopySuccess = function(e) {
+    // button target
+    const button = e.trigger;
+    // don't keep focus
+    button.blur();
+    // flash "checked"
+    button.classList.add('code-copy-button-checked');
+    var currentTitle = button.getAttribute("title");
+    button.setAttribute("title", "Copied!");
+    let tooltip;
+    if (window.bootstrap) {
+      button.setAttribute("data-bs-toggle", "tooltip");
+      button.setAttribute("data-bs-placement", "left");
+      button.setAttribute("data-bs-title", "Copied!");
+      tooltip = new bootstrap.Tooltip(button, 
+        { trigger: "manual", 
+          customClass: "code-copy-button-tooltip",
+          offset: [0, -8]});
+      tooltip.show();    
+    }
+    setTimeout(function() {
+      if (tooltip) {
+        tooltip.hide();
+        button.removeAttribute("data-bs-title");
+        button.removeAttribute("data-bs-toggle");
+        button.removeAttribute("data-bs-placement");
+      }
+      button.setAttribute("title", currentTitle);
+      button.classList.remove('code-copy-button-checked');
+    }, 1000);
+    // clear code selection
+    e.clearSelection();
+  }
+  const getTextToCopy = function(trigger) {
+      const codeEl = trigger.previousElementSibling.cloneNode(true);
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+  }
+  const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+    text: getTextToCopy
+  });
+  clipboard.on('success', onCopySuccess);
+  if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+    const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+      text: getTextToCopy,
+      container: window.document.getElementById('quarto-embedded-source-code-modal')
+    });
+    clipboardModal.on('success', onCopySuccess);
+  }
+    var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+    var mailtoRegex = new RegExp(/^mailto:/);
+      var filterRegex = new RegExp("^(?:http:|https:)\/\/(?:www\.)?jrowing\.com\/");
+    var isInternal = (href) => {
+        return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+    }
+    // Inspect non-navigation links and adorn them if external
+ 	var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+    for (var i=0; i<links.length; i++) {
+      const link = links[i];
+      if (!isInternal(link.href)) {
+        // undo the damage that might have been done by quarto-nav.js in the case of
+        // links that we want to consider external
+        if (link.dataset.originalHref !== undefined) {
+          link.href = link.dataset.originalHref;
+        }
+          // target, if specified
+          link.setAttribute("target", "_blank");
+          if (link.getAttribute("rel") === null) {
+            link.setAttribute("rel", "noopener");
+          }
+      }
+    }
+  function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+    const config = {
+      allowHTML: true,
+      maxWidth: 500,
+      delay: 100,
+      arrow: false,
+      appendTo: function(el) {
+          return el.parentElement;
+      },
+      interactive: true,
+      interactiveBorder: 10,
+      theme: 'quarto',
+      placement: 'bottom-start',
+    };
+    if (contentFn) {
+      config.content = contentFn;
+    }
+    if (onTriggerFn) {
+      config.onTrigger = onTriggerFn;
+    }
+    if (onUntriggerFn) {
+      config.onUntrigger = onUntriggerFn;
+    }
+    window.tippy(el, config); 
+  }
+  const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+  for (var i=0; i<noterefs.length; i++) {
+    const ref = noterefs[i];
+    tippyHover(ref, function() {
+      // use id or data attribute instead here
+      let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+      try { href = new URL(href).hash; } catch {}
+      const id = href.replace(/^#\/?/, "");
+      const note = window.document.getElementById(id);
+      if (note) {
+        return note.innerHTML;
+      } else {
+        return "";
+      }
+    });
+  }
+  const xrefs = window.document.querySelectorAll('a.quarto-xref');
+  const processXRef = (id, note) => {
+    // Strip column container classes
+    const stripColumnClz = (el) => {
+      el.classList.remove("page-full", "page-columns");
+      if (el.children) {
+        for (const child of el.children) {
+          stripColumnClz(child);
+        }
+      }
+    }
+    stripColumnClz(note)
+    if (id === null || id.startsWith('sec-')) {
+      // Special case sections, only their first couple elements
+      const container = document.createElement("div");
+      if (note.children && note.children.length > 2) {
+        container.appendChild(note.children[0].cloneNode(true));
+        for (let i = 1; i < note.children.length; i++) {
+          const child = note.children[i];
+          if (child.tagName === "P" && child.innerText === "") {
+            continue;
+          } else {
+            container.appendChild(child.cloneNode(true));
+            break;
+          }
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(container);
+        }
+        return container.innerHTML
+      } else {
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        return note.innerHTML;
+      }
+    } else {
+      // Remove any anchor links if they are present
+      const anchorLink = note.querySelector('a.anchorjs-link');
+      if (anchorLink) {
+        anchorLink.remove();
+      }
+      if (window.Quarto?.typesetMath) {
+        window.Quarto.typesetMath(note);
+      }
+      if (note.classList.contains("callout")) {
+        return note.outerHTML;
+      } else {
+        return note.innerHTML;
+      }
+    }
+  }
+  for (var i=0; i<xrefs.length; i++) {
+    const xref = xrefs[i];
+    tippyHover(xref, undefined, function(instance) {
+      instance.disable();
+      let url = xref.getAttribute('href');
+      let hash = undefined; 
+      if (url.startsWith('#')) {
+        hash = url;
+      } else {
+        try { hash = new URL(url).hash; } catch {}
+      }
+      if (hash) {
+        const id = hash.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note !== null) {
+          try {
+            const html = processXRef(id, note.cloneNode(true));
+            instance.setContent(html);
+          } finally {
+            instance.enable();
+            instance.show();
+          }
+        } else {
+          // See if we can fetch this
+          fetch(url.split('#')[0])
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.getElementById(id);
+            if (note !== null) {
+              const html = processXRef(id, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      } else {
+        // See if we can fetch a full url (with no hash to target)
+        // This is a special case and we should probably do some content thinning / targeting
+        fetch(url)
+        .then(res => res.text())
+        .then(html => {
+          const parser = new DOMParser();
+          const htmlDoc = parser.parseFromString(html, "text/html");
+          const note = htmlDoc.querySelector('main.content');
+          if (note !== null) {
+            // This should only happen for chapter cross references
+            // (since there is no id in the URL)
+            // remove the first header
+            if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+              note.children[0].remove();
+            }
+            const html = processXRef(null, note);
+            instance.setContent(html);
+          } 
+        }).finally(() => {
+          instance.enable();
+          instance.show();
+        });
+      }
+    }, function(instance) {
+    });
+  }
+      let selectedAnnoteEl;
+      const selectorForAnnotation = ( cell, annotation) => {
+        let cellAttr = 'data-code-cell="' + cell + '"';
+        let lineAttr = 'data-code-annotation="' +  annotation + '"';
+        const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+        return selector;
+      }
+      const selectCodeLines = (annoteEl) => {
+        const doc = window.document;
+        const targetCell = annoteEl.getAttribute("data-target-cell");
+        const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+        const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+        const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+        const lineIds = lines.map((line) => {
+          return targetCell + "-" + line;
+        })
+        let top = null;
+        let height = null;
+        let parent = null;
+        if (lineIds.length > 0) {
+            //compute the position of the single el (top and bottom and make a div)
+            const el = window.document.getElementById(lineIds[0]);
+            top = el.offsetTop;
+            height = el.offsetHeight;
+            parent = el.parentElement.parentElement;
+          if (lineIds.length > 1) {
+            const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+            const bottom = lastEl.offsetTop + lastEl.offsetHeight;
+            height = bottom - top;
+          }
+          if (top !== null && height !== null && parent !== null) {
+            // cook up a div (if necessary) and position it 
+            let div = window.document.getElementById("code-annotation-line-highlight");
+            if (div === null) {
+              div = window.document.createElement("div");
+              div.setAttribute("id", "code-annotation-line-highlight");
+              div.style.position = 'absolute';
+              parent.appendChild(div);
+            }
+            div.style.top = top - 2 + "px";
+            div.style.height = height + 4 + "px";
+            div.style.left = 0;
+            let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+            if (gutterDiv === null) {
+              gutterDiv = window.document.createElement("div");
+              gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+              gutterDiv.style.position = 'absolute';
+              const codeCell = window.document.getElementById(targetCell);
+              const gutter = codeCell.querySelector('.code-annotation-gutter');
+              gutter.appendChild(gutterDiv);
+            }
+            gutterDiv.style.top = top - 2 + "px";
+            gutterDiv.style.height = height + 4 + "px";
+          }
+          selectedAnnoteEl = annoteEl;
+        }
+      };
+      const unselectCodeLines = () => {
+        const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+        elementsIds.forEach((elId) => {
+          const div = window.document.getElementById(elId);
+          if (div) {
+            div.remove();
+          }
+        });
+        selectedAnnoteEl = undefined;
+      };
+        // Handle positioning of the toggle
+    window.addEventListener(
+      "resize",
+      throttle(() => {
+        elRect = undefined;
+        if (selectedAnnoteEl) {
+          selectCodeLines(selectedAnnoteEl);
+        }
+      }, 10)
+    );
+    function throttle(fn, ms) {
+    let throttle = false;
+    let timer;
+      return (...args) => {
+        if(!throttle) { // first call gets through
+            fn.apply(this, args);
+            throttle = true;
+        } else { // all the others get throttled
+            if(timer) clearTimeout(timer); // cancel #2
+            timer = setTimeout(() => {
+              fn.apply(this, args);
+              timer = throttle = false;
+            }, ms);
+        }
+      };
+    }
+      // Attach click handler to the DT
+      const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+      for (const annoteDlNode of annoteDls) {
+        annoteDlNode.addEventListener('click', (event) => {
+          const clickedEl = event.target;
+          if (clickedEl !== selectedAnnoteEl) {
+            unselectCodeLines();
+            const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+            if (activeEl) {
+              activeEl.classList.remove('code-annotation-active');
+            }
+            selectCodeLines(clickedEl);
+            clickedEl.classList.add('code-annotation-active');
+          } else {
+            // Unselect the line
+            unselectCodeLines();
+            clickedEl.classList.remove('code-annotation-active');
+          }
+        });
+      }
+  const findCites = (el) => {
+    const parentEl = el.parentElement;
+    if (parentEl) {
+      const cites = parentEl.dataset.cites;
+      if (cites) {
+        return {
+          el,
+          cites: cites.split(' ')
+        };
+      } else {
+        return findCites(el.parentElement)
+      }
+    } else {
+      return undefined;
+    }
+  };
+  var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+  for (var i=0; i<bibliorefs.length; i++) {
+    const ref = bibliorefs[i];
+    const citeInfo = findCites(ref);
+    if (citeInfo) {
+      tippyHover(citeInfo.el, function() {
+        var popup = window.document.createElement('div');
+        citeInfo.cites.forEach(function(cite) {
+          var citeDiv = window.document.createElement('div');
+          citeDiv.classList.add('hanging-indent');
+          citeDiv.classList.add('csl-entry');
+          var biblioDiv = window.document.getElementById('ref-' + cite);
+          if (biblioDiv) {
+            citeDiv.innerHTML = biblioDiv.innerHTML;
+          }
+          popup.appendChild(citeDiv);
+        });
+        return popup.innerHTML;
+      });
+    }
+  }
+});
+</script>
+<nav class="page-navigation">
+  <div class="nav-page nav-page-previous">
+      <a href="./Elasticity.html" class="pagination-link" aria-label="Elasticity">
+        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text"><span class="chapter-number">12</span>&nbsp; <span class="chapter-title">Elasticity</span></span>
+      </a>          
+  </div>
+  <div class="nav-page nav-page-next">
+      <a href="./MiscMechanics.html" class="pagination-link" aria-label="Miscellaneous Mechanics">
+        <span class="nav-page-text"><span class="chapter-number">14</span>&nbsp; <span class="chapter-title">Miscellaneous Mechanics</span></span> <i class="bi bi-arrow-right-short"></i>
+      </a>
+  </div>
+</nav>
+</div> <!-- /content -->
+<footer class="footer">
+  <div class="nav-footer">
+    <div class="nav-footer-left">
+<p>© 2026 Joe Rowing · <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</a> · <a href="https://www.jrowing.com/">jrowing.com</a></p>
+</div>   
+    <div class="nav-footer-center">
+      &nbsp;
+    <div class="toc-actions d-sm-block d-md-none"><ul><li><a href="https://github.com/jrowing/PhysicsTeachingSourcebook/edit/main/Fluids.qmd" class="toc-action"><i class="bi bi-github"></i>Edit this page</a></li><li><a href="https://github.com/jrowing/PhysicsTeachingSourcebook/issues/new" class="toc-action"><i class="bi empty"></i>Report an issue</a></li></ul></div></div>
+    <div class="nav-footer-right">
+      <ul class="footer-items list-unstyled">
+    <li class="nav-item compact">
+    <a class="nav-link" href="https://github.com/jrowing">
+      <i class="bi bi-github" role="img">
+</i> 
+    </a>
+  </li>  
+    <li class="nav-item compact">
+    <a class="nav-link" href="https://bsky.app/profile/jrowing.com">
+      <i class="bi bi-megaphone" role="img">
+</i> 
+    </a>
+  </li>  
+    <li class="nav-item compact">
+    <a class="nav-link" href="https://www.jrowing.com">
+      <i class="bi bi-file-earmark" role="img">
+</i> 
+    </a>
+  </li>  
+</ul>
+    </div>
+  </div>
+</footer>
+
+
+
+
+<script src="site_libs/quarto-html/zenscroll-min.js"></script>
+</body></html>

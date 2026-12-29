@@ -10,7 +10,8 @@ book:
   title: "The Physics Teaching Sourcebook"
   subtitle: "Demonstrations, stories and practical ideas for physics teachers"
   author: "Joe Rowing"
-  date: "5/22/2025"
+  date: "2026-12-29"
+  date-format: "MMMM YYYY"
   downloads: [pdf]
   repo-url: https://github.com/jrowing/PhysicsTeachingSourcebook
   repo-actions: [edit, issue]
@@ -23,7 +24,7 @@ book:
     collapse-level: 1
   page-navigation: true
   page-footer:
-    left: "© 2025 Joe Rowing · [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) · [jrowing.com](https://www.jrowing.com/)"
+    left: "© 2026 Joe Rowing · [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) · [jrowing.com](https://www.jrowing.com/)"
     right:
       - icon: github
         href: https://github.com/jrowing
