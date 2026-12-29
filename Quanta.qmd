@@ -62,7 +62,7 @@ It's neither, quite. "Wave" and "particle" are words for things we can see and t
 
 ### Demos to start with
 
-[*Flight of stairs and the quantum theory*][Flight of stairs and the quantum theory], [*Hills and pits in the photoelectric effect*][Hills and pits in the photoelectric effect] and [*Glow-in-the-dark photons*][Glow-in-the-dark photons].
+[*A rubber-band Bohr atom*][A rubber-band Bohr atom], [*Hills and pits in the photoelectric effect*][Hills and pits in the photoelectric effect] and [*Glow-in-the-dark photons*][Glow-in-the-dark photons].
 
 [*AI has been used to help make this a readable and sensible summary for non-specialists.*]{.plain-terms-note}
 :::
@@ -215,12 +215,6 @@ In June 1925 Werner Heisenberg was suffering from hay fever so badly that he lef
 
 ## Practical work and Demos
 
-### Flight of stairs and the quantum theory
-
-One of the basic results of quantum theory is that only certain energies are allowed. Because the Planck constant is so tiny, we don't usually notice. Think of a man and an ant walking down a flight of stairs. To the man the steps are so small compared with him that he seems to go smoothly down: classical physics. To the ant every step is a big drop: quantum physics. It all depends on your scale.
-
-**Adapted from:** [@gibbs1999].
-
 ### Milk from a tap or by the carton
 
 An analogy for the photoelectric effect. Someone needs exactly a pint of milk. Option one is a tap: milk starts flowing the moment it's turned on, and if the flow is slow it may take ages to fill the jug, but something always arrives straight away. That's the classical wave picture of light delivering energy continuously. Option two is a conveyor belt of pint cartons: you might get one at once or have to wait, but when one comes, you get the whole pint in one go. That's the photon picture. Ask: which picture explains why photoelectrons appear instantly, even in very dim light?
@@ -256,12 +250,6 @@ KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star
 :::
 ::::::
 :::::::
-
-### When the quantum theory becomes effective
-
-When would quantum effects show up in everyday life? Only if the Planck constant were very much bigger: around 1 J s. Imagine a footballer shooting at a goal behind a defensive wall with gaps in it. Normally he could hit any part of the goal by moving to a different position. But if he found there were some places the ball could never reach, wherever he stood, he'd have entered the world of quantum football: the ball would be diffracting through the gaps in the wall.
-
-**Adapted from:** [@gibbs1999].
 
 ### Hearing photons arrive
 
@@ -309,26 +297,17 @@ KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star
 ::::::
 :::::::
 
-### Quantum rainfall
+### A rubber-band Bohr atom
 
-Imagine walking through a shower of rain. At the end of your walk you'll be wet, but the water didn't all arrive at once. The raindrops hit you one at a time, at random, and you couldn't have predicted when the next one would land.
-
-The raindrops are the quanta. Getting wet overall is what classical physics describes.
-
-**Adapted from:** [@gibbs1999].
-
-### Standing waves round an orbit
-
-In the de Broglie picture of the Bohr atom, an electron's wave has to fit round its orbit a whole number of times: $2\pi r = n\lambda$, where $r$ is the radius of the orbit, $\lambda$ the electron's wavelength and $n$ a whole number.
+De Broglie's idea was that an electron's wave has to join up with itself round the orbit, so only certain orbits are allowed: $2\pi r = n\lambda$.
 
 ![Only a whole number of wavelengths joins up.](images/orbit-waves.png){fig-align="center" width="65%" fig-alt="Two circles with waves round them: five wavelengths join up, four and a half do not."}
 
-(a) To model this, fix a circular loop of stiff wire, 15–20 cm across, to the top of a vibration generator. Slowly raise the frequency: at certain frequencies the loop settles into a standing wave with a whole number of wavelengths round its circumference, and in between it barely moves. A set of loops of different sizes side by side is very striking.
+To see waves that join up, make a loop about 60 cm across from a wide rubber band or a strip of dressmaker's elastic. Hold it out flat in a circle with six or eight small rubber bands tied to a ring of clamp stands. Fix a vibration generator to one point and raise the frequency slowly. Most of the time the loop just trembles. At certain frequencies it settles into a clear pattern, with two, three, four or more whole waves round the circle. Light it with a strobe to make them stand still.
 
-(b) To show that wavelength depends on the medium, join a light cord to a heavy cord, fix one end to a stand and the other to a vibration generator. Both cords carry standing waves at the same frequency, but the wavelengths differ, because waves travel at different speeds in them.
+Ask what happens if you try for two and a half waves. The wave comes back out of step with itself and cancels, so you never see it. That's the reason that the energy levels are separate steps. Do tell students that it's a stepping stone: real electron orbitals are three-dimensional clouds, not wiggly circles.
 
-
-**Adapted from:** [@gibbs1999].
+**Adapted from:** [@graf2009].
 
 ::::::: {.callout-note collapse="true"}
 ## Practical Info:
@@ -337,15 +316,11 @@ In the de Broglie picture of the Bohr atom, an electron's wave has to fit round 
 ::: {.column width="45%"}
 **Equipment**
 
--   Vibration generator
-
--   Loop of stiff wire
-
--   Signal generator
-
--   Retort stands
-
--   Pieces of cord
+-   Vibration generator and signal generator
+-   Long strip of wide elastic or a very large rubber band
+-   Small rubber bands
+-   Several clamp stands
+-   Strobe (optional)
 
 :::
 
@@ -376,20 +351,6 @@ The brightness of a light source depends on how many photons it gives out each s
 Each photon has a tiny energy, so a 100 W lamp gives out roughly $10^{20}$ photons every second. We don't feel them hitting us, but the pressure of sunlight on the dust from a comet is enough to push the dust out into a tail pointing away from the Sun. Solar sails use the same idea.
 
 ![An electron falling between energy levels emits a photon. A small energy drop gives low frequency radiation; a large drop gives high frequency radiation.](images/energy-levels-photons.png){#fig-energy-level-photons fig-alt="Energy level diagram: a short arrow from the upper level to a middle level emits a long-wavelength photon labelled low frequency; a long arrow from the upper to the lower level emits a short-wavelength photon labelled high frequency." width="80%"}
-
-**Adapted from:** [@gibbs1999].
-
-### Quantum space
-
-Some physicists think that at very small scales space itself might be "grainy". The size of the grains would be the Planck length.
-
-It's the scale at which our ideas about gravity and spacetime are expected to break down and quantum effects take over. It's worked out from the fundamental constants:
-
-$$\text{Planck length} = \sqrt{\frac{G\hbar}{c^3}} = \sqrt{\frac{Gh}{2\pi c^3}} \approx 1.6 \times 10^{-35}\ \text{m}$$
-
-where $G$ is the gravitational constant, $h$ the Planck constant and $c$ the speed of light.
-
-We're unlikely ever to see this graininess directly, but it might show up as tiny differences in the arrival times of high-energy gamma rays from bursts billions of light years away.
 
 **Adapted from:** [@gibbs1999].
 
@@ -471,18 +432,6 @@ KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star
 ::::::
 :::::::
 
-### Floating in mid air
-
-The allowed energy levels in an atom are like the levels you can stand on in a room: the floor, a chair, a table. If you saw someone apparently floating in mid-air, you'd look for the wires. Nobody stays in between levels, any more than an electron does.
-
-**Adapted from:** [@gibbs1999].
-
-### Energy levels and the escalator
-
-The top steps of an escalator, as they flatten out, are like the energy levels in a hydrogen atom: they get closer and closer together as you approach the top, just as the levels get closer together as you approach ionisation. (It works best if the escalator is switched off.)
-
-**Adapted from:** [@gibbs1999].
-
 ### Hills and pits in the photoelectric effect
 
 Free electrons in a metal are held in a sort of energy pit, like people in a glass-sided hole: they can't get out unless they jump out in one go. They can't jump halfway, hang in mid-air, and wait for another burst of energy.
@@ -496,16 +445,6 @@ It's the same in the photoelectric effect: an electron needs enough energy from 
 ### The diode and the depletion layer
 
 A crowd of children in a playground makes a model of a p-n junction. At first they're packed tightly together, with everyone in a red bib in one half and everyone in a blue bib in the other. The interesting things only happen near the line between them: there's some mixing across it, which eventually stops any more movement, and children far from the line aren't affected at all. That's what happens to electrons and holes near the junction between n-type and p-type semiconductor.
-
-**Adapted from:** [@gibbs1999].
-
-### Photoelectric effect
-
-In the photoelectric effect, photons hit a surface and knock electrons out. If the frequency is high enough, the electrons come out instantly, however dim the light.
-
-Professor Russell Stannard came up with a lovely model of this for an Open University programme, using a coconut shy. Throw a ping-pong ball at a coconut: nothing happens, because the ball hasn't got enough energy. Throw a whole bowlful of ping-pong balls: still nothing. In the programme, a single bullet then knocked the coconut off at once. The ping-pong balls are low-energy infrared photons, and the bullet is a high-energy ultraviolet photon. These days I'd use a billiard ball.
-
-If you can find the original programme, it's worth watching closely: they had a lot of trouble setting it up. See if students can spot where the model breaks down.
 
 **Adapted from:** [@gibbs1999].
 
@@ -564,14 +503,6 @@ KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star
 
 **Idea from:** Wilhelm Hallwachs's experiment with a charged zinc plate (1888).
 
-### Whales and X ray spectra
-
-Have you ever noticed that the X-ray spectrum of a metal looks like a whale spouting several jets of water?
-
-It's not physics, but it might help students remember the shape: a smooth continuous curve with sharp spikes of the characteristic lines on top.
-
-**Adapted from:** [@gibbs1999].
-
 ### Maltese cross
 
 ![A Maltese cross tube, off and on. *D-Kuru, CC BY-SA 3.0 Austria.*](images/stories/maltese-cross.jpg){.story-picture width="45%" margin-width="50%"}
@@ -617,14 +548,18 @@ KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star
 
 **See also:** [@uw_demos7, 7B35.40: Crooke's Tube with Maltese Cross].
 
-### A hot wire discharges an electroscope
+### Electrons boiling off a wire
 
-Clamp a length of resistance wire horizontally, about a millimetre above the cap of a gold-leaf electroscope, and charge the electroscope with a rubbed polythene rod. Pass a large current (around 4 A) through the wire, keeping it taut as it heats so it doesn't sag onto the cap. As the wire glows, the electroscope discharges. Repeat with the electroscope charged positively: it discharges again.
+Edison noticed in the 1880s that something was escaping from the hot filaments in his lamps. You can catch it with an electroscope. Fix a loop of resistance wire a few millimetres above the cap of a charged gold-leaf electroscope, without touching it, and connect the wire to a low-voltage supply.
+
+Turn the current up slowly in a darkened room. While the wire is merely hot, nothing happens. As it reaches bright red, the leaf starts to fall, and by orange it collapses. Turn the current down, charge the electroscope again, and it holds its charge. Do it once with a positive charge and once with a negative one, and compare how bright the wire has to be each time.
+
+In a vacuum only electrons come off, which is how the electron gun in an old television worked. In air it's messier.
 
 **Theory:** the hot wire gives off electrons (thermionic emission) and ionises the air nearby, so charged particles of both signs are available to neutralise the cap, whichever way it was charged.
 
 
-**Adapted from:** [@gibbs1999].
+**Adapted from:** [@sutton1938, demonstration A-77].
 
 ::::::: {.callout-note collapse="true"}
 ## Practical Info:
@@ -633,13 +568,10 @@ Clamp a length of resistance wire horizontally, about a millimetre above the cap
 ::: {.column width="45%"}
 **Equipment**
 
--   Gold leaf electroscope and means of charging it ('polythene rod and duster)
-
--   Length of resistance wire
-
--   Low voltage power supply (0-5A)
-
--   Two retort stands, bosses and clamps
+-   Gold-leaf electroscope and a way to charge it
+-   Loop of resistance wire
+-   Low-voltage supply, 0–5 A
+-   Two clamp stands with insulating clamps
 
 :::
 
@@ -660,14 +592,6 @@ KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star
 :::
 ::::::
 :::::::
-
-### Fish and thermionic emission
-
-A pond full of fish is a good model of what happens at the surface of the hot cathode in a thermionic tube. Every now and then a fish jumps out of the water and falls back in. All the time some are leaving and some are falling back: a dynamic equilibrium. In the same way, in a hot metal, some electrons get enough energy to leave the surface briefly before falling back.
-
-The fish are all identical, so you can't tell which one is in the air and which in the water. Lowering a worm over the water is like the attraction of the anode, and a shark in the pond, making the fish swim more frantically, is like heating the cathode!
-
-**Adapted from:** [@gibbs1999].
 
 ### Planck's constant from LEDs
 

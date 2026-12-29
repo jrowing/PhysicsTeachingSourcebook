@@ -271,16 +271,17 @@ KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star
 ::::::
 :::::::
 
-### Weighing the force between two magnets
+### How fast does the force between magnets fade?
 
-Put a ring magnet on an electronic balance, protected by a small block of wood so the magnet isn't right on the pan, and zero the balance. Bring a second ring magnet down towards it from above, held on a vertical rod (a pencil or glass rod through the holes keeps them lined up), with like poles facing. The reading rises as the magnets repel; turn the top magnet over and it falls as they attract.
+Students expect magnets to follow the inverse square law, because everything else seems to. Let them test it. Stand one small disc magnet on a wooden block on a top-pan balance (the block keeps the magnet away from the balance's own works) and zero the reading. Hold a second magnet above it, like poles facing, on a non-magnetic stand. The balance now shows the push between them.
 
 ![The balance reads the extra push on the lower magnet.](images/magnets-on-balance.png){fig-align="center" width="43%" fig-alt="A ring magnet on a wooden block on a balance, with a second ring magnet held above it on a rod, like poles facing."}
 
-The balance measures the force on the bottom magnet. Newton's third law says the top magnet feels a force of exactly the same size in the opposite direction; hang the top magnet from a force meter to check. Plot the change in reading against separation to see how steeply the force falls off.
+Set the gap with a stack of plastic or card spacers and measure at 10, 15, 20, 30 and 40 mm. Plot $\log F$ against $\log d$. Once the gap is several times bigger than the magnets, the gradient heads towards −4, not −2: double the distance and the force drops to about a sixteenth. Each magnet has two poles close together, and from far away their effects nearly cancel. The inverse square law only applies to a single pole, which is why older books used long bar magnets and measured close to one end.
 
+Finally, support the upper magnet with a force meter instead of a clamp. The meter and the balance always change by the same amount: Newton's third law, with numbers.
 
-**Adapted from:** [@gibbs1999].
+**Adapted from:** [@gayetsky2007]. **See also:** [@sutton1938, demonstration E-86].
 
 ::::::: {.callout-note collapse="true"}
 ## Practical Info:
@@ -289,11 +290,13 @@ The balance measures the force on the bottom magnet. Newton's third law says the
 ::: {.column width="45%"}
 **Equipment**
 
--   Magnets
-
--   Suitable holder such as glass rods mounted vertically in a wooden block
-
--   Top pan balance
+-   Two small disc magnets
+-   Top-pan balance
+-   Wooden block
+-   Clamp stand (non-magnetic boss and clamp)
+-   Plastic or card spacers
+-   Ruler
+-   Force meter
 
 :::
 
@@ -314,12 +317,6 @@ KS5: {{< fa star >}}
 :::
 ::::::
 :::::::
-
-### Glass rods to hold floating magnets
-
-Glass rods standing upright in a wooden base are a good way to hold ring magnets for levitation experiments. They're not magnetic, and there's very little friction.
-
-**Adapted from:** [@gibbs1999].
 
 ### Three ways to see a magnetic field
 
@@ -454,12 +451,6 @@ KS5: {{< fa star >}}
 
 **Idea from:** [@henly2006, note by Auty].
 
-### Magnetic field and credit cards
-
-Keep credit cards, hotel key cards and other magnetic-stripe cards away from magnets: even the small magnetic fasteners on bags, wallets and pockets can scramble the information on the stripe.
-
-**Adapted from:** [@gibbs1999].
-
 ### Heating iron until it stops being magnetic
 
 Rest an iron rod across a tripod and let a small magnet cling to one end of it. Heat the middle of the rod strongly with a Bunsen. When the rod reaches a dull red heat (around 770 °C, the Curie temperature of iron), the magnet suddenly falls off: the iron is no longer ferromagnetic. Let it cool and it becomes magnetic again.
@@ -545,96 +536,6 @@ Then take the bottom magnet away and hang masses from the end of the blade to be
 **Age range / Keystage**
 
 KS3: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
-
-KS4: {{< fa star >}}
-
-KS5: {{< fa star >}}
-
-
-:::
-::::::
-:::::::
-
-### A magnetic puppet theatre
-
-For younger students, build a theatre whose stage is a thin sheet of card or plywood. Each character stands on a base with a thin piece of steel in it, and is moved about from underneath the stage by a magnet on the end of a stick. Students can test how strong a magnet they need for different thicknesses and materials of stage, which sneaks in a fair test, and then write and perform the play.
-
-
-**Adapted from:** [@gibbs1999].
-
-::::::: {.callout-note collapse="true"}
-## Practical Info:
-
-:::::: columns
-::: {.column width="45%"}
-**Equipment**
-
--   Small disc magnets
-
--   Steel plates (diameter about 1 cm)
-
--   Cardboard
-
--   Dowel rod
-
-:::
-
-::: {.column width="10%"}
-<!-- empty column to create gap -->
-:::
-
-::: {.column width="45%"}
-**Age range / Keystage**
-
-KS3: {{< fa star >}}
-
-KS4: {{< fa star >}}
-
-KS5: {{< fa star >}}
-
-
-:::
-::::::
-:::::::
-
-### Magnetic fishing
-
-An old favourite for introducing magnetism to young children. Cut fish shapes out of card, write a score on each, and slide a steel paper clip onto its nose. Put them in a bucket or a tray and fish for them with a small magnet tied to a string on the end of a short stick. Extend it by adding a few "fish" with aluminium or brass fasteners that can't be caught, and ask why.
-
-
-**Adapted from:** [@gibbs1999].
-
-::::::: {.callout-note collapse="true"}
-## Practical Info:
-
-:::::: columns
-::: {.column width="45%"}
-**Equipment**
-
--   Cardboard
-
--   Thread
-
--   Dowel rod
-
--   Paper clips
-
--   Bucket
-
--   Scissors
-
--   Small magnets (not too strong)
-
-:::
-
-::: {.column width="10%"}
-<!-- empty column to create gap -->
-:::
-
-::: {.column width="45%"}
-**Age range / Keystage**
-
-KS3: {{< fa star >}}
 
 KS4: {{< fa star >}}
 
@@ -1532,13 +1433,15 @@ KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star
 ::::::
 :::::::
 
-### A magnet bouncing in a coil
+### Induction from a bobbing magnet
 
-Hang a magnet on a spring so that it bobs up and down in and out of a coil, and connect the coil to an oscilloscope or a data logger. Watch the shape of the induced p.d. and compare its sign with the direction the magnet is moving at each moment.
+This gives you a voltage trace that you can compare point by point with a motion that students already understand. Hang a strong bar magnet from a spring so that, at rest, one end sits level with the middle of a coil. Connect the coil to a data logger, pull the magnet down a few centimetres and let go. If you put a motion sensor underneath as well, you get position and voltage on the same screen.
 
 ![The induced p.d. is a quarter of a cycle out of step with the position.](images/magnet-bouncing-in-coil.png){fig-align="center" width="88%" fig-alt="A magnet on a spring bounces in a coil connected to a screen, which shows graphs of its position and of the induced p.d."}
 
-The induced p.d. depends on how fast the flux is changing, so the trace shows the magnet's velocity: largest as it passes through the middle of its swing and zero at the turning points, a quarter of a cycle out of step with its position. Ask students whether the oscillation will die away faster with the coil connected to a low resistance than with it open-circuit, and then try it.
+Start with small swings, so that the pole stays inside the coil. The voltage is then nearly zero when the magnet stops at the top and bottom, and largest when it rushes through the middle. It follows the magnet's speed, not its position. Bigger swings carry the pole out through the ends of the coil, the trace grows extra bumps, and explaining them is a good challenge for a strong group.
+
+Now join the ends of the coil with a piece of wire and start it again. The swings die away sooner, because the induced current takes energy from the magnet.
 
 ::: {.content-visible when-profile="plain"}
 :::: {.callout-tip .plain-terms collapse="true" icon="false"}
@@ -1557,7 +1460,7 @@ The induced p.d. depends on how fast the flux is changing, so the trace shows th
 :::
 
 
-**Adapted from:** [@gibbs1999].
+**Adapted from:** [@fredrickson1972].
 
 ::::::: {.callout-note collapse="true"}
 ## Practical Info:
@@ -1566,16 +1469,12 @@ The induced p.d. depends on how fast the flux is changing, so the trace shows th
 ::: {.column width="45%"}
 **Equipment**
 
--   Retort stand, boss and clamp
-
--   Magnet
-
--   Helical spring
-
--   600 turn coil
-
--   Oscilloscope
-
+-   Clamp stand
+-   Strong bar magnet
+-   Spring
+-   Coil, 600 turns or more
+-   Data logger with voltage sensor, or oscilloscope
+-   Motion sensor (optional)
 -   Leads
 
 :::
@@ -1670,33 +1569,6 @@ KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star
 :::::::
 
 **Idea from:** Elihu Thomson's jumping ring (1887). **See also:** [@harvard_jumping_ring].
-
-### Electromagnetic induction analogy
-
-A useful analogy for the e.m.f. produced when a wire cuts through a magnetic field. Think of a combine harvester cutting corn. It cuts most stalks when it moves at right angles to them, and none if it moves along them. In the same way, a wire moving at right angles to the field cuts the most field lines and generates the biggest e.m.f.
-
-**Theory:**
-
-The e.m.f. generated is $\varepsilon = BLv\sin\theta$, where $B$ is the flux density, $L$ the length of the wire, $v$ its velocity and $\theta$ the angle between the motion and the field.
-
-::: {.content-visible when-profile="plain"}
-:::: {.callout-tip .plain-terms collapse="true" icon="false"}
-## In plain terms
-
-**The idea.** A wire makes a voltage when it cuts across magnetic field lines. Moving straight across the field cuts the most lines and makes the biggest voltage; moving along the field cuts none and makes nothing.
-
-**Watch out for.** Students think any movement near a magnet makes electricity. The wire has to cut across the field.
-
-**Teaching it.** Use the combine harvester picture, then move a wire through a magnet in different directions with a sensitive meter attached.
-
-**Some numbers.** A 10 cm wire moving at 1 m/s at right angles to a 0.1 T field makes $BLv = 0.1 \times 0.1 \times 1 = 10$ mV.
-
-[*AI has been used to help make this a readable and sensible summary for non-specialists.*]{.plain-terms-note}
-::::
-:::
-
-**Adapted from:** [@gibbs1999].
-
 
 ### Measuring thickness with a transformer
 
@@ -2061,53 +1933,15 @@ KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star
 ::::::
 :::::::
 
-### A Victorian electric-shock machine
+### A wire tuned to the mains
 
-![A magneto-electric machine 'for nervous diseases', with its two handles. *Wellcome Collection, CC BY 4.0.*](images/stories/shock-machine.jpg){.story-picture width="45%" margin-width="50%"}
-
-Nineteenth-century "medical" shock machines, sold to treat almost anything (some lids carry a long list of ailments and alarming electrode positions), still turn up in antique shops, and there's one in Oxford's History of Science Museum. Inside is a coil turned by a handle near the poles of a horseshoe magnet, connected to two brass handles: a simple a.c. generator. It's a lovely object for discussing induction and the history of quack medicine.
-
-**Safety:** if you have one, show it, but don't let anyone hold the electrodes while it's turned.
-
-
-**Adapted from:** [@gibbs1999].
-
-::::::: {.callout-note collapse="true"}
-## Practical Info:
-
-:::::: columns
-::: {.column width="45%"}
-**Equipment**
-
--   An antique shock machine, or a picture of one
-
-:::
-
-::: {.column width="10%"}
-<!-- empty column to create gap -->
-:::
-
-::: {.column width="45%"}
-**Age range / Keystage**
-
-KS3: {{< fa star >}}
-
-KS4: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
-
-KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
-
-
-:::
-::::::
-:::::::
-
-### Measuring the mains frequency with a vibrating wire
-
-Tune a wire to the mains, as you would tune a guitar string. Stretch thin wire along the bench over two wedge-shaped bridges, 30 to 50 cm apart, with one end anchored and the other hanging over a pulley with 200 to 500 g on it. Straddle its midpoint with a strong U-magnet, and feed it about 4 A from a low-voltage a.c. supply.
+A sonometer wire can be tuned to a note nobody is playing. Stretch a brass or copper wire horizontally over two bridges, with weights over a pulley to set the tension, and put a strong U-shaped magnet round it so that the field cuts across the wire. Pass a few amps of low-voltage a.c. through it. The wire is pushed up and then down 50 times a second (60 in some countries).
 
 ![At the right tension, the wire swings widely.](images/mains-wire-resonance.png){fig-align="center" width="79%" fig-alt="A wire stretched over two bridges and a pulley carries alternating current between the poles of a magnet and vibrates in one loop."}
 
-The magnetic force on the wire flips direction with every half-cycle, so the wire is driven at exactly the supply frequency. Most tensions give only a faint buzz. Add masses, or slide a bridge, until the wire suddenly swings in one wide loop. It is now in resonance, so its natural frequency equals that of the mains, and you can calculate it.
+At first it only shivers. Move a bridge or add a weight, a little at a time, until the wire opens out into a broad blur. Its own natural frequency now matches the supply, and you can work the supply frequency out from the length, the tension and the mass per metre. A strobe, or a phone filming in slow motion, freezes the shape.
+
+If you ever get the chance to see it with a long resistance wire and a bigger current, the wire swings in several loops and glows red only at the nodes. The moving parts are cooled by the air. The still parts aren't.
 
 **Theory:** a stretched wire of length $l$, tension $T$ and mass per unit length $\mu$ has fundamental frequency $$f = \frac{1}{2l}\sqrt{\frac{T}{\mu}}.$$
 
@@ -2136,21 +1970,14 @@ The magnetic force on the wire flips direction with every half-cycle, so the wir
 ::: {.column width="45%"}
 **Equipment**
 
--   Large magnet (Field strength = 0.2 T)
-
--   Wire
-
--   G clamp
-
+-   Strong U-shaped magnet
+-   Thin brass or copper wire
+-   G-clamp
 -   Bench pulley
-
--   Set of IOOg slotted masses
-
--   Ruler
-
--   Two glass prisms
-
--   Low voltage ac Power supply
+-   Slotted masses, 100 g
+-   Metre ruler
+-   Two wooden bridges
+-   Low-voltage a.c. supply
 
 :::
 
@@ -2172,7 +1999,7 @@ KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star
 ::::::
 :::::::
 
-**Adapted from:** [@gibbs1999].
+**Adapted from:** [@sutton1938, demonstration E-140]. **See also:** [@sutton1938, demonstration S-37].
 
 ### Eddy-current braking on an air track
 

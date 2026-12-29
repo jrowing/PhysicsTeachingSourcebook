@@ -217,14 +217,15 @@ Divers and tunnel workers who came up too fast from working under high pressure 
 
 ## Practical work and Demos
 
-### A giant air thermometer
+### Galileo's air thermometer
 
-Pour coloured water into a large round-bottomed flask until it's about a third full. Push a long glass tube (1.5 m or more) through a rubber bung so that a short length sticks out below, and fit the bung firmly so the end of the tube dips under the water. Now cup your hands round the flask. The air above the water warms and expands, pushing water a surprisingly long way up the tube.
+Galileo's first thermometer had no scale and no mercury, just trapped air. Fit a 250 ml flask with a bung and a long glass tube. Hold it upside down with the end of the tube in a beaker of coloured water, and warm the flask with your hands or a hair dryer until a few bubbles escape. Clamp it there. As the air cools, it shrinks and the water climbs part of the way up the tube.
 
-Hands alone usually give a big rise, so students can compete to see whose hands are warmest. Calibrate the tube against a thermometer and it becomes a working, very sensitive air thermometer, much like the ones Galileo's contemporaries built.
+Now it's a thermometer, and it works back to front: the hotter it gets, the *lower* the water stands. Put a hand on the flask and the level sinks at once. Put a cold cloth on it and the level rises. Tape a strip of card behind the tube and let the class make up their own scale.
 
+Leave it set up for a week and take readings at the same time each day next to an ordinary thermometer. They won't always agree. The beaker is open to the air, so a change in atmospheric pressure moves the water as well. Galileo's instrument was half thermometer, half barometer, and it took decades for anyone to untangle the two.
 
-**Adapted from:** [@gibbs1999].
+**Adapted from:** [@sutton1938, demonstration H-3].
 
 ::::::: {.callout-note collapse="true"}
 ## Practical Info:
@@ -233,11 +234,12 @@ Hands alone usually give a big rise, so students can compete to see whose hands 
 ::: {.column width="45%"}
 **Equipment**
 
--   Large round bottomed flask
-
--   Bunsen burner
-
--   Large bore capillary tube (to make the expansion easily visible)
+-   250 ml round-bottomed flask
+-   Bung with a long glass tube
+-   Beaker of coloured water
+-   Clamp stand
+-   Card for a scale
+-   Hair dryer (optional)
 
 :::
 

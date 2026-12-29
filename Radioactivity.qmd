@@ -456,13 +456,13 @@ $$ Finally, plot $\ln N$ against the number of throws: a straight line with grad
 
 **Idea from:** [@berry1987, ("Simulating radioactive decay with dice")]; [@tu_19_14_radioactive_decay_a_simul].
 
-### Modelling a parent and daughter
+### A waterfall of decays
 
-What if the thing you've decayed into is itself radioactive? Both earlier models can show it.
+Most radioactive nuclei don't decay straight into something stable. They're one step in a long chain. Model the chain with three or four plastic bottles, cut open at the top and stacked in a staircase, so that each drips through a hole in its base into the one below. Give the holes different sizes.
 
-**With dice.** Start with several hundred six-sided dice as the parent. Each throw, swap every six for a ten-sided die: that's the daughter. Throw the daughters as well, and remove any that show a ten. Record both populations. To model different half-lives, change the number of faces that count as a decay.
+Keep the top bottle full from a tap. It stands for a parent with a very long half-life, such as uranium. The levels below rise and then settle, each at a different height, though the same amount of water flows through all of them every second. The bottle with the big hole ends up nearly empty and the one with the small hole nearly full. In uranium ore it's the same: short-lived daughters are always there, but only in tiny amounts, because they decay almost as fast as they arrive.
 
-**With water.** Mount the first draining tube above a second one, so that it empties into it, and give the second a narrower outlet. The upper level only ever falls. The lower level climbs at first, reaches a peak, and then follows it down.
+Now turn off the tap and let the top bottle drain. The next level climbs for a while, reaches a peak, and then follows the parent down. Groups without a sink can play it with dice: 200 'parents' that decay on a six, turning into counters that decay on a five or a six. Plot both populations on the same axes.
 
 **Theory:** for a daughter B formed from parent A, $$
 \frac{dN_B}{dt} = \lambda_A N_A - \lambda_B N_B, \qquad N_A = N_0 e^{-\lambda_A t},
@@ -493,9 +493,11 @@ $$ At the peak, daughters are being made exactly as fast as they decay.
 ::: {.column width="45%"}
 **Equipment**
 
--   A large number of six sided and ten-sided dice
-
--   Two versions of the apparatus for experiment four with exit tubes of different diameters!
+-   Three or four large plastic bottles, cut open
+-   Drill or hot nail, to make holes of different sizes
+-   Shelf or stand to stack them
+-   Tap, tubing and a tray
+-   Dice and counters (optional)
 
 :::
 
@@ -543,7 +545,7 @@ Check your own country's regulations and your school's local rules first. These 
 
 In the UK, the definitive guide is CLEAPSS guide L93, *Managing Ionising Radiations and Radioactive Substances in Schools*.
 
-**Adapted from:** [@gibbs1999].
+**Adapted from:** [@sutton1938, demonstration A-115].
 
 ### Radioactive salt
 

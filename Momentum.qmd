@@ -807,14 +807,6 @@ KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star
 ::::::
 :::::::
 
-### Stopping escalators and bending your knees
-
-Most people have stepped onto an escalator that turned out to be switched off, or missed the bottom step of a staircase in the dark. You expect some give and there isn't any, so your momentum changes in a very short time and you get a nasty jolt through your back.
-
-It's a good way to explain why you should always bend your knees when you land from a jump, and why you can't jump at all without bending them first. In both cases you need time to give yourself the impulse ($F \times t$). For a given change of momentum, a short time means a large force.
-
-**Adapted from:** [@gibbs1999].
-
 ### Why cars are designed to crumple
 
 Crash-test organisations publish plenty of slow-motion footage, and a minute of it does more than a page of explanation. Ask students to watch what crumples and what doesn't. The front of the car folds up progressively; the passenger cell keeps its shape. The car has to lose the same momentum whatever happens, so the crumple zone's job is to make that happen over a longer time (and distance), which lowers the force on the people inside.
@@ -854,14 +846,15 @@ KS5: {{< fa star >}} {{< fa star >}}
 ::::::
 :::::::
 
-### Marbles in a groove
+### A Newton's cradle on the bench
 
-A good first look at collisions with younger classes, before any equations. Give each pair a grooved ruler (or a length of curtain track) and three or four identical marbles, and ask them to find out what happens when they roll one marble into one, one into two, two into one, and so on.
+You can build a Newton's cradle in ten seconds with a ruler that has a groove, or two metre rules taped side by side to make a V. Line up five identical marbles in the middle, touching. Roll one in from the left: one leaves on the right. Roll in two, and two leave.
 
-Let them play, then ask for a rule that predicts what will come out of the far end. Most groups find that the number of marbles leaving equals the number that came in. It sets up the Newton's cradle question nicely, and later on you can come back to it and ask *why* nature does it that way.
+Ask students to write down the rule, then try to break it. Can one marble going in ever make two come out at half the speed? That would conserve momentum. Do the sum for kinetic energy, though, and half of it has gone missing, and glass marbles don't lose nearly that much. Only 'same number out' satisfies both laws.
 
+Then bend the conditions. Put a bigger marble in the row, or send it in first. Leave a small gap. Stick a scrap of Blu Tack between two marbles. The tidy rule falls apart each time, and explaining why is worth more than the rule was.
 
-**Adapted from:** [@gibbs1999].
+**Adapted from:** [@minnix1993, demonstration M-582].
 
 ::::::: {.callout-note collapse="true"}
 ## Practical Info:
@@ -870,12 +863,11 @@ Let them play, then ask for a rule that predicts what will come out of the far e
 ::: {.column width="45%"}
 **Equipment**
 
--   Marbles, three per pupil
+-   Grooved ruler, or two metre rules and tape
+-   Identical marbles, five or more per group
+-   A few larger marbles
+-   Blu Tack
 
-optional:
-
--   Grooved rulers or curtain track
--   Some larger marbles
 :::
 
 ::: {.column width="10%"}
@@ -1084,7 +1076,7 @@ KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star
 ::::::
 :::::::
 
-**Adapted from:** [@gibbs1999].
+**Adapted from:** [@freier1981, demonstration Mi-1].
 
 ### The force when a ball bounces
 
@@ -1175,16 +1167,6 @@ KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}}
 :::::::
 
 **Idea from:** [@featonby2014, no. 28]. **See also:** [@vandenberg2025, §2.45 "Collisions and preventing damage"].
-
-### Throwing nothing
-
-This seemingly odd title describes something most people have done by accident.
-
-Throw a heavy ball and your arm feels fine. A lot of your arm's momentum is transferred to the ball, so the ball moves off quickly and your arm is left with only a little momentum, which your muscles can easily stop.
-
-Now make the same throwing movement with nothing in your hand. You'd think it would be easier, but this is the bit that damages muscles. There's no ball to take the momentum, so your arm muscles have to stop the whole arm in the same short distance. It's worth discussing rather than doing: please don't ask students to try a full-power "empty" throw! It's also a good way into why throwers and bowlers follow through.
-
-**Adapted from:** [@gibbs1999].
 
 ### Which way does a released rubber band go?
 

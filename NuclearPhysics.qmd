@@ -413,91 +413,7 @@ KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star
 ::::::
 :::::::
 
-### Exchange forces: a ball and a banknote
-
-Two analogies for forces carried by exchanging particles.
-
-(a) Two students on skateboards (or sitting on wheeled trolleys) throw a heavy ball back and forth. Each recoils on throwing and on catching, so they drift apart: a repulsive force carried by an exchanged particle. With a strong enough throw it works over long distances, like the electromagnetic force.
-
-(b) Now ask them to pass a banknote by throwing it. Air resistance kills it after a short distance, so the 'force' only acts when they're very close, like the strong nuclear force with its range of about $10^{-15}$ m. And everyone moves closer to grab the money, so at least it's attractive!
-
-**Theory:** in particle physics, forces are described as the exchange of particles: photons for the electromagnetic force, gluons between quarks, and pions between whole nucleons. These are analogies only; the attractive case in particular doesn't really work mechanically, but it makes the idea memorable.
-
-**Safety:** clear a space, keep the throwing controlled, and only use skateboards with students who can already ride them.
-
-::: {.content-visible when-profile="plain"}
-:::: {.callout-tip .plain-terms collapse="true" icon="false"}
-## In plain terms
-
-**The idea.** Physicists describe forces as particles being swapped between objects. Throwing a ball between two people pushes them apart (a repulsion). The £20 note joke reminds students that the strong force only works over tiny distances.
-
-**Watch out for.** Students take the analogy too literally. It's a memory aid, not how forces really work.
-
-**Teaching it.** Use the ball first (repulsion), then the note. Keep it light-hearted.
-
-**Some numbers.** The strong force acts only over about $10^{-15}$ m, the width of a proton.
-
-[*AI has been used to help make this a readable and sensible summary for non-specialists.*]{.plain-terms-note}
-::::
-:::
-
-
-**Adapted from:** [@gibbs1999].
-
-::::::: {.callout-note collapse="true"}
-## Practical Info:
-
-:::::: columns
-::: {.column width="45%"}
-**Equipment**
-
--   Two heavy balls
-
--   Two skateboards
-
--   Two notes
-
-:::
-
-::: {.column width="10%"}
-<!-- empty column to create gap -->
-:::
-
-::: {.column width="45%"}
-**Age range / Keystage**
-
-KS3: {{< fa star >}}
-
-KS4: {{< fa star >}}
-
-KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
-
-
-:::
-::::::
-:::::::
-
-### Nuclear fusion analogy!
-
-The repulsion between two nuclei, and the short-range nuclear force that takes over when they get close enough, can be explained like this.
-
-Imagine two people wearing huge inflatable suits, so that each one is in the middle of a giant balloon. If they walk up to each other, the suits stop them getting close enough to hold hands. Only if they run at each other fast enough will the suits squash enough for them to grab hands and "fuse". That's why fusion needs such high temperatures.
-
-**Adapted from:** [@gibbs1999].
-
-### Strong nuclear force --- attraction and a boomerang
-
-For an attractive force carried by exchanging particles, imagine two people on skateboards, close together but facing away from each other. One throws a boomerang, which curves round and is caught by the other, and the two are pushed together. It's a stretch, but students remember it.
-
-**Adapted from:** [@gibbs1999].
-
-### Nuclear collisions - watches
-
-To find out what particles are made of, physicists smash them together at high speed: electrons and positrons at the old LEP collider at CERN, and protons at the Large Hadron Collider now. It's a bit like finding out what's inside a watch by throwing two watches at each other and seeing what flies out. The big difference is that in a particle collision some of the bits that fly out weren't there before: they're made from the energy of the collision. That certainly doesn't happen with watches.
-
-**Adapted from:** [@gibbs1999].
-
-#### Swingball cyclotrons and synchrotrons
+### Swingball cyclotrons and synchrotrons
 
 In a particle accelerator, a charged particle gets a kick each time it crosses a gap between electrodes. Two models show the two main designs.
 
@@ -544,7 +460,7 @@ KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star
 ::::::
 :::::::
 
-#### Bubble tracks in lemonade
+### Bubble tracks in lemonade
 
 ![Real tracks in the Gargamelle bubble chamber at CERN. *CERN, CC BY 4.0.*](images/stories/bubble-chamber.jpg){.story-picture width="45%" margin-width="50%"}
 
@@ -586,9 +502,13 @@ KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star
 ::::::
 :::::::
 
-### Measuring the power of the Sun
+### The Sun's power from your doorstep
 
-Estimate the Sun's power output from a tin can. Paint a can matt black, put a measured mass of water in it, and let it settle to the temperature of the shade. Then stand it in full sunshine for a measured time (ten minutes or so) and record the temperature rise. The energy gained by the water, divided by the time and by the area of the can facing the Sun, gives the power arriving on each square metre. It will come out lower than the true solar constant, because the atmosphere absorbs some sunlight and the can loses heat, which makes a good discussion.
+This makes a good homework, because it needs only a tin, a thermometer and a clear sky. Paint a drinks can matt black and put in 200 g of water at the temperature of the air outside. Stand it in the shade and take its temperature every minute for five minutes, then in full sun for ten, then back in the shade for five.
+
+The rate of warming in the sun gives the power absorbed: $P = mc\,\Delta T/\Delta t$. The two spells in the shade tell you how fast the can was gaining or losing heat anyway, and you correct for that. Divide by the area that the Sun actually sees, which is the can's shadow on a card held square to the sunlight, not its whole surface.
+
+Pool the class's answers. On a clear day with the Sun high, most fall between 500 and 900 W m⁻². The value above the atmosphere is higher, because the air scatters and absorbs some of the light on the way down.
 
 **Theory:** above the atmosphere, the solar constant is about 1370 W m⁻² at the Earth's distance from the Sun, $R = 1.5 \times 10^{11}$ m. The Sun's output is spread over a sphere of that radius, so its power is
 $$
@@ -617,7 +537,7 @@ about four million tonnes every second.
 :::
 
 
-**Adapted from:** [@gibbs1999].
+**Adapted from:** [@eaton1977].
 
 ::::::: {.callout-note collapse="true"}
 ## Practical Info:
@@ -626,13 +546,11 @@ about four million tonnes every second.
 ::: {.column width="45%"}
 **Equipment**
 
--   Blackened tin can
-
--   Ruler
-
+-   Matt black drinks can
+-   Water and a balance
 -   Thermometer
-
--   Stopclock or watch
+-   Stopwatch
+-   White card and a ruler
 
 :::
 

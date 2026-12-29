@@ -224,42 +224,6 @@ The reason is scaling again. Air resistance depends on surface area, but weight 
 
 ## Practical work and Demos
 
-#### Strength
-
-How hard can you squeeze? Hold a set of bathroom scales upright between your palms and press them together as hard as you can, keeping the scales off the floor and not leaning on anything. The reading (in kilograms, so multiply by about 10 for newtons) is a rough measure of grip strength. Compare left-handed and right-handed squeezes, or pushing versus pulling with a pair of scales and a towel handle.
-
-
-**Adapted from:** [@gibbs1999].
-
-::::::: {.callout-note collapse="true"}
-## Practical Info:
-
-:::::: columns
-::: {.column width="45%"}
-**Equipment**
-
--   Bathroom scales
-
-:::
-
-::: {.column width="10%"}
-<!-- empty column to create gap -->
-:::
-
-::: {.column width="45%"}
-**Age range / Keystage**
-
-KS3: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
-
-KS4: {{< fa star >}}
-
-KS5: {{< fa star >}}
-
-
-:::
-::::::
-:::::::
-
 #### A rod twisting on two threads
 
 Hang a metal rod horizontally on two vertical threads, one near each end. Twist it a little about a vertical axis through its centre and let go: it oscillates back and forth in a horizontal plane. It's a satisfying A-level investigation because there are two lengths to vary: how long the threads are, and how far apart they are. Students can find the relationship between each and the period, and then try to justify it.
@@ -303,18 +267,6 @@ KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star
 :::
 ::::::
 :::::::
-
-#### Sycamore seed propeller
-
-A plastic propeller on a short stick. It shows how a propeller works very well: spin it the right way between your palms and it flies across the lab.
-
-**Adapted from:** [@gibbs1999].
-
-#### Unrolling a carpet - whiplash
-
-Unrolling a roll of carpet sharply gives a whiplash effect. It's a useful introduction to whiplash injuries in car crashes, and why cars have head rests.
-
-**Adapted from:** [@gibbs1999].
 
 #### Cotton reel tank
 
@@ -399,12 +351,6 @@ KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star
 :::
 ::::::
 :::::::
-
-#### Viscosity of air with an oscillating table tennis ball
-
-Use a table tennis ball on a thread as a pendulum and investigate how quickly the swings die away. It's a nice way to show the damping effect of air.
-
-**Adapted from:** [@gibbs1999].
 
 #### Drawing an orbit to scale
 
@@ -522,9 +468,15 @@ KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star
 
 ![A returning boomerang from Australia, in the British Museum. *The Trustees of the British Museum, CC BY-SA 4.0.*](images/stories/boomerang.jpg){.story-picture width="45%" margin-width="50%"}
 
-Don't throw a wooden boomerang in the lab, but outside it makes a superb demonstration for talking about air flow. Hold it nearly vertically, with the curved side towards you and the flat side away from you, and throw it with plenty of spin. Make sure there is a lot of clear space, and that everyone is watching it. Polystyrene boomerangs are fine indoors in a hall or gym.
+A boomerang is two or more wings joined together, thrown so that they spin. Go outside, to a big open field, and face about 45° to one side of the wind. Hold it nearly upright, leaning out by about 20°, with the curved face towards you. Throw it level and flick your wrist hard: spin matters more than strength.
 
-**Adapted from:** [@gibbs1999].
+The wing at the top of its turn is moving forwards through the air with the boomerang, and the one at the bottom is moving backwards. The top one meets faster air and gets more lift, so there's a tipping force on the whole thing. But a spinning object doesn't tip the way you push it. The effect appears a quarter of a turn later, and the boomerang turns to follow a curve instead. It's the same reason that leaning on a rolling bicycle wheel makes it steer.
+
+Indoors, make one from two strips of cereal-box card stapled into a cross, with each arm curved slightly upwards. It will come back within the length of a classroom.
+
+**Safety:** a wooden boomerang can do real damage. Keep everyone behind the thrower, and watching.
+
+**Adapted from:** [@hanson1990].
 
 ##### Yo Yo
 
@@ -537,12 +489,6 @@ A good example of conservation of angular momentum, and of rotational energy tur
 These are just rather nice. Use them for rotation or energy transfers; some play a tune, and some turn themselves upside down. Explaining the tippe top should start a good discussion.
 
 **See also:** [@uw_demos1, 1Q60.30: Tippy Top].
-
-#### Party popper
-
-A nice example of energy transfers, and just a bit of fun.
-
-**Adapted from:** [@gibbs1999].
 
 #### Planetary orbit
 
@@ -597,12 +543,6 @@ KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star
 Gerard Hoffnung's recording of his speech at the Oxford Union tells the story of a bricklayer with a barrel of bricks at the top of some scaffolding, trying to get it to the ground. The barrel, heavier than him, pulls him up; it hits the ground, bursts and spills the bricks; and then he's heavier than the barrel... It's hilarious, and great material for resultant forces and pulleys with older students.
 
 **Idea from:** Gerard Hoffnung, who told the bricklayer's story to the Oxford Union in December 1958.
-
-#### Racing-car tyres - different kinds of rubber
-
-On a dry track, racing cars use smooth "slick" tyres. Before the start they're warmed up in electric blankets and by weaving from side to side on the parade lap. The warm rubber goes soft and sticky, which gives a very good grip. On a wet track they're useless, and the teams switch to tyres with grooves to clear the water.
-
-**Adapted from:** [@gibbs1999].
 
 #### Measuring your lung capacity
 
@@ -685,12 +625,6 @@ KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star
 ::::::
 :::::::
 
-#### Creaking furniture - plastic cups
-
-Furniture creaks at night as the house cools down and the wood and joints contract. You can do the reverse, a warming. Glue two plastic cups together rim to rim while they're in the fridge, then bring them into the warm lab: they creak as they expand.
-
-**Adapted from:** [@gibbs1999].
-
 #### Monkey and bananas
 
 See *The monkey and the coconut* in the Forces and Newton's Laws chapter.
@@ -739,60 +673,6 @@ KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star
 ::::::
 :::::::
 
-#### Spinning a soap film on a drill
-
-![The fringes in a soap film, split into red, green and blue light. *Patrick Nordmann, public domain.*](images/stories/soap-film-colours.jpg){.story-picture width="45%" margin-width="50%"}
-
-Make a soap film across the open end of a tin can and fix the can to an electric drill so that it spins about its horizontal axis. Light the film from behind through a sheet of tracing paper or a translucent screen. As it spins, the film bows outwards and the bands of interference colour move steadily outwards from the centre as the film thins.
-
-
-**Adapted from:** [@gibbs1999].
-
-::::::: {.callout-note collapse="true"}
-## Practical Info:
-
-:::::: columns
-::: {.column width="45%"}
-**Equipment**
-
--   Soap solution
-
--   Electric drill
-
--   Tin can
-
--   Lamp
-
--   Screen
-
-:::
-
-::: {.column width="10%"}
-<!-- empty column to create gap -->
-:::
-
-::: {.column width="45%"}
-**Age range / Keystage**
-
-KS3: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
-
-KS4: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
-
-KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
-
-
-:::
-::::::
-:::::::
-
-#### Ropes
-
-You're asked to take down two ropes that hang through two small holes in the ceiling of a warehouse. You want as much rope as possible. The holes are too small to get your hand through, and they're too high to jump down from safely. You have a knife. How do you do it?
-
-One solution: climb up rope A and hang on to it. Cut rope B near the ceiling, keeping hold of the cut piece, and tie it to rope A near the top. Tie a loop in the short stub of rope B left hanging from the ceiling. Thread the free end of the long piece through the loop, and hold it and rope A together. Now cut rope A near the ceiling. Holding both, slide down the doubled rope, then pull it down through the loop.
-
-**Adapted from:** [@gibbs1999].
-
 #### Three coins
 
 Three coins on a table show the same thing as a Newton's cradle. Put two coins touching and hold the nearer one down with your finger. Flick the third coin into the one you're holding down: the third coin stops and the far coin shoots off.
@@ -840,12 +720,6 @@ One way to do it is to slide the second stick between the upright one and the ho
 Some toy shops sell plastic divers that rise when you blow down a tube and sink when you suck. They're adjustable Cartesian divers.
 
 **Idea from:** [@featonby2014, no. 7]. **See also:** [@exploratorium_condiment_diver]; [@uw_demos2, 2B40.30: Cartesian Diver].
-
-#### Building bridges competitions
-
-Bridge-building competitions are great fun and good for teaching structures, moments and resolving forces. Plastic straws work well. Joining them is the hard part; we've even sewn them together.
-
-**Adapted from:** [@gibbs1999].
 
 #### A stretched-sheet model of gravity
 
@@ -933,12 +807,6 @@ KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star
 
 **Adapted from:** [@gibbs1999].
 
-#### A simple clamp
-
-Two small blocks of wood joined by a bolt and wing nut make a holder for all sorts of things, especially pendulum threads and hacksaw blades. Tighten or loosen the nut to change the grip, so that you can pull a pendulum thread through to change its length while it still holds the bob.
-
-**Adapted from:** [@gibbs1999].
-
 #### Two broom handles and a rope
 
 Two volunteers each hold a rod (broom handles, or retort stand rods for a bench version) parallel to each other, a little apart. Tie a rope or string to one rod and loop it several times round both. Now a third person, pulling only on the free end, can drag the two rods together however hard the volunteers resist.
@@ -999,14 +867,15 @@ KS5: {{< fa star >}}
 ::::::
 :::::::
 
-#### Finding the sweet spot
+#### The matchstick that doesn't snap
 
-Hang a metre rule from a pivot near one end: a matchstick pushed through a hole works, because it shows clearly how much it's being jarred. Strike the rule sharply with a hammer at different points along its length. Strike it about two-thirds of the way down and the rule swings away cleanly while the pivot hardly feels anything. Strike it anywhere else and the pivot gets a jolt and may snap the matchstick.
+Hang a metre rule from a wooden matchstick pushed through a hole near its top end. The matchstick is the hinge, and it's there to be broken. Hold the matchstick steady in a clamp and hit the rule a sharp sideways blow with a small hammer, halfway down. The match snaps. Fit a new one and hit near the bottom. It snaps again.
 
-That special point is the centre of percussion. Hit there, and the rotation of the rule exactly cancels the push it would otherwise give the pivot. It's the "sweet spot" on a bat or racket, where you can hit the ball without your hands stinging.
+Now aim for a point about 67 cm below the pivot. The rule swings away smoothly and the match survives. Let the class find the spot for themselves by narrowing down where the matches break.
 
+A blow does two things to the rule: it knocks the whole of it sideways, and it makes it spin about its middle. At the pivot, those two motions are in opposite directions. Hit two-thirds of the way down and they cancel, so the pivot feels nothing. It's called the centre of percussion, and it's one of the 'sweet spots' on a cricket bat. Miss it, and you feel the sting in your hands.
 
-**Adapted from:** [@gibbs1999].
+**Adapted from:** [@sutton1938, demonstration M-204]. **See also:** [@ficken1976].
 
 ::::::: {.callout-note collapse="true"}
 ## Practical Info:
@@ -1015,13 +884,11 @@ That special point is the centre of percussion. Hit there, and the rotation of t
 ::: {.column width="45%"}
 **Equipment**
 
--   1m ruler
-
--   Retort stand, boss and clamp
-
--   Match stick
-
--   Hammer
+-   Metre rule with a hole near one end
+-   Wooden matchsticks
+-   Clamp stand
+-   Small hammer
+-   Eye protection
 
 :::
 
@@ -1047,13 +914,17 @@ KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star
 
 There are some puzzles about machines that look as if they ought to run forever in the Fluids chapter (*Perpetual motion puzzles*).
 
-#### Hunter on ice
+#### Where will they meet?
 
-Imagine you're standing on a frozen lake holding a rope, the other end of which is tied to a sleepy polar bear!
+Two students stand on low trolleys or skateboards on a smooth floor, a few metres apart, holding a rope between them. Choose two of about the same mass. Mark the midpoint with tape, and have them both pull gently. They meet at the tape.
 
-Pull on the rope. If there's no friction, you and the bear both move towards each other. The bear has more mass, so it accelerates more slowly than you. Where do you meet? At your common centre of mass, which doesn't move: if your mass is $m$ and you move a distance $d_1$, and the bear's mass is $M$ and it moves $d_2$, then $md_1 = Md_2$.
+Now tie the rope to one trolley, so that its rider does nothing at all and only the other one pulls. Where will they meet this time? Nearly everyone says that the one doing the pulling stays put, or that the lazy one travels further. They meet at the tape again. A rope pulls equally on both ends, and it doesn't matter who is doing the work.
 
-**Adapted from:** [@gibbs1999].
+Swap one rider for someone much heavier, or two people on one trolley. The meeting point moves towards the heavier end. With no outside force along the floor, the centre of mass stays where it is: $m_1 d_1 = m_2 d_2$. Use the distances to estimate the ratio of the masses.
+
+**Safety:** use low, stable trolleys, pull slowly, wear helmets, and have a spotter beside each rider.
+
+**Adapted from:** [@sutton1938, demonstration M-118]. **See also:** [@freier1981, demonstration Mg-5b].
 
 #### Picking up objects with your back to the wall
 
@@ -1061,11 +932,17 @@ Get a student to stand with their heels against a wall and try to pick up someth
 
 **Idea from:** [@featonby2014, no. 38]. **See also:** [@vandenberg2025, §2.33 "Center of mass 2"]; [@uw_demos1, 1J11.40: Human Center of Mass].
 
-#### Large balloon - mass of air
+#### Weighing air with a drinks bottle
 
-Find the mass of the air in a large balloon (one you can blow up to over 30 cm across) by weighing it before and after. A volume of about 0.03 m³ contains about 36 g of air. But there's a catch: the air inside is at a slightly higher pressure than outside, and the balloon also gets an upthrust. What does the balance actually measure?
+Weighing a balloon before and after you blow it up gives the wrong answer, because the surrounding air pushes up on it more as it gets bigger. A fizzy-drink bottle avoids the problem: it hardly changes size. Fit a 2 litre bottle with a cap that has a car or bicycle tyre valve sealed into it, and weigh it to 0.1 g or better.
 
-**Adapted from:** [@gibbs1999].
+Pump in some extra air and weigh it again. It's heavier by a few grams, which surprises a lot of people. To find out how much air that was, let it out slowly through a tube into an upside-down measuring cylinder full of water, until the bottle is back to atmospheric pressure. Divide the mass lost by the volume collected. You should get about 1.2 g for every litre.
+
+Then ask how much the air in the classroom weighs. Most guesses are far too low: it's about 200 kg for a fairly small room.
+
+**Safety:** eye protection. Use an undamaged fizzy-drink bottle, not a still-water one. Keep to a low pressure, 2 atmospheres above normal at most, and put it behind a screen while you pump.
+
+**Adapted from:** [@calza2010].
 
 #### Keys that don't hit the floor
 
@@ -1165,12 +1042,6 @@ KS5: {{< fa star >}}
 #### Collisions - ball bearings
 
 For a "magnetic gun" that fires off a ball bearing, see *Magnetic accelerator* in the Electromagnetism chapter.
-
-#### Water divining - unstable equilibrium
-
-Is dowsing really just people holding twigs in unstable equilibrium? This could make a fascinating investigation.
-
-**Adapted from:** [@gibbs1999].
 
 #### How efficient is a bicycle?
 
@@ -1328,12 +1199,17 @@ KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star
 ::::::
 :::::::
 
-### Inflating marshmallows
+### Marshmallow faces in a vacuum
 
-Drop a few marshmallows into an empty wine bottle and pump the air out with a Vacu Vin wine-saver pump. The marshmallows swell up visibly: the air trapped in their bubbles is now at a higher pressure than the air around them, so it expands. Let the air back in and they collapse, often ending up smaller and more wrinkled than before, because some of the bubbles burst while they were stretched.
+Draw a face on a fresh marshmallow with a food-colouring pen and put it in a bell jar. As the pump runs, the face swells to several times its size. Keep pumping for a while and it stops growing, then starts to sag. Let the air back in, and it shrivels into something small, wrinkled and much older-looking.
 
+A marshmallow is mostly bubbles of air at atmospheric pressure. Take away the air outside, and the trapped air pushes the walls out until the stretched sugar can hold it. But the bubbles leak and burst, so some of the air escapes. When the pressure returns, there isn't enough left inside to push back.
 
-**Adapted from:** [@gibbs1999].
+Shaving foam is even better. Put a small blob in a beaker and it will climb over the top. If you have no vacuum pump, a food-storage box or a wine bottle with a hand pump will do for the marshmallow.
+
+**Safety:** check the bell jar for cracks, use a screen and eye protection, and don't eat the marshmallow.
+
+**Adapted from:** [@depino2001].
 
 ::::::: {.callout-note collapse="true"}
 ## Practical Info:
@@ -1342,11 +1218,10 @@ Drop a few marshmallows into an empty wine bottle and pump the air out with a Va
 ::: {.column width="45%"}
 **Equipment**
 
--   Wine bottle
-
--   Vacuvin and stopper
-
--   Cylindrical marshmallows
+-   Bell jar and vacuum pump, or a hand-pumped food container
+-   Fresh marshmallows
+-   Food-colouring pen
+-   Shaving foam and a beaker
 
 :::
 

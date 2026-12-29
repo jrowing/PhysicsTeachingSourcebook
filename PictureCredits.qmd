@@ -119,6 +119,7 @@ These are the photographs, engravings and other pictures in the book that were m
 -   *The Curious Case of Blood Flow*: [National Cancer Institute at Frederick](https://commons.wikimedia.org/wiki/File:Red_White_Blood_cells.jpg), [public domain](https://creativecommons.org/publicdomain/mark/1.0/).
 -   *Liquid Mirrors and Spinning Buckets*: [NASA Orbital Debris Program Office](https://commons.wikimedia.org/wiki/File:Liquid_Mirror_Telescope.jpg), [public domain](https://creativecommons.org/publicdomain/mark/1.0/).
 -   *Floating a steel needle*: [Tim McCormack](https://commons.wikimedia.org/wiki/File:Water_strider_-_surface_tension.jpg), [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/).
+-   *Boys's rainbow cup*: [Patrick Nordmann](https://commons.wikimedia.org/wiki/File:Film_of_soap_interference_3_RGB.jpg), [public domain](https://creativecommons.org/publicdomain/mark/1.0/).
 
 **Miscellaneous Mechanics**
 
@@ -128,7 +129,6 @@ These are the photographs, engravings and other pictures in the book that were m
 -   *Why there are no giants*: [History of Science Collections, University of Oklahoma Libraries](https://commons.wikimedia.org/wiki/File:Galileo-1638-129.jpg), [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/).
 -   *A mouse down a mine shaft*: [Aleksander Siermontowski](https://commons.wikimedia.org/wiki/File:Krolewska_Huta_Prezydent_mine_headframe.jpg), [public domain](https://creativecommons.org/publicdomain/mark/1.0/).
 -   *Boomerang*: [The Trustees of the British Museum](https://commons.wikimedia.org/wiki/File:Returning_Boomerang_Oc1839,0620.13.jpg), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
--   *Spinning a soap film on a drill*: [Patrick Nordmann](https://commons.wikimedia.org/wiki/File:Film_of_soap_interference_3_RGB.jpg), [public domain](https://creativecommons.org/publicdomain/mark/1.0/).
 
 **Astronomy**
 
@@ -178,7 +178,6 @@ These are the photographs, engravings and other pictures in the book that were m
 -   *Three ways to see a magnetic field*: [MikeRun and Vera Wurmsdobler](https://commons.wikimedia.org/wiki/File:Bar-magnet-iron-filings_max.jpg), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
 -   *Barlow's wheel*: [Max Kohl](https://commons.wikimedia.org/wiki/File:Barlow%27s_wheel.jpg), [public domain](https://creativecommons.org/publicdomain/mark/1.0/).
 -   *Magnetic tape: erasing it and seeing the signal*: [Jacek Halicki](https://commons.wikimedia.org/wiki/File:2023_Kaseta_magnetofonowa_i_minikaseta_%281%29.jpg), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
--   *A Victorian electric-shock machine*: [Wellcome Collection](https://commons.wikimedia.org/wiki/File:Magneto-electric_machine_Wellcome_M0012680.jpg), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 -   *A bicycle dynamo on the oscilloscope*: [Miriam Guterland](https://commons.wikimedia.org/wiki/File:6_V_Rad_Dynamo.jpg), [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/).
 -   *A model hearing-aid loop*: [Chihaya Sta](https://commons.wikimedia.org/wiki/File:Audio_induction_loop_Sign_on_Bus.JPG), [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/).
 
@@ -238,13 +237,11 @@ These are the photographs, engravings and other pictures in the book that were m
 -   *The Evolution of Thermometers*: [Chatsam](https://commons.wikimedia.org/wiki/File:Mus%C3%A9e_des_Arts_et_M%C3%A9tiers_thermoscope_de_galil%C3%A9e_1592.JPG), [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/).
 -   *Crookes radiometer*: [Jamain](https://commons.wikimedia.org/wiki/File:Crookes_radiometer_J1.jpg), [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/).
 -   *Galileo's thermometer*: [Fenners](https://commons.wikimedia.org/wiki/File:Galileo_Thermometer_closeup.jpg), [public domain](https://creativecommons.org/publicdomain/mark/1.0/).
--   *Toys that change colour*: [Damianosullivan](https://commons.wikimedia.org/wiki/File:Hot_Cold_mug.jpg), [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/).
 -   *A flame that can't get through a gauze*: [PereslavlFoto](https://commons.wikimedia.org/wiki/File:Davy-lamp-0462.jpg), [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/).
 -   *Prince Rupert's drops*: [Mg3kc](https://commons.wikimedia.org/wiki/File:Prince_Ruperts_drops.jpg), [public domain](https://creativecommons.org/publicdomain/mark/1.0/).
 -   *A model geyser*: [Diego Delso](https://commons.wikimedia.org/wiki/File:Strokkur,_%C3%81rea_geot%C3%A9rmica_de_Geysir,_Su%C3%B0urland,_Islandia,_2014-08-16,_DD_086.JPG), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
 -   *Why penguins huddle*: [Jose Lopez Jr.](https://commons.wikimedia.org/wiki/File:Emperor_penguin_chicks_at_Sea_World_%C2%B7_DF-ST-90-04598.JPG), [public domain](https://creativecommons.org/publicdomain/mark/1.0/).
 -   *An engine that runs both ways*: [Josh Charles](https://commons.wikimedia.org/wiki/File:Stirling_Engine_Model_-_Side.jpg), [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/).
--   *Baked Alaska*: [Smuconlaw](https://commons.wikimedia.org/wiki/File:Bombe_Alaska,_Shashlik_Restaurant,_Singapore_-_20140125.jpg), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
 -   *A bin-bag hot air balloon*: [Randy Oostdyk](https://commons.wikimedia.org/wiki/File:Ballon2.jpg), [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/).
 -   *Big ears and cooling*: [Timothy Akolamazima](https://commons.wikimedia.org/wiki/File:African_elephant_front_view_portrait.jpg), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
 -   *Memory metal*: [Petermaerki](https://commons.wikimedia.org/wiki/File:Nitinoldraht_geglueht.jpg), [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/).
@@ -287,7 +284,6 @@ These are the photographs, engravings and other pictures in the book that were m
 -   *Kaleidoscope*: [Tiia Monto](https://commons.wikimedia.org/wiki/File:Kaleidoscope_inside.jpg), [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/).
 -   *A vinyl record as a diffraction grating*: [Shane Gavin](https://commons.wikimedia.org/wiki/File:Vinyl_groove_macro.jpg), [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/).
 -   *Total internal reflection in tonic water*: [Splarka](https://commons.wikimedia.org/wiki/File:Tonic_water_uv.jpg), [public domain](https://creativecommons.org/publicdomain/mark/1.0/).
--   *Silhouettes*: [Sarah De Hart, Library of Congress](https://commons.wikimedia.org/wiki/File:Washington,_as_cut_by_Miss_De_Hart,_and_given_by_Lady_Washington_to_Kittie_Duer,_the_daughter_of_Lord_Stirling_Philadelphia_1791_LCCN2015650340.jpg), [public domain](https://creativecommons.org/publicdomain/mark/1.0/).
 -   *How to spear a fish*: [Chrumps](https://commons.wikimedia.org/wiki/File:Toxotes_jaculatrix.jpg), [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/).
 -   *Looking up at the surface of water*: [Jan Derk](https://commons.wikimedia.org/wiki/File:Black_triggerfish.jpg), [public domain](https://creativecommons.org/publicdomain/mark/1.0/).
 

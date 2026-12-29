@@ -232,16 +232,18 @@ Spin a bucket of water on a turntable and the surface curves into a paraboloid. 
 
 ## Practical work and Demos
 
-### A sieve that holds water
+### A boat made of holes
 
-Coat a cheap metal kitchen sieve with a very thin layer of wax by dipping it quickly into melted candle wax and shaking off the excess, so that the holes stay open. Once it has set, pour water gently into the sieve. It sits there in a shallow pool instead of draining through.
+Make a little open box out of fine wire mesh, or use a small metal tea strainer. Give it a very thin coat of candle wax and shake it so that the holes stay clear. Hold it up to the light and let everyone see that it's full of holes. Then float it on a bowl of water.
 
-Water no longer wets the waxed wires, so instead of creeping along them and through the gaps, it forms a curved surface across each hole. Surface tension in those tiny curved surfaces can hold up a few millimetres of water. Touch the underside with a wet finger, or add a drop of detergent, and the water pours through.
+Next, sink it with one drop. Let a single drop of water fall inside, so that it joins up with the water underneath, and the boat fills and goes down. Dry it off and use it the other way round. Pour water in slowly, and it holds a shallow pool. Stroke the underside with a wet finger and the water runs out.
+
+Water doesn't wet wax. At each hole its surface bulges like a stretched skin, and the pressure across that tiny curve holds up a few millimetres of water. The drop, or the wet finger, gives the surface something to join up with, and the skin is gone.
 
 **Safety:** melt the wax in a beaker standing in hot water, never directly over a flame.
 
 
-**Adapted from:** [@gibbs1999].
+**Adapted from:** [@sutton1938, demonstration M-218].
 
 ::::::: {.callout-note collapse="true"}
 ## Practical Info:
@@ -250,11 +252,11 @@ Water no longer wets the waxed wires, so instead of creeping along them and thro
 ::: {.column width="45%"}
 **Equipment**
 
--   Kitchen sieve
-
--   Wax
-
--   Suitable container in which to heat the wax!
+-   Fine wire mesh or a metal tea strainer
+-   Candle wax
+-   Beaker of hot water for melting the wax
+-   Bowl of water
+-   Dropper
 
 :::
 
@@ -300,14 +302,15 @@ Put a few drops of water on a glass block and press a second block on top, sprea
 
 **Adapted from:** [@gibbs1999].
 
-### Detergent opens a hole in a water film
+### The puddle that runs away
 
-Pour a thin layer of coloured water, about a millimetre deep, into a flat white tray or dish so that it only just covers the bottom. Dip a glass rod in washing-up liquid and touch it to the middle of the water. The water shoots away from the rod in all directions, leaving a dry patch.
+Put a clean flat dish on the visualiser and pour in just enough coloured water to cover the bottom. Let one drop of surgical spirit fall in the middle. The water rushes outwards and leaves a bare patch, which closes up again as the spirit evaporates.
 
-Detergent lowers the surface tension of the water where it lands. The cleaner water all round, with its higher surface tension, pulls the surface outwards, and in such a thin layer it drags the water with it. A drop of meths does the same. On a visualiser this is very striking.
+Then do it with a deeper dish. Dust the surface with pepper or chalk powder and touch the centre with a rod dipped in washing-up liquid. The powder shoots to the edge in a blink. This time it doesn't come back, because the soap stays.
 
+Most students say that the drop 'pushes' the water away. It's the other way round. Water has a strong surface tension and pulls equally in all directions until you weaken it in one place. Then the clean water round the outside wins the tug of war.
 
-**Adapted from:** [@gibbs1999].
+**Adapted from:** [@sutton1938, demonstration M-221 and M-222].
 
 ::::::: {.callout-note collapse="true"}
 ## Practical Info:
@@ -316,11 +319,12 @@ Detergent lowers the surface tension of the water where it lands. The cleaner wa
 ::: {.column width="45%"}
 **Equipment**
 
--   Tray
-
--   Water
-
--   Soap solution or meths
+-   Clean flat-bottomed dish
+-   Coloured water
+-   Surgical spirit and a dropper
+-   Pepper or chalk dust
+-   Washing-up liquid and a glass rod
+-   Visualiser
 
 :::
 
@@ -342,12 +346,15 @@ KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star
 ::::::
 :::::::
 
-### Making giant bubbles and long-lived films
+### A bubble mixture that lasts
 
-A lot of bubble and soap-film work is much easier with a solution that makes films strong and long-lived. A good mix lets you blow bubbles more than 30 cm across, and make square films on a frame of four drinking straws threaded on string that can be set wobbling slowly enough to watch the oscillation. The recipe below gives a solution like that. Make it up the day before; it improves if left to stand overnight.
+Most bubble demonstrations fail because the mixture is poor. Films break when they dry out and thin, so a good mixture has plenty of glycerine to slow the drying. The recipe below, by volume 5 parts washing-up liquid to 16 parts water and 13 parts glycerine, was published for teachers in 1965. Stir it gently, don't shake it, and let it stand overnight.
 
+With a mixture like this, a bubble blown on a wide funnel and shielded from draughts lasts long enough to study. Light it from the side in front of a black cloth and watch the coloured bands slide down as the film drains. The top turns silvery and then black: there it's far thinner than a wavelength of light, and it's about to burst.
 
-**Adapted from:** [@gibbs1999].
+Make it a class competition. Change one ingredient at a time, blow bubbles of the same size, and time them.
+
+**Adapted from:** [@sharkey1965]. **See also:** [@behroozi1994].
 
 ::::::: {.callout-note collapse="true"}
 ## Practical Info:
@@ -356,10 +363,11 @@ A lot of bubble and soap-film work is much easier with a solution that makes fil
 ::: {.column width="45%"}
 **Equipment**
 
--   Bubble bath, 100 ml
--   Tap water, up to 400 ml (start with a little less)
--   Gelozone (a plant-based gelling agent from health food shops), 200 ml
--   Glycerine, 50 ml
+-   Washing-up liquid, 125 ml
+-   Water, 400 ml
+-   Glycerine, 325 ml
+-   Wide funnel
+-   Black cloth and a lamp
 
 :::
 
@@ -448,14 +456,17 @@ You can model the shape of a water drop by fixing a thin rubber sheet to a ring 
 
 **Adapted from:** [@gibbs1999].
 
-### A soap film on a turntable
+### Boys's rainbow cup
 
-Draw a soap film across the top of a crystallising dish (a strong bubble mix helps) and stand the dish on a turntable. As it spins, the film thins in the middle and thickens towards the rim, and bands of interference colour spread out in rings. Project it onto a screen with a camera pointing down at it, lit from above with white light.
+![The fringes in a soap film, split into red, green and blue light. *Patrick Nordmann, public domain.*](images/stories/soap-film-colours.jpg){.story-picture width="45%" margin-width="50%"}
 
-The colours come from light reflected from the front and back surfaces of the film interfering, so each colour band marks a particular film thickness. Spinning flings the liquid outwards, so you can watch the thickness pattern change.
+This spinning soap film, which makes a target of coloured rings, is named after Charles Boys, who gave famous lectures on soap bubbles in London around 1890. Draw a film across the rim of a shallow bowl or cup with a strip of wet card, and stand the bowl at the exact centre of a turntable. Light it with a large pale surface, such as a sheet of white paper lit by a lamp, and look at the reflection. Turn it slowly at first, then faster.
 
+The liquid in the film is flung outwards, so the film gets thinner towards the middle. Light reflects from its top and bottom surfaces, and which colours survive depends on the thickness, so the colours settle into rings. They drift outwards as the middle thins, until a black spot appears there: the film is now too thin to reflect any colour.
 
-**Adapted from:** [@gibbs1999].
+Stop the turntable suddenly and the black spot can break into several pieces that wander about. A clear cover over the bowl keeps draughts off and the film alive.
+
+**Adapted from:** [@sutton1938, demonstration L-69]. **See also:** [@boys1890].
 
 ::::::: {.callout-note collapse="true"}
 ## Practical Info:
@@ -464,15 +475,11 @@ The colours come from light reflected from the front and back surfaces of the fi
 ::: {.column width="45%"}
 **Equipment**
 
--   Crystallising dish
-
--   Rotating table and suitable power supply
-
--   Blu-tack
-
--   Soap solution
-
--   Camera and screen (optional)
+-   Shallow bowl or cup
+-   Turntable
+-   Bubble mixture and a strip of card
+-   White paper and a lamp
+-   Clear cover
 
 :::
 
@@ -818,14 +825,15 @@ KS5: {{< fa star >}}
 ::::::
 :::::::
 
-### An air bubble in free fall
+### What does a bubble do in free fall?
 
-Three-quarters fill a small clear plastic bottle with water and screw the top on. Hold it still and the air sits at the top. Now toss it gently up in the air and watch the air while the bottle is in flight: it pulls itself into a rough ball in the middle of the water. Catch the bottle and the air rushes back to the top.
+Take a clear plastic tube or bottle, nearly full of water, with a bubble of air in it. Turn it over and the bubble climbs to the top, as everyone expects. Now ask what the bubble will do if you throw the whole thing across the room.
 
-While the bottle is in flight, water, air and bottle are all falling together, so there is no pressure difference in the water to push the air upwards. With buoyancy switched off, surface tension takes over and pulls the air into the shape with the least surface area for its volume, a sphere. Slow-motion video makes it much easier to see. (Keith Gibbs credits this idea to Randel.)
+Film it in slow motion. From the moment it leaves your hand until the moment it's caught, the bubble stops climbing and stays where it is in the water, tumbling along with everything else. A cork in the same tube gives up floating too.
 
+Upthrust comes from the water pressing harder at the bottom of the bubble than at the top. That difference is there because the lower water has to support the water above it. In flight nothing is supporting anything, so the difference disappears, and only surface tension is left to pull the bubble into a ball. This one goes back to the very first issue of *The Physics Teacher*, in 1963, when 'weightlessness' was in the news.
 
-**Adapted from:** [@gibbs1999].
+**Adapted from:** [@kruglak1963].
 
 ::: {.content-visible when-profile="plain"}
 :::: {.callout-tip .plain-terms collapse="true" icon="false"}
@@ -851,9 +859,10 @@ While the bottle is in flight, water, air and bottle are all falling together, s
 ::: {.column width="45%"}
 **Equipment**
 
--   Small flat sided plastic bottle
-
+-   Clear plastic tube or bottle with a tight lid
 -   Water
+-   Cork (optional)
+-   Phone for slow-motion video
 
 :::
 

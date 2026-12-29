@@ -267,15 +267,17 @@ KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star
 
 
 
-### A capacitor as a stopwatch
+### Timing a fast throw with a capacitor
 
-A capacitor, a resistor and a good voltmeter can time events far too quick for a stopwatch: a falling ball, a karate chop, an air-rifle pellet. Connect the capacitor and resistor in parallel across a low-voltage d.c. supply, with a thin strip of aluminium foil in the supply lead (strip 1) and a second strip in series with the resistor (strip 2). With both strips intact, the capacitor sits charged at the supply p.d. $V$. Note: if you want repeatable results measure this with a high resolution multimeter.
+In the 1930s, lecturers timed rifle bullets with a capacitor. The same trick works for a hard-thrown ball. Set up two frames a measured distance apart, about 1 m, each with a narrow strip of kitchen foil stretched across it. The first strip carries the current from the supply to the capacitor. The second completes the path through a resistor connected across the capacitor.
 
-The moving object breaks strip 1 first. The capacitor is now cut off from the supply and starts to discharge through the resistor. A moment later the object breaks strip 2, which stops the discharge. The p.d. the capacitor has lost, $\Delta V$, measures the time between the two breaks. For a short interval the discharge current is almost constant at $I = V/R$, so the charge lost is $C\,\Delta V = It$ and $$t = \frac{CR\,\Delta V}{V}.$$ Read the p.d. with a high-resistance digital meter (several megohms) so that the meter itself doesn't drain the capacitor.
+While both strips are whole, the supply keeps the capacitor charged to a steady voltage $V_0$. The ball snaps the first strip, which cuts off the supply, and charge begins draining away through the resistor. Then it reaches the second strip, that snaps too, and the draining stops. The voltage left on the capacitor, $V$, tells you how long the ball took: $$t = RC \ln\frac{V_0}{V}.$$
 
-Timing the karate-chop of a student works well as you can verify the time using a light-gate and entering the width of the student's hand as the card interrupt width.
+With 10 μF and 10 kΩ, $RC$ is 0.1 s. A ball at 20 m s⁻¹ takes 0.05 s to cover the metre, which leaves about 61% of the voltage. Read the voltmeter straight away, because even a good one slowly drains the capacitor. Then check the answer against slow-motion video.
 
-**Adapted from:** [@gibbs1999].
+**Safety:** use a low-voltage supply (12 V is plenty), and throw into a net or a hung blanket with nobody downrange.
+
+**Adapted from:** [@sutton1938, demonstration E-264].
 
 ::::::: {.callout-note collapse="true"}
 ## Practical Info:
@@ -284,17 +286,14 @@ Timing the karate-chop of a student works well as you can verify the time using 
 ::: {.column width="45%"}
 **Equipment**
 
-- Capacitor
+-   10 μF capacitor
+-   10 kΩ resistor
+-   12 V d.c. supply
+-   Digital voltmeter
+-   Kitchen foil and two frames
+-   Metre ruler
+-   Soft ball and a net
 
-- Aluminium foil
-
-- Low voltage dc supply
-
-- Resistor
-
-- Stop clock
-
-- Digital voltmeter
 :::
 
 ::: {.column width="10%"}
@@ -314,13 +313,15 @@ KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star
 :::::::
 
 
-### The energy in a charged capacitor
+### Weighing up the energy in a capacitor with a thermometer
 
-How do you show that a capacitor really stores energy? Turn it into a temperature rise. A two-way switch connects a 10 mF capacitor first to a 30 V supply and then to a small coil of thin constantan wire (2 m of wire about 0.27 mm thick is about right), with a thermocouple tucked into the coil.
+If a capacitor really stores energy, it ought to be able to warm something up. Give it something small to warm: a short nail or a scrap of aluminium of about 5 g, with a heating coil of insulated resistance wire wound tightly round it and a thermistor or thermocouple taped underneath. Charge a 10 mF capacitor to 30 V, then use a two-way switch to connect it to the coil.
 
 ![Charge the capacitor from the supply, then switch it to discharge through the heating coil.](images/capacitor-energy-coil.png){fig-align="center" width="60%" fig-alt="Circuit: 30 V supply, two-way switch, 10 mF capacitor and a constantan heating coil with a thermocouple connected to a millivoltmeter."}
 
-Flick the switch and the thermocouple reading jumps. Now test the formula: if the energy is $\tfrac{1}{2}CV^2$, halving the voltage should give a quarter of the temperature rise. A single discharge gives only a small rise, so switching back and forth several times in quick succession gives a bigger reading to work with.
+Ask for a prediction before you throw the switch. Aluminium needs about 0.9 J to warm 1 g by 1 °C, so 4.5 J should warm 5 g by about 1 °C. It's a small rise, but a data logger shows it clearly. Several quick charge-and-discharge cycles add up to a bigger one.
+
+The best part is halving the voltage. Many students expect half the temperature rise. They get about a quarter, because the energy depends on $V^2$. Swap the capacitor for an iron-cored inductor carrying a steady current and you can ask the same question about $\tfrac{1}{2}LI^2$.
 
 **Theory:** at 30 V the stored energy is $\tfrac{1}{2} \times 0.010 \times 30^2 = 4.5$ J.
 
@@ -333,21 +334,15 @@ Flick the switch and the thermocouple reading jumps. Now test the formula: if th
 ::: {.column width="45%"}
 **Equipment**
 
-- 10 mF capacitor
+-   10 mF capacitor
+-   0–30 V d.c. supply
+-   Small aluminium block or nail, about 5 g
+-   Insulated resistance wire
+-   Thermistor or thermocouple and data logger
+-   Voltmeter
+-   Two-way switch
+-   Leads
 
-- Sensitive digital voltmeter or thermocouple reader
-
-- Coil of wire
-
-- 0-30V d.c. power supply
-
-- Voltmeter
-
-- Switch
-
-- Digital temperature probe or copperconstantan thermocouple
-
-- Leads
 :::
 
 ::: {.column width="10%"}
@@ -366,7 +361,7 @@ KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star
 ::::::
 :::::::
 
-**Adapted from:** [@gibbs1999].
+**Adapted from:** [@weiss1969].
 
 ### A capacitor from foil and a bin liner
 

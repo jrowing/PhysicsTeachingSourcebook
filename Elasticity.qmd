@@ -186,12 +186,6 @@ In the 1860s David Kirkaldy set up a testing works in Southwark in London, with 
 
 ## Practical work and Demos
 
-### Uses of elasticity
-
-Everyday examples to mention when introducing elasticity: a bouncy castle, a space hopper, the elastic in clothes, bridges, trampolines, trainers, cricket bats, aircraft wings, muscles, skin, car bumpers, crash helmets, car and bike suspension, and fishing line. Some mountain bikes even have air suspension forks.
-
-**Adapted from:** [@gibbs1999].
-
 ### Bending of a beam
 
 Support a metre ruler at both ends and hang loads from the middle. Students can investigate how the sag depends on the load, and on the distance between the supports.

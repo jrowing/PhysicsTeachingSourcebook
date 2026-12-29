@@ -589,14 +589,15 @@ KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star
 
 **Idea from:** Franz Melde's vibrating string (1859). **See also:** [@institute_teaching_advanced_physic].
 
-### A twanging ruler
+### A metre rule as a musical instrument
 
-Hold a ruler flat on the bench with part of it sticking out over the edge, and twang the free end: it buzzes with a note. Slide it so that more or less sticks out and the pitch changes; a wooden and a plastic ruler of the same size give different notes because they're different stiffnesses.
+Hold one end of a metre rule down on the bench with the rest over the edge, and pluck it. With most of it sticking out, it flaps slowly enough to count. Pull it in and it turns into a blur, then a buzz, then a note. There's a moment when you stop seeing a vibration and start hearing one, and it's worth going back and forth over it a few times.
 
-It also makes a good investigation of a vibrating cantilever. Clamp a metre rule to the bench, load its end with masses, and time the oscillations. Plotting $\log T$ against $\log M$ (mass on the end) and against $\log L$ (length sticking out) lets students find the power laws for themselves.
+Clamp it properly (a loose grip changes the note) and find the frequency for a range of lengths. Time ten swings for the long ones, and use a tuner app for the short ones. Plot frequency against length and it falls away steeply. Plot it against $1/L^2$ and you get a straight line: half the length, four times the frequency.
 
+Once they have the graph, students can use it backwards. Work out the lengths for the first five notes of a tune, mark them on the rule, and play it.
 
-**Adapted from:** [@gibbs1999].
+**Adapted from:** [@edge1987].
 
 ::::::: {.callout-note collapse="true"}
 ## Practical Info:
@@ -605,7 +606,10 @@ It also makes a good investigation of a vibrating cantilever. Clamp a metre rule
 ::: {.column width="45%"}
 **Equipment**
 
--   Rulers of different thicknesses and materials
+-   Metre rule and shorter rulers
+-   G-clamp
+-   Tuner app
+-   Stopwatch
 
 :::
 
@@ -686,9 +690,13 @@ KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star
 
 **See also:** [@austin_3b22_50_slinky_standing_wav].
 
-### Racing waves along two ropes
+### Four times the tension, twice the speed
 
-A race between two pulses. Set up a pair of matching heavy ropes next to each other, fixed at one side of the lab and passing over pulleys at the other, with a much larger load on one than on the other. Balance a folded card, like a little tent, on each rope near the pulley end as a finishing post. Bring a broom handle down across both ropes at the start, so that the two pulses set off together. The tent on the tighter rope is thrown off first.
+Stretch two matching ropes or solid rubber cords side by side, 5 m long or more, and adjust them to the same tension. Strike both at one end at the same moment with the edge of your hand. The two pulses run neck and neck.
+
+Now give one rope four times the tension of the other. Ask for bets: how much faster will it be? Strike them again. The pulse on the tight rope runs to the far end and all the way back in the time that the other takes to get there once. Twice the speed, not four times. Film it from above to be sure.
+
+Next, set the tensions equal again and swap one rope for another that's half as thick but made of the same stuff. That has a quarter of the mass per metre, and its pulse goes twice as fast as well. Hang a folded card over each rope at the far end, so that the pulse knocks it off, and the class gets a finishing line.
 
 **Theory:** the speed of a wave on a rope is $v = \sqrt{T/\mu}$, where $T$ is the tension and $\mu$ is the rope's mass per metre. If $\mu = 0.1$ kg m⁻¹, tensions of 50 N and 20 N give about 22 and 14 m s⁻¹. To double the speed you need four times the load.
 
@@ -715,13 +723,11 @@ A race between two pulses. Set up a pair of matching heavy ropes next to each ot
 ::: {.column width="45%"}
 **Equipment**
 
--   Two lengths of thick rope
-
--   Two pulleys Masses
-
--   Card
-
--   Broom handle
+-   Two matching ropes or rubber cords, 5 m or more
+-   A thinner cord of the same material
+-   Pulleys and masses
+-   Folded cards
+-   Phone for slow-motion video
 
 :::
 
@@ -743,7 +749,7 @@ KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star
 ::::::
 :::::::
 
-**Adapted from:** [@gibbs1999].
+**Adapted from:** [@sutton1938, demonstration S-23].
 
 ### Rubens' flame tube
 
@@ -932,11 +938,13 @@ KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star
 
 **Idea from:** [@berry1987, ("A classroom apparatus for demonstrating the Doppler effect")].
 
-#### A microwave Doppler speed gun
+#### Radar with a school microwave kit
 
-A school 2.8 cm microwave kit makes a working Doppler radar. Put the transmitter and receiver side by side, both facing the same way, and connect the receiver's output to an amplifier and loudspeaker. Stand a sheet of card upright a little way in front of them, and move a metal sheet back and forth beyond the card: the loudspeaker gives a note whose pitch rises with the speed. Swishing a metre rule works especially well. In a room with good reflections, a waving hand is enough. Police speed guns use microwaves of a similar wavelength, around 3 cm.
+Stand the microwave transmitter and receiver side by side, pointing the same way, and connect the receiver to an amplifier and loudspeaker. Put a sheet of card upright just in front of them, so that a little of the beam is reflected straight back. Now walk towards the kit carrying a metal tray. The loudspeaker hums, and the faster you walk, the higher the hum.
 
-Replace the loudspeaker with an oscilloscope and it becomes very sensitive: even small movements in front of the card show up clearly.
+The receiver gets two waves at once, one from the card at the original frequency and one from the tray, shifted slightly. It can't follow the microwaves themselves, but it can follow the beats between them, and those are at $2fv/c$. For a 10 GHz kit and a brisk walk of 1.5 m s⁻¹, that's 100 Hz, a low hum. Swing a metal rule instead and the pitch slides up and down as it speeds up and slows.
+
+Record it, find the frequency with a tuner app, and work out the speed. Then check with a stopwatch. This is what a police speed gun does, and so do the sensors that open shop doors.
 
 **Theory:** some microwaves reflect straight back from the card, and some pass through and reflect off the moving object, returning with their frequency shifted up (if it's approaching) or down (if it's receding). The receiver combines the two signals and you hear the difference frequency, a beat. For a reflected wave the shift is doubled: $\Delta f = 2fv/c$.
 
@@ -957,7 +965,7 @@ Replace the loudspeaker with an oscilloscope and it becomes very sensitive: even
 :::
 
 
-**Adapted from:** [@gibbs1999].
+**Adapted from:** [@manchester1965].
 
 ::::::: {.callout-note collapse="true"}
 ## Practical Info:
@@ -966,19 +974,11 @@ Replace the loudspeaker with an oscilloscope and it becomes very sensitive: even
 ::: {.column width="45%"}
 **Equipment**
 
--   2.8 cm microwave transmitter and receiver
-
--   Power supply
-
--   Loudspeaker
-
--   Amplifier unit
-
--   A4 cardboard sheet mounted vertically in a base clamp
-
--   Metre ruler and metal plate
-
--   Oscilloscope
+-   Microwave transmitter and receiver (about 10 GHz)
+-   Amplifier and loudspeaker
+-   Sheet of card in a stand
+-   Metal tray and metal rule
+-   Tuner app or oscilloscope
 
 :::
 
@@ -1085,27 +1085,13 @@ KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star
 ::::::
 :::::::
 
-#### Applications of the Doppler Effect
+#### Doppler at arm's length
 
-1.  The redshift of galaxies: the lines in the spectra of galaxies moving away from us are shifted towards the red.
+Take a high-pitched tuning fork, 2000 Hz if you have one, strike it, and swing it quickly away from the class at arm's length. The note drops. Bring it back and it rises. High notes show it best, because the ear is good at noticing small changes there.
 
-2.  The temperature of a plasma: fast-moving atoms broaden the spectral lines.
+For something louder, push a whistle into one end of a metre of rubber tubing, blow through the other end, and whirl it round your head. Those at the front hear the pitch swoop up and down once in every turn. Whoever is being the hub hears no change at all, and that's the best question of the lesson: why not?
 
-3.  Burglar alarms: a moving person shifts the frequency of reflected microwaves or ultrasound.
-
-4.  The rotation of the Sun: one edge is coming towards us and the other going away.
-
-5.  Speed guns: the shift in frequency of microwaves reflected from a moving car.
-
-6.  Blood flow: the shift in frequency of ultrasound reflected from moving blood cells.
-
-**Adapted from:** [@gibbs1999].
-
-#### A swinging tuning fork
-
-The quickest Doppler demonstration there is. Sound a tuning fork on its resonance box, then sweep it at arm's length towards the class and back, over and over. The note wavers, sharper as it comes and flatter as it goes. Someone sitting off to the side hears much less of a change, which is worth asking about.
-
-Then do the sum. At an arm speed of 5 m s⁻¹, the frequency changes by about 1.5% each way, a quarter of a semitone. Record it on a phone, read off the highest and lowest frequencies, and work backwards to find how fast you were waving.
+Put numbers in. If the whistle moves in a circle of radius 0.5 m, twice a second, its speed is about 6 m s⁻¹. That's 1.8% of the speed of sound, so the pitch goes up and down by 1.8%, about a third of a semitone each way. Record it with a spectrogram app and see whether the trace agrees.
 
 ::::::: {.callout-note collapse="true"}
 ## Practical Info:
@@ -1114,9 +1100,9 @@ Then do the sum. At an arm speed of 5 m s⁻¹, the frequency changes by about 1
 ::: {.column width="45%"}
 **Equipment**
 
--   Mounted tuning fork
-
--   Striker
+-   High-pitched tuning fork and striker
+-   Whistle and 1 m of rubber tubing
+-   Phone with a spectrogram app (optional)
 
 :::
 
@@ -1138,7 +1124,7 @@ KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star
 ::::::
 :::::::
 
-**Adapted from:** [@gibbs1999].
+**Adapted from:** [@sutton1938, demonstration S-150].
 
 ### RESONANCE AND DAMPING
 
@@ -1291,11 +1277,7 @@ KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star
 
 **Adapted from:** [@gibbs1999].
 
-#### Resonance between buildings
-
-Sound travels well through the structure of a building. In semi-detached houses, music played in one living room can be heard loudly next door, carried through the joining walls and beams, and the bass notes are the worst, resonating in a large room.
-
-**Adapted from:** [@gibbs1999].
+#### Driven oscillations and resonance
 
 ##### Driving a spring and mass at resonance
 
@@ -1436,52 +1418,6 @@ KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star
 ::::::
 :::::::
 
-###### A spring driven from below
-
-Hang a spring from a stand with a mass on it, and attach a second spring below the mass, connected at its lower end to a vibration generator. Switch on and slowly adjust the frequency until the mass swings with its largest amplitude: resonance.
-
-
-**Adapted from:** [@gibbs1999].
-
-::::::: {.callout-note collapse="true"}
-## Practical Info:
-
-:::::: columns
-::: {.column width="45%"}
-**Equipment**
-
--   Vibration generator
-
--   Signal generator
-
--   50g mass
-
--   Two short helical springs (3 cm x 1 cm unextended)
-
--   Retort stand, boss and clamp
-
--   G clamps
-
-:::
-
-::: {.column width="10%"}
-<!-- empty column to create gap -->
-:::
-
-::: {.column width="45%"}
-**Age range / Keystage**
-
-KS3: {{< fa star >}}
-
-KS4: {{< fa star >}}
-
-KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
-
-
-:::
-::::::
-:::::::
-
 ##### Tacoma Narrows --- resonance in bridges
 
 The film of the Tacoma Narrows Bridge twisting itself apart in 1940 is a must for every physics department (look out for the man abandoning his car). It's often described as resonance, but it was really aeroelastic flutter: the wind and the twisting of the deck fed energy into each other. London's Millennium Bridge had a different problem when it opened in 2000. It swayed sideways because of the people on it, and had to be fitted with dampers (there's more about it in the stories at the start of this chapter).
@@ -1603,18 +1539,6 @@ KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star
 ::::::
 :::::::
 
-##### Feedback
-
-Feedback is when part of the output of a system is fed back into its input. You'll have heard it at sports days and school plays: point a microphone at the loudspeaker it's connected to, and the slightest sound is amplified, comes out of the speaker, goes back into the microphone, is amplified again, and builds up into a piercing howl.
-
-Two analogies: one for positive feedback, where the feedback makes the output grow, and one for negative feedback, where it reduces it.
-
-Positive feedback: a snowball rolling down a snowy hill picks up more snow the bigger it gets, so it grows faster and faster.
-
-Negative feedback: a central heating thermostat. The warmer the room gets, the less the heating comes on, so the temperature stays steady.
-
-**Adapted from:** [@gibbs1999].
-
 ##### The Wilberforce pendulum
 
 A Wilberforce pendulum is a mass hanging on a long spring that can both bounce up and down and twist about the spring's axis. Because stretching a spring also twists it slightly, the two motions are coupled. If the bouncing and twisting frequencies are tuned to be equal, the energy swaps back and forth between them: the mass bounces, gradually stops bouncing and starts twisting, then stops twisting and bounces again.
@@ -1655,12 +1579,6 @@ KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star
 :::::::
 
 **See also:** [@austin_3a70_10_wilberforce_pendulu].
-
-#### Resonating plank
-
-Imagine walking across a field with a long plank on your shoulder. At each step the plank flexes a little and its ends wobble up and down (a). Start to trot and the plank bounces up and down more (b). At one particular speed your steps resonate with the plank, and the ends flap up and down wildly.
-
-**Adapted from:** [@gibbs1999].
 
 ### SOUND
 
@@ -1720,8 +1638,6 @@ A wonderful demonstration of how our hearing works: a Shepard tone, a note that 
 Hold a sea shell to your ear and you hear the "sea". It's really the faint background sounds around you, resonating inside the shell, which is why different shells give different pitches, and why the "sea" is louder in a noisy room. Don't spoil the magic for young children with too much explanation!
 
 
-**Idea from:** [@shepard1964, (who made the endlessly rising tone)].
-
 ::::::: {.callout-note collapse="true"}
 ## Practical Info:
 
@@ -1751,12 +1667,15 @@ KS5: {{< fa star >}}
 ::::::
 :::::::
 
-##### A scale from wooden blocks
+##### Eight sticks that play a scale
 
-Saw eight blocks of hardwood with the same cross-section (about 3 cm by 0.5 cm), cut to lengths of 30.5, 29.5, 28.3, 27.2, 25.8, 24.2, 22.8 and 22.0 cm. Drop each one flat onto a hard floor, tilted slightly so that one end lands first, and they ring out a musical scale, the longest block giving the lowest note.
+Cut eight sticks from the same strip of clear-grained hardwood, 3 cm wide and 0.5 cm thick, to these lengths: 30.5, 29.5, 28.3, 27.2, 25.8, 24.2, 22.8 and 22.0 cm. They look nearly the same, and each makes a dull clack. But drop them on a hard floor one after another, longest first, and everybody hears a major scale.
 
+The octave is the interesting part. A string has to be half as long to sound an octave higher, but the shortest stick is 72% of the longest. In a bar that's bending, the frequency goes as one over the length *squared*, and $1/0.72^2$ is close to 2.
 
-**Adapted from:** [@gibbs1999].
+To make a proper instrument, hang each stick from two threads and tap it in the middle. The threads need to go where the stick isn't moving, 0.22 of the length from each end. If a note is flat, trim the end; if it's sharp, make a shallow saw cut across the middle.
+
+**Adapted from:** [@sutton1938, demonstration S-119].
 
 ::::::: {.callout-note collapse="true"}
 ## Practical Info:
@@ -1765,7 +1684,9 @@ Saw eight blocks of hardwood with the same cross-section (about 3 cm by 0.5 cm),
 ::: {.column width="45%"}
 **Equipment**
 
--   Wooden blocks cut to size
+-   Hardwood strip, 3 cm by 0.5 cm, cut to the eight lengths
+-   Thread (optional)
+-   Saw and sandpaper for tuning
 
 :::
 
@@ -1984,12 +1905,13 @@ Once it's singing, tip the tube slowly towards the horizontal. The note fades ou
 
 **Idea from:** Petrus Rijke's singing tube (1859).
 
-##### A bottle that sings higher as it fills
+##### The rising note of a filling bottle
 
-Hold a tall bottle under a running tap and listen as it fills. The note rises steadily. The column of air left above the water resonates, and as the water rises the air column gets shorter, so its resonant frequency goes up. With practice you can tell how full a bottle is by ear.
+Close your eyes and fill a tall bottle from the tap. You know when it's nearly full, because the pitch climbs, slowly at first and then in a rush. Pour in front of the class, screened from view, and have them shout 'stop' just before it overflows. They're very good at it.
 
+The splashing water makes noise at every frequency, and the column of air above it picks out the one that fits. It's closed at the bottom by the water and open at the top, so $f = v/4L$. Going from 20 cm of air to 10 cm raises the note by an octave, and so does going from 10 cm to 5 cm, in half the time. That's the reason for the rush at the end.
 
-**Adapted from:** [@gibbs1999].
+**Adapted from:** [@sutton1938, demonstration S-111].
 
 ::::::: {.callout-note collapse="true"}
 ## Practical Info:
@@ -1998,7 +1920,9 @@ Hold a tall bottle under a running tap and listen as it fills. The note rises st
 ::: {.column width="45%"}
 **Equipment**
 
--   Milk bottle and a supply of water
+-   Tall bottle or measuring cylinder
+-   Jug of water or a tap
+-   Screen
 
 :::
 
@@ -2020,52 +1944,25 @@ KS5: {{< fa star >}}
 ::::::
 :::::::
 
-#### Sharp and flat!
+#### Warm whistles play sharp
 
-Wind instruments go sharp in a warm concert hall. The speed of sound goes up with temperature, so the frequency of the pipe goes up too.
+Orchestras tune up again once the hall has warmed, and this shows why. Join two identical metal whistles to a T-piece so that you can blow them together, and adjust them until they play the same note. Warm one with a hair dryer and blow again. You hear a rapid throbbing: the notes no longer match, and the beats give it away.
 
-The type of gas has no effect on the pitch of a stringed instrument, though, because the note is set by the string.
+Sound travels faster in warm air, by about 0.6 m s⁻¹ for every degree. The length of the whistle has hardly changed, so the wavelength is the same and the frequency has to rise. Ten degrees sharpens a note by nearly 2%, about a third of a semitone. Count the beats per second, and you can work out how warm the air in the whistle was.
 
-**Adapted from:** [@gibbs1999].
+A guitar does the reverse. Its strings expand when they warm up, the tension falls, and it goes flat. That's bad luck for anybody who has to play in both sections.
 
-##### The clucking chicken
+**Adapted from:** [@sutton1938, demonstration S-83 and S-84].
 
-Cover one end of a short cardboard tube (about 5 cm long and 5 cm across) with tracing paper or a stretched balloon, and fix a length of string through a hole in the middle. Glue a cut-out chicken to the tube for fun. Put a little rosin (or wet your fingers) and pull them down the string in short jerks. The string vibrates by stick-slip, the paper picks up the vibration, and the tube amplifies it into a loud cluck. A cheap toy that brings together friction, vibration and resonance.
+##### The tin can that barks
 
+Rub some rosin on a piece of string and pull it between your finger and thumb. You can feel it judder, but there's hardly any sound. Now thread the string through a small hole in the middle of a paper drumskin stretched over the end of a tin can, and knot it on the inside. Pull again, in short jerks, and the can barks like a dog.
 
-**Adapted from:** [@gibbs1999].
+Your fingers stick to the string and slip, over and over, and send vibrations along it. A thin string slides through the air without moving much of it, so it's a very poor loudspeaker. The drumskin has a large area and pushes a lot of air, and the can adds its own resonance.
 
-::::::: {.callout-note collapse="true"}
-## Practical Info:
+Get students to tune their animal. A big tin gives a big dog, and a yoghurt pot gives a small one. A wet cloth works instead of rosin. The same idea is used in the cuíca, the drum that seems to laugh in samba music from Brazil.
 
-:::::: columns
-::: {.column width="45%"}
-**Equipment**
-
--   Chicken made from cardboard tube and tracing paper
-
--   Rosin
-
--   Thread
-
-:::
-
-::: {.column width="10%"}
-<!-- empty column to create gap -->
-:::
-
-::: {.column width="45%"}
-
-:::
-::::::
-:::::::
-
-##### Skiffle instruments
-
-The skiffle bands of the 1950s made music with two home-made instruments, both of which make good demonstrations. The tea-chest bass is an upturned wooden box with a broom handle standing on one edge and a single string from the top of the handle to the middle of the box's top. Pull the handle back to tighten the string and raise the note; the box's large volume of air resonates and makes it loud. The washboard is played by running thimbles or a wooden stick across its ridges for a rhythm.
-
-
-**Adapted from:** [@gibbs1999].
+**Adapted from:** [@sutton1938, demonstration S-108].
 
 ::::::: {.callout-note collapse="true"}
 ## Practical Info:
@@ -2074,13 +1971,10 @@ The skiffle bands of the 1950s made music with two home-made instruments, both o
 ::: {.column width="45%"}
 **Equipment**
 
--   Tea chest
-
--   Broom handle
-
+-   Tin cans and pots of different sizes
+-   Strong paper or a balloon for the drumskin
 -   String
-
--   Washboard
+-   Rosin or a wet cloth
 
 :::
 
@@ -2089,34 +1983,30 @@ The skiffle bands of the 1950s made music with two home-made instruments, both o
 :::
 
 ::: {.column width="45%"}
-**Age range / Keystage**
-
-KS3: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
-
-KS4: {{< fa star >}}
-
-KS5: {{< fa star >}}
-
 
 :::
 ::::::
 :::::::
 
-##### Musical jars
+##### Popping a tune
 
-Fill a row of jars or bottles with different amounts of water and play a scale, then a tune. You get better with practice!
+Fill a row of test tubes to different depths with water and push a cork firmly into each. Pull them out in quick succession, and the pops make a tune. Each pop sets the air in the tube ringing, and the less air there is, the higher the note.
 
-**Adapted from:** [@gibbs1999].
+Tie the corks to a long stick at the right spacing and one person can play a whole phrase with a single sweep. Then pour water into a row of thin glasses and stroke or tap the rims instead. This time the fuller glass has the *lower* note. Ask why adding water has the opposite effect: here it's the glass that vibrates, and the water makes it heavier.
 
-##### The speed of sound from an echo
+**Adapted from:** [@sutton1938, demonstration S-111].
 
-Find a large flat wall outside, ideally about 200 m away across a playing field. Bang two blocks of wood together (or use clapper boards) and time how long the echo takes to come back; the sound travels 400 m there and back. A long distance gives a time long enough to measure, and because the sound goes both ways, the effect of any wind largely cancels. A neat way to improve the timing: clap in rhythm so that each clap coincides with the echo of the previous one, then time 20 claps. It also keeps the whole class together in one place.
+##### Clapping in time with an echo
 
-Discuss the result and how it depends on the air temperature.
+Stand about 50 m from a large flat wall and clap. The echo comes back too soon to time with a stopwatch, so turn it into a rhythm. Clap, and keep clapping so that the pattern is *clap, echo, rest, rest*, with the four beats evenly spaced. A second student conducts, and a third times 20 complete bars.
+
+Each bar is four beats long, and the sound makes its trip to the wall and back in one of them. So if a bar lasts time $T$ and the wall is a distance $d$ away, the speed of sound is $$v = \frac{2d}{T/4} = \frac{8d}{T}.$$ At 50 m, a bar should take about 1.2 s. Over 20 bars the reaction-time error almost vanishes, and a class can get within a few per cent.
+
+Repeat it on a cold morning and a hot afternoon. The difference is small, but a careful group can find it.
 
 **Theory:** sound is passed on by collisions between molecules, so its speed is linked to their speed. For an ideal gas, $$v = \sqrt{\frac{\gamma RT}{M}},$$ where $T$ is the absolute temperature, $M$ the molar mass and $\gamma$ about 1.4 for air. Sound is faster in warmer air and in gases of lighter molecules: about 340 m s⁻¹ in air at 20 °C, nearly 1000 m s⁻¹ in helium.
 
-**Safety:** use ear defenders with anything loud. Starting pistols that look like real guns are not allowed in schools.
+**Safety:** hands are loud enough. If you use clapper boards, wear ear defenders.
 
 ::: {.content-visible when-profile="plain"}
 :::: {.callout-tip .plain-terms collapse="true" icon="false"}
@@ -2135,7 +2025,7 @@ Discuss the result and how it depends on the air temperature.
 :::
 
 
-**Adapted from:** [@gibbs1999].
+**Adapted from:** [@gale1980].
 
 ::::::: {.callout-note collapse="true"}
 ## Practical Info:
@@ -2144,11 +2034,9 @@ Discuss the result and how it depends on the air temperature.
 ::: {.column width="45%"}
 **Equipment**
 
+-   Large flat wall with open ground in front
 -   Long measuring tape
-
--   Stop clocks
-
--   Clapper boards
+-   Stopwatch
 
 :::
 
@@ -2264,52 +2152,6 @@ KS3: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star
 KS4: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
 
 KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
-
-
-:::
-::::::
-:::::::
-
-##### Whispering across the room with two dishes
-
-Point two large concave dishes at each other across the room. Put a small loudspeaker (or a ticking watch) at the focus of one and a microphone, or your ear, at the focus of the other: the sound seems to be right next to you, even though the source is metres away. On an oscilloscope via an amplifier, the signal drops sharply if you move the microphone off the focus.
-
-![Sound from one focus ends up at the other.](images/whispering-dishes.png){fig-align="center" width="65%" fig-alt="Two concave dishes facing each other; sound from the focus of one crosses in parallel lines to the focus of the other."}
-
-A simpler version: hold a large concave mirror in front of your face and talk. Move it until your mouth is at its centre of curvature and your voice comes back loudly.
-
-
-**Adapted from:** [@gibbs1999].
-
-::::::: {.callout-note collapse="true"}
-## Practical Info:
-
-:::::: columns
-::: {.column width="45%"}
-**Equipment**
-
--   Two large concave mirrors - diameter around 45 cm
-
--   Microphone
-
--   Amplifier
-
--   Oscilloscope
-
-:::
-
-::: {.column width="10%"}
-<!-- empty column to create gap -->
-:::
-
-::: {.column width="45%"}
-**Age range / Keystage**
-
-KS3: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
-
-KS4: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
-
-KS5: {{< fa star >}}
 
 
 :::
@@ -2767,20 +2609,25 @@ Or record the sound with a microphone and compare the recordings.
 
 **Adapted from:** [@gibbs1999].
 
-###### Reverberation time in a concert hall
+###### How long does your classroom ring?
 
-The reverberation time of a room is the time it takes a sound to die away to a millionth of its intensity (a drop of 60 dB). For orchestral music, about 2 s is ideal. For comparison, Boston's Symphony Hall, famous for its sound, has a reverberation time of roughly 1.9 s with an audience in.
+Burst a balloon in the classroom and then in the sports hall. The second one seems to go on for ever. The reverberation time is how long a sound takes to fall by 60 dB, to a millionth of its intensity. Record the bang on a phone with an app that shows level against time, and measure how long the trace takes to drop by 20 dB. Multiply by three: the last part is usually lost in the background noise.
 
-Symphony Hall in Birmingham is perhaps even cleverer. Behind the walls of the hall are huge empty "reverberation chambers", with large doors that can be opened or closed. Opening the doors adds the volume of the chambers to the hall, so the reverberation time gets longer, which suits a big choir or an organ; closing them makes it shorter, which suits speech or chamber music.
+Compare rooms, and then change one. Hang up coats, open the windows, bring in thirty people. A classroom should be well under a second, or speech turns to mush. A concert hall is designed for about 2 s, and a big stone church can manage 6 s or more.
 
-**Adapted from:** [@gibbs1999].
+Wallace Sabine worked out the rule in the 1890s by borrowing seat cushions from a theatre at night: $T = 0.16\,V/A$, where $V$ is the volume in cubic metres and $A$ is the total absorbing area in square metres. An open window counts as perfect absorption, because the sound never comes back.
 
-###### A tuning fork kicks a ball
+**Adapted from:** [@sutton1938, demonstration S-146]. **See also:** [@zych1980].
 
-The prongs of a sounding tuning fork move too little to see. To show that they are vibrating, with plenty of energy, hang a small polystyrene ball (or a table-tennis ball) on a thread, strike the fork, and touch one prong gently to the ball. The ball is flung violently away. Touch the fork to the surface of a glass of water for an equally convincing splash.
+###### The ball that listens to a tuning fork
 
+Stand two matching tuning forks on resonance boxes, open ends facing, a metre or more apart. Hang a small polystyrene ball on a thread so that it just rests against a prong of the second fork. Strike the first one. Nobody has touched the second fork, but the ball jumps away from it and keeps getting kicked.
 
-**Adapted from:** [@gibbs1999].
+Damp the first fork with your hand, and you can still hear the second one singing. Then stick a small lump of Blu Tack on one prong and do it again. Now the ball doesn't move, because the forks no longer match.
+
+One demonstration has shown three things: a sounding object is moving, sound carries energy across a room, and resonance needs the frequencies to agree. For a big class, throw the ball's shadow on a screen.
+
+**Adapted from:** [@sutton1938, demonstration S-50].
 
 ::::::: {.callout-note collapse="true"}
 ## Practical Info:
@@ -2789,13 +2636,10 @@ The prongs of a sounding tuning fork move too little to see. To show that they a
 ::: {.column width="45%"}
 **Equipment**
 
--   Small (0.5 cm diameter) polystyrene ball
-
--   Thread
-
--   Support
-
--   Tuning fork
+-   Two matching tuning forks on resonance boxes
+-   Small polystyrene ball on a thread
+-   Blu Tack
+-   Lamp and screen (optional)
 
 :::
 
@@ -3296,6 +3140,8 @@ KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}}
 ### A beam of sound
 
 Put a ticking clock or a phone playing clicks at the focus of a large concave reflector (a satellite dish or salad bowl) and sweep the 'beam' of sound across the room. A second dish across the room focuses it onto a listener's ear: a 'whispering dish'.
+
+![Sound from one focus ends up at the other.](images/whispering-dishes.png){fig-align="center" width="65%" fig-alt="Two concave dishes facing each other; sound from the focus of one crosses in parallel lines to the focus of the other."}
 
 **Theory:** Sound reflects from curved surfaces just as light does; at the focus, waves arrive in phase and add up.
 

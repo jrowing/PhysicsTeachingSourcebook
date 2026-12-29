@@ -738,11 +738,15 @@ To extend it:
 
 **Idea from:** [@featonby2014, no. 61]. **See also:** [@vandenberg2025, §2.3 "Fall and Air Drag"].
 
-### Galileo inclined planes
+### Galileo's circle
 
-A lovely variation of Galileo's diluted gravity. Take a bicycle wheel without its spokes and hold it vertically. Stretch a set of wires from the top of the rim to different points around it, and thread a bead onto each. Let all the beads go from the top together: they stay on a circle as they slide, and they all reach the rim at the same moment.
+Bend a stiff metal strip into a hoop a metre or more across and stand it upright. From the highest point, stretch thin wires tightly to the rim, one every 15° or so, and thread a bead on each. Hold all the beads together at the top. Which one will reach the rim first: the one on the steep wire, which goes fastest, or the one on the shallow wire, which has the shortest trip?
 
-**Adapted from:** [@gibbs1999].
+Let them all go. At every moment the beads lie on a circle, which grows until it fits the hoop exactly. They all arrive together, and you hear one click.
+
+A wire at angle $\theta$ to the vertical has length $2R\cos\theta$, and a bead slides down it with acceleration $g\cos\theta$. The two cosines cancel, so the time is $2\sqrt{R/g}$ for every wire. For a hoop of radius 0.6 m, that's half a second. A cheaper version uses a sheet of plywood with the circle drawn on it and tight wires strung between nails.
+
+**Adapted from:** [@sutton1938, demonstration M-88].
 
 ### Falling through the Earth
 

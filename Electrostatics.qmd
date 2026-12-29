@@ -268,16 +268,18 @@ KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star
 
 ![The honeycomb of collecting tubes from a precipitator, before it was fitted. *Lukasz Katlewa, CC BY-SA 3.0.*](images/stories/precipitator-tubes.jpg){.story-picture width="45%"}
 
-Fix two metal plates upright and parallel inside a clear plastic sandwich box, with leads brought out through the side. Fill the box with smoke (from a smouldering taper or incense stick) and put the lid on. Connect the plates to a Van de Graaff generator or an EHT supply and switch on: the smoke vanishes within seconds as the charged particles are pulled onto the plates. Students can investigate how the clearing time depends on the voltage.
+A model factory chimney. Stand a metal pipe upright, about 5 cm wide and 60 cm tall, and run a fine bare wire down its middle, held at each end by plastic supports so that it doesn't touch the pipe. Join the wire to the dome of a Van de Graaff generator and the pipe to earth. Put a smouldering incense stick at the bottom, so that smoke drifts out of the top. Start the generator, and the smoke stops. Switch off, and it comes back.
+
+The field is strongest close to the thin wire, strong enough to tear charges off air molecules. The ions stick to passing smoke particles, and the field drives those to the wall of the pipe. Look inside afterwards and you'll find the soot. Power stations and cement works clean their flue gases like this.
+
+For a view of what's happening inside, use a clear plastic box with a flat metal plate at each side. It clears more slowly, but everybody can see the smoke go.
 
 ![The smoke particles end up on the plates.](images/smoke-precipitator.png){fig-align="center" width="93%" fig-alt="A box with two metal plates, filled with smoke when the supply is off and clear when it is on, with the smoke on the plates."}
-
-Electrostatic precipitators in power station and factory chimneys work on exactly this principle.
 
 **Safety:** use a school EHT supply limited to 5 mA or less, and don't touch the connections while it's on.
 
 
-**Adapted from:** [@gibbs1999].
+**Adapted from:** [@sutton1938, demonstration A-5]. **See also:** [@freier1981, demonstration Eb-12].
 
 ::::::: {.callout-note collapse="true"}
 ## Practical Info:
@@ -286,11 +288,12 @@ Electrostatic precipitators in power station and factory chimneys work on exactl
 ::: {.column width="45%"}
 **Equipment**
 
--   Plastic box smoke separator
-
--   Van de Graaff generator or EH T supply
-
--   Smoke generator
+-   Metal pipe, about 5 cm by 60 cm
+-   Fine bare wire and plastic supports
+-   Van de Graaff generator
+-   Incense stick
+-   Clear plastic box with two metal plates (optional)
+-   EHT supply for the box, limited to 5 mA or less
 
 :::
 
@@ -405,12 +408,15 @@ Start by collecting examples that students already know. Good prompts:
 
 
 
-### Bubbles near a Van de Graaff
+### Smart bubbles
 
-Switch on a Van de Graaff and blow a stream of soap bubbles towards the dome. The uncharged bubbles are first attracted to it, because the dome induces an opposite charge on their near sides. When a bubble touches the dome it picks up the same charge as the dome and is flung away at once. Charged bubbles then hover around and away from the dome, a pleasing way to see both induction and like-charge repulsion.
+The bubbles seem to learn from each other. Start the Van de Graaff and blow a steady stream of bubbles towards the dome. The first ones speed up as they get close and are pulled in. One hits the dome and bursts, and after that the rest change their minds: they swerve away and sail off round the room.
 
+Ask the class what the later bubbles 'know'. The first bubbles were neutral. The dome pulled the opposite charge in the soap film to the near side, and that side was attracted more strongly than the far side was repelled. When a bubble burst on the dome, its droplets were flung off carrying the dome's charge, and they landed on the bubbles behind. From then on, like charges repelled.
 
-**Adapted from:** [@gibbs1999].
+Try joined double bubbles as well, and hold an earthed ball on the other side of the stream to steer the charged ones.
+
+**Adapted from:** [@ruether1995]. **See also:** [@prigo1976].
 
 ::::::: {.callout-note collapse="true"}
 ## Practical Info:
@@ -420,8 +426,8 @@ Switch on a Van de Graaff and blow a stream of soap bubbles towards the dome. Th
 **Equipment**
 
 -   Van de Graaff generator
-
--   Bubble liquid and blower
+-   Bubble mixture and blower
+-   Earthed metal sphere (optional)
 
 :::
 
@@ -532,12 +538,16 @@ KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star
 
 ![A spark plug from the middle of the last century. *R. Henrik Nilsson, CC BY 4.0.*](images/stories/spark-plug.jpg){.story-picture width="45%" margin-width="50%"}
 
-A car spark plug and a Van de Graaff show how petrol engines ignite their fuel. Connect the central terminal of the plug to the dome with a lead and clip, earth the plug's metal body, and switch on. A spark jumps the plug's gap every time the dome charges up. Compare the gap size with the distance a spark can jump between the dome and an earthed sphere.
+Clip a lead from the dome of a small Van de Graaff to the top terminal of a car spark plug, and earth the metal body. With the room dim, a bright blue spark snaps across the gap every second or so. Pass a few old plugs round first, so that everyone knows where to look.
+
+The gap is a bit under 1 mm. Air breaks down at around 3 kV for each millimetre, so the spark needs only a few thousand volts, far less than the dome could reach by itself. That's why the big sparks from the dome stop as soon as you connect the plug. In a running engine the pressure is much higher when the plug fires, and the ignition coil has to supply far more.
+
+In the 1930s the plug was screwed into the wall of a corked can full of hydrogen and oxygen, and the spark blew the cork across the lecture theatre. Tell the story, but leave the gas out.
 
 **Safety:** a Van de Graaff gives sudden, harmless but startling shocks; practise beforehand so you know where the sparks go.
 
 
-**Adapted from:** [@gibbs1999].
+**Adapted from:** [@sutton1938, demonstration E-55].
 
 ::::::: {.callout-note collapse="true"}
 ## Practical Info:
@@ -624,47 +634,6 @@ KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star
 ::::::
 :::::::
 
-### A paper flower charged along a wire
-
-Make a paper flower with a foil cake case for its centre. Rub a plastic bottle, and use a wire taped to it to touch the flower and charge it. The petals rise. It shows that static charge can flow along a wire, just like current electricity.
-
-**Adapted from:** [@gibbs1999].
-
-::::::: {.callout-note collapse="true"}
-## Practical Info:
-
-:::::: columns
-::: {.column width="45%"}
-**Equipment**
-
--   Plastic bottle
-
--   Metal foil cake case
-
--   Wire
-
-:::
-
-::: {.column width="10%"}
-<!-- empty column to create gap -->
-:::
-
-::: {.column width="45%"}
-**Age range / Keystage**
-
-KS3: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
-
-KS4: {{< fa star >}}
-
-KS5: {{< fa star >}}
-
-
-:::
-::::::
-:::::::
-
-
-
 ### A flame triggers a spark counter
 
 Turn up the EHT supply to a spark counter until it's just below the point where sparks start on their own (around 4 to 5 kV). Now bring a lit taper near and waft the flame towards the gauze: sparking starts immediately. The flame fills the gap with ions, which start the breakdown of the air, just as ionising radiation does when the spark counter detects alpha particles.
@@ -708,14 +677,6 @@ KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
 :::
 ::::::
 :::::::
-
-### Van de Graaff and cotton wool to show field lines
-
-You can see the field around a charged dome by fixing some cotton wool, or a long-haired wig, on top. The strands all get the same charge, repel each other and stand out along the field lines.
-
-**Safety:** the Van de Graaff can give unexpected (harmless but startling) shocks. Practise first so you know what to expect.
-
-**Adapted from:** [@gibbs1999].
 
 ### Watch glass electrostatic repulsion
 
@@ -761,16 +722,18 @@ KS5: {{< fa star >}}
 
 ### Dancing figures between charged plates
 
-Set up two flat aluminium plates horizontally, one above the other, about 5 cm apart (old "macro Millikan" apparatus is ideal, but two sheets of aluminium on insulating supports work just as well). Connect them to an EHT supply of up to 5 kV. Lay a few little figures cut from tissue paper on the lower plate. As you turn up the voltage, they stand up and then lift and drift up and down between the plates. Tissue paper works better than foil because it conducts poorly, so the figures charge and discharge slowly and move gently. Puffed wheat, and a sprinkling of sugar or flour, also work well: the grains bounce rapidly up and down.
+Lecturers used to sprinkle aluminium powder between two charged plates and throw its shadow on a screen, where it looked like a blizzard going both ways at once. Tiny figures are more fun and less messy. Cut them from foil-backed paper, a centimetre or two tall, and lay them on the lower of two horizontal metal plates a few centimetres apart. Raise the voltage slowly. The figures twitch, get to their feet, leap to the top plate, drop, and leap again.
 
 ![The figures carry charge from plate to plate.](images/dancing-figures.png){fig-align="center" width="91%" fig-alt="Little paper figures between two charged plates: one standing on the lower plate, one rising and one falling."}
 
-Each grain picks up an induced charge, is attracted to the top plate, takes on that plate's charge, is repelled back down, and so on. Adjust the voltage and plate separation until the motion is lively but controlled.
+A figure lying on the lower plate picks up the plate's charge, so it's repelled and flies up. At the top plate it swaps that charge for the opposite one and is thrown back. Every trip carries a little charge across the gap. A sensitive meter in the circuit shows a small current, and it rises when more dancers join in. It's a good model for ions carrying a current through a gas.
+
+Metal-painted polystyrene balls work too, and you can hear them rattle.
 
 **Safety:** use a school EHT supply limited to 5 mA or less, and don't touch the connections while it's on.
 
 
-**Adapted from:** [@gibbs1999].
+**Adapted from:** [@sutton1938, demonstration E-43].
 
 ::::::: {.callout-note collapse="true"}
 ## Practical Info:
@@ -779,17 +742,11 @@ Each grain picks up an induced charge, is attracted to the top plate, takes on t
 ::: {.column width="45%"}
 **Equipment**
 
--   Two metal plates mounted horizontally and separated by polythene spacers
-
+-   Two flat metal plates with insulating spacers
 -   EHT supply limited to 5 mA or less
-
--   Paper
-
--   Sugar
-
--   Puffed wheat
-
--   Flour
+-   Foil-backed paper figures
+-   Metal-painted polystyrene balls (optional)
+-   Sensitive ammeter (optional)
 
 :::
 
@@ -811,12 +768,15 @@ KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star
 ::::::
 :::::::
 
-### Static from peeling film
+### Two kinds of charge from a roll of tape
 
-Peel cling film, sticky-backed book-covering film or a plastic document wallet away from its backing, and both surfaces become charged, which is why these films cling and crackle. Test each surface with a gold-leaf electroscope (or a charge detector): the film and its backing carry opposite charges. It's a good starting point for discussing charging by separation, rather than by rubbing.
+All you need is a roll of clear sticky tape. Press a 10 cm strip onto the bench as a base layer. Stick a second strip on top of it, folding over one end as a handle, and mark that handle B. Stick a third on top of B and mark it T. Make another set the same way.
 
+Lift B and T off the base layer together and stroke them with a finger to remove any stray charge. Then pull them apart quickly. Hang them near each other and they attract. Now bring T near the T from the other set: they repel. So do two Bs. In a couple of minutes the class has found that there are two kinds of charge, that like charges repel, and that separating two surfaces makes both kinds at once.
 
-**Adapted from:** [@gibbs1999].
+Which one is positive? Bring up a balloon rubbed on hair, which is negative, and see which strip it repels. Then ask where else this happens. Cling film coming off the roll and a plastic wallet being peeled open behave the same way.
+
+**Adapted from:** [@harrington2000].
 
 ::::::: {.callout-note collapse="true"}
 ## Practical Info:
@@ -825,11 +785,10 @@ Peel cling film, sticky-backed book-covering film or a plastic document wallet a
 ::: {.column width="45%"}
 **Equipment**
 
--   Plastic document sleeve
-
--   Roll of book covering film
-
--   Cling film
+-   Clear sticky tape
+-   Pen
+-   Clean dry bench
+-   Balloon
 
 :::
 
@@ -956,16 +915,20 @@ KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}}
 
 **Idea from:** [@university_of_co_fun_fly_stick] and [@maryland_j1_06, (which give the wand opposite signs)]. **See also:** [@lincoln2025].
 
-### A soap-bubble Millikan experiment
+### Hovering bubbles: a giant Millikan experiment
 
-Clamp a short metal tube in an insulated holder, connect it to the dome of a Van de Graaff, and fit a length of rubber tubing to the far end so you can blow through it. Dip the open end in soap solution and, with the generator running, blow a bubble: it picks up charge from the tube. Turn the generator off and waft the bubble between two horizontal metal plates connected to an EHT supply (or to the dome and earth). By adjusting the voltage or the plate separation, you can make the charged bubble rise, sink or hang still in mid-air, a lovely large-scale model of Millikan's oil-drop experiment. If you could find the bubble's mass, you could even work out its charge.
+Millikan balanced charged oil drops too small to see without a microscope. A soap bubble does the same job on a scale the whole class can watch. Blow the bubble from a metal tube held in an insulating handle and joined by a lead to a Van de Graaff, so that it leaves carrying charge. Turn the generator off, and guide the bubble with gentle wafts into the space between two large horizontal plates.
 
 ![The forces on the bubble when it hovers.](images/soap-bubble-millikan.png){fig-align="center" width="78%" fig-alt="A positively charged bubble between two horizontal plates, with the electric force upwards and its weight downwards."}
+
+Connect the plates to an EHT supply. One way round, the bubble sinks faster; the other way, it slows, stops or climbs. When it hangs still, the electric force equals its weight: $qV/d = mg$. Students can put in an estimate for the mass (a few milligrams) and get a rough charge.
+
+Bubbles don't last, so have a steadier version ready. Hang a metal-painted table-tennis ball by a thread from one end of a light balanced beam, so that it floats between the plates, and touch it to one of them to charge it. It will rise and fall as you change the voltage, for as long as you like.
 
 **Safety:** a Van de Graaff gives sudden, harmless but startling shocks; practise beforehand so you know where the sparks go.
 
 
-**Adapted from:** [@gibbs1999].
+**Adapted from:** [@meiners1970, demonstration 29-2.6]. **See also:** [@sutton1938, demonstration A-75].
 
 ::::::: {.callout-note collapse="true"}
 ## Practical Info:
@@ -974,15 +937,13 @@ Clamp a short metal tube in an insulated holder, connect it to the dome of a Van
 ::: {.column width="45%"}
 **Equipment**
 
--   Two metal plates mounted horizontally and separated by polythene spacers
-
--   Soap bubble liquid
-
--   Metal tube
-
+-   Two large metal plates on insulating supports
+-   EHT supply limited to 5 mA or less
+-   Metal tube with an insulating handle
 -   Rubber tubing
-
--   Van de Graaff generator or EHT supply limited to 5 mA or less
+-   Bubble mixture
+-   Van de Graaff generator
+-   Metal-painted table-tennis ball, thread and light beam (optional)
 
 :::
 
@@ -1101,12 +1062,15 @@ KS5: {{< fa star >}}
 
 ![A plasma globe. *Colin, CC BY-SA 3.0.*](images/stories/plasma-globe.jpg){.story-picture width="45%" margin-width="50%"}
 
-Switch on a plasma ball and hold an ordinary fluorescent tube near it, by one end, with the other end a few centimetres from the glass. The tube lights up, although it isn't connected to anything. Slide your other hand along the tube and the glow stops at your hand, as if you were wiping it off.
+Turn the lights down and bring a small fluorescent tube towards a plasma globe. It starts to glow before it touches the glass, with nothing plugged in. Walk backwards and measure how far away you can get before it goes out.
 
-The plasma ball's central electrode is at a high, rapidly alternating voltage, so it has a strong alternating electric field around it. The p.d. between the near and far ends of the tube is enough to excite the gas inside. Your hand connects part of the tube to earth, so only the section between your hand and the ball lights.
+There's more to find with the same kit. Grip the tube halfway along: only the half nearer the globe stays lit. Your hand is a path to earth, so there's hardly any field beyond it. Slide your hand and the bright part grows and shrinks. Turn the tube side-on to the globe and it goes dim, because its two ends are now at about the same potential.
 
+The electrode in the middle of the globe is at several thousand volts and reverses tens of thousands of times a second. The changing field reaches out through the glass and drives a small current back and forth through the gas in the tube. Try a neon indicator lamp and a gas spectrum tube too.
 
-**Adapted from:** [@gibbs1999].
+**Safety:** keep phones and other electronics away from the globe. Anyone with a pacemaker or another implanted device should keep well back. Don't put metal objects on the glass.
+
+**Adapted from:** [@lincoln2018].
 
 ::::::: {.callout-note collapse="true"}
 ## Practical Info:
@@ -1139,18 +1103,20 @@ KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star
 ::::::
 :::::::
 
-### Flames, ions and electric fields
+### Splitting a flame with an electric field
 
-**(a)** Stand a candle midway between two vertical metal plates connected to an EHT supply, with a sensitive meter (such as a nanoammeter) in the circuit. With the candle unlit, the meter shows nothing. Light the candle: a current flows, and the flame is pulled sideways towards one plate. The flame produces ions, so the air between the plates can now carry a current, and the charged particles in the flame are pushed along the field. Project the flame's shadow onto a screen so everyone can see the lean.
+A flame is full of ions, and an electric field can sort them. Stand two metal plates upright a few centimetres apart on insulating supports and connect them to an EHT supply through a sensitive meter. Light a candle between them and switch on. The flame leans over, and the meter shows a small current that wasn't there before you lit it.
 
-![The circuit for part (a).](images/flame-between-plates.png){fig-align="center" width="78%" fig-alt="A candle flame leaning towards one of two charged plates connected to a high-voltage supply and a nanoammeter."}
+![The circuit with the flame between the plates.](images/flame-between-plates.png){fig-align="center" width="78%" fig-alt="A candle flame leaning towards one of two charged plates connected to a high-voltage supply and a nanoammeter."}
 
-**(b)** A tiny gas flame on a fine jet makes a probe for electric fields: move it around between charged plates and see how far it bends. The bigger the lean, the stronger the field.
+Now lower the candle until the flame is just below the plates, so that only the hot gas rises between them. Put a small bright lamp a few metres away and look at the shadow on the wall. With the supply off there's one rising plume. Switch on, and it divides in two: one stream bends towards the positive plate and the other towards the negative.
+
+That settles an argument. A flame leaning one way might suggest that it's charged. Two streams show that it holds both kinds of ion.
 
 **Safety:** use a school EHT supply limited to 5 mA or less, and don't touch the connections while it's on.
 
 
-**Adapted from:** [@gibbs1999].
+**Adapted from:** [@sutton1938, demonstration E-51].
 
 ::::::: {.callout-note collapse="true"}
 ## Practical Info:
@@ -1159,13 +1125,11 @@ KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star
 ::: {.column width="45%"}
 **Equipment**
 
--   Two metal plates mounted on insulating holders
-
+-   Two metal plates on insulating supports
 -   EHT supply limited to 5 mA or less
-
 -   Candle
-
--   Glass flame jet
+-   Sensitive ammeter
+-   Small bright lamp and a pale wall
 
 :::
 
@@ -1186,19 +1150,6 @@ KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star
 :::
 ::::::
 :::::::
-
-### Cars and electrostatics
-
-You sometimes get a shock as you get out of a car. Here are some (not very serious) ways to stop it:
-
-(a) drive in wellington boots and a wetsuit
-(b) throw out an anchor before you get out
-(c) carry a passenger to jump out first
-(d) keep the radio aerial up
-
-The real answer: hold on to the metal door frame as you get out, so the charge leaks away gradually.
-
-**Adapted from:** [@gibbs1999].
 
 ### A ball that stands straight up
 

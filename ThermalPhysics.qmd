@@ -299,14 +299,15 @@ Expansion of solids matters everywhere: overhead power lines that sag more in su
 ::::::
 :::::::
 
-### Bimetallic jumping discs
+### The disc that jumps when it cools
 
-Small bimetallic discs, sold cheaply online as "jumping discs", are two thin layers of different metals bonded together. Press the domed side and the disc clicks inside out, but on its own it snaps straight back. Warm it first (rub it between your fingers, or dip it in hot water) and it stays inside out. Lay it on the bench domed side up: as it cools, it suddenly flips back and leaps into the air.
+Warm a small bimetallic 'jumping disc' between your palms until you can click it inside out and it stays that way. Set it on the bench and wait. Nothing happens for several seconds. Then, with a snap, it leaps into the air.
 
-The two metals expand by different amounts, so the disc's stable shape depends on its temperature. Thermostats, kettle switches and fire alarms all rely on bimetals.
+Two metals are bonded together, and one expands more than the other, so the disc wants to curve one way when it's hot and the other way when it's cold. The clever part is the dimple pressed into it. Without that, it would bend slowly and smoothly. With it, the disc resists, storing energy like a bent spring, until it can't hold on any longer and flips all at once.
 
+That's exactly what you want in a switch. A contact that opens slowly makes sparks and burns out. Take a kettle or an old iron apart, and you'll find a disc that clicks. Ask students to use a thermometer and a beaker of warm water to find the temperature at which theirs flips, and whether it flips back at the same one.
 
-**Adapted from:** [@gibbs1999].
+**Adapted from:** [@crane1998].
 
 ::::::: {.callout-note collapse="true"}
 ## Practical Info:
@@ -315,7 +316,9 @@ The two metals expand by different amounts, so the disc's stable shape depends o
 ::: {.column width="45%"}
 **Equipment**
 
--   Bimetallic discs solids liquids
+-   Bimetallic jumping discs
+-   Beaker of warm water and a thermometer
+-   Old kettle or thermostat to dismantle (unplugged, with the lead cut off)
 
 :::
 
@@ -399,16 +402,17 @@ KS5: {{< fa star >}}
 ::::::
 :::::::
 
-### A liquid that dips before it rises
+### The thermometer that goes the wrong way
 
-Fill a round-bottomed flask right to the top with coloured water and push in a rubber bung carrying a long, fine capillary tube (1 m or more). The water rises a little way into the tube. Heat the flask and watch the level. It goes *down* slightly before it starts to rise.
+Fill a small flask with coloured water, push in a bung with a narrow glass tube so that the water stands partway up it, and mark the level. Put a camera on it. Then bring up a beaker of hot water so that the flask is dipped in it, and ask everyone which way the level will go.
 
 ![The level drops at first, because the flask gets bigger.](images/dips-before-rising.png){fig-align="center" width="79%" fig-alt="A flask of coloured water with a fine tube, heated from below, and a graph of the level dipping and then rising."}
 
-The glass is heated first and expands, making the flask slightly bigger, before the heat has had time to pass through the glass into the water. Once the water warms, its expansion, which is much larger than the glass's, takes over and it climbs the tube.
+It drops. Only for a second or two, and then it turns round and climbs well past the mark. Dip the flask in iced water afterwards, and it does the opposite: a jump up, then a long fall. You can catch the same thing with an ordinary liquid-in-glass thermometer if you watch closely.
 
+The glass meets the hot water first. It expands, the flask gets bigger, and the water inside has more room. A moment later the heat reaches the water, which expands far more than the glass.
 
-**Adapted from:** [@gibbs1999].
+**Adapted from:** [@sutton1938, demonstration H-32].
 
 ::::::: {.callout-note collapse="true"}
 ## Practical Info:
@@ -417,19 +421,11 @@ The glass is heated first and expands, making the flask slightly bigger, before 
 ::: {.column width="45%"}
 **Equipment**
 
--   Round-bottomed flask and bung with hole
-
--   Capillary tubing
-
--   Bung
-
--   Bunsen
-
--   Tripod
-
--   Retort stand, boss and clamp
-
--   Heat-resistant mat
+-   Small flask
+-   Bung with a narrow glass tube
+-   Coloured water
+-   Beakers of hot water and iced water
+-   Camera or visualiser
 
 :::
 
@@ -504,16 +500,17 @@ KS5: {{< fa star >}}
 
 **Adapted from:** [@gibbs1999].
 
-### A straw pointer that magnifies expansion
+### The rolling-needle expansion gauge
 
-Clamp one end of a metal rod firmly and let its other end rest on a needle lying on a flat block, with half a drinking straw pushed onto the needle as a pointer in front of a scale. Note the pointer's position and heat the rod along its length with a Bunsen. As the rod expands, it rolls the needle and the straw swings round.
+A metal rod grows by about a millimetre when you heat it with a Bunsen, which nobody at the back will see. A needle turns that into something they can. Clamp one end of the rod tightly. Rest the other end across a sewing needle lying on a small sheet of glass, and stick a long, light straw to the end of the needle as a pointer. Put a scale behind it.
 
 ![A metal rod clamped at one end rests on a needle; as the rod expands the needle rolls and turns the straw pointer.](images/expansion-rod-pointer.png){fig-align="center" width="70%" fig-alt="A metal rod clamped at its left end, heated in the middle by a Bunsen burner. Its right end rests on a needle carrying a straw pointer in front of a scale."}
 
-To estimate the expansion, measure the needle's diameter (often about 3 mm) and so its circumference, and how far round it turned; the rod's end moved that fraction of a circumference.
+Move the flame steadily along the rod. The lengthening rod rolls the needle along, and its pointer sweeps round like the hand of a clock. Take the flame away and it creeps back.
 
+If the needle has diameter $d$ and turns through an angle $\theta$ in radians, the end of the rod has moved $\theta d$. For a 50 cm steel rod warmed by 200 °C, that's about 1.2 mm, so a 1 mm needle turns through about 70°. Try rods of brass, aluminium and steel and put them in order. For a fair comparison use tubes, and heat them by blowing steam through.
 
-**Adapted from:** [@gibbs1999].
+**Adapted from:** [@sutton1938, demonstration H-12].
 
 ::::::: {.callout-note collapse="true"}
 ## Practical Info:
@@ -522,29 +519,13 @@ To estimate the expansion, measure the needle's diameter (often about 3 mm) and 
 ::: {.column width="45%"}
 **Equipment**
 
--   Metal rod (one from a retort stand would be suitable)
-
--   Scissors
-
--   lkg mass
-
--   Bunsen burner and two heat-resistant mats
-
--   Retort stand, boss and clamp
-
--   G clamp
-
--   Needle
-
--   Straw
-
--   Wood block
-
--   Piece of card for making a scale
-
--   Protractor
-
--   Micrometer screw gauge
+-   Metal rods (steel, brass, aluminium)
+-   G-clamp or stand
+-   Sewing needle
+-   Small sheet of glass
+-   Straw and card scale
+-   Bunsen burner
+-   Heat-resistant mats
 
 :::
 
@@ -606,14 +587,18 @@ KS5: {{< fa star >}}
 ::::::
 :::::::
 
-### A ladder of temperatures
+### A temperature scale along the wall
 
-A chart of interesting temperatures puts things in perspective: from absolute zero at −273 °C, through liquid nitrogen, the coldest temperature recorded in Antarctica, the freezing and boiling points of water, the melting points of lead and iron, to roughly 5500 °C at the surface of the Sun. Younger students can mark the hottest and coldest temperatures ever recorded around the world on a big map.
+Unroll 3 m of paper along the corridor and make it a scale from absolute zero to 6000 K, with 20 K to every centimetre. Give each group a few cards to place: liquid nitrogen (77 K), melting ice (273 K), boiling water (373 K), melting gold (1337 K), melting iron (1811 K), melting tungsten (3695 K), the surface of the Sun (about 5800 K).
+
+Get them to place the cards by guesswork first, then check. The surprise is how crowded the cold end is. Everything that people have ever called weather, from the coldest night in Antarctica to the hottest day in the desert, fits into about 7 cm. Living things fit into much the same space. Nearly all of the scale is for flames, metals and stars.
+
+Then ask for a second scale, stretched so that the everyday part fills the paper, and how long the first one would have to be to include the middle of the Sun. At 15 million kelvin, it's 7.5 km.
 
 **Theory note:** absolute zero, −273.15 °C, is the lowest possible temperature, where the particles of a substance have the least possible energy. The kelvin scale starts there, so 0 °C is 273 K and 100 °C is 373 K.
 
 
-**Adapted from:** [@gibbs1999].
+**Adapted from:** [@sutton1938, demonstration H-1].
 
 ::::::: {.callout-note collapse="true"}
 ## Practical Info:
@@ -622,8 +607,9 @@ A chart of interesting temperatures puts things in perspective: from absolute ze
 ::: {.column width="45%"}
 **Equipment**
 
--   Large sheet of paper or a roll of wallpaper
--   World map (optional)
+-   Roll of paper, 3 m
+-   Cards with temperatures to place
+-   Metre rule
 
 :::
 
@@ -697,13 +683,15 @@ KS5: {{< fa star >}}
 
 To show insulation, wrap one beaker of hot water in a single thick jumper and an identical one in several thinner layers, and compare how fast they cool. Several thin layers usually insulate better than one thick one, because they trap more still air, which is a poor conductor.
 
-### Boiling water above a block of ice
+### Ice at the bottom, boiling at the top
 
-Boiling water and ice in the same test tube, a few centimetres apart. Trap a piece of ice at the bottom under a scrap of copper gauze, so that it can't float, and cover it with cold water. Slope the tube in a holder and play a small flame on it just below the water level. Soon the top is bubbling away, yet the ice hasn't melted.
+Push a lump of ice to the bottom of a long test tube and wedge it there with a coil of wire. Fill the tube with cold water. Hold it with tongs at an angle and heat the *top*. In a minute or so, the water at the top is boiling hard. The ice is still there, and you can hold the bottom of the tube in your fingers.
 
 ![Boiling water and ice in the same tube.](images/ice-under-boiling.png){fig-align="center" width="68%" fig-alt="A sloping test tube heated near the top, where the water boils, with ice held at the bottom by gauze."}
 
-Heat has two routes down, and both fail. Water conducts very badly, and convection only carries heat upwards, because the hot water is less dense and is already at the top. Ask what would happen if you heated the bottom and let the ice float. Try it: this time it all warms together.
+Repeat it with the wire left out, so that the ice floats, and heat the bottom instead. The ice is gone almost at once, long before anything boils.
+
+Hot water floats on cold, so heat put in at the top stays there. The only way down is conduction, and water is a terrible conductor, hundreds of times worse than copper. So why does a pan of water heat up so evenly? Ask the class where the cooker is.
 
 ::::::: {.callout-note collapse="true"}
 ## Practical Info:
@@ -712,19 +700,12 @@ Heat has two routes down, and both fail. Water conducts very badly, and convecti
 ::: {.column width="45%"}
 **Equipment**
 
--   Piece of ice
-
--   Test tube
-
--   Water
-
--   Bunsen
-
+-   Long test tube
+-   Ice
+-   Coil of wire or metal gauze
 -   Tongs
-
--   Heat resistant mat
-
--   Metal gauze
+-   Bunsen burner
+-   Heat-resistant mat
 
 :::
 
@@ -746,26 +727,20 @@ KS5: {{< fa star >}}
 ::::::
 :::::::
 
-**Adapted from:** [@gibbs1999].
+**Adapted from:** [@sutton1938, demonstration H-131].
 
-### Baked Alaska
+### Watching heat travel along a bar
 
-![A bombe Alaska, served flaming. *Smuconlaw, CC BY-SA 4.0.*](images/stories/bombe-alaska.jpg){.story-picture width="45%" margin-width="50%"}
+Temperature-sensitive paper changes colour when it gets warm, so it lets you see where the heat has got to. Lay a strip of it on a heatproof mat and rest the end of a thick copper bar on top, bent up so that the other end sticks out well clear. Heat the free end. A coloured patch appears under the bar and spreads, a contour line on the move.
 
-This tasty dessert shows how well the air in meringue insulates. The meringue cooks quickly in a very hot oven, and the trapped air stops the heat reaching the ice cream inside before it's done.
+Then cool the free end with a wet cloth. The patch shrinks from the outside in, though the middle is still hot. Do it again with bars of brass, aluminium and steel, all the same size, and time how long each takes to produce the patch.
 
-**Adapted from:** [@gibbs1999].
-
-### Comparing conductors with thermochromic paint
-
-The traditional conductivity test, holding rods of different metals in a flame and seeing which one you have to drop first, is better done without the burnt fingers. Paint the rods with thermochromic paint, which changes colour with temperature, hold them in a wooden clamp, heat their ends equally, and watch how fast the colour change creeps along each one.
-
-Heat-sensitive paper (which turns blue when hot) works too: lay a strip on a tripod, rest one end of each rod on it, heat the other ends in a hot Bunsen flame, and see which rod turns its patch of paper blue first.
+Thermochromic paint or film stuck along the bars gives you a side view of the same race. If the school has a thermal camera, use that as well, but wrap the bars in matt tape first, because shiny metal fools it.
 
 **Safety:** remind students that minor burns should be cooled under cold running water for several minutes.
 
 
-**Adapted from:** [@gibbs1999].
+**Adapted from:** [@sutton1938, demonstration H-125]. **See also:** [@bacon1995].
 
 ::::::: {.callout-note collapse="true"}
 ## Practical Info:
@@ -774,17 +749,12 @@ Heat-sensitive paper (which turns blue when hot) works too: lay a strip on a tri
 ::: {.column width="45%"}
 **Equipment**
 
--   Conductivity rods kit (rods of brass, aluminium, copper, iron, zinc and glass)
-
--   Bunsen
-
--   Tripod
-
--   Heat-resistant mats (2)
-
--   Thermochromic paint
-
--   Heat sensitive paper
+-   Metal bars of the same size (copper, brass, aluminium, steel)
+-   Temperature-sensitive paper, film or paint
+-   Bunsen burner
+-   Heat-resistant mats
+-   Wet cloth
+-   Stopwatch
 
 :::
 
@@ -899,22 +869,25 @@ KS5: {{< fa star >}}
 
 **Idea from:** [@tu_14_7_flamecooler].
 
-#### Insulation
+#### How good is an insulator?
 
-Ganot's *Physics*, a French textbook from 1850, describes how men protected by a layer of asbestos in their hands could "lift red-hot iron balls without inconvenience". They clearly didn't know about the dangers of asbestos then.
+In 1938, one lecturer's way to sell insulation was to lay a small pad of mineral wool on his palm, put a penny on top, and heat the penny red hot with a blowlamp. Tell the story, but put a thermocouple where the hand was. Lay a pad of mineral wool about 1 cm thick on a heatproof mat, with the thermocouple underneath and a steel washer on top, and heat the washer until it glows.
 
-**Adapted from:** [@gibbs1999].
+The washer is at 700 °C or more. A centimetre below, the temperature barely moves for the first minute. The wool itself isn't special: it's nearly all air, and the fibres stop the air from circulating. Squash the pad flat and try it again. You've taken out the air, and the thermocouple soon knows.
 
-### Paper that won't scorch on copper
+**Safety:** the washer stays dangerously hot long after it stops glowing. Leave it to cool on the mat.
 
-Push a wooden rod tightly into the end of a copper tube of the same diameter, and wrap a strip of paper tightly round the join so that half the paper is on wood and half on copper. Heat the paper over the join gently in a Bunsen flame, turning it so it doesn't catch fire. The paper over the wood soon scorches brown; the paper over the copper stays white, because the copper conducts the heat away from it.
+**Adapted from:** [@sutton1938, demonstration H-127].
+
+### Half scorched, half saved
+
+Find or make a rod that's half wood and half brass or copper, joined end to end and smooth across the join. Wrap one sheet of paper tightly round the middle. Turn it steadily over a Bunsen flame for a few seconds, then unwrap the paper and hold it up. One half is brown, with a sharp straight edge, and the other half is clean.
 
 ![The scorch stops at the join.](images/paper-wood-copper.png){fig-align="center" width="68%" fig-alt="Paper wrapped round the join between a wooden rod and a copper tube. Over a flame, only the paper on the wood scorches."}
 
-A barefoot comparison makes the same point: walk from a carpet onto tiles. Both are at room temperature, but the tiles feel cold because they conduct heat away from your feet much faster.
+Before you unwrap it, take a vote on which end will be scorched. A lot of students choose the metal, because 'metal gets hot'. But the metal carries the heat away along the rod as fast as the flame supplies it, so the paper on that side never gets hot enough to char. Wood can't do that, and the paper there has to keep all the heat.
 
-
-**Adapted from:** [@gibbs1999].
+**Adapted from:** [@sutton1938, demonstration H-129].
 
 ::::::: {.callout-note collapse="true"}
 ## Practical Info:
@@ -923,11 +896,10 @@ A barefoot comparison makes the same point: walk from a carpet onto tiles. Both 
 ::: {.column width="45%"}
 **Equipment**
 
--   Bunsen
-
--   Heat resistant mat
-
--   Composite wood/copper rod
+-   Rod made of wood and copper or brass, joined end to end
+-   Paper
+-   Bunsen burner
+-   Heat-resistant mat
 
 :::
 
@@ -1116,12 +1088,15 @@ Boil some potatoes, cut some into small pieces, and measure how quickly they coo
 
 **Adapted from:** [@gibbs1999].
 
-##### Seeing hot air rise
+##### Shadows of hot and cold air
 
-Shine a bright, small light source (a projector or a powerful torch) past a candle flame or a gentle Bunsen flame onto a white wall or screen. The shadow shows wavering streams of hot air rising above the flame, made visible because hot air bends light differently from cold air.
+Air is invisible, but its shadow isn't. Put a very small, bright lamp (a phone torch or a bare LED) at one end of a dark room and a white screen at the other, 5 m away or more. Light a match halfway between them. Above the flame's shadow, the screen fills with rippling streams of rising air.
 
+Now go round the room looking for others. Hold up a warm hand, a mug of tea, a soldering iron. Hold a hot metal pipe end-on, and you can see the warm air hug its sides and come away from the top. Then try a tin can of ice, or better, dry ice. Its streams pour *downwards*.
 
-**Adapted from:** [@gibbs1999].
+Light bends slightly when it passes from cold air to warm air, so each swirl works like a weak lens. It takes light away from one part of the screen and adds it to another. Engineers photograph the shock waves round aircraft models in much the same way.
+
+**Adapted from:** [@sutton1938, demonstration H-137].
 
 ::::::: {.callout-note collapse="true"}
 ## Practical Info:
@@ -1130,11 +1105,12 @@ Shine a bright, small light source (a projector or a powerful torch) past a cand
 ::: {.column width="45%"}
 **Equipment**
 
--   Bunsen
-
+-   Small bright lamp or phone torch
+-   White screen
+-   Matches or a candle
+-   Metal pipe and Bunsen burner
+-   Tin can of ice
 -   Heat-resistant mat
-
--   Projector
 
 :::
 
@@ -1308,33 +1284,6 @@ KS5: {{< fa star >}}
 :::
 ::::::
 :::::::
-
-**Adapted from:** [@gibbs1999].
-
-###### Convection in the home
-
-Where convection matters in the home:
-
--   cooking in boiling water
-
--   a candle-powered rotating Christmas decoration
-
--   convector heaters
-
--   central heating boilers
-
--   an immersion heater at the bottom of a hot water tank
-
--   a kettle with its element at the bottom
-
--   cold air sinking down the inside of windows
-
--   air currents in cavity walls before foam insulation was put in
--   "radiators", which mostly heat the room by convection, not radiation
-
--   chimneys above fires and boilers
-
--   chest freezers: you can open the lid for a while, because the cold, dense air stays at the bottom
 
 **Adapted from:** [@gibbs1999].
 
@@ -1753,31 +1702,6 @@ KS5: {{< fa star >}}
 :::
 ::::::
 :::::::
-
-##### Heat radiation ---things to talk about
-
-Things to talk about:
-
-1.  The "radiators" in houses are really convector heaters. They do radiate a bit, but painting them black wouldn't help: ordinary white paint is just as good an emitter of infrared. A shiny metallic paint would make them worse.
-
-    Car radiators are convectors too: the air rushing past the fins carries away most of the heat.
-
-2.  Aluminium foil behind a radiator reflects radiation back into the room instead of into the wall.
-
-3.  A vacuum flask has silvered walls facing the vacuum, to cut down heat loss by radiation.
-
-4.  White clothes reflect sunlight better than dark ones, so they're cooler in summer.
-
-5.  The reflector behind an electric fire should be kept clean and shiny so that it reflects well.
-
-6.  Spacecraft are covered with shiny material to reflect the Sun's radiation.
-
-7.  A highly polished teapot keeps the tea hot longer, because shiny surfaces are poor emitters.
-
-8.  Whitewashed buildings stay cooler in hot weather than dark ones.
-
-**Adapted from:** [@gibbs1999].
-
 
 ### Ingen-Hausz: racing heat along different metal rods
 
@@ -2283,16 +2207,17 @@ KS5: {{< fa star >}}
 ::::::
 :::::::
 
-### Will melting ice make the glass overflow?
+### Does a melting iceberg raise the sea?
 
-Float an ice cube in a beaker of water, mark the water level on a paper scale on the side, and ask: when the ice melts, will the level rise, fall or stay the same? It stays the same. Floating ice displaces its own weight of water, and when it melts it becomes exactly that amount of water.
+The usual version has an ice cube in a glass of fresh water. The level stays the same as it melts. But icebergs float in the sea. Set up two identical straight-sided containers, one with fresh water and one with very salty water. Float the same mass of ice in each, mark the levels, and let the class predict.
 
 ![The meltwater takes up exactly the space the ice was pushing aside.](images/melting-ice-level.png){fig-align="center" width="90%" fig-alt="A beaker with floating ice and the same beaker after the ice has melted, with the water at the same level."}
 
-Then try it in salty water: the level rises slightly as fresh ice melts into denser salt water. The link to climate change is direct: melting sea ice that's already floating barely changes sea level, but melting ice sheets on land, in Greenland and Antarctica, add water to the sea and raise it.
+In fresh water, nothing changes. In salt water, the level goes up. The ice pushes aside its own weight of salt water. Salt water is denser, so that's a slightly smaller volume than the same weight of fresh water takes up once the ice has melted. For real seawater, the difference is about 2.5% of the volume of the ice: too little to see in a beaker, so make yours as salty as you can.
 
+So floating ice does raise the sea when it melts, but only slightly. Ice that's standing on land is another matter. Put some on an upturned cup in a third container, and watch what that does.
 
-**Adapted from:** [@gibbs1999].
+**Adapted from:** [@lan2010].
 
 ::::::: {.callout-note collapse="true"}
 ## Practical Info:
@@ -2301,13 +2226,12 @@ Then try it in salty water: the level rises slightly as fresh ice melts into den
 ::: {.column width="45%"}
 **Equipment**
 
--   Ice block
-
--   Beaker of water (parallel-sided plastic container if possible)
-
--   Ruler
-
--   Visualiser or camera (optional)
+-   Two or three straight-sided containers
+-   Water and plenty of salt
+-   Ice of equal mass
+-   Marker pen
+-   Upturned cup
+-   Visualiser (optional)
 
 :::
 
@@ -2538,12 +2462,15 @@ KS5: {{< fa star >}}
 ::::::
 :::::::
 
-#### Freezing water cracks iron
+#### The ice bomb
 
-Fill a small cast-iron bottle completely with water, screw its cap on tightly, and stand it in a plastic container of freezing mixture (crushed ice and salt in layers). After a while there's a sharp crack: the water has expanded as it froze and split the iron. That's why water pipes burst in winter, and why car radiators need antifreeze. A safer version: fill a small plastic bottle to the brim, cap it, and leave it in the freezer between one lesson and the next.
+A small, thick-walled cast-iron flask, filled with water and screwed shut, will burst when it freezes. To make it reliable, boil the water first to drive out the dissolved air, fill the flask right to the top, and leave no bubble under the plug. Cool it to about 4 °C in iced water before the lesson. Then pack it in crushed ice and salt inside a strong outer container, and carry on teaching. It should go off within half an hour.
 
+Water swells by about 9% when it turns to ice, and ice is very hard to squash. The pressure rises until the iron gives way. Look at the broken surface: iron is strong when you squeeze it but cracks when you stretch it. The same thing splits rocks in winter and cracks water pipes.
 
-**Adapted from:** [@gibbs1999].
+**Safety:** the break can be violent. Keep the outer container closed and behind a screen, and wear eye protection. With younger classes, use a full, capped plastic bottle in a freezer overnight instead.
+
+**Adapted from:** [@sutton1938, demonstration H-56]. **See also:** [@reich2016].
 
 ::::::: {.callout-note collapse="true"}
 ## Practical Info:
@@ -2552,11 +2479,11 @@ Fill a small cast-iron bottle completely with water, screw its cap on tightly, a
 ::: {.column width="45%"}
 **Equipment**
 
--   Plastic beaker
-
--   Cast iron flask
-
--   Freezing mixture
+-   Cast-iron flask with a screw plug
+-   Freshly boiled water
+-   Crushed ice and salt
+-   Strong outer container
+-   Safety screen
 
 :::
 
@@ -2669,29 +2596,11 @@ Diagrams of fish in a freezing pond show why the density of water matters. Ice i
 
 **See also:** for a demonstration of the same effect see [@uw_demos4, 4A20.35: Density of 4 C Water].
 
-#### Lagging and heat loss
-
-Calculations of heating usually assume that no heat is lost, which is never true. Some energy always goes into the surroundings, so the temperature rise is less than we'd expect. Lagging helps. Plot temperature against time for two identical beakers of water being heated, one lagged and one not, and the lagged one climbs faster. Both graphs level off when the water boils.
-
-(A graph for heating a metal block would also level off, but at its melting point, not its boiling point.)
-
-**Adapted from:** [@gibbs1999].
-
 ## THERMAL EFFECTS AND MOLECULES
 
 **General theory for this section:** the temperature of a gas depends on the average kinetic energy of its molecules:
 
 $$\langle E_k\rangle = \frac{3}{2}kT$$ where $k = R/N_A = 1.38 \times 10^{-23}$ J K⁻¹ is the Boltzmann constant.
-
-### Brownian motion and the luminous elephant
-
-The smoke cell, where you see smoke particles jiggling about under a microscope, is an excellent way of showing the random motion of air molecules. The kinetic theory model, with ball bearings in a cylinder that you can shake, is a good simulation: shaking harder is like raising the temperature. There are also lots of analogies. Here's one!
-
-Imagine an elephant (the smoke particle) painted with luminous paint, in a dark sports hall. The hall is also full of children (the air molecules), dressed in black so that they're invisible to someone looking down through a skylight. The children run around at random, bumping into each other, the walls and the elephant.
-
-What does the watcher see? Just a glowing elephant, jiggling about as it's knocked this way and that by some invisible force.
-
-**Adapted from:** [@gibbs1999].
 
 ### Two jellies that blend into each other
 
@@ -2762,13 +2671,17 @@ KS5: {{< fa star >}}
 ::::::
 :::::::
 
-### Graham's law with a porous pot
+### Racing gases through a porous pot
 
-A porous pot shows that light gases diffuse faster than heavy ones. Fit a bung and a glass tube into an unglazed porous pot. Fill the pot with natural gas from the gas tap, turn it upside down and dip the end of the tube into a beaker of water. Gas diffuses out through the walls of the pot faster than air diffuses in, so the pressure inside falls and water climbs the tube.
+An unglazed clay pot lets gases seep through its walls. Seal one, upside down, to a U-shaped tube with some coloured water in the bend, so that the water shows any change of pressure inside. To begin with, both sides are level.
 
 ![Methane gets through the pot faster than air, in either direction.](images/porous-pot.png){fig-align="center" width="93%" fig-alt="Two porous pots on tubes dipping into water. With methane inside, water climbs the tube; with methane outside, bubbles come out."}
 
-Then reverse it: hold a beaker full of gas over the upright pot. Now gas diffuses *in* faster than air diffuses out, the pressure inside rises, and bubbles stream from the end of the tube in the water.
+Lower a beaker over the pot and let natural gas or helium into it. Within seconds the water is pushed down on the pot's side: the pressure inside has gone *up*, though the pot is open to nothing but the gas around it. Take the beaker away, and the water swings the other way. Now lift a jug of carbon dioxide up round the pot, and everything is reversed. (The picture shows a simpler version, with the tube dipping into a beaker of water.)
+
+It's a race through the walls. Light molecules move faster, so they get in before the heavier air molecules can get out, and for a while there are more inside than there should be. Give it a few minutes, and the crowds even out and the levels match again.
+
+**Safety:** with natural gas, have no flames nearby and ventilate the room. Helium avoids the problem.
 
 **Theory:** Graham's law: the rate at which a gas diffuses is inversely proportional to the square root of its density. Methane, the main part of natural gas, is lighter than air.
 
@@ -2789,7 +2702,7 @@ Then reverse it: hold a beaker full of gas over the upright pot. Now gas diffuse
 :::
 
 
-**Adapted from:** [@gibbs1999].
+**Adapted from:** [@sutton1938, demonstration A-54].
 
 ::::::: {.callout-note collapse="true"}
 ## Practical Info:
@@ -2798,13 +2711,11 @@ Then reverse it: hold a beaker full of gas over the upright pot. Now gas diffuse
 ::: {.column width="45%"}
 **Equipment**
 
--   Porous pot
-
--   Beaker
-
--   Bung and tube
-
--   Beaker of water
+-   Unglazed porous pot and bung
+-   U-tube with coloured water
+-   Beaker and jug
+-   Helium or natural gas
+-   Carbon dioxide
 
 :::
 
@@ -2870,12 +2781,17 @@ KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star
 ::::::
 :::::::
 
-### Camphor grains dancing on water
+### The camphor dance
 
-Sprinkle a few small grains of camphor onto clean water in a glass dish on a visualiser. The camphor dissolves unevenly, lowering the surface tension around each grain by different amounts, so the grains dart about at random like molecules in a gas. As they dissolve and get smaller, they slow down, like a gas cooling.
+Rinse a glass dish very thoroughly, fill it with clean water and put it on the visualiser. Scrape a few specks from a camphor block onto the surface. They come alive, spinning and darting about like water beetles, and they can keep it up for a long time.
 
+Then touch the water with the tip of a finger that has a trace of soap on it. Every speck stops dead.
 
-**Adapted from:** [@gibbs1999].
+Camphor dissolves slowly, and it weakens the surface tension where it does. The specks are irregular, so one corner dissolves faster than another, and the stronger pull on the opposite side drags the speck along. It isn't Brownian motion, though it makes a good question to ask what the difference is. Soap weakens the surface everywhere at once, which leaves nothing to pull with. Even a greasy dish is enough to spoil it.
+
+**Safety:** camphor is harmful if swallowed and flammable. Use tiny amounts, away from flames, and wash your hands.
+
+**Adapted from:** [@sutton1938, demonstration M-223].
 
 ::::::: {.callout-note collapse="true"}
 ## Practical Info:
@@ -2884,9 +2800,11 @@ Sprinkle a few small grains of camphor onto clean water in a glass dish on a vis
 ::: {.column width="45%"}
 **Equipment**
 
+-   Camphor
+-   Very clean glass dish
+-   Clean water
+-   Soap
 -   Visualiser
--   Camphor crystals
--   Dish of clean water
 
 :::
 
@@ -3271,18 +3189,25 @@ You can make your own with small Christmas tree baubles (about 1 cm across), loa
 
 **Idea from:** the thermometers of the Accademia del Cimento, Florence (17th century).
 
-### Heat and vibrations: an iron rod on dry ice
+### The spoon that sings on dry ice
 
-Rest one end of an iron rod on a piece of dry ice and the other on the bench. Give it a nudge and it squeals with a high-pitched note: the bit touching the dry ice turns it to gas, which lifts the rod slightly, it falls back, and so on. A baking tray of gravy on a hot cooker ring can do the same thing, though the frequency is too low to hear.
+Press a metal teaspoon against a lump of dry ice and it screams. An iron rod works as well: let one end lie on the lump while the bench supports the rest, and tap it to get it going. Try a coin, a spanner and a tuning fork, and then a plastic spoon and a pencil, which stay silent.
 
-**Adapted from:** [@gibbs1999].
+The metal is about 100 °C hotter than the dry ice, and it's a good conductor. Where they touch, solid carbon dioxide turns straight to gas and lifts the metal a hair's breadth. The gas escapes, the metal drops, and it starts again, hundreds of times a second. The spoon goes quiet when it has cooled down. Warm it in your hand and it sings again.
 
-### Boiling water in a paper cup
+**Safety:** dry ice is at −78 °C. Use insulated gloves or tongs, wear eye protection, work in a well-ventilated room, and never seal it in a container.
 
-Half-fill a paper cup (or a paper bag) with water and heat it over a Bunsen or on a tripod. The water boils, but the paper doesn't burn, at least below the water line. While there's water in contact with it, the paper can't get much above 100 °C, which is far below the temperature at which paper ignites.
+**Adapted from:** [@sutton1938, demonstration H-52 and H-95].
 
+### Boiling water in a folded paper box
 
-**Adapted from:** [@gibbs1999].
+Have students fold their own saucepan. Start with a sheet of ordinary printer paper, fold up the sides to make a tray about 10 cm square and 2 to 3 cm deep, and fix the corners with paper clips. Stand it on a gauze, pour in a centimetre or two of water, and light the Bunsen underneath. In a few minutes the water boils in a paper box.
+
+The rim, above the water, may blacken and even burn, but it stops dead at the waterline. Below that, the water carries off the heat as fast as it comes through the paper, so the paper stays close to 100 °C. Paper doesn't char until it's well over 200 °C.
+
+**Safety:** use a tray under the tripod to catch the water if a corner fails, stand up and wear eye protection, and let it cool before you move it.
+
+**Adapted from:** [@sutton1938, demonstration H-147]. **See also:** [@ehrlich1990, p. 118].
 
 ::::::: {.callout-note collapse="true"}
 ## Practical Info:
@@ -3291,11 +3216,11 @@ Half-fill a paper cup (or a paper bag) with water and heat it over a Bunsen or o
 ::: {.column width="45%"}
 **Equipment**
 
+-   Printer paper
+-   Paper clips
+-   Tripod and gauze
 -   Bunsen burner
-
--   Paper cup and paper bag
-
--   Heat resistant mat
+-   Heat-resistant mat and a tray
 
 :::
 
@@ -3317,13 +3242,17 @@ KS5: {{< fa star >}}
 ::::::
 :::::::
 
-### A rubber band that shrinks when heated
+### Hot rubber pulls harder
 
-Almost everything expands when it's heated. Rubber under tension doesn't. Hang a mass from a long rubber band inside a wide glass tube, so that you can surround it with a water bath, and set up a pointer against a scale. Warm the water and the mass goes *up*. Plot length against temperature, and repeat with a different load.
+Hang a 1 kg mass from a few rubber bands so that it only just rests on the bench. Point a heat lamp or hair dryer at the bands, and ask what will happen. Most people expect the rubber to soften and sag. Instead the mass lifts clear, by as much as a centimetre. Turn off the heat and it settles back.
+
+To measure it, stretch a rubber tube or a long band to about twice its length inside a wide tube that you can heat with warm water, with a pointer and scale at the bottom.
 
 ![Heating the band lifts the load.](images/hot-rubber-shrinks.png){fig-align="center" width="82%" fig-alt="A rubber band with a mass on it inside a tube of cold water, and the same band shorter in hot water."}
 
-A bigger effect needs a longer band, so join a few together. A tangle of long molecules has been pulled straight by the load, and the hotter they are, the harder they jostle to tangle up again (there's more about this in the elasticity chapter).
+Rubber is made of long, tangled molecules. Pulling it straightens them. Heating makes them jostle more, and a jostled chain curls up, so it pulls harder on its ends. Metals do the opposite.
+
+Students can feel it as well. Stretch a clean, fresh rubber band quickly while it's touching your lips, and it feels warm. Wait, let it contract, and it feels cool.
 
 ::::::: {.callout-note collapse="true"}
 ## Practical Info:
@@ -3332,19 +3261,11 @@ A bigger effect needs a longer band, so join a few together. A tangle of long mo
 ::: {.column width="45%"}
 **Equipment**
 
--   Long thin rubber band
-
--   Glass tube (diameter 5 cm length 0.5 m)
-
--   Tall beaker
-
--   Bung
-
--   Bunsen burner
-
--   Tripod
-
--   Heat-resistant mat
+-   Rubber bands
+-   1 kg mass
+-   Heat lamp or hair dryer
+-   Clamp stand
+-   Wide tube, warm water, pointer and scale, for the measuring version
 
 :::
 
@@ -3366,61 +3287,11 @@ KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star
 ::::::
 :::::::
 
-**Adapted from:** [@gibbs1999].
+**Adapted from:** [@brown1963]. **See also:** [@sutton1938, demonstration H-19].
 
 #### Clouds in a bell jar
 
 See *A cloud in a bottle* in the Gas Laws chapter. It works just as well in a bell jar or a flask: warming the vessel first helps the water evaporate, and without a puff of smoke hardly any cloud forms.
-
-### Toys that change colour
-
-![A thermochromic mug, cold and hot. *Damianosullivan, CC BY-SA 3.0.*](images/stories/thermochromic-mug.jpg){.story-picture width="45%" margin-width="50%"}
-
-Mugs, bath toys and spoons printed with thermochromic ink change colour when they get hot, and you can buy sheets of thermochromic film that show the warm print left by your hand. There are dinosaurs that change from brown to green when warmed, and little plastic dogs with a red "poorly paw" that appears in icy water. Rub the paw to "make it better", it warms up, and the red mark disappears!
-
-**Adapted from:** [@gibbs1999].
-
-### Cooling a stretched rubber band
-
-Hang a rubber band with slotted masses on the bottom so it's well stretched, then spray short sections of it with freezer spray. Compare the cooled sections with the warm ones: the cold rubber is stiffer, and behaves differently when the load is changed, which ties in with the entropy explanation of rubber elasticity.
-
-
-**Adapted from:** [@gibbs1999].
-
-::::::: {.callout-note collapse="true"}
-## Practical Info:
-
-:::::: columns
-::: {.column width="45%"}
-**Equipment**
-
--   Rubber band
-
--   Slotted masses
-
--   Freezer spray
-
--   Retort stand, boss and clamp
-
-:::
-
-::: {.column width="10%"}
-<!-- empty column to create gap -->
-:::
-
-::: {.column width="45%"}
-**Age range / Keystage**
-
-KS3: {{< fa star >}}
-
-KS4: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
-
-KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
-
-
-:::
-::::::
-:::::::
 
 ### Measuring cloudiness with an LDR
 
@@ -3584,12 +3455,6 @@ Entropy, or disorder, always increases. Play a video of a pile of blocks being k
 
 **Adapted from:** [@gibbs1999].
 
-### Absolute zero
-
-One of the laws of thermodynamics says you can never quite reach absolute zero (−273.15 °C). It gets harder and harder to remove energy as the temperature drops. It's like going down an escalator whose steps get smaller and smaller towards the bottom, and never end.
-
-**Adapted from:** [@gibbs1999].
-
 ### Why penguins huddle
 
 ![Emperor penguin chicks huddling. *Jose Lopez Jr., public domain.*](images/stories/penguin-chicks.jpg){.story-picture width="45%"}
@@ -3644,16 +3509,17 @@ KS5: {{< fa star >}}
 ::::::
 :::::::
 
-### Turning work into heating
+### Break a wire and feel the heat
 
-Two quick ways to show mechanical work heating things up:
+Give every student a 10 cm length of iron wire, about 2 mm thick. Tell them to bend it back and forth at one point until it breaks, and then touch the broken end carefully to the back of a hand. It's surprisingly hot, and they did that with their fingers.
 
-(a) Saw through a metal bolt, then drop the hot pieces into a small plastic beaker of water and measure the temperature rise. Feel the hacksaw blade too.
+They were doing work on the wire each time they bent it, and almost none of that energy could be stored as stretch, because the metal didn't spring back. It went into making the atoms vibrate. Try a paper clip: is it as hot? Is a fast break hotter than a slow one? Why?
 
-(b) Hammer a lump of lead hard on an anvil several times and measure its temperature rise with a thermocouple.
+To put a number on it, hit a block of lead ten times with a heavy hammer and measure the rise with a thermocouple in a small hole. Compare the energy that the block gained with the kinetic energy of the hammer.
 
+**Safety:** eye protection for both. Lead is toxic, so wrap the block in tape or wear gloves, and wash your hands.
 
-**Adapted from:** [@gibbs1999].
+**Adapted from:** [@sutton1938, demonstration H-172 and H-175].
 
 ::::::: {.callout-note collapse="true"}
 ## Practical Info:
@@ -3662,15 +3528,12 @@ Two quick ways to show mechanical work heating things up:
 ::: {.column width="45%"}
 **Equipment**
 
--   Lead
-
--   Hammer
-
--   Hacksaw
-
--   Plastic beaker of water
-
--   Bolt
+-   Iron wire, 2 mm thick, cut in 10 cm lengths
+-   Pliers (optional)
+-   Lead block with a small hole
+-   Heavy hammer
+-   Thermocouple
+-   Eye protection
 
 :::
 

@@ -474,12 +474,6 @@ KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star
 ::::::
 :::::::
 
-#### Object and Image
-
-To show that a plane mirror reverses left and right, use a pair of model cars, one British and one continental, with their steering wheels on opposite sides. Put one in front of a mirror next to the other.
-
-**Adapted from:** [@gibbs1999].
-
 #### A lens you can squeeze
 
 A clear plastic bag of water makes a lens. Squeeze it and stretch it and its focal length changes, which is how the eye focuses: muscles change the shape of the lens.
@@ -601,12 +595,6 @@ KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}}
 :::
 ::::::
 :::::::
-
-#### The silvered bicycle reflector
-
-Paint the back of a clear plastic bicycle reflector (the kind moulded into tiny pyramids) with silver or aluminium paint, then look straight into it. Surprisingly, it looks black. Each pyramid is a corner cube that sends light back exactly the way it came, so the only light reaching your eye is light that set out from your eye, and your pupil is dark. Shine a torch held next to your eye and it lights up brilliantly.
-
-**Adapted from:** [@gibbs1999, (who credits it to a colleague, Roy)].
 
 #### Light reflection in a cube
 
@@ -741,12 +729,15 @@ KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star
 ::::::
 :::::::
 
-#### Watching a lens go out of focus
+#### Twisting a lens out of focus
 
-Form a sharp image of a bright object on a screen with a large lens (10 cm across if possible), then slowly turn the lens about a vertical axis. The image moves and smears, and different parts go out of focus at different rates: a quick way to show lens aberrations, and why good optical instruments use combinations of lenses.
+Use a large lens to throw an enlarged image of a piece of wire mesh, lit from behind, onto a screen. Focus it carefully, so that the horizontal and the vertical wires are both sharp. Then swivel the lens by 20° or 30°, as if you were opening a door.
 
+The image doesn't just blur. Move the screen, and you'll find one place where only the vertical wires are sharp and another where only the horizontal ones are. There's no longer anywhere that both are in focus.
 
-**Adapted from:** [@gibbs1999].
+A tilted lens has a different focusing power in the two directions. That's astigmatism, and plenty of people in the room will have it, because the front of their eye is curved slightly more one way than the other. If someone with astigmatic glasses is willing to lend them, hold them in the beam and rotate them, and the image stretches first one way and then the other.
+
+**Adapted from:** [@sutton1938, demonstration L-51].
 
 ::::::: {.callout-note collapse="true"}
 ## Practical Info:
@@ -755,7 +746,10 @@ Form a sharp image of a bright object on a screen with a large lens (10 cm acros
 ::: {.column width="45%"}
 **Equipment**
 
--   Large lens with a diameter of at least 10 cm
+-   Large converging lens, about 10 cm across
+-   Wire mesh
+-   Bright lamp
+-   Movable screen
 
 :::
 
@@ -1053,60 +1047,6 @@ KS5: {{< fa star >}}
 
 **Idea from:** Sir David Brewster, who invented and named the kaleidoscope in 1816.
 
-#### Shadow films
-
-Making a shadow-puppet film is a great wide-ranging activity: painting the screen, designing and cutting out the characters, choosing the paper for the screen and the light source, writing the script, and working out why the characters have to be held *against* the screen.
-
-Fix the cardboard characters to thin dowel rods with glue or drawing pins.
-
-**Adapted from:** [@gibbs1999].
-
-#### Is the diamond real?
-
-A story for the class: someone produces a ring with an enormous diamond and asks the big question. The other person quietly drops the ring into a glass of water, watches the stone almost vanish while the gold band stays clearly visible, and hands it back. What had they worked out?
-
-The stone was glass. Glass (refractive index about 1.5) is quite close to water (1.33), so in water there's little refraction or reflection at its surface and it loses its sparkle. A real diamond (2.42) would still sparkle.
-
-An even better version uses a liquid that almost exactly matches the solid. Half-fill a clear, flat-sided bottle with cooking oil or baby oil and lower a Pyrex test tube into it, open end up, pushing it under with a thin stick so it fills. The tube all but disappears, because Pyrex and the oil have almost the same refractive index.
-
-
-**Adapted from:** [@gibbs1999].
-
-::::::: {.callout-note collapse="true"}
-## Practical Info:
-
-:::::: columns
-::: {.column width="45%"}
-**Equipment**
-
--   Flat sided plastic bottle
-
--   Cooking oil or clear baby oil
-
--   Pyrex test tube
-
--   Thin wooden rod
-
-:::
-
-::: {.column width="10%"}
-<!-- empty column to create gap -->
-:::
-
-::: {.column width="45%"}
-**Age range / Keystage**
-
-KS3: {{< fa star >}}
-
-KS4: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
-
-KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
-
-
-:::
-::::::
-:::::::
-
 #### The Mirage machine
 
 This toy uses two concave mirrors facing each other, with a hole in the top one. A small object placed on the lower mirror appears to float in the hole at the top. Students reach for it and their fingers close on nothing.
@@ -1169,12 +1109,6 @@ KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star
 The experiments in this section all show light being trapped inside a transparent material.
 
 **General theory for this section:** a ray travelling from glass or water towards air bends away from the normal as it leaves. Make it meet the surface at a shallower and shallower slant and there comes a point, the critical angle $C$, where the escaping ray only just skims the surface. Beyond that nothing escapes, and the surface behaves like a perfect mirror. For a material of refractive index $n$ in air, $\sin C = 1/n$. It can never happen on the way *in*, from air to glass.
-
-#### Colour of tanned legs under water
-
-Why do tanned legs look paler under water? Is it a layer of air bubbles? Light reflected inside the water, and from the surface above, adds to the light reaching the legs and makes them look brighter and paler. A good one to investigate.
-
-**Adapted from:** [@gibbs1999].
 
 #### Critical angle - semicircular block
 
@@ -1326,10 +1260,13 @@ KS5: {{< fa star >}}
 
 ![A mirage on a hot road. The 'puddles' are light from the sky. *Michael from Calgary, CC BY 2.0.*](images/stories/highway-mirage.jpg){.story-picture width="45%" margin-width="50%"}
 
-Bury a few immersion heaters (up to six) just below the surface of a tray of sand and switch them on. When the sand is hot, put your eye close to the level of the sand at one end and look across it at a distant object. A shimmering mirage appears above the hot surface, like the "water" on a hot road: light from the sky is bent upwards by the hot, less dense air near the sand.
+You need a hot, flat, narrow desert. Support a strip of sheet metal, a metre or two long and about 10 cm wide, level on heatproof blocks, and warm it evenly from below. A row of small hotplates is easier than a row of burners. Along each side, stand a strip of card or wood on edge to keep draughts out, well clear of the heat.
 
+At the far end, put a sheet of tracing paper lit from behind by a small lamp. Draw a few palm trees and a camel on it, about 2 cm tall, with their feet level with the metal. Now get your eye, or a camera, down to the level of the plate at the near end. The trees appear with an upside-down copy below them, as if they stood beside a lake.
 
-**Adapted from:** [@gibbs1999].
+Light travels faster in the hot, thin air next to the metal, so a ray heading down towards the plate bends gently back up. Your brain assumes that it came in a straight line, from below. What you're seeing on a hot road is a patch of sky.
+
+**Adapted from:** [@sutton1938, demonstration L-32]. **See also:** [@richey2006].
 
 ::::::: {.callout-note collapse="true"}
 ## Practical Info:
@@ -1338,11 +1275,12 @@ Bury a few immersion heaters (up to six) just below the surface of a tray of san
 ::: {.column width="45%"}
 **Equipment**
 
--   Six low voltage immersion heaters
-
--   Six power supplies
-
--   oeornetncal optics
+-   Strip of sheet metal, 1–2 m long
+-   Heatproof supports
+-   Small hotplates
+-   Tracing paper with a drawing, and a lamp
+-   Card or wood for the sides
+-   Camera (optional)
 
 :::
 
@@ -1364,12 +1302,15 @@ KS5: {{< fa star >}}
 ::::::
 :::::::
 
-#### Silvery test tubes
+#### Brighter than a mirror
 
-Hold an empty test tube at an angle in a beaker of water: seen from above, it looks silvery, because light is totally internally reflected at the glass–air boundary inside. Better still, hold an open glass tube in the water with your finger over the top so it stays full of air: it looks silvery too. Take your finger off, water rushes in, and the silvery look vanishes.
+Which reflects better, a mirror or nothing at all? Line the bottom half of a test tube with smooth kitchen foil, leave the top half empty, and put a bung in it. Lower it at a slant into a tall glass tank of water with a lamp shining in from one side. Look from the other side, and move your head until the tube lights up.
 
+The empty half shines like polished silver. Below it, the real metal looks grey. Total internal reflection sends back all the light, but a metal surface always absorbs some.
 
-**Adapted from:** [@gibbs1999].
+It only works because the tube holds air. Light in the glass can't get out into the air if it hits the inner wall at more than about 42°. Take the bung out and let water in, and the silver drains away from the bottom upwards as the tube turns transparent.
+
+**Adapted from:** [@sutton1938, demonstration L-40].
 
 ::::::: {.callout-note collapse="true"}
 ## Practical Info:
@@ -1378,9 +1319,10 @@ Hold an empty test tube at an angle in a beaker of water: seen from above, it lo
 ::: {.column width="45%"}
 **Equipment**
 
--   Beaker
--   Test tube
--   Glass tube, open at both ends
+-   Tall glass tank or large beaker
+-   Test tube and bung
+-   Kitchen foil
+-   Lamp
 
 :::
 
@@ -1401,12 +1343,6 @@ KS5: {{< fa star >}}
 :::
 ::::::
 :::::::
-
-#### Optical wave-guide - prism entry
-
-A prism stuck to the side of a plastic or glass rod is an easy way of getting light into it at the right angle to be trapped by total internal reflection.
-
-**Adapted from:** [@gibbs1999].
 
 #### The rising coin
 
@@ -1507,14 +1443,17 @@ KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
 ::::::
 :::::::
 
-#### Sending a beam up through the water surface
+#### Steering a beam out of the water
 
-Add a little fluorescein to a rectangular tank of water so that a light beam shows up clearly. Hang a small mirror on a thread under the water at one end, and fix a second mirror above the tank so you can direct a beam down through the surface onto the underwater mirror. The underwater mirror reflects the beam back up to the surface from below. Pull the thread to tilt it, changing the angle at which the beam meets the surface: at small angles the beam refracts out into the air; beyond the critical angle it is totally reflected back into the water.
+This lets you change the angle of incidence smoothly and watch the critical angle go by. Fill a glass tank with water and add a tiny pinch of fluorescein so that a beam shows up green. Lay a small mirror in the tank on a hinge or a lump of modelling clay, with a stiff wire attached so that you can tilt it from outside. Shine a narrow beam down onto it.
+
+With the mirror nearly level, the beam bounces up and out through the surface, bending as it goes. Tilt the mirror a little at a time. The beam above the water leans over further and further until it skims along the surface. One more nudge, and it's gone: all the light is folded back into the tank. Notice that the reflected beam was there from the beginning, and got brighter as the other got weaker.
+
+Use white light, and the beam leaving the water spreads into colours just before it disappears, because each colour has a slightly different critical angle.
 
 ![Tilt the underwater mirror, and the beam stops getting out.](images/tilting-mirror-tank.png){fig-align="center" width="95%" fig-alt="Two tanks of water. A beam comes down onto a mirror under water; at a small angle it leaves through the surface, at a larger one it is reflected back down."}
 
-
-**Adapted from:** [@gibbs1999].
+**Adapted from:** [@sutton1938, demonstration L-35].
 
 ::::::: {.callout-note collapse="true"}
 ## Practical Info:
@@ -1523,19 +1462,12 @@ Add a little fluorescein to a rectangular tank of water so that a light beam sho
 ::: {.column width="45%"}
 **Equipment**
 
--   Rectangular plastic tank
-
--   Two plane mirrors
-
+-   Glass or clear plastic tank
+-   Plane mirror with a stiff wire handle
 -   Fluorescein
-
--   Fine beam of light from a high intensity light source or a laser
-
--   Thread
-
+-   Narrow beam from a lamp or a Class 2 laser
+-   Modelling clay
 -   Water
-
--   Plasticine
 
 :::
 
@@ -1628,11 +1560,15 @@ KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star
 ::::::
 :::::::
 
-#### Diffraction between your fingers
+#### A slit made of fingers
 
-You can see diffraction with nothing more than your fingers. Hold two fingers together upright in front of your eye and look at a light through the narrow gap between them. You'll see fine dark lines in the gap, caused by diffraction. A long, straight, narrow light works best, such as an LED strip or tube.
+The cheapest diffraction experiment there is. Set up a lamp with a long, straight filament at the front of a darkened room (the LED 'filament' bulbs work well) and turn it so that the filament is vertical. Everybody holds two fingers upright, right in front of one eye, almost touching, and looks at the lamp through the crack.
 
-**Adapted from:** [@gibbs1999].
+Squeeze slowly. As the gap gets narrower, the line of light doesn't get thinner. It spreads out sideways, and fine dark lines appear, parallel to the fingers. The narrower the slit, the wider the pattern. Tilt your fingers so that they're no longer lined up with the filament, and it blurs away.
+
+Once they've seen it, students want to know how wide the gap was. If the first dark lines are at an angle $\theta$ on each side, then $w = \lambda/\theta$. It comes out at a few tenths of a millimetre or less.
+
+**Adapted from:** [@sutton1938, demonstration L-73].
 
 ::::::: {.callout-note collapse="true"}
 ## Practical Info:
@@ -1641,7 +1577,8 @@ You can see diffraction with nothing more than your fingers. Hold two fingers to
 ::: {.column width="45%"}
 **Equipment**
 
--   Light source
+-   Lamp with a straight filament, or an LED filament bulb
+-   Fingers
 
 :::
 
@@ -1772,12 +1709,17 @@ KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star
 
 **Idea from:** [@berry1987, ("Demonstrations of reflection and diffraction of sound")].
 
-#### Single-slit diffraction of sound
+#### Squeezing sound through a slit
 
-Make a gap about 10 cm wide between two boards and put a small loudspeaker playing about 10 kHz behind it. Move a microphone slowly across in front of the gap, at a fixed distance, and plot the loudness (from an oscilloscope or a sound meter) against position. The pattern has a broad central maximum with weaker side maxima, just like light through a single slit.
+Put a small high-frequency speaker at the focus of a curved reflector (a metal mixing bowl will do) so that it sends out a beam of sound at about 10 kHz. Walk a microphone or a phone with a sound meter app across the beam a couple of metres away, and mark how wide it is.
 
+Now stand two boards in the beam with a gap of 20 cm between them, and measure again. Close the gap to 10 cm, then 5 cm. You'd expect a narrower gap to give a narrower beam. At first it does. Then the sound starts to spread, and at 5 cm you can pick it up well round to the side.
 
-**Adapted from:** [@gibbs1999].
+The wavelength at 10 kHz is 3.4 cm. When the gap is only a few wavelengths across, it stops behaving like a window and starts behaving like a source. The first quiet direction is where $\sin\theta = \lambda/w$, which is about 20° for a 10 cm gap. Drop the frequency to 1 kHz and there's no beam to be found.
+
+**Safety:** keep the volume moderate. High notes can be louder than they seem, and younger ears hear them best.
+
+**Adapted from:** [@sutton1938, demonstration S-99].
 
 ::::::: {.callout-note collapse="true"}
 ## Practical Info:
@@ -1786,13 +1728,12 @@ Make a gap about 10 cm wide between two boards and put a small loudspeaker playi
 ::: {.column width="45%"}
 **Equipment**
 
--   Two boards
-
--   Loudspeaker
-
+-   Small loudspeaker or tweeter
+-   Curved reflector
 -   Signal generator
-
--   Microphone and oscilloscope, or a sound meter
+-   Two large boards
+-   Microphone or sound meter app
+-   Tape measure
 
 :::
 
@@ -1814,13 +1755,15 @@ KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star
 ::::::
 :::::::
 
-#### Rings round a light in misted-up glasses
+#### Breathe on a slide and see a corona
 
-Misted-up glasses give lovely diffraction effects: look at a light through the fine droplets on the lenses and you see coloured rings round it.
+On a misty night there's sometimes a coloured glow round the Moon. You can make one in a second. Breathe on a clean microscope slide, hold it close to your eye and look through it at a small bright lamp across a dark room. The lamp is surrounded by rings, bluish near the middle and red at the outside. They change and vanish as the mist evaporates.
 
-There's some physics of condensation here too. Warm air can hold more water vapour than cold air. When cold glasses meet the warm, damp air in the bathroom, the air next to them cools and some of the water vapour condenses on them. The same thing happens in a car: the warm, damp air left in it after a drive cools overnight, and the water condenses on the inside of the windscreen.
+Each tiny droplet diffracts the light, and thousands of droplets of about the same size all make the same pattern in the same place. Smaller droplets make bigger rings. The first dark ring is at an angle of about $1.22\lambda/d$, so if it's 4° from the lamp, the droplets are about 10 μm across. You've measured a fog droplet with a slide and a protractor.
 
-**Adapted from:** [@gibbs1999].
+Try breathing gently and then hard, or chilling the slide first, and see what happens to the size of the rings.
+
+**Adapted from:** [@arny1987]. **See also:** [@hecht1973].
 
 ::::::: {.callout-note collapse="true"}
 ## Practical Info:
@@ -1829,9 +1772,9 @@ There's some physics of condensation here too. Warm air can hold more water vapo
 ::: {.column width="45%"}
 **Equipment**
 
--   Glasses
-
--   Kettle
+-   Clean microscope slides
+-   Small bright lamp in a dark room
+-   Protractor or ruler (optional)
 
 :::
 
@@ -1853,14 +1796,19 @@ KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star
 ::::::
 :::::::
 
-#### Measuring the wavelength of light with a steel rule
+#### Schawlow's ruler
 
-This was once set as a practical problem in a university physics exam: given only a lamp, a filter, a slit, a steel rule marked in half millimetres and a metre rule, measure the wavelength of light. The answer is to use the steel rule as a reflection diffraction grating. Shine the light along the rule at a grazing angle, so that it reflects off the engraved scale onto a distant wall. At grazing incidence, the effective spacing of the markings is very small, and a row of diffracted spots appears up the wall. A laser pointer makes it much easier, and the wavelength comes out surprisingly well.
+Arthur Schawlow, one of the inventors of the laser, showed in 1965 that you can measure the wavelength of light with a workshop ruler. Clamp a laser pointer so that the beam skims along a steel rule at a very low angle and hits the engraved half-millimetre marks. On a wall a few metres away you'll see the ordinary reflection, and above it a ladder of spots.
 
 ![The rule's markings diffract the laser beam into a row of spots.](images/steel-rule-grating.png){fig-align="center" width="95%" fig-alt="A laser beam hits a steel rule at a glancing angle and makes a reflected spot and several diffracted spots up a wall."}
 
+Half a millimetre is about a thousand wavelengths, so it seems far too coarse to act as a grating. The trick is the grazing angle. Seen from almost edge-on, the marks look very close together.
 
-**Adapted from:** [@gibbs1999].
+Measure the height of each spot above the plane of the rule and the distance to the wall, and work out the angle $\beta_n$ that each spot makes with the rule. If the beam arrives at angle $\alpha$, then $$d(\cos\alpha - \cos\beta_n) = n\lambda.$$ The spot with $n=0$ is the plain reflection, and that gives you $\alpha$. The rest should all agree on $\lambda$ to within a few per cent.
+
+**Safety:** use a Class 2 laser, clamp it, and block the beam at the wall. Keep eyes well above the plane of the rule.
+
+**Adapted from:** [@schawlow1965].
 
 ::::::: {.callout-note collapse="true"}
 ## Practical Info:
@@ -1869,13 +1817,10 @@ This was once set as a practical problem in a university physics exam: given onl
 ::: {.column width="45%"}
 **Equipment**
 
--   Sodium lamp
-
--   30 cm Metal ruler
-
--   Metre ruler
-
--   Pen pointer laser (optional)
+-   Laser pointer (Class 2) and clamp
+-   Steel rule engraved in half-millimetres
+-   Metre rule or tape measure
+-   White screen or wall
 
 :::
 
@@ -1939,9 +1884,13 @@ KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star
 ::::::
 :::::::
 
-#### When do two dots become one?
+#### One headlight or two?
 
-Draw two dots 2 mm apart on a sheet of paper and pin it to the wall. Walk slowly backwards until the two dots merge into one, measure your distance from the wall, and work out the angle the dots make at your eye. Then repeat in dim light.
+A car a long way off at night seems to have a single headlight. As it comes nearer, the light splits into two. How close does it have to be? Make a model for the classroom: prick two pinholes 2 mm apart in a piece of foil and tape it over a bright lamp at the front of a darkened room.
+
+Ask everyone to put a hand up if they can see two lights. The front rows can and the back rows can't, and the boundary runs across the room like a tidemark. It's typically at around 6 or 7 m. Turn the brightness up and down, or put a red and then a blue filter over the holes, and watch the boundary move.
+
+Work out the angle: 2 mm at 6.5 m is about 0.0003 radians. Then scale it up. Headlights 1.5 m apart should merge at about 5 km.
 
 **Theory:** a circular aperture of diameter $a$ can resolve two points separated by an angle of $$\theta = \frac{1.22\lambda}{a}.$$ In dim light your pupil opens wider, so diffraction alone predicts better resolution. In practice the retina is less sensitive in dim light, which makes it an interesting thing to investigate.
 
@@ -1962,7 +1911,7 @@ Draw two dots 2 mm apart on a sheet of paper and pin it to the wall. Walk slowly
 :::
 
 
-**Adapted from:** [@gibbs1999].
+**Adapted from:** [@sutton1938, demonstration L-86].
 
 ::::::: {.callout-note collapse="true"}
 ## Practical Info:
@@ -1971,7 +1920,10 @@ Draw two dots 2 mm apart on a sheet of paper and pin it to the wall. Walk slowly
 ::: {.column width="45%"}
 **Equipment**
 
--   Two small dots drawn close together on a piece of paper
+-   Bright lamp with a dimmer
+-   Kitchen foil and a pin
+-   Tape measure
+-   Red and blue filters (optional)
 
 :::
 
@@ -1993,9 +1945,13 @@ KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star
 ::::::
 :::::::
 
-#### Scattering of light in 'wet' and 'dry' smoke
+#### Blue smoke, white smoke
 
-Fill a bell jar with smoke and shine a beam through it: the smoke looks bluish. Now let in some steam: the smoke turns white. The water makes the smoke particles grow into bigger droplets, and big droplets scatter all colours equally.
+Light an incense stick and hold it against a black background with a strong lamp to one side. The smoke curling off the tip is distinctly blue. Now collect some in a flask that has a little warm water in the bottom, swirl it, and let it drift out into the same light. It comes out white.
+
+It's the same smoke. In 1938 lecturers showed this with a cigarette: blue from the burning end, white when breathed out. In the damp air the particles pick up water and grow.
+
+Clouds are white and the sky is blue for the same reason. Ask students to look for other examples: skimmed milk, the haze over distant hills, a motorbike's exhaust.
 
 **Theory:**
 
@@ -2017,14 +1973,17 @@ Particles much smaller than the wavelength of light scatter short wavelengths mu
 ::::
 :::
 
-**Adapted from:** [@gibbs1999].
+**Adapted from:** [@sutton1938, demonstration L-100].
 
-#### Hearing diffraction through a fan
+#### A buzzer through a fan
 
-Put a loudspeaker connected to a signal generator behind an electric fan, switch both on, and listen from in front of the fan, so the spinning blades are between you and the speaker. Slowly change the frequency. At high frequencies (short wavelengths) the sound is chopped by the blades and warbles; at low frequencies (long wavelengths) it diffracts round the blades and sounds almost continuous.
+Hold a small high-pitched buzzer (the kind used in smoke alarms, with ear protection for yourself) on one side of a running desk fan and have the class listen from the other. The steady tone turns into a warble. Each blade throws a sound shadow as it passes.
 
+Swap the buzzer for a loudspeaker playing a low note, 200 Hz or so. The warble has almost gone. A wave 1.7 m long bends round a 10 cm blade as if it weren't there, but at 3 kHz the wavelength is about 11 cm, and the blade gets in the way. Sweep the frequency up and ask students to put a hand up when they first notice the chopping.
 
-**Adapted from:** [@gibbs1999].
+It's also why you can hear someone's voice round a corner but not see them.
+
+**Adapted from:** [@ehrlich1990, p. 195].
 
 ::::::: {.callout-note collapse="true"}
 ## Practical Info:
@@ -2033,11 +1992,10 @@ Put a loudspeaker connected to a signal generator behind an electric fan, switch
 ::: {.column width="45%"}
 **Equipment**
 
--   Signal generator
-
--   Loudspeaker
-
--   Fan
+-   Desk fan with a guard
+-   Piezo buzzer
+-   Loudspeaker and signal generator
+-   Ear protection
 
 :::
 
@@ -2069,9 +2027,13 @@ Every physics department should have at least one white-light hologram to show. 
 
 **See also:** [@uw_demos6, 6Q10.10: Holograms].
 
-##### Fringes between two glass plates
+##### Contour maps in a thin layer of air
 
-Lay one clean glass plate on top of another and light them from above with a sodium lamp. You'll see irregular dark and bright fringes, caused by the varying thickness of the thin air gap between the plates. Press gently on the top plate and the fringes move; prop one end apart with a sliver of tissue paper and they become a set of straight, parallel fringes. A speck of grit between the plates gives circular rings. Point a camera at the plates to show the class.
+Put one piece of thick, clean glass on another and look at the reflection of a sodium lamp in them. Dark and yellow bands wander across the surface like the contours on a map. They *are* contours. Each one joins up places where the air gap has the same thickness, and going from one to the next means a change of half a wavelength, about 0.0003 mm.
+
+Press lightly with a fingertip and the contours flow away from it. Hold your finger there for a few seconds and they keep creeping, because the warmth of your skin is making the glass swell.
+
+Engineers use this to check their work. Lay a piece of glass on a surface that's known to be perfectly flat. If the fringes are straight and evenly spaced, the piece is flat as well. If they curve, you can read off how big the bump is. Get students to test microscope slides, old window glass and a phone screen protector, and rank them.
 
 **Theory:** light reflected from the bottom of the top plate and from the top of the bottom plate has a path difference of $2d$, where $d$ is the thickness of the air gap. Because one of the reflections has a phase change of half a cycle, there's a dark fringe wherever $2d$ is a whole number of wavelengths. Each fringe marks a change in thickness of half a wavelength, a few tenths of a micrometre.
 
@@ -2092,7 +2054,7 @@ Lay one clean glass plate on top of another and light them from above with a sod
 :::
 
 
-**Adapted from:** [@gibbs1999].
+**Adapted from:** [@sutton1938, demonstration L-70].
 
 ::::::: {.callout-note collapse="true"}
 ## Practical Info:
@@ -2102,10 +2064,8 @@ Lay one clean glass plate on top of another and light them from above with a sod
 **Equipment**
 
 -   Sodium lamp
-
--   Two glass plates
-
--   Tissue paper Interference
+-   Two pieces of thick, clean glass
+-   Microscope slides and other glass samples to test
 
 :::
 
@@ -2127,11 +2087,13 @@ KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star
 ::::::
 :::::::
 
-##### Loud and quiet spots from two loudspeakers
+##### Sweeping an interference pattern across the class
 
-Connect two loudspeakers side by side to the same signal generator at about 440 Hz (wavelength about 0.75 m) and ask students to walk slowly across the room in front of them, covering one ear. They hear the sound grow loud and quiet as they go. At higher frequencies, just moving your head from side to side is enough. It works best outside, away from reflecting walls. For measurements, mount a microphone on the end of a metre rule and display its signal on an oscilloscope.
+Usually you ask students to walk through the pattern. Here the pattern does the walking. Fix two identical small loudspeakers to the ends of a plank about 3 m long, and balance the plank on a swivel stool or a turntable so that it can turn. Feed both speakers from the same signal generator at 1 to 2 kHz.
 
-As an extension, reverse the connections to one of a pair of hi-fi speakers so they're in antiphase, and point them at each other: the bass largely cancels.
+Everyone covers one ear and sits still. Swing the plank slowly. Bands of loud and quiet sweep across the room, and each student puts a hand up whenever it goes quiet. You'll see lines of raised hands moving over the class.
+
+Change the frequency and ask what will happen to the spacing before you do it. Then disconnect one speaker. The quiet places fill in: taking away half the sound has made it louder there. It works best in a hall or outside, because hard walls add echoes that blur the pattern.
 
 **Theory:** where the path difference from the two speakers is a whole number of wavelengths, the waves arrive in step and the sound is loud; where it's an odd number of half wavelengths, they cancel and it's quiet.
 
@@ -2152,7 +2114,7 @@ As an extension, reverse the connections to one of a pair of hi-fi speakers so t
 :::
 
 
-**Adapted from:** [@gibbs1999].
+**Adapted from:** [@sutton1938, demonstration S-102]. **See also:** [@freier1981, demonstration Sl-3].
 
 ::::::: {.callout-note collapse="true"}
 ## Practical Info:
@@ -2161,15 +2123,10 @@ As an extension, reverse the connections to one of a pair of hi-fi speakers so t
 ::: {.column width="45%"}
 **Equipment**
 
--   Signal generator
-
--   Two loud speakers
-
--   Microphone
-
--   Oscilloscope
-
--   Amplifier
+-   Two identical small loudspeakers
+-   Signal generator and amplifier
+-   Plank, about 3 m
+-   Swivel stool or turntable
 
 :::
 
@@ -2412,12 +2369,15 @@ KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star
 ::::::
 :::::::
 
-#### Polarised light from a display
+#### What a laptop screen can teach about polarisation
 
-Calculator displays and most laptop and phone screens give out polarised light. Look at one through a polarising filter and rotate the filter: at one angle the display goes completely dark. Point a camera at it to show the class. Try tilting a phone screen while wearing polarising sunglasses for the same effect.
+Open a blank white page on a laptop and turn a polarising filter in front of it. The screen fades to black and comes back. You've just found out that the light from it is already polarised, with no other equipment. Do the same with a calculator, a phone and a digital watch, and mark the direction that makes each one go dark. They don't all agree, and many are at 45°.
 
+Next, put things between the screen and the filter: a plastic ruler, a CD case, a crumpled piece of cellophane. Coloured patterns appear from nowhere, and in the ruler they crowd together near the corners, where the plastic was strained when it was moulded.
 
-**Adapted from:** [@gibbs1999].
+Finally, ask why nobody can read their phone in some positions with polarised sunglasses on, and what a designer could do about it.
+
+**Adapted from:** [@fakhruddin2008]. **See also:** [@kortemeyer2008].
 
 ::::::: {.callout-note collapse="true"}
 ## Practical Info:
@@ -2426,11 +2386,10 @@ Calculator displays and most laptop and phone screens give out polarised light. 
 ::: {.column width="45%"}
 **Equipment**
 
--   Calculator
-
--   Piece of polaroid
-
--   Visualiser or camera, if available
+-   Laptop with an LCD screen
+-   Polarising filter or polarised sunglasses
+-   Calculator, phone and digital watch
+-   Clear plastic objects and cellophane
 
 :::
 
@@ -2789,14 +2748,15 @@ KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star
 ::::::
 :::::::
 
-###### Grease spot photometer
+###### Bunsen's grease spot
 
-A spot of oil or candle wax on a sheet of white paper makes a simple photometer. Hold it between two lamps. When both sides are lit equally, the spot almost disappears; when one side is brighter, the spot looks darker from that side. Slide the paper until the spot vanishes and use the inverse square law to compare the lamps. Use it to compare a candle with a 12 V bulb at different powers, and plot power against brightness.
+Robert Bunsen needed to compare the brightness of flames, and used a greasy mark on a piece of paper. Rub a little candle wax into the middle of a white sheet and warm it until the spot goes translucent. Light it from the front and the spot looks dark. Light it from behind and it looks bright. Light it equally from both sides, and it almost disappears.
 
-As an extension, write a message on a large sheet of paper with melted wax and hang it up between two lamps. Changing the brightness of one lamp makes the writing appear and disappear.
+So put the paper between two lamps and slide it until the spot vanishes. The brightness is now the same on both sides, and the inverse square law tells you how the lamps compare: $P_1/P_2 = (d_1/d_2)^2$. Try an LED bulb against a filament bulb with the same 'equivalent' rating on the box.
 
+To make a meter that needs no sliding, build a long wedge-shaped box with one lamp inside at the wide end, and use a sheet of paper with a row of ten grease spots as its sloping lid. Each spot is lit from inside to a different brightness. Hold any other lamp above it and see which spot disappears.
 
-**Adapted from:** [@gibbs1999].
+**Adapted from:** [@sutton1938, demonstration L-14]. **See also:** [@freier1981, demonstration Oi-3].
 
 ::::::: {.callout-note collapse="true"}
 ## Practical Info:
@@ -2805,17 +2765,10 @@ As an extension, write a message on a large sheet of paper with melted wax and h
 ::: {.column width="45%"}
 **Equipment**
 
--   Prepared grease spot on a sheet of white paper in a support
-
--   Light bulb
-
--   Candle
-
--   Power supply
-
--   Voltmeter and ammeter
-
--   Leads
+-   White paper and candle wax
+-   Two lamps to compare
+-   Metre rule
+-   Long box, for the row-of-spots version
 
 :::
 
@@ -2875,15 +2828,17 @@ KS5: {{< fa star >}}
 ::::::
 :::::::
 
-##### A flame that casts a black shadow
+##### The flame that only sodium light can see
 
-Line up a sodium lamp, a Bunsen burner and a white screen so that the lamp shines through the flame onto the screen. With a plain blue Bunsen flame you see only faint shimmering from the hot gases. Now hold a salt stick (or a splint soaked in salt solution) in the flame so that it burns bright yellow. A dark shadow of the flame appears on the screen, even though the flame itself is glowing. Try the same with a flame coloured by another element, such as copper or lithium: no shadow.
+Light a pale wall with two lamps side by side: a sodium lamp and an ordinary white one. Stand a Bunsen burner with a blue flame in front of them. Neither lamp gives the flame much of a shadow. Now put a wire dipped in salt water into the flame, and it turns a brilliant yellow.
 
-For a flame that looks black when you look straight at it, dissolve salt in the fuel of a spirit burner and stand it in front of a low-pressure sodium lamp viewed through tracing paper.
+In front of the white lamp, still next to nothing. In front of the sodium lamp, the flame throws a dark, flickering shadow, as if it were made of smoke. It's strange to see something bright cast a shadow, so let everybody look from the flame to the wall and back a few times. Lift the wire out, and the shadow goes.
+
+Move the burner from one lamp to the other until the class can tell you the rule: it only works when the lamp and the flame have the same kind of atom. This is how we know what the Sun is made of. The dark lines in its spectrum are shadows cast by its own atmosphere.
 
 **Theory:** sodium atoms in the flame absorb photons of exactly the energy that sodium atoms in the lamp emit. They re-emit that energy in all directions, so much less continues towards the screen. This is how the dark absorption lines in the Sun's spectrum form, as Gustav Kirchhoff and Robert Bunsen showed in 1859.
 
-**Safety:** naked flames; keep the tracing paper well away from the spirit burner.
+**Safety:** naked flames; tie back hair, and let the sodium lamp cool before you move it.
 
 ::: {.content-visible when-profile="plain"}
 :::: {.callout-tip .plain-terms collapse="true" icon="false"}
@@ -2909,14 +2864,10 @@ For a flame that looks black when you look straight at it, dissolve salt in the 
 **Equipment**
 
 -   Sodium lamp
-
--   Stick of sodium chloride
-
--   Spirit burner with salt in the fuel, and tracing paper
-
--   Bunsen and board
-
--   Retort stand, boss and clamp
+-   White lamp
+-   Bunsen burner and heat-resistant mat
+-   Wire or splint and strong salt solution
+-   Pale wall or screen
 
 :::
 
@@ -2938,7 +2889,7 @@ KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star
 ::::::
 :::::::
 
-**Adapted from:** [@gibbs1999].
+**Adapted from:** [@gore2007]. **See also:** [@weinberg1962].
 
 **See also:** [@poliakoff_atomicandnuc].
 
@@ -3081,14 +3032,17 @@ Hold your two index fingers end to end in front of your face and look past them 
 
 **Adapted from:** [@gibbs1999].
 
-#### A shadow photometer
+#### Rumford's shadow photometer
 
-Stand a board marker or a rod in front of a white screen and shine two lamps at it side by side, so that it casts two shadows. Each shadow is lit only by the other lamp. Move one lamp until both shadows look equally dark: the two lamps then give equal illumination at the screen, and the inverse square law lets you compare their brightness. This is Rumford's photometer, from the 1790s.
+Count Rumford compared candles and oil lamps in the 1790s with nothing but a stick. Set up a vertical rod about 30 cm from a white screen, and put two lamps behind it, one to each side, so that it casts two separate shadows. Move one lamp back and forth until the shadows are equally dark.
 
 ![Each shadow is lit only by the other lamp.](images/shadow-photometer.png){fig-align="center" width="83%" fig-alt="Two lamps and a rod in front of a screen, seen from above, with the two shadows labelled."}
 
+Ask which lamp lights which shadow. Most students get it the wrong way round. The shadow made by lamp A is the place that lamp A can't reach, so all the light there comes from lamp B. When the shadows match, the two lamps are lighting the screen equally, and the ratio of the powers is the square of the ratio of the distances.
 
-**Adapted from:** [@gibbs1999].
+If the lamps are different colours, so are the shadows: a candle and a white LED give one orange and one blue. That makes them harder to match, but it's lovely to look at. Measure from each lamp to the shadow that it's lighting, not to the rod.
+
+**Adapted from:** [@sutton1938, demonstration L-13].
 
 ::::::: {.callout-note collapse="true"}
 ## Practical Info:
@@ -3097,13 +3051,10 @@ Stand a board marker or a rod in front of a white screen and shine two lamps at 
 ::: {.column width="45%"}
 **Equipment**
 
--   Board marker or pencil
-
--   Two lamps
-
--   Power supplies and meters
-
--   Leads
+-   Rod in a stand
+-   White screen
+-   Two lamps to compare
+-   Metre rule
 
 :::
 
@@ -3515,12 +3466,15 @@ KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star
 ::::::
 :::::::
 
-### Moiré fringes in net curtains
+### Counting threads with moiré fringes
 
-Hold two layers of fine net curtain together and move one slightly over the other: broad Moiré fringes sweep across. You can use the same idea to model two-source interference: draw two sets of concentric circles on clear plastic sheets, and overlap them on a projector or light box. The lines where the circles reinforce and cancel look just like the pattern from two sources.
+Lay one piece of fine net over another and slide it. Big dark bands race across, much faster than your hand is moving. A tiny shift in the fabric makes a large shift in the pattern, so moiré fringes work as a magnifying glass for small differences.
 
+Put them to work. Print a set of evenly spaced black lines on clear film, say 20 to the centimetre, and lay it on a piece of cloth with the lines along the threads. If the cloth also has 20 threads per centimetre, you see no bands. If it has 22, you see two bands in every centimetre. Count the bands, and you know the thread count without a microscope. Textile workers have used gauges like this for a long time.
 
-**Adapted from:** [@gibbs1999].
+Two sheets printed with the same set of concentric circles do something else. Overlap them with their centres a little apart, and the bands look just like the two-source interference pattern.
+
+**Adapted from:** [@reich2017]. **See also:** [@ehrlich1990, p. 191].
 
 ::::::: {.callout-note collapse="true"}
 ## Practical Info:
@@ -3529,9 +3483,10 @@ Hold two layers of fine net curtain together and move one slightly over the othe
 ::: {.column width="45%"}
 **Equipment**
 
--   Net curtain or night dress
-
--   Light box (optional)
+-   Two pieces of fine net
+-   Clear film printed with evenly spaced lines
+-   Samples of cloth
+-   Two clear sheets printed with concentric circles
 
 :::
 
@@ -3828,55 +3783,15 @@ KS5: {{< fa star >}} {{< fa star >}}
 
 **Idea from:** Henry Dircks and John Henry Pepper, who first staged the illusion in London in 1862.
 
-### Silhouettes
+### A mirror paradox
 
-![George Washington, cut from paper by Sarah De Hart. *Sarah De Hart, Library of Congress, public domain.*](images/stories/washington-silhouette.jpg){.story-picture width="45%" margin-width="50%"}
+Write MY COOKBOOK in capitals on a card, with MY in red and COOKBOOK in blue. Stand the card on its bottom edge on a mirror that's lying face up. In the reflection, the red word is upside down and unreadable. The blue one looks perfectly normal. Ask why a mirror should treat red and blue light differently.
 
-Use a projector to cast the shadow of each student's head onto a large sheet of lining paper, and draw round it. Then hold an identity parade and try to work out who's who. The science is just shadows, but it uses lots of other skills.
+Collect the theories and test them. Swap the colours over. Write the whole thing in black. Cover one word at a time. It usually takes a while before somebody notices that COOKBOOK would look the same if you turned the page over from top to bottom. The mirror flips both words. C, O, K and B are symmetrical about a horizontal line, so the flip doesn't show.
 
+The colours are there only to mislead, which makes this a good first lesson in controlling variables. Set a challenge for homework: who can find the longest word that beats the mirror?
 
-**Adapted from:** [@gibbs1999].
-
-::::::: {.callout-note collapse="true"}
-## Practical Info:
-
-:::::: columns
-::: {.column width="45%"}
-**Equipment**
-
--   Cardboard
-
--   Scissors
-
--   Light source
-
-:::
-
-::: {.column width="10%"}
-<!-- empty column to create gap -->
-:::
-
-::: {.column width="45%"}
-**Age range / Keystage**
-
-KS3: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
-
-KS4: {{< fa star >}}
-
-KS5: {{< fa star >}}
-
-
-:::
-::::::
-:::::::
-
-### A mirror that reads only blue words
-
-Print the words CARBON DIOXIDE on a card, with CARBON in red and DIOXIDE in blue. Lay a mirror flat on the bench, hold the card upright on it, and look at the reflection. The blue word reads perfectly; the red one is upside down. Does the mirror prefer blue?
-
-Of course not. The colour is a distraction: the mirror flips both words top to bottom. D, I, O, X and E each have a horizontal line of symmetry, so they look the same upside down in the mirror, and so does the whole of DIOXIDE. In CARBON, the C, B and O survive as well, but A, R and N don't, and they give the game away. Let students design their own trick cards: CHOICE, BOX and HIDE all work.
-
-**Adapted from:** [@gibbs1999, (who credits the idea to a colleague, Colin)].
+**Adapted from:** [@gardner1994mirror].
 
 ::::::: {.callout-note collapse="true"}
 ## Practical Info:
@@ -3885,9 +3800,9 @@ Of course not. The colour is a distraction: the mirror flips both words top to b
 ::: {.column width="45%"}
 **Equipment**
 
--   Prepared cards as shown
-
+-   Card with the two words in different colours
 -   Plane mirror
+-   Blank cards and pens
 
 :::
 
@@ -3901,12 +3816,15 @@ Of course not. The colour is a distraction: the mirror flips both words top to b
 ::::::
 :::::::
 
-### A two-dimensional grating
+### Headlamps through silk
 
-Look at a distant street lamp, or a small bright bulb, through fine net curtain fabric. The regular mesh acts as a two-dimensional diffraction grating and spreads the light into a cross-shaped pattern of spots. Stretch the fabric in one direction and the spacing of the spots changes in the other.
+Give everybody a small square of silk or fine net and point them at a small, bright white light at the far end of a dark room or, better, a street lamp at night. It turns into a cross made of coloured spots, with fainter spots filling in the corners.
 
+There are two sets of threads at right angles, so it's two gratings in one. Each set spreads the light at right angles to its own threads. Twist the cloth and the cross turns with it. Stretch it along one diagonal, so that the threads are no longer square, and the cross skews.
 
-**Adapted from:** [@gibbs1999].
+The finer the weave, the wider the spots are spread, so students can put three fabrics in order without touching them. It's the same idea that X-ray crystallographers use: they can't see the atoms, but the pattern of spots gives away the spacing and the angles. A feather works too.
+
+**Adapted from:** [@sutton1938, demonstration L-79].
 
 ::::::: {.callout-note collapse="true"}
 ## Practical Info:
@@ -3915,8 +3833,9 @@ Look at a distant street lamp, or a small bright bulb, through fine net curtain 
 ::: {.column width="45%"}
 **Equipment**
 
--   Fine net curtain fabric
--   Small bright light
+-   Squares of silk, net and other fine fabrics
+-   Small, bright white light
+-   Feather (optional)
 
 :::
 

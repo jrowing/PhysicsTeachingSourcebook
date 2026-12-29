@@ -60,7 +60,7 @@ A star is a balancing act. Gravity squeezes it inwards, and the pressure of its 
 
 ### Demos to start with
 
-[*Toilet Paper Solar System*][Toilet Paper Solar System], [*Seasons tubes*][Seasons tubes] and [*Making impact craters*][Making impact craters].
+[*Toilet Paper Solar System*][Toilet Paper Solar System], [*Seasons tubes*][Seasons tubes] and [*Craters in a tray of salt*][Craters in a tray of salt].
 
 [*AI has been used to help make this a readable and sensible summary for non-specialists.*]{.plain-terms-note}
 :::
@@ -311,43 +311,6 @@ KS5: {{< fa star >}} {{< fa star >}}
 ::::::
 :::::::
 
-### Craters from a pan of porridge
-
-Not every crater on the Moon and planets was made by an impact; some are volcanic. A thick liquid heated from below makes a messy but memorable model. Warm a pan of thick custard or porridge slowly on a hot plate and watch the surface: bubbles of steam and air push up, burst, and leave little rimmed pits behind as the surface sets around them. Compare their shapes with impact craters made in sand.
-
-**Safety:** hot, thick liquids spit; keep faces back and use eye protection.
-
-
-**Adapted from:** [@gibbs1999].
-
-::::::: {.callout-note collapse="true"}
-## Practical Info:
-
-:::::: columns
-::: {.column width="45%"}
-**Equipment**
-
--   Pan
--   Stove
--   Custard
-:::
-
-::: {.column width="10%"}
-<!-- empty column to create gap -->
-:::
-
-::: {.column width="45%"}
-**Age range / Keystage**
-
-KS3: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
-
-KS4: {{< fa star >}}
-
-KS5: {{< fa star >}}
-:::
-::::::
-:::::::
-
 ### Rotation period of the Moon
 
 Two students show why the Moon always keeps the same face towards the Earth. One stands still as the Earth. The other, the Moon, walks round them in a circle, always facing them. Ask the class: how many times did the Moon turn round? Once, in one orbit. The Moon's rotation has been slowed down by the Earth's tides until it turns exactly once each orbit, so it's "tidally locked". The same tides are slowly making our days longer.
@@ -443,14 +406,15 @@ KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star
 ::::::
 :::::::
 
-### Making impact craters
+### Craters in a tray of salt
 
-Fill a deep tray with fine dry sand, smooth it flat, and dust the top with a thin layer of flour or cocoa powder so the ejected material shows up. Drop ball bearings or marbles from measured heights and measure each crater: its diameter, depth and the height of the rim, and how far the bright ejecta rays spread.
+Table salt makes a good stand-in for the surface of the Moon. Fill a deep tray with it, scrape it level with a ruler, and drop a glass marble in. The splash throws up a raised rim and leaves a round pit, whatever the marble's exact size. Rake the salt smooth between drops.
 
-The gravitational energy of the ball before it falls, $mgh$, is the energy of the impact, so students can plot crater diameter against impact energy and look for a pattern. Try different masses at the same energy, angled impacts (roll the ball down a tube aimed into the sand), and damp sand as a different kind of surface. Real impactors arrive so fast that almost every crater comes out round, whatever the angle, which is a nice surprise to discuss.
+To turn it into an experiment, keep the same marble and double the height each time, from about 10 cm up to 1.6 m. The kinetic energy at impact doubles too. Measure across the rim with callipers, repeat each height a few times, and plot the logarithm of the diameter against the logarithm of the energy. The gradient is small, roughly a quarter: sixteen times the energy only doubles the width. That's worth pausing on when students look at a picture of a crater 100 km across.
 
+Film one drop in slow motion as well. The crater opens much wider than the marble within a few frames, then the steep sides slump back.
 
-**Adapted from:** [@gibbs1999].
+**Adapted from:** [@kasas2000].
 
 ::::::: {.callout-note collapse="true"}
 ## Practical Info:
@@ -459,11 +423,13 @@ The gravitational energy of the ball before it falls, $mgh$, is the energy of th
 ::: {.column width="45%"}
 **Equipment**
 
--   Trays
--   Marbles
--   Calipers/rulers
--   Tube
--   Sand/flour
+-   Deep tray
+-   Table salt (a few kilograms)
+-   Glass marbles
+-   Metre ruler
+-   Callipers
+-   Phone for slow-motion video (optional)
+
 :::
 
 ::: {.column width="10%"}
@@ -516,19 +482,15 @@ KS5: {{< fa star >}}
 ::::::
 :::::::
 
-### Expansion of the Universe
+### An expanding universe on a rubber rope
 
-Three models of the expansion of the universe:
+Lay a long piece of thick elastic or a resistance band along the bench and clip bulldog clips to it every 10 cm. Each clip is a galaxy. Pin down one end, mark where every clip sits on a strip of paper, then stretch the elastic to one and a half times its length and mark them again.
 
-(a) A balloon with dots drawn on it for galaxies. As you blow it up, every dot moves away from every other dot, and no dot is the centre.
+Now ask each group to live on a different clip. How far away was each of the others before the stretch, and how far is it now? A neighbour 10 cm away has moved 5 cm; one 40 cm away has moved 20 cm. The distances all grew by the same factor, so in the same time the far ones moved further. That's Hubble's law, $v = H_0 d$, and every group finds it, whichever clip they call home.
 
-(b) Draw a wave on a latex exercise band. Stretch the "universe" and the wavelength stretches too, just as the background radiation has been stretched into microwaves.
+Two things to bring out. Nobody is at the centre. And the clips themselves don't get bigger: galaxies are held together by their own gravity, and it's the space between them that grows.
 
-(c) Thread three or four large polystyrene balls on a length of elastic, fix one end to a hook on the wall, and pull the other end: all the balls move apart from each other, and the further apart they are, the faster they separate.
-
-The point about all of these is that it's the space between the galaxies that's stretching, not the galaxies flying apart through space. Where the models fall down is that the balloon and the elastic are expanding into a room that's already there; the universe isn't expanding into anything.
-
-**Adapted from:** [@gibbs1999].
+**Adapted from:** [@zeilik1982].
 
 ### Some simple Observational Astronomy
 

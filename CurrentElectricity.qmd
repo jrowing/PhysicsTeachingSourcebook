@@ -365,19 +365,15 @@ KS5: {{< fa star >}}
 ::::::
 :::::::
 
-### Parallel circuits
+### The resistivity of Play-Doh
 
-Students are taught that adding a resistor to a circuit reduces the current, so they're puzzled when two resistors in parallel draw more current than either one alone. Traffic helps: building a bypass round a town means more cars can get through altogether. In the same way, another resistor in parallel gives the current another route. (See also the bath analogy below.)
+Play-Doh is salty and wet, so ions can move through it and it conducts. It's also the only resistor students can reshape. Roll a sausage about 2 cm thick and 10 cm long, press a coin on each end, and measure the current through it for a known voltage. Work out the resistivity from $\rho = RA/l$.
 
-**Adapted from:** [@gibbs1999].
+Then roll the same lump out to twice the length and ask what the resistance will do. 'Double' is the popular answer. But the volume hasn't changed, so the area has halved as well, and the resistance goes up four times. Try three times the length and look for nine.
 
-### Resistance - conducting putty
+The readings creep while the supply is on, because ions build up at the coins. Take them quickly, or use low-voltage a.c. That drift is a good thing to investigate, and so is the difference between colours and between fresh and dried-out dough, which Fuse and colleagues measured in 2013.
 
-Conducting putty (sold for "squishy circuits") lets students mould specimens of different shapes and sizes and see how that affects the resistance. They can even make series and parallel circuits out of it. Press a metal disc, such as a coin, onto each end of the specimen to make good contact.
-
-I think this idea is best attributed to Brian Jones, who published *Resistance Measurements on Play-Doh™* in *The Physics Teacher*, volume 31, page 48 (January 1993).
-
-**Adapted from:** [@gibbs1999].
+**Adapted from:** [@jones1993]. **See also:** [@fuse2013].
 
 ::::::: {.callout-note collapse="true"}
 ## Practical Info:
@@ -386,19 +382,13 @@ I think this idea is best attributed to Brian Jones, who published *Resistance 
 ::: {.column width="45%"}
 **Equipment**
 
-- Conducting putty
+-   Play-Doh or home-made salt dough
+-   Two coins
+-   Low-voltage supply
+-   Ammeter and voltmeter
+-   Ruler or callipers
+-   Leads and crocodile clips
 
-- 12V dc power supply
-
-- Ammeter and voltmeter
-
-- Crocodile clips
-
-- Two metal discs
-
-- Leads
-
-- A high resistance digital ohmmeter can be used instead of the ammeter and voltmeter and power supply
 :::
 
 ::: {.column width="10%"}
@@ -417,18 +407,20 @@ KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star
 ::::::
 :::::::
 
-### Currents that push and pull
+### The loop that opens itself
 
-Hang two long strips of aluminium foil (or thin aluminium kitchen strip) side by side and close together, slack, so that they can swing but can't touch. Connect them so that a large current, a few amps from a low-voltage supply, flows through both. Send the current the same way through both strips and they pull together; reverse one and they spring apart.
+In the 1938 version of this demonstration, two straight wires hung a centimetre apart with their lower ends in a pool of mercury, carrying 15 to 20 A. Kitchen foil is so light that you can do it with a few amps and no mercury. Hang two foil strips, each 50 cm by 1 cm, side by side and slack. Pass the current down both, and they close up. Send it down one and up the other, and they bow apart.
 
 ![Currents the same way attract; opposite currents repel.](images/parallel-currents.png){fig-align="center" width="68%" fig-alt="Two pairs of foil strips: one pair bowed inwards, the other bowed outwards."}
 
-A neat single-strip version: fold one long strip into a narrow U and hang it from its two ends, so the current goes down one side and back up the other. The two sides repel and the U opens up. Each current sits in the magnetic field of the other, and the force on it is the motor effect. This is the effect that once defined the ampere.
+Then show the shorter version, and make the class commit to a prediction first. Hang a single long strip from two terminals a few centimetres apart, so that it makes a narrow loop. Switch on. The current has to go down one side and up the other, so the sides push each other away, and the loop opens by itself. Reverse the supply: it still opens, because both currents have reversed.
+
+Every current makes a magnetic field, and each strip feels a force $BIl$ because of its neighbour's. Until 2019 this force was how the ampere was defined.
 
 **Safety:** the strips get warm with large currents; keep the supply switched on only briefly.
 
 
-**Adapted from:** [@gibbs1999].
+**Adapted from:** [@sutton1938, demonstration E-148 and E-149]. **See also:** [@damario2003].
 
 ::::::: {.callout-note collapse="true"}
 ## Practical Info:
@@ -579,12 +571,6 @@ KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star
 ::::::
 :::::::
 
-### Chicken and a closed circuit
-
-How do you use a toy chicken to show children that you must have a complete circuit for electric current to flow? Hold the chicken in your hand. With any luck it will chirrup, but why? There is a battery in the chicken and in the base there are two contacts. If your hand is slightly moist it completes the circuit.
-
-**Adapted from:** [@gibbs1999].
-
 ### Parallel circuit - the bath analogy
 
 Imagine a bath with two plugholes. The water going down them falls into a tank, and a pump sends it back up to the tap. Turn on the tap and the pump and pull out one plug: the water goes round and round and the level in the bath stays the same.
@@ -693,22 +679,6 @@ KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star
 ::::::
 :::::::
 
-
-### The transistor switch
-
-In a transistor, a small current into the base controls a much bigger current through the collector. Analogies:
-
-- a police officer letting cars through at a junction
-
-- a steward at a football match letting a crowd through a gate
-
-- a lunchtime supervisor controlling the queue for the canteen
-
-In each case one person with very little effort controls a big flow.
-
-<!-- -->
-
-**Adapted from:** [@gibbs1999].
 
 ### Conduction in liquids --- the need for ions
 

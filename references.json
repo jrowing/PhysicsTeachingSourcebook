@@ -9935,5 +9935,1069 @@
     "given": "Julien"
    }
   ]
+ },
+ {
+  "id": "kasas2000",
+  "type": "article-journal",
+  "title": "Impact cratering study performed in the laboratory without a fast recording camera",
+  "author": [
+   {
+    "family": "Kasas",
+    "given": "Sandor"
+   },
+   {
+    "family": "Dumas",
+    "given": "G."
+   },
+   {
+    "family": "Dietler",
+    "given": "Giovanni"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2000
+    ]
+   ]
+  },
+  "container-title": "American Journal of Physics",
+  "volume": "68",
+  "issue": "8",
+  "page": "771-773",
+  "DOI": "10.1119/1.19546"
+ },
+ {
+  "id": "zeilik1982",
+  "type": "article-journal",
+  "title": "An expanding universe demonstration",
+  "author": [
+   {
+    "family": "Zeilik",
+    "given": "Michael"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     1982
+    ]
+   ]
+  },
+  "container-title": "American Journal of Physics",
+  "volume": "50",
+  "issue": "6",
+  "page": "571",
+  "DOI": "10.1119/1.12810"
+ },
+ {
+  "id": "weiss1969",
+  "type": "article-journal",
+  "title": "A quantitative demonstration of the energy stored in a capacitor or an inductor",
+  "author": [
+   {
+    "family": "Weiss",
+    "given": "R."
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     1969
+    ]
+   ]
+  },
+  "container-title": "American Journal of Physics",
+  "volume": "37",
+  "issue": "5",
+  "page": "566",
+  "DOI": "10.1119/1.1975691"
+ },
+ {
+  "id": "jones1993",
+  "type": "article-journal",
+  "title": "Resistance measurements on Play-Doh",
+  "author": [
+   {
+    "family": "Jones",
+    "given": "Brian"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     1993
+    ]
+   ]
+  },
+  "container-title": "The Physics Teacher",
+  "volume": "31",
+  "issue": "1",
+  "page": "48",
+  "DOI": "10.1119/1.2343654"
+ },
+ {
+  "id": "fuse2013",
+  "type": "article-journal",
+  "title": "Resistivity in Play-Doh: Time and color variations",
+  "author": [
+   {
+    "family": "Fuse",
+    "given": "Christopher R."
+   },
+   {
+    "family": "August",
+    "given": "Brandon"
+   },
+   {
+    "family": "Cannaday",
+    "given": "Ashley E."
+   },
+   {
+    "family": "Barker",
+    "given": "Casey"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2013
+    ]
+   ]
+  },
+  "container-title": "The Physics Teacher",
+  "volume": "51",
+  "issue": "6",
+  "page": "351-353",
+  "DOI": "10.1119/1.4818373"
+ },
+ {
+  "id": "damario2003",
+  "type": "article-journal",
+  "title": "Displaying magnetic forces produced by currents",
+  "author": [
+   {
+    "family": "D’Amario",
+    "given": "James J."
+   },
+   {
+    "family": "Rodano",
+    "given": "Salvatore J."
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2003
+    ]
+   ]
+  },
+  "container-title": "The Physics Teacher",
+  "volume": "41",
+  "issue": "5",
+  "page": "307",
+  "DOI": "10.1119/1.1571274"
+ },
+ {
+  "id": "gayetsky2007",
+  "type": "article-journal",
+  "title": "Measuring the forces between magnetic dipoles",
+  "author": [
+   {
+    "family": "Gayetsky",
+    "given": "Lisa E."
+   },
+   {
+    "family": "Caylor",
+    "given": "Craig L."
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2007
+    ]
+   ]
+  },
+  "container-title": "The Physics Teacher",
+  "volume": "45",
+  "issue": "6",
+  "page": "348-351",
+  "DOI": "10.1119/1.2768690"
+ },
+ {
+  "id": "fredrickson1972",
+  "type": "article-journal",
+  "title": "Electromagnetic induction: A computer-assisted experiment",
+  "author": [
+   {
+    "family": "Fredrickson",
+    "given": "J. E."
+   },
+   {
+    "family": "Moreland",
+    "given": "L. D."
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     1972
+    ]
+   ]
+  },
+  "container-title": "American Journal of Physics",
+  "volume": "40",
+  "issue": "9",
+  "page": "1202-1205",
+  "DOI": "10.1119/1.1986803"
+ },
+ {
+  "id": "ruether1995",
+  "type": "article-journal",
+  "title": "Smart bubbles",
+  "author": [
+   {
+    "family": "Ruether",
+    "given": "Andrew A."
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     1995
+    ]
+   ]
+  },
+  "container-title": "The Physics Teacher",
+  "volume": "33",
+  "issue": "5",
+  "page": "279",
+  "DOI": "10.1119/1.2344219"
+ },
+ {
+  "id": "prigo1976",
+  "type": "article-journal",
+  "title": "Demonstrate induction and repulsion with soap bubbles and the Van de Graaff generator",
+  "author": [
+   {
+    "family": "Prigo",
+    "given": "Robert B."
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     1976
+    ]
+   ]
+  },
+  "container-title": "American Journal of Physics",
+  "volume": "44",
+  "issue": "6",
+  "page": "606",
+  "DOI": "10.1119/1.10403"
+ },
+ {
+  "id": "harrington2000",
+  "type": "article-journal",
+  "title": "Getting a charge out of transparent tape",
+  "author": [
+   {
+    "family": "Harrington",
+    "given": "Randal"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2000
+    ]
+   ]
+  },
+  "container-title": "The Physics Teacher",
+  "volume": "38",
+  "issue": "1",
+  "page": "23-25",
+  "DOI": "10.1119/1.880415"
+ },
+ {
+  "id": "lincoln2018",
+  "type": "article-journal",
+  "title": "Plasma globe revisited",
+  "author": [
+   {
+    "family": "Lincoln",
+    "given": "James"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2018
+    ]
+   ]
+  },
+  "container-title": "The Physics Teacher",
+  "volume": "56",
+  "issue": "1",
+  "page": "62-63",
+  "DOI": "10.1119/1.5018702"
+ },
+ {
+  "id": "sharkey1965",
+  "type": "article-journal",
+  "title": "Soap films",
+  "author": [
+   {
+    "family": "Sharkey",
+    "given": "Bernard"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     1965
+    ]
+   ]
+  },
+  "container-title": "The Physics Teacher",
+  "volume": "3",
+  "issue": "6",
+  "page": "285",
+  "DOI": "10.1119/1.2349155"
+ },
+ {
+  "id": "behroozi1994",
+  "type": "article-journal",
+  "title": "Colorful demos with a long-lasting soap bubble",
+  "author": [
+   {
+    "family": "Behroozi",
+    "given": "Fred"
+   },
+   {
+    "family": "Olson",
+    "given": "Dale W."
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     1994
+    ]
+   ]
+  },
+  "container-title": "American Journal of Physics",
+  "volume": "62",
+  "issue": "9",
+  "page": "856-857",
+  "DOI": "10.1119/1.17474"
+ },
+ {
+  "id": "kruglak1963",
+  "type": "article-journal",
+  "title": "Physical effects of apparent “weightlessness”",
+  "author": [
+   {
+    "family": "Kruglak",
+    "given": "Haym"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     1963
+    ]
+   ]
+  },
+  "container-title": "The Physics Teacher",
+  "volume": "1",
+  "issue": "1",
+  "page": "34-35",
+  "DOI": "10.1119/1.2350561"
+ },
+ {
+  "id": "hanson1990",
+  "type": "article-journal",
+  "title": "The flight of the boomerang",
+  "author": [
+   {
+    "family": "Hanson",
+    "given": "Michael"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     1990
+    ]
+   ]
+  },
+  "container-title": "The Physics Teacher",
+  "volume": "28",
+  "issue": "3",
+  "page": "142-147",
+  "DOI": "10.1119/1.2342973"
+ },
+ {
+  "id": "ficken1976",
+  "type": "article-journal",
+  "title": "Center of percussion demonstration",
+  "author": [
+   {
+    "family": "Ficken",
+    "given": "George W."
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     1976
+    ]
+   ]
+  },
+  "container-title": "American Journal of Physics",
+  "volume": "44",
+  "issue": "8",
+  "page": "789",
+  "DOI": "10.1119/1.10319"
+ },
+ {
+  "id": "calza2010",
+  "type": "article-journal",
+  "title": "Measuring air density in the introductory lab",
+  "author": [
+   {
+    "family": "Calzà",
+    "given": "G."
+   },
+   {
+    "family": "Gratton",
+    "given": "L. M."
+   },
+   {
+    "family": "López-Arias",
+    "given": "T."
+   },
+   {
+    "family": "Oss",
+    "given": "Stefano"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2010
+    ]
+   ]
+  },
+  "container-title": "The Physics Teacher",
+  "volume": "48",
+  "issue": "3",
+  "page": "189-190",
+  "DOI": "10.1119/1.3317455"
+ },
+ {
+  "id": "depino2001",
+  "type": "article-journal",
+  "title": "“Peeps,” cream, heads, and food coloring in a vacuum jar",
+  "author": [
+   {
+    "family": "DePino",
+    "given": "Andrew"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2001
+    ]
+   ]
+  },
+  "container-title": "The Physics Teacher",
+  "volume": "39",
+  "issue": "1",
+  "page": "56-57",
+  "DOI": "10.1119/1.1343436"
+ },
+ {
+  "id": "graf2009",
+  "type": "article-journal",
+  "title": "Rubber band Bohr wave functions",
+  "author": [
+   {
+    "family": "Graf",
+    "given": "Erlend H."
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2009
+    ]
+   ]
+  },
+  "container-title": "The Physics Teacher",
+  "volume": "47",
+  "issue": "5",
+  "page": "310-311",
+  "DOI": "10.1119/1.3116845"
+ },
+ {
+  "id": "eaton1977",
+  "type": "article-journal",
+  "title": "The solar constant: A take home lab",
+  "author": [
+   {
+    "family": "Eaton",
+    "given": "Bruce G."
+   },
+   {
+    "family": "DeGeer",
+    "given": "Richard"
+   },
+   {
+    "family": "Freier",
+    "given": "Phyllis S."
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     1977
+    ]
+   ]
+  },
+  "container-title": "The Physics Teacher",
+  "volume": "15",
+  "issue": "3",
+  "page": "172-173",
+  "DOI": "10.1119/1.2339577"
+ },
+ {
+  "id": "gardner1994mirror",
+  "type": "article-journal",
+  "title": "Physics trick of the month: A mirror paradox",
+  "author": [
+   {
+    "family": "Gardner",
+    "given": "Martin"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     1994
+    ]
+   ]
+  },
+  "container-title": "The Physics Teacher",
+  "volume": "32",
+  "issue": "7",
+  "page": "404",
+  "DOI": "10.1119/1.2344056"
+ },
+ {
+  "id": "schawlow1965",
+  "type": "article-journal",
+  "title": "Measuring the wavelength of light with a ruler",
+  "author": [
+   {
+    "family": "Schawlow",
+    "given": "Arthur L."
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     1965
+    ]
+   ]
+  },
+  "container-title": "American Journal of Physics",
+  "volume": "33",
+  "issue": "11",
+  "page": "922-923",
+  "DOI": "10.1119/1.1971076"
+ },
+ {
+  "id": "gore2007",
+  "type": "article-journal",
+  "title": "Shedding light on darkness",
+  "author": [
+   {
+    "family": "Gore",
+    "given": "Michael M."
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2007
+    ]
+   ]
+  },
+  "container-title": "The Physics Teacher",
+  "volume": "45",
+  "issue": "4",
+  "page": "250",
+  "DOI": "10.1119/1.2715428"
+ },
+ {
+  "id": "weinberg1962",
+  "type": "article-journal",
+  "title": "Resonance absorption",
+  "author": [
+   {
+    "family": "Weinberg",
+    "given": "E. H."
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     1962
+    ]
+   ]
+  },
+  "container-title": "American Journal of Physics",
+  "volume": "30",
+  "issue": "9",
+  "page": "654",
+  "DOI": "10.1119/1.1942154"
+ },
+ {
+  "id": "fakhruddin2008",
+  "type": "article-journal",
+  "title": "Some activities with polarized light from a laptop LCD screen",
+  "author": [
+   {
+    "family": "Fakhruddin",
+    "given": "Hasan"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2008
+    ]
+   ]
+  },
+  "container-title": "The Physics Teacher",
+  "volume": "46",
+  "issue": "4",
+  "page": "229-231",
+  "DOI": "10.1119/1.2895673"
+ },
+ {
+  "id": "kortemeyer2008",
+  "type": "article-journal",
+  "title": "A polarizer demo using LCDs",
+  "author": [
+   {
+    "family": "Kortemeyer",
+    "given": "Gerd"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2008
+    ]
+   ]
+  },
+  "container-title": "The Physics Teacher",
+  "volume": "46",
+  "issue": "1",
+  "page": "58",
+  "DOI": "10.1119/1.2824006"
+ },
+ {
+  "id": "arny1987",
+  "type": "article-journal",
+  "title": "Demonstrating atmospheric diffraction rings with a tensor lamp",
+  "author": [
+   {
+    "family": "Arny",
+    "given": "Thomas T."
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     1987
+    ]
+   ]
+  },
+  "container-title": "American Journal of Physics",
+  "volume": "55",
+  "issue": "1",
+  "page": "87",
+  "DOI": "10.1119/1.14978"
+ },
+ {
+  "id": "hecht1973",
+  "type": "article-journal",
+  "title": "Random multiple aperture diffraction",
+  "author": [
+   {
+    "family": "Hecht",
+    "given": "Eugene"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     1973
+    ]
+   ]
+  },
+  "container-title": "American Journal of Physics",
+  "volume": "41",
+  "issue": "5",
+  "page": "714-715",
+  "DOI": "10.1119/1.1987340"
+ },
+ {
+  "id": "richey2006",
+  "type": "article-journal",
+  "title": "Creating and analyzing a mirage",
+  "author": [
+   {
+    "family": "Richey",
+    "given": "Lauren"
+   },
+   {
+    "family": "Stewart",
+    "given": "Bailey"
+   },
+   {
+    "family": "Peatross",
+    "given": "Justin"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2006
+    ]
+   ]
+  },
+  "container-title": "The Physics Teacher",
+  "volume": "44",
+  "issue": "7",
+  "page": "460-464",
+  "DOI": "10.1119/1.2353594"
+ },
+ {
+  "id": "reich2017",
+  "type": "article-journal",
+  "title": "A moiré pattern-based thread counter",
+  "author": [
+   {
+    "family": "Reich",
+    "given": "Gary"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2017
+    ]
+   ]
+  },
+  "container-title": "The Physics Teacher",
+  "volume": "55",
+  "issue": "7",
+  "page": "426-430",
+  "DOI": "10.1119/1.5003746"
+ },
+ {
+  "id": "reich2016",
+  "type": "article-journal",
+  "title": "Exploding water drops",
+  "author": [
+   {
+    "family": "Reich",
+    "given": "Gary"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2016
+    ]
+   ]
+  },
+  "container-title": "The Physics Teacher",
+  "volume": "54",
+  "issue": "1",
+  "page": "9-13",
+  "DOI": "10.1119/1.4937963"
+ },
+ {
+  "id": "bacon1995",
+  "type": "article-journal",
+  "title": "Heat, light, and videotapes: Experiments in heat conduction using liquid crystal film",
+  "author": [
+   {
+    "family": "Bacon",
+    "given": "Michael E."
+   },
+   {
+    "family": "Wick",
+    "given": "R. M."
+   },
+   {
+    "family": "Hecking",
+    "given": "Patrick"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     1995
+    ]
+   ]
+  },
+  "container-title": "American Journal of Physics",
+  "volume": "63",
+  "issue": "4",
+  "page": "359-363",
+  "DOI": "10.1119/1.18082"
+ },
+ {
+  "id": "brown1963",
+  "type": "article-journal",
+  "title": "Thermodynamics of a rubber band",
+  "author": [
+   {
+    "family": "Brown",
+    "given": "James B."
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     1963
+    ]
+   ]
+  },
+  "container-title": "American Journal of Physics",
+  "volume": "31",
+  "issue": "5",
+  "page": "397",
+  "DOI": "10.1119/1.1969535"
+ },
+ {
+  "id": "crane1998",
+  "type": "article-journal",
+  "title": "Popping bimetal can keep you warm or cool",
+  "author": [
+   {
+    "family": "Crane",
+    "given": "H. Richard"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     1998
+    ]
+   ]
+  },
+  "container-title": "The Physics Teacher",
+  "volume": "36",
+  "issue": "5",
+  "page": "302-303",
+  "DOI": "10.1119/1.880073"
+ },
+ {
+  "id": "lan2010",
+  "type": "article-journal",
+  "title": "Does sea level change when a floating iceberg melts?",
+  "author": [
+   {
+    "family": "Lan",
+    "given": "Boon Leong"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2010
+    ]
+   ]
+  },
+  "container-title": "The Physics Teacher",
+  "volume": "48",
+  "issue": "5",
+  "page": "328-329",
+  "DOI": "10.1119/1.3393068"
+ },
+ {
+  "id": "zych1980",
+  "type": "article-journal",
+  "title": "The use of room reverberation time measurements in physics of music courses",
+  "author": [
+   {
+    "family": "Zych",
+    "given": "D. A."
+   },
+   {
+    "family": "Earle",
+    "given": "Thomas"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     1980
+    ]
+   ]
+  },
+  "container-title": "American Journal of Physics",
+  "volume": "48",
+  "issue": "1",
+  "page": "32-35",
+  "DOI": "10.1119/1.12245"
+ },
+ {
+  "id": "manchester1965",
+  "type": "article-journal",
+  "title": "Simple Doppler-shift apparatus using microwaves",
+  "author": [
+   {
+    "family": "Manchester",
+    "given": "F. D."
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     1965
+    ]
+   ]
+  },
+  "container-title": "American Journal of Physics",
+  "volume": "33",
+  "issue": "6",
+  "page": "499-500",
+  "DOI": "10.1119/1.1971736"
+ },
+ {
+  "id": "edge1987",
+  "type": "article-journal",
+  "title": "Vibrating meterstick",
+  "author": [
+   {
+    "family": "Edge",
+    "given": "R. D."
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     1987
+    ]
+   ]
+  },
+  "container-title": "The Physics Teacher",
+  "volume": "25",
+  "issue": "2",
+  "page": "98",
+  "DOI": "10.1119/1.2342173"
+ },
+ {
+  "id": "gale1980",
+  "type": "article-journal",
+  "title": "Measuring the speed of sound",
+  "author": [
+   {
+    "family": "Gale",
+    "given": "D. S."
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     1980
+    ]
+   ]
+  },
+  "container-title": "American Journal of Physics",
+  "volume": "48",
+  "issue": "6",
+  "page": "498",
+  "DOI": "10.1119/1.12072"
+ },
+ {
+  "id": "freier1981",
+  "type": "book",
+  "title": "A Demonstration Handbook for Physics",
+  "author": [
+   {
+    "family": "Freier",
+    "given": "George D."
+   },
+   {
+    "family": "Anderson",
+    "given": "Frances J."
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     1981
+    ]
+   ]
+  },
+  "publisher": "American Association of Physics Teachers",
+  "publisher-place": "College Park, MD"
+ },
+ {
+  "id": "minnix1993",
+  "type": "book",
+  "title": "The Dick and Rae Physics Demo Notebook",
+  "author": [
+   {
+    "family": "Carpenter",
+    "given": "D. Rae"
+   },
+   {
+    "family": "Minnix",
+    "given": "Richard B."
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     1993
+    ]
+   ]
+  },
+  "publisher": "Dick and Rae, Inc.",
+  "publisher-place": "Lexington, VA"
+ },
+ {
+  "id": "meiners1970",
+  "type": "book",
+  "title": "Physics Demonstration Experiments",
+  "issued": {
+   "date-parts": [
+    [
+     1970
+    ]
+   ]
+  },
+  "publisher": "Ronald Press",
+  "publisher-place": "New York",
+  "editor": [
+   {
+    "family": "Meiners",
+    "given": "Harry F."
+   }
+  ]
  }
 ]
