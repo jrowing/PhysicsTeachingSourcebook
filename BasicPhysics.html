@@ -1,0 +1,1983 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.6.42">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+
+<title>4&nbsp; Basic Physics – The Physics Teaching Sourcebook</title>
+<style>
+code{white-space: pre-wrap;}
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: min(4vw, 1.5em);}
+div.column{flex: auto; overflow-x: auto;}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+/* CSS for citations */
+div.csl-bib-body { }
+div.csl-entry {
+  clear: both;
+  margin-bottom: 0em;
+}
+.hanging-indent div.csl-entry {
+  margin-left:2em;
+  text-indent:-2em;
+}
+div.csl-left-margin {
+  min-width:2em;
+  float:left;
+}
+div.csl-right-inline {
+  margin-left:2em;
+  padding-left:1em;
+}
+div.csl-indent {
+  margin-left: 2em;
+}</style>
+
+
+<script src="site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="site_libs/quarto-nav/headroom.min.js"></script>
+<script src="site_libs/clipboard/clipboard.min.js"></script>
+<script src="site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="site_libs/quarto-search/fuse.min.js"></script>
+<script src="site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="./">
+<link href="./WorkEnergyPower.html" rel="next">
+<link href="./Scientific.html" rel="prev">
+<script src="site_libs/quarto-html/quarto.js"></script>
+<script src="site_libs/quarto-html/popper.min.js"></script>
+<script src="site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="site_libs/quarto-html/anchor.min.js"></script>
+<link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-b2d9fb69a705f84b18c767c904a7c72d.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-dark-cf07e1fd236fdd1c614a8abb0e8bc14d.css" rel="prefetch" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
+<script src="site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="site_libs/bootstrap/bootstrap-472839ff1ce085c0578413cc052b356b.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-dark-771733b1258a1e6b28731c0899554328.min.css" rel="prefetch" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<script id="quarto-search-options" type="application/json">{
+  "location": "sidebar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "start",
+  "type": "textbox",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "language": {
+    "search-no-results-text": "No results",
+    "search-matching-documents-text": "matching documents",
+    "search-copy-link-title": "Copy link to search",
+    "search-hide-matches-text": "Hide additional matches",
+    "search-more-match-text": "more match in this document",
+    "search-more-matches-text": "more matches in this document",
+    "search-clear-button-title": "Clear",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Cancel",
+    "search-submit-button-title": "Submit",
+    "search-label": "Search"
+  }
+}</script>
+<style>html{ scroll-behavior: smooth; }</style>
+<!-- Keeps the light/dark choice in step with the rest of jrowing.com.
+     jrowing.com stores it as localStorage "theme" = "light" | "dark";
+     Quarto stores it as "quarto-color-scheme" = "default" | "alternate". -->
+<script>
+  (function () {
+    try {
+      var site = localStorage.getItem('theme');
+      if (!site) {
+        site = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+      }
+      localStorage.setItem('quarto-color-scheme', site === 'dark' ? 'alternate' : 'default');
+      document.addEventListener('click', function (e) {
+        if (!e.target.closest('.quarto-color-scheme-toggle')) return;
+        setTimeout(function () {
+          var q = localStorage.getItem('quarto-color-scheme');
+          localStorage.setItem('theme', q === 'alternate' ? 'dark' : 'light');
+        }, 0);
+      });
+    } catch (err) {}
+  })();
+</script>
+
+  <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
+  <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml-full.js" type="text/javascript"></script>
+
+<script type="text/javascript">
+const typesetMath = (el) => {
+  if (window.MathJax) {
+    // MathJax Typeset
+    window.MathJax.typeset([el]);
+  } else if (window.katex) {
+    // KaTeX Render
+    var mathElements = el.getElementsByClassName("math");
+    var macros = [];
+    for (var i = 0; i < mathElements.length; i++) {
+      var texText = mathElements[i].firstChild;
+      if (mathElements[i].tagName == "SPAN") {
+        window.katex.render(texText.data, mathElements[i], {
+          displayMode: mathElements[i].classList.contains('display'),
+          throwOnError: false,
+          macros: macros,
+          fleqn: false
+        });
+      }
+    }
+  }
+}
+window.Quarto = {
+  typesetMath
+};
+</script>
+
+</head>
+
+<body class="nav-sidebar docked nav-fixed slimcontent">
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+    <nav class="navbar navbar-expand-lg " data-bs-theme="dark">
+      <div class="navbar-container container-fluid">
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" role="menu" aria-expanded="false" aria-label="Toggle navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+  <span class="navbar-toggler-icon"></span>
+</button>
+          <div class="collapse navbar-collapse" id="navbarCollapse">
+            <ul class="navbar-nav navbar-nav-scroll me-auto">
+  <li class="nav-item">
+    <a class="nav-link" href="https://www.jrowing.com/"> 
+<span class="menu-text">J. Rowing</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="https://www.jrowing.com/resources.html"> 
+<span class="menu-text">Resources</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="https://www.jrowing.com/writing.html"> 
+<span class="menu-text">Writing</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link active" href="./index.html" aria-current="page"> 
+<span class="menu-text">Physics Teaching Sourcebook</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="https://www.jrowing.com/9702.html"> 
+<span class="menu-text">9702 Physics</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="https://www.jrowing.com/resources/pearls.html"> 
+<span class="menu-text">Pearls of wisdom</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="https://www.jrowing.com/planner.html"> 
+<span class="menu-text">Planner</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="https://www.jrowing.com/cv.html"> 
+<span class="menu-text">CV</span></a>
+  </li>  
+</ul>
+            <ul class="navbar-nav navbar-nav-scroll ms-auto">
+  <li class="nav-item">
+    <a class="nav-link" href="./licence.html"> 
+<span class="menu-text">v0.9 beta</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="https://buymeacoffee.com/jrowing"> 
+<span class="menu-text">☕ Support</span></a>
+  </li>  
+</ul>
+          </div> <!-- /navcollapse -->
+            <div class="quarto-navbar-tools tools-wide">
+    <a href="https://github.com/jrowing/PhysicsTeachingSourcebook" title="Source Code" class="quarto-navigation-tool px-1" aria-label="Source Code"><i class="bi bi-github"></i></a>
+    <a href="./The-Physics-Teaching-Sourcebook.pdf" title="Download PDF" class="quarto-navigation-tool px-1" aria-label="Download PDF"><i class="bi bi-file-pdf"></i></a>
+  <a href="" class="quarto-color-scheme-toggle quarto-navigation-tool  px-1" onclick="window.quartoToggleColorScheme(); return false;" title="Toggle dark mode"><i class="bi"></i></a>
+  <a href="" class="quarto-reader-toggle quarto-navigation-tool px-1" onclick="window.quartoToggleReader(); return false;" title="Toggle reader mode">
+  <div class="quarto-reader-toggle-btn">
+  <i class="bi"></i>
+  </div>
+</a>
+</div>
+      </div> <!-- /container-fluid -->
+    </nav>
+  <nav class="quarto-secondary-nav">
+    <div class="container-fluid d-flex">
+      <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+        <i class="bi bi-layout-text-sidebar-reverse"></i>
+      </button>
+        <nav class="quarto-page-breadcrumbs" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./BasicPhysics.html">The Basics</a></li><li class="breadcrumb-item"><a href="./BasicPhysics.html"><span class="chapter-number">4</span>&nbsp; <span class="chapter-title">Basic Physics</span></a></li></ol></nav>
+        <a class="flex-grow-1" role="navigation" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
+        </a>
+      <button type="button" class="btn quarto-search-button" aria-label="Search" onclick="window.quartoOpenSearch();">
+        <i class="bi bi-search"></i>
+      </button>
+    </div>
+  </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article page-navbar">
+<!-- sidebar -->
+  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation docked overflow-auto">
+        <div class="mt-2 flex-shrink-0 align-items-center">
+        <div class="sidebar-search">
+        <div id="quarto-search" class="" title="Search"></div>
+        </div>
+        </div>
+    <div class="sidebar-menu-container"> 
+    <ul class="list-unstyled mt-1">
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./index.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Preface</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./licence.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Licence and disclaimer</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./HowToUse.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">How to use this book</span></a>
+  </div>
+</li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" role="navigation" aria-expanded="false">
+ <span class="menu-text">Introductions</span></a>
+          <a class="sidebar-item-toggle text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" role="navigation" aria-expanded="false" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-1" class="collapse list-unstyled sidebar-section depth1 ">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./PhyPhox.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">1</span>&nbsp; <span class="chapter-title">Phy-Phox: Physics Phone Experiments</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./PhET.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">2</span>&nbsp; <span class="chapter-title">PhET Interactive Simulations</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./Scientific.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">3</span>&nbsp; <span class="chapter-title">Scientific Enquiry</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-2" role="navigation" aria-expanded="true">
+ <span class="menu-text">The Basics</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-2" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-2" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./BasicPhysics.html" class="sidebar-item-text sidebar-link active">
+ <span class="menu-text"><span class="chapter-number">4</span>&nbsp; <span class="chapter-title">Basic Physics</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./WorkEnergyPower.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">5</span>&nbsp; <span class="chapter-title">Work, Energy, &amp; Power</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-3" role="navigation" aria-expanded="false">
+ <span class="menu-text">Mechanics</span></a>
+          <a class="sidebar-item-toggle text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-3" role="navigation" aria-expanded="false" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-3" class="collapse list-unstyled sidebar-section depth1 ">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./ForcesNewton.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">6</span>&nbsp; <span class="chapter-title">Forces and Newton’s Laws</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./Inertia.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">7</span>&nbsp; <span class="chapter-title">Inertia</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./Momentum.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">8</span>&nbsp; <span class="chapter-title">Momentum</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./CircularMotion.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">9</span>&nbsp; <span class="chapter-title">Circular Motion</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./Friction.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">10</span>&nbsp; <span class="chapter-title">Friction</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./Statics.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">11</span>&nbsp; <span class="chapter-title">Statics</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./Elasticity.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">12</span>&nbsp; <span class="chapter-title">Elasticity</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./Fluids.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">13</span>&nbsp; <span class="chapter-title">Fluids</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./MiscMechanics.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">14</span>&nbsp; <span class="chapter-title">Miscellaneous Mechanics</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-4" role="navigation" aria-expanded="false">
+ <span class="menu-text">The Earth and Beyond</span></a>
+          <a class="sidebar-item-toggle text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-4" role="navigation" aria-expanded="false" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-4" class="collapse list-unstyled sidebar-section depth1 ">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./Astronomy.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">15</span>&nbsp; <span class="chapter-title">Astronomy</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-5" role="navigation" aria-expanded="false">
+ <span class="menu-text">Electricity</span></a>
+          <a class="sidebar-item-toggle text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-5" role="navigation" aria-expanded="false" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-5" class="collapse list-unstyled sidebar-section depth1 ">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./CurrentElectricity.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">16</span>&nbsp; <span class="chapter-title">Current Electricity</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./Capacitors.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">17</span>&nbsp; <span class="chapter-title">Capacitors</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./Electromagnetism.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">18</span>&nbsp; <span class="chapter-title">Electromagnetism</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-6" role="navigation" aria-expanded="false">
+ <span class="menu-text">Fields</span></a>
+          <a class="sidebar-item-toggle text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-6" role="navigation" aria-expanded="false" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-6" class="collapse list-unstyled sidebar-section depth1 ">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./Electrostatics.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">19</span>&nbsp; <span class="chapter-title">Electrostatics</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./Gravity.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">20</span>&nbsp; <span class="chapter-title">Gravity</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-7" role="navigation" aria-expanded="false">
+ <span class="menu-text">Thermal Physics</span></a>
+          <a class="sidebar-item-toggle text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-7" role="navigation" aria-expanded="false" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-7" class="collapse list-unstyled sidebar-section depth1 ">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./GasLaws.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">21</span>&nbsp; <span class="chapter-title">Gas Laws</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./ThermalPhysics.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">22</span>&nbsp; <span class="chapter-title">Thermal Physics</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-8" role="navigation" aria-expanded="false">
+ <span class="menu-text">Waves &amp; Optics</span></a>
+          <a class="sidebar-item-toggle text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-8" role="navigation" aria-expanded="false" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-8" class="collapse list-unstyled sidebar-section depth1 ">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./VibrationsWaves.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">23</span>&nbsp; <span class="chapter-title">Vibrations and Waves</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./optics.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">24</span>&nbsp; <span class="chapter-title">Optics</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-9" role="navigation" aria-expanded="false">
+ <span class="menu-text">Nuclear &amp; Quantum</span></a>
+          <a class="sidebar-item-toggle text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-9" role="navigation" aria-expanded="false" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-9" class="collapse list-unstyled sidebar-section depth1 ">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./Quanta.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">25</span>&nbsp; <span class="chapter-title">Quanta</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./NuclearPhysics.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">26</span>&nbsp; <span class="chapter-title">Nuclear Physics</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./Radioactivity.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">27</span>&nbsp; <span class="chapter-title">Radioactivity</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-10" role="navigation" aria-expanded="false">
+ <span class="menu-text">Quick Demonstrations</span></a>
+          <a class="sidebar-item-toggle text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-10" role="navigation" aria-expanded="false" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-10" class="collapse list-unstyled sidebar-section depth1 ">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./QuickDemos.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">28</span>&nbsp; <span class="chapter-title">Quick Demonstrations</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./references.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">References</span></a>
+  </div>
+</li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-11" role="navigation" aria-expanded="false">
+ <span class="menu-text">Appendices</span></a>
+          <a class="sidebar-item-toggle text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-11" role="navigation" aria-expanded="false" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-11" class="collapse list-unstyled sidebar-section depth1 ">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./MoreResources.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">A</span>&nbsp; <span class="chapter-title">More Resources</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./PictureCredits.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">B</span>&nbsp; <span class="chapter-title">Picture credits</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+    </ul>
+    </div>
+</nav>
+<div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" class="toc-active">
+    <h2 id="toc-title">On this page</h2>
+   
+  <ul>
+  <li><a href="#general-theory-for-this-section" id="toc-general-theory-for-this-section" class="nav-link active" data-scroll-target="#general-theory-for-this-section"><span class="header-section-number">4.1</span> General theory for this section</a>
+  <ul class="collapse">
+  <li><a href="#si-base-units" id="toc-si-base-units" class="nav-link" data-scroll-target="#si-base-units"><span class="header-section-number">4.1.1</span> SI Base Units</a></li>
+  <li><a href="#derived-units-examples" id="toc-derived-units-examples" class="nav-link" data-scroll-target="#derived-units-examples"><span class="header-section-number">4.1.2</span> Derived Units (Examples)</a></li>
+  <li><a href="#common-si-prefixes" id="toc-common-si-prefixes" class="nav-link" data-scroll-target="#common-si-prefixes"><span class="header-section-number">4.1.3</span> Common SI Prefixes</a></li>
+  <li><a href="#unit-conversion" id="toc-unit-conversion" class="nav-link" data-scroll-target="#unit-conversion"><span class="header-section-number">4.1.4</span> Unit Conversion</a></li>
+  <li><a href="#summary-table" id="toc-summary-table" class="nav-link" data-scroll-target="#summary-table"><span class="header-section-number">4.1.5</span> Summary Table</a></li>
+  </ul></li>
+  <li><a href="#stories-to-enrich" id="toc-stories-to-enrich" class="nav-link" data-scroll-target="#stories-to-enrich"><span class="header-section-number">4.2</span> Stories to enrich</a>
+  <ul class="collapse">
+  <li><a href="#the-mars-climate-orbiter-crash" id="toc-the-mars-climate-orbiter-crash" class="nav-link" data-scroll-target="#the-mars-climate-orbiter-crash"><span class="header-section-number">4.2.1</span> The Mars Climate Orbiter Crash</a></li>
+  <li><a href="#fermis-paper-trick" id="toc-fermis-paper-trick" class="nav-link" data-scroll-target="#fermis-paper-trick"><span class="header-section-number">4.2.2</span> Fermi’s Paper Trick</a></li>
+  <li><a href="#reynolds-dye-and-the-number-with-no-units" id="toc-reynolds-dye-and-the-number-with-no-units" class="nav-link" data-scroll-target="#reynolds-dye-and-the-number-with-no-units"><span class="header-section-number">4.2.3</span> Reynolds’ Dye and the Number with No Units</a></li>
+  <li><a href="#galileo-rolls-the-ball" id="toc-galileo-rolls-the-ball" class="nav-link" data-scroll-target="#galileo-rolls-the-ball"><span class="header-section-number">4.2.4</span> Galileo Rolls the Ball</a></li>
+  <li><a href="#maxwells-speed-of-light" id="toc-maxwells-speed-of-light" class="nav-link" data-scroll-target="#maxwells-speed-of-light"><span class="header-section-number">4.2.5</span> Maxwell’s Speed of Light</a></li>
+  <li><a href="#banana-equivalent-dose" id="toc-banana-equivalent-dose" class="nav-link" data-scroll-target="#banana-equivalent-dose"><span class="header-section-number">4.2.6</span> Banana equivalent dose</a></li>
+  <li><a href="#the-smoot" id="toc-the-smoot" class="nav-link" data-scroll-target="#the-smoot"><span class="header-section-number">4.2.7</span> The Smoot</a></li>
+  </ul></li>
+  <li><a href="#practical-work-and-demos" id="toc-practical-work-and-demos" class="nav-link" data-scroll-target="#practical-work-and-demos"><span class="header-section-number">4.3</span> Practical work and Demos</a>
+  <ul class="collapse">
+  <li><a href="#estimates-of-quantities" id="toc-estimates-of-quantities" class="nav-link" data-scroll-target="#estimates-of-quantities"><span class="header-section-number">4.3.1</span> Estimates of quantities</a></li>
+  <li><a href="#dimensional-analysis" id="toc-dimensional-analysis" class="nav-link" data-scroll-target="#dimensional-analysis"><span class="header-section-number">4.3.2</span> Dimensional analysis</a></li>
+  <li><a href="#getting-values-for-the-sizes-of-small-quantities" id="toc-getting-values-for-the-sizes-of-small-quantities" class="nav-link" data-scroll-target="#getting-values-for-the-sizes-of-small-quantities"><span class="header-section-number">4.3.3</span> Getting values for the sizes of small quantities</a></li>
+  <li><a href="#simple-measurements-in-physics" id="toc-simple-measurements-in-physics" class="nav-link" data-scroll-target="#simple-measurements-in-physics"><span class="header-section-number">4.3.4</span> Simple measurements in Physics</a></li>
+  <li><a href="#measuring-distance-accurately" id="toc-measuring-distance-accurately" class="nav-link" data-scroll-target="#measuring-distance-accurately"><span class="header-section-number">4.3.5</span> Measuring Distance Accurately</a></li>
+  <li><a href="#stopwatch-reaction-time" id="toc-stopwatch-reaction-time" class="nav-link" data-scroll-target="#stopwatch-reaction-time"><span class="header-section-number">4.3.6</span> Stopwatch Reaction Time</a></li>
+  <li><a href="#mass-and-balance-using-a-top-pan-balance" id="toc-mass-and-balance-using-a-top-pan-balance" class="nav-link" data-scroll-target="#mass-and-balance-using-a-top-pan-balance"><span class="header-section-number">4.3.7</span> Mass and Balance: Using a Top Pan Balance</a></li>
+  <li><a href="#water-displacement-for-volume" id="toc-water-displacement-for-volume" class="nav-link" data-scroll-target="#water-displacement-for-volume"><span class="header-section-number">4.3.8</span> Water Displacement for Volume</a></li>
+  <li><a href="#error-bars-on-a-graph" id="toc-error-bars-on-a-graph" class="nav-link" data-scroll-target="#error-bars-on-a-graph"><span class="header-section-number">4.3.9</span> Error Bars on a Graph</a></li>
+  <li><a href="#how-thick-is-a-sheet-of-foil" id="toc-how-thick-is-a-sheet-of-foil" class="nav-link" data-scroll-target="#how-thick-is-a-sheet-of-foil"><span class="header-section-number">4.3.10</span> How thick is a sheet of foil?</a></li>
+  </ul></li>
+  </ul>
+<div class="toc-actions"><ul><li><a href="https://github.com/jrowing/PhysicsTeachingSourcebook/edit/main/BasicPhysics.qmd" class="toc-action"><i class="bi bi-github"></i>Edit this page</a></li><li><a href="https://github.com/jrowing/PhysicsTeachingSourcebook/issues/new" class="toc-action"><i class="bi empty"></i>Report an issue</a></li></ul></div></nav>
+    </div>
+<!-- main -->
+<main class="content page-columns page-full" id="quarto-document-content">
+
+<header id="title-block-header" class="quarto-title-block default"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./BasicPhysics.html">The Basics</a></li><li class="breadcrumb-item"><a href="./BasicPhysics.html"><span class="chapter-number">4</span>&nbsp; <span class="chapter-title">Basic Physics</span></a></li></ol></nav>
+<div class="quarto-title">
+<h1 class="title"><span class="chapter-number">4</span>&nbsp; <span class="chapter-title">Basic Physics</span></h1>
+</div>
+
+
+
+<div class="quarto-title-meta">
+
+    
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<section id="general-theory-for-this-section" class="level2" data-number="4.1">
+<h2 data-number="4.1" class="anchored" data-anchor-id="general-theory-for-this-section"><span class="header-section-number">4.1</span> General theory for this section</h2>
+<p>Physics is about finding the rules that govern matter, energy, space and time, from a falling apple to a black hole. Before any of that, though, students need to be able to measure things, and to know what their numbers mean.</p>
+<section id="si-base-units" class="level3" data-number="4.1.1">
+<h3 data-number="4.1.1" class="anchored" data-anchor-id="si-base-units"><span class="header-section-number">4.1.1</span> SI Base Units</h3>
+<table class="table">
+<thead>
+<tr class="header">
+<th>Quantity</th>
+<th>Symbol</th>
+<th>Unit Name</th>
+<th>Unit Symbol</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Length</td>
+<td><span class="math inline">\(l\)</span></td>
+<td>metre</td>
+<td>m</td>
+</tr>
+<tr class="even">
+<td>Mass</td>
+<td><span class="math inline">\(m\)</span></td>
+<td>kilogram</td>
+<td>kg</td>
+</tr>
+<tr class="odd">
+<td>Time</td>
+<td><span class="math inline">\(t\)</span></td>
+<td>second</td>
+<td>s</td>
+</tr>
+<tr class="even">
+<td>Electric Current</td>
+<td><span class="math inline">\(I\)</span></td>
+<td>ampere</td>
+<td>A</td>
+</tr>
+<tr class="odd">
+<td>Temperature</td>
+<td><span class="math inline">\(T\)</span></td>
+<td>kelvin</td>
+<td>K</td>
+</tr>
+<tr class="even">
+<td>Amount of Substance</td>
+<td><span class="math inline">\(n\)</span></td>
+<td>mole</td>
+<td>mol</td>
+</tr>
+<tr class="odd">
+<td>Luminous Intensity</td>
+<td><span class="math inline">\(I_v\)</span></td>
+<td>candela</td>
+<td>cd</td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="derived-units-examples" class="level3" data-number="4.1.2">
+<h3 data-number="4.1.2" class="anchored" data-anchor-id="derived-units-examples"><span class="header-section-number">4.1.2</span> Derived Units (Examples)</h3>
+<table class="table">
+<colgroup>
+<col style="width: 13%">
+<col style="width: 10%">
+<col style="width: 14%">
+<col style="width: 61%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Quantity</th>
+<th>Symbol</th>
+<th>Unit Name</th>
+<th>Formula/Definition</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Force</td>
+<td><span class="math inline">\(F\)</span></td>
+<td>newton</td>
+<td><span class="math inline">\(1\,\mathrm{N} = 1\,\mathrm{kg \cdot m/s^2}\)</span></td>
+</tr>
+<tr class="even">
+<td>Energy</td>
+<td><span class="math inline">\(E\)</span></td>
+<td>joule</td>
+<td><span class="math inline">\(1\,\mathrm{J} = 1\,\mathrm{N \cdot m}\)</span></td>
+</tr>
+<tr class="odd">
+<td>Power</td>
+<td><span class="math inline">\(P\)</span></td>
+<td>watt</td>
+<td><span class="math inline">\(1\,\mathrm{W} = 1\,\mathrm{J/s}\)</span></td>
+</tr>
+<tr class="even">
+<td>Pressure</td>
+<td><span class="math inline">\(P\)</span></td>
+<td>pascal</td>
+<td><span class="math inline">\(1\,\mathrm{Pa} = 1\,\mathrm{N/m^2}\)</span></td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="common-si-prefixes" class="level3" data-number="4.1.3">
+<h3 data-number="4.1.3" class="anchored" data-anchor-id="common-si-prefixes"><span class="header-section-number">4.1.3</span> Common SI Prefixes</h3>
+<table class="table">
+<thead>
+<tr class="header">
+<th>Prefix</th>
+<th>Symbol</th>
+<th>Factor</th>
+<th>Example</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>giga</td>
+<td>G</td>
+<td><span class="math inline">\(10^9\)</span></td>
+<td>1 GHz = <span class="math inline">\(10^9\)</span> Hz</td>
+</tr>
+<tr class="even">
+<td>mega</td>
+<td>M</td>
+<td><span class="math inline">\(10^6\)</span></td>
+<td>1 MW = <span class="math inline">\(10^6\)</span> W</td>
+</tr>
+<tr class="odd">
+<td>kilo</td>
+<td>k</td>
+<td><span class="math inline">\(10^3\)</span></td>
+<td>1 km = <span class="math inline">\(10^3\)</span> m</td>
+</tr>
+<tr class="even">
+<td>centi</td>
+<td>c</td>
+<td><span class="math inline">\(10^{-2}\)</span></td>
+<td>1 cm = <span class="math inline">\(10^{-2}\)</span> m</td>
+</tr>
+<tr class="odd">
+<td>milli</td>
+<td>m</td>
+<td><span class="math inline">\(10^{-3}\)</span></td>
+<td>1 ms = <span class="math inline">\(10^{-3}\)</span> s</td>
+</tr>
+<tr class="even">
+<td>micro</td>
+<td><span class="math inline">\(\mu\)</span></td>
+<td><span class="math inline">\(10^{-6}\)</span></td>
+<td>1 <span class="math inline">\(\mu\)</span>F = <span class="math inline">\(10^{-6}\)</span> F</td>
+</tr>
+<tr class="odd">
+<td>nano</td>
+<td>n</td>
+<td><span class="math inline">\(10^{-9}\)</span></td>
+<td>1 nm = <span class="math inline">\(10^{-9}\)</span> m</td>
+</tr>
+<tr class="even">
+<td>pico</td>
+<td>p</td>
+<td><span class="math inline">\(10^{-12}\)</span></td>
+<td>1 pF = <span class="math inline">\(10^{-12}\)</span> F</td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="unit-conversion" class="level3" data-number="4.1.4">
+<h3 data-number="4.1.4" class="anchored" data-anchor-id="unit-conversion"><span class="header-section-number">4.1.4</span> Unit Conversion</h3>
+<ul>
+<li>To convert between prefixes, multiply or divide by the right power of ten.</li>
+<li>For example, <span class="math inline">\(5\,\mathrm{km} = 5 \times 10^3\,\mathrm{m} = 5000\,\mathrm{m}\)</span></li>
+</ul>
+</section>
+<section id="summary-table" class="level3" data-number="4.1.5">
+<h3 data-number="4.1.5" class="anchored" data-anchor-id="summary-table"><span class="header-section-number">4.1.5</span> Summary Table</h3>
+<table class="table">
+<thead>
+<tr class="header">
+<th>Quantity</th>
+<th>Symbol</th>
+<th>Unit Symbol</th>
+<th>Example with Prefix</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Length</td>
+<td><span class="math inline">\(l\)</span></td>
+<td>m</td>
+<td>1 km = <span class="math inline">\(10^3\)</span> m</td>
+</tr>
+<tr class="even">
+<td>Mass</td>
+<td><span class="math inline">\(m\)</span></td>
+<td>kg</td>
+<td>1 mg = <span class="math inline">\(10^{-6}\)</span> kg</td>
+</tr>
+<tr class="odd">
+<td>Time</td>
+<td><span class="math inline">\(t\)</span></td>
+<td>s</td>
+<td>1 ms = <span class="math inline">\(10^{-3}\)</span> s</td>
+</tr>
+<tr class="even">
+<td>Electric Current</td>
+<td><span class="math inline">\(I\)</span></td>
+<td>A</td>
+<td>1 mA = <span class="math inline">\(10^{-3}\)</span> A</td>
+</tr>
+<tr class="odd">
+<td>Temperature</td>
+<td><span class="math inline">\(T\)</span></td>
+<td>K</td>
+<td>—</td>
+</tr>
+<tr class="even">
+<td>Energy</td>
+<td><span class="math inline">\(E\)</span></td>
+<td>J</td>
+<td>1 kJ = <span class="math inline">\(10^3\)</span> J</td>
+</tr>
+</tbody>
+</table>
+<p>For a fuller treatment, see Paul Peter Urone and Roger Hinrichs, <a href="https://openstax.org/details/books/college-physics-2e"><em>College Physics 2e</em></a> (OpenStax, 2022), chapter 1.</p>
+</section>
+</section>
+<section id="stories-to-enrich" class="level2 page-columns page-full" data-number="4.2">
+<h2 data-number="4.2" class="anchored" data-anchor-id="stories-to-enrich"><span class="header-section-number">4.2</span> Stories to enrich</h2>
+<section id="the-mars-climate-orbiter-crash" class="level3 page-columns page-full" data-number="4.2.1">
+<h3 data-number="4.2.1" class="anchored" data-anchor-id="the-mars-climate-orbiter-crash"><span class="header-section-number">4.2.1</span> The Mars Climate Orbiter Crash</h3>
+
+<div class="no-row-height column-margin column-container page-columns page-full"><div class="demo-margin beside-h3 page-columns page-full">
+<div class="margin-references">
+<p>NASA. 1999. <a href="https://llis.nasa.gov/llis_lib/pdf/1009464main1_0641-mr.pdf"><span>“Mars Climate Orbiter Mishap Investigation Board Phase I Report.”</span></a><span class="citation" data-cites="mco1999" hidden=""></span></p>
+</div>
+</div></div><p>In 1999 NASA lost the $125 million Mars Climate Orbiter because one team’s software gave thruster impulses in pound-force seconds and another team’s software read them as newton-seconds. Each small error was a factor of about 4.45, and over the months of the flight they added up. The probe arrived far too low and was destroyed in the Martian atmosphere. It’s the story I tell whenever a student leaves the units off an answer.</p>
+<div class="quarto-figure quarto-figure-center page-columns page-full">
+<figure class="figure page-columns page-full">
+<p><img src="images/stories/mars-climate-orbiter.jpg" class="story-picture in-text img-fluid figure-img" style="width:60.0%"></p>
+<figcaption class="margin-caption">An artist’s impression of the Mars Climate Orbiter. <em>NASA/JPL/Corby Waste, public domain.</em></figcaption>
+</figure>
+</div>
+<p><em>Sources:</em> <span class="citation" data-cites="mco1999">(<a href="references.html#ref-mco1999" role="doc-biblioref">NASA 1999</a>)</span></p>
+</section>
+<section id="fermis-paper-trick" class="level3 page-columns page-full" data-number="4.2.2">
+<h3 data-number="4.2.2" class="anchored" data-anchor-id="fermis-paper-trick"><span class="header-section-number">4.2.2</span> Fermi’s Paper Trick</h3>
+
+<div class="no-row-height column-margin column-container page-columns page-full"><div class="demo-margin beside-h3 page-columns page-full">
+<div class="margin-references">
+<p>Katz, J. I. 2021. <a href="https://arxiv.org/abs/2103.05784"><span>“Fermi at Trinity.”</span></a> <em>Nuclear Technology</em> 207: S326–34.<span class="citation" data-cites="katz2021" hidden=""></span></p>
+</div>
+</div><div class="quarto-figure quarto-figure-center page-columns page-full">
+<figure class="figure page-columns page-full">
+<p><img src="images/stories/trinity-16ms.jpg" class="story-picture img-fluid figure-img"></p>
+<figcaption class="margin-caption">The Trinity fireball 0.016 seconds after detonation. <em>Berlyn Brixner, Los Alamos National Laboratory, public domain.</em></figcaption>
+</figure>
+</div></div>
+<p>At the Trinity test in July 1945, Enrico Fermi stood about 16 km from the bomb with a handful of torn paper. When the blast wave arrived, about 40 seconds after the flash, he dropped the pieces from about head height and paced out how far they were blown - about 2.5 m. From that he estimated the yield at around 10 kilotons of TNT. The measured value was about 20 kilotons, so he was within a factor of two with no instruments at all, which is exactly the point of order-of-magnitude thinking. This trick has given rise to a whole host of order-of-magnitude problems known as “Fermi Problems”.</p>
+<p><em>Sources:</em> <span class="citation" data-cites="katz2021">(<a href="references.html#ref-katz2021" role="doc-biblioref">Katz 2021</a>)</span></p>
+</section>
+<section id="reynolds-dye-and-the-number-with-no-units" class="level3 page-columns page-full" data-number="4.2.3">
+<h3 data-number="4.2.3" class="anchored" data-anchor-id="reynolds-dye-and-the-number-with-no-units"><span class="header-section-number">4.2.3</span> Reynolds’ Dye and the Number with No Units</h3>
+
+<div class="no-row-height column-margin column-container page-columns page-full"><div class="demo-margin beside-h3 page-columns page-full">
+<div class="margin-references">
+<p>APS News. 2020. <a href="https://www.aps.org/apsnews/2020/03/this-month-in-physics-history"><span>“March 15, 1883: Osborne Reynolds Proposes the Reynolds Number.”</span></a> American Physical Society.<span class="citation" data-cites="aps_reynolds" hidden=""></span></p>
+</div>
+</div><div class="quarto-figure quarto-figure-center page-columns page-full">
+<figure class="figure page-columns page-full">
+<p><img src="images/stories/reynolds-dye.png" class="story-picture img-fluid figure-img" style="width:78.0%"></p>
+<figcaption class="margin-caption">Reynolds’ own drawings of the dye: smooth flow, turbulent flow, and turbulent flow seen by the light of a spark. <em>Osborne Reynolds, public domain.</em></figcaption>
+</figure>
+</div></div>
+<p>In 1883 the engineer Osborne Reynolds ran water through glass pipes and injected a thin thread of dye. At low speeds the dye stayed in a neat line; above a certain speed however it suddenly broke up and swirled through the whole pipe. Reynolds showed that the change from smooth (laminar) to turbulent flow doesn’t depend on speed alone, but on a combination of density, speed, pipe width and viscosity. The units all cancel, so what we now call the Reynolds number has no units at all. Dimensionless numbers like this help justify why engineers can test a small model in a wind tunnel or water tank and scale the results up to a full-sized plane or ship.</p>
+<p><em>Sources:</em> <span class="citation" data-cites="aps_reynolds">(<a href="references.html#ref-aps_reynolds" role="doc-biblioref">APS News 2020</a>)</span></p>
+</section>
+<section id="galileo-rolls-the-ball" class="level3 page-columns page-full" data-number="4.2.4">
+<h3 data-number="4.2.4" class="anchored" data-anchor-id="galileo-rolls-the-ball"><span class="header-section-number">4.2.4</span> Galileo Rolls the Ball</h3>
+
+<div class="no-row-height column-margin column-container page-columns page-full"><div class="demo-margin beside-h3 page-columns page-full">
+<div class="margin-references">
+<p>NOVA, PBS. 2002. <a href="https://www.pbs.org/wgbh/nova/galileo/expe_inpl_2.html"><span>“Galileo’s Experiments: Inclined Planes.”</span></a><span class="citation" data-cites="nova_galileo" hidden=""></span></p>
+</div>
+</div><div class="quarto-figure quarto-figure-center page-columns page-full">
+<figure class="figure page-columns page-full">
+<p><img src="images/stories/galileo-ramp.jpg" class="story-picture img-fluid figure-img" style="width:56.0%"></p>
+<figcaption class="margin-caption">A 19th-century inclined plane for showing Galileo’s result, in the Museo Galileo, Florence. <em>Zde, CC BY-SA 4.0.</em></figcaption>
+</figure>
+</div></div>
+<p>Galileo rolled balls down a gentle ramp and timed them by weighing the water that ran out of a container while they rolled. He found that the distance travelled wasn’t proportional to the time but to the time squared. That was the first clear description of uniform acceleration, and he studied it much as we do in the lab: with a plank, a ball and a crude timer.</p>
+<p><em>Sources:</em> <span class="citation" data-cites="nova_galileo">(<a href="references.html#ref-nova_galileo" role="doc-biblioref">NOVA, PBS 2002</a>)</span></p>
+</section>
+<section id="maxwells-speed-of-light" class="level3 page-columns page-full" data-number="4.2.5">
+<h3 data-number="4.2.5" class="anchored" data-anchor-id="maxwells-speed-of-light"><span class="header-section-number">4.2.5</span> Maxwell’s Speed of Light</h3>
+
+<div class="no-row-height column-margin column-container page-columns page-full"><div class="demo-margin beside-h3 page-columns page-full">
+<div class="margin-references">
+<p>Maxwell, James Clerk. 1865. <a href="https://doi.org/10.1098/rstl.1865.0008"><span>“A Dynamical Theory of the Electromagnetic Field.”</span></a> <em>Philosophical Transactions of the Royal Society of London</em> 155: 459–512.<span class="citation" data-cites="maxwell1865" hidden=""></span></p>
+</div>
+</div><div class="quarto-figure quarto-figure-center page-columns page-full">
+<figure class="figure page-columns page-full">
+<p><img src="images/stories/maxwell-treatise.jpg" class="story-picture img-fluid figure-img" style="width:84.0%"></p>
+<figcaption class="margin-caption">The title page of Maxwell’s <em>Treatise on Electricity and Magnetism</em>. <em>James Clerk Maxwell, public domain.</em></figcaption>
+</figure>
+</div></div>
+<p>In the 1860s James Clerk Maxwell found that his equations for electricity and magnetism predicted waves, and that their speed depended only on two constants you could measure on a bench with capacitors and coils. We use both of the constants in the A-level lab putting the next stunning conclusion in reach of the classroom.</p>
+<p>When you put the numbers into his equations, the answer gives you the speed of light. Light, it turned out, was an electromagnetic wave, and its speed is the limit for sending information anywhere in the universe.</p>
+<p>This is how it falls out of <strong>Maxwell’s equations</strong> in a vacuum (no charges, no currents). It’s far beyond A-level, but it’s worth showing a keen sixth former just to see the speed of light appear from two constants:</p>
+<p><span class="math display">\[
+\nabla^2 \mathbf{E} = \mu_0 \epsilon_0 \frac{\partial^2 \mathbf{E}}{\partial t^2}
+\]</span></p>
+<p><span class="math display">\[
+\nabla^2 \mathbf{B} = \mu_0 \epsilon_0 \frac{\partial^2 \mathbf{B}}{\partial t^2}
+\]</span></p>
+<p>where</p>
+<ul>
+<li><p><span class="math inline">\(\mu_0\)</span> is the permeability of free space</p></li>
+<li><p><span class="math inline">\(\epsilon_0\)</span> is the permittivity of free space</p></li>
+</ul>
+<p>Any wave travelling at speed <span class="math inline">\(v\)</span> obeys the wave equation</p>
+<p><span class="math display">\[ \nabla^2 \psi = \frac{1}{v^2} \frac{\partial^2 \psi}{\partial t^2} \]</span></p>
+<p>Compare this with the equation for <span class="math inline">\(\mathbf{E}\)</span>:</p>
+<p><span class="math display">\[ \nabla^2 \mathbf{E} = \mu_{0} \epsilon_{0} \frac{\partial^2 \mathbf{E}}{\partial t^2} \]</span></p>
+<p>and the wave speed must be</p>
+<p><span class="math display">\[ v = \frac{1}{\sqrt{\mu_0 \epsilon_0}} \]</span></p>
+<p>So for electromagnetic waves</p>
+<p><span class="math display">\[ \boxed{c = \frac{1}{\sqrt{\mu_0 \epsilon_0}}} \]</span></p>
+<section id="constants" class="level4 page-columns page-full">
+<h4 class="anchored" data-anchor-id="constants">Constants</h4>
+
+<div class="no-row-height column-margin column-container page-columns page-full"><div class="demo-margin beside-h4 page-columns page-full">
+<div class="margin-references">
+<p>Maxwell, James Clerk. 1861. <a href="https://epsilon.ac.uk/view/faraday/letters/Faraday4081"><span>“Letter from James Clerk Maxwell to Michael Faraday, 19 October 1861.”</span></a> Epsilon: The Faraday Correspondence.<span class="citation" data-cites="maxwell_faraday1861" hidden=""></span></p>
+</div>
+</div></div><p><span class="math display">\[ \mu_0 \approx 4 \pi \times 10^{-7}&nbsp;\text{H/m} \]</span></p>
+<p><span class="math display">\[ \epsilon_0 \approx 8.854187817 \times 10^{-12}&nbsp;\text{F/m} \]</span></p>
+<p>Putting the numbers in:</p>
+<p><span class="math display">\[ c \approx \frac{1}{\sqrt{ (4 \pi \times 10^{-7}) \times (8.854187817 \times 10^{-12}) }} \]</span></p>
+<p><span class="math display">\[ =\boxed{299{,}792{,}458 \ \text{m/s}} \]</span></p>
+<p><em>Sources:</em> <span class="citation" data-cites="maxwell_faraday1861">(<a href="references.html#ref-maxwell_faraday1861" role="doc-biblioref">Maxwell 1861</a>)</span></p>
+</section>
+</section>
+<section id="banana-equivalent-dose" class="level3 page-columns page-full" data-number="4.2.6">
+<h3 data-number="4.2.6" class="anchored" data-anchor-id="banana-equivalent-dose"><span class="header-section-number">4.2.6</span> Banana equivalent dose</h3>
+
+<div class="no-row-height column-margin column-container page-columns page-full"><div class="demo-margin beside-h3 page-columns page-full">
+<div class="margin-references">
+<p>Wikipedia. 2025. <a href="https://en.wikipedia.org/wiki/Banana_equivalent_dose"><span>“Banana Equivalent Dose.”</span></a></p>
+<p>Dorset County Hospital Medical Physics. 2024. <a href="https://dchft.nhs.uk/wp-content/uploads/2026/04/6-2024-Background-Dose-Equivalents-Information-for-display-GENERAL-V6.pdf"><span>“X-Ray Imaging Procedures: Background Dose Equivalents.”</span></a><span class="citation" data-cites="bed_wiki dchft_dose" hidden=""></span></p>
+</div>
+</div></div><p>The banana equivalent dose (BED) is a tongue-in-cheek unit for putting radiation doses into perspective. Bananas contain a little radioactive potassium-40, and eating one gives you a dose of about 0.1 μSv. On that scale a dental X-ray is about 50 bananas. Students enjoy it, and it does make the point that some radiation is everywhere.</p>
+<div class="quarto-figure quarto-figure-center page-columns page-full">
+<figure class="figure page-columns page-full">
+<p><img src="images/stories/bananas.jpg" class="story-picture in-text img-fluid figure-img" style="width:60.0%"></p>
+<figcaption class="margin-caption">Several banana equivalent doses. <em>Wilfredo Rodríguez, CC0.</em></figcaption>
+</figure>
+</div>
+<p><em>Sources:</em> <span class="citation" data-cites="bed_wiki dchft_dose">(<a href="references.html#ref-bed_wiki" role="doc-biblioref">Wikipedia 2025</a>; <a href="references.html#ref-dchft_dose" role="doc-biblioref">Dorset County Hospital Medical Physics 2024</a>)</span></p>
+</section>
+<section id="the-smoot" class="level3 page-columns page-full" data-number="4.2.7">
+<h3 data-number="4.2.7" class="anchored" data-anchor-id="the-smoot"><span class="header-section-number">4.2.7</span> The Smoot</h3>
+
+<div class="no-row-height column-margin column-container page-columns page-full"><div class="demo-margin beside-h3 page-columns page-full">
+<div class="margin-references">
+<p>MIT Museum. 2024. <a href="https://mitmuseum.mit.edu/collections/object/GCP-00023939"><span>“Oliver R. Smoot Jr. Used as a Unit to Measure Harvard Bridge, 1958.”</span></a><span class="citation" data-cites="mitmuseum_smoot" hidden=""></span></p>
+</div>
+</div><div class="quarto-figure quarto-figure-center page-columns page-full">
+<figure class="figure page-columns page-full">
+<p><img src="images/stories/smoots.jpg" class="story-picture img-fluid figure-img"></p>
+<figcaption class="margin-caption">The end of the Harvard Bridge: 364.4 smoots, plus one ear. <em>Wally Gobetz, CC BY 2.0.</em></figcaption>
+</figure>
+</div></div>
+<p>My favourite unit is the smoot. In 1958 Oliver R. Smoot, a new student at MIT, was used by his fraternity brothers to measure the Harvard Bridge between Boston and Cambridge.</p>
+<p>They made him lie down on the pavement, marked where his head was, moved him along and repeated, all the way across.</p>
+<p>The answer was <span class="math inline">\(364.4\text{ smoots} \pm 1\text{ ear}\)</span>.</p>
+<p>Which, to be fair, is better than a lot of my students manage: they included an uncertainty. The marks are still painted on the bridge and repainted every year.</p>
+<p><em>Sources:</em> <span class="citation" data-cites="mitmuseum_smoot">(<a href="references.html#ref-mitmuseum_smoot" role="doc-biblioref">MIT Museum 2024</a>)</span></p>
+</section>
+</section>
+<section id="practical-work-and-demos" class="level2 page-columns page-full" data-number="4.3">
+<h2 data-number="4.3" class="anchored" data-anchor-id="practical-work-and-demos"><span class="header-section-number">4.3</span> Practical work and Demos</h2>
+<section id="estimates-of-quantities" class="level3 page-columns page-full" data-number="4.3.1">
+<h3 data-number="4.3.1" class="anchored" data-anchor-id="estimates-of-quantities"><span class="header-section-number">4.3.1</span> Estimates of quantities</h3>
+
+<div class="no-row-height column-margin column-container page-columns page-full"><div class="demo-margin beside-h3 page-columns page-full">
+<div class="margin-references">
+<p>Enrico Fermi, famous for setting problems like these.</p>
+</div>
+</div></div><p>Students should always have a rough idea of the size of what they’re trying to measure before they measure it. I start this off with some guessing games and Fermi problems.</p>
+<p>A Fermi problem, named after Enrico Fermi (see above), is a question you can’t look up and don’t have the data for, such as “how many piano tuners are there in Chicago?”. You break it down into parts you can estimate: the population of Chicago, how many households own a piano, how often a piano is tuned, how many tunings one person can do in a year. Multiply it all together and you usually end up within a factor of a few of the right answer.</p>
+<p>They’re great for teaching students to:</p>
+<ul>
+<li>break a big question into small ones</li>
+<li>make sensible assumptions and say what they are</li>
+<li>think in orders of magnitude</li>
+<li>not panic when they don’t have the data</li>
+</ul>
+<p>It also helps students to have a physical feel for measurements, which pays off in practical exams. Try getting them to:</p>
+<ul>
+<li>guess the temperature of a bucket of hot water (about 50 °C) by feel.</li>
+<li>count 30 s with their eyes closed, then check against a clock.</li>
+<li>estimate the length of the lab just by looking at it, or pacing it out.</li>
+<li>estimate the height of a tree outside.</li>
+<li>estimate the number of bricks in the lab wall.</li>
+</ul>
+<p>Two demos I like for this:</p>
+<section id="measuring-cylinders-of-different-diameters" class="level4 page-columns page-full">
+<h4 class="anchored" data-anchor-id="measuring-cylinders-of-different-diameters">Measuring Cylinders of Different Diameters</h4>
+<section id="setup" class="level5">
+<h5 class="anchored" data-anchor-id="setup">Setup:</h5>
+<p>Two measuring cylinders, one with twice the diameter of the other. Put some water in the wide one and mark the level.</p>
+</section>
+<section id="question" class="level5">
+<h5 class="anchored" data-anchor-id="question">Question:</h5>
+<p>If I pour it all into the narrow one, how high will it go?</p>
+</section>
+<section id="answer" class="level5">
+<h5 class="anchored" data-anchor-id="answer">Answer:</h5>
+<ul>
+<li>Four times as high, because the cross-sectional area is a quarter as big.</li>
+<li>Most students say twice. It’s a good way in to ratio and scaling, even without numbers.</li>
+</ul>
+</section>
+<section id="variant-two-martini-glasses" class="level5 page-columns page-full">
+<h5 class="anchored" data-anchor-id="variant-two-martini-glasses">Variant: Two martini glasses</h5>
+<section id="setup-1" class="level6">
+<h6 class="anchored" data-anchor-id="setup-1">Setup:</h6>
+<p>Fill one martini glass (the cone-shaped kind) to half its height with water. Most students think it’s about half full.</p>
+</section>
+<section id="question-1" class="level6">
+<h6 class="anchored" data-anchor-id="question-1">Question:</h6>
+<p>How many of these “half-full” glasses would it take to fill an empty one?</p>
+</section>
+<section id="answer-1" class="level6 page-columns page-full">
+<h6 class="anchored" data-anchor-id="answer-1">Answer:</h6>
+
+<div class="no-row-height column-margin column-container page-columns page-full"><div class="demo-margin beside-h6 page-columns page-full">
+<div class="equipment-box">
+<p><strong>Equipment:</strong> Measuring cylinder A; Measuring cylinder B, half the diameter of A; or:; Two Martini glasses; Coloured Water; Note: Make sure you have enough volume in the smaller cylinder for all the water….</p>
+<p>KS3 <span class="ks-dots">●●●○○</span> KS4 <span class="ks-dots">●●●○○</span> KS5 <span class="ks-dots">●●●○○</span></p>
+</div>
+<div class="margin-references">
+<p>Featonby, David. 2014. <a href="https://www.fisme.science.uu.nl/woudschotennatuurkunde/verslagen/Vrsl2014/werkgroepen/wg_20/wnd_2014_verslag_wg%2020%20verslag%20Featonby.pdf"><span>“What Happens Next...? Some Ideas and Some Answers.”</span></a> Woudschoten physics conference. Nos. 1 and 59.</p>
+<p><em>See also</em> Jean Piaget’s experiments on conservation of volume, in which young children say that a taller glass holds more.<span class="citation" data-cites="featonby2014" hidden=""></span></p>
+</div>
+</div></div><p>Eight. The volume of a cone goes as the height cubed, so filled to half its height a cone holds only an eighth of its volume. (Filled to half its <em>volume</em>, the level is about four fifths of the way up.) It surprises everyone, adults included.</p>
+</section>
+</section>
+</section>
+</section>
+<section id="dimensional-analysis" class="level3 page-columns page-full" data-number="4.3.2">
+<h3 data-number="4.3.2" class="anchored" data-anchor-id="dimensional-analysis"><span class="header-section-number">4.3.2</span> Dimensional analysis</h3>
+
+<div class="no-row-height column-margin column-container page-columns page-full"><div class="demo-margin beside-h3 page-columns page-full">
+<div class="margin-references">
+<p><em>See also</em> Moebs, William, Samuel J. Ling, and Jeff Sanny. 2016. <a href="https://openstax.org/books/university-physics-volume-1/pages/1-4-dimensional-analysis"><span>“University Physics Volume 1, Section 1.4: Dimensional Analysis.”</span></a> OpenStax.<span class="citation" data-cites="openstax_univ_dim" hidden=""></span></p>
+</div>
+</div></div><p>Dimensional analysis is a way of checking equations, finding relationships and converting units using nothing but the units themselves. Both sides of a correct equation must have the same dimensions, in terms of mass <span class="math inline">\(M\)</span>, length <span class="math inline">\(L\)</span>, time <span class="math inline">\(T\)</span> and so on.</p>
+<p>Speed, for example, has dimensions of length divided by time, <span class="math inline">\(LT^{-1}\)</span>. If someone gives you an equation for speed and the right-hand side comes out as <span class="math inline">\(LT^{-2}\)</span>, you know it’s wrong without doing any physics at all.</p>
+<p>It’s useful for:</p>
+<ul>
+<li>checking that an equation is consistent</li>
+<li>guessing the form of a relationship you don’t know (for example, the period of a pendulum)</li>
+<li>converting units, such as km h<sup>-1</sup> to m s<sup>-1</sup></li>
+<li>spotting mistakes in students’ answers, and in your own</li>
+</ul>
+</section>
+<section id="getting-values-for-the-sizes-of-small-quantities" class="level3 page-columns page-full" data-number="4.3.3">
+<h3 data-number="4.3.3" class="anchored" data-anchor-id="getting-values-for-the-sizes-of-small-quantities"><span class="header-section-number">4.3.3</span> Getting values for the sizes of small quantities</h3>
+
+<div class="no-row-height column-margin column-container page-columns page-full"><div class="demo-margin beside-h3 page-columns page-full">
+<div class="equipment-box">
+<p><strong>Equipment:</strong> Ream of paper; Jar of marbles; Rulers; Top-pan balance.</p>
+<p>KS3 <span class="ks-dots">●●○○○</span> KS4 <span class="ks-dots">●●●○○</span> KS5 <span class="ks-dots">●●●●●</span></p>
+</div>
+<div class="margin-references">
+<p><em>Adapted from</em> Gibbs, Keith. 1999. <em>The Resourceful Physics Teacher</em>. Institute of Physics Publishing.<span class="citation" data-cites="gibbs1999" hidden=""></span></p>
+</div>
+</div></div><p>Small lengths and masses are best found by measuring lots of the objects together and dividing by the number. It’s one of the few techniques that actually reduces the uncertainty, because the uncertainty is divided by the number too.</p>
+<p>For example:</p>
+<p>Measure the thickness of a stack of paper rather than a single sheet. If 10 sheets measure <span class="math inline">\(1.10 \pm 0.01\)</span> mm, one sheet is <span class="math inline">\(0.110 \pm 0.001\)</span> mm.</p>
+<p>Line up five marbles against a ruler to find the diameter of one, and then its volume.</p>
+<p>Find the mass of a single small ball bearing by weighing a known large number of them.</p>
+</section>
+<section id="simple-measurements-in-physics" class="level3 page-columns page-full" data-number="4.3.4">
+<h3 data-number="4.3.4" class="anchored" data-anchor-id="simple-measurements-in-physics"><span class="header-section-number">4.3.4</span> Simple measurements in Physics</h3>
+
+<div class="no-row-height column-margin column-container page-columns page-full"><div class="demo-margin beside-h3 page-columns page-full">
+<div class="equipment-box">
+<p><strong>Equipment:</strong> Microscope slides; A4 and A3 paper etc; Rulers, vernier and micrometers; Selection of different size balls.</p>
+<p>KS3 <span class="ks-dots">●●○○○</span> KS4 <span class="ks-dots">●●●○○</span> KS5 <span class="ks-dots">●●●●●</span></p>
+</div>
+<div class="margin-references">
+<p><em>Adapted from</em> Gibbs, Keith. 1999. <em>The Resourceful Physics Teacher</em>. Institute of Physics Publishing.<span class="citation" data-cites="gibbs1999" hidden=""></span></p>
+</div>
+</div></div><p>As an introduction to measurement, get students to measure:</p>
+<ul>
+<li>the volume of a microscope slide</li>
+<li>the distance between the two holes in a hole-punched A4 sheet</li>
+<li>the area of an A4 sheet</li>
+<li>the diameter of a ball bearing</li>
+<li>the volume of a slotted 100 g mass</li>
+</ul>
+<p>Have some large and some small objects ready so that they have to choose the right instrument.</p>
+</section>
+<section id="measuring-distance-accurately" class="level3 page-columns page-full" data-number="4.3.5">
+<h3 data-number="4.3.5" class="anchored" data-anchor-id="measuring-distance-accurately"><span class="header-section-number">4.3.5</span> Measuring Distance Accurately</h3>
+
+<div class="no-row-height column-margin column-container page-columns page-full"><div class="demo-margin beside-h3 page-columns page-full">
+<div class="margin-references">
+<p><em>See also</em> University of Washington. n.d. <a href="https://phys-office.phys.washington.edu/lectdemo/catalog.aspx?area=1"><span>“Physics Lecture Demonstrations, Area 1.”</span></a> 1A20.41: Calipers and Micrometers.<span class="citation" data-cites="uw_demos1" hidden=""></span></p>
+</div>
+</div></div><p>Students need to learn to make precise measurements. Give them a metre ruler, Vernier calipers and a micrometer, and some small objects such as a pencil or a bolt. I’d keep the digital calipers in the cupboard until they really understand how a Vernier scale works.</p>
+<p>There’s a good simulation of <a href="https://iwant2study.org/lookangejss/01_measurement/ejss_model_Micrometer02/Micrometer02_Simulation.xhtml">a micrometer here</a> and <a href="https://iwant2study.org/lookangejss/01_measurement/ejss_model_AAPTVernierCaliper/">a Vernier caliper here</a>.</p>
+<p>Get them to measure the same object with a ruler, calipers and a micrometer, and compare. It’s a natural way into precision, reading scales and significant figures.</p>
+<p>Things to discuss:</p>
+<ul>
+<li><strong>Zero error</strong>: the instrument shows something other than zero when it should read zero.</li>
+</ul>
+<!-- -->
+<ul>
+<li><p><strong>Precision</strong>: how closely repeated measurements of the same thing agree with each other.</p></li>
+<li><p><strong>Uncertainty</strong>: the range within which the true value is likely to lie.</p></li>
+<li><p><strong>Which tool for which job:</strong></p>
+<table class="table">
+<colgroup>
+<col style="width: 25%">
+<col style="width: 25%">
+<col style="width: 25%">
+<col style="width: 25%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Tool</th>
+<th>Typical precision</th>
+<th>Suitable for</th>
+<th>Example uses</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>Ruler</strong></td>
+<td>±1 mm (0.1 cm)</td>
+<td>Measuring lengths where high precision is <em>not</em> needed</td>
+<td>Width of a book, length of a pencil, height of a table</td>
+</tr>
+<tr class="even">
+<td><strong>Vernier caliper</strong></td>
+<td>±0.1 mm (0.01 cm)</td>
+<td>Measuring external &amp; internal dimensions and depths with moderate precision</td>
+<td>Diameter of a pipe, thickness of a metal sheet, inner diameter of a hole</td>
+</tr>
+<tr class="odd">
+<td><strong>Micrometer</strong></td>
+<td>±0.01 mm (0.001 cm)</td>
+<td>Measuring very small dimensions with high precision</td>
+<td>Thickness of a wire, diameter of a small sphere, thickness of a thin sheet</td>
+</tr>
+</tbody>
+</table></li>
+</ul>
+</section>
+<section id="stopwatch-reaction-time" class="level3 page-columns page-full" data-number="4.3.6">
+<h3 data-number="4.3.6" class="anchored" data-anchor-id="stopwatch-reaction-time"><span class="header-section-number">4.3.6</span> Stopwatch Reaction Time</h3>
+
+<div class="no-row-height column-margin column-container page-columns page-full"><div class="demo-margin beside-h3 page-columns page-full">
+<div class="equipment-box">
+<p><strong>Equipment:</strong> Rulers; Stopwatches.</p>
+<p>KS3 <span class="ks-dots">●●○○○</span> KS4 <span class="ks-dots">●●●○○</span> KS5 <span class="ks-dots">●●●●●</span></p>
+</div>
+<div class="margin-references">
+<p><em>See also</em> University of Washington. n.d. <a href="https://phys-office.phys.washington.edu/lectdemo/catalog.aspx?area=1"><span>“Physics Lecture Demonstrations, Area 1.”</span></a> 1C30.55: Reaction Time.<span class="citation" data-cites="uw_demos1" hidden=""></span></p>
+</div>
+</div></div><p>When students time something with a stopwatch, their reaction time adds an uncertainty of something like 0.2 to 0.3 s. The ruler-drop test measures it nicely.</p>
+<ol type="1">
+<li>One student holds a ruler vertically, so that:</li>
+</ol>
+<ul>
+<li><p>the 0 cm mark is at the bottom</p></li>
+<li><p>the ruler hangs between the thumb and forefinger of the catcher, <em>not touching</em>.</p></li>
+</ul>
+<ol start="2" type="1">
+<li>The catcher waits with their fingers open.</li>
+<li>Without warning, the holder lets go.</li>
+<li>The catcher closes their fingers as quickly as they can.</li>
+<li>Read off the distance the ruler fell before it was caught.</li>
+</ol>
+<p>The ruler is in free fall, so</p>
+<p><span class="math display">\[
+s=1/2gt^{2}
+\]</span></p>
+<p>where</p>
+<ul>
+<li><p><span class="math inline">\(s\)</span> is the distance the ruler fell (m)</p></li>
+<li><p><span class="math inline">\(g\)</span> is the acceleration due to gravity (9.81 m s⁻²)</p></li>
+<li><p><span class="math inline">\(t\)</span> is the reaction time (s)</p></li>
+</ul>
+<p>so</p>
+<p><span class="math display">\[t=\sqrt{\frac{2s}{g}}\]</span>​​</p>
+</section>
+<section id="mass-and-balance-using-a-top-pan-balance" class="level3 page-columns page-full" data-number="4.3.7">
+<h3 data-number="4.3.7" class="anchored" data-anchor-id="mass-and-balance-using-a-top-pan-balance"><span class="header-section-number">4.3.7</span> Mass and Balance: Using a Top Pan Balance</h3>
+
+<div class="no-row-height column-margin column-container"><div class="demo-margin beside-h3">
+<div class="equipment-box">
+<p><strong>Equipment:</strong> Selection of masses; Top-pan balance.</p>
+<p>KS3 <span class="ks-dots">●●○○○</span> KS4 <span class="ks-dots">●●●○○</span> KS5 <span class="ks-dots">●●●●●</span></p>
+</div>
+</div></div><p>Students also need to be able to use a top-pan balance (which they’ll call “the scales” no matter how many times they’re corrected). It’s worth spending time on mass and units, on resolution (±0.01 g, say), on zero error, and on taring: setting the reading to zero <em>after</em> putting the container on, so that only what goes into it is measured.</p>
+</section>
+<section id="water-displacement-for-volume" class="level3 page-columns page-full" data-number="4.3.8">
+<h3 data-number="4.3.8" class="anchored" data-anchor-id="water-displacement-for-volume"><span class="header-section-number">4.3.8</span> Water Displacement for Volume</h3>
+
+<div class="no-row-height column-margin column-container page-columns page-full"><div class="demo-margin beside-h3 page-columns page-full">
+<div class="equipment-box">
+<p><strong>Equipment:</strong> Measuring cylinder; Irregular objects; Large beakers or eureka cans; Water.</p>
+<p>KS3 <span class="ks-dots">●●○○○</span> KS4 <span class="ks-dots">●●●○○</span> KS5 <span class="ks-dots">●●●●●</span></p>
+</div>
+<div class="margin-references">
+<p>Archimedes.</p>
+<p>University of Washington. n.d. <a href="https://phys-office.phys.washington.edu/lectdemo/catalog.aspx?area=2"><span>“Physics Lecture Demonstrations, Area 2.”</span></a> 2B40.20: Archimedes’ Principle and Crown.<span class="citation" data-cites="uw_demos2" hidden=""></span></p>
+</div>
+</div></div><p>The story of Archimedes, the king’s crown and the overflowing bath is told in the Fluids chapter. Whether or not it’s true, it’s a good way in to measuring the volume of irregular objects by displacement: anything submerged pushes aside its own volume of water.</p>
+<ol type="1">
+<li><p><strong>Fill the displacement can</strong><br>
+Fill it until water runs out of the spout, then wait until it stops dripping.</p></li>
+<li><p><strong>Put a measuring cylinder under the spout.</strong></p></li>
+<li><p><strong>Gently lower the object in.</strong></p>
+<ol type="1">
+<li>Don’t let any water splash out.</li>
+<li>Make sure the object is completely under water.</li>
+</ol></li>
+<li><p><strong>Collect the water that comes out.</strong><br>
+Its volume is the volume of the object.</p></li>
+<li><p><strong>Read the measuring cylinder</strong> at eye level, from the bottom of the meniscus.</p></li>
+</ol>
+<p>For example, if the cylinder shows <span class="math inline">\(75\ \text{ml}\)</span>, the object’s volume is <span class="math inline">\(75\ \text{cm}^3\)</span>.</p>
+<p>It’s nice to give the students a few irregular objects that float, just to see how they solve the issue.</p>
+</section>
+<section id="error-bars-on-a-graph" class="level3 page-columns page-full" data-number="4.3.9">
+<h3 data-number="4.3.9" class="anchored" data-anchor-id="error-bars-on-a-graph"><span class="header-section-number">4.3.9</span> Error Bars on a Graph</h3>
+<p>At A-level, students need to be able to draw a line of best fit, and lines of maximum and minimum gradient, to find the uncertainty in a gradient.</p>
+<p>Whenever there’s a chance, for example with a simple Hooke’s law experiment, have students plot mean values with error bars, taken either from the resolution of their instruments or from the spread of repeated readings.</p>
+<div class="quarto-figure quarto-figure-center page-columns page-full">
+<figure class="figure page-columns page-full">
+<p><img src="images/error-bars.png" class="img-fluid figure-img" style="width:65.0%" alt="A straight-line graph with error bars and three lines: best fit, steepest and shallowest."></p>
+<figcaption class="margin-caption">Best-fit, steepest and shallowest lines through the error bars.</figcaption>
+</figure>
+</div>
+</section>
+<section id="how-thick-is-a-sheet-of-foil" class="level3 page-columns page-full" data-number="4.3.10">
+<h3 data-number="4.3.10" class="anchored" data-anchor-id="how-thick-is-a-sheet-of-foil"><span class="header-section-number">4.3.10</span> How thick is a sheet of foil?</h3>
+
+<div class="no-row-height column-margin column-container page-columns page-full"><div class="demo-margin beside-h3 page-columns page-full">
+<div class="equipment-box">
+<p><strong>Equipment:</strong> Aluminium leaf or kitchen foil; Ruler and scissors; Balance reading to 0.01 g (or better).</p>
+<p>KS3 <span class="ks-dots">●●●●○</span> KS4 <span class="ks-dots">●●●●○</span> KS5 <span class="ks-dots">●●○○○</span></p>
+</div>
+<div class="margin-references">
+<p><em>Adapted from</em> Nuffield Foundation. n.d. <em>Nuffield Physics: Guide to Experiments I</em>. Experiment 27.<span class="citation" data-cites="nuffield_guidei" hidden=""></span></p>
+</div>
+</div></div><p>You can’t measure the thickness of aluminium leaf, or kitchen foil, with a ruler, or even by stacking sheets. So weigh it instead. Cut a measured area, say 10 cm by 10 cm, screw it into a ball and weigh it on a sensitive balance. From the density of aluminium, work out its volume; divide by the area to get the thickness.</p>
+<p><strong>Theory:</strong> Thickness = mass ÷ (density × area). It’s a neat example of finding something too small to measure directly from things you can measure.</p>
+
+
+<div id="refs" class="references csl-bib-body hanging-indent" data-entry-spacing="0" role="list" style="display: none">
+<div id="ref-aps_reynolds" class="csl-entry" role="listitem">
+APS News. 2020. <span>“March 15, 1883: Osborne Reynolds Proposes the Reynolds Number.”</span> American Physical Society. 2020. <a href="https://www.aps.org/apsnews/2020/03/this-month-in-physics-history">https://www.aps.org/apsnews/2020/03/this-month-in-physics-history</a>.
+</div>
+<div id="ref-dchft_dose" class="csl-entry" role="listitem">
+Dorset County Hospital Medical Physics. 2024. <span>“X-Ray Imaging Procedures: Background Dose Equivalents.”</span> 2024. <a href="https://dchft.nhs.uk/wp-content/uploads/2026/04/6-2024-Background-Dose-Equivalents-Information-for-display-GENERAL-V6.pdf">https://dchft.nhs.uk/wp-content/uploads/2026/04/6-2024-Background-Dose-Equivalents-Information-for-display-GENERAL-V6.pdf</a>.
+</div>
+<div id="ref-katz2021" class="csl-entry" role="listitem">
+Katz, J. I. 2021. <span>“Fermi at Trinity.”</span> <em>Nuclear Technology</em> 207: S326–34. <a href="https://arxiv.org/abs/2103.05784">https://arxiv.org/abs/2103.05784</a>.
+</div>
+<div id="ref-maxwell_faraday1861" class="csl-entry" role="listitem">
+Maxwell, James Clerk. 1861. <span>“Letter from James Clerk Maxwell to Michael Faraday, 19 October 1861.”</span> Epsilon: The Faraday Correspondence. 1861. <a href="https://epsilon.ac.uk/view/faraday/letters/Faraday4081">https://epsilon.ac.uk/view/faraday/letters/Faraday4081</a>.
+</div>
+<div id="ref-mitmuseum_smoot" class="csl-entry" role="listitem">
+MIT Museum. 2024. <span>“Oliver R. Smoot Jr. Used as a Unit to Measure Harvard Bridge, 1958.”</span> 2024. <a href="https://mitmuseum.mit.edu/collections/object/GCP-00023939">https://mitmuseum.mit.edu/collections/object/GCP-00023939</a>.
+</div>
+<div id="ref-mco1999" class="csl-entry" role="listitem">
+NASA. 1999. <span>“Mars Climate Orbiter Mishap Investigation Board Phase I Report.”</span> 1999. <a href="https://llis.nasa.gov/llis_lib/pdf/1009464main1_0641-mr.pdf">https://llis.nasa.gov/llis_lib/pdf/1009464main1_0641-mr.pdf</a>.
+</div>
+<div id="ref-nova_galileo" class="csl-entry" role="listitem">
+NOVA, PBS. 2002. <span>“Galileo’s Experiments: Inclined Planes.”</span> 2002. <a href="https://www.pbs.org/wgbh/nova/galileo/expe_inpl_2.html">https://www.pbs.org/wgbh/nova/galileo/expe_inpl_2.html</a>.
+</div>
+<div id="ref-bed_wiki" class="csl-entry" role="listitem">
+Wikipedia. 2025. <span>“Banana Equivalent Dose.”</span> 2025. <a href="https://en.wikipedia.org/wiki/Banana_equivalent_dose">https://en.wikipedia.org/wiki/Banana_equivalent_dose</a>.
+</div>
+</div>
+</section>
+</section>
+
+</main> <!-- /main -->
+<script>
+// Margin notes, captions and small diagrams are placed beside the text they belong to.
+// Where two would overlap, this moves the lower one down until there is room.
+(function () {
+  function settle() {
+    // One margin column can hold several things for the same entry (equipment, references, a
+    // picture), so each is moved on its own.
+    var items = [];
+    document.querySelectorAll("main .column-margin").forEach(function (c) {
+      if (c.parentElement.closest(".column-margin")) return;
+      var kids = Array.prototype.slice.call(c.children);
+      items = items.concat(kids.length ? kids : [c]);
+    });
+    document.querySelectorAll("main .margin-caption, main aside").forEach(function (e) {
+      if (!e.closest(".column-margin")) items.push(e);
+    });
+    items = items.filter(function (e, i) { return items.indexOf(e) === i; });
+    items.forEach(function (e) { e.style.position = ""; e.style.top = ""; });
+    if (window.innerWidth < 992) return;
+    var boxes = items.map(function (e) {
+      var r = e.getBoundingClientRect(), pad = parseFloat(getComputedStyle(e).paddingTop) || 0;
+      return { e: e, top: r.top + window.scrollY + pad, height: Math.max(r.height, e.scrollHeight) - pad };
+    }).filter(function (b) { return b.height > 0; });
+    boxes.sort(function (a, b) { return a.top - b.top; });
+    var floor = -Infinity;
+    boxes.forEach(function (b) {
+      var shift = Math.max(0, floor - b.top);
+      if (shift > 1) { b.e.style.position = "relative"; b.e.style.top = shift + "px"; }
+      floor = b.top + shift + b.height + 10;
+    });
+  }
+  var wait;
+  function soon() { clearTimeout(wait); wait = setTimeout(settle, 100); }
+  window.addEventListener("load", settle);
+  window.addEventListener("resize", soon);
+  // pictures load as you scroll, and push things down when they arrive
+  document.addEventListener("load", function (e) { if (e.target.tagName === "IMG") soon(); }, true);
+  if (document.fonts && document.fonts.ready) document.fonts.ready.then(soon);
+})();
+</script>
+<script id="quarto-html-after-body" type="application/javascript">
+window.document.addEventListener("DOMContentLoaded", function (event) {
+  const toggleBodyColorMode = (bsSheetEl) => {
+    const mode = bsSheetEl.getAttribute("data-mode");
+    const bodyEl = window.document.querySelector("body");
+    if (mode === "dark") {
+      bodyEl.classList.add("quarto-dark");
+      bodyEl.classList.remove("quarto-light");
+    } else {
+      bodyEl.classList.add("quarto-light");
+      bodyEl.classList.remove("quarto-dark");
+    }
+  }
+  const toggleBodyColorPrimary = () => {
+    const bsSheetEl = window.document.querySelector("link#quarto-bootstrap");
+    if (bsSheetEl) {
+      toggleBodyColorMode(bsSheetEl);
+    }
+  }
+  toggleBodyColorPrimary();  
+  const disableStylesheet = (stylesheets) => {
+    for (let i=0; i < stylesheets.length; i++) {
+      const stylesheet = stylesheets[i];
+      stylesheet.rel = 'prefetch';
+    }
+  }
+  const enableStylesheet = (stylesheets) => {
+    for (let i=0; i < stylesheets.length; i++) {
+      const stylesheet = stylesheets[i];
+      stylesheet.rel = 'stylesheet';
+    }
+  }
+  const manageTransitions = (selector, allowTransitions) => {
+    const els = window.document.querySelectorAll(selector);
+    for (let i=0; i < els.length; i++) {
+      const el = els[i];
+      if (allowTransitions) {
+        el.classList.remove('notransition');
+      } else {
+        el.classList.add('notransition');
+      }
+    }
+  }
+  const toggleGiscusIfUsed = (isAlternate, darkModeDefault) => {
+    const baseTheme = document.querySelector('#giscus-base-theme')?.value ?? 'light';
+    const alternateTheme = document.querySelector('#giscus-alt-theme')?.value ?? 'dark';
+    let newTheme = '';
+    if(darkModeDefault) {
+      newTheme = isAlternate ? baseTheme : alternateTheme;
+    } else {
+      newTheme = isAlternate ? alternateTheme : baseTheme;
+    }
+    const changeGiscusTheme = () => {
+      // From: https://github.com/giscus/giscus/issues/336
+      const sendMessage = (message) => {
+        const iframe = document.querySelector('iframe.giscus-frame');
+        if (!iframe) return;
+        iframe.contentWindow.postMessage({ giscus: message }, 'https://giscus.app');
+      }
+      sendMessage({
+        setConfig: {
+          theme: newTheme
+        }
+      });
+    }
+    const isGiscussLoaded = window.document.querySelector('iframe.giscus-frame') !== null;
+    if (isGiscussLoaded) {
+      changeGiscusTheme();
+    }
+  }
+  const toggleColorMode = (alternate) => {
+    // Switch the stylesheets
+    const alternateStylesheets = window.document.querySelectorAll('link.quarto-color-scheme.quarto-color-alternate');
+    manageTransitions('#quarto-margin-sidebar .nav-link', false);
+    if (alternate) {
+      enableStylesheet(alternateStylesheets);
+      for (const sheetNode of alternateStylesheets) {
+        if (sheetNode.id === "quarto-bootstrap") {
+          toggleBodyColorMode(sheetNode);
+        }
+      }
+    } else {
+      disableStylesheet(alternateStylesheets);
+      toggleBodyColorPrimary();
+    }
+    manageTransitions('#quarto-margin-sidebar .nav-link', true);
+    // Switch the toggles
+    const toggles = window.document.querySelectorAll('.quarto-color-scheme-toggle');
+    for (let i=0; i < toggles.length; i++) {
+      const toggle = toggles[i];
+      if (toggle) {
+        if (alternate) {
+          toggle.classList.add("alternate");     
+        } else {
+          toggle.classList.remove("alternate");
+        }
+      }
+    }
+    // Hack to workaround the fact that safari doesn't
+    // properly recolor the scrollbar when toggling (#1455)
+    if (navigator.userAgent.indexOf('Safari') > 0 && navigator.userAgent.indexOf('Chrome') == -1) {
+      manageTransitions("body", false);
+      window.scrollTo(0, 1);
+      setTimeout(() => {
+        window.scrollTo(0, 0);
+        manageTransitions("body", true);
+      }, 40);  
+    }
+  }
+  const isFileUrl = () => { 
+    return window.location.protocol === 'file:';
+  }
+  const hasAlternateSentinel = () => {  
+    let styleSentinel = getColorSchemeSentinel();
+    if (styleSentinel !== null) {
+      return styleSentinel === "alternate";
+    } else {
+      return false;
+    }
+  }
+  const setStyleSentinel = (alternate) => {
+    const value = alternate ? "alternate" : "default";
+    if (!isFileUrl()) {
+      window.localStorage.setItem("quarto-color-scheme", value);
+    } else {
+      localAlternateSentinel = value;
+    }
+  }
+  const getColorSchemeSentinel = () => {
+    if (!isFileUrl()) {
+      const storageValue = window.localStorage.getItem("quarto-color-scheme");
+      return storageValue != null ? storageValue : localAlternateSentinel;
+    } else {
+      return localAlternateSentinel;
+    }
+  }
+  const darkModeDefault = false;
+  let localAlternateSentinel = darkModeDefault ? 'alternate' : 'default';
+  // Dark / light mode switch
+  window.quartoToggleColorScheme = () => {
+    // Read the current dark / light value 
+    let toAlternate = !hasAlternateSentinel();
+    toggleColorMode(toAlternate);
+    setStyleSentinel(toAlternate);
+    toggleGiscusIfUsed(toAlternate, darkModeDefault);
+  };
+  // Ensure there is a toggle, if there isn't float one in the top right
+  if (window.document.querySelector('.quarto-color-scheme-toggle') === null) {
+    const a = window.document.createElement('a');
+    a.classList.add('top-right');
+    a.classList.add('quarto-color-scheme-toggle');
+    a.href = "";
+    a.onclick = function() { try { window.quartoToggleColorScheme(); } catch {} return false; };
+    const i = window.document.createElement("i");
+    i.classList.add('bi');
+    a.appendChild(i);
+    window.document.body.appendChild(a);
+  }
+  // Switch to dark mode if need be
+  if (hasAlternateSentinel()) {
+    toggleColorMode(true);
+  } else {
+    toggleColorMode(false);
+  }
+  const icon = "";
+  const anchorJS = new window.AnchorJS();
+  anchorJS.options = {
+    placement: 'right',
+    icon: icon
+  };
+  anchorJS.add('.anchored');
+  const isCodeAnnotation = (el) => {
+    for (const clz of el.classList) {
+      if (clz.startsWith('code-annotation-')) {                     
+        return true;
+      }
+    }
+    return false;
+  }
+  const onCopySuccess = function(e) {
+    // button target
+    const button = e.trigger;
+    // don't keep focus
+    button.blur();
+    // flash "checked"
+    button.classList.add('code-copy-button-checked');
+    var currentTitle = button.getAttribute("title");
+    button.setAttribute("title", "Copied!");
+    let tooltip;
+    if (window.bootstrap) {
+      button.setAttribute("data-bs-toggle", "tooltip");
+      button.setAttribute("data-bs-placement", "left");
+      button.setAttribute("data-bs-title", "Copied!");
+      tooltip = new bootstrap.Tooltip(button, 
+        { trigger: "manual", 
+          customClass: "code-copy-button-tooltip",
+          offset: [0, -8]});
+      tooltip.show();    
+    }
+    setTimeout(function() {
+      if (tooltip) {
+        tooltip.hide();
+        button.removeAttribute("data-bs-title");
+        button.removeAttribute("data-bs-toggle");
+        button.removeAttribute("data-bs-placement");
+      }
+      button.setAttribute("title", currentTitle);
+      button.classList.remove('code-copy-button-checked');
+    }, 1000);
+    // clear code selection
+    e.clearSelection();
+  }
+  const getTextToCopy = function(trigger) {
+      const codeEl = trigger.previousElementSibling.cloneNode(true);
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+  }
+  const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+    text: getTextToCopy
+  });
+  clipboard.on('success', onCopySuccess);
+  if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+    const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+      text: getTextToCopy,
+      container: window.document.getElementById('quarto-embedded-source-code-modal')
+    });
+    clipboardModal.on('success', onCopySuccess);
+  }
+    var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+    var mailtoRegex = new RegExp(/^mailto:/);
+      var filterRegex = new RegExp("^(?:http:|https:)\/\/(?:www\.)?jrowing\.com\/");
+    var isInternal = (href) => {
+        return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+    }
+    // Inspect non-navigation links and adorn them if external
+ 	var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+    for (var i=0; i<links.length; i++) {
+      const link = links[i];
+      if (!isInternal(link.href)) {
+        // undo the damage that might have been done by quarto-nav.js in the case of
+        // links that we want to consider external
+        if (link.dataset.originalHref !== undefined) {
+          link.href = link.dataset.originalHref;
+        }
+          // target, if specified
+          link.setAttribute("target", "_blank");
+          if (link.getAttribute("rel") === null) {
+            link.setAttribute("rel", "noopener");
+          }
+      }
+    }
+  function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+    const config = {
+      allowHTML: true,
+      maxWidth: 500,
+      delay: 100,
+      arrow: false,
+      appendTo: function(el) {
+          return el.parentElement;
+      },
+      interactive: true,
+      interactiveBorder: 10,
+      theme: 'quarto',
+      placement: 'bottom-start',
+    };
+    if (contentFn) {
+      config.content = contentFn;
+    }
+    if (onTriggerFn) {
+      config.onTrigger = onTriggerFn;
+    }
+    if (onUntriggerFn) {
+      config.onUntrigger = onUntriggerFn;
+    }
+    window.tippy(el, config); 
+  }
+  const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+  for (var i=0; i<noterefs.length; i++) {
+    const ref = noterefs[i];
+    tippyHover(ref, function() {
+      // use id or data attribute instead here
+      let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+      try { href = new URL(href).hash; } catch {}
+      const id = href.replace(/^#\/?/, "");
+      const note = window.document.getElementById(id);
+      if (note) {
+        return note.innerHTML;
+      } else {
+        return "";
+      }
+    });
+  }
+  const xrefs = window.document.querySelectorAll('a.quarto-xref');
+  const processXRef = (id, note) => {
+    // Strip column container classes
+    const stripColumnClz = (el) => {
+      el.classList.remove("page-full", "page-columns");
+      if (el.children) {
+        for (const child of el.children) {
+          stripColumnClz(child);
+        }
+      }
+    }
+    stripColumnClz(note)
+    if (id === null || id.startsWith('sec-')) {
+      // Special case sections, only their first couple elements
+      const container = document.createElement("div");
+      if (note.children && note.children.length > 2) {
+        container.appendChild(note.children[0].cloneNode(true));
+        for (let i = 1; i < note.children.length; i++) {
+          const child = note.children[i];
+          if (child.tagName === "P" && child.innerText === "") {
+            continue;
+          } else {
+            container.appendChild(child.cloneNode(true));
+            break;
+          }
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(container);
+        }
+        return container.innerHTML
+      } else {
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        return note.innerHTML;
+      }
+    } else {
+      // Remove any anchor links if they are present
+      const anchorLink = note.querySelector('a.anchorjs-link');
+      if (anchorLink) {
+        anchorLink.remove();
+      }
+      if (window.Quarto?.typesetMath) {
+        window.Quarto.typesetMath(note);
+      }
+      if (note.classList.contains("callout")) {
+        return note.outerHTML;
+      } else {
+        return note.innerHTML;
+      }
+    }
+  }
+  for (var i=0; i<xrefs.length; i++) {
+    const xref = xrefs[i];
+    tippyHover(xref, undefined, function(instance) {
+      instance.disable();
+      let url = xref.getAttribute('href');
+      let hash = undefined; 
+      if (url.startsWith('#')) {
+        hash = url;
+      } else {
+        try { hash = new URL(url).hash; } catch {}
+      }
+      if (hash) {
+        const id = hash.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note !== null) {
+          try {
+            const html = processXRef(id, note.cloneNode(true));
+            instance.setContent(html);
+          } finally {
+            instance.enable();
+            instance.show();
+          }
+        } else {
+          // See if we can fetch this
+          fetch(url.split('#')[0])
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.getElementById(id);
+            if (note !== null) {
+              const html = processXRef(id, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      } else {
+        // See if we can fetch a full url (with no hash to target)
+        // This is a special case and we should probably do some content thinning / targeting
+        fetch(url)
+        .then(res => res.text())
+        .then(html => {
+          const parser = new DOMParser();
+          const htmlDoc = parser.parseFromString(html, "text/html");
+          const note = htmlDoc.querySelector('main.content');
+          if (note !== null) {
+            // This should only happen for chapter cross references
+            // (since there is no id in the URL)
+            // remove the first header
+            if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+              note.children[0].remove();
+            }
+            const html = processXRef(null, note);
+            instance.setContent(html);
+          } 
+        }).finally(() => {
+          instance.enable();
+          instance.show();
+        });
+      }
+    }, function(instance) {
+    });
+  }
+      let selectedAnnoteEl;
+      const selectorForAnnotation = ( cell, annotation) => {
+        let cellAttr = 'data-code-cell="' + cell + '"';
+        let lineAttr = 'data-code-annotation="' +  annotation + '"';
+        const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+        return selector;
+      }
+      const selectCodeLines = (annoteEl) => {
+        const doc = window.document;
+        const targetCell = annoteEl.getAttribute("data-target-cell");
+        const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+        const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+        const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+        const lineIds = lines.map((line) => {
+          return targetCell + "-" + line;
+        })
+        let top = null;
+        let height = null;
+        let parent = null;
+        if (lineIds.length > 0) {
+            //compute the position of the single el (top and bottom and make a div)
+            const el = window.document.getElementById(lineIds[0]);
+            top = el.offsetTop;
+            height = el.offsetHeight;
+            parent = el.parentElement.parentElement;
+          if (lineIds.length > 1) {
+            const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+            const bottom = lastEl.offsetTop + lastEl.offsetHeight;
+            height = bottom - top;
+          }
+          if (top !== null && height !== null && parent !== null) {
+            // cook up a div (if necessary) and position it 
+            let div = window.document.getElementById("code-annotation-line-highlight");
+            if (div === null) {
+              div = window.document.createElement("div");
+              div.setAttribute("id", "code-annotation-line-highlight");
+              div.style.position = 'absolute';
+              parent.appendChild(div);
+            }
+            div.style.top = top - 2 + "px";
+            div.style.height = height + 4 + "px";
+            div.style.left = 0;
+            let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+            if (gutterDiv === null) {
+              gutterDiv = window.document.createElement("div");
+              gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+              gutterDiv.style.position = 'absolute';
+              const codeCell = window.document.getElementById(targetCell);
+              const gutter = codeCell.querySelector('.code-annotation-gutter');
+              gutter.appendChild(gutterDiv);
+            }
+            gutterDiv.style.top = top - 2 + "px";
+            gutterDiv.style.height = height + 4 + "px";
+          }
+          selectedAnnoteEl = annoteEl;
+        }
+      };
+      const unselectCodeLines = () => {
+        const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+        elementsIds.forEach((elId) => {
+          const div = window.document.getElementById(elId);
+          if (div) {
+            div.remove();
+          }
+        });
+        selectedAnnoteEl = undefined;
+      };
+        // Handle positioning of the toggle
+    window.addEventListener(
+      "resize",
+      throttle(() => {
+        elRect = undefined;
+        if (selectedAnnoteEl) {
+          selectCodeLines(selectedAnnoteEl);
+        }
+      }, 10)
+    );
+    function throttle(fn, ms) {
+    let throttle = false;
+    let timer;
+      return (...args) => {
+        if(!throttle) { // first call gets through
+            fn.apply(this, args);
+            throttle = true;
+        } else { // all the others get throttled
+            if(timer) clearTimeout(timer); // cancel #2
+            timer = setTimeout(() => {
+              fn.apply(this, args);
+              timer = throttle = false;
+            }, ms);
+        }
+      };
+    }
+      // Attach click handler to the DT
+      const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+      for (const annoteDlNode of annoteDls) {
+        annoteDlNode.addEventListener('click', (event) => {
+          const clickedEl = event.target;
+          if (clickedEl !== selectedAnnoteEl) {
+            unselectCodeLines();
+            const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+            if (activeEl) {
+              activeEl.classList.remove('code-annotation-active');
+            }
+            selectCodeLines(clickedEl);
+            clickedEl.classList.add('code-annotation-active');
+          } else {
+            // Unselect the line
+            unselectCodeLines();
+            clickedEl.classList.remove('code-annotation-active');
+          }
+        });
+      }
+  const findCites = (el) => {
+    const parentEl = el.parentElement;
+    if (parentEl) {
+      const cites = parentEl.dataset.cites;
+      if (cites) {
+        return {
+          el,
+          cites: cites.split(' ')
+        };
+      } else {
+        return findCites(el.parentElement)
+      }
+    } else {
+      return undefined;
+    }
+  };
+  var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+  for (var i=0; i<bibliorefs.length; i++) {
+    const ref = bibliorefs[i];
+    const citeInfo = findCites(ref);
+    if (citeInfo) {
+      tippyHover(citeInfo.el, function() {
+        var popup = window.document.createElement('div');
+        citeInfo.cites.forEach(function(cite) {
+          var citeDiv = window.document.createElement('div');
+          citeDiv.classList.add('hanging-indent');
+          citeDiv.classList.add('csl-entry');
+          var biblioDiv = window.document.getElementById('ref-' + cite);
+          if (biblioDiv) {
+            citeDiv.innerHTML = biblioDiv.innerHTML;
+          }
+          popup.appendChild(citeDiv);
+        });
+        return popup.innerHTML;
+      });
+    }
+  }
+});
+</script>
+<nav class="page-navigation">
+  <div class="nav-page nav-page-previous">
+      <a href="./Scientific.html" class="pagination-link" aria-label="Scientific Enquiry">
+        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text"><span class="chapter-number">3</span>&nbsp; <span class="chapter-title">Scientific Enquiry</span></span>
+      </a>          
+  </div>
+  <div class="nav-page nav-page-next">
+      <a href="./WorkEnergyPower.html" class="pagination-link" aria-label="Work, Energy, &amp; Power">
+        <span class="nav-page-text"><span class="chapter-number">5</span>&nbsp; <span class="chapter-title">Work, Energy, &amp; Power</span></span> <i class="bi bi-arrow-right-short"></i>
+      </a>
+  </div>
+</nav>
+</div> <!-- /content -->
+<footer class="footer">
+  <div class="nav-footer">
+    <div class="nav-footer-left">
+<p>© 2025 Joe Rowing · <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</a> · <a href="https://www.jrowing.com/">jrowing.com</a></p>
+</div>   
+    <div class="nav-footer-center">
+      &nbsp;
+    <div class="toc-actions d-sm-block d-md-none"><ul><li><a href="https://github.com/jrowing/PhysicsTeachingSourcebook/edit/main/BasicPhysics.qmd" class="toc-action"><i class="bi bi-github"></i>Edit this page</a></li><li><a href="https://github.com/jrowing/PhysicsTeachingSourcebook/issues/new" class="toc-action"><i class="bi empty"></i>Report an issue</a></li></ul></div></div>
+    <div class="nav-footer-right">
+      <ul class="footer-items list-unstyled">
+    <li class="nav-item compact">
+    <a class="nav-link" href="https://github.com/jrowing">
+      <i class="bi bi-github" role="img">
+</i> 
+    </a>
+  </li>  
+    <li class="nav-item compact">
+    <a class="nav-link" href="https://bsky.app/profile/jrowing.com">
+      <i class="bi bi-megaphone" role="img">
+</i> 
+    </a>
+  </li>  
+    <li class="nav-item compact">
+    <a class="nav-link" href="https://www.jrowing.com">
+      <i class="bi bi-file-earmark" role="img">
+</i> 
+    </a>
+  </li>  
+</ul>
+    </div>
+  </div>
+</footer>
+
+
+
+
+<script src="site_libs/quarto-html/zenscroll-min.js"></script>
+</body></html>

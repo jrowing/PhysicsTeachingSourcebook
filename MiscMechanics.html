@@ -1,0 +1,2348 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.6.42">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+
+<title>14&nbsp; Miscellaneous Mechanics – The Physics Teaching Sourcebook</title>
+<style>
+code{white-space: pre-wrap;}
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: min(4vw, 1.5em);}
+div.column{flex: auto; overflow-x: auto;}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+/* CSS for citations */
+div.csl-bib-body { }
+div.csl-entry {
+  clear: both;
+  margin-bottom: 0em;
+}
+.hanging-indent div.csl-entry {
+  margin-left:2em;
+  text-indent:-2em;
+}
+div.csl-left-margin {
+  min-width:2em;
+  float:left;
+}
+div.csl-right-inline {
+  margin-left:2em;
+  padding-left:1em;
+}
+div.csl-indent {
+  margin-left: 2em;
+}</style>
+
+
+<script src="site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="site_libs/quarto-nav/headroom.min.js"></script>
+<script src="site_libs/clipboard/clipboard.min.js"></script>
+<script src="site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="site_libs/quarto-search/fuse.min.js"></script>
+<script src="site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="./">
+<link href="./Astronomy.html" rel="next">
+<link href="./Fluids.html" rel="prev">
+<script src="site_libs/quarto-html/quarto.js"></script>
+<script src="site_libs/quarto-html/popper.min.js"></script>
+<script src="site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="site_libs/quarto-html/anchor.min.js"></script>
+<link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-b2d9fb69a705f84b18c767c904a7c72d.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-dark-cf07e1fd236fdd1c614a8abb0e8bc14d.css" rel="prefetch" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
+<script src="site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="site_libs/bootstrap/bootstrap-472839ff1ce085c0578413cc052b356b.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-dark-771733b1258a1e6b28731c0899554328.min.css" rel="prefetch" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<script id="quarto-search-options" type="application/json">{
+  "location": "sidebar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "start",
+  "type": "textbox",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "language": {
+    "search-no-results-text": "No results",
+    "search-matching-documents-text": "matching documents",
+    "search-copy-link-title": "Copy link to search",
+    "search-hide-matches-text": "Hide additional matches",
+    "search-more-match-text": "more match in this document",
+    "search-more-matches-text": "more matches in this document",
+    "search-clear-button-title": "Clear",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Cancel",
+    "search-submit-button-title": "Submit",
+    "search-label": "Search"
+  }
+}</script>
+<style>html{ scroll-behavior: smooth; }</style>
+<!-- Keeps the light/dark choice in step with the rest of jrowing.com.
+     jrowing.com stores it as localStorage "theme" = "light" | "dark";
+     Quarto stores it as "quarto-color-scheme" = "default" | "alternate". -->
+<script>
+  (function () {
+    try {
+      var site = localStorage.getItem('theme');
+      if (!site) {
+        site = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+      }
+      localStorage.setItem('quarto-color-scheme', site === 'dark' ? 'alternate' : 'default');
+      document.addEventListener('click', function (e) {
+        if (!e.target.closest('.quarto-color-scheme-toggle')) return;
+        setTimeout(function () {
+          var q = localStorage.getItem('quarto-color-scheme');
+          localStorage.setItem('theme', q === 'alternate' ? 'dark' : 'light');
+        }, 0);
+      });
+    } catch (err) {}
+  })();
+</script>
+
+  <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
+  <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml-full.js" type="text/javascript"></script>
+
+<script type="text/javascript">
+const typesetMath = (el) => {
+  if (window.MathJax) {
+    // MathJax Typeset
+    window.MathJax.typeset([el]);
+  } else if (window.katex) {
+    // KaTeX Render
+    var mathElements = el.getElementsByClassName("math");
+    var macros = [];
+    for (var i = 0; i < mathElements.length; i++) {
+      var texText = mathElements[i].firstChild;
+      if (mathElements[i].tagName == "SPAN") {
+        window.katex.render(texText.data, mathElements[i], {
+          displayMode: mathElements[i].classList.contains('display'),
+          throwOnError: false,
+          macros: macros,
+          fleqn: false
+        });
+      }
+    }
+  }
+}
+window.Quarto = {
+  typesetMath
+};
+</script>
+
+</head>
+
+<body class="nav-sidebar docked nav-fixed slimcontent">
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+    <nav class="navbar navbar-expand-lg " data-bs-theme="dark">
+      <div class="navbar-container container-fluid">
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" role="menu" aria-expanded="false" aria-label="Toggle navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+  <span class="navbar-toggler-icon"></span>
+</button>
+          <div class="collapse navbar-collapse" id="navbarCollapse">
+            <ul class="navbar-nav navbar-nav-scroll me-auto">
+  <li class="nav-item">
+    <a class="nav-link" href="https://www.jrowing.com/"> 
+<span class="menu-text">J. Rowing</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="https://www.jrowing.com/resources.html"> 
+<span class="menu-text">Resources</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="https://www.jrowing.com/writing.html"> 
+<span class="menu-text">Writing</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link active" href="./index.html" aria-current="page"> 
+<span class="menu-text">Physics Teaching Sourcebook</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="https://www.jrowing.com/9702.html"> 
+<span class="menu-text">9702 Physics</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="https://www.jrowing.com/resources/pearls.html"> 
+<span class="menu-text">Pearls of wisdom</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="https://www.jrowing.com/planner.html"> 
+<span class="menu-text">Planner</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="https://www.jrowing.com/cv.html"> 
+<span class="menu-text">CV</span></a>
+  </li>  
+</ul>
+            <ul class="navbar-nav navbar-nav-scroll ms-auto">
+  <li class="nav-item">
+    <a class="nav-link" href="./licence.html"> 
+<span class="menu-text">v0.9 beta</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="https://buymeacoffee.com/jrowing"> 
+<span class="menu-text">☕ Support</span></a>
+  </li>  
+</ul>
+          </div> <!-- /navcollapse -->
+            <div class="quarto-navbar-tools tools-wide">
+    <a href="https://github.com/jrowing/PhysicsTeachingSourcebook" title="Source Code" class="quarto-navigation-tool px-1" aria-label="Source Code"><i class="bi bi-github"></i></a>
+    <a href="./The-Physics-Teaching-Sourcebook.pdf" title="Download PDF" class="quarto-navigation-tool px-1" aria-label="Download PDF"><i class="bi bi-file-pdf"></i></a>
+  <a href="" class="quarto-color-scheme-toggle quarto-navigation-tool  px-1" onclick="window.quartoToggleColorScheme(); return false;" title="Toggle dark mode"><i class="bi"></i></a>
+  <a href="" class="quarto-reader-toggle quarto-navigation-tool px-1" onclick="window.quartoToggleReader(); return false;" title="Toggle reader mode">
+  <div class="quarto-reader-toggle-btn">
+  <i class="bi"></i>
+  </div>
+</a>
+</div>
+      </div> <!-- /container-fluid -->
+    </nav>
+  <nav class="quarto-secondary-nav">
+    <div class="container-fluid d-flex">
+      <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+        <i class="bi bi-layout-text-sidebar-reverse"></i>
+      </button>
+        <nav class="quarto-page-breadcrumbs" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./ForcesNewton.html">Mechanics</a></li><li class="breadcrumb-item"><a href="./MiscMechanics.html"><span class="chapter-number">14</span>&nbsp; <span class="chapter-title">Miscellaneous Mechanics</span></a></li></ol></nav>
+        <a class="flex-grow-1" role="navigation" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
+        </a>
+      <button type="button" class="btn quarto-search-button" aria-label="Search" onclick="window.quartoOpenSearch();">
+        <i class="bi bi-search"></i>
+      </button>
+    </div>
+  </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article page-navbar">
+<!-- sidebar -->
+  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation docked overflow-auto">
+        <div class="mt-2 flex-shrink-0 align-items-center">
+        <div class="sidebar-search">
+        <div id="quarto-search" class="" title="Search"></div>
+        </div>
+        </div>
+    <div class="sidebar-menu-container"> 
+    <ul class="list-unstyled mt-1">
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./index.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Preface</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./licence.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Licence and disclaimer</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./HowToUse.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">How to use this book</span></a>
+  </div>
+</li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" role="navigation" aria-expanded="false">
+ <span class="menu-text">Introductions</span></a>
+          <a class="sidebar-item-toggle text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" role="navigation" aria-expanded="false" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-1" class="collapse list-unstyled sidebar-section depth1 ">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./PhyPhox.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">1</span>&nbsp; <span class="chapter-title">Phy-Phox: Physics Phone Experiments</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./PhET.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">2</span>&nbsp; <span class="chapter-title">PhET Interactive Simulations</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./Scientific.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">3</span>&nbsp; <span class="chapter-title">Scientific Enquiry</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-2" role="navigation" aria-expanded="false">
+ <span class="menu-text">The Basics</span></a>
+          <a class="sidebar-item-toggle text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-2" role="navigation" aria-expanded="false" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-2" class="collapse list-unstyled sidebar-section depth1 ">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./BasicPhysics.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">4</span>&nbsp; <span class="chapter-title">Basic Physics</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./WorkEnergyPower.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">5</span>&nbsp; <span class="chapter-title">Work, Energy, &amp; Power</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-3" role="navigation" aria-expanded="true">
+ <span class="menu-text">Mechanics</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-3" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-3" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./ForcesNewton.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">6</span>&nbsp; <span class="chapter-title">Forces and Newton’s Laws</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./Inertia.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">7</span>&nbsp; <span class="chapter-title">Inertia</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./Momentum.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">8</span>&nbsp; <span class="chapter-title">Momentum</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./CircularMotion.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">9</span>&nbsp; <span class="chapter-title">Circular Motion</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./Friction.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">10</span>&nbsp; <span class="chapter-title">Friction</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./Statics.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">11</span>&nbsp; <span class="chapter-title">Statics</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./Elasticity.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">12</span>&nbsp; <span class="chapter-title">Elasticity</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./Fluids.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">13</span>&nbsp; <span class="chapter-title">Fluids</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./MiscMechanics.html" class="sidebar-item-text sidebar-link active">
+ <span class="menu-text"><span class="chapter-number">14</span>&nbsp; <span class="chapter-title">Miscellaneous Mechanics</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-4" role="navigation" aria-expanded="false">
+ <span class="menu-text">The Earth and Beyond</span></a>
+          <a class="sidebar-item-toggle text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-4" role="navigation" aria-expanded="false" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-4" class="collapse list-unstyled sidebar-section depth1 ">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./Astronomy.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">15</span>&nbsp; <span class="chapter-title">Astronomy</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-5" role="navigation" aria-expanded="false">
+ <span class="menu-text">Electricity</span></a>
+          <a class="sidebar-item-toggle text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-5" role="navigation" aria-expanded="false" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-5" class="collapse list-unstyled sidebar-section depth1 ">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./CurrentElectricity.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">16</span>&nbsp; <span class="chapter-title">Current Electricity</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./Capacitors.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">17</span>&nbsp; <span class="chapter-title">Capacitors</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./Electromagnetism.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">18</span>&nbsp; <span class="chapter-title">Electromagnetism</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-6" role="navigation" aria-expanded="false">
+ <span class="menu-text">Fields</span></a>
+          <a class="sidebar-item-toggle text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-6" role="navigation" aria-expanded="false" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-6" class="collapse list-unstyled sidebar-section depth1 ">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./Electrostatics.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">19</span>&nbsp; <span class="chapter-title">Electrostatics</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./Gravity.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">20</span>&nbsp; <span class="chapter-title">Gravity</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-7" role="navigation" aria-expanded="false">
+ <span class="menu-text">Thermal Physics</span></a>
+          <a class="sidebar-item-toggle text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-7" role="navigation" aria-expanded="false" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-7" class="collapse list-unstyled sidebar-section depth1 ">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./GasLaws.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">21</span>&nbsp; <span class="chapter-title">Gas Laws</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./ThermalPhysics.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">22</span>&nbsp; <span class="chapter-title">Thermal Physics</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-8" role="navigation" aria-expanded="false">
+ <span class="menu-text">Waves &amp; Optics</span></a>
+          <a class="sidebar-item-toggle text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-8" role="navigation" aria-expanded="false" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-8" class="collapse list-unstyled sidebar-section depth1 ">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./VibrationsWaves.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">23</span>&nbsp; <span class="chapter-title">Vibrations and Waves</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./optics.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">24</span>&nbsp; <span class="chapter-title">Optics</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-9" role="navigation" aria-expanded="false">
+ <span class="menu-text">Nuclear &amp; Quantum</span></a>
+          <a class="sidebar-item-toggle text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-9" role="navigation" aria-expanded="false" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-9" class="collapse list-unstyled sidebar-section depth1 ">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./Quanta.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">25</span>&nbsp; <span class="chapter-title">Quanta</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./NuclearPhysics.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">26</span>&nbsp; <span class="chapter-title">Nuclear Physics</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./Radioactivity.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">27</span>&nbsp; <span class="chapter-title">Radioactivity</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-10" role="navigation" aria-expanded="false">
+ <span class="menu-text">Quick Demonstrations</span></a>
+          <a class="sidebar-item-toggle text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-10" role="navigation" aria-expanded="false" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-10" class="collapse list-unstyled sidebar-section depth1 ">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./QuickDemos.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">28</span>&nbsp; <span class="chapter-title">Quick Demonstrations</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./references.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">References</span></a>
+  </div>
+</li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-11" role="navigation" aria-expanded="false">
+ <span class="menu-text">Appendices</span></a>
+          <a class="sidebar-item-toggle text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-11" role="navigation" aria-expanded="false" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-11" class="collapse list-unstyled sidebar-section depth1 ">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./MoreResources.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">A</span>&nbsp; <span class="chapter-title">More Resources</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./PictureCredits.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">B</span>&nbsp; <span class="chapter-title">Picture credits</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+    </ul>
+    </div>
+</nav>
+<div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" class="toc-active">
+    <h2 id="toc-title">On this page</h2>
+   
+  <ul>
+  <li><a href="#miscellaneous-mechanics" id="toc-miscellaneous-mechanics" class="nav-link active" data-scroll-target="#miscellaneous-mechanics"><span class="header-section-number">14.0.1</span> MISCELLANEOUS MECHANICS</a></li>
+  <li><a href="#basic-theory" id="toc-basic-theory" class="nav-link" data-scroll-target="#basic-theory"><span class="header-section-number">14.1</span> Basic Theory</a>
+  <ul class="collapse">
+  <li><a href="#scalars-and-vectors" id="toc-scalars-and-vectors" class="nav-link" data-scroll-target="#scalars-and-vectors"><span class="header-section-number">14.1.1</span> Scalars and Vectors</a></li>
+  <li><a href="#displacement-velocity-and-acceleration" id="toc-displacement-velocity-and-acceleration" class="nav-link" data-scroll-target="#displacement-velocity-and-acceleration"><span class="header-section-number">14.1.2</span> Displacement, Velocity, and Acceleration</a></li>
+  <li><a href="#equations-of-motion-constant-acceleration" id="toc-equations-of-motion-constant-acceleration" class="nav-link" data-scroll-target="#equations-of-motion-constant-acceleration"><span class="header-section-number">14.1.3</span> Equations of Motion (Constant Acceleration)</a></li>
+  <li><a href="#forces-and-newtons-laws" id="toc-forces-and-newtons-laws" class="nav-link" data-scroll-target="#forces-and-newtons-laws"><span class="header-section-number">14.1.4</span> Forces and Newton’s Laws</a></li>
+  <li><a href="#work-energy-and-power" id="toc-work-energy-and-power" class="nav-link" data-scroll-target="#work-energy-and-power"><span class="header-section-number">14.1.5</span> Work, Energy, and Power</a></li>
+  <li><a href="#conservation-of-energy" id="toc-conservation-of-energy" class="nav-link" data-scroll-target="#conservation-of-energy"><span class="header-section-number">14.1.6</span> Conservation of Energy</a></li>
+  <li><a href="#momentum-and-impulse" id="toc-momentum-and-impulse" class="nav-link" data-scroll-target="#momentum-and-impulse"><span class="header-section-number">14.1.7</span> Momentum and Impulse</a></li>
+  <li><a href="#circular-motion" id="toc-circular-motion" class="nav-link" data-scroll-target="#circular-motion"><span class="header-section-number">14.1.8</span> Circular Motion</a></li>
+  <li><a href="#friction" id="toc-friction" class="nav-link" data-scroll-target="#friction"><span class="header-section-number">14.1.9</span> Friction</a></li>
+  <li><a href="#elasticity-and-hookes-law" id="toc-elasticity-and-hookes-law" class="nav-link" data-scroll-target="#elasticity-and-hookes-law"><span class="header-section-number">14.1.10</span> Elasticity and Hooke’s Law</a></li>
+  <li><a href="#moments-and-equilibrium" id="toc-moments-and-equilibrium" class="nav-link" data-scroll-target="#moments-and-equilibrium"><span class="header-section-number">14.1.11</span> Moments and Equilibrium</a></li>
+  <li><a href="#simple-harmonic-motion-shm" id="toc-simple-harmonic-motion-shm" class="nav-link" data-scroll-target="#simple-harmonic-motion-shm"><span class="header-section-number">14.1.12</span> Simple Harmonic Motion (SHM)</a></li>
+  <li><a href="#summary-table" id="toc-summary-table" class="nav-link" data-scroll-target="#summary-table"><span class="header-section-number">14.1.13</span> Summary Table</a></li>
+  </ul></li>
+  <li><a href="#stories-to-enrich" id="toc-stories-to-enrich" class="nav-link" data-scroll-target="#stories-to-enrich"><span class="header-section-number">14.2</span> Stories to enrich</a>
+  <ul class="collapse">
+  <li><a href="#why-cats-land-on-their-feet" id="toc-why-cats-land-on-their-feet" class="nav-link" data-scroll-target="#why-cats-land-on-their-feet"><span class="header-section-number">14.2.1</span> Why cats land on their feet</a></li>
+  <li><a href="#murphys-law-and-the-tumbling-toast" id="toc-murphys-law-and-the-tumbling-toast" class="nav-link" data-scroll-target="#murphys-law-and-the-tumbling-toast"><span class="header-section-number">14.2.2</span> Murphy’s Law and the tumbling toast</a></li>
+  <li><a href="#the-wobbly-table-theorem" id="toc-the-wobbly-table-theorem" class="nav-link" data-scroll-target="#the-wobbly-table-theorem"><span class="header-section-number">14.2.3</span> The wobbly table theorem</a></li>
+  <li><a href="#yo-yo-satellites" id="toc-yo-yo-satellites" class="nav-link" data-scroll-target="#yo-yo-satellites"><span class="header-section-number">14.2.4</span> Yo-yo satellites</a></li>
+  <li><a href="#why-there-are-no-giants" id="toc-why-there-are-no-giants" class="nav-link" data-scroll-target="#why-there-are-no-giants"><span class="header-section-number">14.2.5</span> Why there are no giants</a></li>
+  <li><a href="#a-mouse-down-a-mine-shaft" id="toc-a-mouse-down-a-mine-shaft" class="nav-link" data-scroll-target="#a-mouse-down-a-mine-shaft"><span class="header-section-number">14.2.6</span> A mouse down a mine shaft</a></li>
+  </ul></li>
+  <li><a href="#practical-work-and-demos" id="toc-practical-work-and-demos" class="nav-link" data-scroll-target="#practical-work-and-demos"><span class="header-section-number">14.3</span> Practical work and Demos</a>
+  <ul class="collapse">
+  <li><a href="#inflating-marshmallows" id="toc-inflating-marshmallows" class="nav-link" data-scroll-target="#inflating-marshmallows"><span class="header-section-number">14.3.1</span> Inflating marshmallows</a></li>
+  <li><a href="#a-marble-off-the-edge-of-the-bench" id="toc-a-marble-off-the-edge-of-the-bench" class="nav-link" data-scroll-target="#a-marble-off-the-edge-of-the-bench"><span class="header-section-number">14.3.2</span> A marble off the edge of the bench</a></li>
+  <li><a href="#which-coin-lands-first" id="toc-which-coin-lands-first" class="nav-link" data-scroll-target="#which-coin-lands-first"><span class="header-section-number">14.3.3</span> Which coin lands first?</a></li>
+  <li><a href="#burn-swing-cut-predicting-a-landing-spot" id="toc-burn-swing-cut-predicting-a-landing-spot" class="nav-link" data-scroll-target="#burn-swing-cut-predicting-a-landing-spot"><span class="header-section-number">14.3.4</span> Burn, swing, cut: predicting a landing spot</a></li>
+  <li><a href="#two-cans-that-look-the-same" id="toc-two-cans-that-look-the-same" class="nav-link" data-scroll-target="#two-cans-that-look-the-same"><span class="header-section-number">14.3.5</span> Two cans that look the same</a></li>
+  <li><a href="#the-weary-roller" id="toc-the-weary-roller" class="nav-link" data-scroll-target="#the-weary-roller"><span class="header-section-number">14.3.6</span> The weary roller</a></li>
+  <li><a href="#the-falling-chimney" id="toc-the-falling-chimney" class="nav-link" data-scroll-target="#the-falling-chimney"><span class="header-section-number">14.3.7</span> The falling chimney</a></li>
+  <li><a href="#a-ring-caught-by-a-falling-chain" id="toc-a-ring-caught-by-a-falling-chain" class="nav-link" data-scroll-target="#a-ring-caught-by-a-falling-chain"><span class="header-section-number">14.3.8</span> A ring caught by a falling chain</a></li>
+  <li><a href="#the-gee-haw-whammy-diddle" id="toc-the-gee-haw-whammy-diddle" class="nav-link" data-scroll-target="#the-gee-haw-whammy-diddle"><span class="header-section-number">14.3.9</span> The gee-haw whammy-diddle</a></li>
+  <li><a href="#scaling-up-paper-aeroplanes" id="toc-scaling-up-paper-aeroplanes" class="nav-link" data-scroll-target="#scaling-up-paper-aeroplanes"><span class="header-section-number">14.3.10</span> Scaling up paper aeroplanes</a></li>
+  <li><a href="#a-water-jet-through-rings" id="toc-a-water-jet-through-rings" class="nav-link" data-scroll-target="#a-water-jet-through-rings"><span class="header-section-number">14.3.11</span> A water jet through rings</a></li>
+  </ul></li>
+  </ul>
+<div class="toc-actions"><ul><li><a href="https://github.com/jrowing/PhysicsTeachingSourcebook/edit/main/MiscMechanics.qmd" class="toc-action"><i class="bi bi-github"></i>Edit this page</a></li><li><a href="https://github.com/jrowing/PhysicsTeachingSourcebook/issues/new" class="toc-action"><i class="bi empty"></i>Report an issue</a></li></ul></div></nav>
+    </div>
+<!-- main -->
+<main class="content page-columns page-full" id="quarto-document-content">
+
+<header id="title-block-header" class="quarto-title-block default"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./ForcesNewton.html">Mechanics</a></li><li class="breadcrumb-item"><a href="./MiscMechanics.html"><span class="chapter-number">14</span>&nbsp; <span class="chapter-title">Miscellaneous Mechanics</span></a></li></ol></nav>
+<div class="quarto-title">
+<h1 class="title"><span class="chapter-number">14</span>&nbsp; <span class="chapter-title">Miscellaneous Mechanics</span></h1>
+</div>
+
+
+
+<div class="quarto-title-meta">
+
+    
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<section id="miscellaneous-mechanics" class="level3" data-number="14.0.1">
+<h3 data-number="14.0.1" class="anchored" data-anchor-id="miscellaneous-mechanics"><span class="header-section-number">14.0.1</span> MISCELLANEOUS MECHANICS</h3>
+</section>
+<section id="basic-theory" class="level2" data-number="14.1">
+<h2 data-number="14.1" class="anchored" data-anchor-id="basic-theory"><span class="header-section-number">14.1</span> Basic Theory</h2>
+<section id="scalars-and-vectors" class="level3" data-number="14.1.1">
+<h3 data-number="14.1.1" class="anchored" data-anchor-id="scalars-and-vectors"><span class="header-section-number">14.1.1</span> Scalars and Vectors</h3>
+<ul>
+<li><strong>Scalars</strong> have size only: speed, mass, time, energy.</li>
+<li><strong>Vectors</strong> have size and direction: displacement, velocity, acceleration, force.</li>
+</ul>
+</section>
+<section id="displacement-velocity-and-acceleration" class="level3" data-number="14.1.2">
+<h3 data-number="14.1.2" class="anchored" data-anchor-id="displacement-velocity-and-acceleration"><span class="header-section-number">14.1.2</span> Displacement, Velocity, and Acceleration</h3>
+<ul>
+<li><strong>Displacement</strong> <span class="math inline">\(\vec{s}\)</span> is the straight-line distance from start to finish, in a particular direction.</li>
+<li><strong>Velocity</strong> is the rate of change of displacement, <span class="math inline">\(\vec{v} = d\vec{s}/dt\)</span>.</li>
+<li><strong>Acceleration</strong> is the rate of change of velocity, <span class="math inline">\(\vec{a} = d\vec{v}/dt\)</span>.</li>
+</ul>
+</section>
+<section id="equations-of-motion-constant-acceleration" class="level3" data-number="14.1.3">
+<h3 data-number="14.1.3" class="anchored" data-anchor-id="equations-of-motion-constant-acceleration"><span class="header-section-number">14.1.3</span> Equations of Motion (Constant Acceleration)</h3>
+<p>For constant acceleration in a straight line: <span class="math display">\[
+v = u + at
+\]</span> <span class="math display">\[
+s = ut + \frac{1}{2}at^2
+\]</span> <span class="math display">\[
+v^2 = u^2 + 2as
+\]</span></p>
+<p>where <span class="math inline">\(u\)</span> is the initial velocity, <span class="math inline">\(v\)</span> the final velocity, <span class="math inline">\(a\)</span> the acceleration, <span class="math inline">\(t\)</span> the time and <span class="math inline">\(s\)</span> the displacement.</p>
+</section>
+<section id="forces-and-newtons-laws" class="level3" data-number="14.1.4">
+<h3 data-number="14.1.4" class="anchored" data-anchor-id="forces-and-newtons-laws"><span class="header-section-number">14.1.4</span> Forces and Newton’s Laws</h3>
+<ul>
+<li><strong>First law:</strong> an object stays at rest or keeps moving at a constant velocity unless a resultant force acts on it.</li>
+<li><strong>Second law:</strong> <span class="math inline">\(F = ma\)</span>.</li>
+<li><strong>Third law:</strong> if A pushes on B, B pushes back on A with an equal and opposite force.</li>
+</ul>
+</section>
+<section id="work-energy-and-power" class="level3" data-number="14.1.5">
+<h3 data-number="14.1.5" class="anchored" data-anchor-id="work-energy-and-power"><span class="header-section-number">14.1.5</span> Work, Energy, and Power</h3>
+<ul>
+<li><strong>Work done:</strong> <span class="math inline">\(W = Fs\cos\theta\)</span></li>
+<li><strong>Kinetic energy:</strong> <span class="math inline">\(E_k = \tfrac{1}{2} m v^2\)</span></li>
+<li><strong>Gravitational potential energy:</strong> <span class="math inline">\(\Delta E_p = mg\Delta h\)</span></li>
+<li><strong>Power:</strong> <span class="math inline">\(P = W/t\)</span></li>
+</ul>
+</section>
+<section id="conservation-of-energy" class="level3" data-number="14.1.6">
+<h3 data-number="14.1.6" class="anchored" data-anchor-id="conservation-of-energy"><span class="header-section-number">14.1.6</span> Conservation of Energy</h3>
+<ul>
+<li>If no energy is lost to friction or air resistance, kinetic plus potential energy stays constant: <span class="math display">\[
+E_{k1} + E_{p1} = E_{k2} + E_{p2}
+\]</span></li>
+</ul>
+</section>
+<section id="momentum-and-impulse" class="level3" data-number="14.1.7">
+<h3 data-number="14.1.7" class="anchored" data-anchor-id="momentum-and-impulse"><span class="header-section-number">14.1.7</span> Momentum and Impulse</h3>
+<ul>
+<li>Momentum: <span class="math inline">\(p = mv\)</span></li>
+<li>Impulse: <span class="math inline">\(F \Delta t = \Delta p\)</span></li>
+</ul>
+</section>
+<section id="circular-motion" class="level3" data-number="14.1.8">
+<h3 data-number="14.1.8" class="anchored" data-anchor-id="circular-motion"><span class="header-section-number">14.1.8</span> Circular Motion</h3>
+<ul>
+<li>Centripetal acceleration: <span class="math inline">\(a = v^2/r\)</span></li>
+<li>Centripetal force: <span class="math inline">\(F = mv^2/r\)</span></li>
+</ul>
+</section>
+<section id="friction" class="level3" data-number="14.1.9">
+<h3 data-number="14.1.9" class="anchored" data-anchor-id="friction"><span class="header-section-number">14.1.9</span> Friction</h3>
+<ul>
+<li>Friction opposes sliding between surfaces.</li>
+<li>Static friction can rise up to a maximum of <span class="math inline">\(F_{\text{max}} = \mu_s N\)</span>.</li>
+<li>Once sliding, <span class="math inline">\(F = \mu_k N\)</span>.</li>
+<li>Here <span class="math inline">\(N\)</span> is the normal contact force and <span class="math inline">\(\mu_s\)</span>, <span class="math inline">\(\mu_k\)</span> are the coefficients of static and kinetic friction.</li>
+</ul>
+</section>
+<section id="elasticity-and-hookes-law" class="level3" data-number="14.1.10">
+<h3 data-number="14.1.10" class="anchored" data-anchor-id="elasticity-and-hookes-law"><span class="header-section-number">14.1.10</span> Elasticity and Hooke’s Law</h3>
+<ul>
+<li>Hooke’s law: up to the limit of proportionality, the force on a spring is proportional to its extension, <span class="math inline">\(F = kx\)</span>, where <span class="math inline">\(k\)</span> is the spring constant.</li>
+</ul>
+</section>
+<section id="moments-and-equilibrium" class="level3" data-number="14.1.11">
+<h3 data-number="14.1.11" class="anchored" data-anchor-id="moments-and-equilibrium"><span class="header-section-number">14.1.11</span> Moments and Equilibrium</h3>
+<ul>
+<li><p>The moment of a force is <span class="math inline">\(M = Fd\)</span>, where <span class="math inline">\(d\)</span> is the perpendicular distance from the pivot to the line of action of the force.</p></li>
+<li><p>In equilibrium:</p>
+<ul>
+<li>the resultant force is zero</li>
+<li>the resultant moment about any point is zero</li>
+</ul></li>
+</ul>
+</section>
+<section id="simple-harmonic-motion-shm" class="level3" data-number="14.1.12">
+<h3 data-number="14.1.12" class="anchored" data-anchor-id="simple-harmonic-motion-shm"><span class="header-section-number">14.1.12</span> Simple Harmonic Motion (SHM)</h3>
+<ul>
+<li>In simple harmonic motion the displacement varies sinusoidally: <span class="math display">\[
+x = A \cos(\omega t + \phi)
+\]</span> with <span class="math inline">\(\omega = 2\pi f\)</span>, and for a mass on a spring <span class="math inline">\(\omega = \sqrt{k/m}\)</span>.</li>
+</ul>
+</section>
+<section id="summary-table" class="level3" data-number="14.1.13">
+<h3 data-number="14.1.13" class="anchored" data-anchor-id="summary-table"><span class="header-section-number">14.1.13</span> Summary Table</h3>
+<table class="table">
+<thead>
+<tr class="header">
+<th>Concept</th>
+<th>Formula</th>
+<th>Notes</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Velocity</td>
+<td><span class="math inline">\(v = \frac{ds}{dt}\)</span></td>
+<td>Vector</td>
+</tr>
+<tr class="even">
+<td>Acceleration</td>
+<td><span class="math inline">\(a = \frac{dv}{dt}\)</span></td>
+<td>Vector</td>
+</tr>
+<tr class="odd">
+<td>Newton’s Second Law</td>
+<td><span class="math inline">\(F = ma\)</span></td>
+<td></td>
+</tr>
+<tr class="even">
+<td>Work</td>
+<td><span class="math inline">\(W = F d \cos \theta\)</span></td>
+<td></td>
+</tr>
+<tr class="odd">
+<td>Kinetic Energy</td>
+<td><span class="math inline">\(KE = \frac{1}{2} m v^2\)</span></td>
+<td></td>
+</tr>
+<tr class="even">
+<td>Potential Energy</td>
+<td><span class="math inline">\(PE = mgh\)</span></td>
+<td></td>
+</tr>
+<tr class="odd">
+<td>Momentum</td>
+<td><span class="math inline">\(p = mv\)</span></td>
+<td></td>
+</tr>
+<tr class="even">
+<td>Impulse</td>
+<td><span class="math inline">\(J = F \Delta t\)</span></td>
+<td></td>
+</tr>
+<tr class="odd">
+<td>Centripetal Force</td>
+<td><span class="math inline">\(F_c = \frac{mv^2}{r}\)</span></td>
+<td></td>
+</tr>
+<tr class="even">
+<td>Friction</td>
+<td><span class="math inline">\(F = \mu N\)</span></td>
+<td></td>
+</tr>
+<tr class="odd">
+<td>Hooke’s Law</td>
+<td><span class="math inline">\(F = k x\)</span></td>
+<td></td>
+</tr>
+<tr class="even">
+<td>Moment (Torque)</td>
+<td><span class="math inline">\(\tau = F d\)</span></td>
+<td></td>
+</tr>
+<tr class="odd">
+<td>SHM</td>
+<td><span class="math inline">\(x = A \cos(\omega t + \phi)\)</span></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<p>For a fuller treatment, see Paul Peter Urone and Roger Hinrichs, <a href="https://openstax.org/details/books/college-physics-2e"><em>College Physics 2e</em></a> (OpenStax, 2022), chapters 2 to 9.</p>
+</section>
+</section>
+<section id="stories-to-enrich" class="level2 page-columns page-full" data-number="14.2">
+<h2 data-number="14.2" class="anchored" data-anchor-id="stories-to-enrich"><span class="header-section-number">14.2</span> Stories to enrich</h2>
+<section id="why-cats-land-on-their-feet" class="level3 page-columns page-full" data-number="14.2.1">
+<h3 data-number="14.2.1" class="anchored" data-anchor-id="why-cats-land-on-their-feet"><span class="header-section-number">14.2.1</span> Why cats land on their feet</h3>
+
+<div class="no-row-height column-margin column-container page-columns page-full"><div class="demo-margin beside-h3 page-columns page-full">
+<div class="margin-references">
+<p>Brock, Richard. 2019. <a href="https://spark.iop.org/sites/default/files/media/documents/IOP%20Stories%20from%20Physics%20forces-motion%5Bweb%5D_0.pdf"><span>“Stories from Physics 2: Forces and Motion.”</span></a> Institute of Physics.<span class="citation" data-cites="brock_forces" hidden=""></span></p>
+</div>
+</div><div class="quarto-figure quarto-figure-center page-columns page-full">
+<figure class="figure page-columns page-full">
+<p><img src="images/stories/falling-cat.jpg" class="story-picture img-fluid figure-img"></p>
+<figcaption class="margin-caption">Étienne-Jules Marey’s falling cat, 1894. <em>Étienne-Jules Marey, public domain.</em></figcaption>
+</figure>
+</div></div>
+<p>How does a falling cat turn itself the right way up when it has nothing to push against? Angular momentum should be conserved, so it seems impossible. James Clerk Maxwell was interested enough to drop cats at Cambridge to find out, and in 1894 Étienne-Jules Marey settled the matter with a sequence of high-speed photographs of a falling cat.</p>
+<p>The answer, later modelled by Stanford physicists as two cylinders joined at the waist, is that the cat twists its front and back halves in opposite directions. One half rotates a lot while the other rotates a little the other way, so the total angular momentum stays at zero and the cat still ends up the right way up.</p>
+<p><em>Sources:</em> <span class="citation" data-cites="brock_forces">(<a href="references.html#ref-brock_forces" role="doc-biblioref">Brock 2019</a>)</span></p>
+</section>
+<section id="murphys-law-and-the-tumbling-toast" class="level3 page-columns page-full" data-number="14.2.2">
+<h3 data-number="14.2.2" class="anchored" data-anchor-id="murphys-law-and-the-tumbling-toast"><span class="header-section-number">14.2.2</span> Murphy’s Law and the tumbling toast</h3>
+
+<div class="no-row-height column-margin column-container page-columns page-full"><div class="demo-margin beside-h3 page-columns page-full">
+<div class="margin-references">
+<p>Matthews, R. A. J. 1995. <a href="https://doi.org/10.1088/0143-0807/16/4/005"><span>“Tumbling Toast, Murphy’s Law and the Fundamental Constants.”</span></a> <em>European Journal of Physics</em> 16: 172–76.<span class="citation" data-cites="matthews1995" hidden=""></span></p>
+</div>
+</div><div class="quarto-figure quarto-figure-center page-columns page-full">
+<figure class="figure page-columns page-full">
+<p><img src="images/stories/buttered-toast.jpg" class="story-picture img-fluid figure-img"></p>
+<figcaption class="margin-caption">Buttered toast, butter side up for once. <em>Gannu03, CC BY-SA 3.0.</em></figcaption>
+</figure>
+</div></div>
+<p>In 1995 the physicist Robert Matthews published a serious paper in the <em>European Journal of Physics</em> asking why toast always seems to land butter-side down. It isn’t the butter. A slice sliding off a table starts to rotate as it tips over the edge, and from a typical table height it only has time to make about half a turn before it hits the floor.</p>
+<p>Matthews showed that the table would need to be around 3 m high for the toast to complete a full turn, and argued, tongue only slightly in cheek, that the height of tables is set by the height of humans, which is in turn set by the fundamental constants. His advice for saving breakfast: give the falling toast a smart forward swipe so it leaves the table before it can rotate. The paper won him an Ig Nobel Prize in 1996.</p>
+<p><em>Sources:</em> <span class="citation" data-cites="matthews1995">(<a href="references.html#ref-matthews1995" role="doc-biblioref">Matthews 1995</a>)</span></p>
+</section>
+<section id="the-wobbly-table-theorem" class="level3 page-columns page-full" data-number="14.2.3">
+<h3 data-number="14.2.3" class="anchored" data-anchor-id="the-wobbly-table-theorem"><span class="header-section-number">14.2.3</span> The wobbly table theorem</h3>
+
+<div class="no-row-height column-margin column-container page-columns page-full"><div class="demo-margin beside-h3 page-columns page-full">
+<div class="margin-references">
+<p>Brock, Richard. 2019. <a href="https://spark.iop.org/sites/default/files/media/documents/IOP%20Stories%20from%20Physics%20forces-motion%5Bweb%5D_0.pdf"><span>“Stories from Physics 2: Forces and Motion.”</span></a> Institute of Physics.<span class="citation" data-cites="brock_forces" hidden=""></span></p>
+</div>
+</div></div><p>André Martin, a theoretical physicist at CERN, was fed up with wobbly tables in the CERN cafeteria. Rather than fold a beer mat, he proved that a square table with equal legs on uneven (but continuous) ground can always be made stable just by rotating it, and that you never need to turn it by more than 90°.</p>
+<p>It’s an excellent story to tell the next time a student’s desk rocks, and a reminder that a lot of good physics starts with someone being mildly annoyed.</p>
+<p><em>Sources:</em> <span class="citation" data-cites="brock_forces">(<a href="references.html#ref-brock_forces" role="doc-biblioref">Brock 2019</a>)</span></p>
+</section>
+<section id="yo-yo-satellites" class="level3 page-columns page-full" data-number="14.2.4">
+<h3 data-number="14.2.4" class="anchored" data-anchor-id="yo-yo-satellites"><span class="header-section-number">14.2.4</span> Yo-yo satellites</h3>
+
+<div class="no-row-height column-margin column-container page-columns page-full"><div class="demo-margin beside-h3 page-columns page-full">
+<div class="margin-references">
+<p>Brock, Richard. 2019. <a href="https://spark.iop.org/sites/default/files/media/documents/IOP%20Stories%20from%20Physics%20forces-motion%5Bweb%5D_0.pdf"><span>“Stories from Physics 2: Forces and Motion.”</span></a> Institute of Physics.<span class="citation" data-cites="brock_forces" hidden=""></span></p>
+</div>
+</div><div class="quarto-figure quarto-figure-center page-columns page-full">
+<figure class="figure page-columns page-full">
+<p><img src="images/stories/mars-polar-lander.jpg" class="story-picture img-fluid figure-img" style="width:81.0%"></p>
+<figcaption class="margin-caption">An artist’s impression of Mars Polar Lander. <em>NASA/JPL, public domain.</em></figcaption>
+</figure>
+</div></div>
+<p>Spinning a satellite gives it gyroscopic stability against knocks, but at some point you usually want the spin to stop. The neat solution is a “yo-yo de-spin”: two masses on cables are wrapped around the spacecraft and then released. As they unwind and swing outwards they carry away most of the angular momentum, and then the cables are cut loose.</p>
+<p>The technique has been used since the 1950s, including on NASA’s Mars Polar Lander in 1999 and the Mars Exploration Rovers in 2003. It’s the spinning skater pulling her arms out, with the arms then thrown away.</p>
+<p><em>Sources:</em> <span class="citation" data-cites="brock_forces">(<a href="references.html#ref-brock_forces" role="doc-biblioref">Brock 2019</a>)</span></p>
+</section>
+<section id="why-there-are-no-giants" class="level3 page-columns page-full" data-number="14.2.5">
+<h3 data-number="14.2.5" class="anchored" data-anchor-id="why-there-are-no-giants"><span class="header-section-number">14.2.5</span> Why there are no giants</h3>
+
+<div class="no-row-height column-margin column-container page-columns page-full"><div class="demo-margin beside-h3 page-columns page-full">
+<div class="margin-references">
+<p>Galilei, Galileo. 1638. <em>Discorsi e Dimostrazioni Matematiche Intorno a Due Nuove Scienze</em>. Elzevir, Leiden.<span class="citation" data-cites="galileo1638" hidden=""></span></p>
+</div>
+</div></div><p>In <em>Two New Sciences</em> (1638), written while he was under house arrest, Galileo asked why animals and buildings can’t simply be scaled up. If you make a creature twice as tall, keeping its shape, its weight goes up eight times but the cross-section of its bones only four times. Each square centimetre of bone has to carry twice the load. Scale it up enough and the bones snap under the creature’s own weight.</p>
+<div class="quarto-figure quarto-figure-center page-columns page-full">
+<figure class="figure page-columns page-full">
+<p><img src="images/stories/galileo-bones.jpg" class="story-picture in-text img-fluid figure-img" style="width:39.0%"></p>
+<figcaption class="margin-caption">Galileo’s drawing of a small bone and a scaled-up one strong enough to do the same job. <em>History of Science Collections, University of Oklahoma Libraries, CC BY-SA 3.0.</em></figcaption>
+</figure>
+</div>
+<p>Galileo drew a bone from a large animal next to a small one, showing that the bigger animal’s bones have to be disproportionately thick. It is why elephants have pillar-like legs while gazelles have spindly ones, and why giant insects in films are physically impossible.</p>
+<p><em>Sources:</em> <span class="citation" data-cites="galileo1638">(<a href="references.html#ref-galileo1638" role="doc-biblioref">Galilei 1638</a>)</span></p>
+</section>
+<section id="a-mouse-down-a-mine-shaft" class="level3 page-columns page-full" data-number="14.2.6">
+<h3 data-number="14.2.6" class="anchored" data-anchor-id="a-mouse-down-a-mine-shaft"><span class="header-section-number">14.2.6</span> A mouse down a mine shaft</h3>
+
+<div class="no-row-height column-margin column-container page-columns page-full"><div class="demo-margin beside-h3 page-columns page-full">
+<div class="margin-references">
+<p>Haldane, J. B. S. 1926. <a href="https://www.cs.utexas.edu/~witchel/380L/papers/right-size.html"><span>“On Being the Right Size.”</span></a><span class="citation" data-cites="haldane1926" hidden=""></span></p>
+</div>
+</div><div class="quarto-figure quarto-figure-center page-columns page-full">
+<figure class="figure page-columns page-full">
+<p><img src="images/stories/mine-shaft.jpg" class="story-picture img-fluid figure-img"></p>
+<figcaption class="margin-caption">The winding tower of a coal mine in Upper Silesia, with a long way to fall underneath it. <em>Aleksander Siermontowski, public domain.</em></figcaption>
+</figure>
+</div></div>
+<p>In 1926 the biologist J. B. S. Haldane wrote a famous essay, “On Being the Right Size”. In it he pointed out that you can drop a mouse down a thousand-yard mine shaft and, on arriving at the bottom, it gets a slight shock and walks away. A rat would probably be killed, a man killed, and a horse “splashes”.</p>
+<p>The reason is scaling again. Air resistance depends on surface area, but weight depends on volume. A small animal has a lot of surface for its weight, so its terminal velocity is low; a large one has much less, so it hits the ground far harder. (Please don’t test this on a mouse.)</p>
+<p><em>Sources:</em> <span class="citation" data-cites="haldane1926">(<a href="references.html#ref-haldane1926" role="doc-biblioref">Haldane 1926</a>)</span></p>
+<p><em>Several of these stories are retold from Richard Brock’s <a href="https://spark.iop.org/stories-physics">Stories from Physics</a> booklets for the Institute of Physics, which are well worth reading in full.</em></p>
+</section>
+</section>
+<section id="practical-work-and-demos" class="level2 page-columns page-full" data-number="14.3">
+<h2 data-number="14.3" class="anchored" data-anchor-id="practical-work-and-demos"><span class="header-section-number">14.3</span> Practical work and Demos</h2>
+<section id="strength" class="level4 page-columns page-full">
+<h4 class="anchored" data-anchor-id="strength">Strength</h4>
+
+<div class="no-row-height column-margin column-container page-columns page-full"><div class="demo-margin beside-h4 page-columns page-full">
+<div class="equipment-box">
+<p><strong>Equipment:</strong> Bathroom scales.</p>
+<p>KS3 <span class="ks-dots">●●●●○</span> KS4 <span class="ks-dots">●○○○○</span> KS5 <span class="ks-dots">●○○○○</span></p>
+</div>
+<div class="margin-references">
+<p><em>Adapted from</em> Gibbs, Keith. 1999. <em>The Resourceful Physics Teacher</em>. Institute of Physics Publishing.<span class="citation" data-cites="gibbs1999" hidden=""></span></p>
+</div>
+</div></div><p>How hard can you squeeze? Hold a set of bathroom scales upright between your palms and press them together as hard as you can, keeping the scales off the floor and not leaning on anything. The reading (in kilograms, so multiply by about 10 for newtons) is a rough measure of grip strength. Compare left-handed and right-handed squeezes, or pushing versus pulling with a pair of scales and a towel handle.</p>
+</section>
+<section id="a-rod-twisting-on-two-threads" class="level4 page-columns page-full">
+<h4 class="anchored" data-anchor-id="a-rod-twisting-on-two-threads">A rod twisting on two threads</h4>
+
+<div class="no-row-height column-margin column-container page-columns page-full"><div class="demo-margin beside-h4 page-columns page-full">
+<div class="equipment-box">
+<p><strong>Equipment:</strong> Two retort stands; Thread; Metal rod; Stop clock; Ruler.</p>
+<p>KS3 <span class="ks-dots">●○○○○</span> KS4 <span class="ks-dots">●○○○○</span> KS5 <span class="ks-dots">●●●●●</span></p>
+</div>
+<div class="margin-references">
+<p><em>Adapted from</em> Gibbs, Keith. 1999. <em>The Resourceful Physics Teacher</em>. Institute of Physics Publishing.<span class="citation" data-cites="gibbs1999" hidden=""></span></p>
+</div>
+</div></div><p>Hang a metal rod horizontally on two vertical threads, one near each end. Twist it a little about a vertical axis through its centre and let go: it oscillates back and forth in a horizontal plane. It’s a satisfying A-level investigation because there are two lengths to vary: how long the threads are, and how far apart they are. Students can find the relationship between each and the period, and then try to justify it.</p>
+</section>
+<section id="sycamore-seed-propeller" class="level4 page-columns page-full">
+<h4 class="anchored" data-anchor-id="sycamore-seed-propeller">Sycamore seed propeller</h4>
+
+<div class="no-row-height column-margin column-container page-columns page-full"><div class="demo-margin beside-h4 page-columns page-full">
+<div class="margin-references">
+<p><em>Adapted from</em> Gibbs, Keith. 1999. <em>The Resourceful Physics Teacher</em>. Institute of Physics Publishing.<span class="citation" data-cites="gibbs1999" hidden=""></span></p>
+</div>
+</div></div><p>A plastic propeller on a short stick. It shows how a propeller works very well: spin it the right way between your palms and it flies across the lab.</p>
+</section>
+<section id="unrolling-a-carpet---whiplash" class="level4 page-columns page-full">
+<h4 class="anchored" data-anchor-id="unrolling-a-carpet---whiplash">Unrolling a carpet - whiplash</h4>
+
+<div class="no-row-height column-margin column-container page-columns page-full"><div class="demo-margin beside-h4 page-columns page-full">
+<div class="margin-references">
+<p><em>Adapted from</em> Gibbs, Keith. 1999. <em>The Resourceful Physics Teacher</em>. Institute of Physics Publishing.<span class="citation" data-cites="gibbs1999" hidden=""></span></p>
+</div>
+</div></div><p>Unrolling a roll of carpet sharply gives a whiplash effect. It’s a useful introduction to whiplash injuries in car crashes, and why cars have head rests.</p>
+</section>
+<section id="cotton-reel-tank" class="level4 page-columns page-full">
+<h4 class="anchored" data-anchor-id="cotton-reel-tank">Cotton reel tank</h4>
+
+<div class="no-row-height column-margin column-container page-columns page-full"><div class="demo-margin beside-h4 page-columns page-full">
+<div class="equipment-box">
+<p><strong>Equipment:</strong> Cotton reel; Match sticks (one long one); Rubber band; Lolly stick.</p>
+<p>KS3 <span class="ks-dots">●●●●●</span> KS4 <span class="ks-dots">●○○○○</span> KS5 <span class="ks-dots">●○○○○</span></p>
+</div>
+<div class="margin-references">
+<p><em>Adapted from</em> Gibbs, Keith. 1999. <em>The Resourceful Physics Teacher</em>. Institute of Physics Publishing.<span class="citation" data-cites="gibbs1999" hidden=""></span></p>
+</div>
+</div></div><p>A toy that’s at least a century old. Thread a rubber band through the hole of an old wooden cotton reel; at one end, hold it with a short piece of matchstick taped down; at the other, pass it through a thin slice of candle and then loop it round a longer matchstick. Wind the long matchstick round many times and put the reel down: it crawls slowly along. Notches cut in the rims of the reel give it grip, like caterpillar tracks.</p>
+
+<div class="no-row-height column-margin column-container page-columns page-full"><div class="quarto-figure quarto-figure-center page-columns page-full">
+<figure class="figure page-columns page-full">
+<p><img src="images/cotton-reel-tank.png" class="img-fluid figure-img" alt="A cotton reel with notched rims, an elastic band through the middle held by a short matchstick at one end and a long matchstick at the other, through a slice of candle."></p>
+<figcaption class="margin-caption">A cotton reel tank.</figcaption>
+</figure>
+</div></div><p>Ask students to trace the energy: stored in the twisted band, then kinetic energy of the reel, and finally heating, mostly where the candle slice rubs against the long matchstick. The candle acts as a slippery washer, which is why it’s there.</p>
+</section>
+<section id="how-much-energy-is-in-a-blown-up-balloon" class="level4 page-columns page-full">
+<h4 class="anchored" data-anchor-id="how-much-energy-is-in-a-blown-up-balloon">How much energy is in a blown-up balloon?</h4>
+
+<div class="no-row-height column-margin column-container page-columns page-full"><div class="demo-margin beside-h4 page-columns page-full">
+<div class="equipment-box">
+<p><strong>Equipment:</strong> Balloons; Linear air track etc.</p>
+<p>KS3 <span class="ks-dots">●●●●●</span> KS4 <span class="ks-dots">●●●●●</span> KS5 <span class="ks-dots">●●●●●</span></p>
+</div>
+<div class="margin-references">
+<p><em>Adapted from</em> Gibbs, Keith. 1999. <em>The Resourceful Physics Teacher</em>. Institute of Physics Publishing.<span class="citation" data-cites="gibbs1999" hidden=""></span></p>
+</div>
+</div></div><p>Set this as an estimation problem. Students can attack it in three independent ways: (1) from the pressure inside the balloon and its volume, (2) by fixing the balloon to an air-track glider as a jet and measuring the kinetic energy it gives the glider, and (3) by measuring the work done blowing it up with a pump and a force meter. The answers won’t agree perfectly, which leads to good questions: how much energy is in the stretched rubber, and how much in the compressed gas? When a balloon bursts, where does the energy go?</p>
+</section>
+<section id="viscosity-of-air-with-an-oscillating-table-tennis-ball" class="level4 page-columns page-full">
+<h4 class="anchored" data-anchor-id="viscosity-of-air-with-an-oscillating-table-tennis-ball">Viscosity of air with an oscillating table tennis ball</h4>
+
+<div class="no-row-height column-margin column-container page-columns page-full"><div class="demo-margin beside-h4 page-columns page-full">
+<div class="margin-references">
+<p><em>Adapted from</em> Gibbs, Keith. 1999. <em>The Resourceful Physics Teacher</em>. Institute of Physics Publishing.<span class="citation" data-cites="gibbs1999" hidden=""></span></p>
+</div>
+</div></div><p>Use a table tennis ball on a thread as a pendulum and investigate how quickly the swings die away. It’s a nice way to show the damping effect of air.</p>
+</section>
+<section id="drawing-an-orbit-to-scale" class="level4 page-columns page-full">
+<h4 class="anchored" data-anchor-id="drawing-an-orbit-to-scale">Drawing an orbit to scale</h4>
+
+<div class="no-row-height column-margin column-container page-columns page-full"><div class="demo-margin beside-h4 page-columns page-full">
+<div class="equipment-box">
+<p><strong>Equipment:</strong> String (more than 3.3 m); Chalk or a roll of paper and a pencil; Metre rule.</p>
+<p>KS3 <span class="ks-dots">●○○○○</span> KS4 <span class="ks-dots">●●●●○</span> KS5 <span class="ks-dots">●●●●●</span></p>
+</div>
+<div class="margin-references">
+<p><em>Adapted from</em> Gibbs, Keith. 1999. <em>The Resourceful Physics Teacher</em>. Institute of Physics Publishing.<span class="citation" data-cites="gibbs1999" hidden=""></span></p>
+</div>
+</div></div><p>This turns Newton’s cannonball argument into a measurement. Draw part of a satellite’s orbit to scale on the corridor floor: at a height of 200 km the orbit radius is about 6600 km, so with 1 mm representing 2 km the radius is 3.3 m. Use a 3.3 m length of string as a compass to draw an arc, and draw a tangent to the arc at one point.</p>
+<p>In 120 s, a falling object starting from rest drops <span class="math inline">\(s = \tfrac{1}{2}gt^2\)</span>, about 70 km (taking <span class="math inline">\(g\)</span> as unchanged at that height). On the drawing that’s 35 mm. Find where the arc has fallen 35 mm below the tangent: the distance along the tangent to that point is how far the satellite travels in those 120 s. From that, students can find its speed and the time for one orbit, and compare with the 90 minutes or so for the International Space Station.</p>
+<p>The striking point to draw out is that the only physics that goes into this is the value of <span class="math inline">\(g\)</span>; everything else is geometry.</p>
+</section>
+<section id="a-puzzle-with-two-pulleys" class="level4 page-columns page-full">
+<h4 class="anchored" data-anchor-id="a-puzzle-with-two-pulleys">A puzzle with two pulleys</h4>
+
+<div class="no-row-height column-margin column-container page-columns page-full"><div class="demo-margin beside-h4 page-columns page-full">
+<div class="equipment-box">
+<p><strong>Equipment:</strong> Two single pulleys; Set of slotted masses with three hangers; Thread; Retort stand; Clamp; Nail; TV and video to record the motion for later analysis or three light gates.</p>
+<p>KS3 <span class="ks-dots">●○○○○</span> KS4 <span class="ks-dots">●○○○○</span> KS5 <span class="ks-dots">●●●●●</span></p>
+</div>
+<div class="margin-references">
+<p><em>Adapted from</em> Gibbs, Keith. 1999. <em>The Resourceful Physics Teacher</em>. Institute of Physics Publishing.<span class="citation" data-cites="gibbs1999" hidden=""></span></p>
+</div>
+</div></div><p>Here’s a problem that catches out even good A-level students. Hang a light pulley from a thread that passes over a fixed pulley to a 300 g mass. Over the hanging pulley put a second thread carrying 100 g on one side and 200 g on the other. (Add a little Plasticine to the 300 g to allow for the mass of the hanging pulley.) There seems to be 300 g on each side of the top pulley. What happens when you let go?</p>
+
+<div class="no-row-height column-margin column-container page-columns page-full"><div class="quarto-figure quarto-figure-center page-columns page-full">
+<figure class="figure page-columns page-full">
+<p><img src="images/two-pulleys.png" class="img-fluid figure-img" alt="A 300 g mass on one side of a pulley, and on the other a second pulley carrying 100 g and 200 g."></p>
+<figcaption class="margin-caption">Which way does it go?</figcaption>
+</figure>
+</div></div><p>The 300 g side goes down. Because the 100 g and 200 g are accelerating relative to each other, the tension in their thread is less than you’d expect, and the hanging pulley pulls up on its thread with less than the weight of 300 g. When you demonstrate it, start with the two small masses nearly equal; otherwise everything moves too fast to follow.</p>
+<p><strong>Theory:</strong> as far as the top pulley is concerned, the two masses <span class="math inline">\(m_1\)</span> and <span class="math inline">\(m_2\)</span> on the hanging pulley behave like a single “effective mass” <span class="math inline">\(\dfrac{4m_1m_2}{m_1+m_2}\)</span>, because the tension in their thread is reduced while they accelerate. For 100 g and 200 g that’s about 267 g, so the 300 g side wins, and its acceleration works out at <span class="math display">\[A = \frac{300 - 267}{300 + 267}\,g = \frac{g}{17} \approx 0.58\ \text{m s}^{-2}.\]</span> Writing <span class="math inline">\(F = ma\)</span> for each of the three masses and solving the equations together gives the same answer, and is a good test of careful working.</p>
+</section>
+<section id="boomerang" class="level4 page-columns page-full">
+<h4 class="anchored" data-anchor-id="boomerang">Boomerang</h4>
+
+<div class="no-row-height column-margin column-container page-columns page-full"><div class="demo-margin beside-h4 page-columns page-full">
+<div class="margin-references">
+<p><em>Adapted from</em> Gibbs, Keith. 1999. <em>The Resourceful Physics Teacher</em>. Institute of Physics Publishing.<span class="citation" data-cites="gibbs1999" hidden=""></span></p>
+</div>
+</div><div class="quarto-figure quarto-figure-center page-columns page-full">
+<figure class="figure page-columns page-full">
+<p><img src="images/stories/boomerang.jpg" class="story-picture img-fluid figure-img" style="width:50.0%"></p>
+<figcaption class="margin-caption">A returning boomerang from Australia, in the British Museum. <em>The Trustees of the British Museum, CC BY-SA 4.0.</em></figcaption>
+</figure>
+</div></div>
+<p>Don’t throw a wooden boomerang in the lab, but outside it makes a superb demonstration for talking about air flow. Hold it nearly vertically, with the curved side towards you and the flat side away from you, and throw it with plenty of spin. Make sure there is a lot of clear space, and that everyone is watching it. Polystyrene boomerangs are fine indoors in a hall or gym.</p>
+<section id="yo-yo" class="level5 page-columns page-full">
+<h5 class="anchored" data-anchor-id="yo-yo">Yo Yo</h5>
+
+<div class="no-row-height column-margin column-container page-columns page-full"><div class="demo-margin beside-h5 page-columns page-full">
+<div class="margin-references">
+<p><em>See also</em> University of Washington. n.d. <a href="https://phys-office.phys.washington.edu/lectdemo/catalog.aspx?area=1"><span>“Physics Lecture Demonstrations, Area 1.”</span></a> 1M40.50: Maxwell’s Yo-Yo.<span class="citation" data-cites="uw_demos1" hidden=""></span></p>
+</div>
+</div></div><p>A good example of conservation of angular momentum, and of rotational energy turning into linear motion and back. Analysing it properly is surprisingly complicated.</p>
+</section>
+</section>
+<section id="tops" class="level4 page-columns page-full">
+<h4 class="anchored" data-anchor-id="tops">Tops</h4>
+
+<div class="no-row-height column-margin column-container page-columns page-full"><div class="demo-margin beside-h4 page-columns page-full">
+<div class="margin-references">
+<p><em>See also</em> University of Washington. n.d. <a href="https://phys-office.phys.washington.edu/lectdemo/catalog.aspx?area=1"><span>“Physics Lecture Demonstrations, Area 1.”</span></a> 1Q60.30: Tippy Top.<span class="citation" data-cites="uw_demos1" hidden=""></span></p>
+</div>
+</div></div><p>These are just rather nice. Use them for rotation or energy transfers; some play a tune, and some turn themselves upside down. Explaining the tippe top should start a good discussion.</p>
+</section>
+<section id="party-popper" class="level4 page-columns page-full">
+<h4 class="anchored" data-anchor-id="party-popper">Party popper</h4>
+
+<div class="no-row-height column-margin column-container page-columns page-full"><div class="demo-margin beside-h4 page-columns page-full">
+<div class="margin-references">
+<p><em>Adapted from</em> Gibbs, Keith. 1999. <em>The Resourceful Physics Teacher</em>. Institute of Physics Publishing.<span class="citation" data-cites="gibbs1999" hidden=""></span></p>
+</div>
+</div></div><p>A nice example of energy transfers, and just a bit of fun.</p>
+</section>
+<section id="planetary-orbit" class="level4 page-columns page-full">
+<h4 class="anchored" data-anchor-id="planetary-orbit">Planetary orbit</h4>
+
+<div class="no-row-height column-margin column-container page-columns page-full"><div class="demo-margin beside-h4 page-columns page-full">
+<div class="margin-references">
+<p><em>Adapted from</em> Gibbs, Keith. 1999. <em>The Resourceful Physics Teacher</em>. Institute of Physics Publishing.<span class="citation" data-cites="gibbs1999" hidden=""></span></p>
+</div>
+</div></div><p>Use a conical pendulum as a model of an orbit, or better still of a satellite’s orbit decaying as it meets air resistance in the upper atmosphere.</p>
+<p>You can also show an orbit decaying with a large glass funnel: roll a marble round the inside and it spirals in, like a satellite slowed by air resistance in the upper atmosphere.</p>
+</section>
+<section id="stabbing-a-potato-with-a-straw" class="level4 page-columns page-full">
+<h4 class="anchored" data-anchor-id="stabbing-a-potato-with-a-straw">Stabbing a potato with a straw</h4>
+
+<div class="no-row-height column-margin column-container page-columns page-full"><div class="demo-margin beside-h4 page-columns page-full">
+<div class="equipment-box">
+<p><strong>Equipment:</strong> Potato; Plastic straw.</p>
+<p>KS3 <span class="ks-dots">●●●○○</span> KS4 <span class="ks-dots">●●●●●</span> KS5 <span class="ks-dots">●●●●●</span></p>
+</div>
+<div class="margin-references">
+<p><em>Adapted from</em> Gibbs, Keith. 1999. <em>The Resourceful Physics Teacher</em>. Institute of Physics Publishing.<span class="citation" data-cites="gibbs1999" hidden=""></span></p>
+</div>
+</div></div><p>Give a student a raw potato and a plastic drinking straw and challenge them to push the straw into the potato. It bends and crumples. Now take the straw, put your thumb firmly over the top end, and stab it into the potato with a quick, hard jab: it goes in several centimetres.</p>
+<p>Two things help. The air trapped by your thumb is squashed as the straw enters, and it stiffens the straw from inside so it doesn’t buckle. And the fast jab means the force is delivered straight along the straw before it has time to bend sideways. Let students try a slow push with the thumb on, and a fast jab with it off, to separate the two effects.</p>
+</section>
+<section id="hoffnung-the-bucket-of-bricks" class="level4 page-columns page-full">
+<h4 class="anchored" data-anchor-id="hoffnung-the-bucket-of-bricks">Hoffnung — the bucket of bricks</h4>
+
+<div class="no-row-height column-margin column-container page-columns page-full"><div class="demo-margin beside-h4 page-columns page-full">
+<div class="margin-references">
+<p>Gerard Hoffnung, who told the bricklayer’s story to the Oxford Union in December 1958.</p>
+</div>
+</div></div><p>Gerard Hoffnung’s recording of his speech at the Oxford Union tells the story of a bricklayer with a barrel of bricks at the top of some scaffolding, trying to get it to the ground. The barrel, heavier than him, pulls him up; it hits the ground, bursts and spills the bricks; and then he’s heavier than the barrel… It’s hilarious, and great material for resultant forces and pulleys with older students.</p>
+</section>
+<section id="racing-car-tyres---different-kinds-of-rubber" class="level4 page-columns page-full">
+<h4 class="anchored" data-anchor-id="racing-car-tyres---different-kinds-of-rubber">Racing-car tyres - different kinds of rubber</h4>
+
+<div class="no-row-height column-margin column-container page-columns page-full"><div class="demo-margin beside-h4 page-columns page-full">
+<div class="margin-references">
+<p><em>Adapted from</em> Gibbs, Keith. 1999. <em>The Resourceful Physics Teacher</em>. Institute of Physics Publishing.<span class="citation" data-cites="gibbs1999" hidden=""></span></p>
+</div>
+</div></div><p>On a dry track, racing cars use smooth “slick” tyres. Before the start they’re warmed up in electric blankets and by weaving from side to side on the parade lap. The warm rubber goes soft and sticky, which gives a very good grip. On a wet track they’re useless, and the teams switch to tyres with grooves to clear the water.</p>
+</section>
+<section id="measuring-your-lung-capacity" class="level4 page-columns page-full">
+<h4 class="anchored" data-anchor-id="measuring-your-lung-capacity">Measuring your lung capacity</h4>
+
+<div class="no-row-height column-margin column-container page-columns page-full"><div class="demo-margin beside-h4 page-columns page-full">
+<div class="equipment-box">
+<p><strong>Equipment:</strong> Sink full of water; A number of large measuring cylinders or cans.</p>
+<p>KS3 <span class="ks-dots">●●●●○</span> KS4 <span class="ks-dots">●○○○○</span> KS5 <span class="ks-dots">●○○○○</span></p>
+</div>
+<div class="margin-references">
+<p><em>Adapted from</em> Gibbs, Keith. 1999. <em>The Resourceful Physics Teacher</em>. Institute of Physics Publishing.<span class="citation" data-cites="gibbs1999" hidden=""></span></p>
+</div>
+</div></div><p>Fill a large plastic bottle (5 litres is good) with water, mark it at half-litre intervals, and turn it upside down in a sink or tank of water without letting air in. Push a length of clean tubing up into the neck. A student takes the deepest breath they can and breathes out fully through the tube: the air collects in the bottle and the volume of water pushed out is roughly their vital capacity. Use a fresh mouthpiece for each person.</p>
+</section>
+<section id="a-bicycle-wheel-makes-simple-harmonic-motion" class="level4 page-columns page-full">
+<h4 class="anchored" data-anchor-id="a-bicycle-wheel-makes-simple-harmonic-motion">A bicycle wheel makes simple harmonic motion</h4>
+
+<div class="no-row-height column-margin column-container page-columns page-full"><div class="demo-margin beside-h4 page-columns page-full">
+<div class="equipment-box">
+<p><strong>Equipment:</strong> Bicycle wheel on a horizontal axle; Thread and a small weight; Metre rule; Phone for filming.</p>
+<p>KS3 <span class="ks-dots">●○○○○</span> KS4 <span class="ks-dots">●○○○○</span> KS5 <span class="ks-dots">●●●●●</span></p>
+</div>
+<div class="margin-references">
+<p><em>Adapted from</em> Gibbs, Keith. 1999. <em>The Resourceful Physics Teacher</em>. Institute of Physics Publishing.<span class="citation" data-cites="gibbs1999" hidden=""></span></p>
+</div>
+</div></div><p>Mount a bicycle wheel on a horizontal axle and hang a small weight on a long thread from a point on its rim. Turn the wheel slowly and steadily: the hanging weight rises and falls smoothly. Measure its height above the floor at equal time intervals (filming against a ruler makes this easy) and the graph is a sine curve.</p>
+<div class="quarto-figure quarto-figure-center page-columns page-full">
+<figure class="figure page-columns page-full">
+<p><img src="images/wheel-shm.png" class="img-fluid figure-img" style="width:68.0%" alt="A turning wheel with a point on its rim projected across to a sine graph of height against time."></p>
+<figcaption class="margin-caption">Height against time for a point on the rim: a sine curve.</figcaption>
+</figure>
+</div>
+<p>This is the link between circular motion and SHM: the vertical position of a point moving round a circle at constant speed varies sinusoidally. Ask students to predict what the sideways motion of the rim point looks like, and then check.</p>
+</section>
+<section id="creaking-furniture---plastic-cups" class="level4 page-columns page-full">
+<h4 class="anchored" data-anchor-id="creaking-furniture---plastic-cups">Creaking furniture - plastic cups</h4>
+
+<div class="no-row-height column-margin column-container page-columns page-full"><div class="demo-margin beside-h4 page-columns page-full">
+<div class="margin-references">
+<p><em>Adapted from</em> Gibbs, Keith. 1999. <em>The Resourceful Physics Teacher</em>. Institute of Physics Publishing.<span class="citation" data-cites="gibbs1999" hidden=""></span></p>
+</div>
+</div></div><p>Furniture creaks at night as the house cools down and the wood and joints contract. You can do the reverse, a warming. Glue two plastic cups together rim to rim while they’re in the fridge, then bring them into the warm lab: they creak as they expand.</p>
+</section>
+<section id="monkey-and-bananas" class="level4">
+<h4 class="anchored" data-anchor-id="monkey-and-bananas">Monkey and bananas</h4>
+<p>See <em>The monkey and the coconut</em> in the Forces and Newton’s Laws chapter.</p>
+</section>
+<section id="a-home-made-torsion-balance" class="level4 page-columns page-full">
+<h4 class="anchored" data-anchor-id="a-home-made-torsion-balance">A home-made torsion balance</h4>
+
+<div class="no-row-height column-margin column-container page-columns page-full"><div class="demo-margin beside-h4 page-columns page-full">
+<div class="equipment-box">
+<p><strong>Equipment:</strong> Wire; Two retort stands bosses and clamps; G clamps; Light rod or plastic straw; Slotted masses (light).</p>
+<p>KS3 <span class="ks-dots">●○○○○</span> KS4 <span class="ks-dots">●○○○○</span> KS5 <span class="ks-dots">●●●●●</span></p>
+</div>
+<div class="margin-references">
+<p><em>Adapted from</em> Gibbs, Keith. 1999. <em>The Resourceful Physics Teacher</em>. Institute of Physics Publishing.<span class="citation" data-cites="gibbs1999" hidden=""></span></p>
+</div>
+</div></div><p>Stretch a length of thin wire tightly between two supports (a clamp at one end makes it easy to tension) and fix a light pointer, such as a drinking straw, across it at right angles at the middle. A small weight on the end of the straw twists the wire, and the angle of twist is proportional to the turning moment. Calibrated with known masses, it makes a sensitive balance; A-level students can use it to find the shear modulus of the wire.</p>
+</section>
+<section id="spinning-a-soap-film-on-a-drill" class="level4 page-columns page-full">
+<h4 class="anchored" data-anchor-id="spinning-a-soap-film-on-a-drill">Spinning a soap film on a drill</h4>
+
+<div class="no-row-height column-margin column-container page-columns page-full"><div class="demo-margin beside-h4 page-columns page-full">
+<div class="equipment-box">
+<p><strong>Equipment:</strong> Soap solution; Electric drill; Tin can; Lamp; Screen.</p>
+<p>KS3 <span class="ks-dots">●●●●●</span> KS4 <span class="ks-dots">●●●●●</span> KS5 <span class="ks-dots">●●●●●</span></p>
+</div>
+<div class="margin-references">
+<p><em>Adapted from</em> Gibbs, Keith. 1999. <em>The Resourceful Physics Teacher</em>. Institute of Physics Publishing.<span class="citation" data-cites="gibbs1999" hidden=""></span></p>
+</div>
+</div><div class="quarto-figure quarto-figure-center page-columns page-full">
+<figure class="figure page-columns page-full">
+<p><img src="images/stories/soap-film-colours.jpg" class="story-picture img-fluid figure-img" style="width:50.0%"></p>
+<figcaption class="margin-caption">The fringes in a soap film, split into red, green and blue light. <em>Patrick Nordmann, public domain.</em></figcaption>
+</figure>
+</div></div>
+<p>Make a soap film across the open end of a tin can and fix the can to an electric drill so that it spins about its horizontal axis. Light the film from behind through a sheet of tracing paper or a translucent screen. As it spins, the film bows outwards and the bands of interference colour move steadily outwards from the centre as the film thins.</p>
+</section>
+<section id="ropes" class="level4 page-columns page-full">
+<h4 class="anchored" data-anchor-id="ropes">Ropes</h4>
+
+<div class="no-row-height column-margin column-container page-columns page-full"><div class="demo-margin beside-h4 page-columns page-full">
+<div class="margin-references">
+<p><em>Adapted from</em> Gibbs, Keith. 1999. <em>The Resourceful Physics Teacher</em>. Institute of Physics Publishing.<span class="citation" data-cites="gibbs1999" hidden=""></span></p>
+</div>
+</div></div><p>You’re asked to take down two ropes that hang through two small holes in the ceiling of a warehouse. You want as much rope as possible. The holes are too small to get your hand through, and they’re too high to jump down from safely. You have a knife. How do you do it?</p>
+<p>One solution: climb up rope A and hang on to it. Cut rope B near the ceiling, keeping hold of the cut piece, and tie it to rope A near the top. Tie a loop in the short stub of rope B left hanging from the ceiling. Thread the free end of the long piece through the loop, and hold it and rope A together. Now cut rope A near the ceiling. Holding both, slide down the doubled rope, then pull it down through the loop.</p>
+</section>
+<section id="three-coins" class="level4 page-columns page-full">
+<h4 class="anchored" data-anchor-id="three-coins">Three coins</h4>
+
+<div class="no-row-height column-margin column-container page-columns page-full"><div class="demo-margin beside-h4 page-columns page-full">
+<div class="margin-references">
+<p><em>Adapted from</em> Gibbs, Keith. 1999. <em>The Resourceful Physics Teacher</em>. Institute of Physics Publishing.<span class="citation" data-cites="gibbs1999" hidden=""></span></p>
+</div>
+</div></div><p>Three coins on a table show the same thing as a Newton’s cradle. Put two coins touching and hold the nearer one down with your finger. Flick the third coin into the one you’re holding down: the third coin stops and the far coin shoots off.</p>
+<p>A larger version uses croquet balls. Put two balls together, put your foot on one of them and hit it with the mallet: the other ball shoots off.</p>
+</section>
+<section id="a-balancing-challenge-with-cocktail-sticks" class="level4 page-columns page-full">
+<h4 class="anchored" data-anchor-id="a-balancing-challenge-with-cocktail-sticks">A balancing challenge with cocktail sticks</h4>
+
+<div class="no-row-height column-margin column-container page-columns page-full"><div class="demo-margin beside-h4 page-columns page-full">
+<div class="equipment-box">
+<p><strong>Equipment:</strong> Thin card; Scissors; Two cocktail sticks.</p>
+</div>
+<div class="margin-references">
+<p><em>Adapted from</em> Gibbs, Keith. 1999. <em>The Resourceful Physics Teacher</em>. Institute of Physics Publishing.<span class="citation" data-cites="gibbs1999" hidden=""></span></p>
+</div>
+</div></div><p>Cut a horseshoe shape from card and stand a cocktail stick upright with the horseshoe leaning against it (see the diagram). The challenge: lift both the horseshoe and the cocktail stick off the table using only a second cocktail stick, without touching anything with your fingers.</p>
+<p>One way to do it is to slide the second stick between the upright one and the horseshoe, and let the horseshoe tip forwards so that the bottom of the first stick is caught under it, resting on the second. Now when you lift, the whole arrangement comes up balanced. Students who find it easily can be asked to explain where the centre of mass is.</p>
+</section>
+<section id="toy-divers" class="level4 page-columns page-full">
+<h4 class="anchored" data-anchor-id="toy-divers">Toy divers</h4>
+
+<div class="no-row-height column-margin column-container page-columns page-full"><div class="demo-margin beside-h4 page-columns page-full">
+<div class="margin-references">
+<p>Featonby, David. 2014. <a href="https://www.fisme.science.uu.nl/woudschotennatuurkunde/verslagen/Vrsl2014/werkgroepen/wg_20/wnd_2014_verslag_wg%2020%20verslag%20Featonby.pdf"><span>“What Happens Next...? Some Ideas and Some Answers.”</span></a> Woudschoten physics conference. No. 7.</p>
+<p><em>See also</em> Exploratorium. n.d. <a href="https://annex.exploratorium.edu/wsw/progress_snacks/snackintro.html"><span>“Condiment Diver.”</span></a></p>
+<p>University of Washington. n.d. <a href="https://phys-office.phys.washington.edu/lectdemo/catalog.aspx?area=2"><span>“Physics Lecture Demonstrations, Area 2.”</span></a> 2B40.30: Cartesian Diver.<span class="citation" data-cites="exploratorium_condiment_diver featonby2014 uw_demos2" hidden=""></span></p>
+</div>
+</div></div><p>Some toy shops sell plastic divers that rise when you blow down a tube and sink when you suck. They’re adjustable Cartesian divers.</p>
+</section>
+<section id="building-bridges-competitions" class="level4 page-columns page-full">
+<h4 class="anchored" data-anchor-id="building-bridges-competitions">Building bridges competitions</h4>
+
+<div class="no-row-height column-margin column-container page-columns page-full"><div class="demo-margin beside-h4 page-columns page-full">
+<div class="margin-references">
+<p><em>Adapted from</em> Gibbs, Keith. 1999. <em>The Resourceful Physics Teacher</em>. Institute of Physics Publishing.<span class="citation" data-cites="gibbs1999" hidden=""></span></p>
+</div>
+</div></div><p>Bridge-building competitions are great fun and good for teaching structures, moments and resolving forces. Plastic straws work well. Joining them is the hard part; we’ve even sewn them together.</p>
+</section>
+<section id="a-stretched-sheet-model-of-gravity" class="level4 page-columns page-full">
+<h4 class="anchored" data-anchor-id="a-stretched-sheet-model-of-gravity">A stretched-sheet model of gravity</h4>
+
+<div class="no-row-height column-margin column-container page-columns page-full"><div class="demo-margin beside-h4 page-columns page-full">
+<div class="equipment-box">
+<p><strong>Equipment:</strong> Bicycle wheel with the spokes removed; Thin rubber sheet; Set of slotted masses; Various ball bearings.</p>
+<p>KS3 <span class="ks-dots">●○○○○</span> KS4 <span class="ks-dots">●○○○○</span> KS5 <span class="ks-dots">●●●●●</span></p>
+</div>
+<div class="margin-references">
+<p>Henly, Randal, ed. 2006. <em>Physics Ideas and Experiments</em>. Association for Science Education. Note by Arnold.<span class="citation" data-cites="henly2006" hidden=""></span></p>
+</div>
+</div></div><p>Stretch a sheet of thin rubber (a cut-open balloon for a small one; dental dam or exercise band for a big one) over a frame such as an old bicycle rim with the spokes removed, and tie it on tightly round the edge. Put a heavy ball, or hang slotted masses from the middle, to make a “star”. Then roll a marble or small ball bearing across the sheet and try to get it into orbit.</p>
+<p>The dip in the sheet is a useful picture of a potential well: the marble speeds up as it falls in and slows as it climbs out, and with the right speed and direction it goes round and round. Use a heavy ball bearing as the central mass instead of fixed masses and you can see it being tugged around too. Be honest with students about the limits: the sheet relies on Earth’s gravity pulling the marble down, so it’s a model of the field’s shape, not of curved spacetime. A small version over the end of a coffee tin works well on a visualiser.</p>
+</section>
+<section id="fitting-an-air-brake-to-a-toy-car" class="level4 page-columns page-full">
+<h4 class="anchored" data-anchor-id="fitting-an-air-brake-to-a-toy-car">Fitting an air brake to a toy car</h4>
+
+<div class="no-row-height column-margin column-container page-columns page-full"><div class="demo-margin beside-h4 page-columns page-full">
+<div class="equipment-box">
+<p><strong>Equipment:</strong> Toy car; Cardboard; Timing mechanisms; Wooden board to act as a slope.</p>
+<p>KS3 <span class="ks-dots">●●●●●</span> KS4 <span class="ks-dots">●●●●●</span> KS5 <span class="ks-dots">●●●●●</span></p>
+</div>
+<div class="margin-references">
+<p><em>Adapted from</em> Gibbs, Keith. 1999. <em>The Resourceful Physics Teacher</em>. Institute of Physics Publishing.<span class="citation" data-cites="gibbs1999" hidden=""></span></p>
+</div>
+</div></div><p>Can air resistance alone hold back a car on a slope? Build a brake that works like a paddle turning in the air. Clamp a test tube upright at the top of the ramp and drop a glass rod into it as a loose axle. Tape a postcard to the rod like a flag, wind several turns of thread round the rod below it, and attach the free end to the back of the car. As the car sets off, the thread unwinds and whirls the card round.</p>
+<p>Time the car with no card, then with cards of different areas. The bigger the card, the smaller the car’s acceleration.</p>
+</section>
+<section id="a-simple-clamp" class="level4 page-columns page-full">
+<h4 class="anchored" data-anchor-id="a-simple-clamp">A simple clamp</h4>
+
+<div class="no-row-height column-margin column-container page-columns page-full"><div class="demo-margin beside-h4 page-columns page-full">
+<div class="margin-references">
+<p><em>Adapted from</em> Gibbs, Keith. 1999. <em>The Resourceful Physics Teacher</em>. Institute of Physics Publishing.<span class="citation" data-cites="gibbs1999" hidden=""></span></p>
+</div>
+</div></div><p>Two small blocks of wood joined by a bolt and wing nut make a holder for all sorts of things, especially pendulum threads and hacksaw blades. Tighten or loosen the nut to change the grip, so that you can pull a pendulum thread through to change its length while it still holds the bob.</p>
+</section>
+<section id="two-broom-handles-and-a-rope" class="level4 page-columns page-full">
+<h4 class="anchored" data-anchor-id="two-broom-handles-and-a-rope">Two broom handles and a rope</h4>
+
+<div class="no-row-height column-margin column-container page-columns page-full"><div class="demo-margin beside-h4 page-columns page-full">
+<div class="equipment-box">
+<p><strong>Equipment:</strong> Two pieces of broom handle, towel rail or retort stand rods; Smooth string.</p>
+<p>KS3 <span class="ks-dots">●●●●●</span> KS4 <span class="ks-dots">●●●●●</span> KS5 <span class="ks-dots">●○○○○</span></p>
+</div>
+<div class="margin-references">
+<p><em>Adapted from</em> Gibbs, Keith. 1999. <em>The Resourceful Physics Teacher</em>. Institute of Physics Publishing.<span class="citation" data-cites="gibbs1999" hidden=""></span></p>
+</div>
+</div></div><p>Two volunteers each hold a rod (broom handles, or retort stand rods for a bench version) parallel to each other, a little apart. Tie a rope or string to one rod and loop it several times round both. Now a third person, pulling only on the free end, can drag the two rods together however hard the volunteers resist.</p>
+<div class="quarto-figure quarto-figure-center page-columns page-full">
+<figure class="figure page-columns page-full">
+<p><img src="images/broom-rope.png" class="img-fluid figure-img" style="width:65.0%" alt="A rope zigzags between two broom handles; pulling its free end draws them together."></p>
+<figcaption class="margin-caption">A gentle pull on the free end drags the rods together.</figcaption>
+</figure>
+</div>
+<p>It’s a pulley system with several strands between the “pulleys”. The free end has to move a long way to bring the rods a short distance closer, so a small pull becomes a large force: a large velocity ratio gives a large mechanical advantage. Friction between rope and rods wastes some of it; with smooth rods, more loops make it work even better.</p>
+<p><strong>Theory:</strong> for any machine, efficiency = mechanical advantage ÷ velocity ratio.</p>
+</section>
+<section id="finding-the-sweet-spot" class="level4 page-columns page-full">
+<h4 class="anchored" data-anchor-id="finding-the-sweet-spot">Finding the sweet spot</h4>
+
+<div class="no-row-height column-margin column-container page-columns page-full"><div class="demo-margin beside-h4 page-columns page-full">
+<div class="equipment-box">
+<p><strong>Equipment:</strong> 1m ruler; Retort stand, boss and clamp; Match stick; Hammer.</p>
+<p>KS3 <span class="ks-dots">●○○○○</span> KS4 <span class="ks-dots">●●●●●</span> KS5 <span class="ks-dots">●●●●●</span></p>
+</div>
+<div class="margin-references">
+<p><em>Adapted from</em> Gibbs, Keith. 1999. <em>The Resourceful Physics Teacher</em>. Institute of Physics Publishing.<span class="citation" data-cites="gibbs1999" hidden=""></span></p>
+</div>
+</div></div><p>Hang a metre rule from a pivot near one end: a matchstick pushed through a hole works, because it shows clearly how much it’s being jarred. Strike the rule sharply with a hammer at different points along its length. Strike it about two-thirds of the way down and the rule swings away cleanly while the pivot hardly feels anything. Strike it anywhere else and the pivot gets a jolt and may snap the matchstick.</p>
+<p>That special point is the centre of percussion. Hit there, and the rotation of the rule exactly cancels the push it would otherwise give the pivot. It’s the “sweet spot” on a bat or racket, where you can hit the ball without your hands stinging.</p>
+</section>
+<section id="perpetual-motion" class="level4">
+<h4 class="anchored" data-anchor-id="perpetual-motion">Perpetual motion</h4>
+<p>There are some puzzles about machines that look as if they ought to run forever in the Fluids chapter (<em>Perpetual motion puzzles</em>).</p>
+</section>
+<section id="hunter-on-ice" class="level4 page-columns page-full">
+<h4 class="anchored" data-anchor-id="hunter-on-ice">Hunter on ice</h4>
+
+<div class="no-row-height column-margin column-container page-columns page-full"><div class="demo-margin beside-h4 page-columns page-full">
+<div class="margin-references">
+<p><em>Adapted from</em> Gibbs, Keith. 1999. <em>The Resourceful Physics Teacher</em>. Institute of Physics Publishing.<span class="citation" data-cites="gibbs1999" hidden=""></span></p>
+</div>
+</div></div><p>Imagine you’re standing on a frozen lake holding a rope, the other end of which is tied to a sleepy polar bear!</p>
+<p>Pull on the rope. If there’s no friction, you and the bear both move towards each other. The bear has more mass, so it accelerates more slowly than you. Where do you meet? At your common centre of mass, which doesn’t move: if your mass is <span class="math inline">\(m\)</span> and you move a distance <span class="math inline">\(d_1\)</span>, and the bear’s mass is <span class="math inline">\(M\)</span> and it moves <span class="math inline">\(d_2\)</span>, then <span class="math inline">\(md_1 = Md_2\)</span>.</p>
+</section>
+<section id="picking-up-objects-with-your-back-to-the-wall" class="level4 page-columns page-full">
+<h4 class="anchored" data-anchor-id="picking-up-objects-with-your-back-to-the-wall">Picking up objects with your back to the wall</h4>
+
+<div class="no-row-height column-margin column-container page-columns page-full"><div class="demo-margin beside-h4 page-columns page-full">
+<div class="margin-references">
+<p>Featonby, David. 2014. <a href="https://www.fisme.science.uu.nl/woudschotennatuurkunde/verslagen/Vrsl2014/werkgroepen/wg_20/wnd_2014_verslag_wg%2020%20verslag%20Featonby.pdf"><span>“What Happens Next...? Some Ideas and Some Answers.”</span></a> Woudschoten physics conference. No. 38.</p>
+<p><em>See also</em> Berg, Ed van den. 2025. <em>Two Hundred <span>“Two Minute”</span> Physics Demonstrations and Visualizations with Common Objects</em>. §2.33 “Center of mass 2”.</p>
+<p>University of Washington. n.d. <a href="https://phys-office.phys.washington.edu/lectdemo/catalog.aspx?area=1"><span>“Physics Lecture Demonstrations, Area 1.”</span></a> 1J11.40: Human Center of Mass.<span class="citation" data-cites="featonby2014 uw_demos1 vandenberg2025" hidden=""></span></p>
+</div>
+</div></div><p>Get a student to stand with their heels against a wall and try to pick up something about half a metre in front of their feet. They can’t: as they bend forward, their centre of mass moves out beyond their feet, and with the wall behind them they can’t push their bottom back to balance it.</p>
+</section>
+<section id="large-balloon---mass-of-air" class="level4 page-columns page-full">
+<h4 class="anchored" data-anchor-id="large-balloon---mass-of-air">Large balloon - mass of air</h4>
+
+<div class="no-row-height column-margin column-container page-columns page-full"><div class="demo-margin beside-h4 page-columns page-full">
+<div class="margin-references">
+<p><em>Adapted from</em> Gibbs, Keith. 1999. <em>The Resourceful Physics Teacher</em>. Institute of Physics Publishing.<span class="citation" data-cites="gibbs1999" hidden=""></span></p>
+</div>
+</div></div><p>Find the mass of the air in a large balloon (one you can blow up to over 30 cm across) by weighing it before and after. A volume of about 0.03 m³ contains about 36 g of air. But there’s a catch: the air inside is at a slightly higher pressure than outside, and the balloon also gets an upthrust. What does the balance actually measure?</p>
+</section>
+<section id="keys-that-dont-hit-the-floor" class="level4 page-columns page-full">
+<h4 class="anchored" data-anchor-id="keys-that-dont-hit-the-floor">Keys that don’t hit the floor</h4>
+
+<div class="no-row-height column-margin column-container page-columns page-full"><div class="demo-margin beside-h4 page-columns page-full">
+<div class="equipment-box">
+<p><strong>Equipment:</strong> Retort stand and boss; Wooden dowel rod; Match box; Thread; Bunch of keys or 50g mass.</p>
+<p>KS3 <span class="ks-dots">●●●●●</span> KS4 <span class="ks-dots">●●●●●</span> KS5 <span class="ks-dots">●●●●●</span></p>
+</div>
+<div class="margin-references">
+<p>Featonby, David. 2014. <a href="https://www.fisme.science.uu.nl/woudschotennatuurkunde/verslagen/Vrsl2014/werkgroepen/wg_20/wnd_2014_verslag_wg%2020%20verslag%20Featonby.pdf"><span>“What Happens Next...? Some Ideas and Some Answers.”</span></a> Woudschoten physics conference. No. 16.</p>
+<p><em>See also</em> Berg, Ed van den. 2025. <em>Two Hundred <span>“Two Minute”</span> Physics Demonstrations and Visualizations with Common Objects</em>. §2.14 “Rotational inertia 3”.<span class="citation" data-cites="featonby2014 vandenberg2025" hidden=""></span></p>
+</div>
+</div></div><p>Tie a bunch of keys to one end of a piece of string and a matchbox (or a small washer) to the other. Hang the string over a horizontal rod, hold the matchbox out level with the rod so the string is horizontal, and let go. Everyone expects the heavier keys to drop to the floor. Instead the light matchbox swings down and whips round and round the rod, wrapping the string, and the keys are brought to a stop well before the floor.</p>
+<p>As the string wraps round the rod, the matchbox’s radius shrinks, so it spins faster and faster (conservation of angular momentum), and the friction of the wrapped string on the rod stops the keys.</p>
+</section>
+<section id="a-card-windmill-as-a-brake" class="level4 page-columns page-full">
+<h4 class="anchored" data-anchor-id="a-card-windmill-as-a-brake">A card windmill as a brake</h4>
+
+<div class="no-row-height column-margin column-container page-columns page-full"><div class="demo-margin beside-h4 page-columns page-full">
+<div class="equipment-box">
+<p><strong>Equipment:</strong> Cork; Cardboard; Glass tube; Glass rod and pivot; Thread; Car; Ramp; Pulley.</p>
+<p>KS3 <span class="ks-dots">●●●●●</span> KS4 <span class="ks-dots">●●●●○</span> KS5 <span class="ks-dots">●○○○○</span></p>
+</div>
+<div class="margin-references">
+<p><em>Adapted from</em> Gibbs, Keith. 1999. <em>The Resourceful Physics Teacher</em>. Institute of Physics Publishing.<span class="citation" data-cites="gibbs1999" hidden=""></span></p>
+</div>
+</div></div><p>Make a small windmill by pushing card vanes into a cork, and fit the cork on a glass tube closed at one end, which sits loosely over an upright glass rod so it can spin freely. Wind a thread round the tube, run it over a pulley, and tie it to a falling mass or a car running down a ramp. As the mass falls, the windmill spins and air resistance on the vanes limits the speed. Different-sized vanes give different amounts of braking, which students can measure.</p>
+</section>
+<section id="collisions---ball-bearings" class="level4">
+<h4 class="anchored" data-anchor-id="collisions---ball-bearings">Collisions - ball bearings</h4>
+<p>For a “magnetic gun” that fires off a ball bearing, see <em>Magnetic accelerator</em> in the Electromagnetism chapter.</p>
+</section>
+<section id="water-divining---unstable-equilibrium" class="level4 page-columns page-full">
+<h4 class="anchored" data-anchor-id="water-divining---unstable-equilibrium">Water divining - unstable equilibrium</h4>
+
+<div class="no-row-height column-margin column-container page-columns page-full"><div class="demo-margin beside-h4 page-columns page-full">
+<div class="margin-references">
+<p><em>Adapted from</em> Gibbs, Keith. 1999. <em>The Resourceful Physics Teacher</em>. Institute of Physics Publishing.<span class="citation" data-cites="gibbs1999" hidden=""></span></p>
+</div>
+</div></div><p>Is dowsing really just people holding twigs in unstable equilibrium? This could make a fascinating investigation.</p>
+</section>
+<section id="how-efficient-is-a-bicycle" class="level4 page-columns page-full">
+<h4 class="anchored" data-anchor-id="how-efficient-is-a-bicycle">How efficient is a bicycle?</h4>
+
+<div class="no-row-height column-margin column-container page-columns page-full"><div class="demo-margin beside-h4 page-columns page-full">
+<div class="equipment-box">
+<p><strong>Equipment:</strong> Bicycle; Sets of large slotted masses; Newton meter; String; Retort stands and clamps.</p>
+<p>KS3 <span class="ks-dots">●○○○○</span> KS4 <span class="ks-dots">●●●●●</span> KS5 <span class="ks-dots">●○○○○</span></p>
+</div>
+<div class="margin-references">
+<p><em>Adapted from</em> Gibbs, Keith. 1999. <em>The Resourceful Physics Teacher</em>. Institute of Physics Publishing.<span class="citation" data-cites="gibbs1999" hidden=""></span></p>
+</div>
+</div></div><p>Turn a bicycle upside down. To find its mechanical advantage, hang a known mass from one pedal (with the crank horizontal) and use a newton meter on the rim of the back wheel to find the force needed to stop the wheel turning. Mechanical advantage = load ÷ effort, in this case the force at the rim compared with the weight on the pedal (or the other way round, depending on which you call the load).</p>
+<p>For the velocity ratio, turn the pedals once and measure how far a point on the rim of the back wheel moves, and how far the pedal moves.</p>
+<p><strong>Theory:</strong> efficiency = (mechanical advantage ÷ velocity ratio) × 100%. Repeat in different gears.</p>
+</section>
+<section id="spinning-faster-by-pulling-in" class="level4 page-columns page-full">
+<h4 class="anchored" data-anchor-id="spinning-faster-by-pulling-in">Spinning faster by pulling in</h4>
+
+<div class="no-row-height column-margin column-container page-columns page-full"><div class="demo-margin beside-h4 page-columns page-full">
+<div class="equipment-box">
+<p><strong>Equipment:</strong> Rotating table; 1 kg sandbag; Cylinder; String.</p>
+<p>KS3 <span class="ks-dots">●●●●●</span> KS4 <span class="ks-dots">●●●●●</span> KS5 <span class="ks-dots">●○○○○</span></p>
+</div>
+<div class="margin-references">
+<p><em>See also</em> University of Texas at Austin. n.d. <a href="https://lecturedemos.ph.utexas.edu/demo/69"><span>“1Q40.10: Rotating Stool with Weights.”</span></a> Lecture Demonstrations.<span class="citation" data-cites="austin_1q40_10_rotating_stool_with" hidden=""></span></p>
+</div>
+</div></div><p>A few ways to show conservation of angular momentum:</p>
+<ol type="a">
+<li><p>A student sits or stands on a rotating stool with arms stretched out, ideally holding a 1 kg mass in each hand. Start them turning gently, then ask them to pull their arms in. They spin noticeably faster; push the arms out and they slow down again. Pulling the masses in reduces the moment of inertia, so the rate of rotation has to rise.</p></li>
+<li><p>Tie a pendulum bob to the top of a broom handle and set it going round in a circle. As the string wraps round the handle, the radius shrinks and the bob goes round faster and faster.</p></li>
+<li><p>A student on the stool throws a soft 1 kg bag sideways and starts to rotate the opposite way.</p></li>
+</ol>
+<p><strong>Safety:</strong> keep the stool on the floor, never on a bench; stand spotters nearby; and make sure anything thrown is soft and thrown gently, away from the class.</p>
+</section>
+<section id="a-superball-that-comes-back" class="level4 page-columns page-full">
+<h4 class="anchored" data-anchor-id="a-superball-that-comes-back">A superball that comes back</h4>
+
+<div class="no-row-height column-margin column-container page-columns page-full"><div class="demo-margin beside-h4 page-columns page-full">
+<div class="equipment-box">
+<p><strong>Equipment:</strong> Flat topped table; Power ball; Hard floor.</p>
+<p>KS3 <span class="ks-dots">●○○○○</span> KS4 <span class="ks-dots">●○○○○</span> KS5 <span class="ks-dots">●●●●●</span></p>
+</div>
+<div class="margin-references">
+<p>Garwin, R. L. 1969. <span>“Kinematics of an Ultraelastic Rough Ball.”</span> <em>American Journal of Physics</em> 37: 88. (the classic analysis of the superball’s strange bounces).<span class="citation" data-cites="garwin1969" hidden=""></span></p>
+</div>
+</div></div><p>You need a hard floor and a table with a flat top. Throw a superball, without spin, at the floor just beyond the edge of the table so that it bounces up and hits the underside of the table top. You’d expect it to carry on under the table. Instead, it comes back out along almost the same path it went in on.</p>
+<div class="quarto-figure quarto-figure-center page-columns page-full">
+<figure class="figure page-columns page-full">
+<p><img src="images/power-ball-table.png" class="img-fluid figure-img" style="width:70.0%" alt="A ball thrown down to the floor bounces up to hit the underside of a table top and returns along its original path instead of continuing; an inset shows its spin."></p>
+<figcaption class="margin-caption">Bouncing a power ball under a table: it comes back along its original path.</figcaption>
+</figure>
+</div>
+<p>A superball is very elastic and grips the surface it hits. When it strikes the floor at an angle, friction sets it spinning; when it hits the underside of the table with that spin, the grip reverses its sideways motion. Wet the ball so that it slips rather than grips, and it shoots out of the far side of the table instead. Try other balls too: table tennis, hockey, tennis.</p>
+</section>
+<section id="inflating-marshmallows" class="level3 page-columns page-full" data-number="14.3.1">
+<h3 data-number="14.3.1" class="anchored" data-anchor-id="inflating-marshmallows"><span class="header-section-number">14.3.1</span> Inflating marshmallows</h3>
+
+<div class="no-row-height column-margin column-container page-columns page-full"><div class="demo-margin beside-h3 page-columns page-full">
+<div class="equipment-box">
+<p><strong>Equipment:</strong> Wine bottle; Vacuvin and stopper; Cylindrical marshmallows.</p>
+<p>KS3 <span class="ks-dots">●●●●●</span> KS4 <span class="ks-dots">●●●●●</span> KS5 <span class="ks-dots">●○○○○</span></p>
+</div>
+<div class="margin-references">
+<p><em>Adapted from</em> Gibbs, Keith. 1999. <em>The Resourceful Physics Teacher</em>. Institute of Physics Publishing.<span class="citation" data-cites="gibbs1999" hidden=""></span></p>
+</div>
+</div></div><p>Drop a few marshmallows into an empty wine bottle and pump the air out with a Vacu Vin wine-saver pump. The marshmallows swell up visibly: the air trapped in their bubbles is now at a higher pressure than the air around them, so it expands. Let the air back in and they collapse, often ending up smaller and more wrinkled than before, because some of the bubbles burst while they were stretched.</p>
+<section id="marble-tracks" class="level4 page-columns page-full">
+<h4 class="anchored" data-anchor-id="marble-tracks">Marble tracks</h4>
+
+<div class="no-row-height column-margin column-container page-columns page-full"><div class="demo-margin beside-h4 page-columns page-full">
+<div class="equipment-box">
+<p><strong>Equipment:</strong> Plastic tubing; Electrical trunking.</p>
+<p>KS3 <span class="ks-dots">●●●●●</span> KS4 <span class="ks-dots">●●●●●</span> KS5 <span class="ks-dots">●●●●●</span></p>
+</div>
+<div class="margin-references">
+<p><em>Adapted from</em> Gibbs, Keith. 1999. <em>The Resourceful Physics Teacher</em>. Institute of Physics Publishing.<span class="citation" data-cites="gibbs1999" hidden=""></span></p>
+</div>
+</div></div><p>Rolling marbles turn up all over mechanics: collisions, finding <span class="math inline">\(g\)</span>, races between straight and curved slopes. You don’t need to buy a track. A DIY shop will sell you two good ones for very little:</p>
+<ul>
+<li><strong>Clear hose</strong>, chosen so that a marble just runs freely inside. It bends into any curve you like and the marble can’t escape.</li>
+<li><strong>Cable trunking</strong>, the plastic channel electricians use to hide wires. A wide strip works as a gutter with the marble inside; turn to a narrow one and the marble rides on the two edges like a train on rails. The snap-on lid makes a second track.</li>
+</ul>
+</section>
+<section id="defying-gravity-a-rolling-double-cone" class="level4 page-columns page-full">
+<h4 class="anchored" data-anchor-id="defying-gravity-a-rolling-double-cone">Defying gravity — a rolling double cone</h4>
+
+<div class="no-row-height column-margin column-container page-columns page-full"><div class="demo-margin beside-h4 page-columns page-full">
+<div class="equipment-box">
+<p><strong>Equipment:</strong> Double cone; Ramp.</p>
+<p>KS3 <span class="ks-dots">●●●●●</span> KS4 <span class="ks-dots">●●●●●</span> KS5 <span class="ks-dots">●●●●●</span></p>
+</div>
+<div class="margin-references">
+<p>The ‘double cone paradox’, described by William Leybourn in 1694.</p>
+</div>
+</div></div><p>Tape two identical funnels mouth to mouth to make a double cone. Lay two rods as a V-shaped ramp, touching at the low end and spreading as they rise (see the diagram). Set the cone on the narrow, low end, let go, and it appears to roll <em>up</em> the slope.</p>
+<div class="quarto-figure quarto-figure-center page-columns page-full">
+<figure class="figure page-columns page-full">
+<p><img src="images/double-cone.png" class="img-fluid figure-img" style="width:70.0%" alt="Side view: rails rising to the right with a double cone at each end; its centre ends up slightly lower. Top view: two rails spreading apart."></p>
+<figcaption class="margin-caption">The double cone on rising, spreading rails: its centre of gravity does not rise.</figcaption>
+</figure>
+</div>
+<p>Get students to watch the middle of the cone, not the rails, or to measure its height above the bench at each end. Where the rails nearly meet, they hold the cone by its fat waist. Further along they’ve spread out towards its pointed tips, so the cone sinks between them, and it sinks by more than the rails climb. The centre of gravity falls all the way, and gravity is obeyed after all.</p>
+</section>
+<section id="whirlywings" class="level4 page-columns page-full">
+<h4 class="anchored" data-anchor-id="whirlywings">Whirlywings</h4>
+
+<div class="no-row-height column-margin column-container page-columns page-full"><div class="demo-margin beside-h4 page-columns page-full">
+<div class="equipment-box">
+<p><strong>Equipment:</strong> Rectangular piece of paper or card; Scissors; Ruler or tape; Stopwatch.</p>
+<p>KS3 <span class="ks-dots">●●●●●</span> KS4 <span class="ks-dots">●●●●●</span> KS5 <span class="ks-dots">●●●●●</span></p>
+</div>
+<div class="margin-references">
+<p><em>Adapted from</em> Gibbs, Keith. 1999. <em>The Resourceful Physics Teacher</em>. Institute of Physics Publishing.<span class="citation" data-cites="gibbs1999" hidden=""></span></p>
+</div>
+</div></div><p>A whirlywing is nothing more than a rectangle of thin card or paper. Hold it with its long side horizontal and its face almost vertical, and let it go: it starts to spin about its long axis and glides away as it falls. It makes an open-ended investigation for any age: how do the length, width or material affect how far it goes, how long it takes to land, or the shape of its path? Older students can think about the aerodynamics. Ambitious ones can try a “revojet”, a light glider with a spinning whirlywing for each wing. (Keith Gibbs credits this idea to Bob.)</p>
+</section>
+</section>
+<section id="a-marble-off-the-edge-of-the-bench" class="level3 page-columns page-full" data-number="14.3.2">
+<h3 data-number="14.3.2" class="anchored" data-anchor-id="a-marble-off-the-edge-of-the-bench"><span class="header-section-number">14.3.2</span> A marble off the edge of the bench</h3>
+
+<div class="no-row-height column-margin column-container page-columns page-full"><div class="demo-margin beside-h3 page-columns page-full">
+<div class="equipment-box">
+<p><strong>Equipment:</strong> Marble or ball bearing; Short track (curtain rail or split pipe insulation); Phone; Tracker or similar.</p>
+<p>KS3 <span class="ks-dots">●●○○○</span> KS4 <span class="ks-dots">●●●●○</span> KS5 <span class="ks-dots">●●●●●</span></p>
+</div>
+<div class="margin-references">
+<p><em>See also</em> Open Source Physics. n.d. <a href="https://physlets.org/tracker/"><span>“Tracker.”</span></a><span class="citation" data-cites="open_source_phys_tracker" hidden=""></span></p>
+</div>
+</div></div><p>The fastest way to get real projectile data. Let a marble roll down a short ramp onto the bench and off the edge, and film it side-on in slow motion against a dark background (a bright marble or a shiny ball bearing shows up best). Ten minutes in video-analysis software such as Tracker gives a curved path. If the software lets you plot horizontal and vertical position against time separately, the split becomes obvious: <span class="math inline">\(x\)</span> increases steadily, while <span class="math inline">\(y\)</span> follows a parabola.</p>
+<p>No horizontal force acts once the marble leaves the bench, so its horizontal velocity stays constant; gravity acts vertically, so its vertical velocity grows steadily at <span class="math inline">\(g\)</span>. A length of flexible curtain track or split pipe insulation makes a good ramp.</p>
+</section>
+<section id="which-coin-lands-first" class="level3 page-columns page-full" data-number="14.3.3">
+<h3 data-number="14.3.3" class="anchored" data-anchor-id="which-coin-lands-first"><span class="header-section-number">14.3.3</span> Which coin lands first?</h3>
+
+<div class="no-row-height column-margin column-container page-columns page-full"><div class="demo-margin beside-h3 page-columns page-full">
+<div class="equipment-box">
+<p><strong>Equipment:</strong> Ruler; Two coins.</p>
+<p>KS3 <span class="ks-dots">●●●○○</span> KS4 <span class="ks-dots">●●●●●</span> KS5 <span class="ks-dots">●●●●○</span></p>
+</div>
+<div class="margin-references">
+<p><em>See also</em> National Science Teaching Association. n.d. <a href="https://www.nsta.org/resources/independence-velocity"><span>“Independence of Velocity.”</span></a><span class="citation" data-cites="national_science_independence_of_v" hidden=""></span></p>
+</div>
+</div></div><p>Lay a ruler on the bench with one end over the edge. Put one coin on the overhanging end of the ruler, and balance a second coin on the edge of the bench just in front of the ruler’s other end. Hold the ruler at its middle and swipe it round sharply so that one end knocks the edge coin horizontally off the bench while the other end slides out from under the first coin, which simply drops. Ask the class to listen: there’s a single click as both hit the floor.</p>
+<p>The horizontal push doesn’t change how the first coin falls. Both coins start with zero vertical velocity and accelerate downwards at <span class="math inline">\(g\)</span>, so they take the same time to reach the floor, however fast one is moving sideways. Commercial versions use a spring-loaded arm.</p>
+<p><strong>Safety:</strong> aim the launch away from people.</p>
+</section>
+<section id="burn-swing-cut-predicting-a-landing-spot" class="level3 page-columns page-full" data-number="14.3.4">
+<h3 data-number="14.3.4" class="anchored" data-anchor-id="burn-swing-cut-predicting-a-landing-spot"><span class="header-section-number">14.3.4</span> Burn, swing, cut: predicting a landing spot</h3>
+
+<div class="no-row-height column-margin column-container page-columns page-full"><div class="demo-margin beside-h3 page-columns page-full">
+<div class="equipment-box">
+<p><strong>Equipment:</strong> Pendulum bob and string; Clamp stands; Razor blade fixed in a holder; Matches; Target.</p>
+<p>KS3 <span class="ks-dots">●○○○○</span> KS4 <span class="ks-dots">●●●○○</span> KS5 <span class="ks-dots">●●●●●</span></p>
+</div>
+<div class="margin-references">
+<p><em>See also</em> National Math and Science Initiative. n.d. <a href="https://www.nms.org/getmedia/11a13aa0-c719-42d4-844e-2350e7da089a/Sizzle-and-Slice.aspx"><span>“Sizzle and Slice.”</span></a><span class="citation" data-cites="national_math_an_sizzle_and_slice" hidden=""></span></p>
+</div>
+</div></div><p>A challenge that joins energy and projectiles. Pull a pendulum bob aside and hold it there with a thread tied to a stand. Fix a razor blade so that it cuts the pendulum string just as the bob passes the bottom of its swing. Burn through the holding thread: the bob swings down, its string is cut at the lowest point, and it flies off horizontally as a projectile.</p>
+<p>Before releasing it, students must predict where it will land and put a target (a paper cup or a plasticine blob) there. Energy conservation gives the speed at the bottom, <span class="math inline">\(v = \sqrt{2gh}\)</span> where <span class="math inline">\(h\)</span> is the drop of the bob; the height of the cut above the floor gives the flight time; and range = speed × time. It’s fiddly to set up, so it works better as a demonstration than a class practical.</p>
+<p><strong>Safety:</strong> take care mounting and handling the blade, and keep the flame away from anything flammable.</p>
+</section>
+<section id="two-cans-that-look-the-same" class="level3 page-columns page-full" data-number="14.3.5">
+<h3 data-number="14.3.5" class="anchored" data-anchor-id="two-cans-that-look-the-same"><span class="header-section-number">14.3.5</span> Two cans that look the same</h3>
+
+<div class="no-row-height column-margin column-container page-columns page-full"><div class="demo-margin beside-h3 page-columns page-full">
+<div class="equipment-box">
+<p><strong>Equipment:</strong> Two identical tins with lids; Sand or ball bearings, foam, a narrow tube; Ramp.</p>
+<p>KS3 <span class="ks-dots">●●○○○</span> KS4 <span class="ks-dots">●●●●○</span> KS5 <span class="ks-dots">●●●●●</span></p>
+</div>
+<div class="margin-references">
+<p>Sutton, Richard Manliffe, ed. 1938. <em>Demonstration Experiments in Physics</em>. New York: McGraw-Hill (for the American Association of Physics Teachers). Demonstration M-161.<span class="citation" data-cites="sutton1938" hidden=""></span></p>
+</div>
+</div></div><p>Make two cans of equal mass and appearance: one with a heavy core (sand or steel ball bearings in a central tube, padded with foam), the other with the mass near the rim. Ask the class to predict which will win a race down a slope, then race them. The heavy-core can always wins, but both roll up a second slope to the same height.</p>
+<p><strong>Theory:</strong> Both lose the same potential energy, but the can with mass near the rim has a larger moment of inertia, so more of its kinetic energy goes into spinning and less into moving forward. A solid cylinder of mass <span class="math inline">\(M\)</span> and radius <span class="math inline">\(r\)</span> has moment of inertia <span class="math inline">\(\tfrac{1}{2}Mr^2\)</span>, a thin hoop <span class="math inline">\(Mr^2\)</span>.</p>
+</section>
+<section id="the-weary-roller" class="level3 page-columns page-full" data-number="14.3.6">
+<h3 data-number="14.3.6" class="anchored" data-anchor-id="the-weary-roller"><span class="header-section-number">14.3.6</span> The weary roller</h3>
+
+<div class="no-row-height column-margin column-container page-columns page-full"><div class="demo-margin beside-h3 page-columns page-full">
+<div class="equipment-box">
+<p><strong>Equipment:</strong> Clear cylinder with lid (e.g.&nbsp;a tube or jar); Fine dry sand; Gentle slope.</p>
+<p>KS3 <span class="ks-dots">●●●●○</span> KS4 <span class="ks-dots">●●●●○</span> KS5 <span class="ks-dots">●●●○○</span></p>
+</div>
+<div class="margin-references">
+<p>Sutton, Richard Manliffe, ed. 1938. <em>Demonstration Experiments in Physics</em>. New York: McGraw-Hill (for the American Association of Physics Teachers). Demonstration M-163.<span class="citation" data-cites="sutton1938" hidden=""></span></p>
+</div>
+</div></div><p>Part-fill a cylinder with fine dry sand, stand it on end to pack the sand at one end, then let it roll down a gentle slope. It starts briskly but gets ‘tired’ and may stop halfway down.</p>
+<p><strong>Theory:</strong> As it rolls, the sand shakes loose and tumbles inside, turning kinetic energy into heat through internal friction.</p>
+</section>
+<section id="the-falling-chimney" class="level3 page-columns page-full" data-number="14.3.7">
+<h3 data-number="14.3.7" class="anchored" data-anchor-id="the-falling-chimney"><span class="header-section-number">14.3.7</span> The falling chimney</h3>
+
+<div class="no-row-height column-margin column-container page-columns page-full"><div class="demo-margin beside-h3 page-columns page-full">
+<div class="equipment-box">
+<p><strong>Equipment:</strong> Metre rule or plank hinged at the bottom; Small cup taped near the top; Ball (e.g.&nbsp;a table-tennis ball).</p>
+<p>KS3 <span class="ks-dots">●●○○○</span> KS4 <span class="ks-dots">●●●●○</span> KS5 <span class="ks-dots">●●●●●</span></p>
+</div>
+<div class="margin-references">
+<p><em>See also</em> Harvard University. n.d. <a href="https://sciencedemonstrations.fas.harvard.edu/presentations/falling-faster-g"><span>“Falling Faster Than g.”</span></a> Natural Sciences Lecture Demonstrations.</p>
+<p>Sutton, Richard Manliffe, ed. 1938. <em>Demonstration Experiments in Physics</em>. New York: McGraw-Hill (for the American Association of Physics Teachers). Demonstration M-206.<span class="citation" data-cites="harvard_falling_faster_than_g sutton1938" hidden=""></span></p>
+</div>
+</div></div><p>Hold a metre rule upright with one end on the table and a small cup fixed near the top, with a ball resting on the very top. Let it topple. The ball lands in the cup, because the top of the stick falls <em>faster</em> than a freely falling ball.</p>
+<p><strong>Theory:</strong> A falling stick rotates about its base; points beyond about two-thirds of its length have a downward acceleration greater than g. It’s why tall chimneys often break partway down as they topple.</p>
+</section>
+<section id="a-ring-caught-by-a-falling-chain" class="level3 page-columns page-full" data-number="14.3.8">
+<h3 data-number="14.3.8" class="anchored" data-anchor-id="a-ring-caught-by-a-falling-chain"><span class="header-section-number">14.3.8</span> A ring caught by a falling chain</h3>
+
+<div class="no-row-height column-margin column-container page-columns page-full"><div class="demo-margin beside-h3 page-columns page-full">
+<div class="equipment-box">
+<p><strong>Equipment:</strong> Loop of fine chain, about 60 to 80 cm round; Heavy metal ring, 4 to 5 cm across; Phone with slow-motion video.</p>
+<p>KS3 <span class="ks-dots">●●●●○</span> KS4 <span class="ks-dots">●●●●○</span> KS5 <span class="ks-dots">●●●●○</span></p>
+</div>
+<div class="margin-references">
+<p><em>See also</em> MEL Science. n.d. <a href="https://melscience.com/BG-en/articles/ring-and-chain-magic-trick/"><span>“Ring and Chain Magic Trick.”</span></a></p>
+<p>Futility Closet. n.d. <a href="https://www.futilitycloset.com/2018/09/08/magic-4"><span>“Magic.”</span></a><span class="citation" data-cites="futility_closet_magic mel_science_ring_and_chain_magic_t" hidden=""></span></p>
+</div>
+</div></div><p>Hang a closed loop of fine chain over your spread finger and thumb. Bring a metal ring up round both strands from below. Drop it level, and it falls off the bottom, just as you’d expect. Now hold the ring between your thumb and two fingers, and let the thumb go first. It ends up knotted into the bottom of the chain.</p>
+<p><strong>Theory:</strong> letting go on one side first gives the ring some angular momentum, so it rotates as it falls between the two strands. By the time it reaches the bottom it has turned roughly on edge. It hits the bottom of the loop and drives the slack chain outwards and up. The chain is light, so it’s thrown up fast enough to flip over the top of the ring before the ring has fallen clear, and the ring’s own weight then pulls the hitch tight. If the ring is too light, the chain isn’t thrown far enough and nothing happens.</p>
+<p>Topologically nothing has changed, and there’s no break in either loop. Push the ring up and it comes undone.</p>
+</section>
+<section id="the-gee-haw-whammy-diddle" class="level3 page-columns page-full" data-number="14.3.9">
+<h3 data-number="14.3.9" class="anchored" data-anchor-id="the-gee-haw-whammy-diddle"><span class="header-section-number">14.3.9</span> The gee-haw whammy-diddle</h3>
+
+<div class="no-row-height column-margin column-container page-columns page-full"><div class="demo-margin beside-h3 page-columns page-full">
+<div class="equipment-box">
+<p><strong>Equipment:</strong> Square stick about 25 cm long with notches along one edge; Small propeller cut from thin wood or card; Small nail or pin; Second rubbing stick.</p>
+<p>KS3 <span class="ks-dots">●●●●○</span> KS4 <span class="ks-dots">●●●●○</span> KS5 <span class="ks-dots">●●●●○</span></p>
+</div>
+<div class="margin-references">
+<p>Berry, Donna A., ed. 1987. <em>A Potpourri of Physics Teaching Ideas</em>. American Association of Physics Teachers.<span class="citation" data-cites="berry1987" hidden=""></span></p>
+</div>
+</div></div><p>An old Appalachian folk toy: a stick with a row of notches about 1 cm apart along one edge and a little propeller loosely nailed to the end. Rub a second stick briskly back and forth along the notches and the propeller spins. Then, without any visible change, the propeller reverses (“gee” and “haw” are the old commands to a horse for right and left). The secret is to press your thumb or finger against one side of the notched stick while rubbing, then switch to the other side. Students who make their own can puzzle out what is going on.</p>
+<p><strong>Theory:</strong> The rubbing makes the end of the stick vibrate both up and down and from side to side. Pressing on one side shifts the phase between these two vibrations, so the end of the stick moves in a small ellipse, like a Lissajous figure. The loose propeller hole is dragged round in that ellipse, which turns the propeller. Pressing on the other side reverses the direction round the ellipse.</p>
+</section>
+<section id="scaling-up-paper-aeroplanes" class="level3 page-columns page-full" data-number="14.3.10">
+<h3 data-number="14.3.10" class="anchored" data-anchor-id="scaling-up-paper-aeroplanes"><span class="header-section-number">14.3.10</span> Scaling up paper aeroplanes</h3>
+
+<div class="no-row-height column-margin column-container page-columns page-full"><div class="demo-margin beside-h3 page-columns page-full">
+<div class="equipment-box">
+<p><strong>Equipment:</strong> Paper of three thicknesses; Rulers and scissors.</p>
+<p>KS3 <span class="ks-dots">●●●○○</span> KS4 <span class="ks-dots">●●●●○</span> KS5 <span class="ks-dots">●●●●○</span></p>
+</div>
+<div class="margin-references">
+<p>Berry, Donna A., ed. 1987. <em>A Potpourri of Physics Teaching Ideas</em>. American Association of Physics Teachers.<span class="citation" data-cites="berry1987" hidden=""></span></p>
+</div>
+</div></div><p>Make three paper gliders of the same design: a standard one from a sheet of A4, one about 2.5 times larger from thick poster paper, and one about 0.4 times the size from tissue paper. Ask students to compare wing areas and weights, by squaring and cubing the scale factor, and predict how each will fly before you launch them. (Trim each one so it flies straight.) The big one has to go much faster to stay up and flies “like a brick”; the tiny one floats along slowly.</p>
+<p><strong>Theory:</strong> Scaling all lengths by a factor <span class="math inline">\(k\)</span> multiplies areas by <span class="math inline">\(k^2\)</span> and volumes, and so weights, by <span class="math inline">\(k^3\)</span>, if the paper is scaled in thickness too. The weight per unit wing area therefore rises in proportion to <span class="math inline">\(k\)</span>, and the glider needs a faster airspeed to support it. The same reasoning explains why insects can fly with flimsy wings and why giant animals need such thick legs.</p>
+</section>
+<section id="a-water-jet-through-rings" class="level3 page-columns page-full" data-number="14.3.11">
+<h3 data-number="14.3.11" class="anchored" data-anchor-id="a-water-jet-through-rings"><span class="header-section-number">14.3.11</span> A water jet through rings</h3>
+
+<div class="no-row-height column-margin column-container page-columns page-full"><div class="demo-margin beside-h3 page-columns page-full">
+<div class="equipment-box">
+<p><strong>Equipment:</strong> Glass jet and rubber tubing; Water supply with steady pressure; Straight pole at least 2 m long; Three rings 8-10 cm across; Thread and panel pins; Clamp stands; Bucket or sink.</p>
+<p>KS3 <span class="ks-dots">●●○○○</span> KS4 <span class="ks-dots">●●●●○</span> KS5 <span class="ks-dots">●●●●○</span></p>
+</div>
+<div class="margin-references">
+<p><em>Adapted from</em> Nuffield Foundation. n.d. <em>Nuffield Physics: Guide to Experiments III</em>. Experiment 69b.<span class="citation" data-cites="nuffield_guideiii" hidden=""></span></p>
+</div>
+</div></div><p>Strap a glass jet to one end of a straight wooden pole at least 2 m long, pointing along it. Hang three small rings (8-10 cm across) from the pole on pairs of threads at equal horizontal distances from the jet, with thread lengths in the ratio 1 : 4 : 9 (say 15 cm, 60 cm and 135 cm). Mount the pole horizontally near a sink and adjust the water supply until the jet passes through all three rings. Then tilt the whole pole to different angles: the jet still threads the rings.</p>
+<p><strong>Theory:</strong> In equal times the water travels equal distances along the pole, but falls distances in the ratio 1 : 4 : 9, because the fall is <span class="math inline">\(\tfrac{1}{2}gt^2\)</span>. Tilting the pole doesn’t matter: relative to the straight line the water would have followed without gravity, it always falls the same amount in the same time.</p>
+<p><strong>Safety:</strong> Mop up spills, and keep water away from electrical sockets.</p>
+
+
+<div id="refs" class="references csl-bib-body hanging-indent" data-entry-spacing="0" role="list" style="display: none">
+<div id="ref-brock_forces" class="csl-entry" role="listitem">
+Brock, Richard. 2019. <span>“Stories from Physics 2: Forces and Motion.”</span> Institute of Physics. 2019. <a href="https://spark.iop.org/sites/default/files/media/documents/IOP%20Stories%20from%20Physics%20forces-motion%5Bweb%5D_0.pdf">https://spark.iop.org/sites/default/files/media/documents/IOP%20Stories%20from%20Physics%20forces-motion%5Bweb%5D_0.pdf</a>.
+</div>
+<div id="ref-galileo1638" class="csl-entry" role="listitem">
+Galilei, Galileo. 1638. <em>Discorsi e Dimostrazioni Matematiche Intorno a Due Nuove Scienze</em>. Elzevir, Leiden.
+</div>
+<div id="ref-haldane1926" class="csl-entry" role="listitem">
+Haldane, J. B. S. 1926. <span>“On Being the Right Size.”</span> 1926. <a href="https://www.cs.utexas.edu/~witchel/380L/papers/right-size.html">https://www.cs.utexas.edu/~witchel/380L/papers/right-size.html</a>.
+</div>
+<div id="ref-matthews1995" class="csl-entry" role="listitem">
+Matthews, R. A. J. 1995. <span>“Tumbling Toast, Murphy’s Law and the Fundamental Constants.”</span> <em>European Journal of Physics</em> 16: 172–76. <a href="https://doi.org/10.1088/0143-0807/16/4/005">https://doi.org/10.1088/0143-0807/16/4/005</a>.
+</div>
+</div>
+</section>
+</section>
+
+</main> <!-- /main -->
+<script>
+// Margin notes, captions and small diagrams are placed beside the text they belong to.
+// Where two would overlap, this moves the lower one down until there is room.
+(function () {
+  function settle() {
+    // One margin column can hold several things for the same entry (equipment, references, a
+    // picture), so each is moved on its own.
+    var items = [];
+    document.querySelectorAll("main .column-margin").forEach(function (c) {
+      if (c.parentElement.closest(".column-margin")) return;
+      var kids = Array.prototype.slice.call(c.children);
+      items = items.concat(kids.length ? kids : [c]);
+    });
+    document.querySelectorAll("main .margin-caption, main aside").forEach(function (e) {
+      if (!e.closest(".column-margin")) items.push(e);
+    });
+    items = items.filter(function (e, i) { return items.indexOf(e) === i; });
+    items.forEach(function (e) { e.style.position = ""; e.style.top = ""; });
+    if (window.innerWidth < 992) return;
+    var boxes = items.map(function (e) {
+      var r = e.getBoundingClientRect(), pad = parseFloat(getComputedStyle(e).paddingTop) || 0;
+      return { e: e, top: r.top + window.scrollY + pad, height: Math.max(r.height, e.scrollHeight) - pad };
+    }).filter(function (b) { return b.height > 0; });
+    boxes.sort(function (a, b) { return a.top - b.top; });
+    var floor = -Infinity;
+    boxes.forEach(function (b) {
+      var shift = Math.max(0, floor - b.top);
+      if (shift > 1) { b.e.style.position = "relative"; b.e.style.top = shift + "px"; }
+      floor = b.top + shift + b.height + 10;
+    });
+  }
+  var wait;
+  function soon() { clearTimeout(wait); wait = setTimeout(settle, 100); }
+  window.addEventListener("load", settle);
+  window.addEventListener("resize", soon);
+  // pictures load as you scroll, and push things down when they arrive
+  document.addEventListener("load", function (e) { if (e.target.tagName === "IMG") soon(); }, true);
+  if (document.fonts && document.fonts.ready) document.fonts.ready.then(soon);
+})();
+</script>
+<script id="quarto-html-after-body" type="application/javascript">
+window.document.addEventListener("DOMContentLoaded", function (event) {
+  const toggleBodyColorMode = (bsSheetEl) => {
+    const mode = bsSheetEl.getAttribute("data-mode");
+    const bodyEl = window.document.querySelector("body");
+    if (mode === "dark") {
+      bodyEl.classList.add("quarto-dark");
+      bodyEl.classList.remove("quarto-light");
+    } else {
+      bodyEl.classList.add("quarto-light");
+      bodyEl.classList.remove("quarto-dark");
+    }
+  }
+  const toggleBodyColorPrimary = () => {
+    const bsSheetEl = window.document.querySelector("link#quarto-bootstrap");
+    if (bsSheetEl) {
+      toggleBodyColorMode(bsSheetEl);
+    }
+  }
+  toggleBodyColorPrimary();  
+  const disableStylesheet = (stylesheets) => {
+    for (let i=0; i < stylesheets.length; i++) {
+      const stylesheet = stylesheets[i];
+      stylesheet.rel = 'prefetch';
+    }
+  }
+  const enableStylesheet = (stylesheets) => {
+    for (let i=0; i < stylesheets.length; i++) {
+      const stylesheet = stylesheets[i];
+      stylesheet.rel = 'stylesheet';
+    }
+  }
+  const manageTransitions = (selector, allowTransitions) => {
+    const els = window.document.querySelectorAll(selector);
+    for (let i=0; i < els.length; i++) {
+      const el = els[i];
+      if (allowTransitions) {
+        el.classList.remove('notransition');
+      } else {
+        el.classList.add('notransition');
+      }
+    }
+  }
+  const toggleGiscusIfUsed = (isAlternate, darkModeDefault) => {
+    const baseTheme = document.querySelector('#giscus-base-theme')?.value ?? 'light';
+    const alternateTheme = document.querySelector('#giscus-alt-theme')?.value ?? 'dark';
+    let newTheme = '';
+    if(darkModeDefault) {
+      newTheme = isAlternate ? baseTheme : alternateTheme;
+    } else {
+      newTheme = isAlternate ? alternateTheme : baseTheme;
+    }
+    const changeGiscusTheme = () => {
+      // From: https://github.com/giscus/giscus/issues/336
+      const sendMessage = (message) => {
+        const iframe = document.querySelector('iframe.giscus-frame');
+        if (!iframe) return;
+        iframe.contentWindow.postMessage({ giscus: message }, 'https://giscus.app');
+      }
+      sendMessage({
+        setConfig: {
+          theme: newTheme
+        }
+      });
+    }
+    const isGiscussLoaded = window.document.querySelector('iframe.giscus-frame') !== null;
+    if (isGiscussLoaded) {
+      changeGiscusTheme();
+    }
+  }
+  const toggleColorMode = (alternate) => {
+    // Switch the stylesheets
+    const alternateStylesheets = window.document.querySelectorAll('link.quarto-color-scheme.quarto-color-alternate');
+    manageTransitions('#quarto-margin-sidebar .nav-link', false);
+    if (alternate) {
+      enableStylesheet(alternateStylesheets);
+      for (const sheetNode of alternateStylesheets) {
+        if (sheetNode.id === "quarto-bootstrap") {
+          toggleBodyColorMode(sheetNode);
+        }
+      }
+    } else {
+      disableStylesheet(alternateStylesheets);
+      toggleBodyColorPrimary();
+    }
+    manageTransitions('#quarto-margin-sidebar .nav-link', true);
+    // Switch the toggles
+    const toggles = window.document.querySelectorAll('.quarto-color-scheme-toggle');
+    for (let i=0; i < toggles.length; i++) {
+      const toggle = toggles[i];
+      if (toggle) {
+        if (alternate) {
+          toggle.classList.add("alternate");     
+        } else {
+          toggle.classList.remove("alternate");
+        }
+      }
+    }
+    // Hack to workaround the fact that safari doesn't
+    // properly recolor the scrollbar when toggling (#1455)
+    if (navigator.userAgent.indexOf('Safari') > 0 && navigator.userAgent.indexOf('Chrome') == -1) {
+      manageTransitions("body", false);
+      window.scrollTo(0, 1);
+      setTimeout(() => {
+        window.scrollTo(0, 0);
+        manageTransitions("body", true);
+      }, 40);  
+    }
+  }
+  const isFileUrl = () => { 
+    return window.location.protocol === 'file:';
+  }
+  const hasAlternateSentinel = () => {  
+    let styleSentinel = getColorSchemeSentinel();
+    if (styleSentinel !== null) {
+      return styleSentinel === "alternate";
+    } else {
+      return false;
+    }
+  }
+  const setStyleSentinel = (alternate) => {
+    const value = alternate ? "alternate" : "default";
+    if (!isFileUrl()) {
+      window.localStorage.setItem("quarto-color-scheme", value);
+    } else {
+      localAlternateSentinel = value;
+    }
+  }
+  const getColorSchemeSentinel = () => {
+    if (!isFileUrl()) {
+      const storageValue = window.localStorage.getItem("quarto-color-scheme");
+      return storageValue != null ? storageValue : localAlternateSentinel;
+    } else {
+      return localAlternateSentinel;
+    }
+  }
+  const darkModeDefault = false;
+  let localAlternateSentinel = darkModeDefault ? 'alternate' : 'default';
+  // Dark / light mode switch
+  window.quartoToggleColorScheme = () => {
+    // Read the current dark / light value 
+    let toAlternate = !hasAlternateSentinel();
+    toggleColorMode(toAlternate);
+    setStyleSentinel(toAlternate);
+    toggleGiscusIfUsed(toAlternate, darkModeDefault);
+  };
+  // Ensure there is a toggle, if there isn't float one in the top right
+  if (window.document.querySelector('.quarto-color-scheme-toggle') === null) {
+    const a = window.document.createElement('a');
+    a.classList.add('top-right');
+    a.classList.add('quarto-color-scheme-toggle');
+    a.href = "";
+    a.onclick = function() { try { window.quartoToggleColorScheme(); } catch {} return false; };
+    const i = window.document.createElement("i");
+    i.classList.add('bi');
+    a.appendChild(i);
+    window.document.body.appendChild(a);
+  }
+  // Switch to dark mode if need be
+  if (hasAlternateSentinel()) {
+    toggleColorMode(true);
+  } else {
+    toggleColorMode(false);
+  }
+  const icon = "";
+  const anchorJS = new window.AnchorJS();
+  anchorJS.options = {
+    placement: 'right',
+    icon: icon
+  };
+  anchorJS.add('.anchored');
+  const isCodeAnnotation = (el) => {
+    for (const clz of el.classList) {
+      if (clz.startsWith('code-annotation-')) {                     
+        return true;
+      }
+    }
+    return false;
+  }
+  const onCopySuccess = function(e) {
+    // button target
+    const button = e.trigger;
+    // don't keep focus
+    button.blur();
+    // flash "checked"
+    button.classList.add('code-copy-button-checked');
+    var currentTitle = button.getAttribute("title");
+    button.setAttribute("title", "Copied!");
+    let tooltip;
+    if (window.bootstrap) {
+      button.setAttribute("data-bs-toggle", "tooltip");
+      button.setAttribute("data-bs-placement", "left");
+      button.setAttribute("data-bs-title", "Copied!");
+      tooltip = new bootstrap.Tooltip(button, 
+        { trigger: "manual", 
+          customClass: "code-copy-button-tooltip",
+          offset: [0, -8]});
+      tooltip.show();    
+    }
+    setTimeout(function() {
+      if (tooltip) {
+        tooltip.hide();
+        button.removeAttribute("data-bs-title");
+        button.removeAttribute("data-bs-toggle");
+        button.removeAttribute("data-bs-placement");
+      }
+      button.setAttribute("title", currentTitle);
+      button.classList.remove('code-copy-button-checked');
+    }, 1000);
+    // clear code selection
+    e.clearSelection();
+  }
+  const getTextToCopy = function(trigger) {
+      const codeEl = trigger.previousElementSibling.cloneNode(true);
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+  }
+  const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+    text: getTextToCopy
+  });
+  clipboard.on('success', onCopySuccess);
+  if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+    const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+      text: getTextToCopy,
+      container: window.document.getElementById('quarto-embedded-source-code-modal')
+    });
+    clipboardModal.on('success', onCopySuccess);
+  }
+    var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+    var mailtoRegex = new RegExp(/^mailto:/);
+      var filterRegex = new RegExp("^(?:http:|https:)\/\/(?:www\.)?jrowing\.com\/");
+    var isInternal = (href) => {
+        return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+    }
+    // Inspect non-navigation links and adorn them if external
+ 	var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+    for (var i=0; i<links.length; i++) {
+      const link = links[i];
+      if (!isInternal(link.href)) {
+        // undo the damage that might have been done by quarto-nav.js in the case of
+        // links that we want to consider external
+        if (link.dataset.originalHref !== undefined) {
+          link.href = link.dataset.originalHref;
+        }
+          // target, if specified
+          link.setAttribute("target", "_blank");
+          if (link.getAttribute("rel") === null) {
+            link.setAttribute("rel", "noopener");
+          }
+      }
+    }
+  function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+    const config = {
+      allowHTML: true,
+      maxWidth: 500,
+      delay: 100,
+      arrow: false,
+      appendTo: function(el) {
+          return el.parentElement;
+      },
+      interactive: true,
+      interactiveBorder: 10,
+      theme: 'quarto',
+      placement: 'bottom-start',
+    };
+    if (contentFn) {
+      config.content = contentFn;
+    }
+    if (onTriggerFn) {
+      config.onTrigger = onTriggerFn;
+    }
+    if (onUntriggerFn) {
+      config.onUntrigger = onUntriggerFn;
+    }
+    window.tippy(el, config); 
+  }
+  const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+  for (var i=0; i<noterefs.length; i++) {
+    const ref = noterefs[i];
+    tippyHover(ref, function() {
+      // use id or data attribute instead here
+      let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+      try { href = new URL(href).hash; } catch {}
+      const id = href.replace(/^#\/?/, "");
+      const note = window.document.getElementById(id);
+      if (note) {
+        return note.innerHTML;
+      } else {
+        return "";
+      }
+    });
+  }
+  const xrefs = window.document.querySelectorAll('a.quarto-xref');
+  const processXRef = (id, note) => {
+    // Strip column container classes
+    const stripColumnClz = (el) => {
+      el.classList.remove("page-full", "page-columns");
+      if (el.children) {
+        for (const child of el.children) {
+          stripColumnClz(child);
+        }
+      }
+    }
+    stripColumnClz(note)
+    if (id === null || id.startsWith('sec-')) {
+      // Special case sections, only their first couple elements
+      const container = document.createElement("div");
+      if (note.children && note.children.length > 2) {
+        container.appendChild(note.children[0].cloneNode(true));
+        for (let i = 1; i < note.children.length; i++) {
+          const child = note.children[i];
+          if (child.tagName === "P" && child.innerText === "") {
+            continue;
+          } else {
+            container.appendChild(child.cloneNode(true));
+            break;
+          }
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(container);
+        }
+        return container.innerHTML
+      } else {
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        return note.innerHTML;
+      }
+    } else {
+      // Remove any anchor links if they are present
+      const anchorLink = note.querySelector('a.anchorjs-link');
+      if (anchorLink) {
+        anchorLink.remove();
+      }
+      if (window.Quarto?.typesetMath) {
+        window.Quarto.typesetMath(note);
+      }
+      if (note.classList.contains("callout")) {
+        return note.outerHTML;
+      } else {
+        return note.innerHTML;
+      }
+    }
+  }
+  for (var i=0; i<xrefs.length; i++) {
+    const xref = xrefs[i];
+    tippyHover(xref, undefined, function(instance) {
+      instance.disable();
+      let url = xref.getAttribute('href');
+      let hash = undefined; 
+      if (url.startsWith('#')) {
+        hash = url;
+      } else {
+        try { hash = new URL(url).hash; } catch {}
+      }
+      if (hash) {
+        const id = hash.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note !== null) {
+          try {
+            const html = processXRef(id, note.cloneNode(true));
+            instance.setContent(html);
+          } finally {
+            instance.enable();
+            instance.show();
+          }
+        } else {
+          // See if we can fetch this
+          fetch(url.split('#')[0])
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.getElementById(id);
+            if (note !== null) {
+              const html = processXRef(id, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      } else {
+        // See if we can fetch a full url (with no hash to target)
+        // This is a special case and we should probably do some content thinning / targeting
+        fetch(url)
+        .then(res => res.text())
+        .then(html => {
+          const parser = new DOMParser();
+          const htmlDoc = parser.parseFromString(html, "text/html");
+          const note = htmlDoc.querySelector('main.content');
+          if (note !== null) {
+            // This should only happen for chapter cross references
+            // (since there is no id in the URL)
+            // remove the first header
+            if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+              note.children[0].remove();
+            }
+            const html = processXRef(null, note);
+            instance.setContent(html);
+          } 
+        }).finally(() => {
+          instance.enable();
+          instance.show();
+        });
+      }
+    }, function(instance) {
+    });
+  }
+      let selectedAnnoteEl;
+      const selectorForAnnotation = ( cell, annotation) => {
+        let cellAttr = 'data-code-cell="' + cell + '"';
+        let lineAttr = 'data-code-annotation="' +  annotation + '"';
+        const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+        return selector;
+      }
+      const selectCodeLines = (annoteEl) => {
+        const doc = window.document;
+        const targetCell = annoteEl.getAttribute("data-target-cell");
+        const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+        const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+        const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+        const lineIds = lines.map((line) => {
+          return targetCell + "-" + line;
+        })
+        let top = null;
+        let height = null;
+        let parent = null;
+        if (lineIds.length > 0) {
+            //compute the position of the single el (top and bottom and make a div)
+            const el = window.document.getElementById(lineIds[0]);
+            top = el.offsetTop;
+            height = el.offsetHeight;
+            parent = el.parentElement.parentElement;
+          if (lineIds.length > 1) {
+            const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+            const bottom = lastEl.offsetTop + lastEl.offsetHeight;
+            height = bottom - top;
+          }
+          if (top !== null && height !== null && parent !== null) {
+            // cook up a div (if necessary) and position it 
+            let div = window.document.getElementById("code-annotation-line-highlight");
+            if (div === null) {
+              div = window.document.createElement("div");
+              div.setAttribute("id", "code-annotation-line-highlight");
+              div.style.position = 'absolute';
+              parent.appendChild(div);
+            }
+            div.style.top = top - 2 + "px";
+            div.style.height = height + 4 + "px";
+            div.style.left = 0;
+            let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+            if (gutterDiv === null) {
+              gutterDiv = window.document.createElement("div");
+              gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+              gutterDiv.style.position = 'absolute';
+              const codeCell = window.document.getElementById(targetCell);
+              const gutter = codeCell.querySelector('.code-annotation-gutter');
+              gutter.appendChild(gutterDiv);
+            }
+            gutterDiv.style.top = top - 2 + "px";
+            gutterDiv.style.height = height + 4 + "px";
+          }
+          selectedAnnoteEl = annoteEl;
+        }
+      };
+      const unselectCodeLines = () => {
+        const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+        elementsIds.forEach((elId) => {
+          const div = window.document.getElementById(elId);
+          if (div) {
+            div.remove();
+          }
+        });
+        selectedAnnoteEl = undefined;
+      };
+        // Handle positioning of the toggle
+    window.addEventListener(
+      "resize",
+      throttle(() => {
+        elRect = undefined;
+        if (selectedAnnoteEl) {
+          selectCodeLines(selectedAnnoteEl);
+        }
+      }, 10)
+    );
+    function throttle(fn, ms) {
+    let throttle = false;
+    let timer;
+      return (...args) => {
+        if(!throttle) { // first call gets through
+            fn.apply(this, args);
+            throttle = true;
+        } else { // all the others get throttled
+            if(timer) clearTimeout(timer); // cancel #2
+            timer = setTimeout(() => {
+              fn.apply(this, args);
+              timer = throttle = false;
+            }, ms);
+        }
+      };
+    }
+      // Attach click handler to the DT
+      const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+      for (const annoteDlNode of annoteDls) {
+        annoteDlNode.addEventListener('click', (event) => {
+          const clickedEl = event.target;
+          if (clickedEl !== selectedAnnoteEl) {
+            unselectCodeLines();
+            const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+            if (activeEl) {
+              activeEl.classList.remove('code-annotation-active');
+            }
+            selectCodeLines(clickedEl);
+            clickedEl.classList.add('code-annotation-active');
+          } else {
+            // Unselect the line
+            unselectCodeLines();
+            clickedEl.classList.remove('code-annotation-active');
+          }
+        });
+      }
+  const findCites = (el) => {
+    const parentEl = el.parentElement;
+    if (parentEl) {
+      const cites = parentEl.dataset.cites;
+      if (cites) {
+        return {
+          el,
+          cites: cites.split(' ')
+        };
+      } else {
+        return findCites(el.parentElement)
+      }
+    } else {
+      return undefined;
+    }
+  };
+  var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+  for (var i=0; i<bibliorefs.length; i++) {
+    const ref = bibliorefs[i];
+    const citeInfo = findCites(ref);
+    if (citeInfo) {
+      tippyHover(citeInfo.el, function() {
+        var popup = window.document.createElement('div');
+        citeInfo.cites.forEach(function(cite) {
+          var citeDiv = window.document.createElement('div');
+          citeDiv.classList.add('hanging-indent');
+          citeDiv.classList.add('csl-entry');
+          var biblioDiv = window.document.getElementById('ref-' + cite);
+          if (biblioDiv) {
+            citeDiv.innerHTML = biblioDiv.innerHTML;
+          }
+          popup.appendChild(citeDiv);
+        });
+        return popup.innerHTML;
+      });
+    }
+  }
+});
+</script>
+<nav class="page-navigation">
+  <div class="nav-page nav-page-previous">
+      <a href="./Fluids.html" class="pagination-link" aria-label="Fluids">
+        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text"><span class="chapter-number">13</span>&nbsp; <span class="chapter-title">Fluids</span></span>
+      </a>          
+  </div>
+  <div class="nav-page nav-page-next">
+      <a href="./Astronomy.html" class="pagination-link" aria-label="Astronomy">
+        <span class="nav-page-text"><span class="chapter-number">15</span>&nbsp; <span class="chapter-title">Astronomy</span></span> <i class="bi bi-arrow-right-short"></i>
+      </a>
+  </div>
+</nav>
+</div> <!-- /content -->
+<footer class="footer">
+  <div class="nav-footer">
+    <div class="nav-footer-left">
+<p>© 2025 Joe Rowing · <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</a> · <a href="https://www.jrowing.com/">jrowing.com</a></p>
+</div>   
+    <div class="nav-footer-center">
+      &nbsp;
+    <div class="toc-actions d-sm-block d-md-none"><ul><li><a href="https://github.com/jrowing/PhysicsTeachingSourcebook/edit/main/MiscMechanics.qmd" class="toc-action"><i class="bi bi-github"></i>Edit this page</a></li><li><a href="https://github.com/jrowing/PhysicsTeachingSourcebook/issues/new" class="toc-action"><i class="bi empty"></i>Report an issue</a></li></ul></div></div>
+    <div class="nav-footer-right">
+      <ul class="footer-items list-unstyled">
+    <li class="nav-item compact">
+    <a class="nav-link" href="https://github.com/jrowing">
+      <i class="bi bi-github" role="img">
+</i> 
+    </a>
+  </li>  
+    <li class="nav-item compact">
+    <a class="nav-link" href="https://bsky.app/profile/jrowing.com">
+      <i class="bi bi-megaphone" role="img">
+</i> 
+    </a>
+  </li>  
+    <li class="nav-item compact">
+    <a class="nav-link" href="https://www.jrowing.com">
+      <i class="bi bi-file-earmark" role="img">
+</i> 
+    </a>
+  </li>  
+</ul>
+    </div>
+  </div>
+</footer>
+
+
+
+
+<script src="site_libs/quarto-html/zenscroll-min.js"></script>
+</body></html>
