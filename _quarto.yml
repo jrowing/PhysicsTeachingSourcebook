@@ -36,7 +36,7 @@ book:
   navbar:
     title: false
     left:
-      - text: "J. Rowing"
+      - text: "J. *Rowing*"
         href: https://www.jrowing.com/
       - text: "Resources"
         href: https://www.jrowing.com/resources.html
@@ -46,6 +46,8 @@ book:
         href: index.qmd
       - text: "9702 Physics"
         href: https://www.jrowing.com/9702.html
+      - text: "IB Physics"
+        href: https://www.jrowing.com/ib-physics.html
       - text: "Pearls of wisdom"
         href: https://www.jrowing.com/resources/pearls.html
       - text: "Planner"
