@@ -3,6 +3,66 @@ title: "Electrostatics"
 format: html
 ---
 
+::: {.content-visible when-profile="plain"}
+## The ideas in plain words
+
+Static electricity gives you crackling jumpers, bad-hair days and lightning. It's the same charge that flows in a circuit, but here it's stuck in one place.
+
+### Everything is full of charge
+
+Every object is packed with positive and negative charge. We don't notice, because the two are nearly always present in equal amounts, and they cancel. When we say something is "charged", we mean that the balance has been upset very slightly.
+
+It's the negative electrons that move. Rub a balloon on your hair and some electrons transfer from one to the other. The balloon ends up with a few too many, so it's negative. Your hair has lost the same number, so it's positive. Nothing has been created. It's only been moved.
+
+### Attract and repel
+
+Opposite charges attract and like charges repel. The force gets weaker with distance, and quickly: twice as far apart means a quarter of the force. It's also astonishingly strong. If you could put one coulomb of charge at each end of a metre rule, they'd push apart with a force of nine billion newtons. A rubbed balloon has far less than a millionth of a coulomb on it.
+
+### Why a charged balloon sticks to a neutral wall
+
+This one needs a bit of thought, because the wall isn't charged. Bring the negative balloon close and it repels the electrons in the surface of the wall, so they shift very slightly away. That leaves the front of the wall a little bit positive. The positive side is nearer to the balloon than the negative side, so the attraction beats the repulsion, and the balloon sticks.
+
+This is called **induction**. It's why a charged comb picks up bits of paper and bends a stream of water, and it's behind half the demonstrations in the chapter.
+
+### Conductors and insulators
+
+In a metal, electrons can wander freely. Put extra charge on a metal ball and it spreads out over the surface at once, because like charges get as far from each other as they can. Hold the ball in your hand and the charge escapes through you to the ground.
+
+In plastic or rubber the electrons can't move about, so charge stays where you put it. That's why we rub plastic rods and not metal ones. It's also why these experiments fail on damp days: a thin film of moisture lets the charge leak away.
+
+### Fields and voltage
+
+An **electric field** is the region where a charge feels a force. We draw arrows to show which way a *positive* charge would be pushed. The field lines leave positive charges and end on negative ones.
+
+**Voltage** (or potential) is like height on a hill. A positive charge "rolls" from high to low, and the steeper the slope, the stronger the field. Charge crowds onto sharp points, so the field there is very strong. That's why sparks and "electric wind" come off points.
+
+Air is a good insulator until the field gets too strong, about 30,000 V for each centimetre. Then it breaks down and you get a spark. If you get a 1 cm spark from a door handle, there was something like 30,000 V between you and it.
+
+### So why aren't you dead?
+
+Because the amount of charge is tiny. A school Van de Graaff may reach 200,000 V, but it stores very little charge, and it's gone in a millionth of a second or so. A high voltage alone won't harm you. It takes enough current, flowing for long enough. The mains can supply that, and a balloon can't.
+
+### Where students go wrong
+
+-   **"Rubbing makes charge."** It separates charge that was already there.
+-   **"Protons move."** They're locked in the nuclei of the atoms. In solids it's electrons that move.
+-   **"Positive means it has gained something."** It has *lost* electrons.
+-   **"Attraction proves that both things are charged."** One of them could be neutral. Only repulsion proves it.
+-   **"Static is caused by friction."** Contact and separation are what matter. Rubbing just gives you more contact.
+
+### If they ask
+
+**"Why does my hair stand up on the Van de Graaff?"** Every hair gets the same sort of charge, so each one tries to get away from all the others.
+
+**"Is it safe in a car during lightning?"** Yes, much safer than outside. The metal body carries the current round you to the ground. The rubber tyres have nothing to do with it.
+
+### Demos to start with
+
+[*Floating sticky tape*][Floating sticky tape], [*Steering a drinks can with static*][Steering a drinks can with static] and [*The versorium*][The versorium].
+
+[*AI has been used to help make this a readable and sensible summary for non-specialists.*]{.plain-terms-note}
+:::
+
 ## Basic Theory
 
 ### Electric Charge ($q$)
@@ -75,7 +135,7 @@ The field strength a distance $r$ from a point charge $Q$ is $E = \dfrac{Q}{4\pi
 
 Between two parallel plates a distance $d$ apart with a p.d. $V$ across them, the field is uniform, with $E = V/d$. The force between two charges is $F = \dfrac{Q_1Q_2}{4\pi\varepsilon_0 r^2}$, and the force on a charge $Q$ in a uniform field is $F = QE = QV/d$.
 
-**Theory section by** Joe Rowing. For a fuller treatment, see Paul Peter Urone and Roger Hinrichs, [*College Physics 2e*](https://openstax.org/details/books/college-physics-2e) (OpenStax, 2022), chapters 18 and 19.
+For a fuller treatment, see Paul Peter Urone and Roger Hinrichs, [*College Physics 2e*](https://openstax.org/details/books/college-physics-2e) (OpenStax, 2022), chapters 18 and 19.
 
 
 ## Stories to enrich
@@ -84,11 +144,15 @@ Between two parallel plates a distance $d$ apart with a p.d. $V$ across them, th
 
 Around 600 BC the Greek philosopher Thales of Miletus is said to have noticed that amber (fossilised tree resin) rubbed with fur would pick up bits of straw and feathers. The Greek for amber is *ēlektron*, which is where our word "electricity" comes from. For the next two thousand years, that was more or less all anyone knew about it.
 
+![Mexican amber with insects trapped inside. *GiveMeMollusks, CC0.*](images/stories/amber.jpg){.story-picture .in-text fig-align="center" width="41%"}
+
 *Sources:* [@heilbron1979]
 
 ### Gilbert and the Naming of Electric Forces
 
 In 1600 William Gilbert, physician to Queen Elizabeth I, published *De Magnete*, the first proper scientific study of magnetism. Along the way he showed that lots of things besides amber, such as glass, sulfur and gemstones, attract light objects when rubbed, and he called them *electrica*, "like amber". He was the first to separate electrical attraction clearly from magnetism. He also built the first electroscope, a pivoted metal needle he called a *versorium*.
+
+![The title page of the 1628 edition of *De Magnete*. *Unknown artist, public domain.*](images/stories/de-magnete.jpg){.story-picture .in-text fig-align="center" width="43%"}
 
 *Sources:* [@gilbert1600; @heilbron1979]
 
@@ -96,11 +160,15 @@ In 1600 William Gilbert, physician to Queen Elizabeth I, published *De Magnete*,
 
 In the 18th century, electricity became a fashionable entertainment. Lecturers toured Europe with friction machines, making sparks, giving volunteers shocks and lighting spirits with a spark from a finger. In Paris in 1746, the Abbé Nollet discharged a Leyden jar through a line of 180 of the King's guards holding hands, who all jumped into the air together, to the delight of Louis XV.
 
+![Electrical apparatus for the 18th-century showman. *Wellcome Collection, CC BY 4.0.*](images/stories/electrical-machines.jpg){.story-picture .in-text fig-align="center" width="31%"}
+
 The Leyden jar, an early capacitor (see the capacitors chapter), could store enough charge to give a really painful shock, and was at the heart of most of these demonstrations.
 
 *Sources:* [@heilbron1979]
 
 ### Benjamin Franklin and the Kite Experiment
+
+![Franklin's kite, as Currier and Ives imagined it over a century later. *Currier and Ives, public domain.*](images/stories/franklin-kite.jpg){.story-picture width="45%" margin-width="69%"}
 
 In 1752 Benjamin Franklin flew a kite in a thunderstorm in Philadelphia, with a metal key tied near the bottom of the string. The kite was never struck by lightning (if it had been, Franklin would probably have been killed), but the rain-soaked string carried charge down from the storm cloud, and sparks jumped from the key to his knuckle and could charge a Leyden jar, showing that lightning is electrical. A month earlier, in May 1752, Thomas-François Dalibard had already drawn sparks from a tall iron rod at Marly, near Paris, following a plan Franklin had published. Franklin also gave us the words positive and negative for the two kinds of charge, and invented the lightning conductor.
 
@@ -109,6 +177,8 @@ In 1752 Benjamin Franklin flew a kite in a thunderstorm in Philadelphia, with a 
 ### Coulomb’s Torsion Balance
 
 In 1785 Charles-Augustin de Coulomb built a very sensitive torsion balance: a light rod hung from a fine silver wire, with a small charged ball on one end. Bringing up another charged ball made the rod turn, and the twist of the wire measured the tiny force. He found that the force fell off with the square of the distance, just like gravity. That's Coulomb's law.
+
+![Coulomb's drawing of his torsion balance. *Charles-Augustin de Coulomb, public domain.*](images/stories/coulomb-balance.jpg){.story-picture .in-text fig-align="center" width="44%"}
 
 *Sources:* [@coulomb1785]
 
@@ -122,9 +192,13 @@ In 1846, reports spread of a girl from Normandy, Angélique Cottin, around whom 
 
 In 1929 Robert Van de Graaff, a young American physicist, built his first generator, using a silk ribbon on a motor to carry charge up to a tin can. Later versions, with domes several metres across, reached millions of volts and were used as particle accelerators. One of his giant machines, built in 1933, is now in the Boston Museum of Science, where it still gives daily lightning shows.
 
+![A Van de Graaff generator doing what they do best. *Frank Hoffman, US Department of Energy, public domain.*](images/stories/van-de-graaff.jpg){.story-picture .in-text fig-align="center" width="44%"}
+
 *Sources:* [@wiki_vdg]
 
 ### The Shocking Truth Behind Everyday Sparks
+
+![A spark from an electrostatic machine. *Antônio Carlos M. de Queiroz, CC BY-SA 4.0.*](images/stories/spark.jpg){.story-picture width="45%" margin-width="59%"}
 
 Most people have had a shock from a door handle or a car door. Walking on a carpet or sliding across a car seat charges you up, and when you reach out to something metal, the charge jumps across in a spark. A spark like that is harmless to you, but it can be dangerous at a petrol station, or in a factory making computer chips, which is why workers there wear earthing straps.
 
@@ -134,9 +208,13 @@ Most people have had a shock from a door handle or a car door. Walking on a carp
 
 Mars is cold, dry and dusty, which is perfect for building up static charge, and Mars rovers have to be designed to cope with it. In November 2025 scientists reported that the microphone on NASA's Perseverance rover had picked up the crackle of tiny sparks, only a few centimetres long, inside passing dust devils: the first direct evidence of electrical discharges on Mars.
 
+![A dust devil on Mars and its shadow, seen from orbit. *NASA/JPL-Caltech/University of Arizona, public domain.*](images/stories/dust-devil.jpg){.story-picture .in-text fig-align="center" width="60%"}
+
 *Sources:* [@nasa_mars_sparks; @cnrs_mars]
 
 ### The Photocopier and the Power of Charge
+
+![A Xerox 914, the first really successful office photocopier. *Marcin Wichary, CC BY 2.0.*](images/stories/xerox-914.jpg){.story-picture width="45%" margin-width="85%"}
 
 A photocopier or laser printer works by electrostatics. A drum is given a uniform charge, and an image of the page is shone onto it. Where light hits the drum, the charge leaks away. Toner powder sticks to the parts that are still charged, is transferred to the paper, and is melted on by a hot roller. The process was invented by Chester Carlson, a patent lawyer tired of copying documents by hand, who made the first copy in a makeshift laboratory in Astoria, New York, on 22 October 1938. The text he copied was simply "10-22-38 ASTORIA".
 
@@ -153,7 +231,7 @@ Stand a metal rod on an insulating support, and hang a light conducting ball (fo
 The charged rod pushes electrons along the metal rod (or pulls them towards it), so the far end acquires the same sign of charge as the polythene rod. The ball, touching that end, shares that charge and is repelled. Take the charged rod away and the ball falls back.
 
 
-**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
+**Adapted from:** [@gibbs1999].
 
 ::::::: {.callout-note collapse="true"}
 ## Practical Info:
@@ -188,14 +266,18 @@ KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star
 
 ### Clearing smoke with static
 
+![The honeycomb of collecting tubes from a precipitator, before it was fitted. *Lukasz Katlewa, CC BY-SA 3.0.*](images/stories/precipitator-tubes.jpg){.story-picture width="45%"}
+
 Fix two metal plates upright and parallel inside a clear plastic sandwich box, with leads brought out through the side. Fill the box with smoke (from a smouldering taper or incense stick) and put the lid on. Connect the plates to a Van de Graaff generator or an EHT supply and switch on: the smoke vanishes within seconds as the charged particles are pulled onto the plates. Students can investigate how the clearing time depends on the voltage.
+
+![The smoke particles end up on the plates.](images/smoke-precipitator.png){fig-align="center" width="93%" fig-alt="A box with two metal plates, filled with smoke when the supply is off and clear when it is on, with the smoke on the plates."}
 
 Electrostatic precipitators in power station and factory chimneys work on exactly this principle.
 
 **Safety:** use a school EHT supply limited to 5 mA or less, and don't touch the connections while it's on.
 
 
-**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
+**Adapted from:** [@gibbs1999].
 
 ::::::: {.callout-note collapse="true"}
 ## Practical Info:
@@ -235,7 +317,7 @@ KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star
 Ask a student to stand on an insulating mat, shuffle their feet for a few seconds, and then touch the input terminal of a coulombmeter (or a charge-measuring d.c. amplifier). Record the charge. Repeat in different shoes, on a different floor covering, or after walking across a carpet. The readings vary enormously, which is a good discussion of what affects charging by friction (materials, humidity, contact area).
 
 
-**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
+**Adapted from:** [@gibbs1999].
 
 ::::::: {.callout-note collapse="true"}
 ## Practical Info:
@@ -277,7 +359,7 @@ Charge concentrates at a sharp point, so the electric field there is very strong
 **Safety:** a Van de Graaff gives sudden, harmless but startling shocks; practise beforehand so you know where the sparks go.
 
 
-**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
+**Adapted from:** [@gibbs1999].
 
 ::::::: {.callout-note collapse="true"}
 ## Practical Info:
@@ -321,8 +403,6 @@ Start by collecting examples that students already know. Good prompts:
 - Have you ever been zapped by a door handle or a car door? What had you been doing just before?
 - Why does a TV screen, or the plastic wrap from a new phone, collect dust and hair?
 
-**Idea from:** Joe Rowing.
-
 
 
 ### Bubbles near a Van de Graaff
@@ -330,7 +410,7 @@ Start by collecting examples that students already know. Good prompts:
 Switch on a Van de Graaff and blow a stream of soap bubbles towards the dome. The uncharged bubbles are first attracted to it, because the dome induces an opposite charge on their near sides. When a bubble touches the dome it picks up the same charge as the dome and is flung away at once. Charged bubbles then hover around and away from the dome, a pleasing way to see both induction and like-charge repulsion.
 
 
-**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
+**Adapted from:** [@gibbs1999].
 
 ::::::: {.callout-note collapse="true"}
 ## Practical Info:
@@ -367,8 +447,10 @@ KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star
 
 A beautiful demonstration that students never expect. Turn on a tap so that a thin, steady stream of water runs out. Bring a charged polythene rod (or a plastic comb that's been through someone's hair) close to the stream: it bends towards the rod. The charged rod induces an opposite charge in the nearby part of the stream, and that's attracted to the rod. (You'll often read that it's because water molecules are polar, but the induced charge is the main reason.) A visualiser helps a big group see it.
 
+![The near side of the stream has the opposite charge to the rod.](images/bending-water.png){fig-align="center" width="55%" fig-alt="A thin stream from a tap bending towards a negatively charged rod."}
 
-**Idea from:** a classic lecture demonstration; see [UW Physics Lecture Demos 5A40.40: Deflection of a Water Stream](https://phys-office.phys.washington.edu/lectdemo/catalog.aspx?area=5).
+
+**See also:** [@uw_demos5, 5A40.40: Deflection of a Water Stream].
 
 ::::::: {.callout-note collapse="true"}
 ## Practical Info:
@@ -444,16 +526,18 @@ KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star
 ::::::
 :::::::
 
-**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
+**Adapted from:** [@gibbs1999].
 
 ### Firing a spark plug
+
+![A spark plug from the middle of the last century. *R. Henrik Nilsson, CC BY 4.0.*](images/stories/spark-plug.jpg){.story-picture width="45%" margin-width="50%"}
 
 A car spark plug and a Van de Graaff show how petrol engines ignite their fuel. Connect the central terminal of the plug to the dome with a lead and clip, earth the plug's metal body, and switch on. A spark jumps the plug's gap every time the dome charges up. Compare the gap size with the distance a spark can jump between the dome and an earthed sphere.
 
 **Safety:** a Van de Graaff gives sudden, harmless but startling shocks; practise beforehand so you know where the sparks go.
 
 
-**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
+**Adapted from:** [@gibbs1999].
 
 ::::::: {.callout-note collapse="true"}
 ## Practical Info:
@@ -492,17 +576,19 @@ Switch on a radio near a Van de Graaff: each spark gives a crackle, because spar
 
 **Safety:** the Van de Graaff can give unexpected (harmless but startling) shocks. Practise first so you know what to expect.
 
-**Idea from:** a classic lecture demonstration; see [UW Physics Lecture Demos Radio and Charged Rod](https://phys-office.phys.washington.edu/lectdemo/catalog.aspx?area=5).
+**See also:** [@uw_demos5, Radio and Charged Rod].
 
 ### Seeing field lines with semolina
 
 **(a)** Pour a thin layer of cooking oil (or castor oil) into a shallow clear dish on a visualiser, put two electrodes into it, and sprinkle semolina or grass seed on the oil. Connect the electrodes to an EHT supply (about 5 kV). The grains line up along the electric field, giving a picture of the field lines between point electrodes, parallel plates or a point and a plate.
 
+![What the grains show.](images/semolina-patterns.png){fig-align="center" width="95%" fig-alt="Lines of semolina curve between two points, run straight between parallel plates, and end on a metal ring with jumbled grains inside it."}
+
 **(b)** Put a metal ring in the dish between the electrodes. Outside the ring the grains line up as before; inside it they stay jumbled, because there is no electric field inside a hollow conductor.
 
 **Safety:** use a school EHT supply limited to 5 mA or less, and don't touch the connections while it's on.
 
-**Idea from:** a classic lecture demonstration; see [UW Physics Lecture Demos 5B10.40: Grass Seed Electric Field](https://phys-office.phys.washington.edu/lectdemo/catalog.aspx?area=5).
+**See also:** [@uw_demos5, 5B10.40: Grass Seed Electric Field].
 
 ::::::: {.callout-note collapse="true"}
 ## Practical Info:
@@ -542,7 +628,7 @@ KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star
 
 Make a paper flower with a foil cake case for its centre. Rub a plastic bottle, and use a wire taped to it to touch the flower and charge it. The petals rise. It shows that static charge can flow along a wire, just like current electricity.
 
-**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
+**Adapted from:** [@gibbs1999].
 
 ::::::: {.callout-note collapse="true"}
 ## Practical Info:
@@ -586,7 +672,7 @@ Turn up the EHT supply to a spark counter until it's just below the point where 
 **Safety:** use a school EHT supply limited to 5 mA or less, and don't touch the connections while it's on.
 
 
-**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
+**Adapted from:** [@gibbs1999].
 
 ::::::: {.callout-note collapse="true"}
 ## Practical Info:
@@ -629,14 +715,14 @@ You can see the field around a charged dome by fixing some cotton wool, or a lon
 
 **Safety:** the Van de Graaff can give unexpected (harmless but startling) shocks. Practise first so you know what to expect.
 
-**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
+**Adapted from:** [@gibbs1999].
 
 ### Watch glass electrostatic repulsion
 
 Balance a charged polythene rod on an upturned watch glass so it can turn easily. Bring another charged polythene rod up to one end: the balanced rod turns away. Like charges repel. Bring up a charged cellulose acetate rod instead and it's attracted.
 
 
-**Idea from:** *Physics Ideas and Experiments*, compiled by Randal Henly (ASE, 2006), a collection of notes from *School Science Review* (note by Alan Ward).
+**Idea from:** [@henly2006, note by Alan Ward].
 
 ::::::: {.callout-note collapse="true"}
 ## Practical Info:
@@ -677,12 +763,14 @@ KS5: {{< fa star >}}
 
 Set up two flat aluminium plates horizontally, one above the other, about 5 cm apart (old "macro Millikan" apparatus is ideal, but two sheets of aluminium on insulating supports work just as well). Connect them to an EHT supply of up to 5 kV. Lay a few little figures cut from tissue paper on the lower plate. As you turn up the voltage, they stand up and then lift and drift up and down between the plates. Tissue paper works better than foil because it conducts poorly, so the figures charge and discharge slowly and move gently. Puffed wheat, and a sprinkling of sugar or flour, also work well: the grains bounce rapidly up and down.
 
+![The figures carry charge from plate to plate.](images/dancing-figures.png){fig-align="center" width="91%" fig-alt="Little paper figures between two charged plates: one standing on the lower plate, one rising and one falling."}
+
 Each grain picks up an induced charge, is attracted to the top plate, takes on that plate's charge, is repelled back down, and so on. Adjust the voltage and plate separation until the motion is lively but controlled.
 
 **Safety:** use a school EHT supply limited to 5 mA or less, and don't touch the connections while it's on.
 
 
-**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
+**Adapted from:** [@gibbs1999].
 
 ::::::: {.callout-note collapse="true"}
 ## Practical Info:
@@ -728,7 +816,7 @@ KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star
 Peel cling film, sticky-backed book-covering film or a plastic document wallet away from its backing, and both surfaces become charged, which is why these films cling and crackle. Test each surface with a gold-leaf electroscope (or a charge detector): the film and its backing carry opposite charges. It's a good starting point for discussing charging by separation, rather than by rubbing.
 
 
-**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
+**Adapted from:** [@gibbs1999].
 
 ::::::: {.callout-note collapse="true"}
 ## Practical Info:
@@ -765,7 +853,11 @@ KS5: {{< fa star >}}
 
 ### A model photocopier
 
+![The light-sensitive drum from a colour printer. *Raimond Spekking, CC BY-SA 4.0.*](images/stories/copier-drum.jpg){.story-picture width="45%"}
+
 Photocopiers draw in static electricity before they draw in ink, and you can do the same. With a dry cloth wrapped round a fingertip, rub a large letter onto a polythene tile. Nothing shows. Now hold the rubbed face a centimetre or so above a dish of semolina, or some other fine, dry powder. Grains leap up and the letter appears.
+
+![The grains jump to the charged part of the tile.](images/photocopier-tile.png){fig-align="center" width="82%" fig-alt="Grains of semolina leap from a dish to the charged patch in the middle of a polythene tile held above it."}
 
 In the real machine, a drum is charged all over and then light is used to remove the charge wherever the page is white. The charge that's left holds the toner, which is transferred to paper and melted on. Choose a powder that contrasts with the tile, and practise first, as it won't work on a humid day.
 
@@ -802,24 +894,78 @@ KS5: {{< fa star >}}
 ::::::
 :::::::
 
-**Idea from:** *A Potpourri of Physics Teaching Ideas*, ed. Donna A. Berry (AAPT, 1987), a collection of notes from *The Physics Teacher* ("Electrostatic charges and copying machines").
+**Idea from:** [@berry1987, ("Electrostatic charges and copying machines")].
 
-### Electrostatics toys
+### Floating tinsel with a fly stick
 
-There are some lovely old electrostatic toys, such as paper dancers that jump between two plates, and the hunter with ducks. They turn up in antique shops.
+A "fun fly stick" is a battery-powered wand with a tiny Van de Graaff generator inside. Press the button, drop a loop of very thin tinsel onto it, and the tinsel touches, puffs out into a ball and jumps off. Keep the wand underneath and you can walk it round the room.
 
-As with all physics toys, if you find one and can afford it, buy it. You may never see another.
+Ask for explanations as you go. Why does the tinsel come towards the wand at first? Why does it then leave? Why does it open out into a round shape? What will happen if someone touches it?
 
-**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
+Then set a problem. Is the wand positive or negative? Demonstration notes from different universities disagree, so it's worth testing yours: rub a polythene rod with a cloth, which makes it negative, and see whether the floating tinsel runs from it or towards it.
+
+If you haven't got a wand, a rubbed balloon or plastic pipe will do the same job for a while.
+
+**Theory:** The tinsel starts out neutral. The charged wand pulls opposite charge to the near side of it, so it's attracted. When they touch, it picks up the same sign of charge as the wand and is repelled. Every strand now has the same charge as every other, so they push each other apart and the loop opens out. It hovers where the electric force balances its weight, $QE = mg$. When someone touches it the charge escapes to earth, the force goes, and it falls or clings to them.
+
+::: {.content-visible when-profile="plain"}
+:::: {.callout-tip .plain-terms collapse="true" icon="false"}
+## In plain terms
+
+**The idea.** The wand gives the tinsel some of its own charge. Things with the same charge push apart, so the tinsel floats above the wand and its strands spread out.
+
+**Watch out for.** Students often say the tinsel is floating on air from the wand. Hold a neutral scrap of paper there and it sticks instead of blowing away.
+
+**Teaching it.** Do it in silence first and let students write down everything they notice. The attraction at the start is over quickly, and most will miss it.
+
+**Some numbers.** A 0.05 g piece of tinsel weighs about $5 \times 10^{-4}$ N. In a field of 100 kV/m it needs a charge of about 5 nC to float.
+
+[*AI has been used to help make this a readable and sensible summary for non-specialists.*]{.plain-terms-note}
+::::
+:::
+
+**Safety:** The shocks are tiny, but keep it away from anyone with a pacemaker or other medical implant, and from phones and computers. Like all electrostatics, it works badly on a humid day.
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Fun fly stick, or a balloon or plastic pipe and a cloth
+-   Very thin tinsel or foil shapes
+-   Polythene rod and cloth
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS4: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}}
+:::
+::::::
+:::::::
+
+**Idea from:** [@university_of_co_fun_fly_stick] and [@maryland_j1_06, (which give the wand opposite signs)]. **See also:** [@lincoln2025].
 
 ### A soap-bubble Millikan experiment
 
 Clamp a short metal tube in an insulated holder, connect it to the dome of a Van de Graaff, and fit a length of rubber tubing to the far end so you can blow through it. Dip the open end in soap solution and, with the generator running, blow a bubble: it picks up charge from the tube. Turn the generator off and waft the bubble between two horizontal metal plates connected to an EHT supply (or to the dome and earth). By adjusting the voltage or the plate separation, you can make the charged bubble rise, sink or hang still in mid-air, a lovely large-scale model of Millikan's oil-drop experiment. If you could find the bubble's mass, you could even work out its charge.
 
+![The forces on the bubble when it hovers.](images/soap-bubble-millikan.png){fig-align="center" width="78%" fig-alt="A positively charged bubble between two horizontal plates, with the electric force upwards and its weight downwards."}
+
 **Safety:** a Van de Graaff gives sudden, harmless but startling shocks; practise beforehand so you know where the sparks go.
 
 
-**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
+**Adapted from:** [@gibbs1999].
 
 ::::::: {.callout-note collapse="true"}
 ## Practical Info:
@@ -862,6 +1008,8 @@ KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star
 
 **(a) A giant electroscope.** Clip two long ribbons of kitchen foil together at the top so they hang face to face, and wire the clip to a Van de Graaff or a school EHT supply. The ribbons start off touching. Charge them and they spread into an upside-down V, wider and wider as the voltage climbs, and collapse when you earth them.
 
+![The giant electroscope.](images/foil-electroscope.png){fig-align="center" width="84%" fig-alt="Two foil ribbons clipped at the top and wired to a Van de Graaff spread apart into an upside-down V."}
+
 **(b) Straws that avoid each other.** Balance two plastic straws on separate threads so they hang level and close together, and charge both by rubbing them with the same cloth. They swing away from each other. This one can be a calculation as well: weigh a straw, measure how far its thread leans from the vertical, and work out the repulsive force from $F = mg\tan\theta$. Coulomb's law then gives a very rough value for the charge.
 
 **Safety:** an EHT supply for school use must be current-limited (5 mA maximum). Switch off before touching the foil or leads.
@@ -903,18 +1051,20 @@ KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star
 ::::::
 :::::::
 
-**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
+**Adapted from:** [@gibbs1999].
 
 ### Point discharge
 
 (a) Show that charge leaks away from a sharp point with a candle flame: hold it near a pin on the dome and the "electric wind" from the point blows the flame away.
+
+![The windmill turns away from its points.](images/electric-windmill.png){fig-align="center" width="73%" fig-alt="A windmill with four bent, pointed arms seen from above. Air streams off each point, and the arms turn the opposite way."}
 
 (b) The electric windmill shows the same thing: mount it on the dome or on a stand (on a polythene tile, to stop leakage), and the charge streaming off the points pushes it round.
 
 **Safety:** the Van de Graaff can give unexpected (harmless but startling) shocks. Practise first so you know what to expect.
 
 
-**Idea from:** a classic lecture demonstration; see [UW Physics Lecture Demos 5B30.40: Toepler-Holtz - Point and Candle](https://phys-office.phys.washington.edu/lectdemo/catalog.aspx?area=5).
+**See also:** [@uw_demos5, 5B30.40: Toepler-Holtz - Point and Candle].
 
 ::::::: {.callout-note collapse="true"}
 ## Practical Info:
@@ -949,12 +1099,14 @@ KS5: {{< fa star >}}
 
 ### A fluorescent tube lit by a plasma globe
 
+![A plasma globe. *Colin, CC BY-SA 3.0.*](images/stories/plasma-globe.jpg){.story-picture width="45%" margin-width="50%"}
+
 Switch on a plasma ball and hold an ordinary fluorescent tube near it, by one end, with the other end a few centimetres from the glass. The tube lights up, although it isn't connected to anything. Slide your other hand along the tube and the glow stops at your hand, as if you were wiping it off.
 
 The plasma ball's central electrode is at a high, rapidly alternating voltage, so it has a strong alternating electric field around it. The p.d. between the near and far ends of the tube is enough to excite the gas inside. Your hand connects part of the tube to earth, so only the section between your hand and the ball lights.
 
 
-**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
+**Adapted from:** [@gibbs1999].
 
 ::::::: {.callout-note collapse="true"}
 ## Practical Info:
@@ -991,12 +1143,14 @@ KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star
 
 **(a)** Stand a candle midway between two vertical metal plates connected to an EHT supply, with a sensitive meter (such as a nanoammeter) in the circuit. With the candle unlit, the meter shows nothing. Light the candle: a current flows, and the flame is pulled sideways towards one plate. The flame produces ions, so the air between the plates can now carry a current, and the charged particles in the flame are pushed along the field. Project the flame's shadow onto a screen so everyone can see the lean.
 
+![The circuit for part (a).](images/flame-between-plates.png){fig-align="center" width="78%" fig-alt="A candle flame leaning towards one of two charged plates connected to a high-voltage supply and a nanoammeter."}
+
 **(b)** A tiny gas flame on a fine jet makes a probe for electric fields: move it around between charged plates and see how far it bends. The bigger the lean, the stronger the field.
 
 **Safety:** use a school EHT supply limited to 5 mA or less, and don't touch the connections while it's on.
 
 
-**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
+**Adapted from:** [@gibbs1999].
 
 ::::::: {.callout-note collapse="true"}
 ## Practical Info:
@@ -1044,11 +1198,13 @@ You sometimes get a shock as you get out of a car. Here are some (not very serio
 
 The real answer: hold on to the metal door frame as you get out, so the charge leaks away gradually.
 
-**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
+**Adapted from:** [@gibbs1999].
 
 ### A ball that stands straight up
 
 This one makes an electric field line visible. Attach a few centimetres of thread to the crown of a Van de Graaff dome, with a pith ball or a tiny ball of foil on its free end. While the machine is off, the ball just lies against the metal. Start it up and the ball shares the dome's charge, lifts off, and hovers on its tether, pointing directly away from the surface. Attach the thread at the side instead and it points sideways. Bring a hand near and the ball leans towards you, because you have changed the shape of the field.
+
+![Wherever you fix the thread, the ball points straight outwards.](images/ball-along-field-line.png){fig-align="center" width="82%" fig-alt="Balls on threads attached at different places on a charged dome all point straight out along the field lines."}
 
 **Safety:** a Van de Graaff gives sudden, harmless but startling shocks; practise beforehand so you know where the sparks go.
 
@@ -1087,7 +1243,7 @@ KS5: {{< fa star >}}
 ::::::
 :::::::
 
-**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
+**Adapted from:** [@gibbs1999].
 
 ### Confetti from a Van de Graaff
 
@@ -1126,11 +1282,13 @@ KS5: {{< fa star >}}
 ::::::
 :::::::
 
-**Idea from:** a classic lecture demonstration; see [UT Austin Lecture Demos 5B10.25: Confetti (Puffed Wheat)](https://lecturedemos.ph.utexas.edu/demo/192).
+**See also:** [@austin_5b10_25_confetti_puffed_whe].
 
 ### No field inside a hollow conductor
 
 Theory says the electric field inside a hollow charged conductor is zero. Test it with a gold-leaf electroscope standing on an insulating tile: connect the cap to the metal case with a wire, and then charge the whole thing. The leaf doesn't move. All the charge sits on the outside of the case, and since the leaf, the cap and the case are all connected, they're at the same potential, so there's no field to push the leaf. Faraday showed the same thing in 1836 by sitting inside a large charged metal-lined box with sensitive instruments.
+
+![With the cap joined to the case there is no field to move the leaf.](images/field-free-electroscope.png){fig-align="center" width="89%" fig-alt="A gold-leaf electroscope on an insulating tile, with a wire from cap to case and positive charge on the outside; the leaf hangs straight."}
 
 **Theory:** $E = -\dfrac{dV}{dx}$; no potential difference means no field.
 
@@ -1187,10 +1345,12 @@ KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star
 
 Cut a ring from a cardboard postal tube and wedge it inside the top of a fine nylon stocking to hold it open. Hold the stocking up by the ring and rub it down with a balloon (or a polythene sheet). It inflates as if an invisible leg were inside, because every part of the stocking has the same charge and pushes every other part away. Hanging it from a Van de Graaff dome does the same, more dramatically.
 
+![Before and after rubbing.](images/phantom-leg.png){fig-align="center" width="61%" fig-alt="A limp stocking hanging from a ring, and the same stocking charged and filled out into the shape of a leg."}
+
 **Safety:** a Van de Graaff gives sudden, harmless but startling shocks; practise beforehand so you know where the sparks go.
 
 
-**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
+**Adapted from:** [@gibbs1999].
 
 ::::::: {.callout-note collapse="true"}
 ## Practical Info:
@@ -1260,7 +1420,7 @@ KS5: {{< fa star >}}
 
 **Safety:** the Van de Graaff can give unexpected (harmless but startling) shocks. Practise first so you know what to expect.
 
-**Idea from:** a classic lecture demonstration; see [Caltech Physics Demonstration Archive 11208: Van de Graaff Wig](https://physicsdemos.caltech.edu).
+**See also:** [@caltech_demos, 11208: Van de Graaff Wig].
 
 ### How big a sheet can a Van de Graaff lift?
 
@@ -1269,7 +1429,7 @@ A neat investigation. Weigh a stack of paper and work out its mass per square me
 **Safety:** a Van de Graaff gives sudden, harmless but startling shocks; practise beforehand so you know where the sparks go.
 
 
-**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
+**Adapted from:** [@gibbs1999].
 
 ::::::: {.callout-note collapse="true"}
 ## Practical Info:
@@ -1343,11 +1503,13 @@ KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star
 
 **Safety:** the Van de Graaff can give unexpected (harmless but startling) shocks. Practise first so you know what to expect.
 
-**Idea from:** a classic lecture demonstration; see [UW Physics Lecture Demos 5B10.25: Van de Graaff with Jumping Pie Pans](https://phys-office.phys.washington.edu/lectdemo/catalog.aspx?area=5).
+**See also:** [@uw_demos5, 5B10.25: Van de Graaff with Jumping Pie Pans].
 
 ### Floating sticky tape
 
 Stick a strip of clear tape (Scotch Magic Tape works well) firmly to the bench as a base. Stick two more strips on top of it, each with a folded tab at one end, then rip them off quickly one at a time. Both are now charged the same way. Lay one across the gap between two upturned plastic cups. Hold the other by its tab and bring it slowly towards the first from above: it hovers, pushed away by the like charge.
+
+![The upper strip hovers over the lower one.](images/hovering-tape.png){fig-align="center" width="61%" fig-alt="A strip of charged tape across two upturned cups, with another charged strip floating above it."}
 
 Ask how both strips ended up with the same charge (same material, same treatment), then compare with a strip pulled off the *top* of another strip, which ends up with the opposite charge.
 
@@ -1394,9 +1556,11 @@ KS5: {{< fa star >}} {{< fa star >}}
 ::::::
 :::::::
 
-**Idea from:** [Simon Poliakoff, teachphysics.org](https://www.teachphysics.org/home/electricity-and-electric-fields-ideas).
+**Idea from:** [@poliakoff_electricitya].
 
 ### Bees, flowers and static
+
+![A bumblebee with its load of pollen. *Richard Fisher, CC BY 2.0.*](images/stories/bumblebee-pollen.jpg){.story-picture width="45%" margin-width="50%"}
 
 A bee flying through the air tends to become positively charged as collisions with air molecules strip electrons from its body. When it visits a flower, pollen is attracted onto its hairs by induction, helping pollination. Even more surprising, bumblebees can sense the electric fields around flowers and learn which ones have recently been visited by another bee, because the visit changes the flower's charge. It's a lovely example of static electricity in the natural world, and may engage students who are less interested in Van de Graaff generators.
 
@@ -1442,7 +1606,7 @@ KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}}
 ::::::
 :::::::
 
-**See also:** [Clarke et al. (2013), Science: detection and learning of floral electric fields by bumblebees](https://pmc.ncbi.nlm.nih.gov/articles/PMC3619523/).
+**See also:** [@clarke2013].
 
 ### Steering a drinks can with static
 
@@ -1494,7 +1658,7 @@ KS5: {{< fa star >}} {{< fa star >}}
 ::::::
 :::::::
 
-**Idea from:** Robert Ehrlich, *Turning the World Inside Out*.
+**Idea from:** [@ehrlich1990].
 
 ### A pocket charge detector
 
@@ -1547,11 +1711,13 @@ KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
 ::::::
 :::::::
 
-**See also:** [Science on Stage Ireland 2017 booklet (pp. 58-59)](https://www.science-on-stage.eu/sites/sons-eu/files/material/sons-2017_booklet_ireland.pdf).
+**See also:** [@science_science_on_stage_ireland_2, pp. 58-59].
 
 ### A floating LED maps the potential
 
 Line opposite ends of a plastic tub with foil electrodes, fill it with tap water and connect a 24 V DC supply. Float an LED in a plastic weighing boat with its legs dipping into the water. Turned along the tub, the LED lights; turned across, it goes out.
+
+![The LED lights only when its legs are at different potentials.](images/led-in-a-field.png){fig-align="center" width="80%" fig-alt="A tub of water seen from above with an electrode at each end and equipotentials across it. An LED along the tub is lit; one across it is off."}
 
 **Theory:** There is a potential gradient (a uniform field) along the tub, so the legs pick up a p.d. when they point along the field, but not when they lie along an equipotential.
 
@@ -1603,11 +1769,13 @@ KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star
 ::::::
 :::::::
 
-**Idea from:** Brett Handley, via [Simon Poliakoff, teachphysics.org](https://www.teachphysics.org/home/electricity-and-electric-fields-ideas). More: [Perimeter Institute: Fields teacher guide (p. 24)](https://resources.perimeterinstitute.ca/products/fields).
+**Idea from:** Brett Handley, via [@poliakoff_electricitya]. **See also:** [@perimeter_fields_teacher_guide_p_2, p. 24].
 
 ### Testing Coulomb's law with a balance
 
 Wrap two table-tennis balls in aluminium tape and mount each on a plastic rod. Charge both the same way (a battery-powered "fun fly stick" is convenient), stand one rod on a sensitive top-pan balance, and lower the other ball towards it from above, measuring the separation of the centres. The balance reading changes as the balls repel; record it at several separations.
+
+![The repulsion adds to the balance reading.](images/coulomb-balance-balls.png){fig-align="center" width="54%" fig-alt="A charged ball on a rod on a balance, with a second charged ball held a distance r above it."}
 
 **Theory:** a plot of force against $1/r^2$ should be a straight line. If you assume the two balls carry equal charges $q$, the gradient gives $q^2/(4\pi\varepsilon_0)$, and so $q$.
 
@@ -1661,11 +1829,13 @@ KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star
 ::::::
 :::::::
 
-**Idea from:** ASE *Physics Ideas and Experiments*.
+**Idea from:** [@henly2006].
 
 ### How much charge is on a pen?
 
 Lower a charged pen slowly towards a tiny square of kitchen foil lying on the bench. At a certain height the foil jumps up. Measuring that height lets you estimate the charge.
+
+![The foil lifts when the attraction equals its weight.](images/foil-jumps.png){fig-align="center" width="63%" fig-alt="A negatively charged pen at a height h above a small piece of foil, with the electrostatic force upwards and the weight downwards."}
 
 **Theory:** As it approaches, the pen induces an equal and opposite charge on the foil. The foil lifts when the electrostatic attraction equals its weight, so you can solve Coulomb's law for $q$.
 
@@ -1718,6 +1888,8 @@ KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star
 
 ### A radio in a cage
 
+![Safe inside a cage while a giant Tesla coil sparks at it, at the Spark Museum in Bellingham, USA. *Allyn, CC BY-SA 4.0.*](images/stories/tesla-cage.jpg){.story-picture width="45%"}
+
 Tune a battery radio to an AM (medium wave) station, and slide it into a tunnel made of wire mesh. The further in it goes, the fainter the station gets. Then tune to FM and repeat. Depending on the size of the mesh and the open ends, FM may come through almost untouched. Wrap the radio completely in kitchen foil and both should go.
 
 With no AM radio, try a phone: put it in a foil parcel and ring it. If it still rings, look for gaps.
@@ -1753,7 +1925,7 @@ KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
 ::::::
 :::::::
 
-**Idea from:** [UPenn Demo Lab: RF Shielding](https://www.physics.upenn.edu/demolab/manuem/li9.html); [Caltech Physics Demonstration Archive 11203: Faraday Cage AM Radio](https://physicsdemos.caltech.edu).
+**Idea from:** [@pennsylvania_rf_shielding]; [@caltech_demos, 11203: Faraday Cage AM Radio].
 
 ### Make an electrophorus
 
@@ -1808,7 +1980,7 @@ KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star
 ::::::
 :::::::
 
-**Idea from:** @sutton1938, demonstration E-10.
+**Idea from:** [@sutton1938, demonstration E-10].
 
 ### Paper that sticks to the wall
 
@@ -1860,9 +2032,11 @@ KS5: {{< fa star >}} {{< fa star >}}
 ::::::
 :::::::
 
-**Idea from:** @sutton1938, demonstration E-15.
+**Idea from:** [@sutton1938, demonstration E-15].
 
 ### Lighting a neon bulb by shuffling
+
+![A neon indicator lamp. *Junkyardsparkle, CC0.*](images/stories/neon-lamp.jpg){.story-picture width="45%" margin-width="50%"}
 
 Shuffle across a carpet in rubber-soled shoes (or rub a balloon on your jumper), then touch one wire of a small neon indicator lamp to a radiator or tap while holding the other. It flashes.
 
@@ -1911,7 +2085,7 @@ KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}}
 ::::::
 :::::::
 
-**Idea from:** @sutton1938, demonstration E-18.
+**Idea from:** [@sutton1938, demonstration E-18].
 
 ### Kelvin's thunderstorm
 
@@ -1967,7 +2141,7 @@ KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star
 ::::::
 :::::::
 
-**Idea from:** @sutton1938, demonstration E-25.
+**Idea from:** [@sutton1938, demonstration E-25].
 
 ### Electrostatic ping-pong
 
@@ -2028,9 +2202,11 @@ KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}}
 ::::::
 :::::::
 
-**Idea from:** *A Potpourri of Physics Teaching Ideas*, ed. Donna A. Berry (AAPT, 1987), a collection of notes from *The Physics Teacher*.
+**Idea from:** [@berry1987].
 
 ### Lichtenberg figures
+
+![A Lichtenberg figure left in a block of acrylic by an electron beam. *Jan1959, CC BY-SA 4.0.*](images/stories/lichtenberg.jpg){.story-picture width="45%" margin-width="50%"}
 
 Lay a thin sheet of glass or acrylic on a metal plate connected to one terminal of a charged Leyden jar or Van de Graaff. Bring a sharp point connected to the other terminal down over the sheet so that it discharges onto the surface. Then dust the sheet with a fine powder: lycopodium was used traditionally, and photocopier toner works well. The powder clings to the charged regions and reveals beautiful branching, fern-like patterns. Positive and negative discharges give noticeably different shapes.
 
@@ -2085,11 +2261,13 @@ KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
 ::::::
 :::::::
 
-**Idea from:** *A Potpourri of Physics Teaching Ideas*, ed. Donna A. Berry (AAPT, 1987), a collection of notes from *The Physics Teacher*.
+**Idea from:** [@berry1987].
 
 ### The versorium
 
 William Gilbert's versorium (around 1600) is the ancestor of the electroscope, and it is cheap and impressive. Fold a strip of aluminium foil into an inverted V and balance it on the point of a long pin stuck upright in a cork or lump of Blu Tack. Bring a charged rod or balloon near and the whole pointer swings round to face it. Stand the versorium on a square of plastic and you can charge the foil itself and test whether objects attract or repel it.
+
+![The pointer turns until one end faces the rod.](images/versorium.png){fig-align="center" width="69%" fig-alt="A bent foil pointer balanced on a pin, with positive charge on the end near a negative rod and negative charge on the far end."}
 
 **Theory:** The charged rod induces opposite charge on the near end of the foil and like charge on the far end. The near end is attracted more strongly than the far end is repelled, so the pointer turns towards the rod.
 
@@ -2139,7 +2317,7 @@ KS5: {{< fa star >}} {{< fa star >}}
 ::::::
 :::::::
 
-**Idea from:** *Physics Ideas and Experiments*, compiled by Randal Henly (ASE, 2006), a collection of notes from *School Science Review* (note by D. P. Newton).
+**Idea from:** [@henly2006, note by D. P. Newton].
 
 ### Leading a straw round with your finger
 
@@ -2163,7 +2341,7 @@ Rub a plastic drinking straw with a dry paper towel, holding it by the middle, a
 ::::
 :::
 
-**Idea from:** a standard electrostatics demonstration. **See also:** the Royal Institution's [Static magic](https://www.rigb.org/sites/default/files/attachments/staticmagic_infosheet2_1_1.pdf), for more tricks with straws and balloons.
+**See also:** [@royal_institutio_static_magic, (for more tricks with straws and balloons)].
 
 ::::::: {.callout-note collapse="true"}
 ## Practical Info:
@@ -2247,4 +2425,4 @@ KS5: {{< fa star >}} {{< fa star >}}
 ::::::
 :::::::
 
-**Idea from:** *Physics Ideas and Experiments*, compiled by Randal Henly (ASE, 2006), a collection of notes from *School Science Review* (note by Alan Ward).
+**Idea from:** [@henly2006, note by Alan Ward].

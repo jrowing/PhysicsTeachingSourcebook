@@ -1,0 +1,328 @@
+# Picture credits
+
+These are the photographs, engravings and other pictures in the book that were made by someone else. Nearly all come from [Wikimedia Commons](https://commons.wikimedia.org). Many are in the public domain. The others are used under the Creative Commons licence named beside them: each keeps its own licence, whatever the licence of this book. Some have been made smaller for printing, and nothing else has been changed. Every other diagram was drawn for this book.
+
+**Scientific Enquiry**
+
+-   *N-rays: the radiation that wasn't there*: [René Blondlot](https://commons.wikimedia.org/wiki/File:N_Rays_p010.jpg), [public domain](https://creativecommons.org/publicdomain/mark/1.0/).
+-   *The neutrinos that broke the speed limit (or didn't)*: [TQB1](https://commons.wikimedia.org/wiki/File:Laboratori_Nazionali_del_Gran_Sasso,_INFN_%28TQB1%29_2014-02.jpg), [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/).
+-   *Testing Einstein with an eclipse*: [F. W. Dyson, A. S. Eddington and C. Davidson](https://commons.wikimedia.org/wiki/File:1919_eclipse_negative.jpg), [public domain](https://creativecommons.org/publicdomain/mark/1.0/).
+-   *Ravens at the gravitational wave detector*: [Alan Vernon](https://commons.wikimedia.org/wiki/File:Corvus_corax_head_profile.jpg), [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/).
+-   *Millikan's oil drops and the drift of a number*: [Robert Millikan](https://commons.wikimedia.org/wiki/File:Scheme_of_Millikan%27s_apparatus.jpg), [public domain](https://creativecommons.org/publicdomain/mark/1.0/).
+-   *Cold fusion: science by press conference*: [Hi-Res Images of Chemical Elements](https://commons.wikimedia.org/wiki/File:Palladium_%2846_Pd%29.jpg), [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/).
+
+**Basic Physics**
+
+-   *The Mars Climate Orbiter Crash*: [NASA/JPL/Corby Waste](https://commons.wikimedia.org/wiki/File:Mars_Climate_Orbiter_2.jpg), [public domain](https://creativecommons.org/publicdomain/mark/1.0/).
+-   *Fermi’s Paper Trick*: [Berlyn Brixner, Los Alamos National Laboratory](https://commons.wikimedia.org/wiki/File:Trinity_Test_Fireball_16ms.jpg), [public domain](https://creativecommons.org/publicdomain/mark/1.0/).
+-   *Reynolds’ Dye and the Number with No Units*: [Osborne Reynolds](https://commons.wikimedia.org/wiki/File:Reynolds_observations_turbulence_1883.svg), [public domain](https://creativecommons.org/publicdomain/mark/1.0/).
+-   *Galileo Rolls the Ball*: [Zde](https://commons.wikimedia.org/wiki/File:Piano_inclinato,_Museo_Galileo,_Florence,_Inv._104,_224108.jpg), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
+-   *Maxwell’s Speed of Light*: [James Clerk Maxwell](https://commons.wikimedia.org/wiki/File:A_Treatise_on_Electricity_and_Magnetism_Volume_1_003.jpg), [public domain](https://creativecommons.org/publicdomain/mark/1.0/).
+-   *Banana equivalent dose*: [Wilfredo Rodríguez](https://commons.wikimedia.org/wiki/File:Bunch_of_bananas_on_sale.jpg), [CC0](https://creativecommons.org/publicdomain/zero/1.0/).
+-   *The Smoot*: [Wally Gobetz](https://commons.wikimedia.org/wiki/File:Smoot_sign.jpg), [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/).
+
+**Work, Energy, & Power**
+
+-   *Hero’s Steam Engine: The First Work Done by Steam*: [Unknown artist](https://commons.wikimedia.org/wiki/File:Aeolipile_illustration.png), [public domain](https://creativecommons.org/publicdomain/mark/1.0/).
+-   *The Falling Weight: Joule’s Paddle Wheel Experiment*: [Glaukon](https://commons.wikimedia.org/wiki/File:James_Prescott_Joule_gravestone.JPG), [public domain](https://creativecommons.org/publicdomain/mark/1.0/).
+-   *James Joule's Honeymoon*: [Zairon](https://commons.wikimedia.org/wiki/File:Sallanches_Cascade_de_l%27Arpenaz_1.jpg), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
+-   *James Watt and the Horsepower Revolution*: [John Robison, Library of Congress](https://commons.wikimedia.org/wiki/File:Steam_engine_-_Mr._Watt%27s_double_steam_engine_from_his_specification_of_1782_LCCN2006691752.jpg), [public domain](https://creativecommons.org/publicdomain/mark/1.0/).
+-   *The Human Body: A Power Plant*: [Amfeli](https://commons.wikimedia.org/wiki/File:Mano_en_el_espectro_visible_y_en_el_infrarrojo_t%C3%A9rmico.jpg), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+
+**Forces and Newton's Laws**
+
+-   *Newton’s Apple: A Story of Stillness and Insight*: [William Stukeley, Royal Society MS/142](https://ttp.royalsociety.org/ttp/ttp.html?id=1807da00-909a-4abf-b9c1-0279a08e4bf2&type=book), [public domain](https://creativecommons.org/publicdomain/mark/1.0/).
+-   *The Horses That Couldn't Win: Magdeburg, 1650s*: [LepoRello](https://commons.wikimedia.org/wiki/File:Magedurger_Halbkugeln_Luftpumpe_Deutsches_Museum.jpg), [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/).
+-   *Sling shot theory*: [PhET Interactive Simulations, University of Colorado Boulder](https://phet.colorado.edu/sims/html/my-solar-system/latest/my-solar-system_all.html), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+-   *Simple experiments with forces*: [Briain](https://commons.wikimedia.org/wiki/File:Weeghaak.JPG), [public domain](https://creativecommons.org/publicdomain/mark/1.0/).
+-   *Measuring the thrust of a rocket motor*: [Appsoft4](https://commons.wikimedia.org/wiki/File:Model_rocket_motors_thrust_curves.svg), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
+-   *Newton’s Apple: A Story of Stillness and Insight*: [Humphrey Bolton](https://commons.wikimedia.org/wiki/File:Newton%27s_apple_tree,_Woolsthorpe_Manor_-_geograph.org.uk_-_6730001.jpg), [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/).
+-   *The Nuclear Cannon*: [US Federal Government](https://commons.wikimedia.org/wiki/File:Franklin_Prime_test,_Operation_Plumbbob,_Yucca_Flat,_Nevada_-_19570830.jpg), [public domain](https://creativecommons.org/publicdomain/mark/1.0/).
+-   *Paid in fish: how the Principia was published*: [Paul van Somer](https://commons.wikimedia.org/wiki/File:Title_page_Francis_Willughby_%27Historia_piscium%27_Oxford_1686_by_Paul_van_Somer.jpg), [public domain](https://creativecommons.org/publicdomain/mark/1.0/).
+-   *The engine that pushed on nothing*: [Cmglee](https://commons.wikimedia.org/wiki/File:Emdrive_schematic.svg), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
+
+**Inertia**
+
+-   *From "impetus" to the first law*: [Unknown artist](https://commons.wikimedia.org/wiki/File:Buridan-impetus.jpg), [public domain](https://creativecommons.org/publicdomain/mark/1.0/).
+-   *The devil's suitcase*: [Rama](https://commons.wikimedia.org/wiki/File:Foucault_gyroscope-CnAM_7688-IMG_5422-white.jpg), [CC BY-SA 3.0 France](https://creativecommons.org/licenses/by-sa/3.0/fr/).
+-   *A pound of lead or a pound of feathers?*: [Sue Corbisez](https://commons.wikimedia.org/wiki/File:Red_feather_macro_detail_%28211934581%29.jpg), [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/).
+-   *Negative mass*: [NIST/JILA/CU-Boulder](https://commons.wikimedia.org/wiki/File:Bose_Einstein_condensate.png), [public domain](https://creativecommons.org/publicdomain/mark/1.0/).
+-   *Galileo's ship*: [Stefano della Bella, Metropolitan Museum of Art](https://commons.wikimedia.org/wiki/File:Frontispiece_for_Dialogo_di_Galileo_Galilei_MET_DP818095.jpg), [CC0](https://creativecommons.org/publicdomain/zero/1.0/).
+-   *The fastest man on Earth*: [AllenS](https://commons.wikimedia.org/wiki/File:Sonic_Wind_No._1_rocket_sled_closeup.jpg), [public domain](https://creativecommons.org/publicdomain/mark/1.0/).
+
+**Momentum**
+
+-   *Descartes, Leibniz and the Argument over "Quantity of Motion"*: [The Dean of Physics](https://commons.wikimedia.org/wiki/File:Newtons_Cradle.jpg), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
+-   *"Lacks the Knowledge Ladled Out Daily in High Schools"*: [Vintage Fan 5678](https://commons.wikimedia.org/wiki/File:Launch_Frame_and_Combustion_Components_of_the_1926_Robert_Goddard_Rocket.%22_in_%27Smithsonian_Air_and_Space_Museum%27_%281st_August_2015%29.jpg), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+-   *Chadwick and the Invisible Particle*: [Bdushaw](https://commons.wikimedia.org/wiki/File:Chadwick_Neutron_Discovery.png), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
+-   *The Man Who Designed Cars to Fall Apart*: [Riley](https://commons.wikimedia.org/wiki/File:Kia_Rio_2013_crash_test_result_%288782908888%29.jpg), [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/).
+-   *Robins and the pendulum that caught bullets*: [Benjamin Robins](https://commons.wikimedia.org/wiki/File:Pendule_balistique_de_Benjamin_Robins.png), [public domain](https://creativecommons.org/publicdomain/mark/1.0/).
+
+**Circular Motion**
+
+-   *Sputnik and the Start of Space Orbits (1957)*: [NASA](https://commons.wikimedia.org/wiki/File:Sputnik_asm.jpg), [public domain](https://creativecommons.org/publicdomain/mark/1.0/).
+-   *The World’s Tallest Swing Ride*: [Benoît Prieur](https://commons.wikimedia.org/wiki/File:Orlando_Starflyer_en_f%C3%A9vrier_2022.JPG), [CC0](https://creativecommons.org/publicdomain/zero/1.0/).
+-   *Balloon Helicopter*: [MichaelFrey](https://commons.wikimedia.org/wiki/File:Ballonhelikopter_Aufgebaut_01.jpg), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
+-   *The Chair-O-Plane*: [Christian Hartlep](https://commons.wikimedia.org/wiki/File:Wellenflug_01.jpg), [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/).
+-   *Sparkler in a drill*: [Federico Bottos](https://commons.wikimedia.org/wiki/File:Night_Sparks_%28Unsplash%29.jpg), [CC0](https://creativecommons.org/publicdomain/zero/1.0/).
+-   *Toy cars, loop the loop*: [BrandonR](https://commons.wikimedia.org/wiki/File:Shockwave_coaster_sfot.jpg), [public domain](https://creativecommons.org/publicdomain/mark/1.0/).
+-   *The Spinning Space Station Idea (2001: A Space Odyssey)*: [NASA/Rick Guidice](https://commons.wikimedia.org/wiki/File:Stanford_Torus_cutaway.jpg), [public domain](https://creativecommons.org/publicdomain/mark/1.0/).
+-   *Loop-the-loop and the broken necks of Coney Island*: [A. Loeffler](https://commons.wikimedia.org/wiki/File:Flip_Flap_Railway_1900_A_Loeffler.jpg), [public domain](https://creativecommons.org/publicdomain/mark/1.0/).
+-   *Flattening the Earth*: [Pierre-Louis Maupertuis, Bibliothèque nationale de France](https://commons.wikimedia.org/wiki/File:Illustration_de_La_Figure_de_la_Terre_d%C3%A9termin%C3%A9e..._au_cercle_polaire_-_%28Non_identifi%C3%A9%29_%3B_M._de_Maupertuis,_aut._de_texte_-_btv1b2600199s.jpg), [public domain](https://creativecommons.org/publicdomain/mark/1.0/).
+-   *The real rotating space stations*: [NASA/Donald Davis](https://commons.wikimedia.org/wiki/File:Stanford_Torus_interior.jpg), [public domain](https://creativecommons.org/publicdomain/mark/1.0/).
+-   *The rattleback: a stone that changes its mind*: [Ed Keath](https://commons.wikimedia.org/wiki/File:Celt_with_weights_of_gemstone_turtles-01.jpg), [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/).
+-   *Euler's disk and the spinning coin*: [Barney Laurance](https://commons.wikimedia.org/wiki/File:Spinning_Euler%27s_Disk.jpg), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
+
+**Friction**
+
+-   *The Tragedy on the Rails: The Tay Bridge Disaster (1879)*: [Unknown artist](https://commons.wikimedia.org/wiki/File:Catastrophe_du_pont_sur_le_Tay_-_1879_-_Illustration.jpg), [public domain](https://creativecommons.org/publicdomain/mark/1.0/).
+-   *The Match That Changed the World*: [Unknown author](https://commons.wikimedia.org/wiki/File:Walker_instantaneous_light.png), [public domain](https://creativecommons.org/publicdomain/mark/1.0/).
+-   *Tanks on Ice: the Eastern Front*: [Unknown photographer](https://commons.wikimedia.org/wiki/File:Panzer_III_inverno_42-43.jpg), [public domain](https://creativecommons.org/publicdomain/mark/1.0/).
+-   *Da Vinci’s Secret Notes on Friction*: [Leonardo da Vinci](https://commons.wikimedia.org/wiki/File:Tribometre_Vinci_1.jpg), [public domain](https://creativecommons.org/publicdomain/mark/1.0/).
+-   *The Ancient Egyptian Sled and the Water Trick*: [John Gardner Wilkinson](https://commons.wikimedia.org/wiki/File:Colosse-dj%C3%A9houtih%C3%A9tep2.jpg), [public domain](https://creativecommons.org/publicdomain/mark/1.0/).
+-   *The Mystery of the Climbing Gecko*: [Bjørn Christian Tørrissen](https://commons.wikimedia.org/wiki/File:Gecko_foot_on_glass.JPG), [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/).
+-   *The Ice That Was Too Smooth*: [Godot13](https://commons.wikimedia.org/wiki/File:Brown_Bluff-2016-Tabarin_Peninsula%E2%80%93Gentoo_penguin_%28Pygoscelis_papua%29_03.jpg), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
+-   *The Violinist’s Rosin*: [Cjp24](https://commons.wikimedia.org/wiki/File:Violin_rosin_%282%29.jpg), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
+-   *Two home-made hovercraft*: [HJ Mitchell](https://commons.wikimedia.org/wiki/File:Hovercraft_off_Ryde_Pier_07.jpg), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+
+**Statics**
+
+-   *Archimedes and the Lever*: [Unknown artist](https://commons.wikimedia.org/wiki/File:Archimedes_lever.png), [public domain](https://creativecommons.org/publicdomain/mark/1.0/).
+-   *The Bridge That Didn’t Fall: Early Engineering Marvels*: [Marc Ryckaert](https://commons.wikimedia.org/wiki/File:Pont_du_Gard_004.jpg), [CC BY 2.5](https://creativecommons.org/licenses/by/2.5/).
+-   *Leonardo da Vinci’s Studies of Forces*: [Leonardo da Vinci](https://commons.wikimedia.org/wiki/File:Pont_autoportant_de_Vinci.png), [public domain](https://creativecommons.org/publicdomain/mark/1.0/).
+-   *The Eiffel Tower: Statics in the Sky*: [Louis-Émile Durandelle](https://commons.wikimedia.org/wiki/File:Louis-Emile_Durandelle,_The_Eiffel_Tower_-_State_of_the_Construction,_1888.jpg), [public domain](https://creativecommons.org/publicdomain/mark/1.0/).
+-   *The Mystery of the Hanging Chain: Catenary Curves*: [Giovanni Poleni](https://commons.wikimedia.org/wiki/File:Analogy_between_an_arch_and_a_hanging_chain_and_comparison_to_the_dome_of_St_Peter%27s_Cathedral_in_Rome.png), [public domain](https://creativecommons.org/publicdomain/mark/1.0/).
+-   *The Discovery of Stress and Strain*: [Colin](https://commons.wikimedia.org/wiki/File:Photoelasticity_-_Clear_CD_case_centre.jpg), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
+-   *The Tower of Pisa and Static Instability*: [Saffron Blaze](https://commons.wikimedia.org/wiki/File:The_Leaning_Tower_of_Pisa_SB.jpeg), [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/).
+
+**Elasticity**
+
+-   *Hooke’s Law: The Birth of Elasticity*: [Robert Hooke](https://commons.wikimedia.org/wiki/File:Hooke-2.jpg), [public domain](https://creativecommons.org/publicdomain/mark/1.0/).
+-   *The Mystery of Rubber Bands: Why Do They Snap Back?*: [Bill Ebbesen](https://commons.wikimedia.org/wiki/File:Rubber_bands_-_Colors_-_Studio_photo_2011.jpg), [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/).
+-   *Galileo’s Early Experiments on Material Stretching*: [Galileo Galilei](https://commons.wikimedia.org/wiki/File:BeamGalileiDiscorsi.png), [public domain](https://creativecommons.org/publicdomain/mark/1.0/).
+-   *The Elastic Limit and Material Failure*: [Unknown photographer](https://commons.wikimedia.org/wiki/File:TankerSchenectady.jpg), [public domain](https://creativecommons.org/publicdomain/mark/1.0/).
+-   *From Steel to Spider Silk: Diverse Elastic Materials*: [Unknown artist, Popular Science Monthly](https://commons.wikimedia.org/wiki/File:PSM_V37_D052_Sector_of_a_dew_laden_orb_web.jpg), [public domain](https://creativecommons.org/publicdomain/mark/1.0/).
+-   *The Discovery of Young’s Modulus*: [Thomas Young](https://commons.wikimedia.org/wiki/File:Young-Thomas-Lectures1807-Plate_XXX.jpg), [public domain](https://creativecommons.org/publicdomain/mark/1.0/).
+-   *Elasticity and Human Biology: Tendons and Muscles*: [Charles J. Sharp](https://commons.wikimedia.org/wiki/File:Forester_kangaroo_%28Macropus_giganteus_tasmaniensis%29_juvenile_hopping_Esk_Valley.jpg), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
+-   *The History of Stress-Strain Curves*: [Unknown photographer](https://commons.wikimedia.org/wiki/File:Lantern_Slide_-_Tangyes_Ltd,_Tensile_Testing_Machine,_circa_1910.jpg), [public domain](https://creativecommons.org/publicdomain/mark/1.0/).
+
+**Fluids**
+
+-   *Archimedes and the Golden Crown*: [Unknown artist](https://commons.wikimedia.org/wiki/File:Archimedes_bath.jpg), [public domain](https://creativecommons.org/publicdomain/mark/1.0/).
+-   *Torricelli and the First Barometer*: [Library of Congress](https://commons.wikimedia.org/wiki/File:Page_in_Lezioni_accademiche%3B_with_early_barometer_created_by_Torricelli_LCCN92518515.jpg), [public domain](https://creativecommons.org/publicdomain/mark/1.0/).
+-   *Pascal and the Power of Pressure*: [Yan' Dargent, Library of Congress](https://commons.wikimedia.org/wiki/File:Florin_P%C3%A9rier_measuring_the_mercury_level_in_a_Torricelli_barometer_near_the_top_of_the_Puy_de_D%C3%B4me.jpg), [public domain](https://creativecommons.org/publicdomain/mark/1.0/).
+-   *Bernoulli and the Paradox of Flight*: [Unknown artist](https://commons.wikimedia.org/wiki/File:Illustration_from_the_first_page_of_Hydrodynamica,_1738.jpg), [public domain](https://creativecommons.org/publicdomain/mark/1.0/).
+-   *The Sinking of the Vasa*: [Jules Verne Times Two](https://commons.wikimedia.org/wiki/File:Stern_of_the_Vasa_ship,_Vasa_Museum,_Stockholm,_Sweden_julesvernex2.jpg), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
+-   *The Sticky Flow of Honey: Viscosity in Action*: [Vraj Acharya](https://commons.wikimedia.org/wiki/File:Fresh_honeycomb_dripping_honey_India.jpg), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
+-   *The Leidenfrost Effect*: [Dirk8B](https://commons.wikimedia.org/wiki/File:Leidenfrost_effect_of_a_single_drop_of_water.jpg), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
+-   *The Dam That Spoke Pressure*: [Mario Roberto Durán Ortiz](https://commons.wikimedia.org/wiki/File:Aerial_view_Hoover_Dam_09_2017_4773_6x8.jpg), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
+-   *The Curious Case of Blood Flow*: [National Cancer Institute at Frederick](https://commons.wikimedia.org/wiki/File:Red_White_Blood_cells.jpg), [public domain](https://creativecommons.org/publicdomain/mark/1.0/).
+-   *Liquid Mirrors and Spinning Buckets*: [NASA Orbital Debris Program Office](https://commons.wikimedia.org/wiki/File:Liquid_Mirror_Telescope.jpg), [public domain](https://creativecommons.org/publicdomain/mark/1.0/).
+-   *Floating a steel needle*: [Tim McCormack](https://commons.wikimedia.org/wiki/File:Water_strider_-_surface_tension.jpg), [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/).
+
+**Miscellaneous Mechanics**
+
+-   *Why cats land on their feet*: [Étienne-Jules Marey](https://commons.wikimedia.org/wiki/File:Falling_cat_1894.jpg), [public domain](https://creativecommons.org/publicdomain/mark/1.0/).
+-   *Murphy's Law and the tumbling toast*: [Gannu03](https://commons.wikimedia.org/wiki/File:Butter_Toast.jpg), [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/).
+-   *Yo-yo satellites*: [NASA/JPL](https://commons.wikimedia.org/wiki/File:Mars_Polar_Lander_-_artist_depiction.png), [public domain](https://creativecommons.org/publicdomain/mark/1.0/).
+-   *Why there are no giants*: [History of Science Collections, University of Oklahoma Libraries](https://commons.wikimedia.org/wiki/File:Galileo-1638-129.jpg), [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/).
+-   *A mouse down a mine shaft*: [Aleksander Siermontowski](https://commons.wikimedia.org/wiki/File:Krolewska_Huta_Prezydent_mine_headframe.jpg), [public domain](https://creativecommons.org/publicdomain/mark/1.0/).
+-   *Boomerang*: [The Trustees of the British Museum](https://commons.wikimedia.org/wiki/File:Returning_Boomerang_Oc1839,0620.13.jpg), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
+-   *Spinning a soap film on a drill*: [Patrick Nordmann](https://commons.wikimedia.org/wiki/File:Film_of_soap_interference_3_RGB.jpg), [public domain](https://creativecommons.org/publicdomain/mark/1.0/).
+
+**Astronomy**
+
+-   *I suppose you think there was a "Big Bang"?*: [NASA/ESA](https://commons.wikimedia.org/wiki/File:Hubble_ultra_deep_field.jpg), [public domain](https://creativecommons.org/publicdomain/mark/1.0/).
+-   *Mary Somerville*: [Mary Somerville](https://commons.wikimedia.org/wiki/File:Mary_Somerville_Self_Portrait.jpg), [public domain](https://creativecommons.org/publicdomain/mark/1.0/).
+-   *Grote Reber*: [Grote Reber](https://commons.wikimedia.org/wiki/File:Grote_Antenna_Wheaton.gif), [public domain](https://creativecommons.org/publicdomain/mark/1.0/).
+-   *"White Dielectric Material"*: [NASA, restored by Bammesk](https://commons.wikimedia.org/wiki/File:Horn_Antenna-in_Holmdel,_New_Jersey_-_restoration1.jpg), [public domain](https://creativecommons.org/publicdomain/mark/1.0/).
+-   *Green stars...*: [NASA/ESA](https://commons.wikimedia.org/wiki/File:New_Hubble_image_of_star_cluster_Messier_15.jpg), [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/).
+-   *Vera Rubin and the Case of the Missing Mass*: [Adam Evans](https://commons.wikimedia.org/wiki/File:Andromeda_Galaxy_%28with_h-alpha%29.jpg), [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/).
+-   *When the Universe Was Dark: the Cosmic Dark Ages*: [ESA and the Planck Collaboration](https://commons.wikimedia.org/wiki/File:Cosmic_Microwave_Background_%28Planck-CMB-SMICA%29.jpg), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+-   *The Voyager Golden Record*: [NASA/JPL](https://commons.wikimedia.org/wiki/File:The_Sounds_of_Earth_Record_Cover_-_GPN-2000-001978.jpg), [public domain](https://creativecommons.org/publicdomain/mark/1.0/).
+-   *Build a comet*: [Philipp Salzgeber](https://commons.wikimedia.org/wiki/File:Comet-Hale-Bopp-29-03-1997_hires_adj.jpg), [CC BY-SA 2.0 Austria](https://creativecommons.org/licenses/by-sa/2.0/at/).
+-   *Model lunar craters*: [NASA](https://commons.wikimedia.org/wiki/File:Copernicus_%28LRO%29.png), [public domain](https://creativecommons.org/publicdomain/mark/1.0/).
+-   *Make a sundial*: [Lorenz Grässl, Metropolitan Museum of Art](https://commons.wikimedia.org/wiki/File:Portable_equatorial_sundial_MET_33419.jpg), [CC0](https://creativecommons.org/publicdomain/zero/1.0/).
+
+**Current Electricity**
+
+-   *Volta and the Frog’s Legs*: [Library of Congress](https://commons.wikimedia.org/wiki/File:Legs_of_dissected_frogs,_and_various_metallic_apparatus_used_to_measure_what_was_thought_to_be_electricity_flowing_in_animals_LCCN92518867.jpg), [public domain](https://creativecommons.org/publicdomain/mark/1.0/).
+-   *The War of the Currents: Edison vs Tesla*: [Museum of the City of New York](https://commons.wikimedia.org/wiki/File:Blizzard_1888_01.jpg), [public domain](https://creativecommons.org/publicdomain/mark/1.0/).
+-   *The Tragic Genius of Nikola Tesla*: [Unknown photographer](https://commons.wikimedia.org/wiki/File:Wardenclyffe_Tower.jpg), [public domain](https://creativecommons.org/publicdomain/mark/1.0/).
+-   *The Longest Electrical Circuit: Telegraph Wires*: [Robert Charles Dudley, Metropolitan Museum of Art](https://commons.wikimedia.org/wiki/File:H.M.S._Agamemnon_Laying_the_Atlantic_Telegraph_Cable_in_1858-_a_Whale_Crosses_the_Line_MET_DP801262.jpg), [CC0](https://creativecommons.org/publicdomain/zero/1.0/).
+-   *J.J. Thomson and the Discovery of the Electron*: [Kurzon](https://commons.wikimedia.org/wiki/File:JJ_Thomson_Cathode_Ray_Tube_2.png), [public domain](https://creativecommons.org/publicdomain/mark/1.0/).
+-   *The Baghdad Battery?*: [Chatsam](https://commons.wikimedia.org/wiki/File:Pile_de_bagdad.svg), [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/).
+-   *Daniell Cell and the Stable Current*: [Daderot and Wdwd](https://commons.wikimedia.org/wiki/File:NMAH-Daniell_cell_batteries_1836.JPG), [public domain](https://creativecommons.org/publicdomain/mark/1.0/).
+-   *Reading a pylon*: [Omukosan Shibō](https://commons.wikimedia.org/wiki/File:Insulators_and_electricity_pylon.JPG), [CC BY 2.5](https://creativecommons.org/licenses/by/2.5/).
+
+**Capacitors**
+
+-   *The Shocking Leyden Jar (1745) – The First Capacitor*: [Laplante](https://commons.wikimedia.org/wiki/File:Andreas_Cunaeus_discovering_the_Leyden_jar.png), [public domain](https://creativecommons.org/publicdomain/mark/1.0/).
+-   *The Camera Flash*: [Mister rf](https://commons.wikimedia.org/wiki/File:Xenon_flash_lamp_Metz_171_mecablitz.jpg), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
+-   *Supercapacitors in Buses and Cars*: [Sechsa](https://commons.wikimedia.org/wiki/File:Supercapacitor_-_ultracapacitor_products_of_SECH_SA.jpg), [CC0](https://creativecommons.org/publicdomain/zero/1.0/).
+-   *Capacitor Failures: The "Capacitor Plague" (2000s)*: [Ethanbrodsky](https://commons.wikimedia.org/wiki/File:Vp6_blown_capacitor.jpg), [public domain](https://creativecommons.org/publicdomain/mark/1.0/).
+-   *Why is it called a "battery"?*: [Unknown artist](https://commons.wikimedia.org/wiki/File:Leyden_jar_electric_battery.jpg), [public domain](https://creativecommons.org/publicdomain/mark/1.0/).
+
+**Electromagnetism**
+
+-   *Oersted’s Accidental Discovery*: [Augustin Privat-Deschanel](https://commons.wikimedia.org/wiki/File:Oersted_experiment.png), [public domain](https://creativecommons.org/publicdomain/mark/1.0/).
+-   *Faraday and the Spinning Disc*: [Émile Alglave](https://commons.wikimedia.org/wiki/File:Faraday_disk_generator.jpg), [public domain](https://creativecommons.org/publicdomain/mark/1.0/).
+-   *Faraday’s Journey from Bookbinder to Scientist*: [After Alexander Blaikley](https://commons.wikimedia.org/wiki/File:Professor_Faraday_lecturing_at_the_Royal_Institution,_27th_December,_1855_RIIC_0006_20110213_BAL_EP.jpg), [public domain](https://creativecommons.org/publicdomain/mark/1.0/).
+-   *The Rivalry Between Faraday and Davy*: [James Gillray, Wellcome Collection](https://commons.wikimedia.org/wiki/File:A_lecture_on_pneumatics_at_the_Royal_Institution,_London._Wellcome_M0009667.jpg), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+-   *Maxwell’s Invisible Equations*: [Newton Henry Black](https://commons.wikimedia.org/wiki/File:Magnet0873.png), [public domain](https://creativecommons.org/publicdomain/mark/1.0/).
+-   *Hertz Proves the Theory*: [Charles Grinnell Ashley and Charles Brian Hayward](https://commons.wikimedia.org/wiki/File:Hertz_spark_radio_transmitter_1887.png), [public domain](https://creativecommons.org/publicdomain/mark/1.0/).
+-   *Edison’s Dynamo and the Electrification of Cities*: [Unknown photographer](https://commons.wikimedia.org/wiki/File:Edisons_Jumbo_dynamo_in_Pearl_Street_NYC.jpg), [public domain](https://creativecommons.org/publicdomain/mark/1.0/).
+-   *The Electric Bell and the Power of Electromagnets*: [Rankin Kennedy, scanned by Andy Dingley](https://commons.wikimedia.org/wiki/File:Simple_electric_bell_%28Rankin_Kennedy,_Electrical_Installations,_Vol_V,_1903%29.jpg), [public domain](https://creativecommons.org/publicdomain/mark/1.0/).
+-   *MRI: Electromagnetism in Medicine*: [Jan Ainali](https://commons.wikimedia.org/wiki/File:MRI-Philips.JPG), [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/).
+-   *Containing the Sun: Tokamaks and Magnetic Confinement*: [Mike Garrett](https://commons.wikimedia.org/wiki/File:Alcator_C-Mod_Tokamak_Interior.jpg), [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/).
+-   *Three ways to see a magnetic field*: [MikeRun and Vera Wurmsdobler](https://commons.wikimedia.org/wiki/File:Bar-magnet-iron-filings_max.jpg), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
+-   *Barlow's wheel*: [Max Kohl](https://commons.wikimedia.org/wiki/File:Barlow%27s_wheel.jpg), [public domain](https://creativecommons.org/publicdomain/mark/1.0/).
+-   *Magnetic tape: erasing it and seeing the signal*: [Jacek Halicki](https://commons.wikimedia.org/wiki/File:2023_Kaseta_magnetofonowa_i_minikaseta_%281%29.jpg), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
+-   *A Victorian electric-shock machine*: [Wellcome Collection](https://commons.wikimedia.org/wiki/File:Magneto-electric_machine_Wellcome_M0012680.jpg), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+-   *A bicycle dynamo on the oscilloscope*: [Miriam Guterland](https://commons.wikimedia.org/wiki/File:6_V_Rad_Dynamo.jpg), [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/).
+-   *A model hearing-aid loop*: [Chihaya Sta](https://commons.wikimedia.org/wiki/File:Audio_induction_loop_Sign_on_Bus.JPG), [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/).
+
+**Electrostatics**
+
+-   *The Ancient Amber Mystery*: [GiveMeMollusks](https://commons.wikimedia.org/wiki/File:Chiapas_amber_containing_insects.jpg), [CC0](https://creativecommons.org/publicdomain/zero/1.0/).
+-   *Gilbert and the Naming of Electric Forces*: [Unknown artist](https://commons.wikimedia.org/wiki/File:De_Magnete_Title_Page_1628_edition.jpg), [public domain](https://creativecommons.org/publicdomain/mark/1.0/).
+-   *The Sparks That Shocked Enlightenment Scientists*: [Wellcome Collection](https://commons.wikimedia.org/wiki/File:Electricity%3B_electro-static_equipment._Engraving,_n.d._%28late_Wellcome_V0025401.jpg), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+-   *Benjamin Franklin and the Kite Experiment*: [Currier and Ives](https://commons.wikimedia.org/wiki/File:Benjamin_Franklin_Lightning_Experiment_1752.jpg), [public domain](https://creativecommons.org/publicdomain/mark/1.0/).
+-   *Coulomb’s Torsion Balance*: [Charles-Augustin de Coulomb](https://commons.wikimedia.org/wiki/File:Balance_de_Coulomb.jpg), [public domain](https://creativecommons.org/publicdomain/mark/1.0/).
+-   *The Van de Graaff Generator and the Hair-Raising Effect*: [Frank Hoffman, US Department of Energy](https://commons.wikimedia.org/wiki/File:Van_de_Graaff_at_American_Museum_of_Science_and_Energy_Oak_Ridge.jpg), [public domain](https://creativecommons.org/publicdomain/mark/1.0/).
+-   *The Shocking Truth Behind Everyday Sparks*: [Antônio Carlos M. de Queiroz](https://commons.wikimedia.org/wiki/File:Electrostatic_machine_spark_I.jpg), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
+-   *Static on Mars: A Real Problem*: [NASA/JPL-Caltech/University of Arizona](https://commons.wikimedia.org/wiki/File:A_dust_devil_with_shadow_on_Mars.tif), [public domain](https://creativecommons.org/publicdomain/mark/1.0/).
+-   *The Photocopier and the Power of Charge*: [Marcin Wichary](https://commons.wikimedia.org/wiki/File:Museumofbusinesshistoryandtechnology_%2832000832472%29.jpg), [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/).
+-   *A fluorescent tube lit by a plasma globe*: [Colin](https://commons.wikimedia.org/wiki/File:Plasma_globe_60th.jpg), [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/).
+-   *Lichtenberg figures*: [Jan1959](https://commons.wikimedia.org/wiki/File:Lichtenberg_figure_within_a_acrylic_block.jpg), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
+-   *Bees, flowers and static*: [Richard Fisher](https://commons.wikimedia.org/wiki/File:Bee_at_Wisley_Gardens.jpg), [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/).
+-   *A model photocopier*: [Raimond Spekking](https://commons.wikimedia.org/wiki/File:Xerox_WorkCentre_6605_-_photoconductor_drum-8998.jpg), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
+-   *Lighting a neon bulb by shuffling*: [Junkyardsparkle](https://commons.wikimedia.org/wiki/File:AC_powered_NE-2_type_neon_lamp_close-up.jpg), [CC0](https://creativecommons.org/publicdomain/zero/1.0/).
+-   *Firing a spark plug*: [R. Henrik Nilsson](https://commons.wikimedia.org/wiki/File:Mid_20th_century_Beru_spark_plug_175_18_U2_Ludwigsburg_Germany.jpg), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+-   *Clearing smoke with static*: [Lukasz Katlewa](https://commons.wikimedia.org/wiki/File:Collection_electrode_of_electrostatic_precipitator_in_waste_incineration_plant_in_Gdansk.jpg), [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/).
+-   *A radio in a cage*: [Allyn](https://commons.wikimedia.org/wiki/File:Spark_Museum_Megazapper.jpg), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
+
+**Gravity**
+
+-   *Newton’s Apple and the Invisible Pull*: [Herman Eckelmann](https://commons.wikimedia.org/wiki/File:Voyager_Golden_Record_110._Page_of_book_%28Newton,_System_of_the_World%29.png), [public domain](https://creativecommons.org/publicdomain/mark/1.0/).
+-   *Cavendish’s “Weighing the Earth” Experiment*: [Henry Cavendish](https://commons.wikimedia.org/wiki/File:Cavendish_Experiment.png), [public domain](https://creativecommons.org/publicdomain/mark/1.0/).
+-   *Einstein’s Elevator: Gravity as Curved Space*: [NASA/ESA/STScI](https://commons.wikimedia.org/wiki/File:Einstein_cross.jpg), [public domain](https://creativecommons.org/publicdomain/mark/1.0/).
+-   *The Mystery of Mercury’s Orbit*: [NASA/Johns Hopkins University Applied Physics Laboratory/Carnegie Institution of Washington](https://commons.wikimedia.org/wiki/File:Mercury_in_color_-_Prockter07-edit1.jpg), [public domain](https://creativecommons.org/publicdomain/mark/1.0/).
+-   *The First Gravitational Wave Detection*: [Caltech/MIT/LIGO Lab](https://commons.wikimedia.org/wiki/File:GW150914_Strain-diagrams_whitebg.png), [CC0](https://creativecommons.org/publicdomain/zero/1.0/).
+-   *The Feather and the Hammer on the Moon*: [NASA](https://commons.wikimedia.org/wiki/File:Apollo_15_Mission_image_-_Panoramic_view_north_of_Station_1,_northwest_of_Hadley_Rille_%28as15-85-11425%29.jpg), [public domain](https://creativecommons.org/publicdomain/mark/1.0/).
+-   *Black Holes: Gravity’s Ultimate Prison*: [Event Horizon Telescope](https://commons.wikimedia.org/wiki/File:Black_hole_-_Messier_87_crop_max_res.jpg), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+-   *Galileo’s Tower of Pisa Experiment (Maybe)*: [Ray in Manila](https://commons.wikimedia.org/wiki/File:Cathedral_and_Bell_Tower,_Square_of_Miracles,_Pisa_%2829409772904%29.jpg), [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/).
+-   *The Earth-Moon Dance: Tides and Fields*: [Dylan Kereluk](https://commons.wikimedia.org/wiki/File:Bay_of_Fundy_-_Tide_Out.jpg), [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/).
+-   *The Pioneer Anomaly: Gravity’s Unexplained Pull?*: [NASA/Don Davis](https://commons.wikimedia.org/wiki/File:An_artist%27s_impression_of_a_Pioneer_spacecraft_on_its_way_to_interstellar_space.jpg), [public domain](https://creativecommons.org/publicdomain/mark/1.0/).
+
+**Gas Laws**
+
+-   *The Sealed Fountain of Hero of Alexandria*: [Unknown artist](https://commons.wikimedia.org/wiki/File:Heron_-_automatische_Tempelt%C3%BCr.png), [public domain](https://creativecommons.org/publicdomain/mark/1.0/).
+-   *Boyle and the Bending Air*: [Robert Boyle](https://commons.wikimedia.org/wiki/File:Boyle_air_pump.jpg), [public domain](https://creativecommons.org/publicdomain/mark/1.0/).
+-   *Von Guericke’s Vacuum Spectacle and the Collapsing Can*: [Gaspar Schott](https://commons.wikimedia.org/wiki/File:Magdeburg.jpg), [public domain](https://creativecommons.org/publicdomain/mark/1.0/).
+-   *The Tragic Flight of the Zénith (1875)*: [Albert Tissandier](https://commons.wikimedia.org/wiki/File:The_balloon_Z%C3%A9nith_-_flight_from_Paris_to_Arcachon_in_March,_1875_%28cropped%29.jpg), [public domain](https://creativecommons.org/publicdomain/mark/1.0/).
+-   *Charles’s Flight and the Expanding Balloon*: [Unknown artist](https://commons.wikimedia.org/wiki/File:Jacques_Charles_Ballon_1783_Gonesse.jpg), [public domain](https://creativecommons.org/publicdomain/mark/1.0/).
+-   *The Deep-Sea Diver and the Bends*: [The American Cyclopædia](https://commons.wikimedia.org/wiki/File:AmCyc_Caisson_-_Caisson_of_East_River_Bridge.jpg), [public domain](https://creativecommons.org/publicdomain/mark/1.0/).
+
+**Thermal Physics**
+
+-   *The Caloric Theory and Its Fall*: [Antoine Lavoisier](https://commons.wikimedia.org/wiki/File:Ice_calorimeter.jpg), [public domain](https://creativecommons.org/publicdomain/mark/1.0/).
+-   *Rumford’s Cannon-Boring Experiment*: [Jan Verbruggen](https://commons.wikimedia.org/wiki/File:Jan_Verbruggen_Foudary_Drawing_47_Horizontal_Boring_Machine_%28cropped%29.JPG), [public domain](https://creativecommons.org/publicdomain/mark/1.0/).
+-   *Joule’s Mechanical Equivalent of Heat*: [Jacob Abbott, Harper's](https://commons.wikimedia.org/wiki/File:Joule%27s_Apparatus_%28Harper%27s_Scan%29.png), [public domain](https://creativecommons.org/publicdomain/mark/1.0/).
+-   *The Discovery of Absolute Zero*: [Adville](https://commons.wikimedia.org/wiki/File:Liquid_helium_dewars.jpg), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
+-   *Carnot’s Heat Engine and Efficiency*: [Sadi Carnot, redrawn by ElioPrrl](https://commons.wikimedia.org/wiki/File:Sadi_Carnot_-_Reflexions_sur_la_puissance_motrice_du_feu,_1824_-_Fig._3.svg), [public domain](https://creativecommons.org/publicdomain/mark/1.0/).
+-   *The Strange Behaviour of Superfluids*: [Bmatulis](https://commons.wikimedia.org/wiki/File:Liquid_helium_superfluid_phase.jpg), [public domain](https://creativecommons.org/publicdomain/mark/1.0/).
+-   *The Greenhouse Effect and Climate Science*: [Eunice Foote](https://commons.wikimedia.org/wiki/File:Eunice_Foote_-_%22Circumstances_Affecting_the_Heat_of_the_Sun%27s_Rays%22_%281856%29.png), [public domain](https://creativecommons.org/publicdomain/mark/1.0/).
+-   *Fourier’s Heat Equation and Heat Flow*: [French Government](https://commons.wikimedia.org/wiki/File:Description_de_l%27%C3%89gypte_Frontispiece.png), [public domain](https://creativecommons.org/publicdomain/mark/1.0/).
+-   *The Boltzmann Constant and Statistical Mechanics*: [Daderot](https://commons.wikimedia.org/wiki/File:Zentralfriedhof_Vienna_-_Boltzmann.JPG), [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/).
+-   *The Evolution of Thermometers*: [Chatsam](https://commons.wikimedia.org/wiki/File:Mus%C3%A9e_des_Arts_et_M%C3%A9tiers_thermoscope_de_galil%C3%A9e_1592.JPG), [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/).
+-   *Crookes radiometer*: [Jamain](https://commons.wikimedia.org/wiki/File:Crookes_radiometer_J1.jpg), [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/).
+-   *Galileo's thermometer*: [Fenners](https://commons.wikimedia.org/wiki/File:Galileo_Thermometer_closeup.jpg), [public domain](https://creativecommons.org/publicdomain/mark/1.0/).
+-   *Toys that change colour*: [Damianosullivan](https://commons.wikimedia.org/wiki/File:Hot_Cold_mug.jpg), [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/).
+-   *A flame that can't get through a gauze*: [PereslavlFoto](https://commons.wikimedia.org/wiki/File:Davy-lamp-0462.jpg), [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/).
+-   *Prince Rupert's drops*: [Mg3kc](https://commons.wikimedia.org/wiki/File:Prince_Ruperts_drops.jpg), [public domain](https://creativecommons.org/publicdomain/mark/1.0/).
+-   *A model geyser*: [Diego Delso](https://commons.wikimedia.org/wiki/File:Strokkur,_%C3%81rea_geot%C3%A9rmica_de_Geysir,_Su%C3%B0urland,_Islandia,_2014-08-16,_DD_086.JPG), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
+-   *Why penguins huddle*: [Jose Lopez Jr.](https://commons.wikimedia.org/wiki/File:Emperor_penguin_chicks_at_Sea_World_%C2%B7_DF-ST-90-04598.JPG), [public domain](https://creativecommons.org/publicdomain/mark/1.0/).
+-   *An engine that runs both ways*: [Josh Charles](https://commons.wikimedia.org/wiki/File:Stirling_Engine_Model_-_Side.jpg), [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/).
+-   *Baked Alaska*: [Smuconlaw](https://commons.wikimedia.org/wiki/File:Bombe_Alaska,_Shashlik_Restaurant,_Singapore_-_20140125.jpg), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
+-   *A bin-bag hot air balloon*: [Randy Oostdyk](https://commons.wikimedia.org/wiki/File:Ballon2.jpg), [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/).
+-   *Big ears and cooling*: [Timothy Akolamazima](https://commons.wikimedia.org/wiki/File:African_elephant_front_view_portrait.jpg), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
+-   *Memory metal*: [Petermaerki](https://commons.wikimedia.org/wiki/File:Nitinoldraht_geglueht.jpg), [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/).
+-   *Expansion of solids and liquids*: [Nicolas Taveneaux](https://commons.wikimedia.org/wiki/File:MODULE_8.jpg), [public domain](https://creativecommons.org/publicdomain/mark/1.0/).
+-   *How much bigger is a gas?*: [Christopher from Salem, Oregon](https://commons.wikimedia.org/wiki/File:Dry_Ice_Sublimation_1.jpg), [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/).
+-   *A candle-powered carousel*: [Ecelan](https://commons.wikimedia.org/wiki/File:Bamberg_-_Weihnachtsmarkt_-_Weihnachtspyramide_02.jpg), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
+
+**Vibrations and Waves**
+
+-   *Huygens’ Principle and the Wave Theory of Light*: [Christiaan Huygens](https://commons.wikimedia.org/wiki/File:Huyghens_-_Trait%C3%A9_de_la_lumi%C3%A8re_-_Fig._6-7.svg), [public domain](https://creativecommons.org/publicdomain/mark/1.0/).
+-   *Young’s Double-Slit Experiment: The Wave Nature of Light*: [Thomas Young](https://commons.wikimedia.org/wiki/File:Young_Diffraction.png), [public domain](https://creativecommons.org/publicdomain/mark/1.0/).
+-   *The Mystery of Sound Waves: From Vibrations to Hearing*: [Franchino Gaffurio](https://commons.wikimedia.org/wiki/File:Gaffurio_Pythagoras.png), [public domain](https://creativecommons.org/publicdomain/mark/1.0/).
+-   *The Discovery of Electromagnetic Waves*: [Heinrich Hertz](https://commons.wikimedia.org/wiki/File:Hertz_spark_gap_transmitter_and_parabolic_antenna.png), [public domain](https://creativecommons.org/publicdomain/mark/1.0/).
+-   *Seismology: Waves Revealing Earth’s Interior*: [Z22](https://commons.wikimedia.org/wiki/File:Seismogram_at_Weston_Observatory.JPG), [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/).
+-   *The Doppler Effect: Changing Pitch and Colour*: [Sense Jan van der Molen](https://commons.wikimedia.org/wiki/File:Picture_of_the_first_%27wall_formula%27_in_the_city_of_Utrecht_01.jpg), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
+-   *Water Waves and Tsunamis: The Power of Waves in Nature*: [Philip A. McDaniel, US Navy](https://commons.wikimedia.org/wiki/File:US_Navy_050102-N-9593M-040_A_village_near_the_coast_of_Sumatra_lays_in_ruin_after_the_Tsunami_that_struck_South_East_Asia.jpg), [public domain](https://creativecommons.org/publicdomain/mark/1.0/).
+-   *The Quantum Wave: Matter’s Strange Behaviour*: [Science Museum Group](https://commons.wikimedia.org/wiki/File:A565_G_P_Thomson_Electron_Diffraction.jpg), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+-   *The Invention of Radio: Harnessing Electromagnetic Waves*: [IMR2000](https://commons.wikimedia.org/wiki/File:Marconi,_Signal_Hill,_Newfoundland_and_Labrador.jpg), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
+-   *Resonance and Natural Frequencies: When Waves Amplify*: [Barney Elliott](https://commons.wikimedia.org/wiki/File:Tacoma_Narrows_still.png), [public domain](https://creativecommons.org/publicdomain/mark/1.0/).
+-   *Savart's wheel*: [Unknown artist, Popular Science Monthly](https://commons.wikimedia.org/wiki/File:PSM_V03_D018_Savart_apparatus.jpg), [public domain](https://creativecommons.org/publicdomain/mark/1.0/).
+-   *Standing waves on plates - the drum*: [Unknown artist](https://commons.wikimedia.org/wiki/File:Bowing_chladni_plate.png), [public domain](https://creativecommons.org/publicdomain/mark/1.0/).
+-   *Metronomes that fall into step*: [Twin-loc.fr](https://commons.wikimedia.org/wiki/File:Millennium_Bridge_2015.jpg), [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/).
+
+**Optics**
+
+-   *Alhazen, the camera obscura and the faked madness*: [Wellcome Collection](https://commons.wikimedia.org/wiki/File:Optics%3B_the_principle_of_the_camera_obscura._Engraving._Wellcome_V0025358.jpg), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+-   *Thomas Young and the swans*: [ASP](https://commons.wikimedia.org/wiki/File:MuteSwanInLakeWaterRipples.jpg), [public domain](https://creativecommons.org/publicdomain/mark/1.0/).
+-   *Polarisation from a palace window*: [Benh Lieu Song, edited by Sanchezn](https://commons.wikimedia.org/wiki/File:Palais_Luxembourg_Sunset_Edit.JPG), [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/).
+-   *Hubble's flawed mirror*: [NASA](https://commons.wikimedia.org/wiki/File:Improvement_in_Hubble_images_after_SMM1.jpg), [public domain](https://creativecommons.org/publicdomain/mark/1.0/).
+-   *Snell's window: how fish see anglers*: [Hellbus](https://commons.wikimedia.org/wiki/File:Snell%27s_window,_St._Louis_Zoo.jpg), [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/).
+-   *Light in a jet of water*: [Christophe Finot](https://commons.wikimedia.org/wiki/File:Injection_dans_une_fibre_optique_plastique_3.JPG), [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/).
+-   *The camera obscura*: [Benjamin Seigh](https://commons.wikimedia.org/wiki/File:8-21-17_Eclipse_tree_shadows_in_Pittsburgh,_Pennsylvania.jpg), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
+-   *Light reflection in a cube*: [NASA](https://commons.wikimedia.org/wiki/File:AS11-40-5952_-_Apollo_11_-_Apollo_11_Mission_image_-_The_Laser_Ranging_Retroreflector_%28LRRR%29_-_NARA_-_16685293.jpg), [public domain](https://creativecommons.org/publicdomain/mark/1.0/).
+-   *CD and DVD diffraction*: [Yann Droneaud](https://commons.wikimedia.org/wiki/File:Rainbow_on_CD-ROM.jpg), [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/).
+-   *Interference colours in butterfly wings*: [OKJaguar](https://commons.wikimedia.org/wiki/File:Morpho_helena_wing_detail.jpg), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
+-   *Polaroid and photoelastic stress*: [Nevit Dilmen](https://commons.wikimedia.org/wiki/File:Plastic_Protractor_Polarized_05375.jpg), [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/).
+-   *A mirage on the bench*: [Michael from Calgary](https://commons.wikimedia.org/wiki/File:A_Highway_Mirage_%285994891327%29.jpg), [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/).
+-   *Distortion in a Christmas bauble*: [IIP Photo Archive](https://commons.wikimedia.org/wiki/File:Reflection_in_the_Christmas_ornaments,_Washington_DC,_U.S.A.jpg), [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/).
+-   *Distorted drawing*: [Matemateca, University of São Paulo](https://commons.wikimedia.org/wiki/File:Anamorfose_do_cilindro_espelhado_04.jpg), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
+-   *Kaleidoscope*: [Tiia Monto](https://commons.wikimedia.org/wiki/File:Kaleidoscope_inside.jpg), [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/).
+-   *A vinyl record as a diffraction grating*: [Shane Gavin](https://commons.wikimedia.org/wiki/File:Vinyl_groove_macro.jpg), [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/).
+-   *Total internal reflection in tonic water*: [Splarka](https://commons.wikimedia.org/wiki/File:Tonic_water_uv.jpg), [public domain](https://creativecommons.org/publicdomain/mark/1.0/).
+-   *Silhouettes*: [Sarah De Hart, Library of Congress](https://commons.wikimedia.org/wiki/File:Washington,_as_cut_by_Miss_De_Hart,_and_given_by_Lady_Washington_to_Kittie_Duer,_the_daughter_of_Lord_Stirling_Philadelphia_1791_LCCN2015650340.jpg), [public domain](https://creativecommons.org/publicdomain/mark/1.0/).
+-   *How to spear a fish*: [Chrumps](https://commons.wikimedia.org/wiki/File:Toxotes_jaculatrix.jpg), [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/).
+-   *Looking up at the surface of water*: [Jan Derk](https://commons.wikimedia.org/wiki/File:Black_triggerfish.jpg), [public domain](https://creativecommons.org/publicdomain/mark/1.0/).
+
+**Quanta**
+
+-   *Planck’s Quantum Leap*: [GerifalteDelSabana](https://commons.wikimedia.org/wiki/File:Light_bulb_filament.jpg), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
+-   *Einstein’s Photoelectric Puzzle*: [Mister rf](https://commons.wikimedia.org/wiki/File:90CV_photocell.jpg), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
+-   *Schrödinger’s Cat: Alive, Dead, and Both*: [Catboy69](https://commons.wikimedia.org/wiki/File:Cat_in_a_box_3.jpg), [CC0](https://creativecommons.org/publicdomain/zero/1.0/).
+-   *Heisenberg’s Uncertainty Principle: Limits of Knowing*: [Oleg Alexandrov](https://commons.wikimedia.org/wiki/File:Wave_packet.svg), [public domain](https://creativecommons.org/publicdomain/mark/1.0/).
+-   *The Double-Slit Experiment: Light’s Strange Behaviour*: [Akira Tonomura, uploaded by Belsazar](https://commons.wikimedia.org/wiki/File:Double-slit_experiment_results_Tonomura_2.jpg), [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/).
+-   *Bohr’s Model and the Quantum Jump*: [Mohit Jhanjhotia](https://commons.wikimedia.org/wiki/File:Hydrogen_dischrge_tube.jpg), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+-   *The Quantum Revolution in Computing*: [OJB Quantum](https://commons.wikimedia.org/wiki/File:IBM_Quantum_System_One.jpg), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+-   *The Strange World of Entanglement: Spooky Action at a Distance*: [Neolexx](https://commons.wikimedia.org/wiki/File:Alain_Aspect_experiment_1981_diagram.svg), [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/).
+-   *Hay Fever on Heligoland: The Birth of Quantum Mechanics*: [Dirk Vorderstraße](https://commons.wikimedia.org/wiki/File:Lange_Anna,_Helgoland_%2810575027716%29.jpg), [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/).
+-   *Maltese cross*: [D-Kuru](https://commons.wikimedia.org/wiki/File:Crookes_tube_two_views.jpg), [CC BY-SA 3.0 Austria](https://creativecommons.org/licenses/by-sa/3.0/at/).
+-   *Glow sticks, hot and cold*: [Snow64](https://commons.wikimedia.org/wiki/File:Chemical-light01.jpg), [public domain](https://creativecommons.org/publicdomain/mark/1.0/).
+
+**Nuclear Physics**
+
+-   *"Moonshine" and a traffic light in London*: [Ian S](https://commons.wikimedia.org/wiki/File:High_Holborn_at_Southampton_Row,_London_-_geograph.org.uk_-_6381070.jpg), [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/).
+-   *Lise Meitner's walk in the snow*: [J Brew](https://commons.wikimedia.org/wiki/File:Nuclear_Fission_Experimental_Apparatus_1938_-_Deutsches_Museum_-_Munich.jpg), [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/).
+-   *A nuclear reactor in a balloon*: [Melvin A. Miller, Argonne National Laboratory](https://commons.wikimedia.org/wiki/File:Stagg_Field_reactor.jpg), [public domain](https://creativecommons.org/publicdomain/mark/1.0/).
+-   *Chadwick's wrong queue*: [Mike Peel (www.mikepeel.net)](https://commons.wikimedia.org/wiki/File:Old_Quadrangle,_Manchester_1.jpg), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
+-   *Tickling the dragon's tail*: [Richard G. Hewlett](https://commons.wikimedia.org/wiki/File:Slotin_accident_mockup-7.jpg), [public domain](https://creativecommons.org/publicdomain/mark/1.0/).
+-   *Fermi's scraps of paper*: [US Department of Energy](https://commons.wikimedia.org/wiki/File:Trinity_Test_-_the_early_fireball_at_6_milliseconds_%2810537699766%29.jpg), [public domain](https://creativecommons.org/publicdomain/mark/1.0/).
+-   *Bubble tracks in lemonade*: [CERN](https://commons.wikimedia.org/wiki/File:Leptonic_event_in_Gargamelle_bubble_chamber.jpg), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+
+**Radioactivity**
+
+-   *Marie Curie’s Nobel-Winning Hunt*: [Geomartin](https://commons.wikimedia.org/wiki/File:Pitchblende_schlema-alberoda.JPG), [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/).
+-   *Rutherford’s Gold Foil Surprise*: [Kurzon](https://commons.wikimedia.org/wiki/File:Geiger-Marsden_apparatus_CGI_mock-up.png), [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/).
+-   *The Radium Girls: A Tragic Lesson in Radiation Safety*: [Radium Luminous Material Corporation](https://commons.wikimedia.org/wiki/File:Undark_%28Radium_Girls%29_advertisement,_1921.jpg), [public domain](https://creativecommons.org/publicdomain/mark/1.0/).
+-   *The Manhattan Project: Power and Peril*: [US Army Corps of Engineers](https://commons.wikimedia.org/wiki/File:Hanford_B-Reactor_Area_1944.jpg), [public domain](https://creativecommons.org/publicdomain/mark/1.0/).
+-   *The Mystery of Alpha, Beta, and Gamma Rays*: [Stannered and Ehamberg](https://commons.wikimedia.org/wiki/File:Alfa_beta_gamma_radiation_penetration.svg), [CC BY 2.5](https://creativecommons.org/licenses/by/2.5/).
+-   *Marie Curie’s Legacy and the Radium Institute*: [The wub](https://commons.wikimedia.org/wiki/File:Marie_Curie%27s_chemistry_lab,_Mus%C3%A9e_Curie.jpg), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
+-   *The Discovery of Nuclear Decay Chains*: [Centers for Disease Control and Prevention](https://commons.wikimedia.org/wiki/File:Uranium_decay_chain_%28simplified%29.png), [public domain](https://creativecommons.org/publicdomain/mark/1.0/).
+-   *The Tragedy and Triumph of Radiation Exposure*: [Narenfox](https://commons.wikimedia.org/wiki/File:Linear_Accelerator_-_Elekta_Compact_model.jpg), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
+-   *Seeing single atoms decay: the spinthariscope*: [Theodore Gray](https://commons.wikimedia.org/wiki/File:Spinthariscope.jpg), [CC BY 2.5](https://creativecommons.org/licenses/by/2.5/).

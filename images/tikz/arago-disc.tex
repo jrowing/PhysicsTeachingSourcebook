@@ -1,0 +1,8 @@
+\documentclass[tikz,border=6pt]{standalone}
+\usepackage[T1]{fontenc}\usepackage{helvet}\renewcommand{\familydefault}{\sfdefault}
+\input{stickstyle.tex}
+\begin{document}
+\begin{tikzpicture}
+\draw[ln,fill=orange!35] (0,0) ellipse (2.1 and 0.55); \draw[ln,fill=orange!50] (-2.1,0) arc[start angle=180,end angle=360,x radius=2.1,y radius=0.55] -- (2.1,-0.15) arc[start angle=360,end angle=180,x radius=2.1,y radius=0.55] -- cycle; \draw[ln,fill=ptgrey!50] (-0.2,-1.5) rectangle (0.2,-0.7); \draw[ln] (0,3.4) -- (0,1.25); \draw[ln,fill=ptred!55] (-1.1,0.95) -- (0,1.05) -- (0,1.35) -- (-1.1,1.25) -- cycle; \draw[ln,fill=ptblue!45] (1.1,1.15) -- (0,1.05) -- (0,1.35) -- (1.1,1.45) -- cycle; \draw[motion] (-1.2,-1.0) arc[start angle=205,end angle=335,x radius=1.35,y radius=0.35]; \draw[motion,draw=ptred] (-1.0,1.9) arc[start angle=205,end angle=335,x radius=1.1,y radius=0.3]; \node[s,anchor=west] at (1.4,1.9) {the magnet is dragged round}; \node[s,anchor=west] at (2.2,0.05) {spinning copper disc}; 
+\end{tikzpicture}
+\end{document}

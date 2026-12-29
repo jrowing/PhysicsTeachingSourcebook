@@ -3,6 +3,57 @@ title: "Circular Motion"
 format: html
 ---
 
+::: {.content-visible when-profile="plain"}
+## The ideas in plain words
+
+There's one new idea here, and it takes a while to sink in: something going round in a circle at a perfectly steady speed is accelerating all the time.
+
+### How can it accelerate at a steady speed?
+
+In everyday talk, accelerating means getting faster. In physics it means changing velocity, and velocity includes *direction*. A car going round a roundabout at a steady 20 mph is heading north, then west, then south. Its speed hasn't changed but its velocity has, so it's accelerating.
+
+Which way? Towards the centre. Think of what the car would do if you could switch the steering off: it would go straight on. To keep it on the circle, it has to be pulled inwards, away from that straight line, at every moment.
+
+### Something has to provide the force
+
+Acceleration needs a force, so anything moving in a circle must have a resultant force on it, pointing to the centre. We call that the **centripetal force**, which just means "centre-seeking".
+
+It isn't a new kind of force, and it shouldn't be added to a diagram as an extra one. It's a job, and some ordinary force has to do it. For a conker on a string, the string's tension does the job. For a car on a bend it's friction from the road. For the Moon it's gravity. For clothes in a spin dryer it's the push of the drum. Make students name the force every time.
+
+### When the force stops
+
+Let go of the string and the conker doesn't fly outwards. It goes off in a straight line, in the direction it was already moving, along the **tangent**. The same happens to mud leaving a wheel and to a car that hits ice on a bend.
+
+### How big a force?
+
+Three things matter. More mass needs more force. A tighter circle needs more force. And speed matters most of all: go twice as fast and you need *four* times the force. A 1,000 kg car going round a 50 m bend at 15 m/s needs 4,500 N. At 30 m/s it would need 18,000 N, more than ordinary tyres can manage even on a dry road. That's why taking a bend a bit too fast can go wrong so suddenly.
+
+### What about centrifugal force?
+
+You certainly feel pushed outwards when a car corners sharply. But imagine watching from a helicopter. The car turns left, and you carry on straight until the door gets in your way and pushes you inwards. The feeling comes from being inside something that's turning. From the ground, there's no outward force on you at all.
+
+It's fair to tell students that "centrifugal force" is a useful fiction for people living inside a rotating frame. For exam answers, though, they should leave it out.
+
+### Where students go wrong
+
+-   **"There's an outward force, balanced by the inward one."** If they balanced, the object would travel in a straight line.
+-   **"It flies outwards when you let go."** It goes along the tangent. Do the demonstration slowly and film it from above.
+-   **"Centripetal force" as an extra arrow.** Rub it out, and ask which of the real forces is doing the job.
+-   **"At the top of the loop there must be a force holding the car up."** Gravity and the track both push it *down*, towards the centre. It stays on because it's moving fast enough to need that much inward force.
+
+### If they ask
+
+**"Why doesn't the Moon fall down?"** It does fall, all the time. It's also moving sideways so fast that the Earth's surface curves away beneath it, and it never gets any closer.
+
+**"How strong is a spin dryer?"** At 1,200 turns a minute, with a drum 25 cm in radius, the clothes are accelerating at about 400 times the acceleration of a falling stone.
+
+### Demos to start with
+
+[*Whirling bucket*][Whirling bucket], [*Predict the release*][Predict the release] and [*A penny on a coat hanger*][A penny on a coat hanger].
+
+[*AI has been used to help make this a readable and sensible summary for non-specialists.*]{.plain-terms-note}
+:::
+
 ## General theory for this section:
 
 ### Definition
@@ -54,13 +105,13 @@ where:
 
 - $r$ is the radius of the circle
 
-**Theory section by** Joe Rowing. For a fuller treatment, see Paul Peter Urone and Roger Hinrichs, [*College Physics 2e*](https://openstax.org/details/books/college-physics-2e) (OpenStax, 2022), chapter 6.
+For a fuller treatment, see Paul Peter Urone and Roger Hinrichs, [*College Physics 2e*](https://openstax.org/details/books/college-physics-2e) (OpenStax, 2022), chapter 6.
 
 ## Stories to enrich
 
 ### Sputnik and the Start of Space Orbits (1957)
 
-![](images/clipboard-1239140137.png){fig-align="center" width="50%"}
+![A replica of Sputnik 1. *NASA, public domain.*](images/clipboard-1239140137.png){fig-align="center" width="50%"}
 
 On 4 October 1957 the Soviet Union launched Sputnik 1, the first artificial satellite: a polished metal ball 58 cm across, with four long aerials, that sent out a simple "beep beep" radio signal anyone with a shortwave radio could pick up.
 
@@ -72,13 +123,15 @@ It stayed up because it was moving sideways at about 8 km s⁻¹: fast enough th
 
 The StarFlyer ride in Orlando, Florida, lifts riders in swing seats about 130 m up a tower and spins them round at over 70 km/h.
 
-![](images/clipboard-1365933620.png){fig-align="center" width="50%"}
+![The Orlando StarFlyer. *Benoît Prieur, CC0.*](images/stories/orlando-starflyer.jpg){.story-picture .in-text fig-align="center" width="38%"}
 
 Riders feel as though they're being thrown outwards, but in fact the chains are pulling them inwards, providing the centripetal force. If a chain broke, the rider wouldn't fly straight out from the tower: they'd fly off along a tangent. It's a good one for a free-body diagram and a nice way to differentiate Centripetal and Centrifugal forces.
 
 *Sources:* [@visitorlando_starflyer]
 
 ### The Spinning Space Station Idea (2001: A Space Odyssey)
+
+![A NASA artist's cutaway of a rotating space colony from the 1970s. *NASA/Rick Guidice, public domain.*](images/stories/stanford-torus-cutaway.jpg){.story-picture width="45%" margin-width="76%"}
 
 In the film *2001: A Space Odyssey* (1968), the space station is a giant spinning wheel, and the astronauts walk around on the inside of the rim as if there were gravity.
 
@@ -90,6 +143,8 @@ Though it was filmed in a rotating room, if we stick with the movie then the flo
 
 ### Loop-the-loop and the broken necks of Coney Island
 
+![The Flip Flap Railway at Coney Island, with its circular loop. *A. Loeffler, public domain.*](images/stories/flip-flap-railway.jpg){.story-picture width="45%" margin-width="86%"}
+
 In 1895 Coney Island in New York opened the Flip Flap Railway, one of the first roller coasters to take riders upside down. Its loop was a perfect circle only about 7.6 m across, and to get round the top safely the car had to enter the bottom very fast. The result was a huge centripetal acceleration at the bottom of the loop (by some estimates around 12 g) and riders complained of whiplash and neck injuries. It closed in 1902.
 
 Modern coasters solve the problem with a teardrop-shaped (clothoid) loop, popularised by the German engineer Werner Stengel in the 1970s. The curve is gentle at the bottom, where the car is fastest, and tight at the top, where it is slowest, so the force on the riders stays much more even.
@@ -100,11 +155,15 @@ Modern coasters solve the problem with a teardrop-shaped (clothoid) loop, popula
 
 Newton argued that because the Earth spins, material at the equator needs a centripetal force to keep it moving in a circle, so the planet should bulge at the equator and be flattened at the poles. The French astronomers of the Cassini family, measuring France, thought the opposite: that the Earth was stretched at the poles like a lemon.
 
+![The map of the Lapland survey in Maupertuis's *La Figure de la Terre*. *Pierre-Louis Maupertuis, Bibliothèque nationale de France, public domain.*](images/stories/maupertuis-map.jpg){.story-picture .in-text fig-align="center" width="37%"}
+
 To settle the argument, the French Academy sent expeditions to Peru and to Lapland. In 1736–37, Pierre-Louis Maupertuis's team hauled instruments across frozen Swedish and Finnish Lapland to measure the length of one degree of latitude near the Arctic Circle. It was longer than in France, which meant the Earth is flatter near the poles. Newton was right, and Voltaire teased Maupertuis as the "flattener of the Earth".
 
 *Sources:* [@lindahall_maupertuis; @britannica_geoid]
 
 ### The real rotating space stations
+
+![Inside the Stanford torus, as NASA's artist saw it. *NASA/Donald Davis, public domain.*](images/stories/stanford-torus-interior.jpg){.story-picture width="45%"}
 
 Long before *2001: A Space Odyssey*, engineers had sketched spinning wheels in space. In 1952 Wernher von Braun described a 76 m wheel-shaped station in *Collier's* magazine, and in 1975 a NASA summer study at Stanford designed the "Stanford torus", a ring 1.8 km across that would rotate about once a minute to give its 10 000 inhabitants Earth-like gravity on the floor of the rim.
 
@@ -118,7 +177,7 @@ The physics is straightforward: the floor provides the centripetal force $mv^2/r
 
 This flying pig toy is a wonderful way to demonstrate circular motion and the conical pendulum. A battery drives its wings and the pig flies round in a horizontal circle at a steady speed. It's also a good model of the swing chairs on a fairground ride.
 
-![](images/clipboard-4088213402.png){fig-align="center" width="40%"}
+
 
 The faster the pig goes, the bigger the angle $\theta$ the string makes with the vertical. It's easy to measure $\theta$, $v$ and $r$ (you don't even need the mass), so you can use it to find $g$.
 
@@ -134,7 +193,7 @@ $$\frac{mv^{2}}{r} = T \sin \theta$$ Therefore: $$ \tan \theta = \frac{v^{2}}{rg
 
 $$g = \frac{v^{2}}{r \tan \theta} $$
 
-**Idea from:** a popular toy; for the lecture demonstration it copies see [UW Physics Lecture Demos 1D50.25: Conical Pendulum](https://phys-office.phys.washington.edu/lectdemo/catalog.aspx?area=1).
+**See also:** [@uw_demos1, 1D50.25: Conical Pendulum].
 
 ::::::: {.callout-note collapse="true"}
 ## Practical Info:
@@ -172,7 +231,7 @@ The water and the bucket need a centripetal force, provided by the handle (and g
 
 **Note:** don't swing it so fast that the handle breaks or comes off: you'll get soaked (guess how I know...). Make sure the bucket can't hit the floor at the bottom of the circle (you'll get soaked, guess...), and don't use a metal bucket or too much water.
 
-**Idea from:** a classic lecture demonstration; see [UW Physics Lecture Demos 1D50.40: Bucket of Water](https://phys-office.phys.washington.edu/lectdemo/catalog.aspx?area=1).
+**See also:** [@uw_demos1, 1D50.40: Bucket of Water].
 
 ::::::: {.callout-note collapse="true"}
 ## Practical Info:
@@ -207,11 +266,9 @@ KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}}
 
 A great toy for demonstrating rotation and Newton's laws. You can make one from a sports bottle lid and a few straws, or buy one cheaply from most toy shops.
 
-![Balloon Helicopter](images/clipboard-662388039.png){fig-align="center" width="50%"}
+![A balloon helicopter. *MichaelFrey, CC BY-SA 4.0.*](images/stories/balloon-helicopter.jpg){.story-picture .in-text fig-align="center" width="40%"}
 
 Blow up the balloon, attach it to the lid and let it go. The air rushes out through the straws. The ends of the straws are angled, so the toy spins, which keeps it stable, and the vertical part of the thrust lifts it high into the air.
-
-**Idea from:** Joe Rowing.
 
 ::::::: {.callout-note collapse="true"}
 ## Practical Info:
@@ -275,7 +332,7 @@ KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}}
 ::::::
 :::::::
 
-**Idea from:** *Physics Ideas and Experiments*, compiled by Randal Henly (ASE, 2006), a collection of notes from *School Science Review* (note by Alan Ward).
+**Idea from:** [@henly2006, note by Alan Ward].
 
 ### Wine glass and grape
 
@@ -290,8 +347,6 @@ A classic bar trick. Challenge someone to pick up a grape (or a cherry or an oli
 - As the grape speeds up, move the glass round faster. The grape rides up the curved side of the glass, which pushes it inwards (the centripetal force) and upwards.
 
 - Once it's spinning steadily inside the bowl of the glass, you can lift the glass off the table, as long as you keep circling.
-
-**Idea from:** Joe Rowing.
 
 ::::::: {.callout-note collapse="true"}
 ## Practical Info:
@@ -322,7 +377,7 @@ KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}}
 
 ### The Chair-O-Plane
 
-![](images/clipboard-2673387124.png){fig-align="center" width="50%"}
+![A chair-o-plane. *Christian Hartlep, CC BY-SA 3.0.*](images/stories/chair-o-plane.jpg){.story-picture .in-text fig-align="center" width="55%"}
 
 The chair-o-plane is more common in the US, but you'll find it at traditional steam fairs in the UK too. It's a fantastic example of centripetal force and resolving vectors.
 
@@ -348,15 +403,11 @@ where
 
 So $\tan\theta = v^2/rg$, and the mass cancels: all the chairs swing out by the same angle, whether they're carrying a child or an adult. You can make a model easily with a disc on an electric drill.
 
-**Idea from:** Joe Rowing.
-
 ### The Rotor
 
 {{< video https://www.youtube.com/watch?v=oHokBPq6PVo >}}
 
 The rotor is another fantastic ride for circular motion and friction, very like the wall of death.
-
-**Idea from:** Joe Rowing.
 
 ### Sparkler in a drill
 
@@ -366,7 +417,7 @@ Possibly the greatest demonstration in all of physics:
 - light it
 - SPIN!
 
-![](images/clipboard-487316712.png)
+![The same effect on a grander scale: burning steel wool whirled in a circle. *Federico Bottos, CC0.*](images/stories/spinning-sparks.jpg){.story-picture .in-text fig-align="center" width="75%"}
 
 Try different speeds for the best effect. The burning part of the sparkler goes round in a circle, while the sparks fly off along tangents and then curve into parabolas. A wonderful demo of circular motion and projectiles together.
 
@@ -375,8 +426,6 @@ Try different speeds for the best effect. The burning part of the sparkler goes 
 - Indoors, use indoor sparklers.
 - Make sure nobody is in the plane of the spinning sparkler: bits can break off at quite a speed.
 - Handle the used sparkler carefully until it's cool, and dispose of it safely.
-
-**Idea from:** Joe Rowing.
 
 ::::::: {.callout-note collapse="true"}
 ## Practical Info:
@@ -413,7 +462,7 @@ Sit on a swivel chair holding two heavy masses at arm's length and spin slowly. 
 
 With a low-friction chair it's extremely impressive. I follow it up with video of ice skaters spinning: once students know what to look for, they can easily spot them moving their mass in and out.
 
-**Idea from:** a classic lecture demonstration; see [UW Physics Lecture Demos 1Q40.10: Rotating Stool and Weights](https://phys-office.phys.washington.edu/lectdemo/catalog.aspx?area=1).
+**See also:** [@uw_demos1, 1Q40.10: Rotating Stool and Weights].
 
 ::::::: {.callout-note collapse="true"}
 ## Practical Info:
@@ -451,7 +500,7 @@ All the way round, the hook is pushing the coin towards your finger, the centre 
 It takes practice, mainly in stopping: slow down smoothly back into a pendulum swing rather than braking. Practise away from anything breakable, and away from the front row.
 
 
-**Idea from:** a long-standing lecture demonstration; J. Dixon, "A Penny for your Thoughts", *The Physics Teacher* 4, 38 (1966); [University of Maryland lecture demonstration D1-39](https://lecdem.physics.umd.edu/d/d1/d1-39.html).
+**See also:** [@dixon1966]; [@maryland_d1_39].
 
 ::::::: {.callout-note collapse="true"}
 ## Practical Info:
@@ -486,12 +535,14 @@ KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}}
 
 Fix a short candle near the edge of a turntable and put a tall glass jar or chimney over it to keep out draughts (leave a gap at the bottom so air can get in). Light it, ask the class to predict which way the flame will lean when the turntable spins, and then spin it. The flame leans *inwards*, towards the axis.
 
+![The flame leans towards the axis.](images/flame-leans-in.png){fig-align="center" width="84%" fig-alt="A candle in a glass chimney on a turntable, its flame leaning inwards towards the axis."}
+
 It's the same physics as the helium balloon in an accelerating car. To keep moving in a circle, everything in the jar needs an inward force. The cold, dense air is pushed outwards relative to the jar until the pressure outside it is higher than near the axis; that pressure difference pushes the light, hot flame gases inwards, just as a bubble in water is pushed up. In the rotating frame, "up" for a flame tilts towards the centre.
 
 Spinning the turntable at roughly one turn per second makes the tilt easy to see. Students who know about centripetal acceleration can estimate the angle: the flame lines up with the combination of $g$ downwards and $\omega^2 r$ inwards.
 
 
-**Idea from:** @sutton1938, demonstration M-141; see also [Purdue Physics Demo 1E-03, Candle in Rotating Bell Jar](https://www.physics.purdue.edu/demos/display_page.php?item=1E-03).
+**Idea from:** [@sutton1938, demonstration M-141]; see also [@purdue_1e_03_candle_in_rotating_be].
 
 ::::::: {.callout-note collapse="true"}
 ## Practical Info:
@@ -530,7 +581,7 @@ The jelly holds itself together with internal forces, and those forces have to s
 Film it with a phone in slow motion: the moment of failure is too quick to see live. Cover the bench and have a dustpan ready.
 
 
-**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
+**Adapted from:** [@gibbs1999].
 
 ::::::: {.callout-note collapse="true"}
 ## Practical Info:
@@ -579,7 +630,7 @@ so
 
 $$ T_{string}  = \frac{mv^{2}}{r} - mg $$
 
-**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
+**Adapted from:** [@gibbs1999].
 
 #### Bonus story:
 
@@ -620,9 +671,9 @@ v_{e} = \sqrt{5gr}$$
 
 The photo below shows a roller coaster train stuck upside down at the top of a loop after a fault in its launch system meant it didn't have enough speed. The riders didn't fall because roller coaster trains have a set of wheels underneath the rail as well as on top, so the train is clamped to the track. Students can work out what the riders' harnesses had to do.
 
-![](images/clipboard-2447296851.png){fig-align="center" width="50%"}
+![A roller coaster going round the loop. *BrandonR, public domain.*](images/stories/coaster-loop.jpg){.story-picture .in-text fig-align="center" width="45%"}
 
-**Idea from:** a classic lecture demonstration; see [UT Austin Lecture Demos 1M40.20: Loop the Loop](https://lecturedemos.ph.utexas.edu/demo/49).
+**See also:** [@austin_1m40_20_loop_the_loop].
 
 ::::::: {.callout-note collapse="true"}
 ## Practical Info:
@@ -703,7 +754,7 @@ KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}}
 ::::::
 :::::::
 
-**Idea from:** [Steve Spangler: the spinning penny](https://stevespangler.com/experiments/spinning-penny/).
+**Idea from:** [@steve_the_spinning_penny].
 
 ### Predict the release
 
@@ -729,7 +780,7 @@ The string was the only thing providing the inward force. As soon as it goes sla
 :::
 ::::
 
-**Idea from:** research into students' ideas about circular motion: Michael McCloskey, Alfonso Caramazza and Bert Green, "Curvilinear Motion in the Absence of External Forces", *Science* 210, 1139 (1980).
+**Idea from:** [@mccloskey1980].
 
 ::::::: {.callout-note collapse="true"}
 ## Practical Info:
@@ -816,7 +867,7 @@ KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star
 ::::::
 :::::::
 
-**Adapted from:** *Nuffield Physics: Guide to Experiments V* (Nuffield Foundation), experiment 12. **See also:** [IOP Spark: experimental test of F = mv²/r](https://spark.iop.org/experimental-test-f-mv2r).
+**Adapted from:** [@nuffield_guidev, experiment 12]. **See also:** [@institute_experimental_test_of_f_m].
 
 ### The rolling chain
 
@@ -868,7 +919,7 @@ KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star
 ::::::
 :::::::
 
-**Idea from:** @sutton1938, demonstration M-139.
+**Idea from:** [@sutton1938, demonstration M-139].
 
 ### A paper saw
 
@@ -921,11 +972,13 @@ KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
 ::::::
 :::::::
 
-**Idea from:** @sutton1938, demonstration M-140.
+**Idea from:** [@sutton1938, demonstration M-140].
 
 ### A banked curve in a funnel
 
 Roll a ball bearing down a short ramp so that it enters a large funnel sideways. It spirals down to a level where it circles horizontally, then slowly sinks as friction slows it.
+
+![The contact force and the weight add up to a resultant towards the centre.](images/funnel-banking.png){fig-align="center" width="81%" fig-alt="A ball circling inside a funnel, with the contact force at right angles to the wall, the weight downwards and the resultant pointing inwards."}
 
 **Theory:** On a banked surface the horizontal component of the normal contact force provides the centripetal force. Each speed has its own height on the funnel, which is why race tracks are banked more steeply on the outside.
 
@@ -973,7 +1026,7 @@ KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
 ::::::
 :::::::
 
-**Idea from:** @sutton1938, demonstration M-144.
+**Idea from:** [@sutton1938, demonstration M-144].
 
 ### Flattening a spinning ball
 
@@ -1027,7 +1080,7 @@ KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
 ::::::
 :::::::
 
-**Idea from:** @sutton1938, demonstration M-147.
+**Idea from:** [@sutton1938, demonstration M-147].
 
 
 ### A game of catch on a roundabout: the Coriolis effect
@@ -1084,7 +1137,7 @@ KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
 ::::::
 :::::::
 
-**Idea from:** *A Potpourri of Physics Teaching Ideas*, ed. Donna A. Berry (AAPT, 1987), a collection of notes from *The Physics Teacher*.
+**Idea from:** [@berry1987].
 
 ### Spin art and rotating frames
 
@@ -1136,7 +1189,7 @@ KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}}
 ::::::
 :::::::
 
-**Idea from:** *A Potpourri of Physics Teaching Ideas*, ed. Donna A. Berry (AAPT, 1987), a collection of notes from *The Physics Teacher*.
+**Idea from:** [@berry1987].
 
 ### The tippe top
 
@@ -1187,7 +1240,237 @@ KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star
 ::::::
 :::::::
 
-**Idea from:** *A Potpourri of Physics Teaching Ideas*, ed. Donna A. Berry (AAPT, 1987), a collection of notes from *The Physics Teacher*.
+**Idea from:** [@berry1987].
+
+### The rattleback: a stone that changes its mind
+
+![A rattleback with weights that set which way it prefers to spin. *Ed Keath, CC BY-SA 3.0.*](images/stories/rattleback.jpg){.story-picture width="45%"}
+
+A rattleback (or celt) looks like a small boat hull. Spin it one way and it goes round quietly. Spin it the other way and it slows, starts to rattle up and down, stops, and then sets off in the direction it prefers. Now put it down at rest and tap one end: the rocking turns into spinning, always the same way.
+
+You can make one from the bowl of a plastic spoon with a small screw taped to one edge. Move the screw to the other edge and the preferred direction swaps over.
+
+**Theory:** The curved base and the mass are slightly skewed: the long axis of the curve isn't lined up with the long axis of the mass. That couples spinning to rocking. In the "wrong" direction the spin feeds energy into rocking until there's no spin left, and the rocking then drives it round the other way. The angular momentum really does reverse, so there must be an outside torque. It comes from friction and the off-centre push of the table, so angular momentum isn't conserved for the stone alone. Total energy only ever goes down.
+
+::: {.content-visible when-profile="plain"}
+:::: {.callout-tip .plain-terms collapse="true" icon="false"}
+## In plain terms
+
+**The idea.** The stone is lopsided, so spinning it the wrong way makes it wobble. The wobble uses up the spin and then pushes the stone round the other way. The table does the pushing.
+
+**Watch out for.** Students say it breaks conservation of angular momentum. It would if nothing touched it. The table is touching it all the time.
+
+**Teaching it.** Spin it the easy way first and say nothing. Then hand it to a student and ask them to do the same, the other way.
+
+**Some numbers.** If it goes from 6 rad/s one way to 3 rad/s the other, its angular momentum changes by one and a half times what it started with. Its spin energy ends up at a quarter of the original, because energy goes as $\omega^2$.
+
+[*AI has been used to help make this a readable and sensible summary for non-specialists.*]{.plain-terms-note}
+::::
+:::
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Rattleback, or a plastic spoon, a small screw and tape
+-   Smooth, hard, level surface
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}} {{< fa star >}}
+
+KS4: {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+:::
+::::::
+:::::::
+
+**Idea from:** [@crane1991], [@edge1999]; [@university_of_te_the_crazy_spinner, (the spoon version)].
+
+### Euler's disk and the spinning coin
+
+![Euler's disk on its mirror. *Barney Laurance, CC BY-SA 4.0.*](images/stories/eulers-disk.jpg){.story-picture width="45%"}
+
+Spin a large coin on the bench and listen. As it settles, the rattle gets faster and higher, and then it stops dead. Euler's disk is a toy made to do this for as long as possible: a heavy, polished steel disc on a slightly dished mirror, which can keep going for well over a minute.
+
+Watch the pattern on the face as well. While the rattle is racing, the face itself is hardly turning. Record the sound on a phone and look at the spectrum: the pitch climbs all the way to the end.
+
+**Theory:** The disc is rolling round on its rim, and as it loses energy it leans over further. For a thin disc of radius $a$ at a small angle $\alpha$ to the table, the point of contact runs round at a rate given by $$\Omega^2 = \frac{4g}{a\sin\alpha},$$ so as $\alpha$ shrinks, $\Omega$ grows. The formula says it should become infinite at the moment the disc lies flat, which it can't. What gets in the way is still argued about. Keith Moffatt blamed the thin layer of air squeezed under the disc. Others tried it in a vacuum, found little difference, and blamed rolling friction.
+
+::: {.content-visible when-profile="plain"}
+:::: {.callout-tip .plain-terms collapse="true" icon="false"}
+## In plain terms
+
+**The idea.** The disc isn't really spinning faster. It's rolling round on its edge, and the flatter it lies the quicker the touching point races round. Then it runs out of height and stops.
+
+**Watch out for.** Students hear the speed going up and think it's gaining energy. It's losing it. What speeds up is the wobble.
+
+**Teaching it.** Start with a coin, because everyone has seen it and nobody has thought about it. Ask whether the energy is going up or down before you explain anything.
+
+**Some numbers.** For a disc of radius 3.75 cm, the contact point goes round about 12 times a second at 10° and about 39 times a second at 1°.
+
+[*AI has been used to help make this a readable and sensible summary for non-specialists.*]{.plain-terms-note}
+::::
+:::
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Large coin, or Euler's disk
+-   Smooth hard surface, or a mirror
+-   Phone with a sound spectrum app (optional)
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}} {{< fa star >}}
+
+KS4: {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+:::
+::::::
+:::::::
+
+**Idea from:** [@moffatt2000]; [@pw_coin, (how he came across the toy)]. **See also:** [@arxiv_coins, (a student project that compares the rising note with the chirp of a gravitational wave)].
+
+### Slowing down a fidget spinner
+
+You've probably confiscated one. Put a dot of correction fluid on one lobe, flick the spinner and film it in slow motion. Count frames per turn every ten seconds until it stops, and plot angular speed against time.
+
+Then change one thing. If the weights in the lobes pop out, take them out and try again, or tape a coin to each lobe. Ask first which will run for longer.
+
+**Theory:** The spinner slows because of a small torque, partly friction in the bearing and partly drag from the air. If the torque $\tau$ were constant, $\omega$ would fall in a straight line with gradient $-\tau/I$. Drag grows with speed, so the real graph is steeper at the start. Weights out at the lobes give a large moment of inertia, $I = \sum mr^2$, and for the same torque a larger $I$ means a gentler slope and a longer spin.
+
+While it's running, hold it by the centre and tilt it quickly. The push you feel sideways is the same gyroscopic effect as with the bicycle wheel.
+
+::: {.content-visible when-profile="plain"}
+:::: {.callout-tip .plain-terms collapse="true" icon="false"}
+## In plain terms
+
+**The idea.** A spinner keeps going because its weight is out at the edge and its bearing has very little friction. Put more weight at the edge and it's harder to stop.
+
+**Watch out for.** Students expect a heavier spinner to stop sooner, because heavy things are 'harder to move'. They're also harder to stop.
+
+**Teaching it.** Let students time their own spinners first and argue over whose is best. The good question is why, and it leads straight to where the mass is.
+
+**Some numbers.** Three 12 g weights at 3 cm give $I \approx 3.2 \times 10^{-5}$ kg m². If the spinner drops from 20 turns a second to rest in 100 s, the average torque is only about $4 \times 10^{-5}$ N m.
+
+[*AI has been used to help make this a readable and sensible summary for non-specialists.*]{.plain-terms-note}
+::::
+:::
+
+**Safety:** Wear eye protection if you tape anything on, and keep the speed down. Don't use spinners that come apart near small children, since the weights and bearings can be swallowed.
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Fidget spinner
+-   Phone that films in slow motion
+-   Correction fluid or a small sticker
+-   Coins and tape
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS4: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+:::
+::::::
+:::::::
+
+**Idea from:** [@dejesus2018]. **See also:** [@gallitto2025, (who sit the phone on the spinner and let its gyroscope do the measuring)].
+
+### The button whirligig
+
+Thread about a metre and a half of string through two holes of a big button, or a disc of thick card about 5 cm across, and tie the ends together. Put a finger through each end of the loop, swing the disc round to wind up the string, then pull. Ease off as it unwinds and it winds itself up the other way. Get the rhythm right and it hums.
+
+![Pulling the loop straight untwists the string and spins the disc.](images/button-whirligig.png){fig-align="center" width="75%" fig-alt="A disc threaded on a loop of twisted string with a finger loop at each end. Pulling the ends apart untwists the string and spins the disc."}
+
+Colour the disc in sectors and it becomes a colour mixer. Cut notches round the rim and the hum gets louder.
+
+**Theory:** The pull does work, force times the distance your hands move apart, and the untwisting string turns that into rotational kinetic energy, $\frac{1}{2}I\omega^2$. The disc overshoots and winds the string the other way, which pulls your hands back in. You have to pull at the right moment in each cycle, as with pushing a swing. Hand movements a couple of times a second become spin rates of thousands of turns a minute.
+
+It has a serious use. In 2017 a team at Stanford built one out of paper that spins fast enough to work as a centrifuge for blood samples. It needs no electricity and costs less than 20 cents.
+
+::: {.content-visible when-profile="plain"}
+:::: {.callout-tip .plain-terms collapse="true" icon="false"}
+## In plain terms
+
+**The idea.** Pulling the string makes it untwist, and untwisting spins the disc. The disc has so much spin by the end that it twists the string up again, ready for the next pull.
+
+**Watch out for.** Students pull all the time and it dies. You have to let go of the tension while the string winds back up.
+
+**Teaching it.** Make them in class. They cost nothing, and somebody always gets theirs to sing. Then ask where the energy comes from and when it goes in.
+
+**Some numbers.** A 5 cm disc at 3000 turns a minute has a rim speed of about 8 m/s, and an acceleration at the rim of about 250$g$.
+
+[*AI has been used to help make this a readable and sensible summary for non-specialists.*]{.plain-terms-note}
+::::
+:::
+
+**Safety:** Keep it away from faces and long hair. Use card or a smooth button, not metal or anything with a sharp edge, and check the string for fraying.
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Large button, or a 5 cm disc of thick card
+-   About 1.5 m of strong thin string
+-   Felt pens (optional)
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS4: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}}
+:::
+::::::
+:::::::
+
+**Idea from:** a very old toy. [@schlichting2010]. **See also:** [@science_friday_build_an_ultra_high, (which covers the paper centrifuge)].
 
 ### Two balls, two pockets
 
@@ -1238,7 +1521,7 @@ KS5: {{< fa star >}} {{< fa star >}}
 ::::::
 :::::::
 
-**Idea from:** @sutton1938, demonstration M-156.
+**Idea from:** [@sutton1938, demonstration M-156].
 
 
 #### A variation on the above: Two balls in a capsule: a puzzle solved by inertia
@@ -1290,7 +1573,7 @@ KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}}
 ::::::
 :::::::
 
-**Idea from:** *Physics Ideas and Experiments*, compiled by Randal Henly (ASE, 2006), a collection of notes from *School Science Review* (note by Alan Ward).
+**Idea from:** [@henly2006, note by Alan Ward].
 
 ### A penny on a turntable
 
@@ -1343,7 +1626,7 @@ KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}}
 ::::::
 :::::::
 
-**Adapted from:** *Nuffield Physics: Guide to Experiments V* (Nuffield Foundation), experiment 6.
+**Adapted from:** [@nuffield_guidev, experiment 6].
 
 ### Practicum: Which pucks fly off?
 
@@ -1401,4 +1684,4 @@ KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star
 ::::::
 :::::::
 
-**Idea from:** George Amann, *Exploring Physics in the Classroom: an AAPT/PTRA Manual* (AAPT, 2005); practicum developed by Hank Ryan.
+**Idea from:** [@amann2005, practicum developed by Hank Ryan].

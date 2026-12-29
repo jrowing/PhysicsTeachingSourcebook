@@ -1,0 +1,8 @@
+\documentclass[tikz,border=6pt]{standalone}
+\usepackage[T1]{fontenc}\usepackage{helvet}\renewcommand{\familydefault}{\sfdefault}
+\input{stickstyle.tex}
+\begin{document}
+\begin{tikzpicture}
+\draw[dsh] (0,0) circle (1.5); \fill[ink] (0,0) circle (0.05); \draw[ln] (0,0) -- (40:1.5); \draw[ln,fill=ptblue!60] (40:1.5) circle (0.16); \draw[hair] (0.55,0) arc[start angle=0,end angle=40,radius=0.55]; \node[s] at (20:0.8) {\(\theta\)}; \draw[dsh] (-3.4,0) -- (3.4,0); \draw[line width=2pt] (3.2,-2) -- (3.2,2); \foreach \y in {1.5,-1.5} \draw[draw=orange,line width=0.9pt,-{Stealth[length=4pt]}] (-3.4,\y) -- (3.1,\y); \draw[draw=orange,line width=0.9pt,-{Stealth[length=4pt]}] (-3.4,0.964) -- (0.95,0.964); \draw[line width=5pt,draw=ink!70] (3.3,0.8) -- (3.3,1.13); \draw[dim] (3.65,0) -- (3.65,0.964); \node[s,anchor=west] at (3.75,0.48) {\(x=A\sin\theta\)}; \draw[motion] (70:1.75) arc[start angle=70,end angle=110,radius=1.75]; \node[s] at (3.2,2.25) {screen}; \node[s] at (-2.9,1.8) {distant lamp}; 
+\end{tikzpicture}
+\end{document}

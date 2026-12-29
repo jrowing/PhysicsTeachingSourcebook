@@ -1,0 +1,19 @@
+\documentclass[tikz,border=6pt]{standalone}
+\usepackage[T1]{fontenc}\usepackage{helvet}\renewcommand{\familydefault}{\sfdefault}
+\input{stickstyle.tex}
+\begin{document}
+\begin{tikzpicture}
+\draw[ln,decorate,decoration={snake,amplitude=2.2pt,segment length=9pt}] (-3.6,0) -- (-0.15,0);
+\draw[ln,decorate,decoration={snake,amplitude=-2.2pt,segment length=9pt}] (-3.6,0) -- (-0.15,0);
+\draw[ln,decorate,decoration={snake,amplitude=2.2pt,segment length=9pt}] (0.15,0) -- (3.6,0);
+\draw[ln,decorate,decoration={snake,amplitude=-2.2pt,segment length=9pt}] (0.15,0) -- (3.6,0);
+\draw[ln] (-3.6,0) .. controls (-4.2,0.55) and (-4.6,0.3) .. (-4.6,0) .. controls (-4.6,-0.3) and (-4.2,-0.55) .. (-3.6,0);
+\draw[ln] (3.6,0) .. controls (4.2,0.55) and (4.6,0.3) .. (4.6,0) .. controls (4.6,-0.3) and (4.2,-0.55) .. (3.6,0);
+\draw[ln,fill=ptblue!20] (0,0) ellipse[x radius=0.28,y radius=1.1];
+\draw[ln,fill=white] (0,0.16) circle (0.05); \draw[ln,fill=white] (0,-0.16) circle (0.05);
+\draw[motion] (0.45,-0.95) to[bend right=50] (0.45,0.95);
+\draw[force] (-4.8,0) -- (-5.8,0); \draw[force] (4.8,0) -- (5.8,0);
+\node[s,text=ptred] at (-5.3,0.35) {pull}; \node[s,text=ptred] at (5.3,0.35) {pull};
+\node[s] at (-2,-0.55) {twisted string}; \node[s] at (0,-1.45) {the string untwists and spins the disc};
+\end{tikzpicture}
+\end{document}

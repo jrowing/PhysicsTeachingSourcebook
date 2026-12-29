@@ -1,0 +1,11 @@
+\documentclass[tikz,border=6pt]{standalone}
+\usepackage[T1]{fontenc}\usepackage{helvet}\renewcommand{\familydefault}{\sfdefault}
+\input{stickstyle.tex}
+\begin{document}
+\begin{tikzpicture}
+\foreach \x in {0,2.4,4.8}{\draw[ln,fill=yellow!60] (\x,0) ellipse (0.9 and 0.6); \draw[ln,fill=yellow!60] (\x+0.86,0) -- (\x+1.02,0); \draw[line width=3pt,draw=orange!70!black] (\x-0.35,0.1) -- (\x-0.35,1.0); \draw[line width=3pt,draw=ptgrey!90!black] (\x+0.35,0.1) -- (\x+0.35,1.0);}
+\draw[ln] (0.35,1.0) .. controls (0.5,1.6) and (1.9,1.6) .. (2.05,1.0) (2.75,1.0) .. controls (2.9,1.6) and (4.3,1.6) .. (4.45,1.0);
+\draw[ln] (-0.35,1.0) -- (-0.35,2.4) -- (2.0,2.4) (5.15,1.0) -- (5.15,2.4) -- (2.8,2.4); \draw[ln,fill=ptred!50] (2.0,2.1) -- (2.0,2.7) -- (2.75,2.4) -- cycle; \draw[ln] (2.77,2.1) -- (2.77,2.7); \foreach \d in {0,0.25} \draw[rayto] (2.25+\d,2.75) -- (2.5+\d,3.15); \node[s] at (1.5,2.95) {LED};
+\node[s,anchor=east] at (-0.55,0.95) {copper \(+\)}; \node[s,anchor=west] at (5.35,0.95) {zinc \(-\)}; \node[s] at (2.4,-0.95) {in series the p.d.s add up};
+\end{tikzpicture}
+\end{document}

@@ -1,0 +1,12 @@
+\documentclass[tikz,border=6pt]{standalone}
+\usepackage[T1]{fontenc}\usepackage{helvet}\renewcommand{\familydefault}{\sfdefault}
+\input{stickstyle.tex}
+\begin{document}
+\begin{tikzpicture}
+\draw[line width=2pt,draw=ink] (-3.2,2.9) -- (-3.2,1.21) (-3.2,0.85) -- (-3.2,-4.7); \draw[ln,fill=ptblue!12] (0,0) circle (1.2);
+
+\node[s,anchor=west] at (1.15,-0.85) {flask of water}; \node[s,anchor=west] at (-3.0,2.6) {card with a hole}; \node[s,anchor=east] at (-3.4,1.38) {sunlight}; \node[s,anchor=west] at (1.35,0) {one reflection\\off the back};
+\draw[line width=2pt,draw=orange!40] (-4.8,1.033) -- (-0.611,1.033); \draw[ray] (-0.611,1.033) -- (1.120,0.431) -- (0.239,-1.176); \draw[rayto] (0.239,-1.176) -- (-3.200,-4.272);
+\draw[ray,draw=violet] (0.239,-1.176) -- (-3.2,-4.052); \node[s,anchor=east] at (-3.35,-4.27) {coloured ring}; \draw[dsh] (0.239,-1.176) -- ++(-2.4,0); \node[s] at (-1.11,-1.50) {42\textdegree{}};
+\end{tikzpicture}
+\end{document}

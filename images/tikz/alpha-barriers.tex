@@ -1,0 +1,9 @@
+\documentclass[tikz,border=6pt]{standalone}
+\usepackage[T1]{fontenc}\usepackage{helvet}\renewcommand{\familydefault}{\sfdefault}
+\input{stickstyle.tex}
+\begin{document}
+\begin{tikzpicture}
+\draw[ln,fill=ptgrey!50] (-0.9,-0.35) rectangle (0,0.35); \node[s] at (-0.45,-0.65) {alpha\\source};
+\foreach \y/\e in {0.24/3.9,0.12/1.55,0/3.9,-0.12/1.55,-0.24/1.55} \draw[line width=1.2pt,draw=ptred,-{Stealth[length=4.5pt]}] (0.05,\y) -- (\e,\y*1.8); \draw[line width=1.4pt,draw=ink!50] (1.6,-1.1) -- (1.6,1.1); \node[s] at (1.6,1.45) {one layer of tissue:\\some get through}; \draw[line width=4pt,draw=orange!30] (4.0,-1.1) -- (4.0,1.1); \draw[hair] (3.93,-1.1) rectangle (4.07,1.1); \node[s] at (4.0,-1.5) {writing paper:\\nearly all stopped}; \draw[ln,fill=ptblue!15] (4.9,-0.4) rectangle (7.4,0.4); \draw[line width=2.4pt,draw=ptgreen] (4.9,-0.4) -- (4.9,0.4); \node[s] at (6.2,0) {GM tube};
+\end{tikzpicture}
+\end{document}

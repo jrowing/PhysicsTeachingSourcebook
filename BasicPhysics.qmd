@@ -3,6 +3,57 @@ title: "Basic Physics"
 format: html
 ---
 
+::: {.content-visible when-profile="plain"}
+## The ideas in plain words
+
+Every other chapter leans on this one. Students who can measure something, attach a unit to it and say how much they trust it will find the rest of physics much easier.
+
+### A measurement has two halves
+
+"The bench is 1.8" tells you nothing. "The bench is 1.8 metres" tells you something. A measurement is always a number *and* a unit: the unit says what you're counting in, and the number says how many of them there are. Leave the unit off and nobody can check the answer, compare it or use it.
+
+The seven base units are the ones physicists agreed to start from. Everything else is built out of them. A speed is a length divided by a time, so its unit is metres per second. A newton is short for kg m/s², because a force is a mass times an acceleration. Read the word "per" as "for each", and most of the derived units turn into plain English.
+
+### Prefixes are just labels for powers of ten
+
+Kilo means a thousand, whatever comes after it. A kilometre is a thousand metres and a kilowatt is a thousand watts. The prefixes save us from writing strings of noughts. The usual school ones go up or down in steps of a thousand, apart from centi, which means a hundredth.
+
+The safest habit is to change everything to base units *before* starting a calculation. A diameter of 0.5 mm goes in as 0.0005 m. Lots of wrong answers come from skipping this step.
+
+Areas and volumes need care. There are 100 cm in a metre, but a square metre is 100 by 100, which is 10,000 square centimetres. A cubic metre is a million cubic centimetres. Drawing the square and dividing it up convinces people faster than any rule.
+
+### No measurement is perfect
+
+If you measure the bench five times you'll get five slightly different answers. That isn't a failure. Every instrument has a smallest division, and every person reads it slightly differently. What matters is knowing how big the spread is.
+
+There are two kinds of trouble. **Random errors** scatter your readings on both sides of the true value, so taking more readings and averaging helps. **Systematic errors** push every reading the same way, like a balance that reads 2 g with nothing on it. You can average those for ever and still be wrong.
+
+That gives us two words students mix up. **Precise** readings are close to each other. **Accurate** readings are close to the true value. Darts bunched tightly in the wrong part of the board are precise but not accurate.
+
+### Rough answers are worth having
+
+Before a calculation, ask what sort of answer would be sensible. A door is about 2 m high. A person has a mass of about 70 kg. A steady walk is about 1.5 m/s. If a student's walker turns out to be doing 150 m/s, something has gone wrong, and they should be able to spot it without you.
+
+### Where students go wrong
+
+-   **"More decimal places means a better answer."** A calculator gives ten figures whatever you feed it. If the ruler was only good to 1 mm, the answer can't be any better than that.
+-   **"Human error."** It's too vague to be useful. Ask *what* was difficult to do: judging when the ball landed, lining up the ruler, reading the scale from an angle.
+-   **"Weight in kilograms."** In shops, yes. In physics kilograms measure mass, and weight is a force in newtons.
+-   **"An anomalous result is one that I didn't expect."** It's one that doesn't fit the pattern of the others. Repeat it before throwing it out.
+
+### If they ask
+
+**"Why don't we just use feet and pounds?"** We could, and the physics would be the same. The metric system is easier because everything goes up in tens, and because nearly the whole world has agreed on it.
+
+**"How many significant figures should I use?"** As many as the least precise reading you started with. Two or three is right for almost everything in a school lab.
+
+### Demos to start with
+
+[*Estimates of quantities*][Estimates of quantities], [*Stopwatch Reaction Time*][Stopwatch Reaction Time] and [*How thick is a sheet of foil?*][How thick is a sheet of foil?].
+
+[*AI has been used to help make this a readable and sensible summary for non-specialists.*]{.plain-terms-note}
+:::
+
 ## General theory for this section
 
 Physics is about finding the rules that govern matter, energy, space and time, from a falling apple to a black hole. Before any of that, though, students need to be able to measure things, and to know what their numbers mean.
@@ -57,7 +108,7 @@ Physics is about finding the rules that govern matter, energy, space and time, f
 | Temperature      | $T$    | K           | —                   |
 | Energy           | $E$    | J           | 1 kJ = $10^3$ J     |
 
-**Theory section by** Joe Rowing. For a fuller treatment, see Paul Peter Urone and Roger Hinrichs, [*College Physics 2e*](https://openstax.org/details/books/college-physics-2e) (OpenStax, 2022), chapter 1.
+For a fuller treatment, see Paul Peter Urone and Roger Hinrichs, [*College Physics 2e*](https://openstax.org/details/books/college-physics-2e) (OpenStax, 2022), chapter 1.
 
 ## Stories to enrich
 
@@ -65,9 +116,13 @@ Physics is about finding the rules that govern matter, energy, space and time, f
 
 In 1999 NASA lost the \$125 million Mars Climate Orbiter because one team's software gave thruster impulses in pound-force seconds and another team's software read them as newton-seconds. Each small error was a factor of about 4.45, and over the months of the flight they added up. The probe arrived far too low and was destroyed in the Martian atmosphere. It's the story I tell whenever a student leaves the units off an answer.
 
+![An artist's impression of the Mars Climate Orbiter. *NASA/JPL/Corby Waste, public domain.*](images/stories/mars-climate-orbiter.jpg){.story-picture .in-text fig-align="center" width="60%"}
+
 *Sources:* [@mco1999]
 
 ### Fermi’s Paper Trick
+
+![The Trinity fireball 0.016 seconds after detonation. *Berlyn Brixner, Los Alamos National Laboratory, public domain.*](images/stories/trinity-16ms.jpg){.story-picture width="45%"}
 
 At the Trinity test in July 1945, Enrico Fermi stood about 16 km from the bomb with a handful of torn paper. When the blast wave arrived, about 40 seconds after the flash, he dropped the pieces from about head height and paced out how far they were blown - about 2.5 m. From that he estimated the yield at around 10 kilotons of TNT. The measured value was about 20 kilotons, so he was within a factor of two with no instruments at all, which is exactly the point of order-of-magnitude thinking. This trick has given rise to a whole host of order-of-magnitude problems known as "Fermi Problems".
 
@@ -75,17 +130,23 @@ At the Trinity test in July 1945, Enrico Fermi stood about 16 km from the bomb w
 
 ### Reynolds’ Dye and the Number with No Units
 
+![Reynolds' own drawings of the dye: smooth flow, turbulent flow, and turbulent flow seen by the light of a spark. *Osborne Reynolds, public domain.*](images/stories/reynolds-dye.png){.story-picture width="45%" margin-width="78%"}
+
 In 1883 the engineer Osborne Reynolds ran water through glass pipes and injected a thin thread of dye. At low speeds the dye stayed in a neat line; above a certain speed however it suddenly broke up and swirled through the whole pipe. Reynolds showed that the change from smooth (laminar) to turbulent flow doesn't depend on speed alone, but on a combination of density, speed, pipe width and viscosity. The units all cancel, so what we now call the Reynolds number has no units at all. Dimensionless numbers like this help justify why engineers can test a small model in a wind tunnel or water tank and scale the results up to a full-sized plane or ship.
 
 *Sources:* [@aps_reynolds]
 
 ### Galileo Rolls the Ball
 
+![A 19th-century inclined plane for showing Galileo's result, in the Museo Galileo, Florence. *Zde, CC BY-SA 4.0.*](images/stories/galileo-ramp.jpg){.story-picture width="45%" margin-width="56%"}
+
 Galileo rolled balls down a gentle ramp and timed them by weighing the water that ran out of a container while they rolled. He found that the distance travelled wasn't proportional to the time but to the time squared. That was the first clear description of uniform acceleration, and he studied it much as we do in the lab: with a plank, a ball and a crude timer.
 
 *Sources:* [@nova_galileo]
 
 ### Maxwell’s Speed of Light
+
+![The title page of Maxwell's *Treatise on Electricity and Magnetism*. *James Clerk Maxwell, public domain.*](images/stories/maxwell-treatise.jpg){.story-picture width="45%" margin-width="84%"}
 
 In the 1860s James Clerk Maxwell found that his equations for electricity and magnetism predicted waves, and that their speed depended only on two constants you could measure on a bench with capacitors and coils. We use both of the constants in the A-level lab putting the next stunning conclusion in reach of the classroom. 
 
@@ -123,7 +184,7 @@ So for electromagnetic waves
 
 $$ \boxed{c = \frac{1}{\sqrt{\mu_0 \epsilon_0}}} $$
 
-**Idea from:** James Clerk Maxwell, who first made the comparison himself [@maxwell1865].
+**Idea from:** [@maxwell1865].
 
 #### Constants
 
@@ -143,9 +204,13 @@ $$ =\boxed{299{,}792{,}458 \ \text{m/s}} $$
 
 The banana equivalent dose (BED) is a tongue-in-cheek unit for putting radiation doses into perspective. Bananas contain a little radioactive potassium-40, and eating one gives you a dose of about 0.1 μSv. On that scale a dental X-ray is about 50 bananas. Students enjoy it, and it does make the point that some radiation is everywhere.
 
+![Several banana equivalent doses. *Wilfredo Rodríguez, CC0.*](images/stories/bananas.jpg){.story-picture .in-text fig-align="center" width="60%"}
+
 *Sources:* [@bed_wiki; @dchft_dose]
 
 ### The Smoot
+
+![The end of the Harvard Bridge: 364.4 smoots, plus one ear. *Wally Gobetz, CC BY 2.0.*](images/stories/smoots.jpg){.story-picture width="45%"}
 
 My favourite unit is the smoot. In 1958 Oliver R. Smoot, a new student at MIT, was used by his fraternity brothers to measure the Harvard Bridge between Boston and Cambridge.
 
@@ -213,7 +278,7 @@ How many of these "half-full" glasses would it take to fill an empty one?
 
 Eight. The volume of a cone goes as the height cubed, so filled to half its height a cone holds only an eighth of its volume. (Filled to half its *volume*, the level is about four fifths of the way up.) It surprises everyone, adults included.
 
-**Idea from:** David Featonby, [*What happens next...?*](https://www.fisme.science.uu.nl/woudschotennatuurkunde/verslagen/Vrsl2014/werkgroepen/wg_20/wnd_2014_verslag_wg%2020%20verslag%20Featonby.pdf), nos. 1 and 59. **See also:** Jean Piaget's experiments on conservation of volume, in which young children say that a taller glass holds more.
+**Idea from:** [@featonby2014, nos. 1 and 59]. **See also:** Jean Piaget's experiments on conservation of volume, in which young children say that a taller glass holds more.
 
 ::::::: {.callout-note collapse="true"}
 ## Practical Info:
@@ -262,7 +327,7 @@ It's useful for:
 - converting units, such as {{< si km h-1 >}} to {{< si m s-1 >}}
 - spotting mistakes in students' answers, and in your own
 
-**See also:** William Moebs, Samuel J. Ling and Jeff Sanny, [*University Physics Volume 1*, section 1.4, "Dimensional Analysis"](https://openstax.org/books/university-physics-volume-1/pages/1-4-dimensional-analysis) (OpenStax, 2016).
+**See also:** [@openstax_univ_dim].
 
 ### Getting values for the sizes of small quantities
 
@@ -276,7 +341,7 @@ Line up five marbles against a ruler to find the diameter of one, and then its v
 
 Find the mass of a single small ball bearing by weighing a known large number of them.
 
-**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
+**Adapted from:** [@gibbs1999].
 
 ::::::: {.callout-note collapse="true"}
 ## Practical Info:
@@ -319,7 +384,7 @@ As an introduction to measurement, get students to measure:
 
 Have some large and some small objects ready so that they have to choose the right instrument.
 
-**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
+**Adapted from:** [@gibbs1999].
 
 ::::::: {.callout-note collapse="true"}
 ## Practical Info:
@@ -376,7 +441,7 @@ Things to discuss:
   | **Vernier caliper** | ±0.1 mm (0.01 cm) | Measuring external & internal dimensions and depths with moderate precision | Diameter of a pipe, thickness of a metal sheet, inner diameter of a hole |
   | **Micrometer** | ±0.01 mm (0.001 cm) | Measuring very small dimensions with high precision | Thickness of a wire, diameter of a small sphere, thickness of a thin sheet |
 
-**Idea from:** a standard introduction to measurement; see [UW Physics Lecture Demos 1A20.41: Calipers and Micrometers](https://phys-office.phys.washington.edu/lectdemo/catalog.aspx?area=1).
+**See also:** [@uw_demos1, 1A20.41: Calipers and Micrometers].
 
 ### Stopwatch Reaction Time
 
@@ -411,7 +476,7 @@ so
 
 $$t=\sqrt{\frac{2s}{g}}$$​​
 
-**Idea from:** a classic lecture demonstration; see [UW Physics Lecture Demos 1C30.55: Reaction Time](https://phys-office.phys.washington.edu/lectdemo/catalog.aspx?area=1).
+**See also:** [@uw_demos1, 1C30.55: Reaction Time].
 
 ::::::: {.callout-note collapse="true"}
 ## Practical Info:
@@ -443,8 +508,6 @@ KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star
 ### Mass and Balance: Using a Top Pan Balance
 
 Students also need to be able to use a top-pan balance (which they'll call "the scales" no matter how many times they're corrected). It's worth spending time on mass and units, on resolution (±0.01 g, say), on zero error, and on taring: setting the reading to zero *after* putting the container on, so that only what goes into it is measured. 
-
-**Idea from:** Joe Rowing.
 
 ::::::: {.callout-note collapse="true"}
 ## Practical Info:
@@ -496,7 +559,7 @@ For example, if the cylinder shows $75\ \text{ml}$, the object's volume is $75\ 
 
 It's nice to give the students a few irregular objects that float, just to see how they solve the issue. 
 
-**Idea from:** Archimedes; see [UW Physics Lecture Demos 2B40.20: Archimedes' Principle and Crown](https://phys-office.phys.washington.edu/lectdemo/catalog.aspx?area=2).
+**Idea from:** Archimedes. [@uw_demos2, 2B40.20: Archimedes' Principle and Crown].
 
 ::::::: {.callout-note collapse="true"}
 ## Practical Info:
@@ -534,8 +597,6 @@ At A-level, students need to be able to draw a line of best fit, and lines of ma
 Whenever there's a chance, for example with a simple Hooke's law experiment, have students plot mean values with error bars, taken either from the resolution of their instruments or from the spread of repeated readings.
 
 ![Best-fit, steepest and shallowest lines through the error bars.](images/error-bars.png){fig-align="center" width="65%" fig-alt="A straight-line graph with error bars and three lines: best fit, steepest and shallowest."}
-
-**Idea from:** Joe Rowing.
 
 ### How thick is a sheet of foil?
 
@@ -587,4 +648,4 @@ KS5: {{< fa star >}} {{< fa star >}}
 ::::::
 :::::::
 
-**Adapted from:** *Nuffield Physics: Guide to Experiments I* (Nuffield Foundation), experiment 27.
+**Adapted from:** [@nuffield_guidei, experiment 27].

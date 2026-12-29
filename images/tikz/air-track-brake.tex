@@ -1,0 +1,8 @@
+\documentclass[tikz,border=6pt]{standalone}
+\usepackage[T1]{fontenc}\usepackage{helvet}\renewcommand{\familydefault}{\sfdefault}
+\input{stickstyle.tex}
+\begin{document}
+\begin{tikzpicture}
+\draw[ln,fill=ptgrey!25] (0,0) rectangle (8,0.35); \draw[ln,fill=ptblue!25] (1.0,0.42) rectangle (2.6,0.8); \draw[ln,fill=ptgrey!70] (1.45,0.8) rectangle (2.15,1.8); \draw[ln] (2.6,0.6) -- (8.25,0.6); \draw[ln,fill=ptgrey!40] (8.25,0.4) circle (0.2); \draw[ln] (8.45,0.4) -- (8.45,-0.7); \draw[ln,fill=ptgrey!60] (8.2,-1.2) rectangle (8.7,-0.7); \draw[ln,fill=ptred!55] (4.3,1.0) rectangle (5.3,2.1); \draw[ln,fill=ptgrey!50] (4.3,2.1) rectangle (5.3,2.5); \node[s] at (4.8,1.55) {magnet}; \foreach \x in {3.5,6.2}{\draw[ln] (\x,0.35) -- (\x,2.0) -- (\x+0.35,2.0) -- (\x+0.35,1.6); \draw[dsh,draw=ptred] (\x+0.35,1.6) -- (\x+0.35,0.8);} \draw[motion] (1.2,2.2) -- (2.5,2.2); \node[s] at (0.75,1.4) {metal fin}; \node[s] at (3.6,2.3) {gate 1}; \node[s] at (6.4,2.3) {gate 2}; \node[s] at (3,-0.35) {air track};
+\end{tikzpicture}
+\end{document}

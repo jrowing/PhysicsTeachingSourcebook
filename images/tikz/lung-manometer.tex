@@ -1,0 +1,11 @@
+\documentclass[tikz,border=6pt]{standalone}
+\usepackage[T1]{fontenc}\usepackage{helvet}\renewcommand{\familydefault}{\sfdefault}
+\input{stickstyle.tex}
+\begin{document}
+\begin{tikzpicture}
+\draw[draw=ptblue!40,line width=7pt] (0,1.0) -- (0,0.5) arc[start angle=180,end angle=360,radius=0.6] -- (1.2,3.6);
+\draw[ln] (-0.15,4.6) -- (-0.15,0.5) arc[start angle=180,end angle=360,radius=0.75] -- (1.35,5) (0.15,4.3) -- (0.15,0.5) arc[start angle=180,end angle=360,radius=0.45] -- (1.05,5);
+\draw[ln] (-0.15,4.6) -- (-1.6,4.6) (0.15,4.3) .. controls (0.15,4.9) .. (-0.15,4.9) -- (-1.6,4.9); \head{-2.3,4.75}{0.55} \draw[motion] (-1.5,4.75) -- (-0.4,4.75);
+\draw[dsh] (0.2,1.0) -- (2.4,1.0) (1.35,3.6) -- (2.4,3.6); \draw[dim] (2.2,1.0) -- (2.2,3.6); \node[s,fill=white] at (2.2,2.3) {\(h\)}; \node[s,anchor=west] at (2.6,2.3) {\(\Delta p=\rho g h\)\\1 m of water \(\approx\) 10 kPa};
+\end{tikzpicture}
+\end{document}

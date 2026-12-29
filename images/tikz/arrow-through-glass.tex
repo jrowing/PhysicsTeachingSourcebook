@@ -1,0 +1,10 @@
+\documentclass[tikz,border=6pt]{standalone}
+\usepackage[T1]{fontenc}\usepackage{helvet}\renewcommand{\familydefault}{\sfdefault}
+\input{stickstyle.tex}
+\begin{document}
+\begin{tikzpicture}
+\draw[ln,fill=ptblue!15] (0,0) circle (1.0); \node[s] at (0,0.72) {water}; \draw[line width=2.6pt,draw=ptgreen!80!black,-{Stealth[length=8pt]}] (-3.4,-0.75) -- (-3.4,0.85);
+\draw[ray] (-3.4,0.75) -- (-0.88,0.47) -- (0.93,-0.05) -- (3.6,-0.95); \draw[ray,draw=ptblue] (-3.4,-0.65) -- (-0.88,-0.47) -- (0.93,0.05) -- (3.6,0.95); \draw[line width=2.6pt,draw=ptgreen!80!black,-{Stealth[length=8pt]}] (3.7,0.95) -- (3.7,-1.05);
+\node[s] at (-3.4,-1.15) {arrow on a card}; \node[s] at (3.7,-1.45) {image: reversed}; \node[s] at (0,-1.4) {glass, seen from above};
+\end{tikzpicture}
+\end{document}

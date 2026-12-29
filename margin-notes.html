@@ -1,0 +1,40 @@
+<script>
+// Margin notes, captions and small diagrams are placed beside the text they belong to.
+// Where two would overlap, this moves the lower one down until there is room.
+(function () {
+  function settle() {
+    // One margin column can hold several things for the same entry (equipment, references, a
+    // picture), so each is moved on its own.
+    var items = [];
+    document.querySelectorAll("main .column-margin").forEach(function (c) {
+      if (c.parentElement.closest(".column-margin")) return;
+      var kids = Array.prototype.slice.call(c.children);
+      items = items.concat(kids.length ? kids : [c]);
+    });
+    document.querySelectorAll("main .margin-caption, main aside").forEach(function (e) {
+      if (!e.closest(".column-margin")) items.push(e);
+    });
+    items = items.filter(function (e, i) { return items.indexOf(e) === i; });
+    items.forEach(function (e) { e.style.position = ""; e.style.top = ""; });
+    if (window.innerWidth < 992) return;
+    var boxes = items.map(function (e) {
+      var r = e.getBoundingClientRect(), pad = parseFloat(getComputedStyle(e).paddingTop) || 0;
+      return { e: e, top: r.top + window.scrollY + pad, height: Math.max(r.height, e.scrollHeight) - pad };
+    }).filter(function (b) { return b.height > 0; });
+    boxes.sort(function (a, b) { return a.top - b.top; });
+    var floor = -Infinity;
+    boxes.forEach(function (b) {
+      var shift = Math.max(0, floor - b.top);
+      if (shift > 1) { b.e.style.position = "relative"; b.e.style.top = shift + "px"; }
+      floor = b.top + shift + b.height + 10;
+    });
+  }
+  var wait;
+  function soon() { clearTimeout(wait); wait = setTimeout(settle, 100); }
+  window.addEventListener("load", settle);
+  window.addEventListener("resize", soon);
+  // pictures load as you scroll, and push things down when they arrive
+  document.addEventListener("load", function (e) { if (e.target.tagName === "IMG") soon(); }, true);
+  if (document.fonts && document.fonts.ready) document.fonts.ready.then(soon);
+})();
+</script>

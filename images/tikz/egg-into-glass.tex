@@ -1,0 +1,11 @@
+\documentclass[tikz,border=6pt]{standalone}
+\usepackage[T1]{fontenc}\usepackage{helvet}\renewcommand{\familydefault}{\sfdefault}
+\input{stickstyle.tex}
+\begin{document}
+\begin{tikzpicture}
+\draw[ln] (-2.4,0) -- (2.6,0); \fill[water] (-0.72,0.06) -- (-0.88,1.5) -- (0.88,1.5) -- (0.72,0.06) -- cycle; \draw[ln] (-1,2.3) -- (-0.75,0) -- (0.75,0) -- (1,2.3);
+\draw[ln,fill=ptgrey!40] (-1.7,2.5) -- (-1.5,2.32) -- (1.5,2.32) -- (1.7,2.5); \draw[ln,fill=brown!35] (-0.35,2.42) rectangle (0.35,3.7);
+\draw[ln,fill=orange!15] (0,4.0) ellipse (0.52 and 0.38); \node[s,anchor=west] at (0.7,4.0) {raw egg}; \node[s,anchor=west] at (0.5,3.1) {cardboard tube}; \node[s,anchor=west] at (1.8,2.45) {pie tin}; \node[s,anchor=west] at (1.05,1.0) {water};
+\draw[force] (-3.2,2.42) -- (-1.85,2.42); \node[s] at (-2.7,2.8) {hit here}; \draw[motion,dashed] (0,2.1) -- (0,0.7);
+\end{tikzpicture}
+\end{document}

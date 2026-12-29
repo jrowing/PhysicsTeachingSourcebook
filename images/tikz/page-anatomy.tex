@@ -13,8 +13,8 @@
 % text lines
 \foreach \y in {7.45,7.25,...,5.65} \draw[ink!55,line width=1.1pt] (0.95,\y) -- (4.75,\y);
 \draw[ink!55,line width=1.1pt] (0.95,5.45) -- (3.2,5.45);
-\node[lbl,font=\scriptsize,anchor=west] at (6.6,6.6) {\textbf{3} what to do, in a narrow, easy-to-read column};
-\draw[ink!40,line width=0.4pt] (4.8,6.6) -- (6.55,6.6);
+\node[lbl,font=\scriptsize,anchor=west] at (6.6,6.8) {\textbf{3} what to do, in a narrow, easy-to-read column};
+\draw[ink!40,line width=0.4pt] (4.8,6.85) -- (6.55,6.85);
 % theory and safety
 \draw[ink,line width=1.3pt] (0.95,5.05) -- (1.6,5.05); \foreach \y in {5.05,4.85,4.65} \draw[ink!55,line width=1.1pt] (1.7,\y) -- (4.75,\y);
 \draw[ptred,line width=1.3pt] (0.95,4.3) -- (1.55,4.3); \draw[ink!55,line width=1.1pt] (1.65,4.3) -- (4.2,4.3);
@@ -26,20 +26,21 @@
 \draw[ink!55,line width=0.8pt] (1.6,1.95) -- (4.1,1.95);
 \node[lbl,font=\scriptsize,anchor=west] at (6.6,3.05) {\textbf{7} large diagrams in the text};
 \draw[ink!40,line width=0.4pt] (4.35,3.05) -- (6.55,3.05);
-% margin: practical note
-\draw[ink!50,line width=0.5pt] (5.03,7.95) -- (6.0,7.95);
-\foreach \y in {7.75,7.6,7.45,7.3} \draw[ink!50,line width=0.8pt] (5.03,\y) -- (6.0,\y);
-\foreach \x in {5.05,5.17,5.29} \fill[orange!80!black] (\x,7.08) circle (0.04); \foreach \x in {5.41,5.53} \draw[orange!80!black,line width=0.5pt] (\x,7.08) circle (0.04);
-\node[lbl,font=\scriptsize,anchor=west] at (6.6,7.3) {\textbf{2} margin note: equipment and level};
-\draw[ink!40,line width=0.4pt] (6.05,7.3) -- (6.55,7.3);
+% margin: equipment box
+\fill[ptblue!14] (5.0,6.98) rectangle (6.03,8.0); \draw[ptblue!70,line width=1pt] (5.01,6.98) -- (5.01,8.0);
+\foreach \y in {7.85,7.7,7.55,7.4} \draw[ink!55,line width=0.8pt] (5.1,\y) -- (5.95,\y);
+\foreach \x in {5.13,5.25,5.37} \fill[orange!80!black] (\x,7.15) circle (0.04); \foreach \x in {5.49,5.61} \draw[orange!80!black,line width=0.5pt] (\x,7.15) circle (0.04);
+\node[lbl,font=\scriptsize,anchor=west] at (6.6,7.4) {\textbf{2} equipment box, with the level};
+\draw[ink!40,line width=0.4pt] (6.05,7.4) -- (6.55,7.4);
+% margin: references
+\fill[ink!10] (5.0,6.38) rectangle (6.03,6.88); \draw[ink!40,line width=1pt] (5.01,6.38) -- (5.01,6.88);
+\foreach \y in {6.76,6.63,6.5} \draw[ink!50,line width=0.7pt] (5.1,\y) -- (5.95,\y);
+\node[lbl,font=\scriptsize,anchor=west] at (6.6,6.2) {\textbf{4} references};
+\draw[ink!40,line width=0.4pt] (5.97,6.55) -- (6.3,6.55) -- (6.55,6.2);
 % margin: small figure
-\draw[ink,line width=0.6pt,fill=white] (5.08,5.6) rectangle (5.95,6.35); \fill[ptred!60] (5.52,5.97) circle (0.18);
-\node[lbl,font=\scriptsize,anchor=west] at (6.6,5.95) {\textbf{4} small diagrams beside the text};
-\draw[ink!40,line width=0.4pt] (5.97,5.95) -- (6.55,5.95);
-% margin: reference
-\foreach \y in {4.4,4.27,4.14} \draw[ink!50,line width=0.7pt] (5.03,\y) -- (5.95,\y);
-\node[lbl,font=\scriptsize,anchor=west] at (6.6,4.2) {\textbf{6} sources, beside the text that uses them};
-\draw[ink!40,line width=0.4pt] (5.97,4.2) -- (6.55,4.2);
+\draw[ink,line width=0.6pt,fill=white] (5.08,5.2) rectangle (5.95,5.95); \fill[ptred!60] (5.52,5.57) circle (0.18);
+\node[lbl,font=\scriptsize,anchor=west] at (6.6,5.5) {\textbf{6} small diagrams beside the text};
+\draw[ink!40,line width=0.4pt] (5.97,5.5) -- (6.55,5.5);
 % margin: space for your notes
 \draw[ptblue,line width=1pt,decorate,decoration={random steps,segment length=2.5pt,amplitude=0.9pt}] (5.05,2.6) -- (5.9,2.75);
 \draw[ptblue,line width=1pt,decorate,decoration={random steps,segment length=2.5pt,amplitude=0.9pt}] (5.08,2.38) -- (5.7,2.4);

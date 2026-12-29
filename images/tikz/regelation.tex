@@ -1,0 +1,8 @@
+\documentclass[tikz,border=6pt]{standalone}
+\usepackage[T1]{fontenc}\usepackage{helvet}\renewcommand{\familydefault}{\sfdefault}
+\input{stickstyle.tex}
+\begin{document}
+\begin{tikzpicture}
+\foreach \x in {-2.3,2.3} \draw[ln,fill=brown!30] (\x-0.7,-0.2) rectangle (\x+0.7,0) (\x-0.55,-0.2) -- (\x-0.7,-2.6) (\x+0.55,-0.2) -- (\x+0.7,-2.6); \draw[ln,fill=ptblue!12] (-2.6,0) rectangle (2.6,1.6); \draw[dsh] (0,1.6) -- (0,0.75); \draw[ln,fill=orange!80!black] (0,0.72) circle (0.08); \draw[ln,draw=orange!80!black] (0,0.72) -- (0,-1.4); \draw[ln,fill=ptgrey!60] (-0.4,-2.2) rectangle (0.4,-1.4); \node[s] at (0,-1.8) {2 kg}; \node[s,anchor=west] at (0.15,1.25) {refrozen here}; \node[s,anchor=west] at (0.15,0.35) {melting here}; \node[s,anchor=east] at (-0.2,0.8) {ice}; \node[s,anchor=west] at (0.1,-0.8) {copper wire};
+\end{tikzpicture}
+\end{document}

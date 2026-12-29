@@ -5,6 +5,66 @@ filters:
   - diagram
 ---
 
+::: {.content-visible when-profile="plain"}
+## The ideas in plain words
+
+Astronomy is unusual because you can't do experiments on a star. Everything we know has come from collecting light and thinking hard about it.
+
+### Start with what you can see
+
+Students arrive knowing about black holes and galaxies, but many have never noticed how the Moon changes over a month. Begin with the sky they can see.
+
+**Day and night** happen because the Earth spins. The Sun isn't going round us. We turn to face it, and then turn away.
+
+**The seasons** happen because the Earth's axis is tilted, and it keeps pointing the same way as we go round the Sun. In June the northern half leans towards the Sun, so the sunlight there is more direct and the days are longer. In December it leans away, and the southern half has its summer. It has nothing to do with being closer to the Sun: the Earth is actually nearest in early January.
+
+**The Moon's phases** happen because we see different amounts of its sunlit half as it goes round us. One half is always lit. At new moon the lit half faces away from us, and at full moon it faces towards us. The Earth's shadow only gets involved during a lunar eclipse.
+
+### Getting the scale right
+
+Textbook diagrams can't show the sizes and the distances at the same time, so nearly everyone has a false picture. Try this one. Let the Earth be a peppercorn 2 mm across. The Sun is then a ball about 22 cm across, some 23 m away. Neptune is about 700 m away. The next nearest star is another ball like the Sun, more than 6,000 km away.
+
+Space is mostly empty, and that's the most important fact about it.
+
+### Looking out is looking back
+
+Light is fast, but not infinitely fast. Moonlight takes 1.3 seconds to reach us, sunlight about 8 minutes, and light from the nearest star beyond the Sun a little over 4 years. A **light year** is the *distance* light travels in a year. When you look at the Andromeda galaxy, you're seeing light that set out about 2.5 million years ago.
+
+### Why planets stay in orbit
+
+A planet is falling towards the Sun all the time, but it's also moving sideways, so it keeps missing. The closer in it is, the stronger the pull and the faster it has to move. Mercury goes round in 88 days and Neptune takes 165 years. Kepler worked out the pattern from observations, and Newton later showed that gravity explained it.
+
+### What light tells us
+
+Spread starlight out into its colours and you find thin dark lines in it, like a barcode. Each element has its own pattern, so we can tell what a star is made of without going there. The colour tells us how hot it is: blue stars are hotter than red ones.
+
+If the whole pattern is shifted towards the red, the star or galaxy is moving away from us. Nearly all distant galaxies show this **redshift**, and the further away they are, the bigger it is. The simplest explanation is that space itself is stretching. Run that backwards, and everything was once packed together in a hot, dense state. That's the **Big Bang**, about 13.8 billion years ago.
+
+### How stars live and die
+
+A star is a balancing act. Gravity squeezes it inwards, and the pressure of its hot core pushes back. The heat comes from nuclear fusion, which turns hydrogen into helium. When the fuel runs low, the balance is upset. A star like the Sun swells into a red giant, sheds its outer layers and leaves a small, hot white dwarf. Much heavier stars explode as supernovae and leave a neutron star or a black hole.
+
+### Where students go wrong
+
+-   **"Summer is when we're closest to the Sun."** Then the whole world would have summer at once.
+-   **"The Moon's phases are the Earth's shadow."** Use a lamp and a ball on a stick, with the student's head as the Earth.
+-   **"The Moon has a permanent dark side."** It has a *far* side, which we never see from here, but it gets as much sunlight as the near side.
+-   **"A light year is a time."** Compare it with saying that school is "ten minutes away".
+-   **"The Big Bang was an explosion in space."** It was an expansion *of* space, so it had no centre and no edge.
+
+### If they ask
+
+**"What was there before the Big Bang?"** We don't know, and it's possible that the question doesn't have an answer. It's a good chance to show that scientists say so.
+
+**"Why isn't Pluto a planet?"** It shares its part of the Solar System with many similar icy bodies. In 2006 astronomers agreed on a definition that Pluto doesn't meet.
+
+### Demos to start with
+
+[*Toilet Paper Solar System*][Toilet Paper Solar System], [*Seasons tubes*][Seasons tubes] and [*Making impact craters*][Making impact craters].
+
+[*AI has been used to help make this a readable and sensible summary for non-specialists.*]{.plain-terms-note}
+:::
+
 ## Basic Astronomy Theory
 
 ### Key Definitions
@@ -82,7 +142,7 @@ For a circular orbit around a mass $M$:
 | Light-year | ly | $\approx 9.46 \times 10^{15}$ m | Distance light travels in one year |
 | Parsec | pc | $\approx 3.26$ ly | Used in measuring stellar distances |
 
-**Theory section by** Joe Rowing. For a fuller treatment, see Andrew Fraknoi, David Morrison and Sidney Wolff, [*Astronomy 2e*](https://openstax.org/books/astronomy-2e/pages/1-introduction) (OpenStax, 2022).
+For a fuller treatment, see Andrew Fraknoi, David Morrison and Sidney Wolff, [*Astronomy 2e*](https://openstax.org/books/astronomy-2e/pages/1-introduction) (OpenStax, 2022).
 
 ## Stories to enrich
 
@@ -90,11 +150,15 @@ For a circular orbit around a mass $M$:
 
 The name "Big Bang" was coined by the British astronomer Fred Hoyle on BBC radio in 1949. Hoyle believed in the rival steady state theory, in which the universe had always existed, and it's often said he meant the name as a put-down for Georges Lemaître's idea that the universe began in a hot, dense state. The historian Helge Kragh argues that Hoyle simply wanted a vivid image for his listeners. Either way, the name stuck, and Hoyle never accepted the theory.
 
+![The Hubble Ultra Deep Field: nearly every speck is a galaxy. *NASA/ESA, public domain.*](images/stories/hubble-ultra-deep-field.jpg){.story-picture .in-text fig-align="center" width="55%"}
+
 *Sources:* [@kragh2024; @johns_hoyle]
 
 ### Mary Somerville
 
 Mary Somerville (1780–1872) was one of the best-known scientists of the 19th century, and one of its finest science writers.
+
+![Mary Somerville's self-portrait. *Mary Somerville, public domain.*](images/stories/mary-somerville.jpg){.story-picture .in-text fig-align="center" width="44%"}
 
 #### Early Life and Education
 
@@ -109,6 +173,8 @@ In 1835 she and Caroline Herschel became the first two women elected to the Roya
 ### Grote Reber
 
 #### Early Life & Career
+
+![Reber's home-made radio telescope in Wheaton, Illinois. *Grote Reber, public domain.*](images/stories/reber-telescope.png){.story-picture .in-text fig-align="center" width="43%"}
 
 Grote Reber was born in Wheaton, Illinois, in 1911. He studied electrical engineering, worked for radio manufacturers in Chicago, and was a keen radio ham.
 
@@ -128,6 +194,8 @@ For several years he was more or less the world's only radio astronomer. Radio a
 
 ### "White Dielectric Material"
 
+![The horn antenna at Holmdel, New Jersey. *NASA, restored by Bammesk, public domain.*](images/stories/holmdel-horn.jpg){.story-picture width="45%" margin-width="64%"}
+
 In 1964 Arno Penzias and Robert Wilson, radio astronomers at Bell Labs, were using a large horn antenna in Holmdel, New Jersey, to measure faint radio signals from our galaxy. However hard they tried, they picked up a faint hiss of microwaves coming equally from every direction in the sky, day and night. Looking for the cause, they evicted a pair of pigeons that were nesting in the antenna and cleaned out what Penzias politely called "white dielectric material".
 
 The hiss didn't go away. Meanwhile, a few miles down the road at Princeton, Robert Dicke's group was building an instrument to look for the afterglow of the Big Bang. When they heard about the hiss, Dicke reportedly told his team, "Boys, we've been scooped." Penzias and Wilson won the Nobel Prize in 1978 for discovering the cosmic microwave background.
@@ -144,15 +212,19 @@ Not true, of course: the International Space Station is full of air (and noisy f
 
 Why are there no green stars? A star whose radiation peaked in the green would have a surface temperature of about 5000–6000 K. But a black body that hot also gives out lots of red and blue light, so overall it looks white, or slightly yellow: in fact, that's the Sun. Stars can look red, orange, yellow, white or blue, but never green.
 
+![The star cluster Messier 15: red, orange, yellow, white and blue stars, but no green ones. *NASA/ESA, CC BY 3.0.*](images/stories/star-colours.jpg){.story-picture .in-text fig-align="center" width="51%"}
+
 *Sources:* [@sciencefocus_green; @astronomy_green]
 
 ### Listen to the stars
 
-Wanda Díaz-Merced lost her sight as a student and developed ways of turning astronomical data into sound, called sonification, so that she could carry on doing astronomy. It's well worth listening to her TED talk: https://www.ted.com/talks/wanda_diaz_merced_how_a_blind_astronomer_found_a_way_to_hear_the_stars
+Wanda Díaz-Merced lost her sight as a student and developed ways of turning astronomical data into sound, called sonification, so that she could carry on doing astronomy. It's well worth listening to [her TED talk](https://www.ted.com/talks/wanda_diaz_merced_how_a_blind_astronomer_found_a_way_to_hear_the_stars)
 
 *Sources:* [@ted_diazmerced]
 
 ### Vera Rubin and the Case of the Missing Mass
+
+![The Andromeda galaxy, one of the first whose rotation Rubin and Ford measured. *Adam Evans, CC BY 2.0.*](images/stories/andromeda.jpg){.story-picture width="45%"}
 
 In the 1970s Vera Rubin and Kent Ford measured how fast stars orbit the centres of spiral galaxies. Like planets in the Solar System, the outer stars should have been going round more slowly. They weren't: right out to the edges, they were moving just as fast as the inner ones.
 
@@ -161,6 +233,8 @@ That only made sense if each galaxy contained much more mass than could be seen,
 *Sources:* [@rubin1970; @aps_rubin]
 
 ### When the Universe Was Dark: the Cosmic Dark Ages
+
+![The cosmic microwave background, light from just before the dark ages, mapped by the Planck satellite. *ESA and the Planck Collaboration, CC BY 4.0.*](images/stories/cmb-planck.jpg){.story-picture width="45%"}
 
 About 380 000 years after the Big Bang, the Universe had cooled to about 3000 K, cool enough for electrons and nuclei to combine into neutral atoms, and light could travel freely for the first time. We still see that light today, stretched by the expansion of the Universe, as the cosmic microwave background. At first it glowed a dull orange-red, but as the Universe kept expanding the radiation was stretched into the infrared and there was no visible light. The Universe went dark.
 
@@ -179,6 +253,8 @@ People suggested all sorts of explanations, including, briefly, a giant alien "m
 ### The Voyager Golden Record
 
 Voyagers 1 and 2, launched in 1977, each carry a gold-plated copper record with sounds and pictures from Earth: greetings in 55 languages, music from Bach to Chuck Berry, a baby crying, whale song and a kiss. The cover has instructions for playing it, and a map showing where the Sun is relative to 14 pulsars.
+
+![The cover of the Voyager Golden Record. *NASA/JPL, public domain.*](images/stories/golden-record.jpg){.story-picture .in-text fig-align="center" width="55%"}
 
 Voyager 1 is now the most distant human-made object, over 160 times as far from the Sun as the Earth. The chances of anyone ever finding the records are tiny, but students love designing their own.
 
@@ -203,7 +279,7 @@ If the Sun were a 60 cm beach ball:
 | Uranus  | 20 mm    | Light blue                  | 95                        |
 | Neptune | 20 mm    | Dark blue                   | 149                       |
 
-**Idea from:** the Astronomical Society of the Pacific's Family ASTRO programme; see ["Toilet Paper Solar System"](https://upgrade.ras.ac.uk/sites/default/files/2018-06/toiletpaper_solarsystem.pdf), adapted by Suzanne Chippindale (2001).
+**See also:** [@royal_astronomic_toilet_paper_sola, (adapted by Suzanne Chippindale 2001)].
 
 ::::::: {.callout-note collapse="true"}
 ## Practical Info:
@@ -242,7 +318,7 @@ Not every crater on the Moon and planets was made by an impact; some are volcani
 **Safety:** hot, thick liquids spit; keep faces back and use eye protection.
 
 
-**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
+**Adapted from:** [@gibbs1999].
 
 ::::::: {.callout-note collapse="true"}
 ## Practical Info:
@@ -276,8 +352,10 @@ KS5: {{< fa star >}}
 
 Two students show why the Moon always keeps the same face towards the Earth. One stands still as the Earth. The other, the Moon, walks round them in a circle, always facing them. Ask the class: how many times did the Moon turn round? Once, in one orbit. The Moon's rotation has been slowed down by the Earth's tides until it turns exactly once each orbit, so it's "tidally locked". The same tides are slowly making our days longer.
 
+![The Moon turns round once in each orbit.](images/moon-locked.png){fig-align="center" width="89%" fig-alt="Six positions of the Moon round the Earth, each with a mark that faces the Earth."}
 
-**Idea from:** Ed van den Berg, *Two Hundred "Two Minute" Physics Demonstrations and Visualizations with Common Objects* (2025), §10.4 "Visualizing rotation of the Moon".
+
+**Idea from:** [@vandenberg2025, §10.4 "Visualizing rotation of the Moon"].
 
 ::::::: {.callout-note collapse="true"}
 ## Practical Info:
@@ -307,13 +385,15 @@ KS5: {{< fa star >}}
 
 ### Build a comet
 
+![Comet Hale--Bopp in 1997, with its two tails. *Philipp Salzgeber, CC BY-SA 2.0 Austria.*](images/stories/hale-bopp.jpg){.story-picture width="45%" margin-width="85%"}
+
 Comets are dirty snowballs of frozen gases, rock and dust, a few kilometres across. When a comet's orbit brings it close to the Sun, it warms up and gives off gas and dust, forming a glowing head (the coma) that can be bigger than a planet. The solar wind and the pressure of sunlight push the gas and dust out into tails millions of kilometres long, always pointing away from the Sun.
 
 Line a bowl with a strong plastic bag. Put in some water, a handful of soil, some cornflour, a little syrup, a splash of vinegar and a little alcohol. Explain as you go: the soil is the dust and rock; the cornflour holds it together; the syrup stands for the dark organic material in comets; the vinegar and alcohol stand for some of the organic molecules found in comets (too much alcohol stops it freezing). Now add crushed dry ice, wearing gloves, and stir. Pick up the sides of the bag and squeeze the mixture into a lump. It thickens as the dry ice freezes the water; add more water if it won't hold together. Take your comet out and put it on a balance, and record its mass every five minutes: you'll see jets of gas coming off it. If it falls apart, that's fine: comets often do. For extra effect, point a torch (the Sun) and a hairdryer (the solar wind) at it and watch the jets being blown away.
 
 **Safety:** dry ice causes burns. Wear insulated gloves and eye protection, never let students handle it, and use it in a well-ventilated room.
 
-**Idea from:** Dennis Schatz, ["Making a Comet in the Classroom"](https://skycenter.arizona.edu/sites/default/files/E2_Make_Comet_Classroom.pdf) (Pacific Science Center, 1985).
+**Idea from:** [@schatz1985].
 
 ::::::: {.callout-note collapse="true"}
 ## Practical Info:
@@ -370,7 +450,7 @@ Fill a deep tray with fine dry sand, smooth it flat, and dust the top with a thi
 The gravitational energy of the ball before it falls, $mgh$, is the energy of the impact, so students can plot crater diameter against impact energy and look for a pattern. Try different masses at the same energy, angled impacts (roll the ball down a tube aimed into the sand), and damp sand as a different kind of surface. Real impactors arrive so fast that almost every crater comes out round, whatever the angle, which is a nice surprise to discuss.
 
 
-**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
+**Adapted from:** [@gibbs1999].
 
 ::::::: {.callout-note collapse="true"}
 ## Practical Info:
@@ -404,9 +484,9 @@ KS5: {{< fa star >}}
 
 ### Model lunar craters
 
-To show how we work out the shapes of things on the Moon from their shadows (and to take apart claims like the "face on Mars"), get students to make a clay model of a crater and light it with a torch clamped to a retort stand as the Sun. Raise and lower the torch and watch how the shadows change with the height of the "Sun".
+![The crater Copernicus, from the Lunar Reconnaissance Orbiter. *NASA, public domain.*](images/stories/copernicus-crater.jpg){.story-picture width="45%" margin-width="50%"}
 
-**Idea from:** Joe Rowing.
+To show how we work out the shapes of things on the Moon from their shadows (and to take apart claims like the "face on Mars"), get students to make a clay model of a crater and light it with a torch clamped to a retort stand as the Sun. Raise and lower the torch and watch how the shadows change with the height of the "Sun".
 
 ::::::: {.callout-note collapse="true"}
 ## Practical Info:
@@ -448,7 +528,7 @@ Three models of the expansion of the universe:
 
 The point about all of these is that it's the space between the galaxies that's stretching, not the galaxies flying apart through space. Where the models fall down is that the balloon and the elastic are expanding into a room that's already there; the universe isn't expanding into anything.
 
-**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
+**Adapted from:** [@gibbs1999].
 
 ### Some simple Observational Astronomy
 
@@ -467,7 +547,7 @@ Solar filters are available for events like eclipses however I do not recommend 
 https://store.seestar.com/products/seestar-s50
 :::
 
-**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
+**Adapted from:** [@gibbs1999].
 
 ### Seasons tubes
 
@@ -480,7 +560,7 @@ In Taunton the noonday Sun reaches only about 15.5° above the horizon in midwin
 Seasons happen because the Earth's axis is tilted, so the same sunlight is spread over a bigger area of the ground in winter than in summer (and the days are shorter). Show it with a projector as the Sun, a board that can be tilted as the Earth's surface, and an LDR to measure how the light intensity changes. A bigger area for the same light means less energy on each square metre, so it's colder.
 
 
-**Idea from:** IOP Spark quick activity *Seasons: Torch and board* ([spark.iop.org/quick](https://spark.iop.org/quick)).
+**Idea from:** [@iop_spark_quick, "Seasons: Torch and board"].
 
 ::::::: {.callout-note collapse="true"}
 ## Practical Info:
@@ -512,7 +592,7 @@ KS5: {{< fa star >}}
 
 You can get a minimum age for the Universe from the elements around us. Massive stars fuse lighter elements into heavier ones as far as iron, and there it stops, because fusing iron takes energy in instead of giving it out. Heavier elements are built up by adding neutrons: slowly, inside old giant stars, and very quickly in collisions between neutron stars and in some supernova explosions. So the Universe has to be old enough for several generations of stars to have lived, died and scattered those elements about, before our Solar System formed from the debris 4.6 billion years ago.
 
-**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
+**Adapted from:** [@gibbs1999].
 
 ### Astronomical distances - simplified
 
@@ -543,9 +623,13 @@ Distances in the Universe are best thought of in terms of how long light, travel
 
 (These times are approximate!)
 
-**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
+**Adapted from:** [@gibbs1999].
 
 ### Make a sundial
+
+![A pocket sundial from Augsburg, made to be set for any latitude. *Lorenz Grässl, Metropolitan Museum of Art, CC0.*](images/stories/equatorial-sundial.jpg){.story-picture width="45%"}
+
+![The gnomon leans at the angle of your latitude.](images/sundial-angle.png){fig-align="center" width="83%" fig-alt="Side view of a dial with a sloping gnomon at the latitude angle, pointing to true north."}
 
 1.  **Make the dial.** A disc of stiff card, or a whole sheet of A4 mounted on board, will do.
 2.  **Fit the gnomon.** Push a straw or pencil through the centre and fix it so it leans at an angle to the dial equal to your latitude (51° in London, about 4.5° in Seychelles). That makes it parallel to the Earth's axis. Check the angle with a protractor and tape it firmly.
@@ -555,7 +639,7 @@ Distances in the Universe are best thought of in terms of how long light, travel
 Start just before midday and carry on through the afternoon. Older students can work out the angles of the hour lines in advance and then check them, and can compare sundial time with clock time over a few weeks.
 
 
-**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
+**Adapted from:** [@gibbs1999].
 
 ::::::: {.callout-note collapse="true"}
 ## Practical Info:
@@ -634,7 +718,7 @@ KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}}
 ::::::
 :::::::
 
-**Adapted from:** *Nuffield Physics: Guide to Experiments V* (Nuffield Foundation), experiment 39a.
+**Adapted from:** [@nuffield_guidev, experiment 39a].
 
 ### Precession with a gyroscope
 
@@ -689,7 +773,7 @@ KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
 ::::::
 :::::::
 
-**Adapted from:** *Nuffield Physics: Guide to Experiments V* (Nuffield Foundation), experiment 70.
+**Adapted from:** [@nuffield_guidev, experiment 70].
 
 ### Walking round the class: parallax
 
@@ -741,7 +825,7 @@ KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}}
 ::::::
 :::::::
 
-**Adapted from:** *Nuffield Physics: Guide to Experiments V* (Nuffield Foundation), experiment 43.
+**Adapted from:** [@nuffield_guidev, experiment 43].
 
 ### Measuring the Earth with another school
 
@@ -798,7 +882,7 @@ KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
 ::::::
 :::::::
 
-**Adapted from:** *Nuffield Physics: Guide to Experiments V* (Nuffield Foundation), experiment 46.
+**Adapted from:** [@nuffield_guidev, experiment 46].
 
 ### How far away is the Moon? Ask an eclipse
 
@@ -854,7 +938,7 @@ KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
 ::::::
 :::::::
 
-**Adapted from:** *Nuffield Physics: Guide to Experiments V* (Nuffield Foundation), experiment 48.
+**Adapted from:** [@nuffield_guidev, experiment 48].
 
 ## A note on telescopes
 
@@ -863,8 +947,6 @@ There's a lot to be said for observing with a traditional telescope: setting it 
 It aligns itself, tracks the sky and stacks images automatically, all controlled from a phone or tablet app. Students choose a target, from planets to nebulae, the telescope finds it, and the image gets clearer as more frames are stacked: a nice live demonstration of signal-to-noise ratio.
 
 The real strength for teaching is that it gives students their own data. They can save FITS files and analyse them with free software, measure the brightness of variable stars, follow Jupiter's moons, or, with a cheap diffraction grating over the front, record the spectra of bright stars.
-
-**Idea from:** Joe Rowing, as is the rest of this section on the Seestar.
 
 #### Astronomy with the SeeStar S50 Smart Telescope
 
@@ -1053,4 +1135,4 @@ KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}}
 ::::::
 :::::::
 
-**Idea from:** *Physics Ideas and Experiments*, compiled by Randal Henly (ASE, 2006), a collection of notes from *School Science Review* (note by Alan Ward).
+**Idea from:** [@henly2006, note by Alan Ward].

@@ -1,0 +1,8 @@
+\documentclass[tikz,border=6pt]{standalone}
+\usepackage[T1]{fontenc}\usepackage{helvet}\renewcommand{\familydefault}{\sfdefault}
+\input{stickstyle.tex}
+\begin{document}
+\begin{tikzpicture}
+\draw[line width=2.4pt] (0,0) -- (5,0) -- (5,3.4) -- (0,3.4) -- (0,2.35) (0,1.95) -- (0,0); \draw[ray] (-1.8,1.4) -- (0,2.15) -- (3.0,3.4); \draw[ray,opacity=0.75] (3.0,3.4) -- (5,2.57); \draw[ray,opacity=0.55] (5,2.57) -- (2.2,0); \draw[ray,opacity=0.35] (2.2,0) -- (0,1.2); \draw[ray,opacity=0.2] (0,1.2) -- (3.0,2.9); \draw[rayto] (-1.8,1.4) -- (-0.8,1.82); \node[s] at (2.5,-0.35) {each reflection absorbs a little, and almost nothing gets out again}; \node[s,anchor=east] at (-0.2,2.6) {small hole};
+\end{tikzpicture}
+\end{document}

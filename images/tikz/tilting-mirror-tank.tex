@@ -1,0 +1,10 @@
+\documentclass[tikz,border=6pt]{standalone}
+\usepackage[T1]{fontenc}\usepackage{helvet}\renewcommand{\familydefault}{\sfdefault}
+\input{stickstyle.tex}
+\begin{document}
+\begin{tikzpicture}
+\foreach \x in {0,6.2}{\begin{scope}[xshift=\x cm] \fill[water] (-2.2,0) rectangle (2.2,2.2); \draw[ln] (-2.2,3.0) -- (-2.2,0) -- (2.2,0) -- (2.2,3.0); \end{scope}}
+\begin{scope} \draw[ray] (-1.2,3.7) -- (-1.2,0.55); \draw[line width=3pt,draw=ptgrey!80!black,rotate around={-15:(-1.2,0.5)}] (-1.7,0.5) -- (-0.7,0.5); \draw[ray] (-1.2,0.55) -- (-0.25,2.2); \draw[rayto] (-0.25,2.2) -- (0.95,3.35); \node[s] at (0,-0.35) {small angle: it gets out into the air}; \end{scope}
+\begin{scope}[xshift=6.2cm] \draw[ray] (-1.6,3.7) -- (-1.6,0.55); \draw[line width=3pt,draw=ptgrey!80!black,rotate around={-29:(-1.6,0.5)}] (-2.05,0.5) -- (-1.1,0.5); \draw[ray] (-1.6,0.55) -- (0.95,2.2); \draw[rayto] (0.95,2.2) -- (2.1,1.45); \node[s] at (0,-0.35) {past the critical angle: totally reflected}; \end{scope}
+\end{tikzpicture}
+\end{document}

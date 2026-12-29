@@ -1,0 +1,8 @@
+\documentclass[tikz,border=6pt]{standalone}
+\usepackage[T1]{fontenc}\usepackage{helvet}\renewcommand{\familydefault}{\sfdefault}
+\input{stickstyle.tex}
+\begin{document}
+\begin{tikzpicture}
+\fill[ptred!25] (0,0.95) circle (0.93); \draw[ln] (-0.25,1.86) -- (-0.25,2.5) (0.25,1.86) -- (0.25,2.5); \draw[ln] (-0.25,1.86) arc[start angle=105,end angle=435,radius=0.95]; \fill[ptred!25] (-0.24,1.8) rectangle (0.24,2.2); \draw[ln,fill=ptgrey!70] (-0.3,2.2) rectangle (0.3,2.55); \draw[ln] (-0.07,2.55) -- (-0.07,5) (0.07,2.55) -- (0.07,5); \fill[ptred!60] (-0.05,2.2) rectangle (0.05,3.7); \draw[dsh] (0.1,3.7) -- (1.2,3.7); \fill[orange!85] (0,-1.1) .. controls (-0.3,-0.7) .. (0,-0.1) .. controls (0.3,-0.7) .. (0,-1.1); \begin{scope}[xshift=2.6cm,yshift=2.2cm] \draw[ax] (0,0) -- (4.2,0); \draw[ax] (0,0) -- (0,2.7); \draw[ray] (0,1.5) -- (0.8,1.5) .. controls (1.1,1.1) and (1.4,1.1) .. (1.7,1.5) .. controls (2.2,2.1) .. (3.8,2.5); \draw[dsh] (0,1.5) -- (4,1.5); \node[s] at (2.1,-0.3) {time}; \node[s,rotate=90] at (-0.3,1.3) {level}; \node[s] at (1.35,0.65) {the flask\\expands first}; \node[s,anchor=west] at (2.35,1.2) {then the\\water does}; \end{scope}
+\end{tikzpicture}
+\end{document}

@@ -1,0 +1,18 @@
+\documentclass[tikz,border=6pt]{standalone}
+\usepackage[T1]{fontenc}\usepackage{helvet}\renewcommand{\familydefault}{\sfdefault}
+\input{stickstyle.tex}
+\begin{document}
+\begin{tikzpicture}
+\draw[ln,fill=ptgrey!25] (-1.8,-1.2) -- (0.4,-0.95) -- (0.4,-0.4) (0.4,0.4) -- (0.4,0.95) -- (-1.8,1.2);
+\fill[ptgrey!25] (-1.8,-1.2) -- (0.4,-0.95) -- (0.4,0.95) -- (-1.8,1.2) -- cycle;
+\draw[ln] (-1.8,-1.2) -- (0.4,-0.95) -- (0.4,-0.4) (0.4,0.4) -- (0.4,0.95) -- (-1.8,1.2);
+\draw[ln,draw=ptred] (-1.8,-1.2) .. controls (-1.45,-0.4) and (-1.45,0.4) .. (-1.8,1.2);
+\draw[force] (-3.0,0) -- (-1.75,0); \node[s] at (-2.6,0.35) {tap};
+\node[s] at (-0.75,-1.55) {bucket with a round hole};
+\foreach \y/\d in {0.55/1,-0.55/-1}{\draw[ln,fill=ptblue!15] (2.6,\y) circle (0.33);
+\draw[-{Stealth[length=4pt]},line width=1.1pt,draw=ptblue] ($(2.6,\y)+(-150*\d:0.19)$) arc[start angle=-150*\d,end angle=120*\d,radius=0.19];}
+\draw[motion] (3.2,0) -- (4.4,0);
+\node[s] at (2.6,-1.55) {ring of air, cut in half:\\each side rolls};
+\draw[ln,fill=white] (5.7,-1.1) rectangle (6.0,0); \fill[ptred!80] (5.85,0.02) .. controls (5.6,0.3) .. (5.85,0.65) .. controls (6.1,0.3) .. (5.85,0.02);
+\end{tikzpicture}
+\end{document}

@@ -1,0 +1,9 @@
+\documentclass[tikz,border=6pt]{standalone}
+\usepackage[T1]{fontenc}\usepackage{helvet}\renewcommand{\familydefault}{\sfdefault}
+\input{stickstyle.tex}
+\begin{document}
+\begin{tikzpicture}
+\draw[ln,fill=ptgrey!40] (1.6,-0.15) rectangle (4.4,0); \foreach \x in {1.7,1.85,...,4.35} \draw[hair] (\x,0) -- (\x,-0.1); \draw[ln,fill=ptred!40,rotate around={-7:(0,0.38)}] (-1.4,0.25) rectangle (0,0.5); \draw[ray] (0,0.38) -- (3,0.01); \draw[line width=2pt,draw=ink] (9,-0.6) -- (9,3.0);
+\foreach \y in {0.74,1.35,1.8,2.15,2.45}{\draw[ray,line width=0.8pt] (3,0.01) -- (9,\y); \fill[ptred] (9,\y) circle (0.08);} \draw[dsh] (3,0.01) -- (9,-0.73); \node[s,anchor=west] at (9.15,0.74) {reflected spot}; \node[s,anchor=west] at (9.15,1.9) {diffracted\\spots}; \node[s] at (3,-0.45) {steel rule, nearly edge-on to the beam}; \node[s] at (-0.8,0.95) {laser}; \node[s] at (9,3.25) {wall};
+\end{tikzpicture}
+\end{document}

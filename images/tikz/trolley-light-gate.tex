@@ -1,0 +1,16 @@
+\documentclass[tikz,border=6pt]{standalone}
+\usepackage[T1]{fontenc}\usepackage{helvet}\renewcommand{\familydefault}{\sfdefault}
+\input{stickstyle.tex}
+\begin{document}
+\begin{tikzpicture}
+\draw[ln,line width=1.8pt] (0,0) -- (8,0); \draw[ln] (0.6,0) -- (0.6,-1.4) (7.2,0) -- (7.2,-1.4);
+\draw[ln,fill=ptblue!20] (0.7,0.24) rectangle (2.5,0.65); \draw[ln,fill=white] (1.05,0.14) circle (0.14) (2.15,0.14) circle (0.14);
+\draw[ln,fill=orange!50] (1.35,0.65) rectangle (1.85,1.25); \node[s,anchor=east] at (1.25,1.0) {card};
+\draw[ln] (2.5,0.45) -- (8.2,0.45); \draw[ln,fill=ptgrey!40] (8.2,0.2) circle (0.25); \draw[ln] (8.45,0.2) -- (8.45,-0.9);
+\draw[ln,fill=ptgrey!50] (8.2,-1.35) rectangle (8.7,-0.9); \node[s,anchor=west] at (8.8,-1.1) {hanger};
+\draw[ln,fill=ptgrey!25] (5.2,0) -- (5.2,1.9) -- (6.5,1.9) -- (6.5,1.35) -- (5.5,1.35) -- (5.5,0) -- cycle; \draw[dsh,draw=ptred] (5.35,0.95) -- (5.0,0.95);
+\node[s,fill=ptgreen!20,draw=ink] at (5.85,1.63) {0.84 m/s}; \node[s] at (5.85,2.15) {light gate shows the speed};
+\draw[dim] (1.6,-0.45) -- (5.2,-0.45); \node[s,fill=white] at (3.4,-0.45) {\(s\)}; \draw[motion] (2.7,0.95) -- (3.9,0.95);
+\node[s] at (3.4,-1.05) {\(v^2 = 2as\)};
+\end{tikzpicture}
+\end{document}

@@ -3,6 +3,66 @@ title: "Gravity"
 format: html
 ---
 
+::: {.content-visible when-profile="plain"}
+## The ideas in plain words
+
+Gravity is the force everyone knows about, yet it holds a few surprises. It's much the weakest of the forces, and it acts between *everything*, including you and this book.
+
+### Everything attracts everything
+
+Every object with mass pulls on every other. We only notice the pull of very large things. Two people sitting a metre apart attract each other with a force of less than a millionth of a newton. The Earth pulls each of them with several hundred.
+
+The pull gets stronger with more mass and weaker with distance. Move twice as far from the centre of the Earth and the pull drops to a quarter. Remember that the distance is measured from the *centre*. Climbing a mountain hardly changes it, because you were already 6,400 km away.
+
+### Why everything falls at the same rate
+
+A heavy ball is pulled harder than a light one. So why doesn't it fall faster? Because it's also harder to get moving. A ball with twice the mass has twice the pull on it and needs twice the force to accelerate it, so it speeds up at exactly the same rate.
+
+On Earth, anything that's falling freely gains about 9.8 m/s of speed every second. A feather doesn't, but that's the fault of the air. On the Moon, the astronaut David Scott dropped a hammer and a feather together, and they landed together.
+
+### Mass, weight and g
+
+The number g is the pull on each kilogram: about 9.8 N on Earth and 1.6 N on the Moon. Multiply by your mass and you get your **weight**. Your mass is the same wherever you go, but your weight depends on where you are.
+
+The same 9.8 turns up as an acceleration, 9.8 m/s². The two are really the same thing, because a force of 9.8 N on 1 kg gives it an acceleration of 9.8 m/s².
+
+### Weightless doesn't mean no gravity
+
+Astronauts float about in the International Space Station, so students conclude that there's no gravity up there. In fact the station is only about 400 km up, where gravity is nearly 90% as strong as it is on the ground. The astronauts float because they, and the station, are all *falling* together. If the cable of a lift snapped, you'd float inside it in the same way, though not for long.
+
+### Orbits are falling and missing
+
+Imagine firing a cannonball from a very high mountain. Fire it faster and it lands further away. Fire it fast enough and the ground curves away as quickly as the ball falls, so it never lands. It's in orbit. Newton thought of this about three hundred years ago.
+
+Close to the Earth that takes nearly 8 km/s, and one lap takes about an hour and a half. Further out, gravity is weaker, so satellites go more slowly and have further to travel. At the right height, one orbit takes exactly a day, and the satellite stays above the same place on the equator. Television satellites do that.
+
+### Gravitational potential, and those minus signs
+
+Physicists choose to call the energy zero when two things are infinitely far apart. As they come together they lose potential energy, so anywhere closer than infinity it must be less than zero. The minus sign says that you're in a hole and would need energy to climb out.
+
+If you're launched fast enough, you can get right out without any more pushing. That's the **escape velocity**, about 11 km/s from the Earth's surface.
+
+### Where students go wrong
+
+-   **"There's no gravity in space."** Without it the Moon would drift away.
+-   **"Heavy things fall faster."** Drop a book with a sheet of paper lying on top of it.
+-   **"Gravity is caused by the air, or by the Earth spinning."** The Moon has no air and still has gravity.
+-   **"Satellites need engines to keep going."** Only to correct small changes. Nothing up there slows them down much.
+-   **"The Earth pulls the apple, but the apple doesn't pull the Earth."** The pulls are equal. The Earth just doesn't move enough to notice.
+
+### If they ask
+
+**"What is gravity, really?"** Newton told us how strong it is but admitted he didn't know what caused it. Einstein described it as the bending of space and time by mass. For almost everything in school, Newton's version is good enough.
+
+**"What would happen if I fell through a hole in the Earth?"** Ignoring the heat and the air, you'd speed up until you reached the middle, slow down again, and pop up on the other side about 42 minutes after you set off. Then you'd fall back.
+
+### Demos to start with
+
+[*Guinea and feather tube*][Guinea and feather tube], [*A leaking can that stops leaking when dropped*][A leaking can that stops leaking when dropped] and [*The slinky whose bottom doesn't fall*][The slinky whose bottom doesn't fall].
+
+[*AI has been used to help make this a readable and sensible summary for non-specialists.*]{.plain-terms-note}
+:::
+
 ## Basic Theory
 
 ### Gravitational Force
@@ -83,17 +143,21 @@ A projectile has a constant downward acceleration $g$ and, ignoring air resistan
 
 Some of the experiments use a constant head apparatus: just a way of keeping the water level above an outlet constant, so that the flow out of it stays steady.
 
-**Theory section by** Joe Rowing. For a fuller treatment, see Paul Peter Urone and Roger Hinrichs, [*College Physics 2e*](https://openstax.org/details/books/college-physics-2e) (OpenStax, 2022), chapter 6.
+For a fuller treatment, see Paul Peter Urone and Roger Hinrichs, [*College Physics 2e*](https://openstax.org/details/books/college-physics-2e) (OpenStax, 2022), chapter 6.
 
 ## Stories to enrich
 
 ### Newton’s Apple and the Invisible Pull
+
+![Newton's cannon on a mountain, from *The System of the World*. This photograph of the page is on the Voyager Golden Record. *Herman Eckelmann, public domain.*](images/stories/newton-cannon.png){.story-picture width="45%" margin-width="52%"}
 
 Newton's great step wasn't noticing that apples fall: it was realising that the pull making the apple fall might reach all the way to the Moon. He worked out that if gravity gets weaker with the square of the distance, the Moon, 60 Earth radii away, should fall towards the Earth 3600 times more slowly than an apple. He checked it against the Moon's orbit and found it "pretty nearly" agreed. The same law that dropped the apple kept the Moon going round.
 
 *Sources:* [@newtonproject_stukeley]
 
 ### Cavendish’s “Weighing the Earth” Experiment
+
+![Cavendish's drawing of his apparatus. *Henry Cavendish, public domain.*](images/stories/cavendish-apparatus.png){.story-picture width="45%"}
 
 In 1797–98 Henry Cavendish, a famously shy and wealthy recluse, measured the gravitational attraction between lead balls in a shed at the end of his garden in Clapham. He hung two small balls on the ends of a rod from a fine wire, brought two 160 kg balls up close to them, and measured the tiny twist of the wire through a telescope from outside the shed, so that his own body heat wouldn't make air currents. He described it as "weighing the world": he worked out that the Earth's density was about 5.5 times that of water. His results let later physicists calculate $G$.
 
@@ -103,9 +167,13 @@ In 1797–98 Henry Cavendish, a famously shy and wealthy recluse, measured the g
 
 In 1907 Einstein had what he called "the happiest thought of my life": someone falling freely off a roof wouldn't feel their own weight. If you were in a closed lift falling freely, everything would float around you, and no experiment you could do inside it would tell you whether you were falling or floating in deep space. Gravity and acceleration are indistinguishable. Eight years later that idea had grown into general relativity, in which gravity isn't a force at all but the curvature of spacetime.
 
+![The Einstein Cross: the gravity of a nearer galaxy bends the light of one quasar into four images. *NASA/ESA/STScI, public domain.*](images/stories/einstein-cross.jpg){.story-picture .in-text fig-align="center" width="57%"}
+
 *Sources:* [@isaacson2007]
 
 ### The Mystery of Mercury’s Orbit
+
+![Mercury, photographed by the MESSENGER spacecraft. *NASA/Johns Hopkins University Applied Physics Laboratory/Carnegie Institution of Washington, public domain.*](images/stories/mercury.jpg){.story-picture width="45%" margin-width="58%"}
 
 In 1859 Urbain Le Verrier, who had already discovered Neptune by calculating where it must be, found that Mercury's orbit didn't quite behave. The point where it comes closest to the Sun moves round a little each orbit, and after allowing for the pull of all the other planets, there was still 43 arcseconds a century left over. He predicted another planet, Vulcan, even closer to the Sun. People spent decades looking for it. In 1915 Einstein found that general relativity predicted exactly 43 arcseconds a century, with no Vulcan needed. He said he was beside himself with excitement for days.
 
@@ -115,15 +183,21 @@ In 1859 Urbain Le Verrier, who had already discovered Neptune by calculating whe
 
 On 14 September 2015 the two LIGO detectors in the USA, 3000 km apart, both picked up a tiny ripple in spacetime from two black holes colliding 1.3 billion light years away. Each detector has two 4 km arms at right angles, and the wave changed their lengths by a few thousandths of the width of a proton. Einstein had predicted gravitational waves a hundred years earlier, but thought they'd be far too small ever to detect.
 
+![The first detection: the signals at the two LIGO detectors. *Caltech/MIT/LIGO Lab, CC0.*](images/stories/gw150914.png){.story-picture .in-text fig-align="center" width="44%"}
+
 *Sources:* [@abbott2016]
 
 ### The Feather and the Hammer on the Moon
 
 At the end of the Apollo 15 moonwalk in 1971, David Scott held up a geologist's hammer and a falcon feather and dropped them together. With no air on the Moon, they hit the ground at the same time. "How about that," he said, "Mr Galileo was correct." The video is short and worth showing.
 
+![Hadley Rille, near where Apollo 15 landed. *NASA, public domain.*](images/stories/hadley-rille.jpg){.story-picture .in-text fig-align="center" width="54%"}
+
 *Sources:* [@nasa_hammer]
 
 ### Black Holes: Gravity’s Ultimate Prison
+
+![The black hole in the galaxy M87, the first ever imaged. *Event Horizon Telescope, CC BY 4.0.*](images/stories/m87-black-hole.jpg){.story-picture width="45%" margin-width="64%"}
 
 In 1783 the English clergyman John Michell worked out that a star big and dense enough would have an escape velocity bigger than the speed of light, so no light could get out: a "dark star". It was only in the 20th century, with general relativity, that black holes were taken seriously, and in 2019 the Event Horizon Telescope took the first picture of one, at the centre of the galaxy M87. Students can work out the radius a mass would have to be squashed into for its escape velocity to be $c$: for the Earth, it's about 9 mm.
 
@@ -131,17 +205,23 @@ In 1783 the English clergyman John Michell worked out that a star big and dense 
 
 ### Galileo’s Tower of Pisa Experiment (Maybe)
 
+![The cathedral at Pisa, with the tower behind. *Ray in Manila, CC BY 2.0.*](images/stories/pisa-cathedral.jpg){.story-picture width="45%" margin-width="72%"}
+
 The story that Galileo dropped balls of different masses from the Leaning Tower of Pisa comes from his last student, Vincenzo Viviani, writing after Galileo's death, and Galileo himself never mentions it. But the Flemish engineer Simon Stevin really did drop two lead balls, one ten times heavier than the other, from a church tower in Delft in 1586, and found they landed together. Aristotle had said the heavier one should fall ten times faster.
 
 *Sources:* [@wiki_pisa]
 
 ### The Earth-Moon Dance: Tides and Fields
 
+![Low tide at Alma, on the Bay of Fundy in Canada, which has some of the biggest tides in the world. *Dylan Kereluk, CC BY 2.0.*](images/stories/fundy-low-tide.jpg){.story-picture width="45%" margin-width="62%"}
+
 The Moon pulls harder on the side of the Earth nearest to it than on the centre, and harder on the centre than on the far side. So the oceans bulge out on the near side, towards the Moon, and on the far side too, away from it. As the Earth spins under the two bulges, most coasts get two high tides a day. When the Sun and Moon line up, at new and full moon, their effects add together and we get the biggest (spring) tides.
 
 *Sources:* [@noaa_tides]
 
 ### The Pioneer Anomaly: Gravity’s Unexplained Pull?
+
+![An artist's impression of Pioneer 10 leaving the Solar System. *NASA/Don Davis, public domain.*](images/stories/pioneer.jpg){.story-picture width="45%" margin-width="65%"}
 
 Pioneer 10 and 11, launched in the early 1970s, were found to be slowing down very slightly more than they should have been as they headed out of the solar system, by about a ten-billionth of $g$. For years people wondered whether our understanding of gravity was wrong. In 2012 a careful analysis showed it was caused by heat from the spacecraft's nuclear power source radiating more in one direction than the other, giving a tiny push. Newton was fine.
 
@@ -157,19 +237,17 @@ Hold a pen at arm's length. That's it!
 
 The whole Earth is pulling the pen down, and the electromagnetic forces between your fingers and the pen easily hold it up. At A-level you can come back to this: the gravitational attraction between two protons is about $10^{-36}$ times the electrical repulsion between them. Electromagnetism dominates everyday life, while gravity dominates on astronomical scales, where objects are electrically neutral and the masses are enormous.
 
-**Idea from:** Joe Rowing.
-
 ### Groan Tube
 
 The groan tube is one of those toys that doubles as a physics demo. Turn it upside down and, mid-groan, drop it. In free fall the groan stops, and it starts again when you catch it. It's a great way to show that everything in free fall is weightless, including the little weight inside the tube that makes the noise.
 
-**Idea from:** David Featonby, [*What happens next...?*](https://www.fisme.science.uu.nl/woudschotennatuurkunde/verslagen/Vrsl2014/werkgroepen/wg_20/wnd_2014_verslag_wg%2020%20verslag%20Featonby.pdf), no. 21. **See also:** [University of Maryland lecture demonstration C4-51](https://lecdem.physics.umd.edu/c/c4/1411-c4-51.html), which does it with a mass on a spring.
+**Idea from:** [@featonby2014, no. 21]. **See also:** [@maryland_c4_51, (which does it with a mass on a spring)].
 
 ### Dropping Objects of Different Masses
 
 Drop a heavy object and a light one (a large and a small ball bearing, say) side by side. They land together. Ask students to predict first: lots of them won't expect it.
 
-**Idea from:** David Featonby, [*What happens next...?*](https://www.fisme.science.uu.nl/woudschotennatuurkunde/verslagen/Vrsl2014/werkgroepen/wg_20/wnd_2014_verslag_wg%2020%20verslag%20Featonby.pdf), no. 17. **See also:** Ed van den Berg, *Two Hundred "Two Minute" Physics Demonstrations and Visualizations with Common Objects* (2025), §2.1 "Free fall and independence of mass".
+**Idea from:** [@featonby2014, no. 17]. **See also:** [@vandenberg2025, §2.1 "Free fall and independence of mass"].
 
 ### Coin and Paper Drop
 
@@ -179,19 +257,19 @@ Drop a coin and a small piece of paper side by side: the coin wins. Then put the
 
 Push one ball off the edge of the bench while dropping another from the same height at the same moment (or use a commercial spring-loaded launcher). Listen: they land together. Horizontal motion doesn't affect vertical motion.
 
-**Idea from:** a classic lecture demonstration; see [Harvard Natural Sciences Lecture Demonstrations, "Shoot-n-Drop"](https://sciencedemonstrations.fas.harvard.edu/presentations/shoot-n-drop).
+**See also:** [@harvard_shoot_n_drop].
 
 ### Inclined Plane with Trolley
 
 Measure the acceleration of a trolley down a slope with light gates, and compare it with $g\sin\theta$.
 
-**Idea from:** a standard experiment; for an air-track version see [UW Physics Lecture Demos 1G10.10: Air Track, Constant Acceleration Glider with Weights](https://phys-office.phys.washington.edu/lectdemo/catalog.aspx?area=1).
+**See also:** [@uw_demos1, 1G10.10: Air Track, Constant Acceleration Glider with Weights].
 
 ### Fabric of space and time
 
 Stretch a sheet of Lycra over a frame, put a heavy ball in the middle, and roll marbles round it. They orbit, spiral in, or swing past and escape, depending on how fast you launch them. It's a model of a gravity well, not of curved spacetime itself (which needs gravity to make it work!), but students love it.
 
-**Idea from:** Dan Burns, whose [spandex Universe](https://thekidshouldseethis.com/post/space-time-warping-diy-classroom-demo-video) made it famous. **See also:** Jes Ford and colleagues, "Simulating Gravity", *The Physics Teacher* [@ford2015].
+**Idea from:** [@burns_spandex, (Dan Burns, who made it famous)]. **See also:** [@ford2015].
 
 ::::::: {.callout-note collapse="true"}
 ## Practical Info:
@@ -224,8 +302,6 @@ KS5: {{< fa star >}}
 ### Mass on a String (Vertical Circle)
 
 Whirl a bung on a string in a vertical circle, with a spring balance or force sensor in the string. The tension is biggest at the bottom and smallest at the top, because at the bottom it has to support the weight as well as provide the centripetal force.
-
-**Idea from:** Joe Rowing.
 
 ::::::: {.callout-note collapse="true"}
 ## Practical Info:
@@ -261,7 +337,7 @@ KS5: {{< fa star >}}
 
 An electromagnet holds a steel ball above a trapdoor. Switching off the magnet starts a timer and the ball hitting the trapdoor stops it. Measure the time for several heights and plot $h$ against $t^2$: the gradient is $g/2$.
 
-**Idea from:** Joe Rowing.
+![The timer runs while the ball falls.](images/drop-timer.png){fig-align="center" width="65%" fig-alt="A ball held by an electromagnet above a trapdoor, a height h below, with an electronic timer."}
 
 ::::::: {.callout-note collapse="true"}
 ## Practical Info:
@@ -304,7 +380,7 @@ The jet comes out horizontally and curves down in a parabola, but the pulsing br
 **Safety:** warn students before using a stroboscope or flashing lights, and let anyone with photosensitive epilepsy or migraine leave if they want to.
 
 
-**Idea from:** [*Showing Physics* 17.13: Floating pearls](https://interactivetextbooks.tudelft.nl/showthephysics/demos/demo46/demo46.html), TU Delft.
+**Idea from:** [@tu_17_13_floating_pearls].
 
 **Theory:** since $h = \tfrac{1}{2}gt^2$ and $s = vt$, the path of the jet is $$h = \frac{g s^2}{2v^2}$$ where $s$ is the horizontal distance, $h$ the vertical drop and $v$ the horizontal velocity of the jet: a parabola.
 
@@ -368,7 +444,7 @@ Falling objects move too fast to time by hand, so Galileo slowed the motion down
 **Theory:** on a frictionless slope at angle $\theta$ the acceleration is $g\sin\theta$, so $s = \tfrac{1}{2}g\sin\theta\,t^2$. A solid ball rolling without slipping accelerates at only $\tfrac{5}{7}g\sin\theta$, because some energy goes into spinning it. For such small slopes, find $\sin\theta$ from the measured height and length of the track rather than with a protractor.
 
 
-**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
+**Adapted from:** [@gibbs1999].
 
 ::::::: {.callout-note collapse="true"}
 ## Practical Info:
@@ -413,7 +489,7 @@ KS5: {{< fa star >}}
 
 You can get a feel for the size of $g$ by putting a small object, such as a ball bearing, on your palm and moving your hand down. If your hand accelerates downwards at less than $g$, the ball stays on it; if it accelerates faster than $g$, the ball is left behind. Compare it with going over the top of a loop on a roller coaster, or in a car going over a humpback bridge: go too fast and you leave your seat.
 
-**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
+**Adapted from:** [@gibbs1999].
 
 ### Two balls joined by elastic: what happens when you let go?
 
@@ -438,7 +514,7 @@ Tie two balls together with a length of elastic. Hold the top ball so the other 
 :::
 
 
-**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
+**Adapted from:** [@gibbs1999].
 
 ::::::: {.callout-note collapse="true"}
 ## Practical Info:
@@ -480,7 +556,7 @@ That's what you'd expect, since everything falls with the same acceleration if w
 Which it can't! The can and the water both fall with acceleration $g$, so the water stops coming out the moment you let go, and there's as much in the can when it lands as when you dropped it.
 
 
-**Idea from:** [*Showing Physics* 17.9: Dropping balls and bottles](https://interactivetextbooks.tudelft.nl/showthephysics/demos/demo18/demo18.html), TU Delft.
+**Idea from:** [@tu_17_9_dropping_balls_and_bottles].
 
 ::::::: {.callout-note collapse="true"}
 ## Practical Info:
@@ -518,7 +594,7 @@ KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star
 Turn on a tap gently so a smooth stream falls into the sink, and look at its shape: it narrows as it falls. Ask why. The water speeds up as it falls, but the same volume of water has to pass every level each second (none disappears on the way down), so where it's moving faster the stream must be thinner. It's a good, everyday example of the continuity equation: flow rate = cross-sectional area × speed.
 
 
-**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
+**Adapted from:** [@gibbs1999].
 
 ::::::: {.callout-note collapse="true"}
 ## Practical Info:
@@ -586,7 +662,7 @@ KS5: {{< fa star >}}
 ::::::
 :::::::
 
-**Idea from:** David Featonby, [*What happens next...?*](https://www.fisme.science.uu.nl/woudschotennatuurkunde/verslagen/Vrsl2014/werkgroepen/wg_20/wnd_2014_verslag_wg%2020%20verslag%20Featonby.pdf), no. 22. **See also:** R. C. Cross and M. S. Wheatland, "Modeling a falling slinky", *American Journal of Physics* 80, 1051 (2012), and [*Showing Physics* 19.13: Falling spring](https://interactivetextbooks.tudelft.nl/showthephysics/demos/demo96/demo96.html), TU Delft.
+**Idea from:** [@featonby2014, no. 22]. **See also:** [@cross2012], and [@tu_19_13_falling_spring].
 
 ### Monkey and hunter
 
@@ -601,7 +677,7 @@ Clamp an electromagnet about 0.5 m above the bench, and clamp a blowpipe horizon
 Switch on and hang a tin lid from the electromagnet, with the blowpipe pointing at its centre. Blow sharply down the pipe: the marble shoots out, breaks the foil, and the lid starts to fall at the same moment. The marble falls at the same rate as the lid and hits it before either reaches the bench, whatever speed you blow it at (as long as it gets there before the bench).
 
 
-**Idea from:** *A Potpourri of Physics Teaching Ideas*, ed. Donna A. Berry (AAPT, 1987), a collection of notes from *The Physics Teacher* ("The hunter and the monkey").
+**Idea from:** [@berry1987, ("The hunter and the monkey")].
 
 ::::::: {.callout-note collapse="true"}
 ## Practical Info:
@@ -660,19 +736,19 @@ To extend it:
 
 (ii) make simple parachutes from paper cones and investigate them
 
-**Idea from:** David Featonby, [*What happens next...?*](https://www.fisme.science.uu.nl/woudschotennatuurkunde/verslagen/Vrsl2014/werkgroepen/wg_20/wnd_2014_verslag_wg%2020%20verslag%20Featonby.pdf), no. 61. **See also:** Ed van den Berg, *Two Hundred "Two Minute" Physics Demonstrations and Visualizations with Common Objects* (2025), §2.3 "Fall and Air Drag".
+**Idea from:** [@featonby2014, no. 61]. **See also:** [@vandenberg2025, §2.3 "Fall and Air Drag"].
 
 ### Galileo inclined planes
 
 A lovely variation of Galileo's diluted gravity. Take a bicycle wheel without its spokes and hold it vertically. Stretch a set of wires from the top of the rim to different points around it, and thread a bead onto each. Let all the beads go from the top together: they stay on a circle as they slide, and they all reach the rim at the same moment.
 
-**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
+**Adapted from:** [@gibbs1999].
 
 ### Falling through the Earth
 
 A related puzzle: if you dug a straight frictionless tunnel through the Earth between any two places, an object dropped in would reach the other end in about 42 minutes, whatever the length of the tunnel. (It's an idealised situation, of course, ignoring friction, air and the fact that the Earth's density isn't uniform.) It would make a wonderfully quick transport system. It's simple harmonic motion, and students often find it hard to accept that the acceleration is zero at the middle of the trip.
 
-**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
+**Adapted from:** [@gibbs1999].
 
 ### Guinea and feather tube
 
@@ -681,7 +757,7 @@ The classic demonstration of air resistance and the constancy of $g$. Put a smal
 The video of David Scott dropping the hammer and feather on the Moon shows the same thing. Point out that there's no air on the Moon but there is gravity, about a sixth of the Earth's. Students often think that no air means no gravity.
 
 
-**Idea from:** a classic lecture demonstration; see [UT Austin Lecture Demos 1C20.10: Penny and Feather](https://lecturedemos.ph.utexas.edu/demo/7).
+**See also:** [@austin_1c20_10_penny_and_feather].
 
 ::::::: {.callout-note collapse="true"}
 ## Practical Info:
@@ -716,6 +792,8 @@ KS5: {{< fa star >}}
 ### A leaking can that stops leaking when dropped
 
 Make a hole in the side of a can or plastic cup near the bottom. Fill it with water, with a finger over the hole, then remove your finger: a jet squirts out. Now drop the can (onto a cushion, or into a bucket). While it falls, the jet stops.
+
+![The jet stops as soon as the can is falling freely.](images/leaking-can.png){fig-align="center" width="80%" fig-alt="A can with a hole near the bottom: water squirts out when it is held still, but not when it falls."}
 
 **Theory:** the pressure in a liquid at depth $h$ is $p = h\rho g$. The pressure pushing the water out comes from the weight of the water above. In free fall the can and the water accelerate together, so the water presses on nothing: the effective $g$ inside the can is zero, there's no pressure difference, and no water comes out.
 
@@ -766,7 +844,7 @@ KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star
 ::::::
 :::::::
 
-**Idea from:** David Featonby, [*What happens next...?*](https://www.fisme.science.uu.nl/woudschotennatuurkunde/verslagen/Vrsl2014/werkgroepen/wg_20/wnd_2014_verslag_wg%2020%20verslag%20Featonby.pdf), no. 19. **See also:** [*Showing Physics* 17.9: Dropping balls and bottles](https://interactivetextbooks.tudelft.nl/showthephysics/demos/demo18/demo18.html), TU Delft.
+**Idea from:** [@featonby2014, no. 19]. **See also:** [@tu_17_9_dropping_balls_and_bottles].
 
 ### A floating block in a bouncing jar
 
@@ -793,7 +871,7 @@ In an accelerating box, everything behaves as if gravity had a different strengt
 :::
 
 
-**Idea from:** [University of Maryland lecture demonstration F2-22: Buoyancy Paradox](https://lecdem.physics.umd.edu/f/f2/1705-f2-22.html). **See also:** David Featonby, [*What happens next...?*](https://www.fisme.science.uu.nl/woudschotennatuurkunde/verslagen/Vrsl2014/werkgroepen/wg_20/wnd_2014_verslag_wg%2020%20verslag%20Featonby.pdf), no. 62, which whirls a floating ball round in a bucket instead.
+**Idea from:** [@maryland_f2_22_buoyancy_paradox]. **See also:** [@featonby2014, no. 62 (which whirls a floating ball round in a bucket instead)].
 
 ::::::: {.callout-note collapse="true"}
 ## Practical Info:
@@ -835,7 +913,7 @@ KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star
 Use a syringe and a fine needle to fill one tennis ball completely with water (the rubber seals itself when you pull the needle out). Pass it round with an ordinary tennis ball and let students feel how much heavier it is. Then drop the two together from the same height: they land together. Their masses are very different, but their accelerations are the same.
 
 
-**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
+**Adapted from:** [@gibbs1999].
 
 ::::::: {.callout-note collapse="true"}
 ## Practical Info:
@@ -929,7 +1007,66 @@ KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star
 ::::::
 :::::::
 
-**Idea from:** Colin Siddons, *Experiments in Physics*.
+**Idea from:** [@siddons_experiments].
+
+### How fast does a water pistol shoot?
+
+Take the class outside. Clamp a water pistol level at the edge of a table, fire it, and mark where the water lands. The height of the nozzle and the distance to the wet patch are all you need for the speed of the water.
+
+Then check it another way: fire straight up beside a wall and see how high it goes. If the pistol has a pump, plot speed against the number of pumps. Finish by asking for the angle that gives the longest range, and let them test it.
+
+**Theory:** Fired level from height $y$, the water takes $t = \sqrt{2y/g}$ to land, so its speed is $v = x/t$. Fired straight up, it reaches $h = v^2/2g$. The pressure inside that's needed to produce that speed comes from Bernoulli's equation, $p = \frac{1}{2}\rho v^2$ above atmospheric.
+
+The jet breaks up into drops, and small drops feel the air much more than a solid ball would. So the straight-up height comes out low, and the best angle is usually a bit less than 45°.
+
+::: {.content-visible when-profile="plain"}
+:::: {.callout-tip .plain-terms collapse="true" icon="false"}
+## In plain terms
+
+**The idea.** The water falls at the same rate as anything else, so the time it takes to reach the ground depends only on the height. Divide how far it went by that time and you have its speed.
+
+**Watch out for.** Students think faster water takes longer to land because it goes further. Fired level, it takes the same time as water dribbled out of the nozzle.
+
+**Teaching it.** Get each group to predict where a jet from a different height will land, put a cup there, and fire once.
+
+**Some numbers.** From 0.8 m up the water takes 0.40 s to land. If it goes 4 m, it left at about 10 m/s, and the pressure inside was about half an atmosphere above normal.
+
+[*AI has been used to help make this a readable and sensible summary for non-specialists.*]{.plain-terms-note}
+::::
+:::
+
+**Safety:** No firing at faces. Watch out for wet, slippery floors, and stay clear of mains sockets.
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Water pistol, ideally one with a pump
+-   Clamp and table
+-   Long tape measure
+-   Chalk
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS4: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+:::
+::::::
+:::::::
+
+**Idea from:** [@teachengineering_a_shot_under_pres].
 
 ### What would this weigh on Jupiter?
 
@@ -981,7 +1118,7 @@ KS5: {{< fa star >}}
 ::::::
 :::::::
 
-**Idea from:** IOP Spark; Ogden Trust. More: [IOP Spark: tins of beans on other planets](https://spark.iop.org/tin-beans).
+**Idea from:** IOP Spark; Ogden Trust. **See also:** [@institute_tins_of_beans_on_other_p].
 
 ### A force meter that reads zero
 
@@ -1034,7 +1171,7 @@ KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
 ::::::
 :::::::
 
-**See also:** [Test Tube Games: Weightless interactive](https://testtubegames.com/weightless.html); [IOP Spark: gravitational force and free fall](https://spark.iop.org/collections/gravitational-force-and-free-fall).
+**See also:** [@test_tube_games_weightless]; [@institute_gravitational_force_and].
 
 ### Measuring g by ear
 
@@ -1087,7 +1224,7 @@ KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star
 ::::::
 :::::::
 
-**Idea from:** Science on Stage Ireland, via [Simon Poliakoff, teachphysics.org](https://www.teachphysics.org/home/forces-and-motion-ideas). More: [phyphox](https://phyphox.org/).
+**Idea from:** Science on Stage Ireland, via [@poliakoff_forcesandmot]. **See also:** [@rwth_phyphox].
 
 ### The brachistochrone race
 
@@ -1140,7 +1277,7 @@ KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star
 ::::::
 :::::::
 
-**Idea from:** @sutton1938, demonstration M-93.
+**Idea from:** [@sutton1938, demonstration M-93].
 
 ### A candle in free fall
 
@@ -1196,7 +1333,7 @@ KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star
 ::::::
 :::::::
 
-**Idea from:** @sutton1938, demonstration M-129.
+**Idea from:** [@sutton1938, demonstration M-129].
 
 ### A ramp that ticks
 
@@ -1236,7 +1373,7 @@ KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
 ::::::
 :::::::
 
-**Idea from:** [UPenn Demo Lab: Inclined Plane with Frets](https://www.physics.upenn.edu/demolab/manumech/ma12.html).
+**Idea from:** [@pennsylvania_inclined_plane_with_f].
 
 ### Coins that turn over as they fall
 
@@ -1264,7 +1401,7 @@ and twice the angle needs four times the height. It's a surprisingly direct way 
 ::::
 :::
 
-**Idea from:** a note in *The Physics Teacher* (April 1980), reprinted in *A Potpourri of Physics Teaching Ideas*, ed. Donna A. Berry (AAPT, 1987); see [Michigan Tech's worksheet version](https://pages.mtu.edu/~raman/SilverI/MiTEP_ESI-2/Day_8_Energy_files/1.Gravitational%20Force%20and%20Acceleration%20Activity.pdf).
+**Idea from:** [@berry1987, (a note from April 1980)]; see [@michigan_technol_gravitational_for].
 
 ::::::: {.callout-note collapse="true"}
 ## Practical Info:
@@ -1351,7 +1488,7 @@ KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}}
 ::::::
 :::::::
 
-**Idea from:** *A Potpourri of Physics Teaching Ideas*, ed. Donna A. Berry (AAPT, 1987), a collection of notes from *The Physics Teacher*.
+**Idea from:** [@berry1987].
 
 
 ### Freezing falling drops with a strobe
@@ -1409,7 +1546,7 @@ KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
 ::::::
 :::::::
 
-**Adapted from:** *Nuffield Physics: Guide to Experiments III* (Nuffield Foundation), experiment 67.
+**Adapted from:** [@nuffield_guideiii, experiment 67].
 
 ### Practicum: Hit the target
 
@@ -1466,4 +1603,4 @@ KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star
 ::::::
 :::::::
 
-**Idea from:** George Amann, *Exploring Physics in the Classroom: an AAPT/PTRA Manual* (AAPT, 2005); practicum developed by George Amann.
+**Idea from:** [@amann2005, practicum developed by George Amann].

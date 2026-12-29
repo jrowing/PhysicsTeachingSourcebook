@@ -1,0 +1,10 @@
+\documentclass[tikz,border=6pt]{standalone}
+\usepackage[T1]{fontenc}\usepackage{helvet}\renewcommand{\familydefault}{\sfdefault}
+\input{stickstyle.tex}
+\begin{document}
+\begin{tikzpicture}
+\tikzset{nuc/.style={circle,draw=ink,line width=1.1pt,fill=orange!40,minimum size=17pt,inner sep=0pt},nn/.style={line width=1.1pt,draw=ptblue,-{Stealth[length=5pt]}}}
+\node[nuc] (a) at (0,0) {}; \draw[nn] (-1.7,0) -- (a); \node[s] at (-1.2,0.3) {neutron}; \foreach \n/\y in {b/1.4,c/-1.4} {\node[nuc] (\n) at (2.2,\y) {}; \draw[nn] (a) -- (\n);} \foreach \n/\p/\y in {d/b/2.1,e/b/0.7,f/c/-0.7,g/c/-2.1} {\node[nuc] (\n) at (4.4,\y) {}; \draw[nn] (\p) -- (\n);} \foreach \p/\y in {d/2.45,d/1.75,e/1.05,e/0.35,f/-0.35,f/-1.05,g/-1.75,g/-2.45} \draw[nn] (\p) -- (6.1,\y);
+\node[s] at (0,-2.9) {1}; \node[s] at (2.2,-2.9) {2}; \node[s] at (4.4,-2.9) {4}; \node[s] at (6.1,-2.9) {8\ldots}; \node[s,anchor=east] at (-0.6,-2.9) {traps or nuclei going off:};
+\end{tikzpicture}
+\end{document}

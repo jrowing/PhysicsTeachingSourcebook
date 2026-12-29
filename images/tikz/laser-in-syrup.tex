@@ -1,0 +1,8 @@
+\documentclass[tikz,border=6pt]{standalone}
+\usepackage[T1]{fontenc}\usepackage{helvet}\renewcommand{\familydefault}{\sfdefault}
+\input{stickstyle.tex}
+\begin{document}
+\begin{tikzpicture}
+\shade[bottom color=ptblue!45,top color=ptblue!5] (0,0) rectangle (7,2.4); \draw[ln] (0,2.9) -- (0,0) -- (7,0) -- (7,2.9); \draw[ln,fill=ptred!40,rotate around={22:(-0.1,0.45)}] (-1.4,0.3) rectangle (-0.15,0.6); \draw[ray,line width=1.8pt] (-0.1,0.45) .. controls (1.3,1.35) and (3.0,1.7) .. (4.9,0); \draw[ray,line width=1.8pt] (4.9,0) .. controls (5.6,0.62) and (6.3,0.95) .. (7,1.05); \node[s] at (3.4,2.15) {weak sugar solution: lower refractive index}; \node[s] at (2.3,0.3) {strong: higher index};
+\end{tikzpicture}
+\end{document}

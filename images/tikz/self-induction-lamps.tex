@@ -1,0 +1,8 @@
+\documentclass[tikz,border=6pt]{standalone}
+\usepackage[T1]{fontenc}\usepackage{helvet}\renewcommand{\familydefault}{\sfdefault}
+\input{stickstyle.tex}
+\begin{document}
+\begin{tikzpicture}
+\draw[ln] (0,0) -- (0,1.5) (0,1.8) -- (0,4) -- (1.2,4.35) (1.5,4) -- (6,4) -- (6,0) -- (0,0); \fill[ink] (1.5,4) circle (0.06); \draw[ln] (-0.4,1.8) -- (0.4,1.8); \draw[line width=2.4pt] (-0.22,1.5) -- (0.22,1.5); \foreach \x in {2.8,6}{\draw[ln,fill=white] (\x,1.2) circle (0.35); \draw[ln] (\x-0.25,0.95) -- (\x+0.25,1.45) (\x-0.25,1.45) -- (\x+0.25,0.95);} \draw[ln] (2.8,4) -- (2.8,3.2) (2.8,2.2) -- (2.8,1.55) (2.8,0.85) -- (2.8,0); \draw[ln,fill=white] (2.6,2.2) rectangle (3.0,3.2); \fill[white] (5.6,2.1) rectangle (6.4,3.3); \foreach \y in {2.2,2.45,...,3.1} \draw[ln] (6,\y) arc[start angle=-90,end angle=90,radius=0.125]; \draw[ln] (6,3.2) -- (6,3.35) (6,2.0) -- (6,2.2); \draw[line width=2pt] (6.35,2.15) -- (6.35,3.25); \node[s,anchor=east] at (2.45,2.7) {resistor}; \node[s,anchor=west] at (6.55,2.7) {coil with\\an iron core}; \node[s,anchor=west] at (3.25,1.2) {lights at once}; \node[s,anchor=west] at (6.45,1.2) {lights late}; \node[s] at (1.2,4.7) {switch};
+\end{tikzpicture}
+\end{document}

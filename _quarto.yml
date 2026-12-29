@@ -1,3 +1,8 @@
+# Version number: change it here and it changes in the PDF page headers and at the top of
+# the website. 0.9 beta, 0.10 beta ... until the first finished edition, 1.0; then 1.1, 1.2
+# for corrections and new demos, and 2.0 for a new edition.
+book-version: "0.9 beta"
+
 project:
   type: book
 
@@ -47,6 +52,8 @@ book:
       - text: "CV"
         href: https://www.jrowing.com/cv.html
     right:
+      - text: "v{{< meta book-version >}}"
+        href: licence.qmd
       - text: "☕ Support"
         href: https://buymeacoffee.com/jrowing
   chapters:
@@ -104,6 +111,7 @@ book:
     - references.qmd
   appendices:
     - MoreResources.qmd
+    - PictureCredits.qmd
 
 bibliography:
   - references.bib
@@ -123,7 +131,8 @@ format:
     include-in-header:
       - jrowing-theme.html     # keeps light/dark in step with jrowing.com
       # - edition-switch.html  # Standard / Non-specialist toggle at the top of the sidebar: turn on when the non-specialist edition goes live
-      # - draft-watermark.html   # DRAFT watermark: delete this line to remove it
+    include-after-body:
+      - margin-notes.html      # stops margin notes overlapping
     toc: true
     toc-depth: 3
     toc-title: "On this page"
@@ -133,7 +142,7 @@ format:
     link-external-filter: '^(?:http:|https:)\/\/(?:www\.)?jrowing\.com\/' # site links open in the same tab
     code-copy: true
     reference-location: margin
-    citation-location: margin
+    citation-location: document   # the margin references are made by filters/tufte-margin.lua
     cap-location: margin
     grid:
       sidebar-width: 270px
@@ -172,10 +181,7 @@ format:
       - BoldItalicFont=*-bolditalic
       - Scale=MatchLowercase
     reference-location: margin
-    # Full references sit in the margin beside their citation (Tufte style). marginfix in
-    # pdf-header.tex stops them running off the page. If a page gets too crowded, change
-    # this to "document" to move them all to the bibliography at the back.
-    citation-location: margin
+    citation-location: document   # the margin references are made by filters/tufte-margin.lua
     cap-location: margin
     toc-depth: 1
     colorlinks: true
@@ -183,7 +189,6 @@ format:
     urlcolor: "ptblue"
     include-in-header:
       - pdf-header.tex
-      - draft-watermark.tex    # DRAFT watermark: delete this line to remove it
     include-after-body:
       - pdf-index-end.tex      # prints the index at the end of the PDF
     keep-tex: true

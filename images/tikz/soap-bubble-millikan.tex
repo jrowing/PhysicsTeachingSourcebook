@@ -1,0 +1,8 @@
+\documentclass[tikz,border=6pt]{standalone}
+\usepackage[T1]{fontenc}\usepackage{helvet}\renewcommand{\familydefault}{\sfdefault}
+\input{stickstyle.tex}
+\begin{document}
+\begin{tikzpicture}
+\draw[line width=4pt,draw=ptgrey!80!black] (-2.4,0) -- (2.4,0) (-2.4,3) -- (2.4,3); \node[s,text=ptblue] at (-2.7,3) {\(-\)}; \node[s,text=ptred] at (-2.7,0) {\(+\)}; \foreach \x in {-1.9,1.9} \draw[draw=ptgrey,line width=1pt,-{Stealth[length=5pt]}] (\x,0.2) -- (\x,2.8); \draw[ln,fill=ptblue!10] (0,1.5) circle (0.5); \node[s,text=ptred] at (0,1.5) {\(+Q\)}; \draw[force] (0,2.02) -- (0,2.8); \draw[force] (0,0.98) -- (0,0.2); \node[s,anchor=west] at (0.1,2.45) {\(QE\)}; \node[s,anchor=west] at (0.1,0.55) {\(mg\)}; \node[s,anchor=west] at (2.7,1.5) {it hangs still when\\\(QE=mg\)};
+\end{tikzpicture}
+\end{document}

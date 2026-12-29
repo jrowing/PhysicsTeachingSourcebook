@@ -3,6 +3,70 @@ title: "Radioactivity"
 format: html
 ---
 
+::: {.content-visible when-profile="plain"}
+## The ideas in plain words
+
+Radioactivity frightens people, partly because you can't see, hear or feel it. A clear picture of what's going on takes away a lot of the fear, and leaves a sensible respect.
+
+### Some nuclei are unstable
+
+Most nuclei will stay as they are for ever. Some have the wrong balance of protons and neutrons, or are simply too big, and sooner or later they change into something more stable. When they do, they throw something out. That's **radioactive decay**, and what comes out is **radiation**.
+
+Nothing you do makes it happen faster or slower. Heat it, freeze it, squash it or dissolve it in acid, and the nucleus takes no notice.
+
+### Three kinds
+
+**Alpha** particles are the big, heavy ones: two protons and two neutrons stuck together. They do a lot of damage in a short distance, then stop. A sheet of paper or a few centimetres of air is enough.
+
+**Beta** particles are fast electrons from the nucleus, made when a neutron turns into a proton. They go further. A few millimetres of aluminium stops them.
+
+**Gamma** rays are waves, like X-rays but usually with more energy. They pass through most things, and it takes several centimetres of lead, or a lot of concrete, to cut them down.
+
+So the one that does the most damage close up is the easiest to stop. An alpha source outside your body is nearly harmless, because your dead outer skin stops the particles. If you breathe it in or swallow it, it's the most dangerous of the three.
+
+### What does "ionising" mean?
+
+As radiation goes through something, it knocks electrons off atoms. That leaves the atoms charged, and they're then called **ions**. In a living cell this can damage the DNA. A small amount can usually be repaired. A large dose can kill cells, or start a cancer years later.
+
+### Random, but predictable
+
+Nobody can say when one particular nucleus will decay. It might be in a second or in a million years. But with billions of them, you can say very accurately how many will go in the next minute.
+
+Coins are a good model. Toss one and you can't tell what you'll get. Toss a thousand and you can be sure of about 500 heads. Take away the heads, toss the rest, and about half go again.
+
+The time for half of them to decay is the **half-life**. After one half-life, half are left. After two, a quarter. After three, an eighth. It never quite gets to zero. Half-lives go from tiny fractions of a second to billions of years. Technetium-99m, used in hospital scans, has one of 6 hours. Carbon-14 has one of about 5,700 years, which makes it useful for dating old wood and bone.
+
+### It's all around us
+
+There has always been **background radiation**. It comes from rocks, from space, from food and even from our own bodies. In the UK about half of it is from radon, a gas that seeps out of the ground. Medical scans add some more. Nuclear power adds much less than 1%.
+
+That's why you should take a background count first, and subtract it from every reading.
+
+### Staying safe
+
+There are three simple rules. Spend less *time* near the source, keep your *distance* and put *shielding* in the way. School sources are weak. Follow your local rules: use tongs, point the source away from people, and put it back in its box when you've finished.
+
+### Where students go wrong
+
+-   **"Things that have been irradiated become radioactive."** Being hit by alpha, beta or gamma from a school source doesn't make something radioactive. Getting radioactive material *on* you is different, and that's called **contamination**.
+-   **"After two half-lives it's all gone."** A quarter is left.
+-   **"A long half-life means it's more dangerous."** For the same number of atoms, a long half-life means that fewer decay each second.
+-   **"Beta particles come from the electrons round the atom."** They're made in the nucleus, at the moment of decay.
+-   **"All radiation is dangerous."** Light and radio waves are radiation too. They don't ionise.
+
+### If they ask
+
+**"Are bananas really radioactive?"** Yes, very slightly, because they contain potassium. So do you. It would take millions of bananas eaten at one sitting to do you any harm, and the radiation wouldn't be your biggest problem.
+
+**"Why do radiographers leave the room?"** One X-ray does a patient more good than harm. The radiographer does dozens a day, and those doses would add up.
+
+### Demos to start with
+
+[*Half life - wooden or plastic blocks or dice*][Half life - wooden or plastic blocks or dice], [*Popcorn decay*][Popcorn decay] and [*How thin a barrier stops alpha?*][How thin a barrier stops alpha?].
+
+[*AI has been used to help make this a readable and sensible summary for non-specialists.*]{.plain-terms-note}
+:::
+
 ## Basic Theory
 
 ### Atomic Structure
@@ -77,7 +141,7 @@ $$
 -   Alpha is stopped by paper or skin, beta by a few millimetres of aluminium, and gamma is only reduced by thick lead or concrete.
 -   Handle sources with tongs, keep the time short and the distance large.
 
-**Theory section by** Joe Rowing. For a fuller treatment, see Paul Peter Urone and Roger Hinrichs, [*College Physics 2e*](https://openstax.org/details/books/college-physics-2e) (OpenStax, 2022), chapter 31.
+For a fuller treatment, see Paul Peter Urone and Roger Hinrichs, [*College Physics 2e*](https://openstax.org/details/books/college-physics-2e) (OpenStax, 2022), chapter 31.
 
 ## Stories to enrich
 
@@ -93,11 +157,15 @@ One of his 1896 plates shows the shadow of a small metal Maltese cross he'd put 
 
 Marie and Pierre Curie spent years processing tonnes of pitchblende, the ore uranium comes from, to isolate tiny amounts of two new elements, which they called polonium (after Marie's home country, Poland) and radium. Marie Curie coined the word "radioactivity". She won two Nobel prizes, in physics and in chemistry, and her notebooks are still so radioactive that they're kept in lead-lined boxes.
 
+![Pitchblende. *Geomartin, CC BY-SA 3.0.*](images/stories/pitchblende.jpg){.story-picture .in-text fig-align="center" width="60%"}
+
 *Sources:* [@curie1898; @nobel1903]
 
 ### Rutherford’s Gold Foil Surprise
 
 In 1909 Hans Geiger and Ernest Marsden, working in Ernest Rutherford's laboratory in Manchester, fired alpha particles at very thin gold foil. Almost all of them went straight through, but about one in 8000 bounced back by more than 90°. Rutherford compared it to firing a huge naval shell at a sheet of tissue paper and having it bounce back at you. In 1911 he explained it: nearly all the mass of an atom is in a tiny, positively charged nucleus.
+
+![A computer drawing of Geiger and Marsden's apparatus. *Kurzon, CC BY 3.0.*](images/stories/geiger-marsden.png){.story-picture .in-text fig-align="center" width="51%"}
 
 *Sources:* [@geiger1909; @rutherford1911]
 
@@ -105,15 +173,21 @@ In 1909 Hans Geiger and Ernest Marsden, working in Ernest Rutherford's laborator
 
 In the 1910s and 20s, women in factories in New Jersey and Illinois painted watch dials with luminous radium paint. They were told it was harmless, and to keep a fine point on their brushes they shaped them with their lips. Many of them developed anaemia, broken bones and cancers of the jaw. A group of them, who became known as the Radium Girls, took their employer to court in 1928, and their case helped establish workers' rights to compensation and the safety rules we now take for granted.
 
+![A 1921 advertisement for Undark, a radium paint. *Radium Luminous Material Corporation, public domain.*](images/stories/undark.jpg){.story-picture .in-text fig-align="center" width="37%"}
+
 *Sources:* [@moore2017]
 
 ### The Manhattan Project: Power and Peril
 
 In 1938 Otto Hahn and Fritz Strassmann found that uranium bombarded with neutrons split into two smaller nuclei, and Lise Meitner and Otto Frisch worked out that each split released about 200 MeV. Within seven years the Manhattan Project had used the fission of uranium-235 and plutonium-239 to build the bombs dropped on Hiroshima and Nagasaki.
 
+![The B Reactor at Hanford, which made plutonium for the Manhattan Project, in 1944. *US Army Corps of Engineers, public domain.*](images/stories/hanford.jpg){.story-picture .in-text fig-align="center" width="60%"}
+
 *Sources:* [@rhodes1986]
 
 ### The Mystery of Alpha, Beta, and Gamma Rays
+
+![What stops alpha, beta and gamma radiation. *Stannered and Ehamberg, CC BY 2.5.*](images/stories/penetration.png){.story-picture width="45%" margin-width="84%"}
 
 In 1899 Ernest Rutherford named the two kinds of radiation he could separate by how far they penetrated "alpha" and "beta". In 1900 Paul Villard found a third, much more penetrating kind, which Rutherford later called gamma. It took several more years to show what they were: alpha particles are helium nuclei, beta particles are fast electrons, and gamma rays are high-energy electromagnetic waves.
 
@@ -123,15 +197,21 @@ In 1899 Ernest Rutherford named the two kinds of radiation he could separate by 
 
 Radium was used to treat cancer almost as soon as it was discovered, because it destroyed tissue that was exposed to it. In 1909 the Radium Institute was set up in Paris, with Marie Curie running the physics and chemistry laboratory and a medical laboratory working on treatments. It's the beginning of radiotherapy.
 
+![Marie Curie's laboratory at the Radium Institute, now the Musée Curie. *The wub, CC BY-SA 4.0.*](images/stories/curie-laboratory.jpg){.story-picture .in-text fig-align="center" width="60%"}
+
 *Sources:* [@wiki_curieinst]
 
 ### The Discovery of Nuclear Decay Chains
 
 In 1902 Ernest Rutherford and Frederick Soddy realised that radioactive decay changes one element into another, and that many elements decay through a chain of steps until they reach a stable one. This made it possible to date rocks: in 1907 Bertram Boltwood used the amount of lead in uranium ores to show that some rocks were more than a billion years old, at a time when many people thought the Earth was a few tens of millions.
 
+![The main steps from uranium to lead. *Centers for Disease Control and Prevention, public domain.*](images/stories/decay-chain.png){.story-picture .in-text fig-align="center" width="60%"}
+
 *Sources:* [@rutherford1902; @boltwood1907]
 
 ### The Tragedy and Triumph of Radiation Exposure
+
+![A linear accelerator used for radiotherapy. *Narenfox, CC BY-SA 4.0.*](images/stories/linac.jpg){.story-picture width="45%" margin-width="52%"}
 
 Radiation can be dangerous, as Marie Curie's own death from aplastic anaemia, the Radium Girls and the Chernobyl accident show. But careful rules about time, distance and shielding, and constant monitoring, mean that it's now used routinely and safely in hospitals and industry. It's a good topic for a class discussion about risk.
 
@@ -176,14 +256,14 @@ KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star
 ::::::
 :::::::
 
-**Idea from:** *Physics Ideas and Experiments*, compiled by Randal Henly (ASE, 2006), a collection of notes from *School Science Review* (note by Richard Weston, who credits his sixth former Simon Lilly).
+**Idea from:** [@henly2006, note by Richard Weston, who credits his sixth former Simon Lilly].
 
 #### Rice running out of a bottle
 
 Cut the bottom off a plastic drinks bottle, turn it upside down and connect the neck to a short vertical tube with a clip at the lower end. Fill the bottle with dry rice and clamp it over a beaker standing on a top-pan balance. Open the clip and record the mass in the beaker every few seconds. Plot the mass remaining in the bottle against time. Does it look like radioactive decay? (It may not: granular materials flow at a nearly constant rate, whatever the depth, which makes this a good test of whether students check a model against the data.) Try sand, and compare with the water model below.
 
 
-**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
+**Adapted from:** [@gibbs1999].
 
 ::::::: {.callout-note collapse="true"}
 ## Practical Info:
@@ -224,10 +304,12 @@ KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star
 
 Most students are told that paper stops alpha particles. Show them how thin 'paper' has to be. A single layer peeled from a two-ply tissue lets some alpha through; ordinary writing paper stops nearly all of it. Cling film and very thin aluminium leaf both let alphas through. A thin rasher of bacon is a vivid stand-in for human skin.
 
+![One layer of tissue lets some alpha through; writing paper stops nearly all of it.](images/alpha-barriers.png){fig-align="center" width="83%" fig-alt="Alpha particles from a source: some stop in a layer of tissue, the rest in a sheet of writing paper before a GM tube."}
+
 Use a Geiger–Müller tube with a thin end window, keep the source close (alpha range in air is only a few centimetres), and follow the rules in the safety section of this chapter.
 
 
-**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
+**Adapted from:** [@gibbs1999].
 
 ::::::: {.callout-note collapse="true"}
 ## Practical Info:
@@ -335,7 +417,7 @@ KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star
 ::::::
 :::::::
 
-**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
+**Adapted from:** [@gibbs1999].
 
 ### Half life - wooden or plastic blocks or dice
 
@@ -372,7 +454,7 @@ $$ Finally, plot $\ln N$ against the number of throws: a straight line with grad
 ::::::
 :::::::
 
-**Idea from:** *A Potpourri of Physics Teaching Ideas*, ed. Donna A. Berry (AAPT, 1987), a collection of notes from *The Physics Teacher* ("Simulating radioactive decay with dice"); [*Showing Physics* 19.14: Radioactive decay, a simulation](https://interactivetextbooks.tudelft.nl/showthephysics/demos/demo97/demo97.html), TU Delft.
+**Idea from:** [@berry1987, ("Simulating radioactive decay with dice")]; [@tu_19_14_radioactive_decay_a_simul].
 
 ### Modelling a parent and daughter
 
@@ -461,7 +543,7 @@ Check your own country's regulations and your school's local rules first. These 
 
 In the UK, the definitive guide is CLEAPSS guide L93, *Managing Ionising Radiations and Radioactive Substances in Schools*.
 
-**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
+**Adapted from:** [@gibbs1999].
 
 ### Radioactive salt
 
@@ -512,7 +594,7 @@ KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
 ::::::
 :::::::
 
-**See also:** [Wikipedia: Potassium-40](https://en.wikipedia.org/wiki/Potassium-40).
+**See also:** [@wikipedia_potassium_40].
 
 ### The radioactive balloon
 
@@ -564,7 +646,7 @@ KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star
 ::::::
 :::::::
 
-**Idea from:** CLEAPSS. More: [PhysicsOpenLab: the radioactive balloon](https://physicsopenlab.org/2017/02/20/the-radioactive-balloon/).
+**Idea from:** CLEAPSS. **See also:** [@physicsopenlab_the_radioactive_bal].
 
 ### Popcorn decay
 
@@ -615,7 +697,7 @@ KS5: {{< fa star >}} {{< fa star >}}
 ::::::
 :::::::
 
-**See also:** [IOP Spark: modelling decay](https://spark.iop.org/modelling-decay-laboratory).
+**See also:** [@institute_modelling_decay].
 
 ### The half-life of beer foam
 
@@ -668,7 +750,7 @@ KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star
 ::::::
 :::::::
 
-**Idea from:** Arnd Leike, "Demonstration of the exponential decay law using beer froth" [@leike2002]; also in Simon Poliakoff's collection at [teachphysics.org](https://www.teachphysics.org/home/atomic-and-nuclear-ideas).
+**Idea from:** [@leike2002]; [@poliakoff_atomicandnuc].
 
 ### The dog poo analogy
 
@@ -692,7 +774,7 @@ Walking past some dog poo, you suffer the smell only while you're near it: that'
 ::::
 :::
 
-**Idea from:** a version of the manure analogy used to train emergency responders in the US; see ["Contamination vs. Radiation: Analogy"](https://cdp.dhs.gov/shared/se/courses/default/AWR-923-W%2005122021%201.2-20210512144644/groups/375.html), Center for Domestic Preparedness.
+**Idea from:** a version of the manure analogy used to train emergency responders in the US; see [@center_for_domes_contamination_vs].
 
 ::::::: {.callout-note collapse="true"}
 ## Practical Info:
@@ -721,6 +803,8 @@ KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}}
 :::::::
 
 ### Seeing single atoms decay: the spinthariscope
+
+![A spinthariscope from a 1950s chemistry set. *Theodore Gray, CC BY 2.5.*](images/stories/spinthariscope.jpg){.story-picture width="45%" margin-width="53%"}
 
 A spinthariscope is a small tube with a tiny sealed alpha source a millimetre or so in front of a zinc sulfide screen, and a lens to look through. In a blacked-out room, give students a few minutes for their eyes to adapt, then pass the spinthariscopes round. They see a random scattering of tiny flashes of light, each one a single alpha particle hitting the screen.
 
@@ -771,7 +855,7 @@ KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
 ::::::
 :::::::
 
-**Adapted from:** *Nuffield Physics: Guide to Experiments I* (Nuffield Foundation), experiment 84.
+**Adapted from:** [@nuffield_guidei, experiment 84].
 
 ### Bending beta particles round a corner
 
@@ -829,5 +913,5 @@ KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star
 ::::::
 :::::::
 
-**Adapted from:** *Nuffield Physics: Guide to Experiments V* (Nuffield Foundation), experiment 133.
+**Adapted from:** [@nuffield_guidev, experiment 133].
 

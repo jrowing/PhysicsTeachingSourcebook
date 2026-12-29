@@ -1,0 +1,12 @@
+\documentclass[tikz,border=6pt]{standalone}
+\usepackage[T1]{fontenc}\usepackage{helvet}\renewcommand{\familydefault}{\sfdefault}
+\input{stickstyle.tex}
+\begin{document}
+\begin{tikzpicture}
+\fill[brown!35] (-1.2,0.5) rectangle (-0.18,0.9) (0.18,0.5) rectangle (1.2,0.9) (-0.8,0.9) rectangle (-0.18,2.5) (0.18,0.9) rectangle (0.8,2.5) (-1.2,2.5) rectangle (-0.18,2.9) (0.18,2.5) rectangle (1.2,2.9);
+\draw[ln] (-0.18,0.5) -- (-1.2,0.5) -- (-1.2,0.9) -- (-0.8,0.9) -- (-0.8,2.5) -- (-1.2,2.5) -- (-1.2,2.9) -- (-0.18,2.9) -- cycle (0.18,0.5) -- (1.2,0.5) -- (1.2,0.9) -- (0.8,0.9) -- (0.8,2.5) -- (1.2,2.5) -- (1.2,2.9) -- (0.18,2.9) -- cycle;
+\draw[ln,fill=ptblue!20] (-1.6,0.12) rectangle (1.6,0.22); \draw[ln] (0,0.22) -- (0,0.85); \draw[ln,fill=ptgrey] (-0.16,0.04) rectangle (0.16,0.12);
+\draw[motion] (0,4.0) -- (0,3.0); \node[s] at (0,4.2) {blow}; \draw[motion] (0.35,0.36) -- (2.2,0.36); \draw[motion] (-0.35,0.36) -- (-2.2,0.36); \node[s,anchor=west] at (2.3,0.45) {fast air,\\low pressure};
+\foreach \x in {-1.1,1.1} \draw[force] (\x,-0.95) -- (\x,-0.02); \node[s] at (0,-1.2) {atmospheric pressure holds the card up}; \node[s,anchor=west] at (1.35,1.7) {cotton reel}; \node[s,anchor=east] at (-1.75,0.0) {card};
+\end{tikzpicture}
+\end{document}

@@ -1,0 +1,10 @@
+\documentclass[tikz,border=6pt]{standalone}
+\usepackage[T1]{fontenc}\usepackage{helvet}\renewcommand{\familydefault}{\sfdefault}
+\input{stickstyle.tex}
+\begin{document}
+\begin{tikzpicture}
+\draw[ln,fill=ptgrey!12] (-1.3,0) rectangle (1.3,2.5); \draw[ln,fill=ptgrey!50] (-0.7,3.2) rectangle (0.7,3.35); \draw[line width=2.6pt,draw=ink] (0,3.2) -- (0,0.8); \draw[ln,fill=white] (-0.2,2.35) rectangle (0.2,2.65); \draw[line width=2pt,draw=orange!90!black] (0.06,1.7) -- (0.08,0.85);
+\draw[line width=1.6pt,draw=ptred] (0.7,3.28) .. controls (1.9,3.3) and (2.0,2.0) .. (1.3,1.8); \node[s,anchor=west] at (1.75,3.0) {wire joins the cap to the case};
+\foreach \y in {0.3,0.8,...,2.3} {\node[s,text=ptred] at (-1.5,\y) {\(+\)};} \foreach \y in {0.3,0.8,1.3} \node[s,text=ptred] at (1.5,\y) {\(+\)}; \draw[ln,fill=brown!25] (-1.8,-0.3) rectangle (1.8,0); \node[s] at (0,-0.55) {insulating tile}; \node[s,anchor=east] at (-1.8,1.3) {the charge is all\\on the outside}; \node[s,anchor=west] at (1.75,1.2) {the leaf\\doesn't move};
+\end{tikzpicture}
+\end{document}

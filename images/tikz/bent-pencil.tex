@@ -1,0 +1,9 @@
+\documentclass[tikz,border=6pt]{standalone}
+\usepackage[T1]{fontenc}\usepackage{helvet}\renewcommand{\familydefault}{\sfdefault}
+\input{stickstyle.tex}
+\begin{document}
+\begin{tikzpicture}
+\fill[water] (-1.4,0) rectangle (1.4,2.4); \draw[ln] (-1.4,3.4) -- (-1.4,0) -- (1.4,0) -- (1.4,3.4); \draw[line width=4pt,draw=orange!80] (-1.55,4.25) -- (-0.2,2.4); \draw[line width=4pt,draw=orange!80,opacity=0.35] (-0.2,2.4) -- (1.2,0.45); \draw[line width=4pt,draw=orange!80] (-0.2,2.4) -- (1.2,1.0); 
+\node[s,anchor=west] at (1.6,1.1) {the tip seems\\to be here}; \draw[hair,-{Stealth[length=4pt]}] (1.6,1.1) -- (1.28,1.02); \node[s,anchor=west] at (1.6,0.3) {but is really here}; \draw[hair,-{Stealth[length=4pt]}] (1.6,0.32) -- (1.28,0.42);
+\end{tikzpicture}
+\end{document}

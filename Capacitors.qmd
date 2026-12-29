@@ -3,6 +3,59 @@ title: "Capacitors"
 format: html
 ---
 
+::: {.content-visible when-profile="plain"}
+## The ideas in plain words
+
+A capacitor stores charge, and energy along with it. It can't store nearly as much as a battery, but it can give it all back in an instant.
+
+### Two plates and a gap
+
+Take two sheets of metal, close together but not touching. Connect them to a battery. Electrons are pushed onto one plate and pulled off the other, so one ends up negative and the other positive by the same amount. They'd love to get back together, but the gap is in the way. So they sit there, attracted to each other across it, even when you take the battery away.
+
+That's all a capacitor is. The ones in the prep room are two long strips of foil with an insulator between them, rolled up like a Swiss roll.
+
+Overall, there's no extra charge in it. When we say "the charge stored is Q", we mean plus Q on one plate and minus Q on the other.
+
+### Capacitance: how much it takes
+
+Think of a bucket of water. The amount of water is like the charge, and the depth is like the voltage. A wide bucket needs more water to fill it to the same depth. **Capacitance** is like the width of the bucket: it's how much charge you need for each volt.
+
+It's measured in farads, and one farad is huge. Most capacitors you'll meet are marked in microfarads (millionths). To make a bigger one, use larger plates, put them closer together, or choose a better insulator for the gap.
+
+### Why the energy has a half in it
+
+It's easy to put the first bit of charge on, because there's nothing there to repel it. Each bit after that is harder, because it's pushed away by the charge that's already arrived. So the voltage starts at zero and climbs as you charge it, and the *average* voltage is only half the final one. That's where the ½ in ½QV comes from.
+
+A 1,000 µF capacitor charged to 9 V holds about 0.04 J, enough to give an LED a brief flash. The one in a defibrillator holds thousands of times as much, and delivers it in a few thousandths of a second.
+
+### Emptying: fast at first, then slower
+
+Let a capacitor discharge through a resistor and watch the voltage. It drops quickly at first, then more and more slowly. When it's full there's a big voltage pushing the charge out, so the current is large. As it empties, the push gets weaker, so the current gets smaller, so it empties more slowly still.
+
+Water does the same as it runs out of a hole at the bottom of a bucket. Both are examples of something whose rate of change depends on how much is left. You'll meet the pattern again in radioactive decay, and (roughly) in a cup of tea cooling down.
+
+The **time constant**, resistance times capacitance, tells you how long it takes. After one time constant about 37% of the charge is left. After five there's less than 1%, so you can call it empty. With 1,000 µF and 10,000 Ω the time constant is 10 seconds, which is just right for a class with stopwatches.
+
+### Where students go wrong
+
+-   **"Current flows through the capacitor."** No charge crosses the gap. It piles up on one side while the same amount leaves the other.
+-   **"It's a kind of battery."** A battery keeps its voltage nearly steady by a chemical reaction. A capacitor's voltage drops as soon as you start to use it.
+-   **"Capacitors add up like resistors."** It's the other way round. In parallel you've made the plates bigger, so the capacitances add. In series the total is smaller than any one of them.
+-   **"It's empty after one time constant."** There's still more than a third left.
+
+### If they ask
+
+**"Can a capacitor be dangerous?"** Yes. The ones in old televisions, microwave ovens and camera flashes can hold a dangerous charge after they've been unplugged. Don't let anyone open one up. The small low-voltage ones used in class are fine, but electrolytic ones have a positive and a negative end, and can burst if they're connected the wrong way round.
+
+**"Where is the energy kept?"** In the electric field in the gap between the plates.
+
+### Demos to start with
+
+[*A leaking bottle as a capacitor*][A leaking bottle as a capacitor], [*Modelling discharge one step at a time*][Modelling discharge one step at a time] and [*A capacitor from foil and a bin liner*][A capacitor from foil and a bin liner].
+
+[*AI has been used to help make this a readable and sensible summary for non-specialists.*]{.plain-terms-note}
+:::
+
 ## General theory for this section
 
 ### Definition
@@ -84,11 +137,13 @@ The **time constant** $\tau = RC$ is the time for the charge or p.d. to fall to 
 
 Capacitors store energy and release it quickly (camera flashes, defibrillators), set the timing in circuits, smooth the output of power supplies, and filter signals.
 
-**Theory section by** Joe Rowing. For a fuller treatment, see Paul Peter Urone and Roger Hinrichs, [*College Physics 2e*](https://openstax.org/details/books/college-physics-2e) (OpenStax, 2022), chapter 19.
+For a fuller treatment, see Paul Peter Urone and Roger Hinrichs, [*College Physics 2e*](https://openstax.org/details/books/college-physics-2e) (OpenStax, 2022), chapter 19.
 
 ## Stories to enrich
 
 ### The Shocking Leyden Jar (1745) – The First Capacitor
+
+![A later artist's idea of the discovery of the Leyden jar. *Laplante, public domain.*](images/stories/leyden-discovery.jpg){.story-picture width="45%" margin-width="95%"}
 
 In 1746 Pieter van Musschenbroek, in Leiden, was trying to store static electricity in a glass jar of water with a wire dipping into it. Holding the jar in one hand, he touched the wire with the other, and got a tremendous shock. He'd made one of the first capacitors, the Leyden jar: his hand on the outside of the glass was acting as one plate, and the water as the other.
 
@@ -108,6 +163,8 @@ She and her stand were acting as one big capacitor, and the kiss was the dischar
 
 ### The Camera Flash
 
+![A xenon tube from a camera flash gun. *Mister rf, CC BY-SA 4.0.*](images/stories/flash-tube.jpg){.story-picture width="45%"}
+
 If you've ever used an old film camera with a flash, you'll remember the rising whine as it got ready. That's the charging circuit causing tiny magnetic and mechanical vibrations in the transformer and coils as the capacitor that drives the flash is charged.
 
 Press the shutter and the capacitor dumps all its energy into the flash tube in about a thousandth of a second. A small battery can't deliver that much power, but it can charge a capacitor slowly, which can then deliver it all at once. It's a good example of the difference between energy and power.
@@ -116,6 +173,8 @@ Press the shutter and the capacitor dumps all its energy into the flash tube in 
 
 ### Supercapacitors in Buses and Cars
 
+![Supercapacitors, from small cells to modules for vehicles. *Sechsa, CC0.*](images/stories/supercapacitors.jpg){.story-picture width="45%"}
+
 Supercapacitors can store far more charge than ordinary capacitors. Some buses in Shanghai run on supercapacitors alone, recharging in a few seconds at each stop while passengers get on and off. Supercapacitors are also used to capture energy from regenerative braking, where the motor works as a generator as a vehicle slows down.
 
 They can't store as much energy as a battery of the same size, but they charge and discharge much faster and survive millions of cycles without wearing out.
@@ -123,6 +182,8 @@ They can't store as much energy as a battery of the same size, but they charge a
 *Sources:* [@wiki_capa]
 
 ### Capacitor Failures: The "Capacitor Plague" (2000s)
+
+![A computer motherboard with a blown capacitor. *Ethanbrodsky, public domain.*](images/stories/blown-capacitor.jpg){.story-picture width="45%"}
 
 Between about 1999 and 2007, millions of computer motherboards and power supplies failed early because of faulty electrolytic capacitors. The story goes that a worker stole the formula for the electrolyte from one Japanese company and sold it to manufacturers in Taiwan, but the copy was incomplete.
 
@@ -135,6 +196,8 @@ If you have an old computer board in the prep room, have a look for capacitors w
 ### Why is it called a "battery"?
 
 Today we use the word *battery* for a set of chemical cells, but it was first used for capacitors. In the late 1740s Benjamin Franklin linked several Leyden jars together so they could be charged and discharged at once to give a much bigger spark. In a letter to his friend Peter Collinson in 1749 he called this an "electrical battery", borrowing the military term for a group of cannon firing together.
+
+![Leyden jars linked together as an electrical battery. *Unknown artist, public domain.*](images/stories/leyden-battery.jpg){.story-picture .in-text fig-align="center" width="46%"}
 
 In the same letter Franklin describes an "electrical feast" planned for the end of the summer: a turkey killed by an electric shock and roasted on an electrically turned spit, with toasts drunk to famous electricians "under the discharge of guns from the electrical battery". Not enough feasting in modern teaching of electricity.
 
@@ -168,7 +231,7 @@ I like to make a very rough and ready graph by marking the bottle every, say, 10
 :::
 ::::
 
-**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
+**Adapted from:** [@gibbs1999].
 
 ::::::: {.callout-note collapse="true"}
 ## Practical Info:
@@ -212,7 +275,7 @@ The moving object breaks strip 1 first. The capacitor is now cut off from the su
 
 Timing the karate-chop of a student works well as you can verify the time using a light-gate and entering the width of the student's hand as the card interrupt width.
 
-**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
+**Adapted from:** [@gibbs1999].
 
 ::::::: {.callout-note collapse="true"}
 ## Practical Info:
@@ -255,7 +318,7 @@ KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star
 
 How do you show that a capacitor really stores energy? Turn it into a temperature rise. A two-way switch connects a 10 mF capacitor first to a 30 V supply and then to a small coil of thin constantan wire (2 m of wire about 0.27 mm thick is about right), with a thermocouple tucked into the coil.
 
-![Charge the capacitor from the supply, then switch it to discharge through the heating coil.](images/capacitor-energy-coil.png){fig-align="center" width="70%" fig-alt="Circuit: 30 V supply, two-way switch, 10 mF capacitor and a constantan heating coil with a thermocouple connected to a millivoltmeter."}
+![Charge the capacitor from the supply, then switch it to discharge through the heating coil.](images/capacitor-energy-coil.png){fig-align="center" width="60%" fig-alt="Circuit: 30 V supply, two-way switch, 10 mF capacitor and a constantan heating coil with a thermocouple connected to a millivoltmeter."}
 
 Flick the switch and the thermocouple reading jumps. Now test the formula: if the energy is $\tfrac{1}{2}CV^2$, halving the voltage should give a quarter of the temperature rise. A single discharge gives only a small rise, so switching back and forth several times in quick succession gives a bigger reading to work with.
 
@@ -303,7 +366,7 @@ KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star
 ::::::
 :::::::
 
-**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
+**Adapted from:** [@gibbs1999].
 
 ### A capacitor from foil and a bin liner
 
@@ -359,7 +422,7 @@ KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star
 ::::::
 :::::::
 
-**See also:** [IOP Spark: bin-bag capacitor](https://spark.iop.org/bin-bag-capacitor).
+**See also:** [@institute_bin_bag_capacitor].
 
 ### A draining burette
 
@@ -467,7 +530,7 @@ KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star
 ::::::
 :::::::
 
-**See also:** [IOP Spark: one step at a time (Episode 129)](https://spark.iop.org/).
+**See also:** [@iop_spark].
 
 ### Measuring the permittivity of paper
 
@@ -521,7 +584,7 @@ KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star
 ::::::
 :::::::
 
-**See also:** [Science on Stage Ireland 2015 booklet (p. 29)](https://www.science-on-stage.eu/sites/sons-eu/files/material/sons2015_booklet_ireland.pdf#page=29).
+**See also:** [@science_science_on_stage_ireland_2_2, p. 29].
 
 ### Where is the energy in a Leyden jar?
 
@@ -575,7 +638,7 @@ KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star
 ::::::
 :::::::
 
-**Idea from:** @sutton1938, demonstration E-64.
+**Idea from:** [@sutton1938, demonstration E-64].
 
 ### Lifting a chain out of a can
 
@@ -629,4 +692,4 @@ KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star
 ::::::
 :::::::
 
-**Idea from:** @sutton1938, demonstration E-73.
+**Idea from:** [@sutton1938, demonstration E-73].

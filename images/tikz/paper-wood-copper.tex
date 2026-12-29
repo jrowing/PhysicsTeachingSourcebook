@@ -1,0 +1,8 @@
+\documentclass[tikz,border=6pt]{standalone}
+\usepackage[T1]{fontenc}\usepackage{helvet}\renewcommand{\familydefault}{\sfdefault}
+\input{stickstyle.tex}
+\begin{document}
+\begin{tikzpicture}
+\draw[ln,fill=brown!40] (0,0) rectangle (3,0.8); \draw[ln,fill=orange!55] (3,0) rectangle (6,0.8); \draw[ln,fill=white] (1.6,-0.07) rectangle (4.4,0.87); \fill[brown!75!black,opacity=0.65] (1.95,-0.05) rectangle (2.98,0.5); \draw[dsh] (3,-0.07) -- (3,0.87); \fill[orange!85] (3,-1.6) .. controls (2.5,-1.0) .. (3,-0.2) .. controls (3.5,-1.0) .. (3,-1.6); \node[s] at (0.8,0.4) {wood}; \node[s] at (5.2,0.4) {copper}; \node[s,anchor=east] at (2.3,-0.65) {paper scorches here}; \node[s,anchor=west] at (3.7,-0.65) {but not here: the copper\\carries the heat away};
+\end{tikzpicture}
+\end{document}

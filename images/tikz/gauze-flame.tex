@@ -1,0 +1,10 @@
+\documentclass[tikz,border=6pt]{standalone}
+\usepackage[T1]{fontenc}\usepackage{helvet}\renewcommand{\familydefault}{\sfdefault}
+\input{stickstyle.tex}
+\begin{document}
+\begin{tikzpicture}
+\foreach \x/\t in {0/{lit above},4.6/{lit below}}{\begin{scope}[xshift=\x cm] \draw[ln,fill=ptgrey!40] (-0.9,0) rectangle (0.9,0.25) (-0.25,0.25) rectangle (0.25,1.8); \draw[line width=2pt,draw=orange!80!black,dash pattern=on 3pt off 1.5pt] (-1.3,2.9) -- (1.3,2.9); \node[s] at (0,-0.35) {\t}; \end{scope}}
+\fill[orange!80] (-0.45,2.98) .. controls (-0.6,3.7) .. (0,4.7) .. controls (0.6,3.7) .. (0.45,2.98) -- cycle; \foreach \x in {-0.15,0,0.15} \draw[dsh,draw=ptgreen,-{Stealth[length=4pt]}] (\x,1.85) -- (\x,2.75); \node[s,anchor=west] at (0.3,2.3) {unburnt gas}; \node[s,anchor=east] at (-1.4,2.9) {copper\\gauze};
+\begin{scope}[xshift=4.6cm] \fill[orange!80] (-0.25,1.85) .. controls (-0.7,2.4) .. (-0.6,2.82) -- (0.6,2.82) .. controls (0.7,2.4) .. (0.25,1.85) -- cycle; \foreach \x in {-0.15,0,0.15} \draw[dsh,draw=ptgreen,-{Stealth[length=4pt]}] (\x,3.0) -- (\x,3.9); \node[s,anchor=west] at (0.3,3.5) {unburnt gas}; \end{scope}
+\end{tikzpicture}
+\end{document}

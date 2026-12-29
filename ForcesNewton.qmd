@@ -3,6 +3,59 @@ title: "Forces and Newton's Laws"
 format: html
 ---
 
+::: {.content-visible when-profile="plain"}
+## The ideas in plain words
+
+Newton's laws are short, and students can recite them within minutes. Believing them takes much longer, because everyday life seems to say something different.
+
+### What a force does
+
+A force is a push, a pull or a twist. Most forces need contact. A few, such as gravity and magnetism, don't. You can't see one, but you can see what it does: it speeds something up, slows it down, turns it or changes its shape.
+
+Usually several forces act at once. What matters is what's left when you've added them all up, taking direction into account. That's the **resultant**. In a tug of war with two equal teams there are big forces in the rope, but the resultant on it is zero, and it stays put.
+
+### The first law: motion doesn't need a push
+
+This is the one that goes against common sense. Stop pushing a shopping trolley and it stops, so it seems obvious that moving things need a force to keep them going. Newton's answer is that something *did* act on the trolley: friction, pushing backwards.
+
+Take friction away and things carry on. A puck on an air hockey table slides across at a nearly steady speed with nothing pushing it. Out in space, the Voyager probes are still going decades after launch, with their engines off. So the question to ask is not "what keeps it moving?" but "what would stop it?"
+
+### The second law: how much it speeds up
+
+If there is a resultant force, the object accelerates. A bigger force gives a bigger acceleration. A bigger mass gives a smaller one. Push an empty trolley and a full one equally hard and you can feel the difference.
+
+Put numbers in: a 1,000 kg car with a resultant force of 3,000 N on it accelerates at 3 m/s², so it gains 3 m/s of speed every second. Remember that it's the *resultant* that counts. If the engine provides 4,000 N and air resistance takes away 1,000 N, only 3,000 N is left for speeding up.
+
+### The third law: forces come in pairs
+
+You can't push something without it pushing you back just as hard. Lean on a wall and the wall leans on you. When you walk, your foot pushes the ground backwards, and the ground pushes you forwards.
+
+Here's the test for a real third-law pair. Say it as "A pushes B, so B pushes A" and use the same type of force both times. The Earth pulls you down, so you pull the Earth up. The chair pushing you up is *not* the partner of your weight. It's a different force, and it acts on the same object as your weight does.
+
+### Mass and weight
+
+**Mass** is how much stuff there is and how hard it is to get moving. **Weight** is the pull of gravity on that stuff. An astronaut on the Moon has the same mass as at home and about a sixth of the weight. Bathroom scales measure a force, then quietly divide by 9.8 so that they can show you kilograms.
+
+### Where students go wrong
+
+-   **"If it's moving, there must be a force in that direction."** A ball in the air after being thrown has only gravity and air resistance on it. The throw ended when it left the hand.
+-   **"The third-law forces cancel out."** They can't, because they act on different things. Forces only cancel when they're on the same object.
+-   **"The lorry hits the car harder than the car hits the lorry."** The forces are equal. The car comes off worse because it has less mass, so the same force changes its motion more.
+-   **"No motion means no forces."** A book on a table has two, and they balance.
+
+### If they ask
+
+**"If the horse pulls the cart and the cart pulls back equally, how does anything move?"** Look at the horse alone. Its hooves push the ground backwards and the ground pushes it forwards. If that push is bigger than the backward pull of the cart, the horse goes forwards, and takes the cart with it.
+
+**"Does the Earth move when I jump?"** Yes, by far too little to measure. The force on it is the same as the force on you, but its mass is about a hundred thousand billion billion times yours.
+
+### Demos to start with
+
+[*Skateboards and Newton's Third Law*][Skateboards and Newton's Third Law], [*Jumping on bathroom scales*][Jumping on bathroom scales] and [*A tug of war on an air track*][A tug of war on an air track].
+
+[*AI has been used to help make this a readable and sensible summary for non-specialists.*]{.plain-terms-note}
+:::
+
 ## Basic Theory
 
 A force is a push, a pull or a twist, and it's measured in newtons (N). One newton is the force that gives a 1 kg mass an acceleration of 1 m s$^{-2}$.
@@ -69,19 +122,21 @@ In plain words, Newton's three laws say:
 
 3.  If one object pushes or pulls on another, the second pushes or pulls back on the first with an equal and opposite force.
 
-**Theory section by** Joe Rowing. For a fuller treatment, see Paul Peter Urone and Roger Hinrichs, [*College Physics 2e*](https://openstax.org/details/books/college-physics-2e) (OpenStax, 2022), chapter 4.
+For a fuller treatment, see Paul Peter Urone and Roger Hinrichs, [*College Physics 2e*](https://openstax.org/details/books/college-physics-2e) (OpenStax, 2022), chapter 4.
 
 ## Stories to enrich
 
 ### Newton’s Apple: A Story of Stillness and Insight
 
+![The apple tree at Woolsthorpe Manor, Newton's family home. *Humphrey Bolton, CC BY-SA 2.0.*](images/stories/newtons-apple-tree.jpg){.story-picture width="45%"}
+
 The apple story is true, or at least Newton told it himself. William Stukeley, an antiquarian and one of Newton's first biographers, had tea with him in a garden in Kensington in 1726, under some apple trees. Newton said he'd been sitting in just the same way, years before, when the fall of an apple set him wondering why it always fell straight down towards the centre of the Earth, and whether the same pull might reach as far as the Moon. Stukeley wrote it down in his *Memoirs of Sir Isaac Newton's Life*:
 
 > "…the notion of gravitation came into his mind. It was occasion'd by the fall of an apple, as he sat in contemplative mood."
 
-You can read Stukeley's manuscript, now owned by the Royal Society, online here:
+You can read Stukeley's manuscript, now owned by the Royal Society, [online](https://ttp.royalsociety.org/ttp/ttp.html?id=1807da00-909a-4abf-b9c1-0279a08e4bf2&type=book).
 
-[![](images/clipboard-3417108030.png){fig-align="center"}](https://ttp.royalsociety.org/ttp/ttp.html?id=1807da00-909a-4abf-b9c1-0279a08e4bf2&type=book&_ga=2.243449797.1115929948.1704188280-1209525634.1700154565&_gl=1ixz8c9_gcl_au*NDA1NjMzNzgxLjE3NTEzMTAwMzc.)
+![The title page of Stukeley's manuscript, 1752. *William Stukeley, Royal Society MS/142, public domain.*](images/clipboard-3417108030.png){fig-align="center" width="75%"}
 
 Rather brilliantly, in 2010 the British-born astronaut Piers Sellers took a piece of the original apple tree, from Newton's family home at Woolsthorpe, into space, as part of the Royal Society's 350th birthday celebrations.
 
@@ -97,27 +152,33 @@ This puzzle has bothered generations of students: if the horse pulls the cart an
 
 On 8 May 1654, in front of the Imperial Diet at Regensburg, Otto von Guericke, the mayor of Magdeburg, showed off what the vacuum pump he'd invented could do. A couple of years later, in his most famous demonstration, he fitted two large copper hemispheres together, pumped out the air, and hitched a team of eight horses to each side. They couldn't pull them apart. Nothing visible was holding the hemispheres together: it was the air outside pushing in. It makes a lovely puzzle about forces: would one team of horses pulling against a tree have done just as well? (Yes. The second team was just for show.)
 
-![The original Magdeburg hemispheres.](images/clipboard-3414963400.png){fig-align="center" width="50%"}
+![The original Magdeburg hemispheres and air pump, in the Deutsches Museum, Munich. *LepoRello, CC BY-SA 3.0.*](images/clipboard-3414963400.png){fig-align="center" width="50%"}
 
 *Sources:* [@pt_magdeburg]
 
 ### The Nuclear Cannon
 
+![Another test in the same 1957 series in Nevada, *Franklin Prime*. *US Federal Government, public domain.*](images/stories/plumbbob.jpg){.story-picture width="45%" margin-width="56%"}
+
 One of the fastest things humans have ever launched may have been a manhole cover. In the 1957 Pascal-B underground nuclear test in Nevada, a steel plate of about 900 kg was welded over the top of the shaft above the bomb. When the bomb went off, it was blown off so fast that it only appeared in one frame of the high-speed film. Robert Brownlee, who designed the test, estimated from the frame rate that it was going at about 66 km s⁻¹, six times the Earth's escape velocity, though he always stressed that this was a rough back-of-the-envelope figure. The plate was never found, and it was almost certainly vaporised by air resistance on the way up. (The Parker Solar Probe has since gone about three times faster, though it had the Sun's gravity to help.)
 
 *Sources:* [@brownlee_pascal; @centauri_manhole]
 
-**Idea from:** [Simon Poliakoff, teachphysics.org](https://www.teachphysics.org/home/forces-and-motion-ideas).
+**Idea from:** [@poliakoff_forcesandmot].
 
 ### Paid in fish: how the Principia was published
 
 When Isaac Newton finished the *Principia* in 1686, the book that set out his three laws of motion and the law of gravitation, the Royal Society had promised to publish it. Unfortunately it had just spent its money on a lavishly illustrated *History of Fishes* by Francis Willughby and John Ray, which sold very badly.
+
+![The engraved title page of the *History of Fishes*, 1686. *Paul van Somer, public domain.*](images/stories/historia-piscium.jpg){.story-picture .in-text fig-align="center" width="33%"}
 
 So Edmond Halley, then the Society's clerk, paid for printing the *Principia* out of his own pocket, as well as editing it and coaxing the touchy Newton to finish it. When the Society later found it could not afford Halley's salary, it reportedly paid him in unsold copies of the *History of Fishes*.
 
 *Sources:* [@livescience_fish; @royalsoc_fish]
 
 ### The engine that pushed on nothing
+
+![What the EmDrive was claimed to do. *Cmglee, CC BY-SA 4.0.*](images/stories/emdrive.png){.story-picture width="45%" margin-width="74%"}
 
 Every rocket obeys Newton's third law: to push itself forwards it must throw something backwards. So when, in the 2000s, engineers claimed that a sealed, cone-shaped metal box filled with bouncing microwaves (the "EmDrive") produced thrust without expelling anything, physicists were sceptical. In 2016 a team at NASA's Eagleworks laboratory reported a tiny thrust, and the story made headlines.
 
@@ -176,7 +237,7 @@ One odd thing about this experiment is that we take the accelerating force to be
 ::::
 :::
 
-**Idea from:** a standard experiment; see [UW Physics Lecture Demos 1G10.10: Air Track, Constant Acceleration Glider with Weights](https://phys-office.phys.washington.edu/lectdemo/catalog.aspx?area=1).
+**See also:** [@uw_demos1, 1G10.10: Air Track, Constant Acceleration Glider with Weights].
 
 ::::::: {.callout-note collapse="true"}
 ## Practical Info:
@@ -214,11 +275,9 @@ KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
 
 A spacecraft can pick up speed by swinging past a planet. Relative to the planet, it comes in and goes out at the same speed, just in a different direction. But the planet itself is moving round the Sun, so if the spacecraft passes behind it, it comes out moving faster relative to the Sun. The planet slows down by a corresponding amount, but its mass is so enormous that the change is far too small to measure.
 
-PhET has a brilliant sim for showing this:
+PhET has [a brilliant sim for showing this](https://phet.colorado.edu/sims/html/my-solar-system/latest/my-solar-system_all.html).
 
-[![](images/clipboard-3285692418.png){fig-align="center"}](https://phet.colorado.edu/sims/html/my-solar-system/latest/my-solar-system_all.html)
-
-**Idea from:** Joe Rowing.
+![A slingshot in PhET's *My Solar System*. *PhET Interactive Simulations, University of Colorado Boulder, CC BY 4.0.*](images/clipboard-3285692418.png){fig-align="center" width="80%"}
 
 ### Skateboards and Newton's Third Law
 
@@ -227,8 +286,6 @@ A simple and effective demo of the third law. Stand two students of about the sa
 ![Pushing or pulling, each skateboarder feels an equal and opposite force.](images/skateboards-third-law.png){fig-align="center" width="80%" fig-alt="Two pairs of stick figures on skateboards. Pushing hands, they roll apart; pulling on a rope, they roll towards each other. Red arrows show equal and opposite forces."}
 
 If you have capable skateboarders, or you're confident yourself, you can extend it by standing on the board and pushing yourself along by throwing or catching something heavy, such as a medicine ball or a sandbag.
-
-**Idea from:** Joe Rowing.
 
 ::::::: {.callout-note collapse="true"}
 ## Practical Info:
@@ -268,8 +325,6 @@ Bathroom scales are a lovely way to move on from Newton's laws to impulse. Stude
 
 ![Jumping on bathroom scales.](images/bathroom-scales-jump.png){fig-align="center" width="30%" fig-alt="A smiling stick figure jumping just above a set of bathroom scales with a dial."}
 
-**Idea from:** Joe Rowing.
-
 ::::::: {.callout-note collapse="true"}
 ## Practical Info:
 
@@ -307,7 +362,7 @@ If you have a lift in your building and something like phyphox on a phone, you c
 
 > You're working on a new 1 km tall skyscraper. People want to get to their floor as quickly as possible. How fast could the lift take passengers to the top floor without hurting them, or making them leave the floor of the lift? What about coming down? Is it the same?
 
-**Idea from:** the "Elevator" experiment built into phyphox [@staacks2018]; see [phyphox: Elevator](https://phyphox.org/experiment/elevator/).
+**Idea from:** [@rwth_elevator]; [@staacks2018].
 
 ### Simple experiments with forces
 
@@ -324,9 +379,9 @@ Use newton meters (spring balances) to find the force needed to:
 -   push two repelling magnets together
 -   pull a paper clip off a magnet (see how far away the magnet can be and still pick it up)
 
-![](images/clipboard-1830812909.png){fig-align="center" width="50%"}
+![A newton meter. *Briain, public domain.*](images/stories/newton-meter.jpg){.story-picture .in-text fig-align="center" width="16%"}
 
-**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
+**Adapted from:** [@gibbs1999].
 
 ::::::: {.callout-note collapse="true"}
 ## Practical Info:
@@ -371,7 +426,7 @@ The way in is to ask what the meter would read if you replaced one of the hangin
 Use a light plastic meter, and keep the pulleys at the same height, so that the meter's own weight and any slope in the string don't muddy the reading. Pulley friction shows up too: nudge the system and the reading can stick a little above or below the true value [@martell2013].
 
 
-**Idea from:** a classic lecture demonstration; see the Harvard Natural Sciences Lecture Demonstrations, ["Tension Puzzler"](https://sciencedemonstrations.fas.harvard.edu/presentations/tension-puzzler).
+**See also:** [@harvard_tension_puzzler].
 
 ::::::: {.callout-note collapse="true"}
 ## Practical Info:
@@ -431,7 +486,7 @@ No air track? Hang the two unequal masses from either end of a long thread over 
 :::
 
 
-**Idea from:** a standard air-track demonstration of Newton's second law; see e.g. [Vanderbilt Physics Demo 066](https://vanderbilt.edu/physicsdemonstration/davesdemos/demonstrations/demo066.htm).
+**See also:** [@vanderbilt_physics_demo_066].
 
 ::::::: {.callout-note collapse="true"}
 ## Practical Info:
@@ -516,7 +571,7 @@ KS5: {{< fa star >}}
 ::::::
 :::::::
 
-**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
+**Adapted from:** [@gibbs1999].
 
 ### Does the wall push back? An optical lever
 
@@ -573,7 +628,7 @@ KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}}
 ::::::
 :::::::
 
-**Idea from:** Marc Reif and Joe Cossette (blogs); Science on Stage Ireland. More: [Science on Stage Ireland](https://www.scienceonstage.ie/).
+**Idea from:** Marc Reif and Joe Cossette (blogs); Science on Stage Ireland. **See also:** [@science_science_on_stage_ireland].
 
 ### The card that won't tear into three
 
@@ -627,7 +682,7 @@ KS5: {{< fa star >}} {{< fa star >}}
 ::::::
 :::::::
 
-**Idea from:** Robert Ehrlich, *Why Toast Lands Jelly-Side Down*, via [Simon Poliakoff, teachphysics.org](https://www.teachphysics.org/home/forces-and-motion-ideas).
+**Idea from:** [@ehrlich_toast], via [@poliakoff_forcesandmot].
 
 ### Galileo with plastic bottles
 
@@ -678,11 +733,13 @@ KS5: {{< fa star >}} {{< fa star >}}
 ::::::
 :::::::
 
-**Idea from:** Science on Stage Ireland. More: [Science on Stage Ireland 2019 booklet (p. 83)](https://www.scienceonstage.ie/wp-content/uploads/2020/05/SonS2019p83.pdf).
+**Idea from:** Science on Stage Ireland. **See also:** [@science_science_on_stage_ireland_2_3, p. 83].
 
 ### Newton's second law with a speed-reading light gate
 
 Light gates usually need an interface and a computer. A self-contained light gate that shows the speed of a card passing through it on its own display (the BeeSpi-V is one) avoids all that. Release the trolley from rest, let it run a measured distance to the gate, and read off its speed. The acceleration comes from $v^2 = u^2 + 2as$ with $u = 0$.
+
+![The trolley's final speed and the distance give its acceleration.](images/trolley-light-gate.png){fig-align="center" width="95%" fig-alt="A trolley with a card on top is pulled along a bench by a hanger over a pulley, through a light gate that shows its speed."}
 
 To vary the accelerating force without changing the mass being accelerated, start with all the slotted masses on the trolley and move them one at a time to the hanger. A graph of $a$ against $F$ should be a straight line through the origin with gradient $1/m$, where $m$ is the total mass of trolley and hanger.
 
@@ -731,11 +788,13 @@ KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
 ::::::
 :::::::
 
-**Idea from:** IOP Spark; Joe Cossette. More: [Joe Cossette on using BeeSpi light gates (Arbor Scientific)](https://www.arborsci.com/blogs/cool/beespi-in-the-physics-classroom).
+**Idea from:** IOP Spark; Joe Cossette. **See also:** [@cossette_beespi].
 
 ### Atwood's machine with a phone on board
 
 Atwood built his machine in 1784 to slow gravity down enough to measure it, and it is still one of the cleanest tests of $F = ma$. The modern twist is to make the phone one of the masses. Hang two nearly equal loads over a light, low-friction pulley, with a phone strapped securely to one of them, running phyphox or a similar app that logs the accelerometer. Release it and the phone records the acceleration directly, with no light gates or timing.
+
+![Atwood's machine with a phone riding on one load.](images/atwood-phone.png){fig-align="center" width="53%" fig-alt="Two loads hang over a pulley; the heavier one, going down, has a phone strapped to it."}
 
 Change the difference between the two masses while keeping the total the same, and the acceleration should be proportional to the difference: $$a = \frac{(m_1 - m_2)}{m_1 + m_2}\,g$$ where the phone's own mass counts as part of whichever load it rides on. Then keep the difference fixed and vary the total. Monteiro and colleagues describe exactly this set-up [@monteiro2015].
 
@@ -771,7 +830,7 @@ KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star
 ::::::
 :::::::
 
-**Idea from:** Martín Monteiro, Cecilia Stari, Cecilia Cabeza and Arturo C. Martí, "The Atwood machine revisited using smartphones", *The Physics Teacher* [@monteiro2015]; for the history of the machine, see Greenslade [@greenslade1985].
+**Idea from:** [@monteiro2015]; [@greenslade1985, (for the history of the machine)].
 
 ### Does a hairdryer get heavier when you switch it on?
 
@@ -877,7 +936,7 @@ KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}}
 ::::::
 :::::::
 
-**Idea from:** Ogden Trust. More: [Ogden Trust purposeful practicals](https://www.ogdentrust.com/).
+**Idea from:** Ogden Trust. **See also:** [@ogden_trust_purposeful_practicals].
 
 ### A force meter in a hand-held lift
 
@@ -931,7 +990,7 @@ KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
 ::::::
 :::::::
 
-**See also:** [Michael Freeman's elevator interactive](https://afreeparticle.com/elevator.html).
+**See also:** [@freeman_elevator].
 
 ### The monkey and the coconut
 
@@ -983,7 +1042,7 @@ KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star
 ::::::
 :::::::
 
-**Idea from:** @sutton1938, demonstration M-113.
+**Idea from:** [@sutton1938, demonstration M-113].
 
 ### Burning the thread
 
@@ -1041,7 +1100,7 @@ KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star
 ::::::
 :::::::
 
-**Idea from:** @sutton1938, demonstration M-114.
+**Idea from:** [@sutton1938, demonstration M-114].
 
 ### Pushing off on swings
 
@@ -1094,13 +1153,11 @@ KS5: {{< fa star >}} {{< fa star >}}
 ::::::
 :::::::
 
-**Idea from:** @sutton1938, demonstration M-120.
+**Idea from:** [@sutton1938, demonstration M-120].
 
 ## 1st law & 3rd law pairs.
 
 Students often muddle up the first and third laws. The first law is about the forces on *one* object: if they add up to zero, its motion doesn't change. The third law is about *two* objects: the force A exerts on B is equal and opposite to the force B exerts on A. Because the two forces in a third law pair act on different objects, they can never cancel each other out. When you push a wall, the wall pushes back on you just as hard; whether you move depends on all the forces on *you*, including friction from the floor.
-
-**Idea from:** Joe Rowing.
 
 ## Rockets
 
@@ -1110,7 +1167,7 @@ When the fuel burns in the combustion chamber, it makes hot, high-pressure gas: 
 
 But at the back there's a hole, the nozzle, and gas escapes through it. So there are fewer collisions on the nozzle end than on the front wall. The pressure on the front is greater than on the back, and that's the force that pushes the rocket forwards.
 
-**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
+**Adapted from:** [@gibbs1999].
 
 ### Calculating Rocket Velocity with Changing Mass, Gravity, and Air Resistance
 
@@ -1209,15 +1266,13 @@ where $\dot{m}$ is the mass flow rate (fuel used per second).
 
 Because drag depends on $v$, and $\rho$ changes with altitude, we usually solve this **numerically**.
 
-**Idea from:** the ideal rocket equation is Konstantin Tsiolkovsky's, published in 1903; the worked treatment with gravity and drag is by Joe Rowing.
+**Idea from:** the ideal rocket equation is Konstantin Tsiolkovsky's, published in 1903.
 
 ### Water-powered rockets
 
 The best water rockets, luckily for impoverished departments, are plastic fizzy drink bottles with some fins stuck on and a valve.
 
-You can build a launcher cheaply and easily; take a look here:
-
-http://www.uswaterrockets.com/construction\_&\_tutorials/cable_tie_release_mechanism/tutorial.htm
+You can build a launcher cheaply and easily; take a look at [this cable-tie launcher tutorial](http://www.uswaterrockets.com/construction_&_tutorials/cable_tie_release_mechanism/tutorial.htm).
 
 It demonstrates:
 
@@ -1228,7 +1283,7 @@ It demonstrates:
 
 It must be launched outside, and you need to think about where the empty rocket will come down.
 
-**Idea from:** a classic lecture demonstration; see [UW Physics Lecture Demos 1N22.20: Water Rocket](https://phys-office.phys.washington.edu/lectdemo/catalog.aspx?area=1).
+**See also:** [@uw_demos1, 1N22.20: Water Rocket].
 
 ::::::: {.callout-note collapse="true"}
 ## Practical Info:
@@ -1268,7 +1323,7 @@ Stick about a quarter of a tablet to the inside of the lid with Blu-tack. Partly
 
 The temperature, volume and acidity of the water make excellent variables for an open-ended investigation. Use lemon juice or similar for the acid: the students will get splashed!
 
-**Idea from:** NASA, ["3-2-1 POP!"](https://www.nasa.gov/pdf/556922main_Adv-RS_321_Pop.pdf).
+**Idea from:** [@nasa_3_2_1_pop].
 
 ::::::: {.callout-note collapse="true"}
 ## Practical Info:
@@ -1308,12 +1363,12 @@ A model rocket motor fired into a force sensor turns impulse from a line in the 
 
 **What you get.** The thrust curve rises to a sharp spike in the first fraction of a second, then settles to a lower, steady push until the propellant runs out. The area under the curve is the total impulse, which students can compare with the figure printed on the motor's packet (the letter code doubles in impulse with each step, so A is 1.26 to 2.5 N s, B is 2.5 to 5 N s and so on).
 
-![A thrust–time curve for a small model rocket motor. The area under the curve is the impulse.](images/clipboard-1681133638.png)
+![Thrust--time curves for some small model rocket motors. The area under each curve is the impulse. *Appsoft4, CC BY-SA 4.0.*](images/stories/thrust-curves.png){.story-picture .in-text fig-align="center" width="80%"}
 
 **Taking it further.** With the measured curve, students can step a model rocket's flight forward in a spreadsheet, adding gravity and then drag, and predict how high it will go. Dooling's article gives a tidy way to fit an equation to a thrust curve if you want a smooth function to work with [@dooling2007].
 
 
-**Idea from:** Kim Penn and William V. Slaton, "Measuring Model Rocket Engine Thrust Curves", *The Physics Teacher* [@penn2010]. The AAPT turned it into a free lesson plan, ["Rocket Science"](https://www.compadre.org/Precollege/items/detail.cfm?ID=14157).
+**Idea from:** [@penn2010]; [@american_associa_rocket_science, (a free lesson plan from the AAPT)].
 
 ::::::: {.callout-note collapse="true"}
 ## Practical Info:
@@ -1382,7 +1437,7 @@ KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}}
 ::::::
 :::::::
 
-**Idea from:** IOP Spark quick activity *Rocket balloon* ([spark.iop.org/quick](https://spark.iop.org/quick)); part (c) is adapted from Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
+**Idea from:** [@iop_spark_quick, "Rocket balloon"]; [@gibbs1999].
 
 ### Sailing into the wind with a fan
 
@@ -1438,7 +1493,7 @@ KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
 ::::::
 :::::::
 
-**Idea from:** *A Potpourri of Physics Teaching Ideas*, ed. Donna A. Berry (AAPT, 1987), a collection of notes from *The Physics Teacher*.
+**Idea from:** [@berry1987].
 
 ### To stop or not to stop: the amber-light dilemma
 
@@ -1493,7 +1548,7 @@ KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}}
 ::::::
 :::::::
 
-**Idea from:** *A Potpourri of Physics Teaching Ideas*, ed. Donna A. Berry (AAPT, 1987), a collection of notes from *The Physics Teacher*.
+**Idea from:** [@berry1987].
 
 ### Practicum: Where will the cars meet?
 
@@ -1550,7 +1605,7 @@ KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
 ::::::
 :::::::
 
-**Idea from:** George Amann, *Exploring Physics in the Classroom: an AAPT/PTRA Manual* (AAPT, 2005); practicum developed by Val Michaels (suggested).
+**Idea from:** [@amann2005, practicum developed by Val Michaels (suggested)].
 
 ### Practicum: How long between the light gates?
 
@@ -1609,4 +1664,4 @@ KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star
 ::::::
 :::::::
 
-**Idea from:** George Amann, *Exploring Physics in the Classroom: an AAPT/PTRA Manual* (AAPT, 2005); practicum developed by George Amann.
+**Idea from:** [@amann2005, practicum developed by George Amann].

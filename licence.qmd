@@ -8,13 +8,15 @@ You are free to copy, share and adapt any part of it for non-commercial purposes
 
 I would argue that the demonstrations themselves belong to everyone. By their nature they are ideas, passed from teacher to teacher, often for a century or more, and I think of them as being in the public domain. What the licence covers is this book's particular way of writing them up.
 
+The photographs, engravings and other pictures made by other people are the exception. They keep their own licences, which are listed in the Picture credits at the back.
+
 ## Where the demos come from
 
 Many of these demonstrations reached me in several versions, from several sources and teachers. Wherever I could, I have tried to find where each one started, or the earliest example of it I could trace, and credited that. Where my version is adapted from a later custodian of the idea, someone who has developed it or written it up in a way I have drawn on, I have credited them instead. If you know an earlier source, or think a credit is wrong or missing, please tell me and I'll put it right.
 
 ## The use of AI
 
-This is my book: the idea, the theory sections, the choice of what goes in and the final say on every page are mine. I can't afford an editor or a research assistant, and I want the book to stay free, so I've used AI (Claude, made by Anthropic) for some of that work. It has helped me to edit and redraft entries, find demonstrations and trace their sources, draft some of the newer entries, and check for mistakes. The "In plain terms" boxes in the non-specialist edition were drafted by AI, and are marked as such.
+This is my book: the idea, the theory sections, the choice of what goes in and the final say on every page are mine. I can't afford an editor or a research assistant, and I want the book to stay free, so I've used AI (Claude, made by Anthropic) for some of that work. It has helped me to edit and redraft entries, find demonstrations and trace their sources, draft some of the newer entries, and check for mistakes. "The ideas in plain words" sections and the "In plain terms" boxes in the non-specialist edition were drafted by AI, and are marked as such.
 
 I haven't tried every demonstration in here myself, so please test them before you do them in front of a class, and [tell me](https://github.com/jrowing/PhysicsTeachingSourcebook/issues) if something doesn't work as described. Any mistakes that remain are my responsibility.
 

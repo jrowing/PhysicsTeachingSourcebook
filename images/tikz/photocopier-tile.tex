@@ -1,0 +1,8 @@
+\documentclass[tikz,border=6pt]{standalone}
+\usepackage[T1]{fontenc}\usepackage{helvet}\renewcommand{\familydefault}{\sfdefault}
+\input{stickstyle.tex}
+\begin{document}
+\begin{tikzpicture}
+\draw[ln,fill=ptblue!12] (-2.4,2.2) rectangle (2.4,2.6); \foreach \x in {-0.9,-0.6,...,0.95} \node[s,text=ptred] at (\x,2.05) {\(-\)}; \fill[orange!50] (-2.2,0.1) .. controls (-1,0.5) and (1,0.5) .. (2.2,0.1) -- cycle; \draw[ln] (-2.4,0.6) -- (-2.2,0) -- (2.2,0) -- (2.4,0.6); \foreach \x/\y in {-0.8/1.0,-0.5/1.6,-0.1/1.2,0.2/1.75,0.5/1.1,0.75/1.6,-0.65/1.85,-0.2/1.85,0.6/1.86} \fill[orange!80!black] (\x,\y) circle (0.06); \draw[motion] (-1.4,0.7) -- (-1.4,1.7); \node[s,anchor=west] at (2.55,2.4) {polythene tile, charged only\\where the letter was rubbed}; \node[s,anchor=west] at (2.55,0.4) {semolina};
+\end{tikzpicture}
+\end{document}

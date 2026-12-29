@@ -1,0 +1,10 @@
+\documentclass[tikz,border=6pt]{standalone}
+\usepackage[T1]{fontenc}\usepackage{helvet}\renewcommand{\familydefault}{\sfdefault}
+\input{stickstyle.tex}
+\begin{document}
+\begin{tikzpicture}
+\draw[ln,fill=orange!30] (0,0) circle (1.6); \draw[ln,fill=ptgrey!60] (0,0) circle (0.25); \draw[ln,fill=ptblue!35,opacity=0.85] (-0.6,0.75) rectangle (0.6,1.95); \node[s] at (0,1.35) {magnet}; 
+\draw[motion] (200:2.0) arc[start angle=200,end angle=150,radius=2.0]; \draw[force] (0.4,2.15) -- (-0.9,2.15); \node[s,anchor=west] at (0.5,2.15) {braking force};
+\draw[ln] (0.25,0) -- (0.25,-2.4); \draw[ln,fill=ptgrey!60] (-0.05,-2.9) rectangle (0.55,-2.4); \draw[motion] (0.95,-2.3) -- (0.95,-3.1); \node[s,anchor=west] at (1.1,-2.7) {falls at a steady speed}; \node[s,anchor=west] at (1.7,0) {aluminium disc};
+\end{tikzpicture}
+\end{document}

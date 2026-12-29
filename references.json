@@ -1719,16 +1719,6 @@
   "id": "johnson1977",
   "type": "book",
   "title": "Space Settlements: A Design Study",
-  "author": [
-   {
-    "family": "Johnson",
-    "given": "Richard D."
-   },
-   {
-    "family": "Holbrow",
-    "given": "Charles (eds.)"
-   }
-  ],
   "issued": {
    "date-parts": [
     [
@@ -1736,7 +1726,17 @@
     ]
    ]
   },
-  "publisher": "NASA SP-413"
+  "publisher": "NASA SP-413",
+  "editor": [
+   {
+    "family": "Johnson",
+    "given": "Richard D."
+   },
+   {
+    "family": "Holbrow",
+    "given": "Charles"
+   }
+  ]
  },
  {
   "id": "jonnes2003",
@@ -5204,5 +5204,4736 @@
     ]
    ]
   }
+ },
+ {
+  "id": "gibbs1999",
+  "type": "book",
+  "title": "The Resourceful Physics Teacher",
+  "author": [
+   {
+    "family": "Gibbs",
+    "given": "Keith"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     1999
+    ]
+   ]
+  },
+  "publisher": "Institute of Physics Publishing"
+ },
+ {
+  "id": "berry1987",
+  "type": "book",
+  "title": "A Potpourri of Physics Teaching Ideas",
+  "editor": [
+   {
+    "family": "Berry",
+    "given": "Donna A."
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     1987
+    ]
+   ]
+  },
+  "publisher": "American Association of Physics Teachers"
+ },
+ {
+  "id": "henly2006",
+  "type": "book",
+  "title": "Physics Ideas and Experiments",
+  "editor": [
+   {
+    "family": "Henly",
+    "given": "Randal"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2006
+    ]
+   ]
+  },
+  "publisher": "Association for Science Education"
+ },
+ {
+  "id": "amann2005",
+  "type": "book",
+  "title": "Exploring Physics in the Classroom: an AAPT/PTRA Manual",
+  "author": [
+   {
+    "family": "Amann",
+    "given": "George"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2005
+    ]
+   ]
+  },
+  "publisher": "American Association of Physics Teachers"
+ },
+ {
+  "id": "vandenberg2025",
+  "type": "book",
+  "title": "Two Hundred \"Two Minute\" Physics Demonstrations and Visualizations with Common Objects",
+  "author": [
+   {
+    "family": "van den Berg",
+    "given": "Ed"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2025
+    ]
+   ]
+  }
+ },
+ {
+  "id": "nuffield_guidei",
+  "type": "book",
+  "title": "Nuffield Physics: Guide to Experiments I",
+  "author": [
+   {
+    "literal": "Nuffield Foundation"
+   }
+  ]
+ },
+ {
+  "id": "nuffield_guideii",
+  "type": "book",
+  "title": "Nuffield Physics: Guide to Experiments II",
+  "author": [
+   {
+    "literal": "Nuffield Foundation"
+   }
+  ]
+ },
+ {
+  "id": "nuffield_guideiii",
+  "type": "book",
+  "title": "Nuffield Physics: Guide to Experiments III",
+  "author": [
+   {
+    "literal": "Nuffield Foundation"
+   }
+  ]
+ },
+ {
+  "id": "nuffield_guideiv",
+  "type": "book",
+  "title": "Nuffield Physics: Guide to Experiments IV",
+  "author": [
+   {
+    "literal": "Nuffield Foundation"
+   }
+  ]
+ },
+ {
+  "id": "nuffield_guidev",
+  "type": "book",
+  "title": "Nuffield Physics: Guide to Experiments V",
+  "author": [
+   {
+    "literal": "Nuffield Foundation"
+   }
+  ]
+ },
+ {
+  "id": "nuffield_unit7",
+  "type": "book",
+  "title": "Physics Teachers' Guide, Unit 7: Magnetic Fields",
+  "author": [
+   {
+    "literal": "Nuffield Advanced Science"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     1971
+    ]
+   ]
+  },
+  "publisher": "Penguin"
+ },
+ {
+  "id": "obrien2010",
+  "type": "book",
+  "title": "Brain-Powered Science: Teaching and Learning With Discrepant Events",
+  "author": [
+   {
+    "family": "O'Brien",
+    "given": "Thomas"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2010
+    ]
+   ]
+  },
+  "publisher": "NSTA Press"
+ },
+ {
+  "id": "ehrlich1990",
+  "type": "book",
+  "title": "Turning the World Inside Out",
+  "author": [
+   {
+    "family": "Ehrlich",
+    "given": "Robert"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     1990
+    ]
+   ]
+  },
+  "publisher": "Princeton University Press"
+ },
+ {
+  "id": "siddons_experiments",
+  "type": "book",
+  "title": "Experiments in Physics",
+  "author": [
+   {
+    "family": "Siddons",
+    "given": "Colin"
+   }
+  ]
+ },
+ {
+  "id": "boys1890",
+  "type": "book",
+  "title": "Soap Bubbles",
+  "author": [
+   {
+    "family": "Boys",
+    "given": "C. V."
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     1890
+    ]
+   ]
+  }
+ },
+ {
+  "id": "vivian_experiments",
+  "type": "book",
+  "title": "Science Experiments and Amusements for Children",
+  "author": [
+   {
+    "family": "Vivian",
+    "given": "Charles"
+   }
+  ]
+ },
+ {
+  "id": "ivanov2007",
+  "type": "article-journal",
+  "title": "A Magnet Rolling in the Earth's Magnetic Field",
+  "author": [
+   {
+    "family": "Ivanov",
+    "given": "D. T."
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2007
+    ]
+   ]
+  },
+  "container-title": "The Physics Teacher",
+  "volume": "45",
+  "page": "522"
+ },
+ {
+  "id": "dixon1966",
+  "type": "article-journal",
+  "title": "A Penny for your Thoughts",
+  "author": [
+   {
+    "family": "Dixon",
+    "given": "J."
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     1966
+    ]
+   ]
+  },
+  "container-title": "The Physics Teacher",
+  "volume": "4",
+  "page": "38"
+ },
+ {
+  "id": "dejesus2018",
+  "type": "article-journal",
+  "title": "A Simple Experiment to Determine the Moments of Inertia of the Fidget Spinner by Video Analysis",
+  "author": [
+   {
+    "family": "de Jesus",
+    "given": "V. L. B."
+   },
+   {
+    "family": "Sasaki",
+    "given": "D. G. G."
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2018
+    ]
+   ]
+  },
+  "container-title": "The Physics Teacher",
+  "issue": "9",
+  "volume": "56",
+  "page": "639-642"
+ },
+ {
+  "id": "collins2001",
+  "type": "article-journal",
+  "title": "A Three-Dimensional Passive-Dynamic Walking Robot with Two Legs and Knees",
+  "author": [
+   {
+    "family": "Collins",
+    "given": "Steven"
+   },
+   {
+    "family": "Wisse",
+    "given": "Martijn"
+   },
+   {
+    "family": "Ruina",
+    "given": "Andy"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2001
+    ]
+   ]
+  },
+  "container-title": "International Journal of Robotics Research",
+  "issue": "7",
+  "DOI": "10.1177/02783640122067561",
+  "volume": "20",
+  "page": "607-615"
+ },
+ {
+  "id": "michaelis2021",
+  "type": "article-journal",
+  "title": "A variety of Levitrons: a review",
+  "author": [
+   {
+    "family": "Michaelis",
+    "given": "Max"
+   },
+   {
+    "family": "Bingham",
+    "given": "Bob"
+   },
+   {
+    "family": "Charlton",
+    "given": "Mike"
+   },
+   {
+    "family": "Isaac",
+    "given": "C. Aled"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2021
+    ]
+   ]
+  },
+  "container-title": "European Journal of Physics",
+  "DOI": "10.1088/1361-6404/abbc2c",
+  "volume": "42",
+  "page": "015001"
+ },
+ {
+  "id": "graetzer1963",
+  "type": "article-journal",
+  "title": "Behavior of a Helium Balloon in a Car",
+  "author": [
+   {
+    "family": "Graetzer",
+    "given": "H. G."
+   },
+   {
+    "family": "Williams",
+    "given": "P. W."
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     1963
+    ]
+   ]
+  },
+  "container-title": "American Journal of Physics",
+  "volume": "31",
+  "page": "302"
+ },
+ {
+  "id": "balta2020",
+  "type": "article-journal",
+  "title": "Breaking a rod: combining impulse and inertia",
+  "author": [
+   {
+    "family": "Balta",
+    "given": "Nuri"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2020
+    ]
+   ]
+  },
+  "container-title": "School Science Review",
+  "issue": "377",
+  "URL": "https://ase.org.uk/system/files/SSR_June_2020_056-057_Balta.pdf",
+  "volume": "101",
+  "page": "56"
+ },
+ {
+  "id": "shepard1964",
+  "type": "article-journal",
+  "title": "Circularity in Judgments of Relative Pitch",
+  "author": [
+   {
+    "family": "Shepard",
+    "given": "Roger"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     1964
+    ]
+   ]
+  },
+  "container-title": "Journal of the Acoustical Society of America",
+  "volume": "36",
+  "page": "2346"
+ },
+ {
+  "id": "edge1999",
+  "type": "article-journal",
+  "title": "Curious Celts and Riotous Rattlebacks",
+  "author": [
+   {
+    "family": "Edge",
+    "given": "Ronald D."
+   },
+   {
+    "family": "Childers",
+    "given": "Richard"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     1999
+    ]
+   ]
+  },
+  "container-title": "The Physics Teacher",
+  "volume": "37",
+  "page": "80"
+ },
+ {
+  "id": "crane1991",
+  "type": "article-journal",
+  "title": "How Things Work: The Rattleback Revisited",
+  "author": [
+   {
+    "family": "Crane",
+    "given": "H. Richard"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     1991
+    ]
+   ]
+  },
+  "container-title": "The Physics Teacher",
+  "volume": "29",
+  "page": "278-279"
+ },
+ {
+  "id": "crane1997",
+  "type": "article-journal",
+  "title": "The Pop-Pop Boat",
+  "author": [
+   {
+    "family": "Crane",
+    "given": "H. Richard"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     1997
+    ]
+   ]
+  },
+  "container-title": "The Physics Teacher",
+  "volume": "35",
+  "page": "176-177"
+ },
+ {
+  "id": "mccloskey1980",
+  "type": "article-journal",
+  "title": "Curvilinear Motion in the Absence of External Forces",
+  "author": [
+   {
+    "family": "McCloskey",
+    "given": "Michael"
+   },
+   {
+    "family": "Caramazza",
+    "given": "Alfonso"
+   },
+   {
+    "family": "Green",
+    "given": "Bert"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     1980
+    ]
+   ]
+  },
+  "container-title": "Science",
+  "volume": "210",
+  "page": "1139"
+ },
+ {
+  "id": "barnes1981",
+  "type": "article-journal",
+  "title": "Demonstration Curved Trajectories of a Spinning Ball",
+  "author": [
+   {
+    "family": "Barnes",
+    "given": "George"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     1981
+    ]
+   ]
+  },
+  "container-title": "The Physics Teacher",
+  "volume": "19",
+  "page": "403"
+ },
+ {
+  "id": "timkova2017",
+  "type": "article-journal",
+  "title": "How Magnus Bends the Flying Ball – Experimenting and Modeling",
+  "author": [
+   {
+    "family": "Timková",
+    "given": "V."
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2017
+    ]
+   ]
+  },
+  "container-title": "The Physics Teacher",
+  "volume": "55",
+  "page": "112"
+ },
+ {
+  "id": "moffatt2000",
+  "type": "article-journal",
+  "title": "Euler's disk and its finite-time singularity",
+  "author": [
+   {
+    "family": "Moffatt",
+    "given": "H. K."
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2000
+    ]
+   ]
+  },
+  "container-title": "Nature",
+  "DOI": "10.1038/35009017",
+  "volume": "404",
+  "page": "833-834"
+ },
+ {
+  "id": "moffatt2002",
+  "type": "article-journal",
+  "title": "Spinning eggs: a paradox resolved",
+  "author": [
+   {
+    "family": "Moffatt",
+    "given": "H. K."
+   },
+   {
+    "family": "Shimomura",
+    "given": "Y."
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2002
+    ]
+   ]
+  },
+  "container-title": "Nature",
+  "volume": "416",
+  "page": "385"
+ },
+ {
+  "id": "gallitto2025",
+  "type": "article-journal",
+  "title": "Exploring rotations by a modified fidget spinner and a smartphone",
+  "author": [
+   {
+    "family": "Gallitto",
+    "given": "Aurelio Agliolo"
+   },
+   {
+    "family": "Carotenuto",
+    "given": "Maria Rosalia"
+   },
+   {
+    "family": "Termini",
+    "given": "Giulia"
+   },
+   {
+    "family": "Battaglia",
+    "given": "Onofrio Rosario"
+   },
+   {
+    "family": "Fazio",
+    "given": "Claudio"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2025
+    ]
+   ]
+  },
+  "container-title": "Physics Education",
+  "URL": "https://iris.unipa.it/bitstream/10447/675807/3/AglioloGallitto_2025_Phys._Educ._60_035004.pdf",
+  "volume": "60",
+  "page": "035004"
+ },
+ {
+  "id": "featonby2017",
+  "type": "article-journal",
+  "title": "Fantastic feats",
+  "author": [
+   {
+    "family": "Featonby",
+    "given": "David"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2017
+    ]
+   ]
+  },
+  "container-title": "Science in School",
+  "URL": "https://scienceinschool.web.cern.ch/article/2017/fantastic-feats",
+  "volume": "39"
+ },
+ {
+  "id": "featonby2018",
+  "type": "article-journal",
+  "title": "Further fantastic feats: falling and bouncing",
+  "author": [
+   {
+    "family": "Featonby",
+    "given": "David"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2018
+    ]
+   ]
+  },
+  "container-title": "Science in School",
+  "URL": "https://scienceinschool.org/?p=209515",
+  "volume": "43"
+ },
+ {
+  "id": "featonby2019",
+  "type": "article-journal",
+  "title": "Fantastic feats: magic with money",
+  "author": [
+   {
+    "family": "Featonby",
+    "given": "David"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2019
+    ]
+   ]
+  },
+  "container-title": "Science in School",
+  "URL": "https://scienceinschool.org/?p=223192",
+  "volume": "47"
+ },
+ {
+  "id": "featonby2021",
+  "type": "article-journal",
+  "title": "Fantastic feats: experimenting with water",
+  "author": [
+   {
+    "family": "Featonby",
+    "given": "David"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2021
+    ]
+   ]
+  },
+  "container-title": "Science in School",
+  "URL": "https://scienceinschool.org/article/2021/fantastic-feats-experimenting-water/"
+ },
+ {
+  "id": "featonby2015",
+  "type": "article-journal",
+  "title": "Paper clip mystery",
+  "author": [
+   {
+    "family": "Featonby",
+    "given": "David"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2015
+    ]
+   ]
+  },
+  "container-title": "Physics Education",
+  "volume": "50",
+  "page": "641, 767"
+ },
+ {
+  "id": "featonby2016",
+  "type": "article-journal",
+  "title": "Ice cubes on drinks cans",
+  "author": [
+   {
+    "family": "Featonby",
+    "given": "David"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2016
+    ]
+   ]
+  },
+  "container-title": "Physics Education",
+  "URL": "https://iopscience.iop.org/article/10.1088/0031-9120/51/5/057001/pdf",
+  "volume": "51",
+  "page": "057001"
+ },
+ {
+  "id": "dewaele2016",
+  "type": "article-journal",
+  "title": "Fascinating Optics in a Glass of Water",
+  "author": [
+   {
+    "family": "de Waele",
+    "given": "A. T. A. M."
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2016
+    ]
+   ]
+  },
+  "container-title": "Europhysics News",
+  "issue": "2",
+  "URL": "https://www.europhysicsnews.org/articles/epn/pdf/2016/02/epn2016472p29.pdf",
+  "volume": "47",
+  "page": "28-30"
+ },
+ {
+  "id": "toepker1986",
+  "type": "article-journal",
+  "title": "Floaters and Sinkers",
+  "author": [
+   {
+    "family": "Toepker",
+    "given": "Terrence P."
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     1986
+    ]
+   ]
+  },
+  "container-title": "The Physics Teacher",
+  "volume": "24",
+  "page": "164"
+ },
+ {
+  "id": "eich1968",
+  "type": "article-journal",
+  "title": "Inertia Demonstration",
+  "author": [
+   {
+    "family": "Eich",
+    "given": "A. M."
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     1968
+    ]
+   ]
+  },
+  "container-title": "The Physics Teacher",
+  "volume": "6",
+  "page": "477"
+ },
+ {
+  "id": "garwin1969",
+  "type": "article-journal",
+  "title": "Kinematics of an Ultraelastic Rough Ball",
+  "author": [
+   {
+    "family": "Garwin",
+    "given": "R. L."
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     1969
+    ]
+   ]
+  },
+  "container-title": "American Journal of Physics",
+  "volume": "37",
+  "page": "88"
+ },
+ {
+  "id": "spagnolie2024",
+  "type": "article-journal",
+  "title": "Levitation and dynamics of bodies in supersaturated fluids",
+  "author": [
+   {
+    "family": "Spagnolie",
+    "given": "Saverio E."
+   },
+   {
+    "family": "Christianson",
+    "given": "Samuel"
+   },
+   {
+    "family": "Grote",
+    "given": "Carsen"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2024
+    ]
+   ]
+  },
+  "container-title": "Nature Communications",
+  "DOI": "10.1038/s41467-024-47672-z",
+  "volume": "15"
+ },
+ {
+  "id": "cross2012",
+  "type": "article-journal",
+  "title": "Modeling a falling slinky",
+  "author": [
+   {
+    "family": "Cross",
+    "given": "R. C."
+   },
+   {
+    "family": "Wheatland",
+    "given": "M. S."
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2012
+    ]
+   ]
+  },
+  "container-title": "American Journal of Physics",
+  "volume": "80",
+  "page": "1051"
+ },
+ {
+  "id": "watson1987",
+  "type": "article-journal",
+  "title": "Physics Toy Chest",
+  "author": [
+   {
+    "family": "Watson",
+    "given": "James",
+    "suffix": "Jr."
+   },
+   {
+    "family": "Watson",
+    "given": "Nancy T."
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     1987
+    ]
+   ]
+  },
+  "container-title": "The Physics Teacher",
+  "volume": "25",
+  "page": "564"
+ },
+ {
+  "id": "gardner1994",
+  "type": "article-journal",
+  "title": "Physics Trick of the Month: A Mirror Paradox",
+  "author": [
+   {
+    "family": "Gardner",
+    "given": "Martin"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     1994
+    ]
+   ]
+  },
+  "container-title": "The Physics Teacher",
+  "volume": "32",
+  "page": "404"
+ },
+ {
+  "id": "griffin1980",
+  "type": "article-journal",
+  "title": "Physics challenges",
+  "author": [
+   {
+    "family": "Griffin",
+    "given": "C. Frank"
+   },
+   {
+    "family": "Henriksen",
+    "given": "Peter N."
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     1980
+    ]
+   ]
+  },
+  "container-title": "The Physics Teacher",
+  "volume": "18",
+  "page": "135"
+ },
+ {
+  "id": "finnie1963",
+  "type": "article-journal",
+  "title": "Physics in a Toy Boat",
+  "author": [
+   {
+    "family": "Finnie",
+    "given": "I."
+   },
+   {
+    "family": "Curl",
+    "given": "R. L."
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     1963
+    ]
+   ]
+  },
+  "container-title": "American Journal of Physics",
+  "issue": "4",
+  "URL": "https://hdl.handle.net/2027.42/62484",
+  "volume": "31",
+  "page": "289-293"
+ },
+ {
+  "id": "rodriguez2014",
+  "type": "article-journal",
+  "title": "Physics of beer tapping",
+  "author": [
+   {
+    "family": "Rodríguez-Rodríguez",
+    "given": "Javier"
+   },
+   {
+    "family": "Casado-Chacón",
+    "given": "Almudena"
+   },
+   {
+    "family": "Fuster",
+    "given": "Daniel"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2014
+    ]
+   ]
+  },
+  "container-title": "Physical Review Letters",
+  "volume": "113",
+  "page": "214501"
+ },
+ {
+  "id": "riveros2012",
+  "type": "article-journal",
+  "title": "Popular Explanations of Physical Phenomena",
+  "author": [
+   {
+    "family": "Riveros",
+    "given": "Héctor G."
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2012
+    ]
+   ]
+  },
+  "container-title": "European Journal of Physics Education",
+  "issue": "2",
+  "URL": "https://files.eric.ed.gov/fulltext/EJ1052002.pdf",
+  "volume": "3",
+  "page": "52"
+ },
+ {
+  "id": "lincoln2025",
+  "type": "article-journal",
+  "title": "Reversing the Fun Fly Stick",
+  "author": [
+   {
+    "family": "Lincoln",
+    "given": "James"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2025
+    ]
+   ]
+  },
+  "container-title": "The Physics Teacher",
+  "volume": "63",
+  "page": "516"
+ },
+ {
+  "id": "hutzler2004",
+  "type": "article-journal",
+  "title": "Rocking Newton's cradle",
+  "author": [
+   {
+    "family": "Hutzler",
+    "given": "Stefan"
+   },
+   {
+    "family": "Delaney",
+    "given": "Gary"
+   },
+   {
+    "family": "Weaire",
+    "given": "Denis"
+   },
+   {
+    "family": "MacLeod",
+    "given": "Finn"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2004
+    ]
+   ]
+  },
+  "container-title": "American Journal of Physics",
+  "volume": "72",
+  "page": "1508"
+ },
+ {
+  "id": "huggins2011",
+  "type": "article-journal",
+  "title": "Smoke Ring Physics",
+  "author": [
+   {
+    "family": "Huggins",
+    "given": "Elisha"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2011
+    ]
+   ]
+  },
+  "container-title": "The Physics Teacher",
+  "volume": "49",
+  "page": "488"
+ },
+ {
+  "id": "simon1997",
+  "type": "article-journal",
+  "title": "Spin stabilized magnetic levitation",
+  "author": [
+   {
+    "family": "Simon",
+    "given": "Martin D."
+   },
+   {
+    "family": "Heflinger",
+    "given": "Lee O."
+   },
+   {
+    "family": "Ridgway",
+    "given": "S. L."
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     1997
+    ]
+   ]
+  },
+  "container-title": "American Journal of Physics",
+  "volume": "65",
+  "page": "286-292"
+ },
+ {
+  "id": "dufresne2001",
+  "type": "article-journal",
+  "title": "Springbok: The Physics of Jumping",
+  "author": [
+   {
+    "family": "Dufresne",
+    "given": "Robert J."
+   },
+   {
+    "family": "Gerace",
+    "given": "William J."
+   },
+   {
+    "family": "Leonard",
+    "given": "William J."
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2001
+    ]
+   ]
+  },
+  "container-title": "The Physics Teacher",
+  "URL": "https://www.srri.umass.edu/sites/srri/files/dufresne-2001spj/index.pdf",
+  "volume": "39",
+  "page": "109-115"
+ },
+ {
+  "id": "tolar1988",
+  "type": "article-journal",
+  "title": "Surface Tension",
+  "author": [
+   {
+    "family": "Tolar",
+    "given": "Billy"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     1988
+    ]
+   ]
+  },
+  "container-title": "The Physics Teacher",
+  "volume": "26",
+  "page": "586"
+ },
+ {
+  "id": "laufer1951",
+  "type": "article-journal",
+  "title": "The Orientation of Paramagnetic and Diamagnetic Rods in Magnetic Fields",
+  "author": [
+   {
+    "family": "Laufer",
+    "given": "Arthur R."
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     1951
+    ]
+   ]
+  },
+  "container-title": "American Journal of Physics",
+  "volume": "19",
+  "page": "275"
+ },
+ {
+  "id": "jackson2006",
+  "type": "article-journal",
+  "title": "Dancing paperclips and the geometric influence on magnetization: A surprising result",
+  "author": [
+   {
+    "family": "Jackson",
+    "given": "David P."
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2006
+    ]
+   ]
+  },
+  "container-title": "American Journal of Physics",
+  "issue": "4",
+  "URL": "https://www.dickinson.edu/download/downloads/id/42/dancingpaperclip",
+  "volume": "74",
+  "page": "272-279"
+ },
+ {
+  "id": "schlichting2010",
+  "type": "article-journal",
+  "title": "The buzzer - a novel physical perspective on a classical toy",
+  "author": [
+   {
+    "family": "Schlichting",
+    "given": "H. Joachim"
+   },
+   {
+    "family": "Suhr",
+    "given": "Wilfried"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2010
+    ]
+   ]
+  },
+  "container-title": "European Journal of Physics",
+  "issue": "3",
+  "volume": "31",
+  "page": "501-510"
+ },
+ {
+  "id": "christian2018",
+  "type": "article-journal",
+  "title": "The magnetic pendulum: a tabletop demonstration of chaos",
+  "author": [
+   {
+    "family": "Christian",
+    "given": "James"
+   },
+   {
+    "family": "Middleton-Spencer",
+    "given": "Holly"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2018
+    ]
+   ]
+  },
+  "container-title": "Chalkdust",
+  "URL": "https://chalkdustmagazine.com/features/the-magnetic-pendulum/"
+ },
+ {
+  "id": "pereira2023",
+  "type": "article-journal",
+  "title": "The physics of dancing peanuts in beer",
+  "author": [
+   {
+    "family": "Pereira",
+    "given": "Luiz"
+   },
+   {
+    "family": "Wadsworth",
+    "given": "Fabian B."
+   },
+   {
+    "family": "Vasseur",
+    "given": "Jérémie"
+   },
+   {
+    "family": "Schmid",
+    "given": "Markus"
+   },
+   {
+    "family": "Thivet",
+    "given": "Simon"
+   },
+   {
+    "family": "Nuernberg",
+    "given": "Rafael B."
+   },
+   {
+    "family": "Dingwell",
+    "given": "Donald B."
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2023
+    ]
+   ]
+  },
+  "container-title": "Royal Society Open Science",
+  "issue": "6",
+  "DOI": "10.1098/rsos.230376",
+  "volume": "10",
+  "page": "230376"
+ },
+ {
+  "id": "merritt1978",
+  "type": "article-journal",
+  "title": "The pressure curve for a rubber balloon",
+  "author": [
+   {
+    "family": "Merritt",
+    "given": "David"
+   },
+   {
+    "family": "Weinhaus",
+    "given": "Fred"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     1978
+    ]
+   ]
+  },
+  "container-title": "American Journal of Physics",
+  "volume": "46",
+  "page": "976"
+ },
+ {
+  "id": "raghubir1999",
+  "type": "article-journal",
+  "title": "Vital Dimensions in Volume Perception: Can the Eye Fool the Stomach?",
+  "author": [
+   {
+    "family": "Raghubir",
+    "given": "Priya"
+   },
+   {
+    "family": "Krishna",
+    "given": "Aradhna"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     1999
+    ]
+   ]
+  },
+  "container-title": "Journal of Marketing Research",
+  "volume": "36",
+  "page": "313"
+ },
+ {
+  "id": "perez1977",
+  "type": "article-journal",
+  "title": "The tablecloth pull",
+  "author": [
+   {
+    "family": "Perez",
+    "given": "Joseph"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     1977
+    ]
+   ]
+  },
+  "container-title": "The Physics Teacher",
+  "DOI": "10.1119/1.2339614",
+  "volume": "15",
+  "page": "242"
+ },
+ {
+  "id": "hudson1985",
+  "type": "article-journal",
+  "title": "There's more to it than inertia",
+  "author": [
+   {
+    "family": "Hudson",
+    "given": "H. T."
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     1985
+    ]
+   ]
+  },
+  "container-title": "The Physics Teacher",
+  "issue": "3",
+  "DOI": "10.1119/1.2341758",
+  "volume": "23",
+  "page": "163"
+ },
+ {
+  "id": "haberschaim1991",
+  "type": "article-journal",
+  "title": "There's more to it than friction",
+  "author": [
+   {
+    "family": "Haber-Schaim",
+    "given": "Uri"
+   },
+   {
+    "family": "Dodge",
+    "given": "John H."
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     1991
+    ]
+   ]
+  },
+  "container-title": "The Physics Teacher",
+  "issue": "1",
+  "DOI": "10.1119/1.2958298",
+  "volume": "29",
+  "page": "56-57"
+ },
+ {
+  "id": "featonby2014",
+  "type": "report",
+  "title": "What happens next...? Some ideas and some answers",
+  "author": [
+   {
+    "family": "Featonby",
+    "given": "David"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2014
+    ]
+   ]
+  },
+  "URL": "https://www.fisme.science.uu.nl/woudschotennatuurkunde/verslagen/Vrsl2014/werkgroepen/wg_20/wnd_2014_verslag_wg%2020%20verslag%20Featonby.pdf",
+  "publisher": "Woudschoten physics conference"
+ },
+ {
+  "id": "featonby_money",
+  "type": "book",
+  "title": "Money Matters: Simple Science Experiments",
+  "author": [
+   {
+    "family": "Featonby",
+    "given": "David"
+   },
+   {
+    "family": "Oliveira",
+    "given": "Rute"
+   }
+  ],
+  "URL": "https://www.science-on-stage.eu/material/money-matters-simple-science-experiments",
+  "publisher": "Science on Stage"
+ },
+ {
+  "id": "allan_magic",
+  "type": "book",
+  "title": "The Science Behind Magic",
+  "author": [
+   {
+    "family": "Allan",
+    "given": "Adrian"
+   },
+   {
+    "family": "Featonby",
+    "given": "David"
+   }
+  ],
+  "URL": "https://www.science-on-stage.eu/sites/sons-eu/files/material/the-science-behind-magic.pdf",
+  "publisher": "Science on Stage"
+ },
+ {
+  "id": "freeman_elevator",
+  "type": "webpage",
+  "title": "Elevator interactive",
+  "author": [
+   {
+    "family": "Freeman",
+    "given": "Michael"
+   }
+  ],
+  "URL": "https://afreeparticle.com/elevator.html"
+ },
+ {
+  "id": "shaha_can",
+  "type": "webpage",
+  "title": "The magical balancing can",
+  "author": [
+   {
+    "family": "Shaha",
+    "given": "Alom"
+   }
+  ],
+  "URL": "https://alomshaha.com/portfolio/magical-balancing-can/"
+ },
+ {
+  "id": "magicclassroom_matchbox",
+  "type": "webpage",
+  "title": "Matchbox Drop Puzzle",
+  "author": [
+   {
+    "literal": "A Magic Classroom"
+   }
+  ],
+  "URL": "https://amagicclassroom.com/uploads/3/4/5/2/34528828/matchbox_drop_puz.pdf"
+ },
+ {
+  "id": "jenkins_sprinkler",
+  "type": "webpage",
+  "title": "Sprinkler Head Revisited: Momentum, Forces, and Flows in Machian Propulsion",
+  "author": [
+   {
+    "family": "Jenkins",
+    "given": "Alejandro"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2011
+    ]
+   ]
+  },
+  "URL": "https://arxiv.org/abs/0908.3190"
+ },
+ {
+  "id": "meng2015",
+  "type": "webpage",
+  "title": "The 'coin-through-the-rubber' trick: an elastically stabilized invagination",
+  "author": [
+   {
+    "family": "Meng",
+    "given": "Fanlong"
+   },
+   {
+    "family": "Doi",
+    "given": "Masao"
+   },
+   {
+    "family": "Ouyang",
+    "given": "Zhongcan"
+   },
+   {
+    "family": "Zheng",
+    "given": "Xiaoyu"
+   },
+   {
+    "family": "Palffy-Muhoray",
+    "given": "Peter"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2015
+    ]
+   ]
+  },
+  "URL": "https://arxiv.org/abs/1509.06232"
+ },
+ {
+  "id": "arxiv_coins",
+  "type": "webpage",
+  "title": "Student project: Of spinning coins and merging black holes",
+  "author": [
+   {
+    "literal": "arXiv:1611.00070"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2016
+    ]
+   ]
+  },
+  "URL": "https://arxiv.org/abs/1611.00070"
+ },
+ {
+  "id": "lenz2025",
+  "type": "webpage",
+  "title": "The Cable to the Moon",
+  "author": [
+   {
+    "family": "Lenz",
+    "given": "Michael"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2025
+    ]
+   ]
+  },
+  "URL": "https://arxiv.org/abs/2501.03896"
+ },
+ {
+  "id": "grundhauser2015",
+  "type": "webpage",
+  "title": "How to Achieve Greatness With 9 Classic Bar Tricks",
+  "author": [
+   {
+    "family": "Grundhauser",
+    "given": "Eric"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2015
+    ]
+   ]
+  },
+  "URL": "https://atlasobscura.com/articles/how-to-achieve-greatness-with-9-classic-bar-tricks",
+  "container-title": "Atlas Obscura"
+ },
+ {
+  "id": "main2014",
+  "type": "webpage",
+  "title": "5 Bar Tricks You Can Do With Science",
+  "author": [
+   {
+    "family": "Main",
+    "given": "Douglas"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2014
+    ]
+   ]
+  },
+  "URL": "https://www.popsci.com/article/science/5-bar-tricks-you-can-do-science/",
+  "container-title": "Popular Science"
+ },
+ {
+  "id": "joyce2002",
+  "type": "webpage",
+  "title": "Hardboiled detectives",
+  "author": [
+   {
+    "family": "Joyce",
+    "given": "Helen"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2002
+    ]
+   ]
+  },
+  "URL": "https://plus.maths.org/content/hardboiled-detectives",
+  "container-title": "Plus"
+ },
+ {
+  "id": "delombard2017",
+  "type": "webpage",
+  "title": "How to Make a Microgravity Drop Tower for Your Classroom",
+  "author": [
+   {
+    "family": "DeLombard",
+    "given": "Richard"
+   },
+   {
+    "family": "Hall",
+    "given": "Nancy"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2017
+    ]
+   ]
+  },
+  "URL": "https://ntrs.nasa.gov/citations/20170005789",
+  "publisher": "NASA"
+ },
+ {
+  "id": "schatz1985",
+  "type": "webpage",
+  "title": "Making a Comet in the Classroom",
+  "author": [
+   {
+    "family": "Schatz",
+    "given": "Dennis"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     1985
+    ]
+   ]
+  },
+  "URL": "https://skycenter.arizona.edu/sites/default/files/E2_Make_Comet_Classroom.pdf",
+  "publisher": "Pacific Science Center"
+ },
+ {
+  "id": "kulyan2001",
+  "type": "webpage",
+  "title": "Sinking Ice",
+  "author": [
+   {
+    "family": "Kulyan",
+    "given": "Guinevere"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2001
+    ]
+   ]
+  },
+  "URL": "https://unco.edu/nhs/science/pdf/demos/2001_CSC.PDF",
+  "publisher": "University of Northern Colorado"
+ },
+ {
+  "id": "munroe_yoda",
+  "type": "webpage",
+  "title": "What If? no. 3: Yoda",
+  "author": [
+   {
+    "family": "Munroe",
+    "given": "Randall"
+   }
+  ],
+  "URL": "https://what-if.xkcd.com/3/"
+ },
+ {
+  "id": "pozderac2016",
+  "type": "webpage",
+  "title": "Gone With the Wind: An Investigation into the Flight Dynamics of Discs",
+  "author": [
+   {
+    "family": "Pozderac",
+    "given": "Preston"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2016
+    ]
+   ]
+  },
+  "URL": "https://physics.wooster.edu/wp-content/uploads/2021/08/Junior-IS-Thesis-Web_2016_Pozderac.pdf",
+  "publisher": "College of Wooster"
+ },
+ {
+  "id": "heaton_enf",
+  "type": "webpage",
+  "title": "Electrical network frequency analysis",
+  "author": [
+   {
+    "family": "Heaton",
+    "given": "Robert"
+   }
+  ],
+  "URL": "https://robertheaton.com/enf/"
+ },
+ {
+  "id": "cossette_beespi",
+  "type": "webpage",
+  "title": "BeeSpi in the Physics Classroom",
+  "author": [
+   {
+    "family": "Cossette",
+    "given": "Joe"
+   }
+  ],
+  "URL": "https://www.arborsci.com/blogs/cool/beespi-in-the-physics-classroom",
+  "publisher": "Arbor Scientific"
+ },
+ {
+  "id": "cross_billiards",
+  "type": "webpage",
+  "title": "Billiard ball collisions",
+  "author": [
+   {
+    "family": "Cross",
+    "given": "Rod"
+   }
+  ],
+  "URL": "https://www.physics.usyd.edu.au/~cross/Billiards.htm",
+  "publisher": "University of Sydney"
+ },
+ {
+  "id": "petelin_cbs",
+  "type": "webpage",
+  "title": "Hey Ray: Understanding static equilibrium",
+  "author": [
+   {
+    "family": "Petelin",
+    "given": "Ray"
+   }
+  ],
+  "URL": "https://www.cbsnews.com/pittsburgh/news/hey-ray-understanding-static-equilibrium",
+  "publisher": "CBS Pittsburgh"
+ },
+ {
+  "id": "gibbs_crumple",
+  "type": "webpage",
+  "title": "Crumple zones",
+  "author": [
+   {
+    "family": "Gibbs",
+    "given": "Keith"
+   }
+  ],
+  "URL": "https://www.schoolphysics.co.uk/age14-16/Mechanics/Forces%20in%20motion/experiments/Crumple%20zones.doc",
+  "publisher": "schoolphysics.co.uk"
+ },
+ {
+  "id": "pw_coin",
+  "type": "webpage",
+  "title": "The physics of a spinning coin",
+  "author": [
+   {
+    "literal": "Physics World"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2000
+    ]
+   ]
+  },
+  "URL": "https://physicsworld.com/a/the-physics-of-a-spinning-coin/"
+ },
+ {
+  "id": "burns_spandex",
+  "type": "webpage",
+  "title": "Space-time warping: a DIY classroom demo (video)",
+  "author": [
+   {
+    "literal": "The Kid Should See This"
+   }
+  ],
+  "URL": "https://thekidshouldseethis.com/post/space-time-warping-diy-classroom-demo-video"
+ },
+ {
+  "id": "tokieda_coaster",
+  "type": "webpage",
+  "title": "Tadashi Tokieda math illusion",
+  "author": [
+   {
+    "literal": "My Modern Met"
+   }
+  ],
+  "URL": "https://mymodernmet.com/tadashi-tokieda-math-illusion/"
+ },
+ {
+  "id": "clarke2013",
+  "type": "article-journal",
+  "title": "Detection and Learning of Floral Electric Fields by Bumblebees",
+  "author": [
+   {
+    "family": "Clarke",
+    "given": "Dominic"
+   },
+   {
+    "family": "Whitney",
+    "given": "Heather"
+   },
+   {
+    "family": "Sutton",
+    "given": "Gregory"
+   },
+   {
+    "family": "Robert",
+    "given": "Daniel"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2013
+    ]
+   ]
+  },
+  "URL": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3619523/",
+  "container-title": "Science",
+  "volume": "340",
+  "page": "66-69"
+ },
+ {
+  "id": "iop_physicstogo",
+  "type": "webpage",
+  "title": "Physics to Go",
+  "author": [
+   {
+    "literal": "Institute of Physics"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2013
+    ]
+   ]
+  },
+  "URL": "https://spark.iop.org/sites/default/files/media/documents/Physics%20to%20go%20experiments.pdf"
+ },
+ {
+  "id": "sciencebusking2010",
+  "type": "webpage",
+  "title": "Science Busking Demo Pack",
+  "author": [
+   {
+    "literal": "British Science Association"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2010
+    ]
+   ]
+  },
+  "URL": "https://www.worc.ac.uk/documents/CampusScience.pdf",
+  "publisher": "science made simple"
+ },
+ {
+  "id": "openstax_college_muscles",
+  "type": "webpage",
+  "title": "College Physics 2e, section 9.6: Forces and Torques in Muscles and Joints",
+  "author": [
+   {
+    "family": "Urone",
+    "given": "Paul Peter"
+   },
+   {
+    "family": "Hinrichs",
+    "given": "Roger"
+   }
+  ],
+  "URL": "https://openstax.org/books/college-physics-2e/pages/9-6-forces-and-torques-in-muscles-and-joints",
+  "issued": {
+   "date-parts": [
+    [
+     2022
+    ]
+   ]
+  },
+  "publisher": "OpenStax"
+ },
+ {
+  "id": "openstax_univ_dim",
+  "type": "webpage",
+  "title": "University Physics Volume 1, section 1.4: Dimensional Analysis",
+  "author": [
+   {
+    "family": "Moebs",
+    "given": "William"
+   },
+   {
+    "family": "Ling",
+    "given": "Samuel J."
+   },
+   {
+    "family": "Sanny",
+    "given": "Jeff"
+   }
+  ],
+  "URL": "https://openstax.org/books/university-physics-volume-1/pages/1-4-dimensional-analysis",
+  "issued": {
+   "date-parts": [
+    [
+     2016
+    ]
+   ]
+  },
+  "publisher": "OpenStax"
+ },
+ {
+  "id": "openstax_college",
+  "type": "webpage",
+  "title": "College Physics 2e",
+  "author": [
+   {
+    "family": "Urone",
+    "given": "Paul Peter"
+   },
+   {
+    "family": "Hinrichs",
+    "given": "Roger"
+   }
+  ],
+  "URL": "https://openstax.org/details/books/college-physics-2e",
+  "issued": {
+   "date-parts": [
+    [
+     2022
+    ]
+   ]
+  },
+  "publisher": "OpenStax"
+ },
+ {
+  "id": "pumas1996",
+  "type": "webpage",
+  "title": "Practical maths and science example, 28 November 1996",
+  "author": [
+   {
+    "literal": "NASA PUMAS"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     1996
+    ]
+   ]
+  },
+  "URL": "https://pumas.jpl.nasa.gov/sites/default/files/examples/11_28_96_1.pdf"
+ },
+ {
+  "id": "sciam_hammer",
+  "type": "webpage",
+  "title": "Seesaw Science: The Hammer–Ruler Trick",
+  "author": [
+   {
+    "literal": "Scientific American"
+   }
+  ],
+  "URL": "https://www.scientificamerican.com/article/seesaw-science-the-hammer-ndash-ruler-trick/"
+ },
+ {
+  "id": "sciam_frisbee",
+  "type": "webpage",
+  "title": "Soaring Science: The Aerodynamics of Flying a Frisbee",
+  "author": [
+   {
+    "literal": "Science Buddies"
+   }
+  ],
+  "URL": "https://www.scientificamerican.com/article/bring-science-home-frisbee-aerodynamics/",
+  "container-title": "Scientific American"
+ },
+ {
+  "id": "uw_demos1",
+  "type": "webpage",
+  "title": "Physics Lecture Demonstrations, area 1",
+  "author": [
+   {
+    "literal": "University of Washington"
+   }
+  ],
+  "URL": "https://phys-office.phys.washington.edu/lectdemo/catalog.aspx?area=1"
+ },
+ {
+  "id": "uw_demos2",
+  "type": "webpage",
+  "title": "Physics Lecture Demonstrations, area 2",
+  "author": [
+   {
+    "literal": "University of Washington"
+   }
+  ],
+  "URL": "https://phys-office.phys.washington.edu/lectdemo/catalog.aspx?area=2"
+ },
+ {
+  "id": "uw_demos3",
+  "type": "webpage",
+  "title": "Physics Lecture Demonstrations, area 3",
+  "author": [
+   {
+    "literal": "University of Washington"
+   }
+  ],
+  "URL": "https://phys-office.phys.washington.edu/lectdemo/catalog.aspx?area=3"
+ },
+ {
+  "id": "uw_demos4",
+  "type": "webpage",
+  "title": "Physics Lecture Demonstrations, area 4",
+  "author": [
+   {
+    "literal": "University of Washington"
+   }
+  ],
+  "URL": "https://phys-office.phys.washington.edu/lectdemo/catalog.aspx?area=4"
+ },
+ {
+  "id": "uw_demos5",
+  "type": "webpage",
+  "title": "Physics Lecture Demonstrations, area 5",
+  "author": [
+   {
+    "literal": "University of Washington"
+   }
+  ],
+  "URL": "https://phys-office.phys.washington.edu/lectdemo/catalog.aspx?area=5"
+ },
+ {
+  "id": "uw_demos6",
+  "type": "webpage",
+  "title": "Physics Lecture Demonstrations, area 6",
+  "author": [
+   {
+    "literal": "University of Washington"
+   }
+  ],
+  "URL": "https://phys-office.phys.washington.edu/lectdemo/catalog.aspx?area=6"
+ },
+ {
+  "id": "uw_demos7",
+  "type": "webpage",
+  "title": "Physics Lecture Demonstrations, area 7",
+  "author": [
+   {
+    "literal": "University of Washington"
+   }
+  ],
+  "URL": "https://phys-office.phys.washington.edu/lectdemo/catalog.aspx?area=7"
+ },
+ {
+  "id": "caltech_demos",
+  "type": "webpage",
+  "title": "Physics Demonstration Archive",
+  "author": [
+   {
+    "literal": "California Institute of Technology"
+   }
+  ],
+  "URL": "https://physicsdemos.caltech.edu"
+ },
+ {
+  "id": "poliakoff_atomicandnuc",
+  "type": "webpage",
+  "title": "Atomic and nuclear ideas",
+  "author": [
+   {
+    "family": "Poliakoff",
+    "given": "Simon"
+   }
+  ],
+  "URL": "https://www.teachphysics.org/home/atomic-and-nuclear-ideas",
+  "publisher": "teachphysics.org"
+ },
+ {
+  "id": "poliakoff_electricitya",
+  "type": "webpage",
+  "title": "Electricity and electric fields ideas",
+  "author": [
+   {
+    "family": "Poliakoff",
+    "given": "Simon"
+   }
+  ],
+  "URL": "https://www.teachphysics.org/home/electricity-and-electric-fields-ideas",
+  "publisher": "teachphysics.org"
+ },
+ {
+  "id": "poliakoff_forcesandmot",
+  "type": "webpage",
+  "title": "Forces and motion ideas",
+  "author": [
+   {
+    "family": "Poliakoff",
+    "given": "Simon"
+   }
+  ],
+  "URL": "https://www.teachphysics.org/home/forces-and-motion-ideas",
+  "publisher": "teachphysics.org"
+ },
+ {
+  "id": "poliakoff_magnetismand",
+  "type": "webpage",
+  "title": "Magnetism and electromagnetism ideas",
+  "author": [
+   {
+    "family": "Poliakoff",
+    "given": "Simon"
+   }
+  ],
+  "URL": "https://www.teachphysics.org/home/magnetism-and-electromagnetism-ideas",
+  "publisher": "teachphysics.org"
+ },
+ {
+  "id": "poliakoff_thermaland",
+  "type": "webpage",
+  "title": "Thermal and matter ideas",
+  "author": [
+   {
+    "family": "Poliakoff",
+    "given": "Simon"
+   }
+  ],
+  "URL": "https://www.teachphysics.org/home/thermal-and-matter-ideas",
+  "publisher": "teachphysics.org"
+ },
+ {
+  "id": "poliakoff_homewaves",
+  "type": "webpage",
+  "title": "Waves ideas",
+  "author": [
+   {
+    "family": "Poliakoff",
+    "given": "Simon"
+   }
+  ],
+  "URL": "https://www.teachphysics.org/home/waves-ideas",
+  "publisher": "teachphysics.org"
+ },
+ {
+  "id": "exploratorium_condiment_diver",
+  "type": "webpage",
+  "title": "Condiment Diver",
+  "author": [
+   {
+    "literal": "Exploratorium"
+   }
+  ],
+  "URL": "https://annex.exploratorium.edu/wsw/progress_snacks/snackintro.html"
+ },
+ {
+  "id": "exploratorium_balancing_stick",
+  "type": "webpage",
+  "title": "Balancing Stick",
+  "author": [
+   {
+    "literal": "Exploratorium"
+   }
+  ],
+  "URL": "https://annex.exploratorium.edu/xref/exhibits/balancing_stick.html"
+ },
+ {
+  "id": "fleet_centre_two_straws",
+  "type": "webpage",
+  "title": "Two Straws",
+  "author": [
+   {
+    "literal": "FLEET Centre"
+   }
+  ],
+  "URL": "https://archive.fleet.org.au/blog/two-straws/"
+ },
+ {
+  "id": "university_of_ca_berkeley_physics",
+  "type": "webpage",
+  "title": "Berkeley physics demos",
+  "author": [
+   {
+    "literal": "University of California, Berkeley"
+   }
+  ],
+  "URL": "https://berkeleyphysicsdemos.net/node/645"
+ },
+ {
+  "id": "center_for_domes_contamination_vs",
+  "type": "webpage",
+  "title": "Contamination vs. Radiation: Analogy",
+  "author": [
+   {
+    "literal": "Center for Domestic Preparedness"
+   }
+  ],
+  "URL": "https://cdp.dhs.gov/shared/se/courses/default/AWR-923-W%2005122021%201.2-20210512144644/groups/375.html"
+ },
+ {
+  "id": "university_of_wa_kinetics_of_light",
+  "type": "webpage",
+  "title": "Kinetics of Light Sticks",
+  "author": [
+   {
+    "literal": "University of Washington"
+   }
+  ],
+  "URL": "https://chem.washington.edu/lecture-demos/kinetics-light-sticks"
+ },
+ {
+  "id": "american_chemica_swapping_two_liqu",
+  "type": "webpage",
+  "title": "Swapping two liquids: the \"magic trick\" version",
+  "author": [
+   {
+    "literal": "American Chemical Society, Chicago Section"
+   }
+  ],
+  "URL": "https://chicagoacs.org/articles/207"
+ },
+ {
+  "id": "american_chemica_article_467",
+  "type": "webpage",
+  "title": "Demonstration 467",
+  "author": [
+   {
+    "literal": "American Chemical Society, Chicago Section"
+   }
+  ],
+  "URL": "https://chicagoacs.org/articles/467"
+ },
+ {
+  "id": "insurance_instit_crash_science_in",
+  "type": "webpage",
+  "title": "Crash Science in the Classroom",
+  "author": [
+   {
+    "literal": "Insurance Institute for Highway Safety"
+   }
+  ],
+  "URL": "https://classroom.iihs.org/egg-crash"
+ },
+ {
+  "id": "swarthmore_colle_tonic_water_fluor",
+  "type": "webpage",
+  "title": "Tonic Water Fluorescence",
+  "author": [
+   {
+    "literal": "Swarthmore College"
+   }
+  ],
+  "URL": "https://demos.swarthmore.edu/physics/2016/11/tonic-water-fluorescence/"
+ },
+ {
+  "id": "ecampusontario_stay_at_home_labs_l",
+  "type": "webpage",
+  "title": "Stay-at-Home Labs, Lab 2: Friction and Slope",
+  "author": [
+   {
+    "literal": "eCampusOntario"
+   }
+  ],
+  "URL": "https://ecampusontario.pressbooks.pub/stayhomelabs/?p=33"
+ },
+ {
+  "id": "royal_forming_a_cloud_in_a_bottle",
+  "type": "webpage",
+  "title": "Forming a cloud in a bottle",
+  "author": [
+   {
+    "literal": "Royal Society of Chemistry"
+   }
+  ],
+  "URL": "https://edu.rsc.org/",
+  "container-title": "RSC Education"
+ },
+ {
+  "id": "royal_fire_pistons",
+  "type": "webpage",
+  "title": "Fire pistons",
+  "author": [
+   {
+    "literal": "Royal Society of Chemistry"
+   }
+  ],
+  "URL": "https://edu.rsc.org/exhibition-chemistry/fire-pistons/2020053.article",
+  "container-title": "RSC Education"
+ },
+ {
+  "id": "royal_what_causes_iron_to_rust",
+  "type": "webpage",
+  "title": "What causes iron to rust?",
+  "author": [
+   {
+    "literal": "Royal Society of Chemistry"
+   }
+  ],
+  "URL": "https://edu.rsc.org/experiments/what-causes-iron-to-rust/434.article",
+  "container-title": "RSC Education"
+ },
+ {
+  "id": "jefferson_lab_frostbite_theater_bo",
+  "type": "webpage",
+  "title": "Frostbite Theater: Boat and Anchor",
+  "author": [
+   {
+    "literal": "Jefferson Lab"
+   }
+  ],
+  "URL": "https://education.jlab.org/frost/boat_and_anchor_1.html"
+ },
+ {
+  "id": "wikipedia_acoustic_levitation",
+  "type": "webpage",
+  "title": "Acoustic levitation",
+  "author": [
+   {
+    "literal": "Wikipedia"
+   }
+  ],
+  "URL": "https://en.wikipedia.org/wiki/Acoustic_levitation"
+ },
+ {
+  "id": "wikipedia_barkhausen_effect",
+  "type": "webpage",
+  "title": "Barkhausen effect",
+  "author": [
+   {
+    "literal": "Wikipedia"
+   }
+  ],
+  "URL": "https://en.wikipedia.org/wiki/Barkhausen_effect"
+ },
+ {
+  "id": "wikipedia_friction_motor",
+  "type": "webpage",
+  "title": "Friction motor",
+  "author": [
+   {
+    "literal": "Wikipedia"
+   }
+  ],
+  "URL": "https://en.wikipedia.org/wiki/Friction_motor"
+ },
+ {
+  "id": "wikipedia_pot_in_pot_refrigerator",
+  "type": "webpage",
+  "title": "Pot-in-pot refrigerator",
+  "author": [
+   {
+    "literal": "Wikipedia"
+   }
+  ],
+  "URL": "https://en.wikipedia.org/wiki/Pot-in-pot_refrigerator"
+ },
+ {
+  "id": "wikipedia_potassium_40",
+  "type": "webpage",
+  "title": "Potassium-40",
+  "author": [
+   {
+    "literal": "Wikipedia"
+   }
+  ],
+  "URL": "https://en.wikipedia.org/wiki/Potassium-40"
+ },
+ {
+  "id": "wikipedia_sulfur_hexafluoride",
+  "type": "webpage",
+  "title": "Sulfur hexafluoride",
+  "author": [
+   {
+    "literal": "Wikipedia"
+   }
+  ],
+  "URL": "https://en.wikipedia.org/wiki/Sulfur_hexafluoride"
+ },
+ {
+  "id": "wikipedia_the_mosquito",
+  "type": "webpage",
+  "title": "The Mosquito",
+  "author": [
+   {
+    "literal": "Wikipedia"
+   }
+  ],
+  "URL": "https://en.wikipedia.org/wiki/The_Mosquito"
+ },
+ {
+  "id": "ku_leuven_melting_a_nail",
+  "type": "webpage",
+  "title": "Melting a nail",
+  "author": [
+   {
+    "literal": "KU Leuven"
+   }
+  ],
+  "URL": "https://fys.kuleuven.be/pradem/pdf-files/melting-a-nail.pdf"
+ },
+ {
+  "id": "yale_university_magnetic_pendulum",
+  "type": "webpage",
+  "title": "Magnetic pendulum lab",
+  "author": [
+   {
+    "literal": "Yale University"
+   }
+  ],
+  "URL": "https://gauss.math.yale.edu/fractals/Labs/MagPendulumLab/MagPendulumLab.html"
+ },
+ {
+  "id": "colorado_state_u_energy_toys",
+  "type": "webpage",
+  "title": "Energy toys",
+  "author": [
+   {
+    "literal": "Colorado State University"
+   }
+  ],
+  "URL": "https://hogback.atmos.colostate.edu/cmmap/scienceEd/summerCourse/summerCourse14/EnergyToys.pdf"
+ },
+ {
+  "id": "concord_consorti_hands_on_physics",
+  "type": "webpage",
+  "title": "Hands On Physics",
+  "author": [
+   {
+    "literal": "Concord Consortium"
+   }
+  ],
+  "URL": "https://hop.concord.org/amu/amu.overview.html"
+ },
+ {
+  "id": "iowa_2c40_20",
+  "type": "webpage",
+  "title": "2C40.20",
+  "author": [
+   {
+    "literal": "University of Iowa"
+   }
+  ],
+  "URL": "https://instructional-resources.physics.uiowa.edu/demos/2c4020-streamline-flow-blow-out-candle",
+  "container-title": "Physics Lecture Demonstrations"
+ },
+ {
+  "id": "iowa_1m40_91_high_bounce_paradox",
+  "type": "webpage",
+  "title": "1M40.91: High Bounce Paradox",
+  "author": [
+   {
+    "literal": "University of Iowa"
+   }
+  ],
+  "URL": "https://instructional-resources.physics.uiowa.edu/node/9051",
+  "container-title": "Physics Lecture Demonstrations"
+ },
+ {
+  "id": "tu_18_5_boiling_by_cooling",
+  "type": "webpage",
+  "title": "18.5: Boiling by cooling",
+  "author": [
+   {
+    "literal": "TU Delft"
+   }
+  ],
+  "URL": "https://interactivetextbooks.tudelft.nl/showthephysics/",
+  "container-title": "Showing Physics"
+ },
+ {
+  "id": "tu_20_2_making_a_slanting_tower_st",
+  "type": "webpage",
+  "title": "20.2: Making a slanting tower stacking blocks",
+  "author": [
+   {
+    "literal": "TU Delft"
+   }
+  ],
+  "URL": "https://interactivetextbooks.tudelft.nl/showthephysics/demos/demo04/demo04.html",
+  "container-title": "Showing Physics"
+ },
+ {
+  "id": "tu_20_3_magic_with_pendulums",
+  "type": "webpage",
+  "title": "20.3: Magic with pendulums",
+  "author": [
+   {
+    "literal": "TU Delft"
+   }
+  ],
+  "URL": "https://interactivetextbooks.tudelft.nl/showthephysics/demos/demo07/demo07.html",
+  "container-title": "Showing Physics"
+ },
+ {
+  "id": "tu_17_6_self_propelling_car",
+  "type": "webpage",
+  "title": "17.6: Self-propelling car",
+  "author": [
+   {
+    "literal": "TU Delft"
+   }
+  ],
+  "URL": "https://interactivetextbooks.tudelft.nl/showthephysics/demos/demo15/demo15.html",
+  "container-title": "Showing Physics"
+ },
+ {
+  "id": "tu_17_9_dropping_balls_and_bottles",
+  "type": "webpage",
+  "title": "17.9: Dropping balls and bottles",
+  "author": [
+   {
+    "literal": "TU Delft"
+   }
+  ],
+  "URL": "https://interactivetextbooks.tudelft.nl/showthephysics/demos/demo18/demo18.html",
+  "container-title": "Showing Physics"
+ },
+ {
+  "id": "tu_showing_physics_demo_24",
+  "type": "webpage",
+  "title": "Showing Physics demo 24",
+  "author": [
+   {
+    "literal": "TU Delft"
+   }
+  ],
+  "URL": "https://interactivetextbooks.tudelft.nl/showthephysics/demos/demo24/demo24.html"
+ },
+ {
+  "id": "tu_demo_26_upward_and_downward_for",
+  "type": "webpage",
+  "title": "Demo 26, \"Upward and downward force\"",
+  "author": [
+   {
+    "literal": "TU Delft"
+   }
+  ],
+  "URL": "https://interactivetextbooks.tudelft.nl/showthephysics/demos/demo26/demo26.html",
+  "container-title": "Showing Physics"
+ },
+ {
+  "id": "tu_20_4_falling_candle",
+  "type": "webpage",
+  "title": "20.4: Falling candle",
+  "author": [
+   {
+    "literal": "TU Delft"
+   }
+  ],
+  "URL": "https://interactivetextbooks.tudelft.nl/showthephysics/demos/demo35/demo35.html",
+  "container-title": "Showing Physics"
+ },
+ {
+  "id": "tu_showing_physics_demo_38",
+  "type": "webpage",
+  "title": "Showing Physics demo 38",
+  "author": [
+   {
+    "literal": "TU Delft"
+   }
+  ],
+  "URL": "https://interactivetextbooks.tudelft.nl/showthephysics/demos/demo38/demo38.html"
+ },
+ {
+  "id": "tu_17_13_floating_pearls",
+  "type": "webpage",
+  "title": "17.13: Floating pearls",
+  "author": [
+   {
+    "literal": "TU Delft"
+   }
+  ],
+  "URL": "https://interactivetextbooks.tudelft.nl/showthephysics/demos/demo46/demo46.html",
+  "container-title": "Showing Physics"
+ },
+ {
+  "id": "tu_showing_physics_demo_49",
+  "type": "webpage",
+  "title": "Showing Physics demo 49",
+  "author": [
+   {
+    "literal": "TU Delft"
+   }
+  ],
+  "URL": "https://interactivetextbooks.tudelft.nl/showthephysics/demos/demo49/demo49.html"
+ },
+ {
+  "id": "tu_15_16_strange_shadows",
+  "type": "webpage",
+  "title": "15.16: Strange shadows",
+  "author": [
+   {
+    "literal": "TU Delft"
+   }
+  ],
+  "URL": "https://interactivetextbooks.tudelft.nl/showthephysics/demos/demo50/demo50.html",
+  "container-title": "Showing Physics"
+ },
+ {
+  "id": "tu_20_6_stick_on_wine_glass",
+  "type": "webpage",
+  "title": "20.6: Stick on wine glass",
+  "author": [
+   {
+    "literal": "TU Delft"
+   }
+  ],
+  "URL": "https://interactivetextbooks.tudelft.nl/showthephysics/demos/demo55/demo55.html",
+  "container-title": "Showing Physics"
+ },
+ {
+  "id": "tu_20_10_pulling_a_spool",
+  "type": "webpage",
+  "title": "20.10: Pulling a spool",
+  "author": [
+   {
+    "literal": "TU Delft"
+   }
+  ],
+  "URL": "https://interactivetextbooks.tudelft.nl/showthephysics/demos/demo56/demo56.html",
+  "container-title": "Showing Physics"
+ },
+ {
+  "id": "tu_14_7_flamecooler",
+  "type": "webpage",
+  "title": "14.7: Flamecooler",
+  "author": [
+   {
+    "literal": "TU Delft"
+   }
+  ],
+  "URL": "https://interactivetextbooks.tudelft.nl/showthephysics/demos/demo60/demo60.html",
+  "container-title": "Showing Physics"
+ },
+ {
+  "id": "tu_14_8_trapped_candles",
+  "type": "webpage",
+  "title": "14.8: Trapped candles",
+  "author": [
+   {
+    "literal": "TU Delft"
+   }
+  ],
+  "URL": "https://interactivetextbooks.tudelft.nl/showthephysics/demos/demo61/demo61.html",
+  "container-title": "Showing Physics"
+ },
+ {
+  "id": "tu_roll_and_stop",
+  "type": "webpage",
+  "title": "Roll and Stop",
+  "author": [
+   {
+    "literal": "TU Delft"
+   }
+  ],
+  "URL": "https://interactivetextbooks.tudelft.nl/showthephysics/demos/demo72/demo72.html",
+  "container-title": "Showing Physics"
+ },
+ {
+  "id": "tu_15_9_standing_wave_with_an_elec",
+  "type": "webpage",
+  "title": "15.9: Standing wave with an electric toothbrush",
+  "author": [
+   {
+    "literal": "TU Delft"
+   }
+  ],
+  "URL": "https://interactivetextbooks.tudelft.nl/showthephysics/demos/demo77/demo77.html",
+  "container-title": "Showing Physics"
+ },
+ {
+  "id": "tu_15_12_singing_rod",
+  "type": "webpage",
+  "title": "15.12: Singing rod",
+  "author": [
+   {
+    "literal": "TU Delft"
+   }
+  ],
+  "URL": "https://interactivetextbooks.tudelft.nl/showthephysics/demos/demo81/demo81.html",
+  "container-title": "Showing Physics"
+ },
+ {
+  "id": "tu_16_6_slow_bulbs",
+  "type": "webpage",
+  "title": "16.6: Slow bulbs",
+  "author": [
+   {
+    "literal": "TU Delft"
+   }
+  ],
+  "URL": "https://interactivetextbooks.tudelft.nl/showthephysics/demos/demo85/demo85.html",
+  "container-title": "Showing Physics"
+ },
+ {
+  "id": "tu_16_7_induction_tubes",
+  "type": "webpage",
+  "title": "16.7: Induction tubes",
+  "author": [
+   {
+    "literal": "TU Delft"
+   }
+  ],
+  "URL": "https://interactivetextbooks.tudelft.nl/showthephysics/demos/demo86/demo86.html",
+  "container-title": "Showing Physics"
+ },
+ {
+  "id": "tu_15_14_fluorescent_olive_oil",
+  "type": "webpage",
+  "title": "15.14: Fluorescent olive oil",
+  "author": [
+   {
+    "literal": "TU Delft"
+   }
+  ],
+  "URL": "https://interactivetextbooks.tudelft.nl/showthephysics/demos/demo87/demo87.html",
+  "container-title": "Showing Physics"
+ },
+ {
+  "id": "tu_mysterious_fountain",
+  "type": "webpage",
+  "title": "Mysterious Fountain",
+  "author": [
+   {
+    "literal": "TU Delft"
+   }
+  ],
+  "URL": "https://interactivetextbooks.tudelft.nl/showthephysics/demos/demo91/demo91.html",
+  "container-title": "Showing Physics"
+ },
+ {
+  "id": "tu_19_12_gauss_rifle",
+  "type": "webpage",
+  "title": "19.12: Gauss' rifle",
+  "author": [
+   {
+    "literal": "TU Delft"
+   }
+  ],
+  "URL": "https://interactivetextbooks.tudelft.nl/showthephysics/demos/demo95/demo95.html",
+  "container-title": "Showing Physics"
+ },
+ {
+  "id": "tu_19_13_falling_spring",
+  "type": "webpage",
+  "title": "19.13: Falling spring",
+  "author": [
+   {
+    "literal": "TU Delft"
+   }
+  ],
+  "URL": "https://interactivetextbooks.tudelft.nl/showthephysics/demos/demo96/demo96.html",
+  "container-title": "Showing Physics"
+ },
+ {
+  "id": "tu_19_14_radioactive_decay_a_simul",
+  "type": "webpage",
+  "title": "19.14: Radioactive decay, a simulation",
+  "author": [
+   {
+    "literal": "TU Delft"
+   }
+  ],
+  "URL": "https://interactivetextbooks.tudelft.nl/showthephysics/demos/demo97/demo97.html",
+  "container-title": "Showing Physics"
+ },
+ {
+  "id": "isaac_physics",
+  "type": "webpage",
+  "title": "Isaac Physics worksheets",
+  "author": [
+   {
+    "literal": "Isaac Physics"
+   }
+  ],
+  "URL": "https://isaacphysics.org/"
+ },
+ {
+  "id": "idaho_state_univ_states_of_matter",
+  "type": "webpage",
+  "title": "States of Matter show",
+  "author": [
+   {
+    "literal": "Idaho State University"
+   }
+  ],
+  "URL": "https://isu.edu/physics/physics-outreach/states-of-matter"
+ },
+ {
+  "id": "japan_society_of_blowing_out_a_can",
+  "type": "webpage",
+  "title": "Blowing out a candle behind a bottle",
+  "author": [
+   {
+    "literal": "Japan Society of Mechanical Engineers"
+   }
+  ],
+  "URL": "https://jsme-fed.org/experiment-e/2014_2/001.html"
+ },
+ {
+  "id": "maryland_b1_13",
+  "type": "webpage",
+  "title": "B1-13",
+  "author": [
+   {
+    "literal": "University of Maryland"
+   }
+  ],
+  "URL": "https://lecdem.physics.umd.edu/b/b1/b1-13.html",
+  "container-title": "Physics Lecture-Demonstration Facility"
+ },
+ {
+  "id": "maryland_c4_51",
+  "type": "webpage",
+  "title": "C4-51",
+  "author": [
+   {
+    "literal": "University of Maryland"
+   }
+  ],
+  "URL": "https://lecdem.physics.umd.edu/c/c4/1411-c4-51.html",
+  "container-title": "Physics Lecture-Demonstration Facility"
+ },
+ {
+  "id": "maryland_c5_41",
+  "type": "webpage",
+  "title": "C5-41",
+  "author": [
+   {
+    "literal": "University of Maryland"
+   }
+  ],
+  "URL": "https://lecdem.physics.umd.edu/c/c5/c5-41.html",
+  "container-title": "Physics Lecture-Demonstration Facility"
+ },
+ {
+  "id": "maryland_c7_51",
+  "type": "webpage",
+  "title": "C7-51",
+  "author": [
+   {
+    "literal": "University of Maryland"
+   }
+  ],
+  "URL": "https://lecdem.physics.umd.edu/c/c7/c7-51.html",
+  "container-title": "Physics Lecture-Demonstration Facility"
+ },
+ {
+  "id": "university_of_ma_i2_28_water_ballo",
+  "type": "webpage",
+  "title": "I2-28: Water balloon and candle",
+  "author": [
+   {
+    "literal": "University of Maryland"
+   }
+  ],
+  "URL": "https://lecdem.physics.umd.edu/component/tags/tag/97.html"
+ },
+ {
+  "id": "maryland_d1_39",
+  "type": "webpage",
+  "title": "D1-39",
+  "author": [
+   {
+    "literal": "University of Maryland"
+   }
+  ],
+  "URL": "https://lecdem.physics.umd.edu/d/d1/d1-39.html",
+  "container-title": "Physics Lecture-Demonstration Facility"
+ },
+ {
+  "id": "maryland_f2_22_buoyancy_paradox",
+  "type": "webpage",
+  "title": "F2-22: Buoyancy Paradox",
+  "author": [
+   {
+    "literal": "University of Maryland"
+   }
+  ],
+  "URL": "https://lecdem.physics.umd.edu/f/f2/1705-f2-22.html",
+  "container-title": "Physics Lecture-Demonstration Facility"
+ },
+ {
+  "id": "maryland_j1_06",
+  "type": "webpage",
+  "title": "J1-06",
+  "author": [
+   {
+    "literal": "University of Maryland"
+   }
+  ],
+  "URL": "https://lecdem.physics.umd.edu/j/j1/895-j1-06.html",
+  "container-title": "Physics Lecture-Demonstration Facility"
+ },
+ {
+  "id": "austin_2c20_30_floating_ball",
+  "type": "webpage",
+  "title": "2C20.30: Floating Ball",
+  "author": [
+   {
+    "literal": "University of Texas at Austin"
+   }
+  ],
+  "URL": "https://lecturedemos.ph.utexas.edu/demo/101",
+  "container-title": "Lecture Demonstrations"
+ },
+ {
+  "id": "austin_2c20_35_ball_and_funnel",
+  "type": "webpage",
+  "title": "2C20.35: Ball and Funnel",
+  "author": [
+   {
+    "literal": "University of Texas at Austin"
+   }
+  ],
+  "URL": "https://lecturedemos.ph.utexas.edu/demo/102",
+  "container-title": "Lecture Demonstrations"
+ },
+ {
+  "id": "austin_2c20_46_lifting_a_paper_car",
+  "type": "webpage",
+  "title": "2C20.46: Lifting a Paper Card",
+  "author": [
+   {
+    "literal": "University of Texas at Austin"
+   }
+  ],
+  "URL": "https://lecturedemos.ph.utexas.edu/demo/103",
+  "container-title": "Lecture Demonstrations"
+ },
+ {
+  "id": "austin_3a70_10_wilberforce_pendulu",
+  "type": "webpage",
+  "title": "3A70.10: Wilberforce Pendulum",
+  "author": [
+   {
+    "literal": "University of Texas at Austin"
+   }
+  ],
+  "URL": "https://lecturedemos.ph.utexas.edu/demo/117",
+  "container-title": "Lecture Demonstrations"
+ },
+ {
+  "id": "austin_3b22_50_slinky_standing_wav",
+  "type": "webpage",
+  "title": "3B22.50: Slinky Standing Waves",
+  "author": [
+   {
+    "literal": "University of Texas at Austin"
+   }
+  ],
+  "URL": "https://lecturedemos.ph.utexas.edu/demo/126",
+  "container-title": "Lecture Demonstrations"
+ },
+ {
+  "id": "austin_4e40_10_greenhouse_effect",
+  "type": "webpage",
+  "title": "4E40.10: Greenhouse Effect",
+  "author": [
+   {
+    "literal": "University of Texas at Austin"
+   }
+  ],
+  "URL": "https://lecturedemos.ph.utexas.edu/demo/172",
+  "container-title": "Lecture Demonstrations"
+ },
+ {
+  "id": "austin_5b10_25_confetti_puffed_whe",
+  "type": "webpage",
+  "title": "5B10.25: Confetti (Puffed Wheat)",
+  "author": [
+   {
+    "literal": "University of Texas at Austin"
+   }
+  ],
+  "URL": "https://lecturedemos.ph.utexas.edu/demo/192",
+  "container-title": "Lecture Demonstrations"
+ },
+ {
+  "id": "austin_5d30_10_conductivity_of_sol",
+  "type": "webpage",
+  "title": "5D30.10: Conductivity of Solutions",
+  "author": [
+   {
+    "literal": "University of Texas at Austin"
+   }
+  ],
+  "URL": "https://lecturedemos.ph.utexas.edu/demo/208",
+  "container-title": "Lecture Demonstrations"
+ },
+ {
+  "id": "austin_5f20_50_series_and_parallel",
+  "type": "webpage",
+  "title": "5F20.50: Series and Parallel Light Bulbs",
+  "author": [
+   {
+    "literal": "University of Texas at Austin"
+   }
+  ],
+  "URL": "https://lecturedemos.ph.utexas.edu/demo/212",
+  "container-title": "Lecture Demonstrations"
+ },
+ {
+  "id": "austin_5h40_30_jumping_wire",
+  "type": "webpage",
+  "title": "5H40.30: Jumping Wire",
+  "author": [
+   {
+    "literal": "University of Texas at Austin"
+   }
+  ],
+  "URL": "https://lecturedemos.ph.utexas.edu/demo/233",
+  "container-title": "Lecture Demonstrations"
+ },
+ {
+  "id": "austin_5l10_10_inductive_choke",
+  "type": "webpage",
+  "title": "5L10.10: Inductive Choke",
+  "author": [
+   {
+    "literal": "University of Texas at Austin"
+   }
+  ],
+  "URL": "https://lecturedemos.ph.utexas.edu/demo/252",
+  "container-title": "Lecture Demonstrations"
+ },
+ {
+  "id": "austin_6a20_35_optic_mirage",
+  "type": "webpage",
+  "title": "6A20.35: Optic Mirage",
+  "author": [
+   {
+    "literal": "University of Texas at Austin"
+   }
+  ],
+  "URL": "https://lecturedemos.ph.utexas.edu/demo/263",
+  "container-title": "Lecture Demonstrations"
+ },
+ {
+  "id": "austin_1j10_20",
+  "type": "webpage",
+  "title": "1J10.20",
+  "author": [
+   {
+    "literal": "University of Texas at Austin"
+   }
+  ],
+  "URL": "https://lecturedemos.ph.utexas.edu/demo/306",
+  "container-title": "Lecture Demonstrations"
+ },
+ {
+  "id": "austin_1j30_25_rope_and_three_stud",
+  "type": "webpage",
+  "title": "1J30.25: Rope and Three Students",
+  "author": [
+   {
+    "literal": "University of Texas at Austin"
+   }
+  ],
+  "URL": "https://lecturedemos.ph.utexas.edu/demo/33",
+  "container-title": "Lecture Demonstrations"
+ },
+ {
+  "id": "austin_5g50_70_curie_temperature",
+  "type": "webpage",
+  "title": "5G50.70: Curie Temperature",
+  "author": [
+   {
+    "literal": "University of Texas at Austin"
+   }
+  ],
+  "URL": "https://lecturedemos.ph.utexas.edu/demo/337",
+  "container-title": "Lecture Demonstrations"
+ },
+ {
+  "id": "austin_1m40_20_loop_the_loop",
+  "type": "webpage",
+  "title": "1M40.20: Loop the Loop",
+  "author": [
+   {
+    "literal": "University of Texas at Austin"
+   }
+  ],
+  "URL": "https://lecturedemos.ph.utexas.edu/demo/49",
+  "container-title": "Lecture Demonstrations"
+ },
+ {
+  "id": "austin_1q10_50_racing_soups",
+  "type": "webpage",
+  "title": "1Q10.50: Racing Soups",
+  "author": [
+   {
+    "literal": "University of Texas at Austin"
+   }
+  ],
+  "URL": "https://lecturedemos.ph.utexas.edu/demo/67",
+  "container-title": "Lecture Demonstrations"
+ },
+ {
+  "id": "austin_1q40_10_rotating_stool_with",
+  "type": "webpage",
+  "title": "1Q40.10: Rotating Stool with Weights",
+  "author": [
+   {
+    "literal": "University of Texas at Austin"
+   }
+  ],
+  "URL": "https://lecturedemos.ph.utexas.edu/demo/69",
+  "container-title": "Lecture Demonstrations"
+ },
+ {
+  "id": "austin_1c20_10_penny_and_feather",
+  "type": "webpage",
+  "title": "1C20.10: Penny and Feather",
+  "author": [
+   {
+    "literal": "University of Texas at Austin"
+   }
+  ],
+  "URL": "https://lecturedemos.ph.utexas.edu/demo/7",
+  "container-title": "Lecture Demonstrations"
+ },
+ {
+  "id": "austin_1r20_20_beam_bending",
+  "type": "webpage",
+  "title": "1R20.20: Beam Bending",
+  "author": [
+   {
+    "literal": "University of Texas at Austin"
+   }
+  ],
+  "URL": "https://lecturedemos.ph.utexas.edu/demo/79",
+  "container-title": "Lecture Demonstrations"
+ },
+ {
+  "id": "stony_brook_univ_terminal_velocity",
+  "type": "webpage",
+  "title": "Terminal Velocity – Bottle in Tube",
+  "author": [
+   {
+    "literal": "Stony Brook University"
+   }
+  ],
+  "URL": "https://linguistics.stonybrook.edu/commcms/physics-lab-demo/c.-kinematics-and-dynamics/c4.-second-law-of-motion/terminal-velocity-bottle-tube.php"
+ },
+ {
+  "id": "mel_science_ring_and_chain_magic_t",
+  "type": "webpage",
+  "title": "Ring and chain magic trick",
+  "author": [
+   {
+    "literal": "MEL Science"
+   }
+  ],
+  "URL": "https://melscience.com/BG-en/articles/ring-and-chain-magic-trick/"
+ },
+ {
+  "id": "michigan_tech_mi_nail_puzzle",
+  "type": "webpage",
+  "title": "Nail Puzzle",
+  "author": [
+   {
+    "literal": "Michigan Tech Mind Trekkers"
+   }
+  ],
+  "URL": "https://mtu.edu/mindtrekkers/demonstrations/25/index.html"
+ },
+ {
+  "id": "swiss_nanoscienc_an_underwater_can",
+  "type": "webpage",
+  "title": "An underwater candle",
+  "author": [
+   {
+    "literal": "Swiss Nanoscience Institute"
+   }
+  ],
+  "URL": "https://nanoscience.ch/fileadmin/user_upload/nanoscience/07_Outreach/Experimente_und_Basteleien/Anleitungen_PDF/underwater-candle_en.pdf"
+ },
+ {
+  "id": "michigan_technol_gravitational_for",
+  "type": "webpage",
+  "title": "Gravitational Force and Acceleration Activity",
+  "author": [
+   {
+    "literal": "Michigan Technological University"
+   }
+  ],
+  "URL": "https://pages.mtu.edu/~raman/SilverI/MiTEP_ESI-2/Day_8_Energy_files/1.Gravitational%20Force%20and%20Acceleration%20Activity.pdf"
+ },
+ {
+  "id": "phet_interactive_circuit_construct",
+  "type": "webpage",
+  "title": "Circuit Construction Kit: AC",
+  "author": [
+   {
+    "literal": "PhET Interactive Simulations"
+   }
+  ],
+  "URL": "https://phet.colorado.edu/en/simulations/circuit-construction-kit-ac"
+ },
+ {
+  "id": "rwth_phyphox",
+  "type": "webpage",
+  "title": "Phyphox",
+  "author": [
+   {
+    "literal": "RWTH Aachen University"
+   }
+  ],
+  "URL": "https://phyphox.org/",
+  "container-title": "phyphox"
+ },
+ {
+  "id": "rwth_elevator",
+  "type": "webpage",
+  "title": "Elevator",
+  "author": [
+   {
+    "literal": "RWTH Aachen University"
+   }
+  ],
+  "URL": "https://phyphox.org/experiment/elevator/",
+  "container-title": "phyphox"
+ },
+ {
+  "id": "pennsylvania_regular_and_diet_coke",
+  "type": "webpage",
+  "title": "Regular and Diet Coke Cans in Water",
+  "author": [
+   {
+    "literal": "University of Pennsylvania"
+   }
+  ],
+  "URL": "https://physics.upenn.edu/demolab/manumech/ms9.html",
+  "container-title": "Physics Demonstration Lab"
+ },
+ {
+  "id": "university_of_co_fun_fly_stick",
+  "type": "webpage",
+  "title": "Fun Fly Stick",
+  "author": [
+   {
+    "literal": "University of Colorado Boulder"
+   }
+  ],
+  "URL": "https://physicslabs.colorado.edu/demos/electricity-and-magnetism/electrostatics/electrostatic-machines/fun-fly-stick/"
+ },
+ {
+  "id": "physics_lens_tensegrity_explained",
+  "type": "webpage",
+  "title": "Tensegrity Explained",
+  "author": [
+   {
+    "family": "Tan",
+    "given": "Seng Kwang"
+   }
+  ],
+  "URL": "https://physicslens.com/tensegrity-explained/",
+  "issued": {
+   "date-parts": [
+    [
+     2022
+    ]
+   ]
+  },
+  "publisher": "PhysicsLens"
+ },
+ {
+  "id": "physicsopenlab_the_radioactive_bal",
+  "type": "webpage",
+  "title": "The radioactive balloon",
+  "author": [
+   {
+    "literal": "PhysicsOpenLab"
+   }
+  ],
+  "URL": "https://physicsopenlab.org/2017/02/20/the-radioactive-balloon/"
+ },
+ {
+  "id": "physlab_magnetic_braking",
+  "type": "webpage",
+  "title": "Magnetic Braking",
+  "author": [
+   {
+    "literal": "PhysLab, LUMS"
+   }
+  ],
+  "URL": "https://physlab.org/class-demo/magnetic-braking/"
+ },
+ {
+  "id": "physlab_semiconducting_behaviour_o",
+  "type": "webpage",
+  "title": "Semiconducting behaviour of thermistor",
+  "author": [
+   {
+    "literal": "PhysLab, LUMS"
+   }
+  ],
+  "URL": "https://physlab.org/class-demo/semiconducting-behaviour-of-thermistor/"
+ },
+ {
+  "id": "open_source_phys_tracker",
+  "type": "webpage",
+  "title": "Tracker",
+  "author": [
+   {
+    "literal": "Open Source Physics"
+   }
+  ],
+  "URL": "https://physlets.org/tracker/"
+ },
+ {
+  "id": "new_zealand_inst_mirror_writing_th",
+  "type": "webpage",
+  "title": "Mirror writing through a glass rod",
+  "author": [
+   {
+    "literal": "New Zealand Institute of Physics"
+   }
+  ],
+  "URL": "https://resource-bank.nzip.org.nz/?p=358"
+ },
+ {
+  "id": "perimeter_beyond_the_atom",
+  "type": "webpage",
+  "title": "Beyond the Atom",
+  "author": [
+   {
+    "literal": "Perimeter Institute"
+   }
+  ],
+  "URL": "https://resources.perimeterinstitute.ca/"
+ },
+ {
+  "id": "perimeter_fields_teacher_guide_p_2",
+  "type": "webpage",
+  "title": "Fields: teacher guide",
+  "author": [
+   {
+    "literal": "Perimeter Institute"
+   }
+  ],
+  "URL": "https://resources.perimeterinstitute.ca/products/fields"
+ },
+ {
+  "id": "perimeter_investigating_planck_s_c",
+  "type": "webpage",
+  "title": "Investigating Planck's constant with LEDs",
+  "author": [
+   {
+    "literal": "Perimeter Institute"
+   }
+  ],
+  "URL": "https://resources.perimeterinstitute.ca/products/investigating-plancks-constant-with-leds"
+ },
+ {
+  "id": "australian_natio_coin_illusion_sci",
+  "type": "webpage",
+  "title": "Coin Illusion Science Magic",
+  "author": [
+   {
+    "literal": "Australian National University"
+   }
+  ],
+  "URL": "https://science.anu.edu.au/coin-illusion-science-magic"
+ },
+ {
+  "id": "harvard_balancing_forks",
+  "type": "webpage",
+  "title": "Balancing Forks",
+  "author": [
+   {
+    "literal": "Harvard University"
+   }
+  ],
+  "URL": "https://sciencedemonstrations.fas.harvard.edu/presentations/balancing-forks",
+  "container-title": "Natural Sciences Lecture Demonstrations"
+ },
+ {
+  "id": "harvard_buoyant_force_on_finger",
+  "type": "webpage",
+  "title": "Buoyant Force on Finger",
+  "author": [
+   {
+    "literal": "Harvard University"
+   }
+  ],
+  "URL": "https://sciencedemonstrations.fas.harvard.edu/presentations/buoyant-force-finger",
+  "container-title": "Natural Sciences Lecture Demonstrations"
+ },
+ {
+  "id": "harvard_chladni_plates",
+  "type": "webpage",
+  "title": "Chladni Plates",
+  "author": [
+   {
+    "literal": "Harvard University"
+   }
+  ],
+  "URL": "https://sciencedemonstrations.fas.harvard.edu/presentations/chladni-Plates",
+  "container-title": "Natural Sciences Lecture Demonstrations"
+ },
+ {
+  "id": "harvard_double_bubble",
+  "type": "webpage",
+  "title": "Double Bubble",
+  "author": [
+   {
+    "literal": "Harvard University"
+   }
+  ],
+  "URL": "https://sciencedemonstrations.fas.harvard.edu/presentations/double-bubble",
+  "container-title": "Natural Sciences Lecture Demonstrations"
+ },
+ {
+  "id": "harvard_falling_faster_than_g",
+  "type": "webpage",
+  "title": "Falling Faster than g",
+  "author": [
+   {
+    "literal": "Harvard University"
+   }
+  ],
+  "URL": "https://sciencedemonstrations.fas.harvard.edu/presentations/falling-faster-g",
+  "container-title": "Natural Sciences Lecture Demonstrations"
+ },
+ {
+  "id": "harvard_florence_s_rainbow",
+  "type": "webpage",
+  "title": "Florence's rainbow",
+  "author": [
+   {
+    "literal": "Harvard University"
+   }
+  ],
+  "URL": "https://sciencedemonstrations.fas.harvard.edu/presentations/florences-rainbow",
+  "container-title": "Natural Sciences Lecture Demonstrations"
+ },
+ {
+  "id": "harvard_jumping_ring",
+  "type": "webpage",
+  "title": "Jumping Ring",
+  "author": [
+   {
+    "literal": "Harvard University"
+   }
+  ],
+  "URL": "https://sciencedemonstrations.fas.harvard.edu/presentations/jumping-ring",
+  "container-title": "Natural Sciences Lecture Demonstrations"
+ },
+ {
+  "id": "harvard_shoot_n_drop",
+  "type": "webpage",
+  "title": "Shoot-n-Drop",
+  "author": [
+   {
+    "literal": "Harvard University"
+   }
+  ],
+  "URL": "https://sciencedemonstrations.fas.harvard.edu/presentations/shoot-n-drop",
+  "container-title": "Natural Sciences Lecture Demonstrations"
+ },
+ {
+  "id": "harvard_sodium_absorption",
+  "type": "webpage",
+  "title": "Sodium absorption",
+  "author": [
+   {
+    "literal": "Harvard University"
+   }
+  ],
+  "URL": "https://sciencedemonstrations.fas.harvard.edu/presentations/sodium-absorption",
+  "container-title": "Natural Sciences Lecture Demonstrations"
+ },
+ {
+  "id": "harvard_tension_puzzler",
+  "type": "webpage",
+  "title": "Tension Puzzler",
+  "author": [
+   {
+    "literal": "Harvard University"
+   }
+  ],
+  "URL": "https://sciencedemonstrations.fas.harvard.edu/presentations/tension-puzzler",
+  "container-title": "Natural Sciences Lecture Demonstrations"
+ },
+ {
+  "id": "science_the_salad_bowl_accelerator",
+  "type": "webpage",
+  "title": "The salad-bowl accelerator",
+  "author": [
+   {
+    "literal": "Science in School"
+   }
+  ],
+  "URL": "https://scienceinschool.org/"
+ },
+ {
+  "id": "science_build_a_spectrometer",
+  "type": "webpage",
+  "title": "Build a spectrometer",
+  "author": [
+   {
+    "literal": "Science in School"
+   }
+  ],
+  "URL": "https://scienceinschool.org/article/2007/spectrometer/"
+ },
+ {
+  "id": "science_in_schoo_physics_with_ever",
+  "type": "webpage",
+  "title": "Physics with everyday objects",
+  "author": [
+   {
+    "literal": "Science in School"
+   }
+  ],
+  "URL": "https://scienceinschool.org/article/2022/physics-with-everyday-objects/"
+ },
+ {
+  "id": "science_teaching_gas_pressure_with",
+  "type": "webpage",
+  "title": "Teaching gas pressure with a syringe balance",
+  "author": [
+   {
+    "literal": "Science in School"
+   }
+  ],
+  "URL": "https://scienceinschool.org/article/2026/teaching-gas-pressure-with-a-syringe-balance/"
+ },
+ {
+  "id": "she_loves_scienc_the_tablecloth_tr",
+  "type": "webpage",
+  "title": "The tablecloth trick",
+  "author": [
+   {
+    "literal": "She Loves Science"
+   }
+  ],
+  "URL": "https://shelovesscience.com/the-tablecloth-trick/"
+ },
+ {
+  "id": "university_of_mi_6a65_57",
+  "type": "webpage",
+  "title": "6A65.57",
+  "author": [
+   {
+    "literal": "University of Minnesota"
+   }
+  ],
+  "URL": "https://spademos.umn.edu/6A65.57"
+ },
+ {
+  "id": "iop_spark",
+  "type": "webpage",
+  "title": "IOP Spark",
+  "author": [
+   {
+    "literal": "Institute of Physics"
+   }
+  ],
+  "URL": "https://spark.iop.org/"
+ },
+ {
+  "id": "institute_applications_of_conserva",
+  "type": "webpage",
+  "title": "Applications of conservation of momentum",
+  "author": [
+   {
+    "literal": "Institute of Physics"
+   }
+  ],
+  "URL": "https://spark.iop.org/applications-conservation-momentum",
+  "container-title": "IOP Spark"
+ },
+ {
+  "id": "institute_bin_bag_capacitor",
+  "type": "webpage",
+  "title": "Bin-bag capacitor",
+  "author": [
+   {
+    "literal": "Institute of Physics"
+   }
+  ],
+  "URL": "https://spark.iop.org/bin-bag-capacitor",
+  "container-title": "IOP Spark"
+ },
+ {
+  "id": "institute_gas_laws_and_absolute_ze",
+  "type": "webpage",
+  "title": "Gas laws and absolute zero",
+  "author": [
+   {
+    "literal": "Institute of Physics"
+   }
+  ],
+  "URL": "https://spark.iop.org/collections/gas-laws-and-absolute-zero",
+  "container-title": "IOP Spark"
+ },
+ {
+  "id": "institute_gravitational_force_and",
+  "type": "webpage",
+  "title": "Gravitational force and free fall",
+  "author": [
+   {
+    "literal": "Institute of Physics"
+   }
+  ],
+  "URL": "https://spark.iop.org/collections/gravitational-force-and-free-fall",
+  "container-title": "IOP Spark"
+ },
+ {
+  "id": "institute_the_size_of_the_nucleus",
+  "type": "webpage",
+  "title": "The size of the nucleus",
+  "author": [
+   {
+    "literal": "Institute of Physics"
+   }
+  ],
+  "URL": "https://spark.iop.org/collections/rutherfords-experiment#episode-522-size-nucleus",
+  "container-title": "IOP Spark"
+ },
+ {
+  "id": "institute_experimental_test_of_f_m",
+  "type": "webpage",
+  "title": "Experimental test of <span class=\"nocase\">F = mv²/r</span>",
+  "author": [
+   {
+    "literal": "Institute of Physics"
+   }
+  ],
+  "URL": "https://spark.iop.org/experimental-test-f-mv2r",
+  "container-title": "IOP Spark"
+ },
+ {
+  "id": "institute_magnetic_cereal",
+  "type": "webpage",
+  "title": "Magnetic cereal",
+  "author": [
+   {
+    "literal": "Institute of Physics"
+   }
+  ],
+  "URL": "https://spark.iop.org/magnetic-cereal",
+  "container-title": "IOP Spark"
+ },
+ {
+  "id": "institute_modelling_decay",
+  "type": "webpage",
+  "title": "Modelling decay",
+  "author": [
+   {
+    "literal": "Institute of Physics"
+   }
+  ],
+  "URL": "https://spark.iop.org/modelling-decay-laboratory",
+  "container-title": "IOP Spark"
+ },
+ {
+  "id": "iop_spark_quick",
+  "type": "webpage",
+  "title": "Quick activities",
+  "author": [
+   {
+    "literal": "Institute of Physics"
+   }
+  ],
+  "URL": "https://spark.iop.org/quick",
+  "container-title": "IOP Spark"
+ },
+ {
+  "id": "institute_teaching_advanced_physic",
+  "type": "webpage",
+  "title": "Teaching Advanced Physics episode 324",
+  "author": [
+   {
+    "literal": "Institute of Physics"
+   }
+  ],
+  "URL": "https://spark.iop.org/sites/default/files/media/documents/Episode%20324%20-%20Stationary%20or%20standing%20waves.doc",
+  "container-title": "IOP Spark"
+ },
+ {
+  "id": "institute_squishy_circuits",
+  "type": "webpage",
+  "title": "Squishy circuits",
+  "author": [
+   {
+    "literal": "Institute of Physics"
+   }
+  ],
+  "URL": "https://spark.iop.org/squishy-circuits",
+  "container-title": "IOP Spark"
+ },
+ {
+  "id": "institute_iop_stories_from_physics",
+  "type": "webpage",
+  "title": "IOP Stories from Physics: Getting to the bottom of Archimedes' principle",
+  "author": [
+   {
+    "literal": "Institute of Physics"
+   }
+  ],
+  "URL": "https://spark.iop.org/stories-forces#getting-bottom-archimedes-principle",
+  "container-title": "IOP Spark"
+ },
+ {
+  "id": "institute_tins_of_beans_on_other_p",
+  "type": "webpage",
+  "title": "Tins of beans on other planets",
+  "author": [
+   {
+    "literal": "Institute of Physics"
+   }
+  ],
+  "URL": "https://spark.iop.org/tin-beans",
+  "container-title": "IOP Spark"
+ },
+ {
+  "id": "institute_toppling_bottles",
+  "type": "webpage",
+  "title": "Toppling bottles",
+  "author": [
+   {
+    "literal": "Institute of Physics"
+   }
+  ],
+  "URL": "https://spark.iop.org/toppling-bottles",
+  "container-title": "IOP Spark"
+ },
+ {
+  "id": "spangler_experiments",
+  "type": "webpage",
+  "title": "Experiments",
+  "author": [
+   {
+    "literal": "Steve Spangler"
+   }
+  ],
+  "URL": "https://stevespangler.com/"
+ },
+ {
+  "id": "steve_anti_gravity_water",
+  "type": "webpage",
+  "title": "Anti-gravity water",
+  "author": [
+   {
+    "literal": "Steve Spangler"
+   }
+  ],
+  "URL": "https://stevespangler.com/experiments/anti-gravity-water/"
+ },
+ {
+  "id": "steve_cork_in_a_wine_bottle_challe",
+  "type": "webpage",
+  "title": "Cork in a Wine Bottle Challenge",
+  "author": [
+   {
+    "literal": "Steve Spangler"
+   }
+  ],
+  "URL": "https://stevespangler.com/experiments/cork-wine-bottle/"
+ },
+ {
+  "id": "steve_floating_lemons_and_sinking",
+  "type": "webpage",
+  "title": "Floating Lemons and Sinking Limes",
+  "author": [
+   {
+    "literal": "Steve Spangler"
+   }
+  ],
+  "URL": "https://stevespangler.com/experiments/floating-lemons-and-sinking-limes/"
+ },
+ {
+  "id": "steve_instant_freeze",
+  "type": "webpage",
+  "title": "Instant freeze",
+  "author": [
+   {
+    "literal": "Steve Spangler"
+   }
+  ],
+  "URL": "https://stevespangler.com/experiments/instant-freeze-soda-ice/"
+ },
+ {
+  "id": "steve_the_spinning_penny",
+  "type": "webpage",
+  "title": "The spinning penny",
+  "author": [
+   {
+    "literal": "Steve Spangler"
+   }
+  ],
+  "URL": "https://stevespangler.com/experiments/spinning-penny/"
+ },
+ {
+  "id": "test_tube_games_weightless",
+  "type": "webpage",
+  "title": "Weightless",
+  "author": [
+   {
+    "literal": "Test Tube Games"
+   }
+  ],
+  "URL": "https://testtubegames.com/weightless.html"
+ },
+ {
+  "id": "university_of_ca_surface_tension_e",
+  "type": "webpage",
+  "title": "Surface Tension Effect on Connected Balloons",
+  "author": [
+   {
+    "literal": "University of California, Santa Cruz"
+   }
+  ],
+  "URL": "https://ucscphysicsdemo.sites.ucsc.edu/?p=1237"
+ },
+ {
+  "id": "royal_astronomic_toilet_paper_sola",
+  "type": "webpage",
+  "title": "Toilet Paper Solar System",
+  "author": [
+   {
+    "literal": "Royal Astronomical Society"
+   }
+  ],
+  "URL": "https://upgrade.ras.ac.uk/sites/default/files/2018-06/toiletpaper_solarsystem.pdf"
+ },
+ {
+  "id": "university_of_wa_floating_coins",
+  "type": "webpage",
+  "title": "Floating coins",
+  "author": [
+   {
+    "literal": "University of Waterloo"
+   }
+  ],
+  "URL": "https://uwaterloo.ca/chem13-news-magazine/node/108"
+ },
+ {
+  "id": "vanderbilt_physics_demo_066",
+  "type": "webpage",
+  "title": "Physics Demo 066",
+  "author": [
+   {
+    "literal": "Vanderbilt University"
+   }
+  ],
+  "URL": "https://vanderbilt.edu/physicsdemonstration/davesdemos/demonstrations/demo066.htm",
+  "container-title": "Physics Demonstrations"
+ },
+ {
+  "id": "massachusetts_in_levitron_playing",
+  "type": "webpage",
+  "title": "Levitron: Playing with Magnetic Levitation",
+  "author": [
+   {
+    "literal": "Massachusetts Institute of Technology"
+   }
+  ],
+  "URL": "https://web.mit.edu/viz/levitron/Physics.html"
+ },
+ {
+  "id": "university_of_te_the_crazy_spinner",
+  "type": "webpage",
+  "title": "The Crazy Spinner",
+  "author": [
+   {
+    "literal": "University of Texas at Austin"
+   }
+  ],
+  "URL": "https://web2.ph.utexas.edu/~coker2/index.files/science26.html"
+ },
+ {
+  "id": "austin_5d20_60_conduction_in_glass",
+  "type": "webpage",
+  "title": "5D20.60: Conduction in Glass",
+  "author": [
+   {
+    "literal": "University of Texas at Austin"
+   }
+  ],
+  "URL": "https://web2.ph.utexas.edu/~phy-demo/demo-txt/5d20-60.html",
+  "container-title": "Lecture Demonstrations"
+ },
+ {
+  "id": "clark_university_pull_back_car_exp",
+  "type": "webpage",
+  "title": "Pull-Back Car Experiment",
+  "author": [
+   {
+    "literal": "Clark University"
+   }
+  ],
+  "URL": "https://wordpress.clarku.edu/wp-content/uploads/sites/678/2021/05/Pull-Back-Car-Experiment-Sheet.pdf"
+ },
+ {
+  "id": "carnovsky_rgb_wallpapers",
+  "type": "webpage",
+  "title": "RGB wallpapers",
+  "author": [
+   {
+    "literal": "Carnovsky"
+   }
+  ],
+  "URL": "https://www.carnovsky.com/RGB_wallpapers.htm"
+ },
+ {
+  "id": "university_of_ox_float_and_sink",
+  "type": "webpage",
+  "title": "Float and sink",
+  "author": [
+   {
+    "literal": "University of Oxford, Department of Chemistry"
+   }
+  ],
+  "URL": "https://www.chem.ox.ac.uk/files/floatandsinkpdf"
+ },
+ {
+  "id": "university_of_re_leaping_ping_pong",
+  "type": "webpage",
+  "title": "Leaping ping-pong ball",
+  "author": [
+   {
+    "literal": "University of Regina"
+   }
+  ],
+  "URL": "https://www.cmste.uregina.ca/Quickstarts/leapingppball.html"
+ },
+ {
+  "id": "university_of_re_the_moving_cans",
+  "type": "webpage",
+  "title": "The Moving Cans",
+  "author": [
+   {
+    "literal": "University of Regina"
+   }
+  ],
+  "URL": "https://www.cmste.uregina.ca/Quickstarts/movingcans.html"
+ },
+ {
+  "id": "university_of_co_t590_entropy_stre",
+  "type": "webpage",
+  "title": "T590: Entropy – Stretching Rubber Bands",
+  "author": [
+   {
+    "literal": "University of Colorado"
+   }
+  ],
+  "URL": "https://www.colorado.edu/lab/lecture-demo-manual/thermochemistry/t590-entropy-stretching-rubber-bands"
+ },
+ {
+  "id": "american_associa_rocket_science",
+  "type": "webpage",
+  "title": "Rocket Science",
+  "author": [
+   {
+    "literal": "American Association of Physics Teachers"
+   }
+  ],
+  "URL": "https://www.compadre.org/Precollege/items/detail.cfm?ID=14157"
+ },
+ {
+  "id": "queen_mary_unive_the_glass_challen",
+  "type": "webpage",
+  "title": "The glass challenge",
+  "author": [
+   {
+    "literal": "Queen Mary University of London, cs4fn"
+   }
+  ],
+  "URL": "https://www.cs4fn.org/mathemagic/glasschallenge.php"
+ },
+ {
+  "id": "earth_learning_i_shadowlands",
+  "type": "webpage",
+  "title": "Shadowlands",
+  "author": [
+   {
+    "literal": "Earth Learning Idea"
+   }
+  ],
+  "URL": "https://www.earthlearningidea.com/PDF/423_Shadowlands.pdf"
+ },
+ {
+  "id": "exploratorium_bird_in_the_cage",
+  "type": "webpage",
+  "title": "Bird in the Cage",
+  "author": [
+   {
+    "literal": "Exploratorium"
+   }
+  ],
+  "URL": "https://www.exploratorium.edu/snacks/bird-in-cage"
+ },
+ {
+  "id": "futility_closet_magic",
+  "type": "webpage",
+  "title": "Magic",
+  "author": [
+   {
+    "literal": "Futility Closet"
+   }
+  ],
+  "URL": "https://www.futilitycloset.com/2018/09/08/magic-4"
+ },
+ {
+  "id": "idaho_state_univ_effect_of_boat_an",
+  "type": "webpage",
+  "title": "Effect of boat and anchor on water level",
+  "author": [
+   {
+    "literal": "Idaho State University"
+   }
+  ],
+  "URL": "https://www.isu.edu/physics/outreach/physics-class-demos/dynamics-of-fluids/effect-of-boat-and-anchor-on-water-level/"
+ },
+ {
+  "id": "nasa_3_2_1_pop",
+  "type": "webpage",
+  "title": "3-2-1 POP!",
+  "author": [
+   {
+    "literal": "NASA"
+   }
+  ],
+  "URL": "https://www.nasa.gov/pdf/556922main_Adv-RS_321_Pop.pdf"
+ },
+ {
+  "id": "nagoya_city_scie_one_yen_coin_expe",
+  "type": "webpage",
+  "title": "One-yen coin experiment",
+  "author": [
+   {
+    "literal": "Nagoya City Science Museum"
+   }
+  ],
+  "URL": "https://www.ncsm.city.nagoya.jp/cgi-bin/en/exhibition_guide/exhibit.cgi?id=S416"
+ },
+ {
+  "id": "national_math_an_sizzle_and_slice",
+  "type": "webpage",
+  "title": "Sizzle and Slice",
+  "author": [
+   {
+    "literal": "National Math and Science Initiative"
+   }
+  ],
+  "URL": "https://www.nms.org/getmedia/11a13aa0-c719-42d4-844e-2350e7da089a/Sizzle-and-Slice.aspx"
+ },
+ {
+  "id": "national_science_independence_of_v",
+  "type": "webpage",
+  "title": "Independence of Velocity",
+  "author": [
+   {
+    "literal": "National Science Teaching Association"
+   }
+  ],
+  "URL": "https://www.nsta.org/resources/independence-velocity"
+ },
+ {
+  "id": "ogden_trust_purposeful_practicals",
+  "type": "webpage",
+  "title": "Purposeful practicals",
+  "author": [
+   {
+    "literal": "Ogden Trust"
+   }
+  ],
+  "URL": "https://www.ogdentrust.com/"
+ },
+ {
+  "id": "one_ahead_easy_magic_trick_for_beg",
+  "type": "webpage",
+  "title": "Easy magic trick for beginners",
+  "author": [
+   {
+    "literal": "One Ahead"
+   }
+  ],
+  "URL": "https://www.oneahead.com/easy-kids-beginner-magic-trick-learn-free"
+ },
+ {
+  "id": "purdue_1e_02",
+  "type": "webpage",
+  "title": "1E-02",
+  "author": [
+   {
+    "literal": "Purdue University"
+   }
+  ],
+  "URL": "https://www.physics.purdue.edu/demos/display_page.php?item=1E-02",
+  "container-title": "Physics Lecture Demonstrations"
+ },
+ {
+  "id": "purdue_1e_03_candle_in_rotating_be",
+  "type": "webpage",
+  "title": "1E-03, Candle in Rotating Bell Jar",
+  "author": [
+   {
+    "literal": "Purdue University"
+   }
+  ],
+  "URL": "https://www.physics.purdue.edu/demos/display_page.php?item=1E-03",
+  "container-title": "Physics Lecture Demonstrations"
+ },
+ {
+  "id": "purdue_1n_01_impact_time",
+  "type": "webpage",
+  "title": "1N-01, Impact Time",
+  "author": [
+   {
+    "literal": "Purdue University"
+   }
+  ],
+  "URL": "https://www.physics.purdue.edu/demos/display_page.php?item=1N-01",
+  "container-title": "Physics Lecture Demonstrations"
+ },
+ {
+  "id": "purdue_1n_05_elastic_collision_mag",
+  "type": "webpage",
+  "title": "1N-05, Elastic Collision (Magnets)",
+  "author": [
+   {
+    "literal": "Purdue University"
+   }
+  ],
+  "URL": "https://www.physics.purdue.edu/demos/display_page.php?item=1N-05",
+  "container-title": "Physics Lecture Demonstrations"
+ },
+ {
+  "id": "purdue_1q_30_bicycle_wheel_gyrosco",
+  "type": "webpage",
+  "title": "1Q-30: Bicycle Wheel Gyroscope",
+  "author": [
+   {
+    "literal": "Purdue University"
+   }
+  ],
+  "URL": "https://www.physics.purdue.edu/demos/display_page.php?item=1Q-30",
+  "container-title": "Physics Lecture Demonstrations"
+ },
+ {
+  "id": "purdue_2c_14_vortex_generator",
+  "type": "webpage",
+  "title": "2C-14: Vortex Generator",
+  "author": [
+   {
+    "literal": "Purdue University"
+   }
+  ],
+  "URL": "https://www.physics.purdue.edu/demos/display_page.php?item=2C-14",
+  "container-title": "Physics Lecture Demonstrations"
+ },
+ {
+  "id": "pennsylvania_cd_disk_diffraction_g",
+  "type": "webpage",
+  "title": "CD Disk Diffraction Grating",
+  "author": [
+   {
+    "literal": "University of Pennsylvania"
+   }
+  ],
+  "URL": "https://www.physics.upenn.edu/demolab/manuem/li10.html",
+  "container-title": "Physics Demonstration Lab"
+ },
+ {
+  "id": "pennsylvania_rf_shielding",
+  "type": "webpage",
+  "title": "RF Shielding",
+  "author": [
+   {
+    "literal": "University of Pennsylvania"
+   }
+  ],
+  "URL": "https://www.physics.upenn.edu/demolab/manuem/li9.html",
+  "container-title": "Physics Demonstration Lab"
+ },
+ {
+  "id": "pennsylvania_galilean_relativity",
+  "type": "webpage",
+  "title": "Galilean Relativity",
+  "author": [
+   {
+    "literal": "University of Pennsylvania"
+   }
+  ],
+  "URL": "https://www.physics.upenn.edu/demolab/manumech/ik6.html",
+  "container-title": "Physics Demonstration Lab"
+ },
+ {
+  "id": "pennsylvania_inclined_plane_with_f",
+  "type": "webpage",
+  "title": "Inclined Plane with Frets",
+  "author": [
+   {
+    "literal": "University of Pennsylvania"
+   }
+  ],
+  "URL": "https://www.physics.upenn.edu/demolab/manumech/ma12.html",
+  "container-title": "Physics Demonstration Lab"
+ },
+ {
+  "id": "pennsylvania_train_set",
+  "type": "webpage",
+  "title": "Train Set",
+  "author": [
+   {
+    "literal": "University of Pennsylvania"
+   }
+  ],
+  "URL": "https://www.physics.upenn.edu/demolab/manumech/ma7.html",
+  "container-title": "Physics Demonstration Lab"
+ },
+ {
+  "id": "pennsylvania_falling_coffee_filter",
+  "type": "webpage",
+  "title": "Falling Coffee Filters",
+  "author": [
+   {
+    "literal": "University of Pennsylvania"
+   }
+  ],
+  "URL": "https://www.physics.upenn.edu/demolab/manumech/ms7.html",
+  "container-title": "Physics Demonstration Lab"
+ },
+ {
+  "id": "pennsylvania_center_of_mass_demons",
+  "type": "webpage",
+  "title": "Center of Mass Demonstration--High Wire Cyclist",
+  "author": [
+   {
+    "literal": "University of Pennsylvania"
+   }
+  ],
+  "URL": "https://www.physics.upenn.edu/demolab/manumech/vs5.html",
+  "container-title": "Physics Demonstration Lab"
+ },
+ {
+  "id": "pennsylvania_dominoes",
+  "type": "webpage",
+  "title": "Dominoes",
+  "author": [
+   {
+    "literal": "University of Pennsylvania"
+   }
+  ],
+  "URL": "https://www.physics.upenn.edu/demolab/manumech/wh12.html",
+  "container-title": "Physics Demonstration Lab"
+ },
+ {
+  "id": "pennsylvania_speaker_as_microphone",
+  "type": "webpage",
+  "title": "Speaker as Microphone",
+  "author": [
+   {
+    "literal": "University of Pennsylvania"
+   }
+  ],
+  "URL": "https://www.physics.upenn.edu/demolab/manumech/wh26.html",
+  "container-title": "Physics Demonstration Lab"
+ },
+ {
+  "id": "royal_institutio_experimental_home",
+  "type": "webpage",
+  "title": "ExpeRimental: homemade lava lamp",
+  "author": [
+   {
+    "literal": "Royal Institution"
+   }
+  ],
+  "URL": "https://www.rigb.org/learning/activities-and-resources/homemade-lava-lamp"
+ },
+ {
+  "id": "royal_institutio_static_magic",
+  "type": "webpage",
+  "title": "Static magic",
+  "author": [
+   {
+    "literal": "Royal Institution"
+   }
+  ],
+  "URL": "https://www.rigb.org/sites/default/files/attachments/staticmagic_infosheet2_1_1.pdf"
+ },
+ {
+  "id": "science_science_on_stage_ireland_2",
+  "type": "webpage",
+  "title": "Science on Stage Ireland 2017 booklet",
+  "author": [
+   {
+    "literal": "Science on Stage Ireland"
+   }
+  ],
+  "URL": "https://www.science-on-stage.eu/sites/sons-eu/files/material/sons-2017_booklet_ireland.pdf"
+ },
+ {
+  "id": "science_science_on_stage_ireland_2_2",
+  "type": "webpage",
+  "title": "Science on Stage Ireland 2015 booklet",
+  "author": [
+   {
+    "literal": "Science on Stage Ireland"
+   }
+  ],
+  "URL": "https://www.science-on-stage.eu/sites/sons-eu/files/material/sons2015_booklet_ireland.pdf#page=29"
+ },
+ {
+  "id": "science_buddies_lift_ice_cubes_wit",
+  "type": "webpage",
+  "title": "Lift Ice Cubes with Chemistry",
+  "author": [
+   {
+    "literal": "Science Buddies"
+   }
+  ],
+  "URL": "https://www.sciencebuddies.org/stem-activities/lift-ice-cubes"
+ },
+ {
+  "id": "science_friday_build_an_ultra_high",
+  "type": "webpage",
+  "title": "Build An Ultra High-Speed Toy Out Of Paper",
+  "author": [
+   {
+    "literal": "Science Friday"
+   }
+  ],
+  "URL": "https://www.sciencefriday.com/educational-resources/measure-the-rotational-speed-of-a-toy/"
+ },
+ {
+  "id": "science_science_on_stage_ireland",
+  "type": "webpage",
+  "title": "Science on Stage Ireland",
+  "author": [
+   {
+    "literal": "Science on Stage Ireland"
+   }
+  ],
+  "URL": "https://www.scienceonstage.ie/"
+ },
+ {
+  "id": "science_science_on_stage_ireland_2_3",
+  "type": "webpage",
+  "title": "Science on Stage Ireland 2019 booklet",
+  "author": [
+   {
+    "literal": "Science on Stage Ireland"
+   }
+  ],
+  "URL": "https://www.scienceonstage.ie/wp-content/uploads/2020/05/SonS2019p83.pdf"
+ },
+ {
+  "id": "stem_learning_wave_machine",
+  "type": "webpage",
+  "title": "Wave machine",
+  "author": [
+   {
+    "literal": "STEM Learning"
+   }
+  ],
+  "URL": "https://www.stem.org.uk/resources/elibrary/resource/27031/wave-machine"
+ },
+ {
+  "id": "stem_learning_ice_and_blocks_demon",
+  "type": "webpage",
+  "title": "Ice and blocks demonstration",
+  "author": [
+   {
+    "literal": "STEM Learning"
+   }
+  ],
+  "URL": "https://www.stem.org.uk/rxu5t"
+ },
+ {
+  "id": "teachengineering_a_shot_under_pres",
+  "type": "webpage",
+  "title": "A Shot Under Pressure",
+  "author": [
+   {
+    "literal": "TeachEngineering, University of Colorado Boulder"
+   }
+  ],
+  "URL": "https://www.teachengineering.org/activities/cub_bernoulli_lesson01_activity1"
+ },
+ {
+  "id": "the_happy_scient_two_straws",
+  "type": "webpage",
+  "title": "Two straws",
+  "author": [
+   {
+    "literal": "The Happy Scientist"
+   }
+  ],
+  "URL": "https://www.thehappyscientist.com/node/1185"
+ },
+ {
+  "id": "the_naked_scient_blowing_out_a_can",
+  "type": "webpage",
+  "title": "Blowing out a candle behind a box",
+  "author": [
+   {
+    "literal": "The Naked Scientists"
+   }
+  ],
+  "URL": "https://www.thenakedscientists.com/comment/16750"
+ },
+ {
+  "id": "trefl_magic_trick_instructions",
+  "type": "webpage",
+  "title": "Magic trick instructions",
+  "author": [
+   {
+    "literal": "Trefl"
+   }
+  ],
+  "URL": "https://www.trefl.com/lp/?p=9081"
+ },
+ {
+  "id": "university_of_th_powerful_pencil",
+  "type": "webpage",
+  "title": "Powerful pencil",
+  "author": [
+   {
+    "literal": "University of the Highlands and Islands"
+   }
+  ],
+  "URL": "https://www.uhi.ac.uk/en/t4-media/one-web/university/stem/isf/activity-sheets/floating-pencil.pdf"
+ },
+ {
+  "id": "university_of_th_lemon_versus_lime",
+  "type": "webpage",
+  "title": "Lemon versus Lime",
+  "author": [
+   {
+    "literal": "University of the Highlands and Islands"
+   }
+  ],
+  "URL": "https://www.uhi.ac.uk/en/t4-media/one-web/university/stem/isf/busking-22/lemon-versus-lime.pdf"
+ },
+ {
+  "id": "vanderbilt_physics_demo_003_ball_h",
+  "type": "webpage",
+  "title": "Physics Demo 003: Ball hitting a brick, with and without clay",
+  "author": [
+   {
+    "literal": "Vanderbilt University"
+   }
+  ],
+  "URL": "https://www.vanderbilt.edu/physicsdemonstration/davesdemos/demonstrations/demo003.htm",
+  "container-title": "Physics Demonstrations"
+ },
+ {
+  "id": "vanderbilt_physics_demo_018_smoke",
+  "type": "webpage",
+  "title": "Physics Demo 018: Smoke box, mirror and water tank",
+  "author": [
+   {
+    "literal": "Vanderbilt University"
+   }
+  ],
+  "URL": "https://www.vanderbilt.edu/physicsdemonstration/davesdemos/demonstrations/demo018.htm",
+  "container-title": "Physics Demonstrations"
+ },
+ {
+  "id": "vanderbilt_physics_demo_032",
+  "type": "webpage",
+  "title": "Physics Demo 032",
+  "author": [
+   {
+    "literal": "Vanderbilt University"
+   }
+  ],
+  "URL": "https://www.vanderbilt.edu/physicsdemonstration/davesdemos/demonstrations/demo032.htm",
+  "container-title": "Physics Demonstrations"
+ },
+ {
+  "id": "vanderbilt_physics_demo_053_laser",
+  "type": "webpage",
+  "title": "Physics Demo 053: Laser light carried in a stream of water",
+  "author": [
+   {
+    "literal": "Vanderbilt University"
+   }
+  ],
+  "URL": "https://www.vanderbilt.edu/physicsdemonstration/davesdemos/demonstrations/demo053.htm",
+  "container-title": "Physics Demonstrations"
+ },
+ {
+  "id": "vanderbilt_physics_demo_064",
+  "type": "webpage",
+  "title": "Physics Demo 064",
+  "author": [
+   {
+    "literal": "Vanderbilt University"
+   }
+  ],
+  "URL": "https://www.vanderbilt.edu/physicsdemonstration/davesdemos/demonstrations/demo064.htm",
+  "container-title": "Physics Demonstrations"
+ },
+ {
+  "id": "vanderbilt_physics_demo_122_throwi",
+  "type": "webpage",
+  "title": "Physics Demo 122: Throwing a medicine ball from a barber chair",
+  "author": [
+   {
+    "literal": "Vanderbilt University"
+   }
+  ],
+  "URL": "https://www.vanderbilt.edu/physicsdemonstration/davesdemos/demonstrations/demo122.htm",
+  "container-title": "Physics Demonstrations"
+ },
+ {
+  "id": "vanderbilt_physics_demo_211_ac_and",
+  "type": "webpage",
+  "title": "Physics Demo 211: AC and DC current through a looped filament near a magnet",
+  "author": [
+   {
+    "literal": "Vanderbilt University"
+   }
+  ],
+  "URL": "https://www.vanderbilt.edu/physicsdemonstration/davesdemos/demonstrations/demo211.htm",
+  "container-title": "Physics Demonstrations"
+ },
+ {
+  "id": "university_of_yo_medicines_from_mi",
+  "type": "webpage",
+  "title": "Medicines from Microbes",
+  "author": [
+   {
+    "literal": "University of York, Centre for Industry Education Collaboration"
+   }
+  ],
+  "URL": "https://www.york.ac.uk/ciec/resources/primary/medicines-from-microbes/"
+ },
+ {
+  "id": "youtube_lying_on_a_bed_of_nails_vi",
+  "type": "webpage",
+  "title": "Lying on a bed of nails (video)",
+  "author": [
+   {
+    "literal": "YouTube"
+   }
+  ],
+  "URL": "https://youtu.be/P1zfktn4AzU?t=38"
+ },
+ {
+  "id": "brock_em",
+  "type": "book",
+  "title": "Stories from Physics: Electricity and Magnetism",
+  "author": [
+   {
+    "family": "Brock",
+    "given": "Richard"
+   }
+  ],
+  "publisher": "Institute of Physics"
+ },
+ {
+  "id": "ehrlich_toast",
+  "type": "book",
+  "title": "Why Toast Lands Jelly-Side Down",
+  "author": [
+   {
+    "family": "Ehrlich",
+    "given": "Robert"
+   }
+  ]
+ },
+ {
+  "id": "sprott_demos",
+  "type": "book",
+  "title": "Physics Demonstrations",
+  "author": [
+   {
+    "family": "Sprott",
+    "given": "Julien"
+   }
+  ]
  }
 ]

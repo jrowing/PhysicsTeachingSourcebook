@@ -1,0 +1,10 @@
+\documentclass[tikz,border=6pt]{standalone}
+\usepackage[T1]{fontenc}\usepackage{helvet}\renewcommand{\familydefault}{\sfdefault}
+\input{stickstyle.tex}
+\begin{document}
+\begin{tikzpicture}
+\draw[dsh] (0,0) circle (2.6); \draw[ln,fill=ptblue!35] (0,0) circle (0.6); \node[s] at (0,0) {Earth};
+\foreach \a in {0,60,...,300}{\begin{scope}[rotate=\a,xshift=2.6cm] \draw[ln,fill=ptgrey!35] (0,0) circle (0.36); \fill[ptred] (-0.36,0) -- (-0.05,0.16) -- (-0.05,-0.16) -- cycle; \end{scope}}
+\draw[motion] (20:3.25) arc[start angle=20,end angle=48,radius=3.25]; \node[s,anchor=west] at (3.4,-1.1) {the red mark always\\faces the Earth, so in\\one orbit the Moon\\turns round once};
+\end{tikzpicture}
+\end{document}

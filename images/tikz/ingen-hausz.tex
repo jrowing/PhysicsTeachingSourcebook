@@ -1,0 +1,10 @@
+\documentclass[tikz,border=6pt]{standalone}
+\usepackage[T1]{fontenc}\usepackage{helvet}\renewcommand{\familydefault}{\sfdefault}
+\input{stickstyle.tex}
+\begin{document}
+\begin{tikzpicture}
+\draw[ln,fill=ptred!15] (-1.6,0) rectangle (0,4.2); \node[s] at (-0.8,2.1) {steam\\inside}; \draw[motion,draw=ptred] (-2.7,3.6) -- (-1.7,3.6); \node[s] at (-2.3,3.95) {steam in}; \draw[motion,draw=ptred] (-1.7,0.4) -- (-2.7,0.4);
+\foreach \y/\m/\l/\c in {3.8/copper/3.9/orange!80!black,3.0/aluminium/3.0/ptgrey,2.2/brass/2.1/yellow!70!black,1.4/iron/1.6/ink!60,0.6/glass/0.3/ptblue!25}{\draw[line width=6pt,draw=\c] (0.05,\y) -- (4.8,\y); \draw[line width=9pt,draw=white,opacity=0.65] (\l,\y) -- (4.8,\y); \draw[ln,fill=ptgreen!50] (\l-0.08,\y-0.22) rectangle (\l+0.08,\y+0.22); \node[s,anchor=west] at (4.95,\y) {\m};}
+\node[s] at (2.4,-0.1) {wax has melted as far as each slider};
+\end{tikzpicture}
+\end{document}

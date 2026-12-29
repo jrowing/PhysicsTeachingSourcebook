@@ -1,0 +1,10 @@
+\documentclass[tikz,border=6pt]{standalone}
+\usepackage[T1]{fontenc}\usepackage{helvet}\renewcommand{\familydefault}{\sfdefault}
+\input{stickstyle.tex}
+\begin{document}
+\begin{tikzpicture}
+\draw[ln,fill=ptred!40] (-1.6,-0.25) rectangle (-0.4,0.25); \draw[ray,line width=0.8pt] (-0.4,0) -- (3,1.1) (-0.4,0) -- (3,-1.1); \draw[ln,fill=ink] (3,0) ellipse (0.09 and 0.42); \draw[ray,line width=0.8pt] (3,0.42) -- (6.2,0) (3,-0.42) -- (6.2,0); \draw[line width=2pt] (6.2,-1.9) -- (6.2,1.9);
+\begin{scope}[xshift=8.3cm] \fill[ptred!55] (0,0) circle (1.6); \fill[ink] (0,0) circle (1.0); \foreach \r in {1.12,1.27,1.4} \draw[draw=ptred!20,line width=1.2pt] (0,0) circle (\r); \fill[ptred!80!white] (0,0) circle (0.13); \node[s] at (0,-1.95) {what you see on the wall}; \end{scope}
+\node[s] at (-1.0,0.55) {laser and lens}; \node[s] at (3,-1.6) {ball bearing}; \node[s] at (4.6,1.45) {light bending round the\\edge arrives in phase}; 
+\end{tikzpicture}
+\end{document}

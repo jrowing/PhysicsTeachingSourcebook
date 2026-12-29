@@ -5,6 +5,59 @@ format: html
 
 Friction is usually taught in a way that confuses students without anyone meaning to. One lesson tells them to "ignore air resistance" for falling objects, as if friction only happened between solid surfaces. The next lesson is about parachutists, whose lives depend on it. No wonder forces start to look like a set of arbitrary rules that change from lesson to lesson. It's much better to treat friction from the start as a family of forces, including air resistance and drag, that always oppose relative motion, and to be explicit about when and why we choose to leave them out.
 
+::: {.content-visible when-profile="plain"}
+## The ideas in plain words
+
+Friction is so familiar that we stop noticing it. Yet you couldn't walk, write, hold a cup or tie your shoes without it.
+
+### A force that says no
+
+Friction acts wherever two surfaces touch and one is sliding over the other, or trying to. It always acts to prevent the sliding. Push a book to the right across a table and friction on the book points left.
+
+Even surfaces that look smooth are rough if you magnify them enough. When you press two together, they only truly touch at a few high spots, and at those spots they stick slightly. Sliding means breaking those tiny joins over and over again.
+
+### Friction adjusts itself
+
+Push gently on a heavy wardrobe. It doesn't move, so the forces must balance, and friction must be pushing back exactly as hard as you are. Push harder and friction pushes harder too. This is **static friction**, and it does whatever it needs to, up to a limit.
+
+Go past the limit and the wardrobe suddenly starts to slide. Once it's moving, friction usually drops a little and stays roughly constant. That's **sliding** (or kinetic) friction. You'll have noticed that it's harder to get heavy furniture going than to keep it going.
+
+### What changes it, and what doesn't
+
+Two things matter. One is what the surfaces are made of. We describe that with a number called the **coefficient of friction**: small for ice, close to 1 for rubber on dry concrete. The other is how hard the surfaces are pressed together. Double the load and you double the friction. A 20 kg box on a floor with a coefficient of 0.4 takes about 80 N to shift. Put another 20 kg on top and it takes 160 N.
+
+What surprises everyone is that the *area* doesn't matter, at least for simple hard surfaces. Drag a brick on its large face or on its narrow side and it takes about the same force. On the narrow side there's less area, but the weight presses harder on each bit of it, and the two effects cancel out.
+
+### Friction in air and water
+
+Moving through a fluid is different, because this kind of friction depends on speed. The faster you go, the harder the air pushes back. That's why falling things don't speed up for ever. A skydiver accelerates until the drag has grown to equal her weight. Then the forces balance and she falls at a steady **terminal velocity**.
+
+Gravity is still pulling her at that point. The resultant is zero, so her speed stays the same. The first law again.
+
+### Friend and nuisance
+
+Shoes, brakes, screws and knots all depend on friction. In engines and hinges we don't want it, so we use oil to keep surfaces apart, or balls and rollers so that things roll instead of sliding. Either way, work done against friction ends up warming things. Rub your hands together and you'll feel it.
+
+### Where students go wrong
+
+-   **"Friction always slows things down."** It always opposes *sliding*. When you walk, your foot tries to slide backwards, so friction pushes you forwards.
+-   **"Friction always equals $\mu$ times the normal force."** That's the maximum. A book sitting on a level table has no friction on it at all.
+-   **"At terminal velocity she's stopped accelerating, so gravity has stopped."** Gravity and drag are both still there, and equal.
+-   **"She goes up when she opens the parachute."** She slows down. It only looks like going up because the person filming is still falling fast.
+
+### If they ask
+
+**"Why do racing cars have wide tyres, if area doesn't matter?"** Rubber is soft and sticky, and doesn't follow the simple rule. Wide tyres also spread the wear and stay cooler.
+
+**"Why is ice slippery?"** The top layer of molecules is loose and almost liquid, even well below freezing, and it acts as a lubricant. Physicists argued over the details for more than a century.
+
+### Demos to start with
+
+[*Friction between books*][Friction between books], [*The pecking woodpecker toy*][The pecking woodpecker toy] and [*Two home-made hovercraft*][Two home-made hovercraft].
+
+[*AI has been used to help make this a readable and sensible summary for non-specialists.*]{.plain-terms-note}
+:::
+
 ## Basic Theory
 
 ### What is Friction?
@@ -56,13 +109,13 @@ $$
 | Coefficient of friction | $\mu_s, \mu_k$ | Dimensionless | Depends on surfaces |
 | Normal force | $N$ | Depends on situation | Usually $N = mg$ on flat surface |
 
-**Theory section by** Joe Rowing. For a fuller treatment, see Paul Peter Urone and Roger Hinrichs, [*College Physics 2e*](https://openstax.org/details/books/college-physics-2e) (OpenStax, 2022), chapter 5.
+For a fuller treatment, see Paul Peter Urone and Roger Hinrichs, [*College Physics 2e*](https://openstax.org/details/books/college-physics-2e) (OpenStax, 2022), chapter 5.
 
 ## Stories to enrich
 
 ### The Tragedy on the Rails: The Tay Bridge Disaster (1879)
 
-![](images/clipboard-3717432636.png){fig-align="center" width="50%"}
+![Searching the Tay after the disaster. *Unknown artist, public domain.*](images/clipboard-3717432636.png){fig-align="center" width="55%"}
 
 On the stormy night of 28 December 1879, a train was crossing the Tay Bridge at Dundee when a violent gust brought the middle of the bridge down, taking the train and everyone on it into the river. The Court of Inquiry blamed the designer, Sir Thomas Bouch, for not allowing properly for the sideways force of the wind. It also found poor-quality cast iron and badly maintained cross-bracing: loose joints let the tall girders sway and work themselves apart in the gale. After that, wind loading became a standard part of bridge design, and the Forth Bridge that followed was built to be enormously strong.
 
@@ -70,7 +123,7 @@ On the stormy night of 28 December 1879, a train was crossing the Tay Bridge at 
 
 ### The Match That Changed the World
 
-![](images/clipboard-88334733.png){fig-align="center" width="50%"}
+![An early notice of Walker's matches, from the *Sheffield Independent* of 10 October 1829. *Unknown author, public domain.*](images/stories/walker-notice.png){.story-picture .in-text fig-align="center" width="55%"}
 
 In 1826 John Walker, a chemist in Stockton-on-Tees, was stirring a mixture of chemicals when he noticed that a dried blob on the end of his stick burst into flame when he scraped it along the hearth. The heat from friction was enough to set it off. He started selling "friction lights" the next year, and lighting a fire went from a chore with a flint and tinder to a flick of the wrist. Walker never patented them - he thought they were too useful to keep to himself.
 
@@ -80,7 +133,7 @@ It's worth asking the class where the energy comes from. It's a nice way into wo
 
 ### Tanks on Ice: the Eastern Front
 
-![](images/clipboard-320888596.png){fig-align="center" width="50%"}
+![A German Panzer III in the winter of 1942--43. *Unknown photographer, public domain.*](images/stories/panzer-winter.jpg){.story-picture .in-text fig-align="center" width="55%"}
 
 In the winters of 1941 to 1943, German tanks on the Eastern Front struggled badly in the snow and ice. Their tracks were narrow, so they pressed hard into soft snow, sank in, and slid about on ice. Soviet tanks such as the T-34 had much wider tracks. The Germans eventually issued wider track extensions, called *Ostketten* ("east chains"), to spread the load and get more grip. It's a good example to use when you get on to pressure as well as friction.
 
@@ -88,7 +141,7 @@ In the winters of 1941 to 1943, German tanks on the Eastern Front struggled badl
 
 ### Da Vinci’s Secret Notes on Friction
 
-![](images/clipboard-4283182773.png)
+![Leonardo's sketches of his friction experiments. *Leonardo da Vinci, public domain.*](images/clipboard-4283182773.png){fig-align="center" width="75%"}
 
 Leonardo da Vinci worked out the basic laws of friction about two hundred years before anyone else. In his notebooks, written in his famous mirror writing, he recorded that friction is proportional to the load and doesn't depend on the area of contact, with sketches of blocks being dragged across surfaces. But the notebooks weren't published, and the laws are usually credited to Guillaume Amontons, who rediscovered them in 1699.
 
@@ -96,13 +149,15 @@ Leonardo da Vinci worked out the basic laws of friction about two hundred years 
 
 ### The Ancient Egyptian Sled and the Water Trick
 
-![](images/clipboard-1785206215.png)
+![The scene in the tomb of Djehutihotep, drawn in the 19th century. The man pouring is standing at the front of the sledge. *John Gardner Wilkinson, public domain.*](images/stories/djehutihotep.jpg){.story-picture .in-text fig-align="center" width="90%"}
 
 Egyptian wall paintings show huge statues being hauled across the desert on wooden sledges. One, in the tomb of Djehutihotep, shows a man at the front pouring liquid onto the sand in front of the sledge. For a long time this was taken to be a ritual. In 2014, physicists in Amsterdam tried pulling a sledge across sand in the lab: with just the right amount of water the sand stiffens, the sledge stops ploughing up a heap in front of it, and the pulling force needed drops to about half. The man with the jug wasn't performing a ritual. He was doing the physics.
 
 *Sources:* [@fall2014]
 
 ### The Ice That Was Too Smooth
+
+![A gentoo penguin on a surface with enough friction. *Godot13, CC BY-SA 4.0.*](images/stories/gentoo-penguin.jpg){.story-picture width="45%"}
 
 In 2014, a group of gentoo penguins at The Deep, an aquarium in Hull, had to be taken off display because their new artificial ice floor was too slippery for them.
 
@@ -114,13 +169,15 @@ The aquarium had to fit a special anti-slip covering for its seven penguins. A m
 
 ### The Mystery of the Climbing Gecko
 
-![](images/clipboard-954966952.png){fig-align="center" width="32%"}
+![The underside of a gecko's foot on glass. *Bjørn Christian Tørrissen, CC BY-SA 3.0.*](images/stories/gecko-foot.jpg){.story-picture .in-text fig-align="center" width="38%"}
 
 Geckos can walk across ceilings, and for a long time nobody knew how. It isn't suction or glue. Their toes are covered in millions of microscopic hairs, each split into hundreds of even finer tips, which get so close to the surface that the weak van der Waals attractions between molecules add up to a very strong grip. Engineers now copy them to make pads that let robots, and people, climb glass walls.
 
 *Sources:* [@autumn2000]
 
 ### The Violinist’s Rosin
+
+![A block of rosin. *Cjp24, CC BY-SA 4.0.*](images/stories/rosin.jpg){.story-picture width="45%" margin-width="64%"}
 
 String players rub rosin onto their bows, not to reduce friction but to get exactly the right amount. The bow has to grip the string, drag it sideways, let it slip back, and grip it again, hundreds of times a second. That stick-slip motion is what makes the string vibrate. Too little friction and you get no sound; too much and it scratches.
 
@@ -135,7 +192,7 @@ Clamp a long clear tube upright and drop a table tennis ball into the top. If th
 Air has to rush up through the narrow gap round the ball as the ball moves down, and that takes a pressure difference across the ball big enough to hold up its weight. The tighter the fit, the slower the fall. Try balls of different masses, or an empty plastic bottle in a wider tube with a little water added to make it heavier: the heavier the load, the faster the terminal speed. Students can time it over a measured length and plot terminal speed against weight.
 
 
-**Idea from:** a standard terminal-velocity demonstration; see the Stony Brook lecture demonstration ["Terminal Velocity – Bottle in Tube"](https://linguistics.stonybrook.edu/commcms/physics-lab-demo/c.-kinematics-and-dynamics/c4.-second-law-of-motion/terminal-velocity-bottle-tube.php).
+**See also:** [@stony_brook_univ_terminal_velocity].
 
 ::::::: {.callout-note collapse="true"}
 ## Practical Info:
@@ -176,8 +233,6 @@ KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star
 
 Clamp the plunger of a glass gas syringe so that it points straight up, and drop the barrel over it. Give the barrel a flick and it spins for a surprisingly long time, riding on a thin film of air trapped between the two glass surfaces. It's a lovely, cheap way to show how an air bearing works. Make sure both parts are clean and dry, and don't drop the barrel: glass syringes aren't cheap to replace!
 
-**Idea from:** Joe Rowing.
-
 ### A washer that spins for ten minutes
 
 Here's a toy for the front of the room. Clamp a strong magnet with one pole facing down, and let a short chain of clean steel ball bearings hang from it, each held to the one above by magnetism. At the bottom, a steel washer about 3 cm across should *just* hang from the last ball. Getting the chain the right length is the fiddly part: too short and the washer clings, too long and it falls.
@@ -185,7 +240,7 @@ Here's a toy for the front of the room. Clamp a strong magnet with one pole faci
 Blow gently across the edge of the washer to set it spinning. Because it touches the ball above at a single point, there is almost nothing to slow it down, and it will keep spinning for many minutes. Start it at the beginning of the lesson and ask later why it's still going. The same idea of a single point of contact, or no contact at all, is used in low-friction magnetic bearings.
 
 
-**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
+**Adapted from:** [@gibbs1999].
 
 ::::::: {.callout-note collapse="true"}
 ## Practical Info:
@@ -228,7 +283,7 @@ KS5: {{< fa star >}}
 
 **Observation:** The hard-boiled egg stays stopped. The raw egg starts spinning again, because the liquid inside is still going round and drags the shell with it. It's a good way to tell which is which without breaking them.
 
-**Idea from:** David Featonby, [*What happens next...?*](https://www.fisme.science.uu.nl/woudschotennatuurkunde/verslagen/Vrsl2014/werkgroepen/wg_20/wnd_2014_verslag_wg%2020%20verslag%20Featonby.pdf), no. 13. **See also:** Helen Joyce, ["Hardboiled detectives"](https://plus.maths.org/content/hardboiled-detectives), *Plus* magazine (2002).
+**Idea from:** [@featonby2014, no. 13]. **See also:** [@joyce2002].
 
 ### The pecking woodpecker toy
 
@@ -281,9 +336,11 @@ KS5: {{< fa star >}}
 ::::::
 :::::::
 
-**Idea from:** Ed van den Berg, *Two Hundred "Two Minute" Physics Demonstrations and Visualizations with Common Objects* (2025), §2.30 "Difference between static and kinetic friction".
+**Idea from:** [@vandenberg2025, §2.30 "Difference between static and kinetic friction"].
 
 ### Two home-made hovercraft
+
+![The hovercraft to the Isle of Wight. *HJ Mitchell, CC BY 4.0.*](images/stories/hovercraft.jpg){.story-picture width="45%" margin-width="70%"}
 
 **(a) Balloon power.** Glue a bottle cap with a hole in it over the hole in an old CD (or make your own 10 cm disc from hardboard). Blow up a balloon, pinch the neck, and stretch it over the cap. When you let go, the escaping air spreads out beneath the disc and holds it clear of the bench, and a flick sends it gliding from one end to the other. When the balloon empties, it stops dead, which shows what friction was doing all along.
 
@@ -324,7 +381,7 @@ KS5: {{< fa star >}}
 ::::::
 :::::::
 
-**Idea from:** *Physics Ideas and Experiments*, compiled by Randal Henly (ASE, 2006), a collection of notes from *School Science Review* (note by Colin Siddons).
+**Idea from:** [@henly2006, note by Colin Siddons].
 
 ### The matchbox that won't bounce
 
@@ -333,7 +390,7 @@ Drop a closed matchbox (a full one) on its end onto the bench from about 10 cm. 
 When the box hits the bench, the drawer keeps moving down and slides back into the box. Friction between the drawer and the case does work on it as it slides, and that work takes away the kinetic energy that would otherwise have gone into the bounce. It's a nice, cheap example of a collision designed to absorb energy, and leads straight into crumple zones and the way gymnasts bend their knees on landing.
 
 
-**Idea from:** a well-known matchbox puzzle; see [A Magic Classroom: Matchbox Drop Puzzle](https://amagicclassroom.com/uploads/3/4/5/2/34528828/matchbox_drop_puz.pdf).
+**See also:** [@magicclassroom_matchbox].
 
 ::::::: {.callout-note collapse="true"}
 ## Practical Info:
@@ -403,7 +460,7 @@ KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star
 ::::::
 :::::::
 
-**Idea from:** a classic lecture demonstration; see [UT Austin Lecture Demos 1Q10.50: Racing Soups](https://lecturedemos.ph.utexas.edu/demo/67).
+**See also:** [@austin_1q10_50_racing_soups].
 
 ### Friction between books
 
@@ -444,7 +501,7 @@ KS5: {{< fa star >}}
 ::::::
 :::::::
 
-**Idea from:** Ed van den Berg, *Two Hundred "Two Minute" Physics Demonstrations and Visualizations with Common Objects* (2025), §2.25 "Friction 2".
+**Idea from:** [@vandenberg2025, §2.25 "Friction 2"].
 
 ### A rope wrapped round a rolling pin
 
@@ -452,7 +509,7 @@ Tie a 1 kg mass (or a full tin) to a length of thick string and wrap the string 
 
 Friction between rope and pin acts all the way round the wrap, and each turn multiplies the effect. This is the capstan effect, which is the subject of the next demonstration.
 
-**Idea from:** David Featonby, [*What happens next...?*](https://www.fisme.science.uu.nl/woudschotennatuurkunde/verslagen/Vrsl2014/werkgroepen/wg_20/wnd_2014_verslag_wg%2020%20verslag%20Featonby.pdf), no. 15. **See also:** @sutton1938, demonstration M-52.
+**Idea from:** [@featonby2014, no. 15]. **See also:** [@sutton1938, demonstration M-52].
 
 ### Getting a cork out of a bottle
 
@@ -478,7 +535,7 @@ Push a cork right inside an empty wine bottle and ask how to get it out in one p
 ::::
 :::
 
-**Idea from:** a classic bar trick; see [Steve Spangler: Cork in a Wine Bottle Challenge](https://stevespangler.com/experiments/cork-wine-bottle/).
+**See also:** [@steve_cork_in_a_wine_bottle_challe].
 
 ::::::: {.callout-note collapse="true"}
 ## Practical Info:
@@ -533,7 +590,7 @@ The same effect dries out the wet sand round your foot on a beach: treading on i
 ::::
 :::
 
-**Idea from:** the University of the Highlands and Islands, ["Powerful pencil"](https://www.uhi.ac.uk/en/t4-media/one-web/university/stem/isf/activity-sheets/floating-pencil.pdf). It's descended from an old stage trick with a knife and a jar of rice.
+**Idea from:** [@university_of_th_powerful_pencil]. It's descended from an old stage trick with a knife and a jar of rice.
 
 ::::::: {.callout-note collapse="true"}
 ## Practical Info:
@@ -571,7 +628,7 @@ KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
 
 **Answer:** No - if you get the string length right, it stops well short. As the cup falls, the cork swings down on a shortening string and, because angular momentum is conserved, it speeds up and wraps the string round the pencil. The friction of the string on the pencil then stops the cup.
 
-**Idea from:** David Featonby, [*What happens next...?*](https://www.fisme.science.uu.nl/woudschotennatuurkunde/verslagen/Vrsl2014/werkgroepen/wg_20/wnd_2014_verslag_wg%2020%20verslag%20Featonby.pdf), no. 16. **See also:** Ed van den Berg, *Two Hundred "Two Minute" Physics Demonstrations and Visualizations with Common Objects* (2025), §2.14 "Rotational inertia 3".
+**Idea from:** [@featonby2014, no. 16]. **See also:** [@vandenberg2025, §2.14 "Rotational inertia 3"].
 
 ### Coin and paper drop
 
@@ -587,7 +644,7 @@ Drop a coin and a small piece of paper separately; then drop them side by side w
 
 (d) They land together: the coin keeps the air off the paper.
 
-**Idea from:** David Featonby, [*What happens next...?*](https://www.fisme.science.uu.nl/woudschotennatuurkunde/verslagen/Vrsl2014/werkgroepen/wg_20/wnd_2014_verslag_wg%2020%20verslag%20Featonby.pdf), no. 18. **See also:** David Featonby and Rute Oliveira, [*Money Matters*](https://www.science-on-stage.eu/material/money-matters-simple-science-experiments), 2.3.
+**Idea from:** [@featonby2014, no. 18]. **See also:** [@featonby_money, 2.3].
 
 ### Two egg boxes as rough surfaces
 
@@ -661,8 +718,6 @@ At constant speed, the pull on the force meter is equal to the friction. Plot fr
 ::::
 :::
 
-**Idea from:** Joe Rowing.
-
 ::::::: {.callout-note collapse="true"}
 ## Practical Info:
 
@@ -714,8 +769,6 @@ Friction depends on how hard the two surfaces press together. While the plank an
 [*AI has been used to help make this a readable and sensible summary for non-specialists.*]{.plain-terms-note}
 ::::
 :::
-
-**Idea from:** Joe Rowing.
 
 ::::::: {.callout-note collapse="true"}
 ## Practical Info:
@@ -770,7 +823,7 @@ Place an object on a board and slowly raise one end until the object just starts
 ::::
 :::
 
-**Idea from:** a standard experiment; see [Stay-at-Home Labs, Lab 2: Friction and Slope](https://ecampusontario.pressbooks.pub/stayhomelabs/?p=33).
+**See also:** [@ecampusontario_stay_at_home_labs_l].
 
 ::::::: {.callout-note collapse="true"}
 ## Practical Info:
@@ -839,7 +892,7 @@ KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star
 ::::::
 :::::::
 
-**Idea from:** David Rakestraw and Denvir Higgins, "Exploring Newton's Second Law and Kinetic Friction Using the Accelerometer Sensor in Smartphones", *The Physics Teacher* [@rakestraw2023].
+**Idea from:** [@rakestraw2023].
 
 ### Rope round a post: the capstan effect
 
@@ -894,7 +947,7 @@ KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star
 ::::::
 :::::::
 
-**Idea from:** @sutton1938, demonstration M-52.
+**Idea from:** [@sutton1938, demonstration M-52].
 
 ### Skidding cars: front or back brakes?
 
@@ -947,7 +1000,7 @@ KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
 ::::::
 :::::::
 
-**Idea from:** @sutton1938, demonstration M-53.
+**Idea from:** [@sutton1938, demonstration M-53].
 
 ### A friction-driven pendulum
 
@@ -999,7 +1052,7 @@ KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
 ::::::
 :::::::
 
-**Idea from:** @sutton1938, demonstration M-54.
+**Idea from:** [@sutton1938, demonstration M-54].
 
 ### Consistent friction: felt on a non-stick baking sheet
 
@@ -1053,7 +1106,7 @@ KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}}
 ::::::
 :::::::
 
-**Idea from:** *A Potpourri of Physics Teaching Ideas*, ed. Donna A. Berry (AAPT, 1987), a collection of notes from *The Physics Teacher*.
+**Idea from:** [@berry1987].
 
 ### Motorised tug of war
 
@@ -1106,4 +1159,4 @@ KS5: {{< fa star >}} {{< fa star >}}
 ::::::
 :::::::
 
-**Idea from:** George Amann, *Exploring Physics in the Classroom: an AAPT/PTRA Manual* (AAPT, 2005).
+**Idea from:** [@amann2005].

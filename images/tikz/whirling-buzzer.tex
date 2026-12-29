@@ -1,0 +1,9 @@
+\documentclass[tikz,border=6pt]{standalone}
+\usepackage[T1]{fontenc}\usepackage{helvet}\renewcommand{\familydefault}{\sfdefault}
+\input{stickstyle.tex}
+\begin{document}
+\begin{tikzpicture}
+\draw[dsh] (0,0) circle (1.7); \head{0,0}{0.3} \draw[ln] (0.3,0) -- (1.62,0); \draw[ln,fill=ptred!60] (1.55,-0.15) rectangle (1.85,0.15); \draw[ln,fill=ptred!60] (-0.15,1.55) rectangle (0.15,1.85); \draw[ln,fill=ptred!60] (-0.15,-1.85) rectangle (0.15,-1.55); 
+\draw[motion] (0.3,-1.72) -- (1.5,-1.72); \draw[motion] (-0.3,1.72) -- (-1.5,1.72); \draw[motion] (1.72,0.25) -- (1.72,1.2); \head{5.4,0}{0.35} \node[s] at (5.4,-0.65) {listener}; \node[s,anchor=west] at (1.65,-1.72) {coming towards you: higher pitch}; \node[s,anchor=west] at (0.4,2.1) {going away: lower pitch}; \node[s] at (0,-0.55) {hears no change}; \node[s] at (5.4,0.75) {seen from above};
+\end{tikzpicture}
+\end{document}

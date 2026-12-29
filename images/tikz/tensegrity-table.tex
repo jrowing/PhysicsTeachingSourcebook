@@ -1,0 +1,12 @@
+\documentclass[tikz,border=6pt]{standalone}
+\usepackage[T1]{fontenc}\usepackage{helvet}\renewcommand{\familydefault}{\sfdefault}
+\input{stickstyle.tex}
+\begin{document}
+\begin{tikzpicture}
+\draw[line width=4pt,draw=brown!70!black,line cap=round,line join=round] (-1.9,0) -- (1.9,0) (-1.2,0) -- (-1.2,1.9) -- (0,1.9);
+\draw[line width=4pt,draw=ptgrey!80!black,line cap=round,line join=round] (-1.9,3.2) -- (1.9,3.2) (1.2,3.2) -- (1.2,1.1) -- (0,1.1);
+\draw[draw=ptblue,line width=1.4pt] (0,1.82) -- (0,1.18); \draw[draw=ptblue,line width=1.1pt] (-1.8,0.08) -- (-1.8,3.12) (1.8,0.08) -- (1.8,3.12);
+\node[s,anchor=west,text=ptblue] at (2.1,1.6) {side cords stop\\it tipping over}; \node[s,anchor=east,text=ptblue] at (-2.1,1.5) {the short middle cord\\holds the top up};
+\draw[hair,draw=ptblue,-{Stealth[length=4pt]}] (-2.05,1.5) -- (-0.08,1.5); \node[s] at (0,3.6) {top}; \node[s] at (0,-0.4) {base}; \draw[force] (0,3.05) -- (0,2.2); \node[s,anchor=west] at (0.1,2.6) {weight};
+\end{tikzpicture}
+\end{document}

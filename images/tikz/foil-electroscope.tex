@@ -1,0 +1,8 @@
+\documentclass[tikz,border=6pt]{standalone}
+\usepackage[T1]{fontenc}\usepackage{helvet}\renewcommand{\familydefault}{\sfdefault}
+\input{stickstyle.tex}
+\begin{document}
+\begin{tikzpicture}
+\draw[ln,fill=ptgrey!60] (-0.25,3.4) rectangle (0.25,3.7); \draw[line width=2.4pt,draw=ptgrey!80!black] (-0.05,3.4) -- (-1.3,0) (0.05,3.4) -- (1.3,0); \foreach \y in {0.4,1.0,1.6,2.2} {\node[s,text=ptred] at ({-1.3+0.368*\y-0.25},\y) {\(+\)}; \node[s,text=ptred] at ({1.3-0.368*\y+0.25},\y) {\(+\)};} \draw[force] (-1.4,-0.3) -- (-2.2,-0.3); \draw[force] (1.4,-0.3) -- (2.2,-0.3); \draw[ln] (0.25,3.55) -- (2.4,3.55); \draw[ln,fill=ptgrey!30] (3.0,3.55) circle (0.6); \draw[ln,fill=ptgrey!50] (2.85,1.2) rectangle (3.15,2.97); \node[s,anchor=west] at (3.7,3.55) {Van de Graaff}; \node[s,anchor=east] at (-1.2,2.4) {two ribbons of\\kitchen foil};
+\end{tikzpicture}
+\end{document}

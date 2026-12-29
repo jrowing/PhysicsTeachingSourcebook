@@ -1,0 +1,8 @@
+\documentclass[tikz,border=6pt]{standalone}
+\usepackage[T1]{fontenc}\usepackage{helvet}\renewcommand{\familydefault}{\sfdefault}
+\input{stickstyle.tex}
+\begin{document}
+\begin{tikzpicture}
+\draw[ln,line width=2pt] (-0.9,4.2) -- (2.4,4.2); \fill[ink] (0,4.2) circle (0.09); \draw[line width=2pt,draw=orange!80!black] (0,4.2) -- (0,2.2); \draw[line width=2pt,draw=orange!80!black,opacity=0.4] (0,4.2) -- (1.15,1.35); \draw[ln,fill=ptred!55] (-0.6,1.5) rectangle (0.6,2.2); \draw[ln,fill=ptblue!45] (-0.6,0) rectangle (0.6,0.7); \node[s] at (0,1.85) {N}; \node[s] at (0,0.35) {S}; \draw[ln,fill=ptgrey!50] (-1.0,0) -- (-0.6,0) -- (-0.6,2.2) -- (-1.0,2.2) -- cycle; \fill[orange!80!black] (0,1.1) circle (0.16); \fill[white] (0,1.1) circle (0.06); \draw[force] (0.2,1.1) -- (1.4,1.1); \node[s,anchor=west] at (1.5,1.1) {force}; \foreach \x in {-0.35,0.35} \draw[draw=ptgreen,-{Stealth[length=4pt]},line width=1pt] (\x,1.45) -- (\x,0.75); \node[s,anchor=west] at (1.6,2.6) {the wire hangs in a loop,\\seen end-on: the current in\\the bottom comes towards you}; 
+\end{tikzpicture}
+\end{document}

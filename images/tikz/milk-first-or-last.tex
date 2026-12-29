@@ -1,0 +1,8 @@
+\documentclass[tikz,border=6pt]{standalone}
+\usepackage[T1]{fontenc}\usepackage{helvet}\renewcommand{\familydefault}{\sfdefault}
+\input{stickstyle.tex}
+\begin{document}
+\begin{tikzpicture}
+\draw[ax] (0,0) -- (6,0); \draw[ax] (0,0) -- (0,4); \node[s] at (3,-0.65) {time}; \node[s,rotate=90] at (-0.3,2) {temperature}; \draw[draw=ptblue,line width=1.4pt] (0,3.6) -- (0,2.95); \draw[draw=ptblue,line width=1.4pt] plot[domain=0:4.6,samples=50] (\x,{0.5+2.45*exp(-0.13*\x)}); \draw[ray] plot[domain=0:4.6,samples=50] (\x,{0.5+3.1*exp(-0.17*\x)}); \draw[ray] (4.6,1.918) -- (4.6,1.45); \draw[dsh] (4.6,0) -- (4.6,1.5); \node[s] at (4.6,-0.25) {5 min}; \node[s,anchor=west] at (4.75,1.95) {milk first: hotter}; \node[s,anchor=west] at (4.75,1.4) {milk last: cooler}; \node[s,anchor=west] at (1.1,3.4) {black coffee is hotter,\\so it cools faster};
+\end{tikzpicture}
+\end{document}

@@ -1,0 +1,9 @@
+\documentclass[tikz,border=6pt]{standalone}
+\usepackage[T1]{fontenc}\usepackage{helvet}\renewcommand{\familydefault}{\sfdefault}
+\input{stickstyle.tex}
+\begin{document}
+\begin{tikzpicture}
+\draw[ln] (-2.4,0) -- (2.4,0); \draw[{Stealth[length=6pt]}-{Stealth[length=6pt]},line width=1.6pt,draw=ptblue] (-2.2,0) -- (2.2,0); \draw[dsh,draw=ptred,line width=1.2pt] (0,0) ellipse (2.2 and 0.75); \draw[-{Stealth[length=6pt]},draw=ptred,line width=1.2pt] (0.15,-0.75) -- (0.35,-0.74); \draw[-{Stealth[length=6pt]},draw=ptred,line width=1.2pt] (-0.15,0.75) -- (-0.35,0.74);
+\foreach \x in {-0.55,0.55} \draw[ln,fill=white] (\x,-3.4) circle (0.3); \fill[ink!75] (0.25,-3.0) rectangle (0.85,-2.85); \fill[white] (-0.85,-3.0) rectangle (-0.25,-2.9); \node[s,anchor=west] at (1.0,-2.95) {dark lens over\\the right eye}; \node[s,anchor=west] at (2.6,0) {the bob really swings\\straight from side to side}; \node[s,anchor=west] at (1.8,-0.95) {but seems to go round}; \node[s] at (0,-4.05) {seen from above};
+\end{tikzpicture}
+\end{document}

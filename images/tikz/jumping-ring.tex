@@ -1,0 +1,10 @@
+\documentclass[tikz,border=6pt]{standalone}
+\usepackage[T1]{fontenc}\usepackage{helvet}\renewcommand{\familydefault}{\sfdefault}
+\input{stickstyle.tex}
+\begin{document}
+\begin{tikzpicture}
+\draw[ln,fill=ptgrey!40] (-0.35,0) rectangle (0.35,4.4); \draw[ln,fill=ptgrey!40] (-1.2,-0.4) rectangle (1.2,0); \foreach \y in {0.15,0.35,...,1.4} \draw[line width=2.2pt,draw=orange!80!black] (-0.75,\y) .. controls (-0.75,\y-0.12) and (0.75,\y-0.12) .. (0.75,\y+0.05);
+\draw[ln] (0.75,0.15) -- (2.2,0.15) (0.75,1.35) -- (2.2,1.35); \draw[ln,fill=white] (2.2,0.75) circle (0.35); \draw[ln] (2.2,0.15) -- (2.2,0.4) (2.2,1.35) -- (2.2,1.1); \node[s] at (2.2,0.75) {\(\sim\)}; \node[s,anchor=west] at (2.65,0.75) {a.c.};
+\draw[line width=4pt,draw=ptblue!60] (0,2.9) ++(-0.36,0.13) arc[start angle=130,end angle=410,x radius=0.68,y radius=0.2]; \draw[motion] (1.0,2.6) -- (1.0,3.8); \draw[motion] (-1.0,2.6) -- (-1.0,3.8); \node[s,anchor=west] at (1.15,3.1) {aluminium ring}; \node[s,anchor=east] at (-0.95,0.75) {coil}; \node[s,anchor=west] at (0.5,4.2) {iron core};
+\end{tikzpicture}
+\end{document}

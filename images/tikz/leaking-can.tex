@@ -1,0 +1,9 @@
+\documentclass[tikz,border=6pt]{standalone}
+\usepackage[T1]{fontenc}\usepackage{helvet}\renewcommand{\familydefault}{\sfdefault}
+\input{stickstyle.tex}
+\begin{document}
+\begin{tikzpicture}
+\foreach \x in {0,5}{\begin{scope}[xshift=\x cm] \fill[water] (-0.7,0) rectangle (0.7,2.0); \draw[ln] (-0.7,2.5) -- (-0.7,0) -- (0.7,0) -- (0.7,0.25) (0.7,0.45) -- (0.7,2.5); \end{scope}}
+\draw[draw=ptblue!70,line width=2.6pt] (0.7,0.35) .. controls (1.5,0.35) and (2.0,-0.3) .. (2.2,-1.3); \draw[ln] (-0.9,-0.05) -- (0.9,-0.05); \node[s] at (0,-1.7) {held still: the water\\squirts out}; \draw[motion] (3.7,2.0) -- (3.7,0.4); \draw[motion] (6.3,2.0) -- (6.3,0.4); \node[s,anchor=west] at (6.45,1.2) {\(g\)}; \node[s] at (5,-1.7) {falling freely: no pressure\\at the hole, no jet};
+\end{tikzpicture}
+\end{document}

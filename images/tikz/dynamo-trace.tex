@@ -1,0 +1,8 @@
+\documentclass[tikz,border=6pt]{standalone}
+\usepackage[T1]{fontenc}\usepackage{helvet}\renewcommand{\familydefault}{\sfdefault}
+\input{stickstyle.tex}
+\begin{document}
+\begin{tikzpicture}
+\foreach \y/\f/\a/\t in {0/1/0.4/{turned slowly},-2.7/2/0.85/{turned twice as fast}}{\begin{scope}[yshift=\y cm] \draw[ln,fill=ink!4] (0,-1.1) rectangle (6,1.1); \foreach \x in {1,2,...,5} \draw[hair,draw=ptgrey!60] (\x,-1.1) -- (\x,1.1); \draw[hair,draw=ptgrey] (0,0) -- (6,0); \draw[draw=ptgreen!80!black,line width=1.5pt] plot[domain=0:6,samples=140] (\x,{\a*sin(\x*120*\f)}); \node[s,anchor=west] at (6.2,0) {\t}; \end{scope}}
+\end{tikzpicture}
+\end{document}

@@ -1,0 +1,8 @@
+\documentclass[tikz,border=6pt]{standalone}
+\usepackage[T1]{fontenc}\usepackage{helvet}\renewcommand{\familydefault}{\sfdefault}
+\input{stickstyle.tex}
+\begin{document}
+\begin{tikzpicture}
+\fill[water] (-2.4,-1.8) rectangle (3.4,2.0); \draw[ln] (-2.4,2.6) -- (-2.4,-1.8) -- (3.4,-1.8) -- (3.4,2.6); \fill[white] (0,0) circle (1.02); \draw[hair] (0,0) circle (1.02); \fill[ink] (0,0) circle (0.88);  \coordinate (P) at (75:1.02); \draw[ray,line width=0pt] (0,0); \node[s,anchor=west] at (1.6,-1.2) {a film of air\\round the soot}; \draw[hair,-{Stealth[length=4pt]}] (1.6,-1.0) -- (0.78,-0.6);\draw[ray] (-1.42,2.55) -- (0.26,0.99); \draw[rayto] (0.26,0.99) -- (2.60,1.53); \node[s] at (-1.6,-1.5) {water}; \node[s,anchor=west] at (1.3,0.95) {totally reflected};
+\end{tikzpicture}
+\end{document}

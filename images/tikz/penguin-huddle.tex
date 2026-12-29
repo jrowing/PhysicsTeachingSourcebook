@@ -1,0 +1,8 @@
+\documentclass[tikz,border=6pt]{standalone}
+\usepackage[T1]{fontenc}\usepackage{helvet}\renewcommand{\familydefault}{\sfdefault}
+\input{stickstyle.tex}
+\begin{document}
+\begin{tikzpicture}
+\foreach \x/\y in {0/0,1/0,-1/0,0.5/0.87,-0.5/0.87,0.5/-0.87,-0.5/-0.87} \draw[ln,fill=ptred!35] (\x*0.82,\y*0.82) circle (0.4); \draw[ln,fill=ptred!75] (0,0) circle (0.4); \draw[ln,fill=ptblue!35] (4.6,0) circle (0.4); \foreach \a in {0,45,...,315} \draw[motion,line width=1pt] ($(4.6,0)+(\a:0.5)$) -- ($(4.6,0)+(\a:1.1)$); \foreach \a in {0,60,...,300} \draw[motion,line width=1pt] (\a:1.32) -- (\a:1.85); \node[s] at (0,-2.2) {the middle tube only\\touches warm neighbours}; \node[s] at (4.6,-2.2) {alone: it loses heat\\on every side};
+\end{tikzpicture}
+\end{document}

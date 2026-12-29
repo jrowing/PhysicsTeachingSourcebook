@@ -1,0 +1,8 @@
+\documentclass[tikz,border=6pt]{standalone}
+\usepackage[T1]{fontenc}\usepackage{helvet}\renewcommand{\familydefault}{\sfdefault}
+\input{stickstyle.tex}
+\begin{document}
+\begin{tikzpicture}
+\draw[ln] (-2.6,0) -- (2.6,0); \draw[line width=6pt,draw=ptblue!60,line cap=round] (-1.2,3.3) -- (0,2.4); \node[s,text=ptblue] at (0.25,2.2) {\(-Q\)}; \draw[line width=2.4pt,draw=ptgrey!80!black] (-0.3,0.55) -- (0.3,0.55); \node[s,text=ptred] at (0,0.75) {\(+\)}; \draw[force] (0.55,0.6) -- (0.55,1.5); \draw[force] (0.55,0.5) -- (0.55,-0.4); \node[s,anchor=west] at (0.65,1.2) {electrostatic attraction}; \node[s,anchor=west] at (0.65,-0.2) {weight}; \draw[dim] (-1.6,0) -- (-1.6,2.35); \node[s,fill=white] at (-1.6,1.2) {\(h\)}; \node[s,anchor=east] at (-1.35,3.3) {charged pen};
+\end{tikzpicture}
+\end{document}

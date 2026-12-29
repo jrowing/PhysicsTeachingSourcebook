@@ -3,6 +3,65 @@ title: "Current Electricity"
 format: html
 ---
 
+::: {.content-visible when-profile="plain"}
+## The ideas in plain words
+
+You can't see electricity, so students have to build a picture of it in their heads. Much of the trouble in this topic comes from muddling three ideas: what flows, what pushes it, and what it delivers.
+
+### What flows
+
+A metal wire is already full of electrons that are free to move, whether or not it's connected to anything. Connect a battery and they all start to drift along together. That flow of charge is the **current**, measured in amps. It's like the number of cars passing a bridge each second.
+
+The electrons themselves drift slowly, often less than a millimetre a second. The lamp still comes on at once because the whole circuit starts moving together, like a bicycle chain. Push one link and the far side moves immediately, although each link has only gone a little way.
+
+Current is *not* used up. Whatever flows into a lamp flows out of the other side. Put an ammeter on each side and let students see that the readings match.
+
+### What pushes it
+
+A battery gives the charge energy, and the **voltage** (or potential difference) tells you how much. One volt means one joule for every coulomb of charge. A 1.5 V cell gives each coulomb 1.5 J, and a 9 V battery gives each coulomb 9 J.
+
+Voltage is always measured *between two points*. That's why a voltmeter is connected across a component, with one lead on each side, while an ammeter sits in the circuit and has the current flowing through it. It makes no sense to say "the voltage through the lamp".
+
+### What gets in the way
+
+**Resistance** is how difficult it is for the current to get through. The electrons keep bumping into the vibrating atoms of the metal, and that warms it up. Long wires have more resistance than short ones, and thin wires have more than thick ones, just as with water pipes.
+
+The three quantities fit together as V = IR. More push gives more current. More resistance gives less. For a metal at a steady temperature the current is proportional to the voltage, and that's **Ohm's law**. A lamp doesn't follow it, because the filament gets hot and its resistance goes up.
+
+### One loop or several
+
+In a **series** circuit there's one path, so the same current goes through everything and the parts share the battery's voltage. Add another lamp and they all get dimmer. If one breaks, they all go out.
+
+In a **parallel** circuit each branch is connected straight across the battery, so each gets the full voltage. Add another lamp and the others don't change, but the battery has to supply more current. Houses are wired in parallel, so that you can switch the kitchen light off and leave the fridge running.
+
+Students expect adding a resistor always to raise the total resistance. In parallel it lowers it. Opening another checkout in a supermarket makes the queue move faster, even if that checkout is slow.
+
+### Power and fuses
+
+**Power** is voltage times current. A 3,000 W kettle on a 230 V supply takes about 13 A, which is why it needs a 13 A fuse. A phone charger needs a tiny fraction of that.
+
+A fuse is a thin piece of wire that melts if the current gets too big. It protects the cable from overheating and starting a fire. It doesn't protect you directly, because the current that can kill a person is far too small to blow it.
+
+### Where students go wrong
+
+-   **"The lamp uses up the current."** It transfers *energy*. The charge goes all the way round and back.
+-   **"The battery always supplies the same current."** It supplies (nearly) the same voltage. The current depends on what you connect.
+-   **"The current gets to the first lamp first."** In series they all light together, equally brightly if they're the same.
+-   **"Voltage flows."** Current flows. Voltage is a difference between two places.
+
+### If they ask
+
+**"Which way does current really go?"** In a metal, the electrons go from negative to positive. Our arrows go from positive to negative, because people chose the direction long before anyone had discovered electrons. Everything still works if you stick to the arrows.
+
+**"Why don't birds on a power line get a shock?"** Both feet are at almost the same voltage, so there's nothing to push a current through the bird. If it touched the line and the pylon at once, it would be a different story.
+
+### Demos to start with
+
+[*A circuit you can hold: the rope loop*][A circuit you can hold: the rope loop], [*Parallel circuit - the bath analogy*][Parallel circuit - the bath analogy] and [*The lemon battery*][The lemon battery].
+
+[*AI has been used to help make this a readable and sensible summary for non-specialists.*]{.plain-terms-note}
+:::
+
 ## Basic Theory
 
 #### Electric Charge ($q$)
@@ -70,7 +129,7 @@ format: html
 | Power                | $P$    | $P = VI = I^2R = V^2/R$ | watt (W)       |
 | Energy               | $E$    | $E = VIt$               | joule (J)      |
 
-**Theory section by** Joe Rowing. For a fuller treatment, see Paul Peter Urone and Roger Hinrichs, [*College Physics 2e*](https://openstax.org/details/books/college-physics-2e) (OpenStax, 2022), chapters 20 and 21.
+For a fuller treatment, see Paul Peter Urone and Roger Hinrichs, [*College Physics 2e*](https://openstax.org/details/books/college-physics-2e) (OpenStax, 2022), chapters 20 and 21.
 
 ## Stories to enrich
 
@@ -78,15 +137,21 @@ format: html
 
 In the 1780s Luigi Galvani, in Bologna, found that the legs of dissected frogs twitched when they were touched with two different metals. He decided the electricity came from the frog: "animal electricity". Alessandro Volta, in Pavia, thought the frog was just a very sensitive detector, and that the electricity came from the two metals. To prove it he left the frog out altogether, piling up discs of zinc and copper separated by card soaked in salt water. In 1800 he announced his "pile", the first battery. Both of them were partly right: nerves really do work electrically.
 
+![Galvani's frogs' legs and apparatus. *Library of Congress, public domain.*](images/stories/galvani-frogs.jpg){.story-picture .in-text fig-align="center" width="60%"}
+
 *Sources:* [@volta1800; @pancaldi2003]
 
 ### The War of the Currents: Edison vs Tesla
 
 In the 1880s Thomas Edison's company was building D.C. power stations in American cities, while George Westinghouse, who had bought Nikola Tesla's a.c. patents, was building A.C. ones. A.C. could be stepped up to high voltage with transformers and sent long distances with little loss, which D.C. couldn't. Edison's side fought the battle with propaganda rather than a science: the engineer Harold Brown, quietly helped by Edison's laboratory, electrocuted animals in public with A.C. to show how dangerous it was, and campaigned for it to be used in the new electric chair. A.C. won the war in the long run, because it was cheaper to distribute.
 
+![Overhead wires in New York during the blizzard of 1888. *Museum of the City of New York, public domain.*](images/stories/new-york-wires.jpg){.story-picture .in-text fig-align="center" width="38%"}
+
 *Sources:* [@jonnes2003; @moran2002]
 
 ### The Tragic Genius of Nikola Tesla
+
+![Tesla's Wardenclyffe Tower on Long Island. *Unknown photographer, public domain.*](images/stories/wardenclyffe.jpg){.story-picture width="45%" margin-width="61%"}
 
 At the end of the 1890s Tesla built enormous coils in Colorado Springs that threw artificial lightning tens of metres, and then started building a huge tower on Long Island to send power around the world without wires. His backer, J. P. Morgan, pulled out and the tower was never finished. Tesla died in a New York hotel room in 1943, almost penniless. Wireless phone chargers work on a much more modest version of his idea: two coils and a changing magnetic field.
 
@@ -100,11 +165,15 @@ Georg Ohm was a schoolteacher in Cologne when he published his law in 1827. Many
 
 ### The Longest Electrical Circuit: Telegraph Wires
 
+![HMS *Agamemnon* laying the Atlantic cable in 1858, as a whale crosses the line. *Robert Charles Dudley, Metropolitan Museum of Art, CC0.*](images/stories/agamemnon.jpg){.story-picture width="45%" margin-width="82%"}
+
 The first telegraph cable across the Atlantic was finished in 1858, (my great grandfather was on the boat that laid the cable) and Queen Victoria's 98-word message to President Buchanan took over sixteen hours to send. The cable failed within weeks, after its chief electrician, Wildman Whitehouse, tried to drive the signals through faster with 2000 volts. William Thomson (later Lord Kelvin) had argued that a long cable behaves like a huge capacitor, and that the answer was tiny currents and a very sensitive detector. His mirror galvanometer, in which a little mirror on the needle reflected a spot of light onto a scale, made the next cable, laid in 1866, work.
 
 *Sources:* [@gordon2002]
 
 ### J.J. Thomson and the Discovery of the Electron
+
+![Thomson's tube: the charged plates in the middle bend the beam. *Kurzon, public domain.*](images/stories/thomson-tube.png){.story-picture width="45%"}
 
 In 1897 J. J. Thomson deflected cathode rays with electric and magnetic fields, and showed that they were streams of negatively charged particles far lighter than even a hydrogen atom. Atoms had smaller parts after all. These electrons, as they came to be called, are what carry the current in a metal wire.
 
@@ -120,9 +189,13 @@ The first execution in the electric chair, of William Kemmler in New York in Aug
 
 In 1936 a clay jar about 2000 years old was found near Baghdad, containing a copper cylinder with an iron rod inside it. Fill it with vinegar and it gives about half a volt, so some people have claimed it was an ancient battery, used for electroplating. Most archaeologists think it was just a container for scrolls. Students can make their own and decide.
 
+![How the Baghdad jar might have worked, if it was a battery. *Chatsam, CC BY-SA 3.0.*](images/stories/baghdad-battery.png){.story-picture .in-text fig-align="center" width="39%"}
+
 *Sources:* [@wiki_baghdad]
 
 ### Daniell Cell and the Stable Current
+
+![A set of Daniell cells in the National Museum of American History. *Daderot and Wdwd, public domain.*](images/stories/daniell-cells.jpg){.story-picture width="45%" margin-width="65%"}
 
 Volta's pile and early cells soon ran down, because bubbles of hydrogen built up on the copper. In 1836 John Frederic Daniell, at King's College London, made a cell with copper in copper sulfate and zinc in zinc sulfate, separated by a porous pot. It gave a steady 1.1 V for a long time, and it powered the telegraph networks that were spreading across Britain at the time.
 
@@ -134,7 +207,7 @@ Volta's pile and early cells soon ran down, because bubbles of hydrogen built up
 
 This used to be a classroom staple of several exam boards - find the current at which a wire melts, either by turning the current up gradually or by switching on a large current suddenly. A strand of wire wool will do, but for drama, stretch a length of resistance wire between two clamp stands and turn the current up until it glows yellow-white and snaps. A nice extension comes from Keith Gibbs: a glowing wire loses energy at a rate $P = \sigma A T^4$ (Stefan's law), with $A$ its surface area and $\sigma$ the Stefan constant. Students can investigate how the fusing current depends on the diameter of the wire.
 
-**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
+**Adapted from:** [@gibbs1999].
 
 ::::::: {.callout-note collapse="true"}
 ## Practical Info:
@@ -230,13 +303,13 @@ KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star
 ::::::
 :::::::
 
-**Idea from:** [*Showing Physics* 16.6: Slow bulbs](https://interactivetextbooks.tudelft.nl/showthephysics/demos/demo85/demo85.html), TU Delft.
+**Idea from:** [@tu_16_6_slow_bulbs].
 
 ### Birds on high voltage wires
 
 Why can birds sit on high voltage cables? As long as they only touch one wire, and nothing else, the p.d. between their two feet is tiny, so hardly any current goes through them. It's when a big bird spreads its wings and touches two wires, or a wire and a pylon, that there's trouble.
 
-**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
+**Adapted from:** [@gibbs1999].
 
 ### Conductivity of glass
 
@@ -248,7 +321,7 @@ The mains version is more dramatic and much more dangerous: once the glass start
 
 **Mains version from:** a classic lecture demonstration; see [UT Austin Lecture Demos 5D20.60: Conduction in Glass at High Temperature](https://lecturedemos.ph.utexas.edu/demo/207).
 
-**Idea from:** a classic lecture demonstration; see [UT Austin Lecture Demos 5D20.60: Conduction in Glass](https://web2.ph.utexas.edu/~phy-demo/demo-txt/5d20-60.html).
+**See also:** [@austin_5d20_60_conduction_in_glass].
 
 ::::::: {.callout-note collapse="true"}
 ## Practical Info:
@@ -296,7 +369,7 @@ KS5: {{< fa star >}}
 
 Students are taught that adding a resistor to a circuit reduces the current, so they're puzzled when two resistors in parallel draw more current than either one alone. Traffic helps: building a bypass round a town means more cars can get through altogether. In the same way, another resistor in parallel gives the current another route. (See also the bath analogy below.)
 
-**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
+**Adapted from:** [@gibbs1999].
 
 ### Resistance - conducting putty
 
@@ -304,7 +377,7 @@ Conducting putty (sold for "squishy circuits") lets students mould specimens of 
 
 I think this idea is best attributed to Brian Jones, who published *Resistance Measurements on Play-Doh™* in *The Physics Teacher*, volume 31, page 48 (January 1993).
 
-**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
+**Adapted from:** [@gibbs1999].
 
 ::::::: {.callout-note collapse="true"}
 ## Practical Info:
@@ -355,7 +428,7 @@ A neat single-strip version: fold one long strip into a narrow U and hang it fro
 **Safety:** the strips get warm with large currents; keep the supply switched on only briefly.
 
 
-**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
+**Adapted from:** [@gibbs1999].
 
 ::::::: {.callout-note collapse="true"}
 ## Practical Info:
@@ -435,7 +508,7 @@ KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star
 ::::::
 :::::::
 
-**Idea from:** *Physics Ideas and Experiments*, compiled by Randal Henly (ASE, 2006), a collection of notes from *School Science Review* (note by John Mattocks).
+**Idea from:** [@henly2006, note by John Mattocks].
 
 ### Watching ions drift
 
@@ -462,7 +535,7 @@ This gives students a feel for how slowly charge carriers actually move. Soak a 
 ::::
 
 
-**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
+**Adapted from:** [@gibbs1999].
 
 ::::::: {.callout-note collapse="true"}
 ## Practical Info:
@@ -510,7 +583,7 @@ KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star
 
 How do you use a toy chicken to show children that you must have a complete circuit for electric current to flow? Hold the chicken in your hand. With any luck it will chirrup, but why? There is a battery in the chicken and in the base there are two contacts. If your hand is slightly moist it completes the circuit.
 
-**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
+**Adapted from:** [@gibbs1999].
 
 ### Parallel circuit - the bath analogy
 
@@ -518,7 +591,7 @@ Imagine a bath with two plugholes. The water going down them falls into a tank, 
 
 Now pull out the second plug. To keep the level the same, the pump has to work twice as hard: the flow from the tap doubles, but the flow down the first plughole doesn't change. The two plugholes are the branches of a parallel circuit, the pump is the battery, the tap is the wire before it branches, and the height of the water is the potential.
 
-**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
+**Adapted from:** [@gibbs1999].
 
 ### A staircase of bulbs
 
@@ -560,7 +633,7 @@ KS5: {{< fa star >}}
 ::::::
 :::::::
 
-**Idea from:** a classic lecture demonstration; see [UT Austin Lecture Demos 5F20.50: Series and Parallel Light Bulbs](https://lecturedemos.ph.utexas.edu/demo/212).
+**See also:** [@austin_5f20_50_series_and_parallel].
 
 ### A carbon resistor and heat - semiconductor or not?
 
@@ -584,7 +657,7 @@ Connect a 10 MΩ carbon resistor to a high-resistance ohmmeter and warm it with 
 :::
 ::::
 
-**Idea from:** see [PhysLab (LUMS): Semiconducting behaviour of thermistor](https://physlab.org/class-demo/semiconducting-behaviour-of-thermistor/).
+**Idea from:** see [@physlab_semiconducting_behaviour_o].
 
 ::::::: {.callout-note collapse="true"}
 ## Practical Info:
@@ -635,7 +708,7 @@ In each case one person with very little effort controls a big flow.
 
 <!-- -->
 
-**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
+**Adapted from:** [@gibbs1999].
 
 ### Conduction in liquids --- the need for ions
 
@@ -680,15 +753,17 @@ Sprinkle in salt, a pinch at a time, and stir. The filament starts to glow, then
 ::::::
 :::::::
 
-**Idea from:** a classic lecture demonstration; see [UT Austin Lecture Demos 5D30.10: Conductivity of Solutions](https://lecturedemos.ph.utexas.edu/demo/208).
+**See also:** [@austin_5d30_10_conductivity_of_sol].
 
 ### The lemon battery
 
 Push two different metals, such as copper and zinc, into a lemon and you'll get a p.d. of about 1 V (lemons give about 1.08 V, oranges about 0.95 V). A digital voltmeter shows it easily. Lighting a filament bulb is much harder, because a lemon can only give a tiny current, but an LED works if you put a few lemons in series.
 
+![Three lemons in series light an LED.](images/lemon-battery.png){fig-align="center" width="81%" fig-alt="Three lemons, each with a copper and a zinc electrode, wired in series to an LED."}
+
 To make it more impressive, put several lemons in series and use them to charge a capacitor slowly. Then discharge it through an LED for a flash, like a camera flash.
 
-**Idea from:** a classic lecture demonstration; see [Caltech Physics Demonstration Archive 11507: Lemon Battery](https://physicsdemos.caltech.edu).
+**See also:** [@caltech_demos, 11507: Lemon Battery].
 
 ::::::: {.callout-note collapse="true"}
 ## Practical Info:
@@ -735,7 +810,7 @@ Print the pieces below on card, cut them out, and give a set to each pair. The c
 Once they've managed it, ask them to design their own set of pieces for a parallel circuit.
 
 
-**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
+**Adapted from:** [@gibbs1999].
 
 ::::::: {.callout-note collapse="true"}
 ## Practical Info:
@@ -811,7 +886,7 @@ KS5: {{< fa star >}} {{< fa star >}}
 ::::::
 :::::::
 
-**See also:** [IOP Spark: the rope loop model](https://spark.iop.org/).
+**See also:** [@iop_spark].
 
 ### Circuits made of play dough
 
@@ -864,7 +939,7 @@ KS5: {{< fa star >}}
 ::::::
 :::::::
 
-**See also:** [IOP Spark: squishy circuits](https://spark.iop.org/squishy-circuits).
+**See also:** [@institute_squishy_circuits].
 
 ### Measuring the resistance of a pencil line
 
@@ -916,7 +991,7 @@ KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
 ::::::
 :::::::
 
-**Idea from:** James de Winter and Alan Denton. More: [Science in School: physics with everyday objects](https://scienceinschool.org/article/2022/physics-with-everyday-objects/).
+**Idea from:** James de Winter and Alan Denton. **See also:** [@science_in_schoo_physics_with_ever].
 
 ### The lamp that's slow to light
 
@@ -971,7 +1046,7 @@ KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star
 ::::::
 :::::::
 
-**Idea from:** Dan Jones, via [Simon Poliakoff, teachphysics.org](https://www.teachphysics.org/home/electricity-and-electric-fields-ideas). More: [Showing Physics demo 85](https://interactivetextbooks.tudelft.nl/showthephysics/demos/demo85/demo85.html).
+**Idea from:** Dan Jones, via [@poliakoff_electricitya]. **See also:** [@tu_16_6_slow_bulbs].
 
 ### Dating a recording by the hum of the mains
 
@@ -1021,7 +1096,7 @@ KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
 ::::::
 :::::::
 
-**Idea from:** Richard Brock, IOP *Stories from Physics: Electricity and Magnetism*. More: [Robert Heaton: electrical network frequency analysis](https://robertheaton.com/enf/).
+**Idea from:** [@brock_em]. **See also:** [@heaton_enf].
 
 ### Slow AC
 
@@ -1074,9 +1149,11 @@ KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}}
 ::::::
 :::::::
 
-**Adapted from:** *Nuffield Physics: Guide to Experiments V* (Nuffield Foundation), experiment 91. **See also:** [PhET: Circuit Construction Kit AC](https://phet.colorado.edu/en/simulations/circuit-construction-kit-ac).
+**Adapted from:** [@nuffield_guidev, experiment 91]. **See also:** [@phet_interactive_circuit_construct].
 
 ### Reading a pylon
+
+![Insulator strings on a pylon. *Omukosan Shibō, CC BY 2.5.*](images/stories/pylon-insulators.jpg){.story-picture width="45%" margin-width="50%"}
 
 Count the glass or ceramic discs in the insulator string hanging from a pylon. Each disc safely holds off roughly 10-15 kV, so a long string of about 20-25 discs suggests a 400 kV line, while a short string of a few discs means a much lower voltage.
 
@@ -1124,7 +1201,7 @@ KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}}
 ::::::
 :::::::
 
-**Idea from:** Richard Brock, IOP *Stories from Physics: Electricity and Magnetism*.
+**Idea from:** [@brock_em].
 
 ### Turning a lamp off with a flame
 
@@ -1177,7 +1254,7 @@ KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
 ::::::
 :::::::
 
-**Idea from:** @sutton1938, demonstration E-165.
+**Idea from:** [@sutton1938, demonstration E-165].
 
 ### Which fuse blows first?
 
@@ -1231,11 +1308,13 @@ KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star
 ::::::
 :::::::
 
-**Idea from:** @sutton1938, demonstration E-173.
+**Idea from:** [@sutton1938, demonstration E-173].
 
 ### A thermocouple from two wires
 
 Twist a length of iron wire to two copper wires at each end, connect the copper ends to a sensitive meter (a millivoltmeter or data logger), put one junction in iced water and heat the other. A current flows, with no battery at all.
+
+![Two junctions at different temperatures drive a current.](images/thermocouple.png){fig-align="center" width="80%" fig-alt="An iron wire joined to copper wires at two junctions, one in iced water and one in a flame, with a millivoltmeter in the copper part."}
 
 **Theory:** The Seebeck effect: a junction of two different metals produces a small emf that depends on temperature, and two junctions at different temperatures drive a current. Thermocouples measure the temperature in ovens, kilns and jet engines.
 
@@ -1284,7 +1363,7 @@ KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star
 ::::::
 :::::::
 
-**Idea from:** @sutton1938, demonstration E-179.
+**Idea from:** [@sutton1938, demonstration E-179].
 
 ### Peltier: a solid-state fridge
 
@@ -1340,7 +1419,7 @@ KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star
 ::::::
 :::::::
 
-**Idea from:** @sutton1938, demonstration E-180.
+**Idea from:** [@sutton1938, demonstration E-180].
 
 ### A crystal that sings
 
@@ -1392,7 +1471,7 @@ KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star
 ::::::
 :::::::
 
-**Idea from:** @sutton1938, demonstration E-187.
+**Idea from:** [@sutton1938, demonstration E-187].
 
 ### Both are 12 volts, so why is one brighter?
 
@@ -1434,7 +1513,7 @@ KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star
 ::::::
 :::::::
 
-**Idea from:** [Caltech Physics Demonstration Archive 11402: Internal Resistance for Car Battery and AAs](https://physicsdemos.caltech.edu).
+**Idea from:** [@caltech_demos, 11402: Internal Resistance for Car Battery and AAs].
 
 ### A switch made of ice
 
@@ -1474,7 +1553,7 @@ KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}}
 ::::::
 :::::::
 
-**Idea from:** [Caltech Physics Demonstration Archive 11308: Conductivity in Melting Ice](https://physicsdemos.caltech.edu).
+**Idea from:** [@caltech_demos, 11308: Conductivity in Melting Ice].
 
 ### A steel-wool fuse
 
@@ -1529,7 +1608,7 @@ KS5: {{< fa star >}} {{< fa star >}}
 ::::::
 :::::::
 
-**Idea from:** George Amann, *Exploring Physics in the Classroom: an AAPT/PTRA Manual* (AAPT, 2005).
+**Idea from:** [@amann2005].
 
 ### Salt conducts when it melts; wax doesn't
 
@@ -1587,7 +1666,7 @@ KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}}
 ::::::
 :::::::
 
-**Adapted from:** *Nuffield Physics: Guide to Experiments IV* (Nuffield Foundation), experiment 145.
+**Adapted from:** [@nuffield_guideiv, experiment 145].
 
 ### A water circuit
 
@@ -1644,7 +1723,7 @@ KS5: {{< fa star >}} {{< fa star >}}
 ::::::
 :::::::
 
-**Adapted from:** *Nuffield Physics: Guide to Experiments II*, experiment 19, and *Guide to Experiments IV*, experiments 116 and 124 (Nuffield Foundation).
+**Adapted from:** [@nuffield_guideii, experiment 19], and [@nuffield_guideiv, experiments 116 and 124].
 
 ### A model power line
 
@@ -1702,7 +1781,7 @@ KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}}
 ::::::
 :::::::
 
-**Adapted from:** *Nuffield Physics: Guide to Experiments III* (Nuffield Foundation), experiment 94.
+**Adapted from:** [@nuffield_guideiii, experiment 94].
 
 ### A home-made hot-wire ammeter
 
@@ -1759,7 +1838,7 @@ KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}}
 ::::::
 :::::::
 
-**Adapted from:** *Nuffield Physics: Guide to Experiments V* (Nuffield Foundation), experiment 86.
+**Adapted from:** [@nuffield_guidev, experiment 86].
 
 ### A home-made moving-iron meter
 
@@ -1813,7 +1892,7 @@ KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}}
 ::::::
 :::::::
 
-**Adapted from:** *Nuffield Physics: Guide to Experiments V* (Nuffield Foundation), experiment 87.
+**Adapted from:** [@nuffield_guidev, experiment 87].
 
 ### Practicum: The fuse that leaves one light on
 
@@ -1870,7 +1949,7 @@ KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
 ::::::
 :::::::
 
-**Idea from:** George Amann, *Exploring Physics in the Classroom: an AAPT/PTRA Manual* (AAPT, 2005); practicum developed by Jon Barber.
+**Idea from:** [@amann2005, practicum developed by Jon Barber].
 
 ### Practicum: Choosing the right resistors
 
@@ -1927,4 +2006,4 @@ KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
 ::::::
 :::::::
 
-**Idea from:** George Amann, *Exploring Physics in the Classroom: an AAPT/PTRA Manual* (AAPT, 2005); practicum developed by George Amann.
+**Idea from:** [@amann2005, practicum developed by George Amann].

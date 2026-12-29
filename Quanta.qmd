@@ -9,6 +9,64 @@ In 1900 Max Planck suggested that radiation is given out not continuously, but i
 E = hf
 $$ where $h = 6.63 \times 10^{-34}$ J s is the Planck constant. You can even measure it in school, with LEDs.
 
+::: {.content-visible when-profile="plain"}
+## The ideas in plain words
+
+Around 1900, physicists found that some things in nature come in lumps. You can have one lump or two, but never one and a half. That small idea turned physics upside down.
+
+### Light comes in packets
+
+Climb a ramp and you can stop at any height. Climb a staircase and you can only stop on a step. Energy looks like a ramp in everyday life. Look closely enough and it's a staircase, with steps so small that we don't notice them.
+
+Light arrives in packets, called **photons**. The energy of each packet depends only on the colour, or more exactly on the frequency. A violet photon has almost twice the energy of a red one. An X-ray photon has thousands of times as much.
+
+Making a light *brighter* gives you more photons every second. It doesn't give any one of them more energy. Hold on to that and most of the topic follows. The packets are tiny: a 1 W beam of green light sends out nearly three billion billion of them every second.
+
+### The photoelectric effect
+
+Shine ultraviolet light on clean zinc and electrons fly off. Shine ordinary light on it, however bright, and nothing happens. If light were simply a wave, a bright red lamp ought to do the job if you waited long enough.
+
+Think of a coconut shy where the coconut is firmly fixed. Throw as many ping-pong balls as you like and it won't budge. Throw one cricket ball and off it comes. An electron is hit by one photon at a time, and that photon either has enough energy or it hasn't. The amount needed is the **work function**, and it depends on the metal. If the photon has more than enough, the electron leaves with what's left over as kinetic energy.
+
+That's all Einstein's equation says: energy in equals energy to escape plus energy to spare.
+
+### Atoms have steps too
+
+An electron in an atom can only have certain energies, called **energy levels**. To move up, it must absorb exactly the right amount. When it drops, it gives out one photon that carries away the difference.
+
+Each element has its own set of levels, so it gives out its own set of colours. Sodium gives the orange-yellow of old street lamps, and neon gives its famous red-orange. Spread the light out and you get a few sharp **lines** instead of a complete rainbow. That's how we know what stars are made of.
+
+### Particles behave like waves
+
+If waves can act like particles, could particles act like waves? Louis de Broglie suggested it in 1924, and a few years later experiments showed that he was right. Fire electrons through a thin crystal and they make a pattern of rings, just as waves would.
+
+Everything has a wavelength, and the more momentum it has, the shorter the wavelength is. For an electron, it's about the size of an atom, so it matters. For a cricket ball, it's far smaller than anything we could ever measure. That's why you never see a ball diffract through a gate.
+
+### So is it a wave or a particle?
+
+It's neither, quite. "Wave" and "particle" are words for things we can see and touch. Light and electrons are something else. They travel in a way that's best described by waves, and they arrive in lumps. It's fine to tell students that everyone finds this strange, because everyone does. We use the maths because it works, to extraordinary accuracy.
+
+### Where students go wrong
+
+-   **"Brighter light has more energetic photons."** It has more of them.
+-   **"The electron needs time to save up energy."** It comes out at once, or not at all.
+-   **"Electrons orbit like planets."** It's a useful first picture, but they don't follow neat paths. Think of a fuzzy cloud.
+-   **"A quantum leap is a big jump."** It's about the smallest change there can be.
+-   **"Electrons that drop a level give out electrons."** They give out photons.
+
+### If they ask
+
+**"What use is any of this?"** Every computer chip, LED, laser and solar panel depends on it.
+
+**"Is the cat really alive and dead at the same time?"** Schrödinger invented the story to show how odd the theory seems if you apply it to everyday things. He wasn't claiming that real cats do it.
+
+### Demos to start with
+
+[*Flight of stairs and the quantum theory*][Flight of stairs and the quantum theory], [*Hills and pits in the photoelectric effect*][Hills and pits in the photoelectric effect] and [*Glow-in-the-dark photons*][Glow-in-the-dark photons].
+
+[*AI has been used to help make this a readable and sensible summary for non-specialists.*]{.plain-terms-note}
+:::
+
 ## Basic Theory
 
 ### Wave-Particle Duality
@@ -79,11 +137,13 @@ $$
 -   lasers (stimulated emission)
 -   quantum computing and quantum cryptography
 
-**Theory section by** Joe Rowing. For a fuller treatment, see Paul Peter Urone and Roger Hinrichs, [*College Physics 2e*](https://openstax.org/details/books/college-physics-2e) (OpenStax, 2022), chapters 29 and 30.
+For a fuller treatment, see Paul Peter Urone and Roger Hinrichs, [*College Physics 2e*](https://openstax.org/details/books/college-physics-2e) (OpenStax, 2022), chapters 29 and 30.
 
 ## Stories to enrich
 
 ### Planck’s Quantum Leap
+
+![A glowing light bulb filament. *GerifalteDelSabana, CC BY-SA 4.0.*](images/stories/glowing-filament.jpg){.story-picture width="45%" margin-width="59%"}
 
 In 1900 Max Planck was trying to explain the spectrum of the radiation given out by hot objects. Every attempt based on classical physics failed, and one predicted that a hot object should give out an infinite amount of ultraviolet. Planck found a formula that fitted the measurements perfectly, but only if he assumed that energy could be given out in lumps, $E = hf$. He called it "an act of desperation" and thought at first it was just a mathematical trick. It turned out to be the start of quantum physics.
 
@@ -93,9 +153,13 @@ In 1900 Max Planck was trying to explain the spectrum of the radiation given out
 
 In 1905, his "miracle year", Einstein took Planck's idea further: light itself is made of quanta, now called photons. That explained the photoelectric effect at a stroke: one photon gives its energy to one electron, so what matters is the energy of each photon, set by its frequency, not how bright the light is. Robert Millikan spent ten years trying to prove Einstein wrong and ended up confirming his equation. It was for this, not relativity, that Einstein won the 1921 Nobel Prize.
 
+![A photocell: light on the large cathode knocks out electrons. *Mister rf, CC BY-SA 4.0.*](images/stories/photocell.jpg){.story-picture .in-text fig-align="center" width="52%"}
+
 *Sources:* [@einstein1905; @nobel1921]
 
 ### Schrödinger’s Cat: Alive, Dead, and Both
+
+![This cat has been observed. *Catboy69, CC0.*](images/stories/cat-in-box.jpg){.story-picture width="45%" margin-width="80%"}
 
 In 1935 Erwin Schrödinger, who thought some interpretations of quantum mechanics were absurd, invented a thought experiment to show just how absurd. A cat is shut in a box with a radioactive atom, a Geiger counter and a flask of poison. If the atom decays, the counter breaks the flask and the cat dies. Quantum mechanics says the atom is in a mixture of decayed and not decayed until someone looks, so is the cat both alive and dead? Schrödinger meant it as a joke against the theory; it became its most famous illustration.
 
@@ -105,11 +169,15 @@ In 1935 Erwin Schrödinger, who thought some interpretations of quantum mechanic
 
 In 1927 Werner Heisenberg showed that you can't know both the position and the momentum of a particle exactly at the same time: the more precisely you know one, the less precisely you can know the other. It isn't that our instruments aren't good enough. It's how nature is: a particle doesn't have an exact position and momentum at the same time.
 
+![A wave packet. The shorter it is, the less certain its wavelength. *Oleg Alexandrov, public domain.*](images/stories/wave-packet.png){.story-picture .in-text fig-align="center" width="60%"}
+
 *Sources:* [@heisenberg1927]
 
 ### The Double-Slit Experiment: Light’s Strange Behaviour
 
 Fire electrons one at a time through two slits and each one lands on the screen as a single dot, like a particle. But after thousands of them, the dots build up into an interference pattern, as if each electron had gone through both slits as a wave. Akira Tonomura's team at Hitachi filmed this happening in 1989, and readers of *Physics World* voted it the most beautiful experiment in physics. Feynman said it contains "the only mystery" of quantum mechanics.
+
+![Tonomura's results: single electrons building up an interference pattern. *Akira Tonomura, uploaded by Belsazar, CC BY-SA 3.0.*](images/stories/tonomura.jpg){.story-picture .in-text fig-align="center" width="19%"}
 
 *Sources:* [@tonomura1989]
 
@@ -117,11 +185,15 @@ Fire electrons one at a time through two slits and each one lands on the screen 
 
 In 1913 Niels Bohr, working in Rutherford's lab in Manchester, suggested that the electron in a hydrogen atom can only orbit at certain distances, with certain energies, and gives out or absorbs light only when it jumps from one to another. It explained the wavelengths of the lines in the hydrogen spectrum exactly. The model is wrong in detail (electrons don't really orbit like planets) but energy levels are right, and they're still how we explain spectra at A-level.
 
+![A hydrogen discharge tube. *Mohit Jhanjhotia, CC BY 4.0.*](images/stories/hydrogen-tube.jpg){.story-picture .in-text fig-align="center" width="31%"}
+
 *Sources:* [@bohr1913]
 
 ### The Quantum Revolution in Computing
 
 In 1981 Richard Feynman pointed out that simulating quantum systems on an ordinary computer is hopelessly slow, and suggested building a computer out of quantum systems instead. A quantum bit, or qubit, can be in a superposition of 0 and 1. In 1994 Peter Shor showed that a quantum computer could factorise large numbers fast enough to break the codes that protect internet banking, and the race to build one began.
+
+![Part of an IBM quantum computer. The golden "chandelier" is there to keep the chip cold. *OJB Quantum, CC BY 4.0.*](images/stories/quantum-computer.jpg){.story-picture .in-text fig-align="center" width="41%"}
 
 *Sources:* [@arute2019]
 
@@ -129,9 +201,13 @@ In 1981 Richard Feynman pointed out that simulating quantum systems on an ordina
 
 In 1935 Einstein, Podolsky and Rosen pointed out that quantum mechanics allows two particles to be "entangled", so that measuring one instantly tells you about the other, however far apart they are. Einstein thought this showed quantum mechanics was incomplete, and later called it "spooky action at a distance". Experiments since the 1970s have shown that entanglement is real; Alain Aspect, John Clauser and Anton Zeilinger shared the 2022 Nobel Prize in Physics for them.
 
+![Alain Aspect's experiment: a source S sends entangled photons to two polarisers, *a* and *b*. *Neolexx, CC BY 3.0.*](images/stories/aspect-experiment.png){.story-picture .in-text fig-align="center" width="60%"}
+
 *Sources:* [@epr1935; @nobel2022]
 
 ### Hay Fever on Heligoland: The Birth of Quantum Mechanics
+
+![The cliffs of Heligoland. *Dirk Vorderstraße, CC BY 2.0.*](images/stories/heligoland.jpg){.story-picture width="45%" margin-width="52%"}
 
 In June 1925 Werner Heisenberg was suffering from hay fever so badly that he left Göttingen for Heligoland, a tiny, almost pollen-free island in the North Sea. Between long walks and reading Goethe, he worked on the puzzle of atomic spectra, and late one night he realised that his new calculations conserved energy. He later recalled climbing a rock to watch the sunrise, too excited to sleep. The paper he wrote on his return laid the foundation of matrix mechanics, one of the first complete quantum theories.
 
@@ -143,14 +219,14 @@ In June 1925 Werner Heisenberg was suffering from hay fever so badly that he lef
 
 One of the basic results of quantum theory is that only certain energies are allowed. Because the Planck constant is so tiny, we don't usually notice. Think of a man and an ant walking down a flight of stairs. To the man the steps are so small compared with him that he seems to go smoothly down: classical physics. To the ant every step is a big drop: quantum physics. It all depends on your scale.
 
-**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
+**Adapted from:** [@gibbs1999].
 
 ### Milk from a tap or by the carton
 
 An analogy for the photoelectric effect. Someone needs exactly a pint of milk. Option one is a tap: milk starts flowing the moment it's turned on, and if the flow is slow it may take ages to fill the jug, but something always arrives straight away. That's the classical wave picture of light delivering energy continuously. Option two is a conveyor belt of pint cartons: you might get one at once or have to wait, but when one comes, you get the whole pint in one go. That's the photon picture. Ask: which picture explains why photoelectrons appear instantly, even in very dim light?
 
 
-**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
+**Adapted from:** [@gibbs1999].
 
 ::::::: {.callout-note collapse="true"}
 ## Practical Info:
@@ -185,7 +261,7 @@ KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star
 
 When would quantum effects show up in everyday life? Only if the Planck constant were very much bigger: around 1 J s. Imagine a footballer shooting at a goal behind a defensive wall with gaps in it. Normally he could hit any part of the goal by moving to a different position. But if he found there were some places the ball could never reach, wherever he stood, he'd have entered the world of quantum football: the ball would be diffracting through the gaps in the wall.
 
-**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
+**Adapted from:** [@gibbs1999].
 
 ### Hearing photons arrive
 
@@ -194,7 +270,7 @@ Students already know gamma rays are part of the electromagnetic spectrum, so th
 See the Radioactivity chapter for the safe handling of sources.
 
 
-**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
+**Adapted from:** [@gibbs1999].
 
 ::::::: {.callout-note collapse="true"}
 ## Practical Info:
@@ -239,7 +315,7 @@ Imagine walking through a shower of rain. At the end of your walk you'll be wet,
 
 The raindrops are the quanta. Getting wet overall is what classical physics describes.
 
-**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
+**Adapted from:** [@gibbs1999].
 
 ### Standing waves round an orbit
 
@@ -252,7 +328,7 @@ In the de Broglie picture of the Bohr atom, an electron's wave has to fit round 
 (b) To show that wavelength depends on the medium, join a light cord to a heavy cord, fix one end to a stand and the other to a vibration generator. Both cords carry standing waves at the same frequency, but the wavelengths differ, because waves travel at different speeds in them.
 
 
-**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
+**Adapted from:** [@gibbs1999].
 
 ::::::: {.callout-note collapse="true"}
 ## Practical Info:
@@ -301,7 +377,7 @@ Each photon has a tiny energy, so a 100 W lamp gives out roughly $10^{20}$ photo
 
 ![An electron falling between energy levels emits a photon. A small energy drop gives low frequency radiation; a large drop gives high frequency radiation.](images/energy-levels-photons.png){#fig-energy-level-photons fig-alt="Energy level diagram: a short arrow from the upper level to a middle level emits a long-wavelength photon labelled low frequency; a long arrow from the upper to the lower level emits a short-wavelength photon labelled high frequency." width="80%"}
 
-**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
+**Adapted from:** [@gibbs1999].
 
 ### Quantum space
 
@@ -315,7 +391,7 @@ where $G$ is the gravitational constant, $h$ the Planck constant and $c$ the spe
 
 We're unlikely ever to see this graininess directly, but it might show up as tiny differences in the arrival times of high-energy gamma rays from bursts billions of light years away.
 
-**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
+**Adapted from:** [@gibbs1999].
 
 ### Electron physics: general theory
 
@@ -328,7 +404,7 @@ Picture a semiconductor as a multi-storey car park. The cars are electrons and t
 The analogy works best if every car is identical, and if you imagine the drivers moving about at random until the exit (the electric field) gives them a direction.
 
 
-**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
+**Adapted from:** [@gibbs1999].
 
 ::::::: {.callout-note collapse="true"}
 ## Practical Info:
@@ -364,7 +440,7 @@ KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star
 Make a physical model of an atom's energy levels: a rectangular wooden frame with horizontal wires (or coloured tape) across it at spacings that match the levels of hydrogen, closer together towards the top. Thread polystyrene balls onto vertical wires so they can be slid up and down between levels. Use it to show excitation (a ball lifted up a level by an absorbed photon) and emission (a ball dropping down, giving out a photon whose energy matches the gap).
 
 
-**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
+**Adapted from:** [@gibbs1999].
 
 ::::::: {.callout-note collapse="true"}
 ## Practical Info:
@@ -399,13 +475,13 @@ KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star
 
 The allowed energy levels in an atom are like the levels you can stand on in a room: the floor, a chair, a table. If you saw someone apparently floating in mid-air, you'd look for the wires. Nobody stays in between levels, any more than an electron does.
 
-**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
+**Adapted from:** [@gibbs1999].
 
 ### Energy levels and the escalator
 
 The top steps of an escalator, as they flatten out, are like the energy levels in a hydrogen atom: they get closer and closer together as you approach the top, just as the levels get closer together as you approach ionisation. (It works best if the escalator is switched off.)
 
-**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
+**Adapted from:** [@gibbs1999].
 
 ### Hills and pits in the photoelectric effect
 
@@ -415,13 +491,13 @@ Free electrons in a metal are held in a sort of energy pit, like people in a gla
 
 It's the same in the photoelectric effect: an electron needs enough energy from a single photon to escape. And if the collector is made negative, the electrons have to climb a potential hill to reach it, and only those with enough kinetic energy get there. So electrons freed by low-frequency light can be stopped by a small negative p.d., while those freed by higher frequencies need a bigger one.
 
-**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
+**Adapted from:** [@gibbs1999].
 
 ### The diode and the depletion layer
 
 A crowd of children in a playground makes a model of a p-n junction. At first they're packed tightly together, with everyone in a red bib in one half and everyone in a blue bib in the other. The interesting things only happen near the line between them: there's some mixing across it, which eventually stops any more movement, and children far from the line aren't affected at all. That's what happens to electrons and holes near the junction between n-type and p-type semiconductor.
 
-**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
+**Adapted from:** [@gibbs1999].
 
 ### Photoelectric effect
 
@@ -431,11 +507,13 @@ Professor Russell Stannard came up with a lovely model of this for an Open Unive
 
 If you can find the original programme, it's worth watching closely: they had a lot of trouble setting it up. See if students can spot where the model breaks down.
 
-**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
+**Adapted from:** [@gibbs1999].
 
 ### Photoelectric effect - zinc plate
 
 Clean a zinc plate with fine emery paper until it's bright (an oxidised plate won't work) and fix it to the cap of a gold-leaf electroscope. Charge it negatively by touching it briefly with the negative lead from an EHT supply, so the leaf rises. Now shine different light sources on the plate: a bright filament lamp, a laser pointer, and finally an ultraviolet lamp. Only the ultraviolet makes the leaf fall, and it falls at once. Visible light does nothing, however bright you make it.
+
+![Only ultraviolet discharges the plate.](images/zinc-plate.png){fig-align="center" width="88%" fig-alt="Two electroscopes with zinc plates. Red light leaves the leaf up; ultraviolet knocks electrons off and the leaf falls."}
 
 Repeat with the plate charged positively. Now even ultraviolet has no effect: any electrons it releases are attracted straight back to the plate.
 
@@ -492,9 +570,11 @@ Have you ever noticed that the X-ray spectrum of a metal looks like a whale spou
 
 It's not physics, but it might help students remember the shape: a smooth continuous curve with sharp spikes of the characteristic lines on top.
 
-**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
+**Adapted from:** [@gibbs1999].
 
 ### Maltese cross
+
+![A Maltese cross tube, off and on. *D-Kuru, CC BY-SA 3.0 Austria.*](images/stories/maltese-cross.jpg){.story-picture width="45%" margin-width="50%"}
 
 Most Maltese cross tubes have a terminal for connecting the cross to the anode. Show the usual sharp shadow, then pull that lead out and ask what will change. The shadow swells and its edges go soft and distorted.
 
@@ -535,7 +615,7 @@ KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star
 ::::::
 :::::::
 
-**Idea from:** a classic lecture demonstration; see [UW Physics Lecture Demos 7B35.40: Crooke's Tube with Maltese Cross](https://phys-office.phys.washington.edu/lectdemo/catalog.aspx?area=7).
+**See also:** [@uw_demos7, 7B35.40: Crooke's Tube with Maltese Cross].
 
 ### A hot wire discharges an electroscope
 
@@ -544,7 +624,7 @@ Clamp a length of resistance wire horizontally, about a millimetre above the cap
 **Theory:** the hot wire gives off electrons (thermionic emission) and ionises the air nearby, so charged particles of both signs are available to neutralise the cap, whichever way it was charged.
 
 
-**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
+**Adapted from:** [@gibbs1999].
 
 ::::::: {.callout-note collapse="true"}
 ## Practical Info:
@@ -587,11 +667,13 @@ A pond full of fish is a good model of what happens at the surface of the hot ca
 
 The fish are all identical, so you can't tell which one is in the air and which in the water. Lowering a worm over the water is like the attraction of the anode, and a shark in the pond, making the fish swim more frantically, is like heating the cathode!
 
-**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
+**Adapted from:** [@gibbs1999].
 
 ### Planck's constant from LEDs
 
 Each LED in a set of different colours is wired in series with a protective resistor, and the voltage across the LED is raised slowly from zero. Watch it in a darkened room (or through a short black tube) and record the voltage at which it first just glows. Take each LED's wavelength from its data sheet, or measure it with a spectrometer or a diffraction grating. A graph of threshold voltage against $1/\lambda$ should be a straight line.
+
+![The circuit, and the graph that gives $h$.](images/led-planck.png){fig-align="center" width="95%" fig-alt="A circuit with a variable supply, a resistor and an LED with a voltmeter across it, and a graph of threshold voltage against one over wavelength."}
 
 **Theory:** at threshold, the energy given to one electron crossing the junction, $eV$, roughly equals the energy of the photon it produces, $hc/\lambda$. So the gradient of the graph is $hc/e$, and $h$ follows. Expect to land within 10–20 % of the accepted value; judging the moment of 'first glow' by eye is the main uncertainty, which makes a good evaluation point.
 
@@ -641,7 +723,7 @@ KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star
 ::::::
 :::::::
 
-**See also:** [Perimeter Institute: investigating Planck's constant with LEDs](https://resources.perimeterinstitute.ca/products/investigating-plancks-constant-with-leds).
+**See also:** [@perimeter_investigating_planck_s_c].
 
 ### An LED as a light detector
 
@@ -696,7 +778,7 @@ KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star
 ::::::
 :::::::
 
-**See also:** [IOP Spark: LED photocell](https://spark.iop.org/).
+**See also:** [@iop_spark].
 
 ### Glowing olive oil
 
@@ -751,7 +833,7 @@ KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star
 ::::::
 :::::::
 
-**See also:** [Showing Physics 15.14: fluorescent olive oil](https://interactivetextbooks.tudelft.nl/showthephysics/demos/demo87/demo87.html).
+**See also:** [@tu_15_14_fluorescent_olive_oil].
 
 ### Glow-in-the-dark photons
 
@@ -806,7 +888,70 @@ KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star
 ::::::
 :::::::
 
-**Idea from:** [Simon Poliakoff, teachphysics.org](https://www.teachphysics.org/home/atomic-and-nuclear-ideas). **See also:** [Showing Physics demo 24](https://interactivetextbooks.tudelft.nl/showthephysics/demos/demo24/demo24.html).
+**Idea from:** [@poliakoff_atomicandnuc]. **See also:** [@tu_showing_physics_demo_24].
+
+### Glow sticks, hot and cold
+
+![Glow sticks. *Snow64, public domain.*](images/stories/glow-sticks.jpg){.story-picture width="45%"}
+
+Snap three identical glow sticks. Stand one in iced water, leave one on the bench, and put the third in hot tap water, then turn the lights off. The hot one is brilliant and the cold one hardly glows. Swap them over and they swap brightness.
+
+Now ask what didn't change. The colour is the same in all three. Compare that with a filament lamp on a variable supply, which goes from dull red to white as it heats up.
+
+If you have blue and red sticks, hold each one against the glow-in-the-dark vinyl from the demonstration above, and see which leaves a mark.
+
+**Theory:** Bending the stick breaks a thin glass tube inside and mixes two chemicals. The reaction hands its energy to dye molecules, which give it out as light when they drop back to their ground state. The energy of the drop fixes the photon energy, $E = hc/\lambda$, and so the colour. Temperature changes how often the reaction happens, because more collisions have the energy needed to get it started, so it changes the number of photons each second and not the energy of each one. The hot stick also runs out first.
+
+A hot filament is different. There the light comes from the heat itself, and raising the temperature changes the whole spectrum.
+
+::: {.content-visible when-profile="plain"}
+:::: {.callout-tip .plain-terms collapse="true" icon="false"}
+## In plain terms
+
+**The idea.** Warming the stick makes the chemicals react faster, so more light comes out. The dye decides the colour, and that stays the same.
+
+**Watch out for.** Students think a glow stick is hot, because things that glow usually are. Let them hold one. Its light comes from a chemical reaction.
+
+**Teaching it.** Ask how to make a glow stick last until tomorrow. Someone will say the freezer, and they're right.
+
+**Some numbers.** As a rough rule many reactions double in rate for every 10 °C. By that rule a stick at 60 °C would be about $2^6 = 64$ times as bright as one at 0 °C.
+
+[*AI has been used to help make this a readable and sensible summary for non-specialists.*]{.plain-terms-note}
+::::
+:::
+
+**Safety:** Keep the water below 70 °C, because the plastic softens. Never cut a stick open: there's broken glass inside, and the liquid irritates skin and eyes.
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Three identical glow sticks, plus a red and a blue one
+-   Beakers of iced water and hot tap water
+-   Thermometer
+-   Glow-in-the-dark vinyl (optional)
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS4: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+:::
+::::::
+:::::::
+
+**See also:** [@university_of_wa_kinetics_of_light]. The comparison with a filament lamp makes it a physics one.
 
 ### Projecting sodium's absorption and emission lines
 
@@ -864,7 +1009,7 @@ KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star
 ::::::
 :::::::
 
-**Idea from:** [Harvard Natural Sciences Lecture Demonstrations: sodium absorption](https://sciencedemonstrations.fas.harvard.edu/presentations/sodium-absorption).
+**Idea from:** [@harvard_sodium_absorption].
 
 ### A CD spectrometer
 
@@ -919,7 +1064,7 @@ KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
 ::::::
 :::::::
 
-**See also:** [Science in School: build a spectrometer](https://scienceinschool.org/article/2007/spectrometer/).
+**See also:** [@science_build_a_spectrometer].
 
 ### Sending music on a light beam
 
@@ -975,7 +1120,7 @@ KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star
 ::::::
 :::::::
 
-**Idea from:** @sutton1938, demonstration A-109.
+**Idea from:** [@sutton1938, demonstration A-109].
 
 ### Tunnelling light
 
@@ -1029,4 +1174,4 @@ KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star
 ::::::
 :::::::
 
-**Idea from:** *Physics Ideas and Experiments*, compiled by Randal Henly (ASE, 2006), a collection of notes from *School Science Review* (note by John Marshall).
+**Idea from:** [@henly2006, note by John Marshall].

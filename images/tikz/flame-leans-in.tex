@@ -1,0 +1,13 @@
+\documentclass[tikz,border=6pt]{standalone}
+\usepackage[T1]{fontenc}\usepackage{helvet}\renewcommand{\familydefault}{\sfdefault}
+\input{stickstyle.tex}
+\begin{document}
+\begin{tikzpicture}
+\draw[ln,fill=ptgrey!30] (-3,0) rectangle (3,0.2); \draw[ln,fill=ptgrey!50] (-0.25,-0.8) rectangle (0.25,0); \draw[dsh] (0,-1) -- (0,3.4); \node[s] at (0,3.6) {axis};
+\draw[ln] (1.4,0.35) -- (1.4,3.0) (2.8,0.35) -- (2.8,3.0); \draw[ln,fill=white] (1.95,0.2) rectangle (2.25,1.1); \draw[ln] (2.1,1.1) -- (2.08,1.25);
+\fill[orange!80] (2.08,1.2) .. controls (2.25,1.55) and (1.85,1.8) .. (1.6,2.15) .. controls (1.72,1.7) and (1.85,1.5) .. (2.08,1.2);
+\draw[motion] (-0.9,0.55) arc[start angle=200,end angle=340,x radius=0.95,y radius=0.28];
+\node[s,anchor=west] at (3.0,2.6) {cold, dense air\\is pressed outwards}; \draw[hair,-{Stealth[length=4pt]}] (3.0,2.2) -- (2.6,1.8);
+\node[s,anchor=east] at (-0.5,2.4) {the light, hot flame\\is pushed inwards}; \draw[hair,-{Stealth[length=4pt]}] (-0.4,2.4) -- (1.5,2.15);
+\end{tikzpicture}
+\end{document}

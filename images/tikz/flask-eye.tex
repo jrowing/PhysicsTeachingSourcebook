@@ -1,0 +1,9 @@
+\documentclass[tikz,border=6pt]{standalone}
+\usepackage[T1]{fontenc}\usepackage{helvet}\renewcommand{\familydefault}{\sfdefault}
+\input{stickstyle.tex}
+\begin{document}
+\begin{tikzpicture}
+\foreach \y/\f/\t in {0/0/{short-sighted: the image forms in front of the `retina'},-3.9/1/{a concave `spectacle' lens puts it right}}{\begin{scope}[yshift=\y cm] \draw[ln,fill=ptgreen!10] (0,0) circle (1.35); \draw[line width=2.4pt,draw=orange!70] (30:1.35) arc[start angle=30,end angle=-30,radius=1.35]; \draw[ln,fill=ptblue!30] (-1.35,0) ellipse (0.18 and 0.6); \node[s] at (-0.4,-1.75) {\t}; \end{scope}}
+\foreach \s in {1,-1}{\draw[ray] (-4,0.45*\s) -- (-1.35,0.45*\s) -- (0.45,0) -- (1.33,-0.22*\s); \draw[ray,shift={(0,-3.9)}] (-4,0.4*\s) -- (-2.5,0.4*\s) -- (-1.35,0.5*\s) -- (1.35,0);} \begin{scope}[shift={(-2.5,-3.9)}] \draw[ln,fill=ptblue!30] (-0.17,0.7) .. controls (0.0,0.25) and (0.0,-0.25) .. (-0.17,-0.7) -- (0.17,-0.7) .. controls (0.0,-0.25) and (0.0,0.25) .. (0.17,0.7) -- cycle; \end{scope} \node[s,anchor=west] at (1.5,0) {blurred at\\the back}; \node[s,anchor=west] at (1.5,-3.9) {sharp}; \node[s] at (0,1.6) {flask of water};
+\end{tikzpicture}
+\end{document}

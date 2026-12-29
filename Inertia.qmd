@@ -3,6 +3,57 @@ title: "Inertia"
 format: html
 ---
 
+::: {.content-visible when-profile="plain"}
+## The ideas in plain words
+
+Inertia isn't a force, and it isn't something that gets used up. It's a word for how stubborn things are about changing the way they move.
+
+### Things carry on doing what they're doing
+
+If something is still, it stays still until a force acts on it. If it's moving, it keeps moving at the same speed in a straight line until a force acts on it. Those sound like two different habits, but they're really one: *no change without a force*.
+
+You feel it every time a bus brakes. Nothing throws you forward. The bus slows down, and you carry on at the speed you already had until the seat, the pole or the passenger in front supplies the force to slow you too. When the bus pulls away you feel pushed back, but the seat is actually pushing you forward to bring you up to speed.
+
+### Mass measures the stubbornness
+
+The more mass something has, the harder it is to change its motion. Gravity isn't what makes it hard. Imagine a bowling ball and a tennis ball floating in a space station, both weightless. Close your eyes, give each a shake, and you'd know at once which was which.
+
+That gives us a way to measure mass without weighing anything. Wobble the object on a springy blade and time it. More mass, slower wobble. The wig-wag in this chapter works like that.
+
+### Quick pulls and slow pulls
+
+Many inertia tricks depend on time. When you whip a cloth from under a beaker, friction does drag the beaker along, but only for a tiny fraction of a second. A small force for a very short time hardly changes the beaker's motion, so it stays more or less where it was. Pull the cloth slowly and friction has plenty of time to take the beaker with it.
+
+So the tricks work because of a *combination*: a decent mass, not much friction and a very short time. Tell students that and they can design their own.
+
+### Spinning things are stubborn too
+
+A spinning wheel keeps spinning for the same reason that a rolling ball keeps rolling. For rotation, though, it matters where the mass is as well as how much there is. Mass near the edge is moving faster, so it's harder to get going and harder to stop. The number that describes this is called the **moment of inertia**.
+
+You can feel it with a metre rule and two lumps of Plasticine. Put both lumps near the middle and twist the rule back and forth. Now put them at the ends and try again. The mass is the same, but it's much harder to twist.
+
+A spinning skater uses this in reverse. With her arms pulled in, more of her mass is near the axis, her moment of inertia drops, and she spins faster.
+
+### Where students go wrong
+
+-   **"Inertia is the force that keeps things moving."** It isn't a force at all. There's no arrow for it on a force diagram.
+-   **"Heavy things have inertia; light things don't."** Everything with mass has some. A feather just has very little.
+-   **"You're thrown forward in a crash."** You carry on at the speed you had. It's the car that stops.
+-   **"There's no inertia in space."** Mass doesn't change in space, so inertia doesn't either. A drifting satellite could still crush your hand against a wall.
+
+### If they ask
+
+**"So why does everything eventually stop?"** Because on Earth there's nearly always friction or air resistance. Reduce them and things go further: compare a stone sliding on gravel and one sliding on ice.
+
+**"What causes inertia?"** Physics can describe it very precisely, but the question of why mass behaves like that is a deep one, and people still argue about it.
+
+### Demos to start with
+
+[*Pulling a cloth from under a beaker*][Pulling a cloth from under a beaker], [*An egg into a glass of water*][An egg into a glass of water] and [*The wig-wag: an inertia balance*][The wig-wag: an inertia balance].
+
+[*AI has been used to help make this a readable and sensible summary for non-specialists.*]{.plain-terms-note}
+:::
+
 ## Basic Theory
 
 ### Definition of Inertia
@@ -58,11 +109,13 @@ $$ where $m_i$ is each mass and $r_i$ its distance from the axis.
 
 Inertia is an object's reluctance to change how it's moving: things with a large mass are hard to start and hard to stop. The Apollo astronauts found this out on the Moon. Their mass was the same as on Earth, but with weaker gravity there was less friction between their boots and the ground, so it was much harder to stop or change direction. That's partly why they ended up bounding about like kangaroos. Heavy objects "floating" in an orbiting spacecraft are just as hard to stop once they're moving.
 
-**Theory section by** Joe Rowing. For a fuller treatment, see Paul Peter Urone and Roger Hinrichs, [*College Physics 2e*](https://openstax.org/details/books/college-physics-2e) (OpenStax, 2022), chapters 4 and 10.
+For a fuller treatment, see Paul Peter Urone and Roger Hinrichs, [*College Physics 2e*](https://openstax.org/details/books/college-physics-2e) (OpenStax, 2022), chapters 4 and 10.
 
 ## Stories to enrich
 
 ### From "impetus" to the first law
+
+![A cannonball's flight as impetus theory imagined it: straight up, a short curve, then straight down. *Unknown artist, public domain.*](images/stories/impetus.jpg){.story-picture width="45%"}
 
 For nearly two thousand years the common-sense view, inherited from Aristotle, was that things only keep moving while something keeps pushing them. In the 14th century John Buridan tried to rescue the idea with *impetus*: a thrown stone carries a store of "push" that slowly runs out. Galileo got much closer, noting that a ball on a perfectly smooth horizontal surface would have no reason to stop, and Descartes wrote down something very like the modern first law in 1644. Newton took his wording from Descartes, though he was famously irritated by him.
 
@@ -72,6 +125,8 @@ The twist students enjoy is that Newton never wrote $F = ma$. The second law in 
 
 ### The devil's suitcase
 
+![Foucault's gyroscope, in the Musée des Arts et Métiers, Paris. *Rama, CC BY-SA 3.0 France.*](images/stories/gyroscope.jpg){.story-picture width="45%" margin-width="75%"}
+
 George Gamow liked to tell the story of the French physicist Jean Perrin, who packed a spinning aviation gyroscope into a suitcase and handed it in at a Paris railway station. When the porter carrying it tried to turn a corner, the case refused to turn with him and twisted his wrist. The terrified porter dropped it and fled, convinced that the devil himself was inside.
 
 A spinning gyroscope has a lot of angular momentum, and changing its direction needs a torque, so it resists being turned in exactly the way the porter discovered. It's the perfect introduction to the bicycle wheel gyroscope demo below.
@@ -80,6 +135,8 @@ A spinning gyroscope has a lot of angular momentum, and changing its direction n
 
 ### A pound of lead or a pound of feathers?
 
+![Plenty of surface, very little mass: a feather close up. *Sue Corbisez, CC BY 3.0.*](images/stories/feather.jpg){.story-picture width="45%"}
+
 The old riddle has a real physics answer. Weigh them and they balance, but shake them and they don't feel the same. A large, light object drags a lot of the surrounding air along with it when it accelerates, so its *effective* inertia is a little larger. One simulation found that a small bronze sheet carried along about 0.01 g of air, while a piece of polystyrene of the same mass carried around 0.5 g.
 
 Our brains are fooled in the other direction too. In one study, blindfolded volunteers judged a box containing lead to be heavier than an identical-mass box of feathers on about three quarters of trials.
@@ -87,6 +144,8 @@ Our brains are fooled in the other direction too. In one study, blindfolded volu
 *Sources:* [@brock_forces]
 
 ### Negative mass
+
+![Rubidium atoms condensing into a Bose--Einstein condensate, from the first experiment to make one, in 1995. *NIST/JILA/CU-Boulder, public domain.*](images/stories/bose-einstein-condensate.png){.story-picture width="45%" margin-width="92%"}
 
 Nothing in the equations of motion forbids negative mass, and in 2017 a team at Washington State University produced something that behaves like it. They cooled rubidium atoms to within a whisker of absolute zero to make a Bose–Einstein condensate, then set it up so that, when pushed, part of it accelerated *towards* the push. As one of the researchers put it, it looked as though the rubidium had hit an invisible wall.
 
@@ -98,11 +157,15 @@ It's not that the atoms really have negative mass; their collective behaviour si
 
 In his *Dialogue* of 1632, Galileo asked his readers to shut themselves in a cabin below decks on a large ship, with some flies and butterflies, a bowl of goldfish and a bottle dripping into a basin. With the ship at anchor, watch carefully how everything moves. Then set the ship sailing at a steady speed in calm water. Galileo claimed you would not be able to see the slightest difference: the drops still fall straight down, the fish swim just as easily to the front of the bowl as the back.
 
+![The frontispiece of Galileo's *Dialogue* of 1632. *Stefano della Bella, Metropolitan Museum of Art, CC0.*](images/stories/galileo-dialogue.jpg){.story-picture .in-text fig-align="center" width="40%"}
+
 His point was that steady motion can't be detected from inside, which is why we don't feel the Earth hurtling around the Sun. It is the first law in disguise, and the seed of Einstein's relativity three centuries later.
 
 *Sources:* [@mactutor_dialogue; @wiki_galileoship]
 
 ### The fastest man on Earth
+
+![*Sonic Wind No. 1*, the rocket sled that Stapp rode. *AllenS, public domain.*](images/stories/sonic-wind.jpg){.story-picture width="45%"}
 
 On 10 December 1954, US Air Force doctor John Paul Stapp strapped himself into a rocket sled called *Sonic Wind No. 1* at Holloman Air Force Base in New Mexico. Nine rockets pushed him to 632 mph (over 1000 km/h) in about five seconds; then water brakes stopped him in just over a second. For a moment he experienced a deceleration of about 46 g.
 
@@ -171,7 +234,7 @@ KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star
 ::::::
 :::::::
 
-**Idea from:** David Featonby, [*What happens next...?*](https://www.fisme.science.uu.nl/woudschotennatuurkunde/verslagen/Vrsl2014/werkgroepen/wg_20/wnd_2014_verslag_wg%2020%20verslag%20Featonby.pdf), no. 38. **See also:** [Vanderbilt Physics Demo 032](https://www.vanderbilt.edu/physicsdemonstration/davesdemos/demonstrations/demo032.htm).
+**Idea from:** [@featonby2014, no. 38]. **See also:** [@vanderbilt_physics_demo_032].
 
 ###### Which way does a helium balloon lean?
 
@@ -184,7 +247,7 @@ The explanation is buoyancy, not some special property of helium. When the car a
 A bubble in a sealed bottle of water does the same thing, and you can show that in the lab by sliding the bottle along the bench. For the balloon itself, ask a student to film it on a car journey with the family (as a passenger, not the driver), or try it on a school coach trip.
 
 
-**Idea from:** a classic puzzle in the American demonstration literature; H. G. Graetzer and P. W. Williams, "Behavior of a Helium Balloon in a Car", *American Journal of Physics* 31, 302 (1963). See also [Purdue Physics Demo 1E-02](https://www.physics.purdue.edu/demos/display_page.php?item=1E-02).
+**See also:** [@graetzer1963]. See also [@purdue_1e_02].
 
 ::::::: {.callout-note collapse="true"}
 ## Practical Info:
@@ -264,7 +327,7 @@ KS5: {{< fa star >}}
 ::::::
 :::::::
 
-**Idea from:** *A Potpourri of Physics Teaching Ideas*, ed. Donna A. Berry (AAPT, 1987), a collection of notes from *The Physics Teacher* ("Using blocks to demonstrate inertia, center of gravity, and friction").
+**Idea from:** [@berry1987, ("Using blocks to demonstrate inertia, center of gravity, and friction")].
 
 ###### Flicking a card from under a coin
 
@@ -275,7 +338,7 @@ The difference is time. Friction from the card acts on the coin in both cases, b
 A nice escalation: stack two or three coins, or swap the coin for a raw egg over a glass of water (with a towel underneath).
 
 
-**Idea from:** a staple of lecture-demonstration collections; A. M. Eich, "Inertia Demonstration", *The Physics Teacher* 6, 477 (1968), and the discussion that followed in *The Physics Teacher* 7, 457 (1969).
+**See also:** [@eich1968, (and the discussion that followed in *The Physics Teacher* 7, 457 1969)].
 
 ::::::: {.callout-note collapse="true"}
 ## Practical Info:
@@ -319,7 +382,7 @@ Watch it from the side, against a fixed marker, so the class can see that it's t
 Put a stop or a helper at the end of the bench, and someone to manage the air hose as the track moves.
 
 
-**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
+**Adapted from:** [@gibbs1999].
 
 ::::::: {.callout-note collapse="true"}
 ## Practical Info:
@@ -368,7 +431,7 @@ Sprinkle some water on an open umbrella. It needs to be really waterproof for th
 
 Think of a parked car shunted from behind: the car jolts forward and the people inside lag behind until their seats push them along.
 
-**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
+**Adapted from:** [@gibbs1999].
 
 ###### Inertia of a rod
 
@@ -417,7 +480,7 @@ KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star
 ::::::
 :::::::
 
-**Idea from:** [*Showing Physics* 20.6: Stick on wine glass](https://interactivetextbooks.tudelft.nl/showthephysics/demos/demo55/demo55.html), TU Delft.
+**Idea from:** [@tu_20_6_stick_on_wine_glass].
 
 ###### A bicycle wheel as a gyroscope
 
@@ -468,7 +531,7 @@ KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star
 ::::::
 :::::::
 
-**Idea from:** a classic lecture demonstration. More: [Purdue Physics Demos 1Q-30: Bicycle Wheel Gyroscope](https://www.physics.purdue.edu/demos/display_page.php?item=1Q-30).
+**See also:** [@purdue_1q_30_bicycle_wheel_gyrosco].
 
 ###### What's inside a 'friction' car?
 
@@ -477,7 +540,7 @@ The cheap toy cars sold as "friction cars" are really flywheel cars, and one wit
 It's a good way into stored energy and rotational inertia: a heavier flywheel, or one with its mass further from the axle, keeps the car going for longer. Students can compare how far the car goes after one push and after several pushes to "pump it up", and relate it to the flywheel energy storage used in some buses, trains and racing cars.
 
 
-**Idea from:** the flywheel ("friction") motor in toy cars; see [Friction motor](https://en.wikipedia.org/wiki/Friction_motor) for how the gearing works.
+**Idea from:** the flywheel ("friction") motor in toy cars; see [@wikipedia_friction_motor, (for how the gearing works)].
 
 ::::::: {.callout-note collapse="true"}
 ## Practical Info:
@@ -511,6 +574,8 @@ KS5: {{< fa star >}}
 ### An egg into a glass of water
 
 The coin-and-card trick, scaled up for a bigger audience. Stand a pint glass of water on the bench, put a metal pie tin on top of it, stand a cardboard toilet-roll tube upright in the middle of the tin, and balance a raw egg on its side across the top of the tube. Then hit the edge of the pie tin sharply and horizontally with the flat of your hand. Tin and tube shoot off sideways; the egg drops straight down into the water.
+
+![Hit the tin, and the egg drops straight down.](images/egg-into-glass.png){fig-align="center" width="60%" fig-alt="A glass of water with a pie tin on top, a cardboard tube on the tin and an egg on the tube. An arrow shows a sideways hit on the tin."}
 
 The tube touches the egg only briefly and only through a small friction force, so the sideways impulse it gives the egg is tiny. With almost no horizontal velocity, the egg simply falls. Rehearse it beforehand (with a hard-boiled egg if you're nervous): the strike has to hit the tin, not the glass, and the egg is less likely to catch on the tube if it lies on its side.
 
@@ -559,7 +624,7 @@ KS5: {{< fa star >}} {{< fa star >}}
 ::::::
 :::::::
 
-**See also:** [Steve Spangler's instructions](https://stevespangler.com/).
+**See also:** [@spangler_experiments].
 
 ### Pulling a cloth from under a beaker
 
@@ -611,7 +676,7 @@ KS5: {{< fa star >}} {{< fa star >}}
 ::::::
 :::::::
 
-**Idea from:** David Featonby, [*What happens next...?*](https://www.fisme.science.uu.nl/woudschotennatuurkunde/verslagen/Vrsl2014/werkgroepen/wg_20/wnd_2014_verslag_wg%2020%20verslag%20Featonby.pdf), no. 14. **See also:** the argument about how it works in *The Physics Teacher*: J. Perez (15, 242, 1977), H. T. Hudson (23, 163, 1985), and Haber-Schaim and Dodge (29, 56, 1991); [She Loves Science: the tablecloth trick](https://shelovesscience.com/the-tablecloth-trick/).
+**Idea from:** [@featonby2014, no. 14]. **See also:** [@perez1977]; [@hudson1985]; [@haberschaim1991]; [@she_loves_scienc_the_tablecloth_tr].
 
 ### Snatching the paper from under a bottle
 
@@ -662,7 +727,7 @@ KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}}
 ::::::
 :::::::
 
-**Idea from:** @sutton1938, demonstration M-104.
+**Idea from:** [@sutton1938, demonstration M-104].
 
 ### Rolling a banknote out from under a bottle
 
@@ -686,7 +751,7 @@ Balance a half-full plastic bottle upside down on its cap, in the middle of a ba
 ::::
 :::
 
-**Idea from:** David Featonby, ["Fantastic feats"](https://scienceinschool.web.cern.ch/article/2017/fantastic-feats), *Science in School* 39 (2017). **See also:** Eric Grundhauser, ["How to Achieve Greatness With 9 Classic Bar Tricks"](https://atlasobscura.com/articles/how-to-achieve-greatness-with-9-classic-bar-tricks), *Atlas Obscura* (2015).
+**Idea from:** [@featonby2017]. **See also:** [@grundhauser2015].
 
 ::::::: {.callout-note collapse="true"}
 ## Practical Info:
@@ -752,7 +817,7 @@ KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star
 ::::::
 :::::::
 
-**Idea from:** [Caltech Physics Demonstration Archive 10601: Rotational Instability with the Intermediate Axis Theorem](https://physicsdemos.caltech.edu).
+**Idea from:** [@caltech_demos, 10601: Rotational Instability with the Intermediate Axis Theorem].
 
 ### A moving cart that catches its own ball
 
@@ -792,7 +857,7 @@ KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star
 ::::::
 :::::::
 
-**Idea from:** [Caltech Physics Demonstration Archive 10108: First Law Projectile Cart](https://physicsdemos.caltech.edu); [UPenn Demo Lab: Galilean Relativity](https://www.physics.upenn.edu/demolab/manumech/ik6.html).
+**Idea from:** [@caltech_demos, 10108: First Law Projectile Cart]; [@pennsylvania_galilean_relativity].
 
 ### Dropped versus placed
 
@@ -845,7 +910,7 @@ KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}}
 ::::::
 :::::::
 
-**Idea from:** @sutton1938, demonstration M-107.
+**Idea from:** [@sutton1938, demonstration M-107].
 
 ### Towing a barge
 
@@ -900,7 +965,7 @@ KS5: {{< fa star >}} {{< fa star >}}
 ::::::
 :::::::
 
-**Adapted from:** *Nuffield Physics: Guide to Experiments IV* (Nuffield Foundation), experiment 26.
+**Adapted from:** [@nuffield_guideiv, experiment 26].
 
 ### The wig-wag: an inertia balance
 
@@ -961,7 +1026,7 @@ KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
 ::::::
 :::::::
 
-**Adapted from:** *Nuffield Physics: Guide to Experiments IV* (Nuffield Foundation), experiment 27. **See also:** @sutton1938, demonstration M-106.
+**Adapted from:** [@nuffield_guideiv, experiment 27]. **See also:** [@sutton1938, demonstration M-106].
 
 ### A kilogram is a kilogram
 
@@ -1016,5 +1081,5 @@ KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
 ::::::
 :::::::
 
-**Adapted from:** *Nuffield Physics: Guide to Experiments IV* (Nuffield Foundation), experiments 30 and 31.
+**Adapted from:** [@nuffield_guideiv, experiments 30 and 31].
 

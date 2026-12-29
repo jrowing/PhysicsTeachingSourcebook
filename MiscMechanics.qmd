@@ -5,6 +5,61 @@ format: html
 
 ### MISCELLANEOUS MECHANICS
 
+::: {.content-visible when-profile="plain"}
+## The ideas in plain words
+
+This chapter is a mixed bag, so the demonstrations draw on ideas from all over mechanics. If one of them puzzles you, the four ideas below will usually get you started. The rest are explained in the earlier chapters.
+
+### Describing motion
+
+**Distance** is how far you've travelled, and **displacement** is how far you've ended up from where you started, and in which direction. Walk once round a football pitch and the distance is about 350 m, but the displacement is zero.
+
+**Speed** and **velocity** differ in the same way: velocity includes the direction. **Acceleration** is how quickly the velocity changes. An acceleration of 3 m/s² means "3 metres per second faster, every second". Say it like that and the strange-looking unit makes sense.
+
+Quantities with a direction are called **vectors**, and the rest are **scalars**. Vectors don't always add like ordinary numbers. Walk 3 m east and then 4 m north, and you're 5 m from where you started, not 7.
+
+### The equations of motion
+
+There are four or five of these "suvat" equations, and they look worse than they are. They only work when the acceleration is constant. They link five things: displacement, starting velocity, final velocity, acceleration and time. Know any three and you can find the other two.
+
+Teach students to write down what they know first, in a list, with a direction chosen as positive. Then pick the equation that has the thing they want and leaves out the one they don't care about.
+
+For something dropped from rest there's a rough rule worth remembering. After 1 second it has fallen about 5 m, and after 2 seconds about 20 m. Twice the time gives four times the distance.
+
+### Sideways and downwards don't interfere
+
+Fire a ball horizontally off a table and, at the same moment, drop another from the same height. They land together. The sideways motion doesn't delay the falling one bit. This surprises almost everyone.
+
+So any projectile can be treated as two separate problems. Sideways it goes at a steady speed, because nothing pushes it that way (if you ignore the air). Vertically it falls just like a dropped stone. The only thing the two problems share is the time.
+
+### Things that swing and bounce
+
+A pendulum, a mass on a spring and a floating bottle all behave in the same way. Move them away from the middle and something pushes them back. They overshoot, and it happens all over again. If the push back is proportional to how far they've been moved, we call it **simple harmonic motion**.
+
+The odd thing about it is that the time for one swing doesn't depend on how big the swing is, as long as it isn't too big. A larger swing has further to go, but it goes faster, and the two cancel out. That's what made pendulum clocks possible. A pendulum 1 m long takes almost exactly 2 seconds to swing there and back, whatever its mass.
+
+### Stable and unstable
+
+Many of the balancing tricks come down to one question: if I nudge this, does its centre of mass go up or down? If a nudge raises it, the object rocks back again, and it's stable. If a nudge lowers it, over it goes. That's why hanging weights below the support makes such unlikely-looking things balance.
+
+### Where students go wrong
+
+-   **"Negative acceleration means slowing down."** It means accelerating in the negative direction. Something already moving that way is speeding up.
+-   **"At the top of its flight the ball isn't accelerating."** Its velocity is zero for an instant, but it's still changing at 9.8 m/s every second. If it weren't, the ball would stay up there.
+-   **"Heavier things fall faster."** Without air resistance they fall together.
+-   **"A heavier bob swings slower."** The mass makes no difference. The length does.
+
+### If they ask
+
+**"Is perpetual motion possible?"** Something can keep moving for a very long time if there's almost no friction, as planets do. What's impossible is a machine that keeps going *and* gives out energy for nothing.
+
+### Demos to start with
+
+[*Which coin lands first?*][Which coin lands first?], [*Keys that don't hit the floor*][Keys that don't hit the floor] and [*Defying gravity --- a rolling double cone*][Defying gravity --- a rolling double cone].
+
+[*AI has been used to help make this a readable and sensible summary for non-specialists.*]{.plain-terms-note}
+:::
+
 ## Basic Theory
 
 ### Scalars and Vectors
@@ -103,11 +158,13 @@ where $u$ is the initial velocity, $v$ the final velocity, $a$ the acceleration,
 | Moment (Torque)     | $\tau = F d$                  |        |
 | SHM                 | $x = A \cos(\omega t + \phi)$ |        |
 
-**Theory section by** Joe Rowing. For a fuller treatment, see Paul Peter Urone and Roger Hinrichs, [*College Physics 2e*](https://openstax.org/details/books/college-physics-2e) (OpenStax, 2022), chapters 2 to 9.
+For a fuller treatment, see Paul Peter Urone and Roger Hinrichs, [*College Physics 2e*](https://openstax.org/details/books/college-physics-2e) (OpenStax, 2022), chapters 2 to 9.
 
 ## Stories to enrich
 
 ### Why cats land on their feet
+
+![Étienne-Jules Marey's falling cat, 1894. *Étienne-Jules Marey, public domain.*](images/stories/falling-cat.jpg){.story-picture width="45%"}
 
 How does a falling cat turn itself the right way up when it has nothing to push against? Angular momentum should be conserved, so it seems impossible. James Clerk Maxwell was interested enough to drop cats at Cambridge to find out, and in 1894 Étienne-Jules Marey settled the matter with a sequence of high-speed photographs of a falling cat.
 
@@ -116,6 +173,8 @@ The answer, later modelled by Stanford physicists as two cylinders joined at the
 *Sources:* [@brock_forces]
 
 ### Murphy's Law and the tumbling toast
+
+![Buttered toast, butter side up for once. *Gannu03, CC BY-SA 3.0.*](images/stories/buttered-toast.jpg){.story-picture width="45%"}
 
 In 1995 the physicist Robert Matthews published a serious paper in the *European Journal of Physics* asking why toast always seems to land butter-side down. It isn't the butter. A slice sliding off a table starts to rotate as it tips over the edge, and from a typical table height it only has time to make about half a turn before it hits the floor.
 
@@ -133,6 +192,8 @@ It's an excellent story to tell the next time a student's desk rocks, and a remi
 
 ### Yo-yo satellites
 
+![An artist's impression of Mars Polar Lander. *NASA/JPL, public domain.*](images/stories/mars-polar-lander.jpg){.story-picture width="45%" margin-width="81%"}
+
 Spinning a satellite gives it gyroscopic stability against knocks, but at some point you usually want the spin to stop. The neat solution is a "yo-yo de-spin": two masses on cables are wrapped around the spacecraft and then released. As they unwind and swing outwards they carry away most of the angular momentum, and then the cables are cut loose.
 
 The technique has been used since the 1950s, including on NASA's Mars Polar Lander in 1999 and the Mars Exploration Rovers in 2003. It's the spinning skater pulling her arms out, with the arms then thrown away.
@@ -143,11 +204,15 @@ The technique has been used since the 1950s, including on NASA's Mars Polar Land
 
 In *Two New Sciences* (1638), written while he was under house arrest, Galileo asked why animals and buildings can't simply be scaled up. If you make a creature twice as tall, keeping its shape, its weight goes up eight times but the cross-section of its bones only four times. Each square centimetre of bone has to carry twice the load. Scale it up enough and the bones snap under the creature's own weight.
 
+![Galileo's drawing of a small bone and a scaled-up one strong enough to do the same job. *History of Science Collections, University of Oklahoma Libraries, CC BY-SA 3.0.*](images/stories/galileo-bones.jpg){.story-picture .in-text fig-align="center" width="39%"}
+
 Galileo drew a bone from a large animal next to a small one, showing that the bigger animal's bones have to be disproportionately thick. It is why elephants have pillar-like legs while gazelles have spindly ones, and why giant insects in films are physically impossible.
 
 *Sources:* [@galileo1638]
 
 ### A mouse down a mine shaft
+
+![The winding tower of a coal mine in Upper Silesia, with a long way to fall underneath it. *Aleksander Siermontowski, public domain.*](images/stories/mine-shaft.jpg){.story-picture width="45%"}
 
 In 1926 the biologist J. B. S. Haldane wrote a famous essay, "On Being the Right Size". In it he pointed out that you can drop a mouse down a thousand-yard mine shaft and, on arriving at the bottom, it gets a slight shock and walks away. A rat would probably be killed, a man killed, and a horse "splashes".
 
@@ -164,7 +229,7 @@ The reason is scaling again. Air resistance depends on surface area, but weight 
 How hard can you squeeze? Hold a set of bathroom scales upright between your palms and press them together as hard as you can, keeping the scales off the floor and not leaning on anything. The reading (in kilograms, so multiply by about 10 for newtons) is a rough measure of grip strength. Compare left-handed and right-handed squeezes, or pushing versus pulling with a pair of scales and a towel handle.
 
 
-**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
+**Adapted from:** [@gibbs1999].
 
 ::::::: {.callout-note collapse="true"}
 ## Practical Info:
@@ -200,7 +265,7 @@ KS5: {{< fa star >}}
 Hang a metal rod horizontally on two vertical threads, one near each end. Twist it a little about a vertical axis through its centre and let go: it oscillates back and forth in a horizontal plane. It's a satisfying A-level investigation because there are two lengths to vary: how long the threads are, and how far apart they are. Students can find the relationship between each and the period, and then try to justify it.
 
 
-**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
+**Adapted from:** [@gibbs1999].
 
 ::::::: {.callout-note collapse="true"}
 ## Practical Info:
@@ -243,13 +308,13 @@ KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star
 
 A plastic propeller on a short stick. It shows how a propeller works very well: spin it the right way between your palms and it flies across the lab.
 
-**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
+**Adapted from:** [@gibbs1999].
 
 #### Unrolling a carpet - whiplash
 
 Unrolling a roll of carpet sharply gives a whiplash effect. It's a useful introduction to whiplash injuries in car crashes, and why cars have head rests.
 
-**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
+**Adapted from:** [@gibbs1999].
 
 #### Cotton reel tank
 
@@ -260,7 +325,7 @@ A toy that's at least a century old. Thread a rubber band through the hole of an
 Ask students to trace the energy: stored in the twisted band, then kinetic energy of the reel, and finally heating, mostly where the candle slice rubs against the long matchstick. The candle acts as a slippery washer, which is why it's there.
 
 
-**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
+**Adapted from:** [@gibbs1999].
 
 ::::::: {.callout-note collapse="true"}
 ## Practical Info:
@@ -302,7 +367,7 @@ KS5: {{< fa star >}}
 Set this as an estimation problem. Students can attack it in three independent ways: (1) from the pressure inside the balloon and its volume, (2) by fixing the balloon to an air-track glider as a jet and measuring the kinetic energy it gives the glider, and (3) by measuring the work done blowing it up with a pump and a force meter. The answers won't agree perfectly, which leads to good questions: how much energy is in the stretched rubber, and how much in the compressed gas? When a balloon bursts, where does the energy go?
 
 
-**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
+**Adapted from:** [@gibbs1999].
 
 ::::::: {.callout-note collapse="true"}
 ## Practical Info:
@@ -339,7 +404,7 @@ KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star
 
 Use a table tennis ball on a thread as a pendulum and investigate how quickly the swings die away. It's a nice way to show the damping effect of air.
 
-**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
+**Adapted from:** [@gibbs1999].
 
 #### Drawing an orbit to scale
 
@@ -350,7 +415,7 @@ In 120 s, a falling object starting from rest drops $s = \tfrac{1}{2}gt^2$, abou
 The striking point to draw out is that the only physics that goes into this is the value of $g$; everything else is geometry.
 
 
-**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
+**Adapted from:** [@gibbs1999].
 
 ::::::: {.callout-note collapse="true"}
 ## Practical Info:
@@ -410,7 +475,7 @@ The 300 g side goes down. Because the 100 g and 200 g are accelerating relative 
 :::
 
 
-**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
+**Adapted from:** [@gibbs1999].
 
 ::::::: {.callout-note collapse="true"}
 ## Practical Info:
@@ -455,27 +520,29 @@ KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star
 
 #### Boomerang
 
+![A returning boomerang from Australia, in the British Museum. *The Trustees of the British Museum, CC BY-SA 4.0.*](images/stories/boomerang.jpg){.story-picture width="45%" margin-width="50%"}
+
 Don't throw a wooden boomerang in the lab, but outside it makes a superb demonstration for talking about air flow. Hold it nearly vertically, with the curved side towards you and the flat side away from you, and throw it with plenty of spin. Make sure there is a lot of clear space, and that everyone is watching it. Polystyrene boomerangs are fine indoors in a hall or gym.
 
-**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
+**Adapted from:** [@gibbs1999].
 
 ##### Yo Yo
 
 A good example of conservation of angular momentum, and of rotational energy turning into linear motion and back. Analysing it properly is surprisingly complicated.
 
-**Idea from:** a classic lecture demonstration; see [UW Physics Lecture Demos 1M40.50: Maxwell's Yo-Yo](https://phys-office.phys.washington.edu/lectdemo/catalog.aspx?area=1).
+**See also:** [@uw_demos1, 1M40.50: Maxwell's Yo-Yo].
 
 #### Tops
 
 These are just rather nice. Use them for rotation or energy transfers; some play a tune, and some turn themselves upside down. Explaining the tippe top should start a good discussion.
 
-**Idea from:** a classic lecture demonstration; see [UW Physics Lecture Demos 1Q60.30: Tippy Top](https://phys-office.phys.washington.edu/lectdemo/catalog.aspx?area=1).
+**See also:** [@uw_demos1, 1Q60.30: Tippy Top].
 
 #### Party popper
 
 A nice example of energy transfers, and just a bit of fun.
 
-**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
+**Adapted from:** [@gibbs1999].
 
 #### Planetary orbit
 
@@ -483,7 +550,7 @@ Use a conical pendulum as a model of an orbit, or better still of a satellite's 
 
 You can also show an orbit decaying with a large glass funnel: roll a marble round the inside and it spirals in, like a satellite slowed by air resistance in the upper atmosphere.
 
-**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
+**Adapted from:** [@gibbs1999].
 
 #### Stabbing a potato with a straw
 
@@ -492,7 +559,7 @@ Give a student a raw potato and a plastic drinking straw and challenge them to p
 Two things help. The air trapped by your thumb is squashed as the straw enters, and it stiffens the straw from inside so it doesn't buckle. And the fast jab means the force is delivered straight along the straw before it has time to bend sideways. Let students try a slow push with the thumb on, and a fast jab with it off, to separate the two effects.
 
 
-**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
+**Adapted from:** [@gibbs1999].
 
 ::::::: {.callout-note collapse="true"}
 ## Practical Info:
@@ -535,14 +602,14 @@ Gerard Hoffnung's recording of his speech at the Oxford Union tells the story of
 
 On a dry track, racing cars use smooth "slick" tyres. Before the start they're warmed up in electric blankets and by weaving from side to side on the parade lap. The warm rubber goes soft and sticky, which gives a very good grip. On a wet track they're useless, and the teams switch to tyres with grooves to clear the water.
 
-**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
+**Adapted from:** [@gibbs1999].
 
 #### Measuring your lung capacity
 
 Fill a large plastic bottle (5 litres is good) with water, mark it at half-litre intervals, and turn it upside down in a sink or tank of water without letting air in. Push a length of clean tubing up into the neck. A student takes the deepest breath they can and breathes out fully through the tube: the air collects in the bottle and the volume of water pushed out is roughly their vital capacity. Use a fresh mouthpiece for each person.
 
 
-**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
+**Adapted from:** [@gibbs1999].
 
 ::::::: {.callout-note collapse="true"}
 ## Practical Info:
@@ -584,7 +651,7 @@ Mount a bicycle wheel on a horizontal axle and hang a small weight on a long thr
 This is the link between circular motion and SHM: the vertical position of a point moving round a circle at constant speed varies sinusoidally. Ask students to predict what the sideways motion of the rim point looks like, and then check.
 
 
-**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
+**Adapted from:** [@gibbs1999].
 
 ::::::: {.callout-note collapse="true"}
 ## Practical Info:
@@ -622,7 +689,7 @@ KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star
 
 Furniture creaks at night as the house cools down and the wood and joints contract. You can do the reverse, a warming. Glue two plastic cups together rim to rim while they're in the fridge, then bring them into the warm lab: they creak as they expand.
 
-**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
+**Adapted from:** [@gibbs1999].
 
 #### Monkey and bananas
 
@@ -633,7 +700,7 @@ See *The monkey and the coconut* in the Forces and Newton's Laws chapter.
 Stretch a length of thin wire tightly between two supports (a clamp at one end makes it easy to tension) and fix a light pointer, such as a drinking straw, across it at right angles at the middle. A small weight on the end of the straw twists the wire, and the angle of twist is proportional to the turning moment. Calibrated with known masses, it makes a sensitive balance; A-level students can use it to find the shear modulus of the wire.
 
 
-**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
+**Adapted from:** [@gibbs1999].
 
 ::::::: {.callout-note collapse="true"}
 ## Practical Info:
@@ -674,10 +741,12 @@ KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star
 
 #### Spinning a soap film on a drill
 
+![The fringes in a soap film, split into red, green and blue light. *Patrick Nordmann, public domain.*](images/stories/soap-film-colours.jpg){.story-picture width="45%" margin-width="50%"}
+
 Make a soap film across the open end of a tin can and fix the can to an electric drill so that it spins about its horizontal axis. Light the film from behind through a sheet of tracing paper or a translucent screen. As it spins, the film bows outwards and the bands of interference colour move steadily outwards from the centre as the film thins.
 
 
-**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
+**Adapted from:** [@gibbs1999].
 
 ::::::: {.callout-note collapse="true"}
 ## Practical Info:
@@ -722,7 +791,7 @@ You're asked to take down two ropes that hang through two small holes in the cei
 
 One solution: climb up rope A and hang on to it. Cut rope B near the ceiling, keeping hold of the cut piece, and tie it to rope A near the top. Tie a loop in the short stub of rope B left hanging from the ceiling. Thread the free end of the long piece through the loop, and hold it and rope A together. Now cut rope A near the ceiling. Holding both, slide down the doubled rope, then pull it down through the loop.
 
-**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
+**Adapted from:** [@gibbs1999].
 
 #### Three coins
 
@@ -730,7 +799,7 @@ Three coins on a table show the same thing as a Newton's cradle. Put two coins t
 
 A larger version uses croquet balls. Put two balls together, put your foot on one of them and hit it with the mallet: the other ball shoots off.
 
-**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
+**Adapted from:** [@gibbs1999].
 
 #### A balancing challenge with cocktail sticks
 
@@ -739,7 +808,7 @@ Cut a horseshoe shape from card and stand a cocktail stick upright with the hors
 One way to do it is to slide the second stick between the upright one and the horseshoe, and let the horseshoe tip forwards so that the bottom of the first stick is caught under it, resting on the second. Now when you lift, the whole arrangement comes up balanced. Students who find it easily can be asked to explain where the centre of mass is.
 
 
-**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
+**Adapted from:** [@gibbs1999].
 
 ::::::: {.callout-note collapse="true"}
 ## Practical Info:
@@ -770,13 +839,13 @@ One way to do it is to slide the second stick between the upright one and the ho
 
 Some toy shops sell plastic divers that rise when you blow down a tube and sink when you suck. They're adjustable Cartesian divers.
 
-**Idea from:** David Featonby, [*What happens next...?*](https://www.fisme.science.uu.nl/woudschotennatuurkunde/verslagen/Vrsl2014/werkgroepen/wg_20/wnd_2014_verslag_wg%2020%20verslag%20Featonby.pdf), no. 7. **See also:** the Exploratorium's [Condiment Diver](https://annex.exploratorium.edu/wsw/progress_snacks/snackintro.html); [UW Physics Lecture Demos 2B40.30: Cartesian Diver](https://phys-office.phys.washington.edu/lectdemo/catalog.aspx?area=2).
+**Idea from:** [@featonby2014, no. 7]. **See also:** [@exploratorium_condiment_diver]; [@uw_demos2, 2B40.30: Cartesian Diver].
 
 #### Building bridges competitions
 
 Bridge-building competitions are great fun and good for teaching structures, moments and resolving forces. Plastic straws work well. Joining them is the hard part; we've even sewn them together.
 
-**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
+**Adapted from:** [@gibbs1999].
 
 #### A stretched-sheet model of gravity
 
@@ -819,7 +888,7 @@ KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star
 ::::::
 :::::::
 
-**Idea from:** *Physics Ideas and Experiments*, compiled by Randal Henly (ASE, 2006), a collection of notes from *School Science Review* (note by Arnold).
+**Idea from:** [@henly2006, note by Arnold].
 
 #### Fitting an air brake to a toy car
 
@@ -862,13 +931,13 @@ KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star
 ::::::
 :::::::
 
-**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
+**Adapted from:** [@gibbs1999].
 
 #### A simple clamp
 
 Two small blocks of wood joined by a bolt and wing nut make a holder for all sorts of things, especially pendulum threads and hacksaw blades. Tighten or loosen the nut to change the grip, so that you can pull a pendulum thread through to change its length while it still holds the bob.
 
-**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
+**Adapted from:** [@gibbs1999].
 
 #### Two broom handles and a rope
 
@@ -897,7 +966,7 @@ It's a pulley system with several strands between the "pulleys". The free end ha
 :::
 
 
-**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
+**Adapted from:** [@gibbs1999].
 
 ::::::: {.callout-note collapse="true"}
 ## Practical Info:
@@ -937,7 +1006,7 @@ Hang a metre rule from a pivot near one end: a matchstick pushed through a hole 
 That special point is the centre of percussion. Hit there, and the rotation of the rule exactly cancels the push it would otherwise give the pivot. It's the "sweet spot" on a bat or racket, where you can hit the ball without your hands stinging.
 
 
-**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
+**Adapted from:** [@gibbs1999].
 
 ::::::: {.callout-note collapse="true"}
 ## Practical Info:
@@ -984,19 +1053,19 @@ Imagine you're standing on a frozen lake holding a rope, the other end of which 
 
 Pull on the rope. If there's no friction, you and the bear both move towards each other. The bear has more mass, so it accelerates more slowly than you. Where do you meet? At your common centre of mass, which doesn't move: if your mass is $m$ and you move a distance $d_1$, and the bear's mass is $M$ and it moves $d_2$, then $md_1 = Md_2$.
 
-**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
+**Adapted from:** [@gibbs1999].
 
 #### Picking up objects with your back to the wall
 
 Get a student to stand with their heels against a wall and try to pick up something about half a metre in front of their feet. They can't: as they bend forward, their centre of mass moves out beyond their feet, and with the wall behind them they can't push their bottom back to balance it.
 
-**Idea from:** David Featonby, [*What happens next...?*](https://www.fisme.science.uu.nl/woudschotennatuurkunde/verslagen/Vrsl2014/werkgroepen/wg_20/wnd_2014_verslag_wg%2020%20verslag%20Featonby.pdf), no. 38. **See also:** Ed van den Berg, *Two Hundred "Two Minute" Physics Demonstrations and Visualizations with Common Objects* (2025), §2.33 "Center of mass 2"; [UW Physics Lecture Demos 1J11.40: Human Center of Mass](https://phys-office.phys.washington.edu/lectdemo/catalog.aspx?area=1).
+**Idea from:** [@featonby2014, no. 38]. **See also:** [@vandenberg2025, §2.33 "Center of mass 2"]; [@uw_demos1, 1J11.40: Human Center of Mass].
 
 #### Large balloon - mass of air
 
 Find the mass of the air in a large balloon (one you can blow up to over 30 cm across) by weighing it before and after. A volume of about 0.03 m³ contains about 36 g of air. But there's a catch: the air inside is at a slightly higher pressure than outside, and the balloon also gets an upthrust. What does the balance actually measure?
 
-**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
+**Adapted from:** [@gibbs1999].
 
 #### Keys that don't hit the floor
 
@@ -1041,14 +1110,14 @@ KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star
 ::::::
 :::::::
 
-**Idea from:** David Featonby, [*What happens next...?*](https://www.fisme.science.uu.nl/woudschotennatuurkunde/verslagen/Vrsl2014/werkgroepen/wg_20/wnd_2014_verslag_wg%2020%20verslag%20Featonby.pdf), no. 16. **See also:** Ed van den Berg, *Two Hundred "Two Minute" Physics Demonstrations and Visualizations with Common Objects* (2025), §2.14 "Rotational inertia 3".
+**Idea from:** [@featonby2014, no. 16]. **See also:** [@vandenberg2025, §2.14 "Rotational inertia 3"].
 
 #### A card windmill as a brake
 
 Make a small windmill by pushing card vanes into a cork, and fit the cork on a glass tube closed at one end, which sits loosely over an upright glass rod so it can spin freely. Wind a thread round the tube, run it over a pulley, and tie it to a falling mass or a car running down a ramp. As the mass falls, the windmill spins and air resistance on the vanes limits the speed. Different-sized vanes give different amounts of braking, which students can measure.
 
 
-**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
+**Adapted from:** [@gibbs1999].
 
 ::::::: {.callout-note collapse="true"}
 ## Practical Info:
@@ -1101,7 +1170,7 @@ For a "magnetic gun" that fires off a ball bearing, see *Magnetic accelerator* i
 
 Is dowsing really just people holding twigs in unstable equilibrium? This could make a fascinating investigation.
 
-**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
+**Adapted from:** [@gibbs1999].
 
 #### How efficient is a bicycle?
 
@@ -1164,7 +1233,7 @@ KS5: {{< fa star >}}
 ::::::
 :::::::
 
-**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
+**Adapted from:** [@gibbs1999].
 
 #### Spinning faster by pulling in
 
@@ -1213,7 +1282,7 @@ KS5: {{< fa star >}}
 ::::::
 :::::::
 
-**Idea from:** a classic lecture demonstration; see [UT Austin Lecture Demos 1Q40.10: Rotating Stool with Weights](https://lecturedemos.ph.utexas.edu/demo/69).
+**See also:** [@austin_1q40_10_rotating_stool_with].
 
 #### A superball that comes back
 
@@ -1224,7 +1293,7 @@ You need a hard floor and a table with a flat top. Throw a superball, without sp
 A superball is very elastic and grips the surface it hits. When it strikes the floor at an angle, friction sets it spinning; when it hits the underside of the table with that spin, the grip reverses its sideways motion. Wet the ball so that it slips rather than grips, and it shoots out of the far side of the table instead. Try other balls too: table tennis, hockey, tennis.
 
 
-**Idea from:** R. L. Garwin, "Kinematics of an Ultraelastic Rough Ball", *American Journal of Physics* 37, 88 (1969), the classic analysis of the superball's strange bounces.
+**Idea from:** [@garwin1969, (the classic analysis of the superball's strange bounces)].
 
 ::::::: {.callout-note collapse="true"}
 ## Practical Info:
@@ -1264,7 +1333,7 @@ KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star
 Drop a few marshmallows into an empty wine bottle and pump the air out with a Vacu Vin wine-saver pump. The marshmallows swell up visibly: the air trapped in their bubbles is now at a higher pressure than the air around them, so it expands. Let the air back in and they collapse, often ending up smaller and more wrinkled than before, because some of the bubbles burst while they were stretched.
 
 
-**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
+**Adapted from:** [@gibbs1999].
 
 ::::::: {.callout-note collapse="true"}
 ## Practical Info:
@@ -1337,7 +1406,7 @@ KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star
 ::::::
 :::::::
 
-**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
+**Adapted from:** [@gibbs1999].
 
 #### Defying gravity --- a rolling double cone
 
@@ -1385,7 +1454,7 @@ KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star
 A whirlywing is nothing more than a rectangle of thin card or paper. Hold it with its long side horizontal and its face almost vertical, and let it go: it starts to spin about its long axis and glides away as it falls. It makes an open-ended investigation for any age: how do the length, width or material affect how far it goes, how long it takes to land, or the shape of its path? Older students can think about the aerodynamics. Ambitious ones can try a "revojet", a light glider with a spinning whirlywing for each wing. (Keith Gibbs credits this idea to Bob.)
 
 
-**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
+**Adapted from:** [@gibbs1999].
 
 ::::::: {.callout-note collapse="true"}
 ## Practical Info:
@@ -1473,7 +1542,7 @@ KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star
 ::::::
 :::::::
 
-**See also:** [Tracker](https://physlets.org/tracker/).
+**See also:** [@open_source_phys_tracker].
 
 ### Which coin lands first?
 
@@ -1499,7 +1568,7 @@ The horizontal push doesn't change how the first coin falls. Both coins start wi
 ::::
 :::
 
-**Idea from:** a classic; see [NSTA: Independence of Velocity](https://www.nsta.org/resources/independence-velocity).
+**See also:** [@national_science_independence_of_v].
 
 ::::::: {.callout-note collapse="true"}
 ## Practical Info:
@@ -1584,7 +1653,7 @@ KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star
 ::::::
 :::::::
 
-**See also:** [NMSI: Sizzle and Slice](https://www.nms.org/getmedia/11a13aa0-c719-42d4-844e-2350e7da089a/Sizzle-and-Slice.aspx).
+**See also:** [@national_math_an_sizzle_and_slice].
 
 ### Two cans that look the same
 
@@ -1636,7 +1705,7 @@ KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star
 ::::::
 :::::::
 
-**Idea from:** @sutton1938, demonstration M-161.
+**Idea from:** [@sutton1938, demonstration M-161].
 
 ### The weary roller
 
@@ -1688,7 +1757,7 @@ KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}}
 ::::::
 :::::::
 
-**Idea from:** @sutton1938, demonstration M-163.
+**Idea from:** [@sutton1938, demonstration M-163].
 
 ### The falling chimney
 
@@ -1740,7 +1809,7 @@ KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star
 ::::::
 :::::::
 
-**Idea from:** a classic lecture demonstration; see [Harvard Natural Sciences Lecture Demonstrations, "Falling Faster than g"](https://sciencedemonstrations.fas.harvard.edu/presentations/falling-faster-g); @sutton1938, demonstration M-206.
+**See also:** [@harvard_falling_faster_than_g]; [@sutton1938, demonstration M-206].
 
 ### A ring caught by a falling chain
 
@@ -1766,7 +1835,7 @@ Topologically nothing has changed, and there's no break in either loop. Push the
 ::::
 :::
 
-**Idea from:** a traditional trick; see [MEL Science](https://melscience.com/BG-en/articles/ring-and-chain-magic-trick/) and [Futility Closet](https://www.futilitycloset.com/2018/09/08/magic-4).
+**See also:** [@mel_science_ring_and_chain_magic_t] and [@futility_closet_magic].
 
 ::::::: {.callout-note collapse="true"}
 ## Practical Info:
@@ -1848,7 +1917,7 @@ KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
 ::::::
 :::::::
 
-**Idea from:** *A Potpourri of Physics Teaching Ideas*, ed. Donna A. Berry (AAPT, 1987), a collection of notes from *The Physics Teacher*.
+**Idea from:** [@berry1987].
 
 ### Scaling up paper aeroplanes
 
@@ -1900,7 +1969,7 @@ KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
 ::::::
 :::::::
 
-**Idea from:** *A Potpourri of Physics Teaching Ideas*, ed. Donna A. Berry (AAPT, 1987), a collection of notes from *The Physics Teacher*.
+**Idea from:** [@berry1987].
 
 ### A water jet through rings
 
@@ -1958,5 +2027,5 @@ KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
 ::::::
 :::::::
 
-**Adapted from:** *Nuffield Physics: Guide to Experiments III* (Nuffield Foundation), experiment 69b.
+**Adapted from:** [@nuffield_guideiii, experiment 69b].
 

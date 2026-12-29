@@ -1,0 +1,8 @@
+\documentclass[tikz,border=6pt]{standalone}
+\usepackage[T1]{fontenc}\usepackage{helvet}\renewcommand{\familydefault}{\sfdefault}
+\input{stickstyle.tex}
+\begin{document}
+\begin{tikzpicture}
+\foreach \y in {0,0.8,...,3.3} \draw[draw=ptblue!60,line width=1pt,-{Stealth[length=5pt]}] (-3.4,\y+1.4) -- (3.4,\y-0.9); \node[s,text=ptblue,anchor=west] at (3.45,2.2) {Earth's field}; \draw[line width=2.4pt,draw=orange!80!black] (-1.5,0.4) .. controls (-0.7,3.6) and (0.7,3.6) .. (1.5,0.4); \draw[line width=2.4pt,draw=orange!80!black,dashed,opacity=0.6] (-1.5,0.4) .. controls (-0.7,-1.8) and (0.7,-1.8) .. (1.5,0.4); \head{-2.1,1.4}{0.22} \draw[stick] (-2.1,1.18) -- (-2.1,0.1) -- (-2.35,-0.8) (-2.1,0.1) -- (-1.85,-0.8) (-2.1,0.9) -- (-1.5,0.4); \head{2.1,1.4}{0.22} \draw[stick] (2.1,1.18) -- (2.1,0.1) -- (2.35,-0.8) (2.1,0.1) -- (1.85,-0.8) (2.1,0.9) -- (1.5,0.4); \draw[ln] (-1.5,0.4) .. controls (-1.2,-0.8) .. (-0.7,-1.5) (1.5,0.4) .. controls (1.2,-0.8) .. (0.7,-1.5); \draw[ln] (-0.7,-1.5) -- (-0.4,-1.7) (0.7,-1.5) -- (0.4,-1.7); \draw[ln,fill=white] (0,-1.7) circle (0.4); \draw[ln,-{Stealth[length=4pt]}] (0,-1.9) -- (0.2,-1.42); \node[s] at (0,-2.35) {sensitive meter};
+\end{tikzpicture}
+\end{document}

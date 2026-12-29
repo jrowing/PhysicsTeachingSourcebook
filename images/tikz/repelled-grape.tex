@@ -1,0 +1,8 @@
+\documentclass[tikz,border=6pt]{standalone}
+\usepackage[T1]{fontenc}\usepackage{helvet}\renewcommand{\familydefault}{\sfdefault}
+\input{stickstyle.tex}
+\begin{document}
+\begin{tikzpicture}
+\draw[ln,fill=ptgrey!30] (-0.35,0) rectangle (0.35,1.6); \draw[ln] (0,1.6) -- (0,2.1); \draw[line width=4pt,draw=ptred!35] (-2.6,2.15) -- (2.6,2.15); \foreach \x in {-2.8,2.8} \draw[ln,fill=ptgreen!45] (\x,2.15) ellipse (0.42 and 0.33); \draw[ln,fill=ptgrey!70] (3.6,1.75) rectangle (4.1,2.55); \node[s,anchor=west] at (4.25,2.15) {neodymium\\magnet}; \draw[motion] (2.8,2.75) -- (1.7,2.95); \node[s] at (1.6,3.25) {moves slowly away}; \node[s] at (-2.8,1.5) {grape}; \node[s] at (1.0,2.45) {straw}; \node[s,anchor=west] at (0.45,0.8) {free to turn};
+\end{tikzpicture}
+\end{document}

@@ -3,6 +3,61 @@ title: "Elasticity"
 format: html
 ---
 
+::: {.content-visible when-profile="plain"}
+## The ideas in plain words
+
+Pull on anything and it stretches, even steel. This chapter is about how much it stretches, whether it goes back, and what happens when it doesn't.
+
+### Springs first
+
+Hang a weight on a spring and it stretches. Hang twice the weight and it stretches twice as much. That simple pattern is **Hooke's law**. It's why a spring makes a good force meter: equal steps in force give equal steps on the scale.
+
+The stiffness of a spring is described by its **spring constant**, which is the number of newtons needed for each metre of stretch. A soft toy spring might need 25 N/m, and a car's suspension spring tens of thousands. Remember to measure the *extension*, meaning the extra length, and not the total length. It's the easiest mistake to make in this topic.
+
+### Why solids behave like springs
+
+The atoms in a solid are joined by bonds that act rather like tiny springs. Each atom has a comfortable distance from its neighbours. Pull them slightly apart and they pull back. Push them together and they push back. When you hang on a steel cable, you're stretching billions of these bonds by a minute amount each.
+
+That's also how a table holds up a cup. The cup squashes the table very slightly, and the bonds push back until the forces match.
+
+### Past the point of no return
+
+Let go after a gentle stretch and the material goes back to its original shape. That's **elastic** behaviour. Pull too hard and layers of atoms slip past each other into new positions. Now it stays stretched. That's **plastic** behaviour. A paper clip does both: flex it slightly and it springs back, open it out and it stays open.
+
+Some materials, such as glass, hardly deform plastically at all. They stretch a tiny bit and then snap. We call those **brittle**. Ones that can be pulled out into wires, such as copper, are **ductile**.
+
+### Fair comparisons: stress and strain
+
+A thick rope is stronger than a thin one, even if they're made of the same stuff. To compare *materials* rather than *objects*, we need to take the size out.
+
+**Stress** is the force shared out over the area: the force on each square metre of cross-section. **Strain** is the stretch as a fraction of the original length. A strain of 0.01 means it's 1% longer. Divide the stress by the strain and you get the **Young modulus**, one number for how stiff the material is, whatever its shape.
+
+As an example, hang 100 N (about 10 kg) from a steel wire that's 2 m long and 1 mm thick. It stretches by about 1.3 mm. You wouldn't see that without a careful measurement, which is why the experiment needs a long, thin wire.
+
+### Energy in a stretch
+
+Stretching takes work, and the energy is stored. That's what launches an arrow or a catapult. Rubber gives back a bit less than you put in, and the rest warms it up. Quickly stretch a thick rubber band and touch it to your lip, and you can feel it.
+
+### Where students go wrong
+
+-   **"Elastic means stretchy."** In physics it means *goes back to its original shape*. By that measure steel is very elastic, and chewing gum isn't.
+-   **"Strong and stiff are the same."** Strong means hard to break; stiff means hard to stretch. Nylon rope is strong but not stiff. A biscuit is fairly stiff but not strong.
+-   **Plotting length instead of extension.** The line is still straight, but it doesn't go through the origin.
+-   **"The spring constant changes when you add weights."** It stays the same until you overstretch the spring.
+
+### If they ask
+
+**"What happens if I put two springs side by side?"** They share the load, so each stretches half as much and the pair is twice as stiff. Put them end to end and the pair is half as stiff.
+
+**"Is glass really elastic?"** Yes, over a small range. It bends and springs back, as *Elasticity of glass* shows. It just gives very little warning before it breaks.
+
+### Demos to start with
+
+[*Hooke's law with sweets*][Hooke's law with sweets], [*A rubber band on your lip*][A rubber band on your lip] and [*Loading and unloading a pair of tights*][Loading and unloading a pair of tights].
+
+[*AI has been used to help make this a readable and sensible summary for non-specialists.*]{.plain-terms-note}
+:::
+
 ## Basic Theory
 
 ### Stress ($\sigma$)
@@ -61,7 +116,7 @@ format: html
 
 **General theory for this section:** something obeys Hooke's law if its extension is proportional to the force on it. A copper wire stretched by small loads does, for example; how large a load depends on the cross-sectional area of the wire. The Young modulus $E = FL/eA$, where $e$ is the extension, $L$ the original length, $F$ the force and $A$ the cross-sectional area, tells you how stiff the material is. For steel it's about $2 \times 10^{11}$ Pa.
 
-**Theory section by** Joe Rowing. For a fuller treatment, see Paul Peter Urone and Roger Hinrichs, [*College Physics 2e*](https://openstax.org/details/books/college-physics-2e) (OpenStax, 2022), chapter 5.
+For a fuller treatment, see Paul Peter Urone and Roger Hinrichs, [*College Physics 2e*](https://openstax.org/details/books/college-physics-2e) (OpenStax, 2022), chapter 5.
 
 ## Stories to enrich
 
@@ -69,9 +124,13 @@ format: html
 
 In 1676 Robert Hooke published his law as a scrambled Latin anagram, *ceiiinosssttuv*, so that he could claim it without anyone stealing it. Two years later he revealed the answer: *ut tensio, sic vis*, "as the extension, so the force". It was a common trick at the time; Hooke was in a long-running feud with Newton and wasn't taking any chances.
 
+![The title page of *De Potentia Restitutiva* (1678), where Hooke explained his law. *Robert Hooke, public domain.*](images/stories/hooke-title-page.jpg){.story-picture .in-text fig-align="center" width="45%"}
+
 *Sources:* [@mactutor_hooke_quotes]
 
 ### The Mystery of Rubber Bands: Why Do They Snap Back?
+
+![Rubber bands. *Bill Ebbesen, CC BY-SA 3.0.*](images/stories/rubber-bands.jpg){.story-picture width="45%" margin-width="93%"}
 
 Rubber is odd. In 1805 John Gough noticed that a rubber strip warms up when you stretch it (try it against your lip), and that a stretched rubber band, when heated, gets *shorter*, the opposite of nearly everything else. Joule investigated it properly in 1859. The explanation came much later: rubber is a tangle of long, coiled polymer chains. Stretching lines them up, and heating makes them jiggle back into a tangle, pulling the band shorter. There's a demo of the warming effect later in this chapter.
 
@@ -81,11 +140,15 @@ Rubber is odd. In 1805 John Gough noticed that a rubber strip warms up when you 
 
 In his last book, *Two New Sciences* (1638), Galileo turned from the motion of planets to something more down to earth: how beams bend and break under a load. He realised that a thick beam is much stronger than a thin one, but not by enough to keep up with its own weight, so you can't simply scale a structure up. His argument about why there are no giants is told in the Miscellaneous Mechanics chapter.
 
+![Galileo's loaded beam, from *Two New Sciences* (1638). *Galileo Galilei, public domain.*](images/stories/galileo-beam.png){.story-picture .in-text fig-align="center" width="51%"}
+
 *Sources:* [@britannica_solids]
 
 ### The Elastic Limit and Material Failure
 
 During the Second World War the US built more than 2700 Liberty ships to carry supplies across the Atlantic. They were welded instead of riveted, which made them quick to build, but some of them simply cracked in two, a few while tied up in harbour. The steel they were made from became brittle in the cold North Atlantic, and the cracks started at sharp corners in the hatches and welds. Constance Tipper, a metallurgist at Cambridge, showed that the steel had a temperature below which it broke like glass instead of stretching first. It's a good story to tell when students meet ductile and brittle materials.
+
+![The tanker *Schenectady*, another welded wartime ship, which cracked almost in two in harbour in 1943. *Unknown photographer, public domain.*](images/stories/schenectady.jpg){.story-picture .in-text fig-align="center" width="60%"}
 
 *Sources:* [@zhang2016liberty; @cued_tipper]
 
@@ -93,21 +156,29 @@ During the Second World War the US built more than 2700 Liberty ships to carry s
 
 Spider dragline silk has a breaking stress similar to high-tensile steel, about 1 GPa, but it's six times less dense and can stretch by about a third of its length before it breaks. Weight for weight it's tougher than Kevlar. People have been trying to make it artificially for decades, including by putting spider genes into goats so that their milk contains silk proteins.
 
+![Part of an orb web loaded with dew, from *Popular Science Monthly*, 1890. *Unknown artist, Popular Science Monthly, public domain.*](images/stories/dewy-web.jpg){.story-picture .in-text fig-align="center" width="39%"}
+
 *Sources:* [@wiki_spidersilk]
 
 ### The Discovery of Young’s Modulus
 
 Thomas Young described the stiffness of materials in his lectures at the Royal Institution in 1807, though Euler had used a similar idea earlier. Young's own definition was the height of a column of the material that would compress itself by its own weight as much as its length. It's hard to imagine an A-level student being allowed to get away with that. The modern version, stress divided by strain, came later, but the name stuck.
 
+![A plate from Young's published lectures of 1807. *Thomas Young, public domain.*](images/stories/young-lectures.jpg){.story-picture .in-text fig-align="center" width="45%"}
+
 *Sources:* [@mactutor_young; @wiki_youngmod]
 
 ### Elasticity and Human Biology: Tendons and Muscles
+
+![A young Forester kangaroo, storing energy in its tendons. *Charles J. Sharp, CC BY-SA 4.0.*](images/stories/kangaroo.jpg){.story-picture width="45%" margin-width="52%"}
 
 Tendons are springs. When you run, your Achilles tendons stretch as you land and give back most of the energy as you push off. Kangaroos are the extreme case: their big tendons store so much energy that, above a certain speed, they can hop faster without using any more oxygen. Running blades for amputee athletes work on the same principle.
 
 *Sources:* [@roberts2011]
 
 ### The History of Stress-Strain Curves
+
+![A tensile testing machine from about 1910. *Unknown photographer, public domain.*](images/stories/testing-machine.jpg){.story-picture width="45%" margin-width="54%"}
 
 In the 1860s David Kirkaldy set up a testing works in Southwark in London, with a huge hydraulic machine for stretching, squashing and bending samples of iron and steel until they broke. Engineers sent him parts from bridges and railways to test. Over the door he put the words "Facts not opinions". The museum is still there, and the machine still works. Plotting the stress-strain curves of different materials, as Kirkaldy did, is the best way to see the difference between elastic, plastic and brittle behaviour.
 
@@ -119,7 +190,7 @@ In the 1860s David Kirkaldy set up a testing works in Southwark in London, with 
 
 Everyday examples to mention when introducing elasticity: a bouncy castle, a space hopper, the elastic in clothes, bridges, trampolines, trainers, cricket bats, aircraft wings, muscles, skin, car bumpers, crash helmets, car and bike suspension, and fishing line. Some mountain bikes even have air suspension forks.
 
-**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
+**Adapted from:** [@gibbs1999].
 
 ### Bending of a beam
 
@@ -150,7 +221,7 @@ A nice extension uses a glass rod that has been heated and drawn out into a thin
 :::
 
 
-**Idea from:** a classic lecture demonstration; see [UT Austin Lecture Demos 1R20.20: Beam Bending](https://lecturedemos.ph.utexas.edu/demo/79).
+**See also:** [@austin_1r20_20_beam_bending].
 
 ::::::: {.callout-note collapse="true"}
 ## Practical Info:
@@ -202,7 +273,7 @@ KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star
 Water is often described as soft, but it is one of the stiffest things a student will ever land on, as far as squashing goes: its bulk modulus is around $2 \times 10^9$ Pa, so it barely compresses at all. What makes a dive safe is that water can *move*. A diver entering hands-first pushes a narrow column of water aside a little at a time. A belly flop asks a large area of water to get out of the way all at once, and it can only do that by being accelerated very hard over a very short time, which means a large force on your front. Ask students what would happen if the water couldn't flow away at all (as in a closed tank filled to the brim): it would be about as forgiving as concrete.
 
 
-**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
+**Adapted from:** [@gibbs1999].
 
 ::::::: {.callout-note collapse="true"}
 ## Practical Info:
@@ -239,13 +310,13 @@ You'll often hear that old window panes are thicker at the bottom because glass 
 
 A thin glass fibre can be bent into a circle, but a glass block shatters if you try to bend it by more than a tiny angle. For a given bend, the difference in length between the inside and the outside of the curve, and so the strain, is tiny for a fibre and large for a thick block.
 
-**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
+**Adapted from:** [@gibbs1999].
 
 ### Energy stored in a rubber band
 
 Cut a large rubber band to make a single long strip (it gives a bigger extension per mass) and hang it from a clamp. Add masses one at a time, recording the extension after each, then take them off one at a time and record again. Stretched well, the band doesn't come back to quite the same length on the way down.
 
-**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
+**Adapted from:** [@gibbs1999].
 
 #### Extension
 
@@ -274,7 +345,7 @@ For a numerical follow-up, use the area under the unloading curve to predict the
 :::
 
 
-**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
+**Adapted from:** [@gibbs1999].
 
 ::::::: {.callout-note collapse="true"}
 ## Practical Info:
@@ -324,7 +395,7 @@ Set the class a challenge: here is a mass and a supply of elastic (haberdashery 
 Students first need to characterise their elastic: hang masses on it and measure the extension, and they'll find it isn't a perfect Hooke's-law spring. Then they build a model, either with energy (the elastic energy at the bottom equals the gravitational energy lost over the whole fall) or step by step in a spreadsheet, and make their prediction before the real drop. A raw egg in a small bag as the "jumper" raises the stakes nicely.
 
 
-**Idea from:** the "Great Bungee Jump" scale-model investigation in Concord Consortium's [*Hands On Physics*](https://hop.concord.org/amu/amu.overview.html); a common modelling challenge in many courses.
+**Idea from:** [@concord_consorti_hands_on_physics, "Great Bungee Jump"].
 
 ::::::: {.callout-note collapse="true"}
 ## Practical Info:
@@ -400,18 +471,18 @@ KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star
 ::::::
 :::::::
 
-**Idea from:** a classic lecture demonstration; see [UW Physics Lecture Demos 4A40.15: Elasticity at Low Temperatures](https://phys-office.phys.washington.edu/lectdemo/catalog.aspx?area=4).
+**See also:** [@uw_demos4, 4A40.15: Elasticity at Low Temperatures].
 
 ### Loading and unloading a pair of tights
 
 Clamp the waistband of a pair of tights firmly and hang a mass hanger from the foot of one leg. Tights need surprisingly large loads, up to about 15 kg (150 N), before they stretch a long way, so use a strong clamp and keep feet clear. Record the length as you load it in steps, and again as you unload.
 
-The loading and unloading curves come out well apart, giving a big, clear hysteresis loop, and the tights don't return to their starting length straight away. It's a good one to ask students to explain, and to connect to why clothes "bag" at the knees. Try a pair that has just been washed and dried for comparison.
-
 ![The loop between the two curves is the energy lost as heat.](images/hysteresis-tights.png){fig-align="center" width="45%" fig-alt="A load-extension graph with the unloading curve below the loading curve."}
 
+The loading and unloading curves come out well apart, giving a big, clear hysteresis loop, and the tights don't return to their starting length straight away. It's a good one to ask students to explain, and to connect to why clothes "bag" at the knees. Try a pair that has just been washed and dried for comparison.
 
-**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
+
+**Adapted from:** [@gibbs1999].
 
 ::::::: {.callout-note collapse="true"}
 ## Practical Info:
@@ -487,7 +558,7 @@ KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star
 ::::::
 :::::::
 
-**Idea from:** Ed van den Berg, *Two Hundred "Two Minute" Physics Demonstrations and Visualizations with Common Objects* (2025), §2.31 "Strength of profiles".
+**Idea from:** [@vandenberg2025, §2.31 "Strength of profiles"].
 
 ### Passing a big coin through a small hole
 
@@ -511,7 +582,7 @@ Cut a hole the size of a 1p coin in a piece of paper and ask students to get a 2
 ::::
 :::
 
-**Idea from:** the Institute of Physics, [*Physics to Go*](https://spark.iop.org/sites/default/files/media/documents/Physics%20to%20go%20experiments.pdf) (2013), "Shrinking coin". **See also:** Tadashi Tokieda putting a [round coaster through a square hole](https://mymodernmet.com/tadashi-tokieda-math-illusion/).
+**Idea from:** [@iop_physicstogo, "Shrinking coin"]. **See also:** [@tokieda_coaster].
 
 ::::::: {.callout-note collapse="true"}
 ## Practical Info:
@@ -564,7 +635,7 @@ It's a good picture of relative motion, too. The ring moves relative to the room
 ::::
 :::
 
-**Idea from:** a traditional trick; see [One Ahead's instructions](https://www.oneahead.com/easy-kids-beginner-magic-trick-learn-free).
+**See also:** [@one_ahead_easy_magic_trick_for_beg].
 
 ::::::: {.callout-note collapse="true"}
 ## Practical Info:
@@ -601,7 +672,7 @@ Take a strip of rubber (a cut balloon works) and stretch it as far as it will co
 The molecules are now lying side by side, held along their length by strong covalent bonds but to each other only by weak forces between the chains. A crack running between chains is easy; one running across them would have to break the strong bonds. It's the same reason wood splits along the grain.
 
 
-**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
+**Adapted from:** [@gibbs1999].
 
 ::::::: {.callout-note collapse="true"}
 ## Practical Info:
@@ -664,7 +735,7 @@ A coin rests on a sheet of thin rubber stretched over a glass. Push it with a fi
 ::::
 :::
 
-**Idea from:** Fanlong Meng, Masao Doi, Zhongcan Ouyang, Xiaoyu Zheng and Peter Palffy-Muhoray, ["The 'coin-through-the-rubber' trick: an elastically stabilized invagination"](https://arxiv.org/abs/1509.06232) (2015), which works out the theory.
+**Idea from:** [@meng2015, (which works out the theory)].
 
 ::::::: {.callout-note collapse="true"}
 ## Practical Info:
@@ -718,7 +789,7 @@ Stretching straightens out the tangled rubber molecules into a more ordered arra
 :::
 
 
-**Idea from:** David Featonby, [*What happens next...?*](https://www.fisme.science.uu.nl/woudschotennatuurkunde/verslagen/Vrsl2014/werkgroepen/wg_20/wnd_2014_verslag_wg%2020%20verslag%20Featonby.pdf), no. 53. **See also:** @sutton1938, demonstration H-173; the University of Colorado lecture demonstration [T590, "Entropy – Stretching Rubber Bands"](https://www.colorado.edu/lab/lecture-demo-manual/thermochemistry/t590-entropy-stretching-rubber-bands).
+**Idea from:** [@featonby2014, no. 53]. **See also:** [@sutton1938, demonstration H-173]; [@university_of_co_t590_entropy_stre].
 
 ::::::: {.callout-note collapse="true"}
 ## Practical Info:
@@ -755,7 +826,7 @@ KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star
 Tie a rubber bung to the end of a spring and whirl it in a circle on the end of the spring. The faster it goes, the more the spring stretches, so the spring itself shows the size of the centripetal force. Calibrate the spring beforehand with hanging masses, then compare the force from its extension with $m\omega^2 r$, using the radius and the time for, say, ten turns. Slow-motion phone video from above makes the radius and the period much easier to measure. Use a light, strong spring and plenty of space.
 
 
-**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
+**Adapted from:** [@gibbs1999].
 
 ::::::: {.callout-note collapse="true"}
 ## Practical Info:
@@ -806,7 +877,7 @@ They have the same mechanical properties. Hold a ball of it by one side and it s
 
 **Safety:** eye protection and a safety screen against flying fragments. Only use short-wave UV lamps if the direct radiation is screened from people's eyes by glass or something opaque.
 
-**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
+**Adapted from:** [@gibbs1999].
 
 ### Why there's a limit to how big things can be
 
@@ -835,7 +906,7 @@ Bone is remarkably strong in compression: its breaking stress is roughly 170 MPa
 :::
 
 
-**Idea from:** J. B. S. Haldane, "On Being the Right Size" (1926); V. F. Weisskopf, "Of Atoms, Mountains, and Stars: A Study in Qualitative Physics", *Science* [@weisskopf1975].
+**Idea from:** [@haldane1926]; [@weisskopf1975].
 
 ::::::: {.callout-note collapse="true"}
 ## Practical Info:
@@ -887,7 +958,7 @@ Keep the current small so that heating doesn't swamp the effect, and keep the lo
 **Safety:** resistance wire carrying a large current can get hot enough to burn; keep currents low.
 
 
-**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
+**Adapted from:** [@gibbs1999].
 
 ::::::: {.callout-note collapse="true"}
 ## Practical Info:
@@ -981,7 +1052,7 @@ KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
 ::::::
 :::::::
 
-**See also:** [Isaac Physics worksheet](https://isaacphysics.org/).
+**See also:** [@isaac_physics].
 
 ### Compressing a marshmallow
 
@@ -1034,7 +1105,7 @@ KS5: {{< fa star >}} {{< fa star >}}
 ::::::
 :::::::
 
-**Idea from:** James de Winter. More: [IOP Spark](https://spark.iop.org/).
+**Idea from:** James de Winter. **See also:** [@iop_spark].
 
 ### Shear in a pile of cards
 
@@ -1085,7 +1156,7 @@ KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
 ::::::
 :::::::
 
-**Idea from:** @sutton1938, demonstration M-65.
+**Idea from:** [@sutton1938, demonstration M-65].
 
 ### How bouncy is a ball?
 
@@ -1138,7 +1209,7 @@ KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star
 ::::::
 :::::::
 
-**Idea from:** @sutton1938, demonstration M-69.
+**Idea from:** [@sutton1938, demonstration M-69].
 
 ### A marble that keeps on bouncing
 
@@ -1194,7 +1265,7 @@ KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}}
 ::::::
 :::::::
 
-**Idea from:** *A Potpourri of Physics Teaching Ideas*, ed. Donna A. Berry (AAPT, 1987), a collection of notes from *The Physics Teacher*.
+**Idea from:** [@berry1987].
 
 
 ### Cleaving a crystal
@@ -1249,7 +1320,7 @@ KS5: {{< fa star >}} {{< fa star >}}
 ::::::
 :::::::
 
-**Adapted from:** *Nuffield Physics: Guide to Experiments I* (Nuffield Foundation), experiment 9.
+**Adapted from:** [@nuffield_guidei, experiment 9].
 
 ### Squeezing an egg
 
@@ -1277,7 +1348,7 @@ Chicks take advantage of the difference. They can break out from the inside with
 ::::
 :::
 
-**Idea from:** the Institute of Physics, [*Physics to Go*](https://spark.iop.org/sites/default/files/media/documents/Physics%20to%20go%20experiments.pdf) (2013), "One in the hand".
+**Idea from:** [@iop_physicstogo, "One in the hand"].
 
 ::::::: {.callout-note collapse="true"}
 ## Practical Info:
@@ -1367,4 +1438,4 @@ KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star
 ::::::
 :::::::
 
-**Idea from:** George Amann, *Exploring Physics in the Classroom: an AAPT/PTRA Manual* (AAPT, 2005); practicum developed by Jon Barber.
+**Idea from:** [@amann2005, practicum developed by Jon Barber].

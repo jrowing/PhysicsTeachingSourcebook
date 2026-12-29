@@ -1,0 +1,10 @@
+\documentclass[tikz,border=6pt]{standalone}
+\usepackage[T1]{fontenc}\usepackage{helvet}\renewcommand{\familydefault}{\sfdefault}
+\input{stickstyle.tex}
+\begin{document}
+\begin{tikzpicture}
+\foreach \x/\y/\a in {0/0/90,3.6/0/90,0/-2.9/90,3.6/-2.9/0}{\begin{scope}[shift={(\x,\y)}] \draw[ln,fill=ptgrey!25] (0,0) ellipse (0.5 and 1.1); \begin{scope} \clip (0,0) ellipse (0.5 and 1.1); \ifnum\a=90 \foreach \k in {-0.4,-0.2,0,0.2,0.4} \draw[hair] (\k,-1.2) -- (\k,1.2); \else \foreach \k in {-1,-0.75,...,1} \draw[hair] (-0.6,\k) -- (0.6,\k); \fi \end{scope}\end{scope}}
+\foreach \y in {0,-2.9}{\draw[motion] (-1.7,\y) -- (-0.55,\y); \draw[line width=1.6pt,draw=ptblue] (0.55,\y) -- (3.05,\y); \draw[{Stealth[length=5pt]}-{Stealth[length=5pt]},line width=1.2pt,draw=ptred] (1.8,\y-0.55) -- (1.8,\y+0.55);}
+\draw[motion] (4.15,0) -- (5.4,0); \node[s,anchor=west] at (5.55,0) {axes parallel:\\light gets through}; \node[s,anchor=west] at (4.4,-2.9) {axes crossed: dark}; \node[s] at (1.8,0.85) {polarised}; \node[s] at (-1.3,0.35) {light};
+\end{tikzpicture}
+\end{document}

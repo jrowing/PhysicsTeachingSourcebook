@@ -1,0 +1,9 @@
+\documentclass[tikz,border=6pt]{standalone}
+\usepackage[T1]{fontenc}\usepackage{helvet}\renewcommand{\familydefault}{\sfdefault}
+\input{stickstyle.tex}
+\begin{document}
+\begin{tikzpicture}
+\begin{scope}[rotate=-35] \fill[water] (-0.4,0) -- (-0.4,3.7) -- (0.4,4.25) -- (0.4,0) arc[start angle=0,end angle=-180,radius=0.4]; \draw[ln] (-0.4,5) -- (-0.4,0) arc[start angle=180,end angle=360,radius=0.4] -- (0.4,5); \draw[ln,fill=white] (-0.27,-0.15) rectangle (0.27,0.4); \draw[line width=2pt,draw=orange!80!black,dash pattern=on 2pt off 1pt] (-0.38,0.55) -- (0.38,0.55); \foreach \x/\y in {-0.2/3.2,0.1/3.5,0/3.0,0.2/3.8,-0.15/3.6} \draw[hair,fill=white] (\x,\y) circle (0.07); \end{scope}
+\fill[orange!85] (1.95,1.1) .. controls (1.65,1.6) .. (2.05,2.35) .. controls (2.4,1.6) .. (1.95,1.1); \draw[ln,fill=ptgrey!40] (1.8,-0.2) rectangle (2.1,1.05); \node[s,anchor=east] at (1.6,3.6) {boiling at the top}; \node[s,anchor=east] at (-0.7,0.2) {ice, held down\\by copper gauze}; \node[s,anchor=west] at (2.5,1.6) {small flame};
+\end{tikzpicture}
+\end{document}

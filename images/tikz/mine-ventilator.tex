@@ -1,0 +1,9 @@
+\documentclass[tikz,border=6pt]{standalone}
+\usepackage[T1]{fontenc}\usepackage{helvet}\renewcommand{\familydefault}{\sfdefault}
+\input{stickstyle.tex}
+\begin{document}
+\begin{tikzpicture}
+\draw[ln] (-2.6,0) rectangle (2.6,2.2); \foreach \x in {-1.6,1.6}{\fill[white] (\x-0.4,2.15) rectangle (\x+0.4,2.25); \draw[ln] (\x-0.4,2.2) -- (\x-0.4,4.0) (\x+0.4,2.2) -- (\x+0.4,4.0);} \draw[ln,fill=white] (1.45,0) rectangle (1.75,0.7); \fill[orange!85] (1.6,0.75) .. controls (1.4,1.05) .. (1.6,1.45) .. controls (1.8,1.05) .. (1.6,0.75);
+\draw[motion,draw=ptgrey!80!black] (-1.6,4.6) -- (-1.6,1.6) .. controls (-1.6,0.7) .. (-0.6,0.7) -- (0.9,0.7); \draw[force] (1.6,1.8) -- (1.6,4.7); \draw[ln] (-2.9,5.0) -- (-1.8,4.7); \node[s,anchor=west] at (-1.5,5.05) {smoke is drawn down}; \node[s,anchor=west] at (2.1,3.6) {hot air\\rises}; \node[s,anchor=east] at (1.35,0.3) {candle};
+\end{tikzpicture}
+\end{document}

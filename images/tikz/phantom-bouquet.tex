@@ -1,0 +1,10 @@
+\documentclass[tikz,border=6pt]{standalone}
+\usepackage[T1]{fontenc}\usepackage{helvet}\renewcommand{\familydefault}{\sfdefault}
+\input{stickstyle.tex}
+\begin{document}
+\begin{tikzpicture}
+\draw[line width=3.4pt,draw=ptgrey!80!black] (150:0) ++(5,-2.6) arc[start angle=-31,end angle=31,radius=5]; \draw[ln] (-1.0,-2.6) rectangle (1.1,0); \draw[ln,fill=ptblue!25] (-0.22,0) -- (-0.32,0.75) -- (0.32,0.75) -- (0.22,0) -- cycle; \draw[ln] (0,0) -- (0,-0.6); \draw[line width=1.4pt,draw=ptgreen] (0,-0.6) -- (0,-1.3) (0,-0.7) -- (-0.3,-1.2) (0,-0.7) -- (0.3,-1.2); \foreach \x/\y in {0/-1.4,-0.35/-1.3,0.35/-1.3} \fill[ptred] (\x,\y) circle (0.15);
+\begin{scope}[opacity=0.45] \draw[line width=1.4pt,draw=ptgreen] (0,0.6) -- (0,1.3) (0,0.7) -- (-0.3,1.2) (0,0.7) -- (0.3,1.2); \foreach \x/\y in {0/1.4,-0.35/1.3,0.35/1.3} \fill[ptred] (\x,\y) circle (0.15); \end{scope}
+\draw[ray,line width=0.8pt] (0,-1.4) -- (5.70,0) -- (0,1.4) (0,-1.4) -- (5.5,1.28) (0,1.4) -- (5.5,1.28); \draw[rayto,line width=0.8pt] (0,1.4) -- (-2.4,1.99); \draw[stick] (-2.7,2.3) arc[start angle=120,end angle=240,radius=0.35]; \node[s,anchor=east] at (-1.15,-1.2) {real flowers,\\upside down}; \node[s,anchor=west] at (0.4,2.1) {real image in the vase}; \node[s,anchor=west] at (5.9,0.2) {concave\\mirror};
+\end{tikzpicture}
+\end{document}

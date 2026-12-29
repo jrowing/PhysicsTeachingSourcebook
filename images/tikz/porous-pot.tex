@@ -1,0 +1,9 @@
+\documentclass[tikz,border=6pt]{standalone}
+\usepackage[T1]{fontenc}\usepackage{helvet}\renewcommand{\familydefault}{\sfdefault}
+\input{stickstyle.tex}
+\begin{document}
+\begin{tikzpicture}
+\begin{scope} \draw[ln,fill=brown!30] (-0.8,2.4) rectangle (0.8,4.4); \fill[ptgreen!15] (-0.62,2.4) rectangle (0.62,4.22); \draw[hair] (-0.62,2.4) rectangle (0.62,4.22); \draw[ln,fill=ptgrey!70] (-0.62,2.25) rectangle (0.62,2.55); \draw[ln] (-0.12,2.9) -- (-0.12,0.3) (0.12,2.9) -- (0.12,0.3); \fill[water] (-0.9,0) rectangle (0.9,0.9); \fill[ptblue!25] (-0.1,0.9) rectangle (0.1,1.8); \draw[ln] (-0.9,1.2) -- (-0.9,0) -- (0.9,0) -- (0.9,1.2); \node[s] at (0,3.5) {methane}; \draw[force] (0.6,3.9) -- (1.7,3.9); \draw[force] (-0.6,3.9) -- (-1.7,3.9); \draw[motion,line width=1pt] (1.6,3.2) -- (0.9,3.2); \node[s,anchor=west] at (0.95,2.75) {air in slowly}; \node[s,anchor=west] at (0.25,1.55) {water climbs}; \node[s] at (0,-0.4) {methane gets out fast}; \end{scope}
+\begin{scope}[xshift=5.6cm] \draw[ln] (-1.2,2.7) -- (-1.2,4.9) -- (1.2,4.9) -- (1.2,2.7); \fill[ptgreen!15] (-1.18,2.7) rectangle (1.18,4.88); \draw[ln,fill=brown!30] (-0.8,2.4) rectangle (0.8,4.4); \fill[white] (-0.62,2.4) rectangle (0.62,4.22); \draw[hair] (-0.62,2.4) rectangle (0.62,4.22); \draw[ln,fill=ptgrey!70] (-0.62,2.25) rectangle (0.62,2.55); \draw[ln] (-0.12,2.9) -- (-0.12,0.3) (0.12,2.9) -- (0.12,0.3); \fill[water] (-0.9,0) rectangle (0.9,0.9); \draw[ln] (-0.12,0.95) -- (-0.12,0.3) (0.12,0.95) -- (0.12,0.3); \draw[ln] (-0.9,1.2) -- (-0.9,0) -- (0.9,0) -- (0.9,1.2); \foreach \x/\y in {0.25/0.25,0.35/0.5,0.3/0.75} \draw[hair,fill=white] (\x,\y) circle (0.08); \node[s] at (0,3.5) {air}; \draw[force] (1.75,3.6) -- (0.6,3.6); \draw[force] (-1.75,3.6) -- (-0.6,3.6); \node[s] at (0,4.65) {methane}; \node[s,anchor=west] at (0.95,0.6) {bubbles}; \node[s] at (0,-0.4) {methane gets in fast}; \end{scope}
+\end{tikzpicture}
+\end{document}

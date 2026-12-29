@@ -1,0 +1,8 @@
+\documentclass[tikz,border=6pt]{standalone}
+\usepackage[T1]{fontenc}\usepackage{helvet}\renewcommand{\familydefault}{\sfdefault}
+\input{stickstyle.tex}
+\begin{document}
+\begin{tikzpicture}
+\fill[water] (-0.35,0) rectangle (0.35,4.2); \fill[water] (-1.6,4.2) rectangle (1.6,4.6); \draw[ln] (-0.35,4.2) -- (-0.35,0) -- (0.35,0) -- (0.35,4.2) (-0.35,4.2) -- (-1.6,4.2) -- (-1.6,5.0) (0.35,4.2) -- (1.6,4.2) -- (1.6,5.0); \foreach \x/\y in {-0.1/0.4,0.12/0.7,-0.05/1.0,0.1/0.25} \draw[hair,fill=white] (\x,\y) circle (0.09); \fill[orange!85] (0,-1.1) .. controls (-0.35,-0.7) .. (0,-0.08) .. controls (0.35,-0.7) .. (0,-1.1); \foreach \x in {-0.5,0,0.5} \draw[motion] (0.4*\x,4.8) .. controls (0.8*\x,6.0) .. (1.7*\x,6.3); \node[s,anchor=west] at (0.55,0.5) {extra pressure from the water\\above: hotter than 100 \textdegree{}C\\before it can boil}; \node[s,anchor=west] at (1.75,4.5) {catch basin refills the tube};
+\end{tikzpicture}
+\end{document}

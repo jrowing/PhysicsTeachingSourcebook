@@ -1,0 +1,8 @@
+\documentclass[tikz,border=6pt]{standalone}
+\usepackage[T1]{fontenc}\usepackage{helvet}\renewcommand{\familydefault}{\sfdefault}
+\input{stickstyle.tex}
+\begin{document}
+\begin{tikzpicture}
+\foreach \x/\h/\t in {0/0.42/{current off},4.4/0.3/{current on}}{\begin{scope}[xshift=\x cm] \draw[ln,line width=2pt] (-0.9,4.4) -- (0.9,4.4); \foreach \k in {0,1,...,8}{\draw[line width=1.6pt,draw=orange!80!black] (-0.6,4.4-\k*\h) .. controls (-0.6,4.4-\k*\h-0.25*\h) and (0.6,4.4-\k*\h-0.25*\h) .. (0.6,4.4-\k*\h-0.5*\h) .. controls (0.6,4.4-\k*\h-0.75*\h) and (-0.6,4.4-\k*\h-0.75*\h) .. (-0.6,4.4-\k*\h-\h);} \node[s] at (0,-0.1) {\t}; \end{scope}} \draw[motion] (5.4,1.0) -- (5.4,1.6); \draw[dsh] (0.8,0.62) -- (6.0,0.62); \draw[force] (5.4,3.9) -- (5.4,3.3); \draw[force] (5.4,2.4) -- (5.4,3.0); \node[s,anchor=west] at (5.6,3.15) {neighbouring turns carry\\current the same way,\\so they attract};
+\end{tikzpicture}
+\end{document}

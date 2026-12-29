@@ -1,0 +1,10 @@
+\documentclass[tikz,border=6pt]{standalone}
+\usepackage[T1]{fontenc}\usepackage{helvet}\renewcommand{\familydefault}{\sfdefault}
+\input{stickstyle.tex}
+\begin{document}
+\begin{tikzpicture}
+\foreach \y/\t/\d in {0/{source still}/1.0,-2.3/{source walking forwards}/0.6}{\begin{scope}[yshift=\y cm] \draw[ln] (0,0.3) -- (6.4,0.3) (0,-0.3) -- (6.4,-0.3); \draw[ln,fill=ptgrey!40] (0,0) circle (0.3) (6.4,0) circle (0.3); \draw[motion,line width=1pt] (2.6,-0.55) -- (3.6,-0.55); \node[s] at (4.6,-0.55) {belt}; \node[s,anchor=west] at (0,1.15) {\t}; \end{scope}}
+\foreach \x in {1,2,...,6} \draw[ln,fill=ptblue!60] (\x-0.12,0.32) -- (\x,0.68) -- (\x+0.12,0.32) -- cycle; \draw[dim] (3,0.85) -- (4,0.85); \node[s] at (3.5,1.08) {\(\lambda\)};
+\begin{scope}[yshift=-2.3cm] \foreach \x in {2.4,3.0,...,6.05} \draw[ln,fill=ptblue!60] (\x-0.12,0.32) -- (\x,0.68) -- (\x+0.12,0.32) -- cycle; \draw[motion] (1.0,0.75) -- (2.0,0.75); \draw[dim] (4.8,0.85) -- (5.4,0.85); \node[s,anchor=west] at (4.3,1.12) {shorter wavelength}; \end{scope}
+\end{tikzpicture}
+\end{document}

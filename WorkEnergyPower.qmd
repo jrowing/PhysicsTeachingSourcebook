@@ -5,6 +5,59 @@ format: html
 
 The basic theory for this section is summarised below.
 
+::: {.content-visible when-profile="plain"}
+## The ideas in plain words
+
+Energy is the most useful idea in physics and one of the hardest to define. It helps to think of it as a kind of accounting.
+
+### Energy is like money
+
+Money can be cash, a bank balance or a gift card. It moves between them, but the total only changes if some comes in or goes out. Energy works in much the same way. A raised hammer, a stretched spring, a moving car, a hot drink and a battery all have some, and it can move from one of these **stores** to another. Whatever happens, the total stays the same.
+
+That's what makes it useful. You don't need to follow every twist of a rollercoaster track to find the speed at the bottom. You only need the height it started from, and an allowance for what friction took on the way.
+
+### Work is how a force moves energy
+
+In physics, **work** has a narrow meaning. Work is done when a force moves something, and the amount is the force times the distance moved in the direction of the force. Lift a 1 kg bag of sugar by 1 m and you do about 10 J of work. That energy hasn't gone. It's now stored because the bag is higher up.
+
+Hold the bag still at arm's length and you do no work on it, though your arm gets tired. Your muscles are using energy to keep tensing, but none of it reaches the bag. A shelf holds the bag up just as well, for ever, and needs no energy to do it.
+
+### Moving things and lifted things
+
+Two stores come up again and again. **Gravitational potential energy** is what something has because it's been lifted. Double the height and you double it.
+
+**Kinetic energy** is what something has because it's moving, and this one is less obvious. Double the speed and the kinetic energy goes up *four* times. That's why speed limits matter so much. At 60 mph a car has four times the energy it has at 30 mph, and the brakes have to remove all of it, so the braking distance is about four times as long.
+
+### Power is how fast you do it
+
+Walk up a flight of stairs or run up it: either way you do the same work, because you end up at the same height. Running takes more **power**, because you do the work in less time. One watt is one joule every second.
+
+A 60 kg student climbing 3 m of stairs does about 1,800 J of work. Do it in 4 seconds and that's about 440 W. An electric kettle runs at nearly 3,000 W, so you'd need about seven of them to keep up with it.
+
+### Where does "wasted" energy go?
+
+Energy is never used up. When a ball stops bouncing or a car stops at the lights, the energy has ended up warming things: the ball, the brakes, the road, the air. It's still there, but spread thinly over so much stuff that we can't get it back to do anything useful. **Efficiency** is the fraction that ends up where you wanted it.
+
+### Where students go wrong
+
+-   **"Energy gets used up."** It gets spread out. Ask "where is it now?" every time, until they start asking it themselves.
+-   **"Energy is a sort of fuel or fluid."** Fuel is stuff you can weigh in a bucket. Energy is a number we can calculate for it.
+-   **"Force and energy are the same."** A bridge pushes up on a lorry all day with a huge force, and transfers no energy.
+-   **"A more powerful machine does more work."** It does the same work faster, or more work in the same time.
+
+### If they ask
+
+**"If energy is always conserved, why do we need to save it?"** Because what we pay for is energy in a concentrated, useful store such as gas or a battery. Once it has gone into slightly warming the street, nobody can run a fridge from it.
+
+**"What *is* energy, really?"** Nobody has a simple answer. It's a quantity we know how to calculate, and its total has never been seen to change.
+
+### Demos to start with
+
+[*The massive pendulum*][The massive pendulum], [*Are you more powerful than Yoda?*][Are you more powerful than Yoda?] and [*Galileo's interrupted pendulum*][Galileo's interrupted pendulum].
+
+[*AI has been used to help make this a readable and sensible summary for non-specialists.*]{.plain-terms-note}
+:::
+
 ## Work, Energy, and Power: Basic Theory
 
 ### Work ($W$)
@@ -70,13 +123,13 @@ The basic theory for this section is summarised below.
 | Power | $P = \frac{E}{t}$ or $P = F v$ | watt (W) |
 | Efficiency | $\frac{\text{useful}}{\text{input}} \times 100\%$ | percent (%) |
 
-**Theory section by** Joe Rowing. For a fuller treatment, see Paul Peter Urone and Roger Hinrichs, [*College Physics 2e*](https://openstax.org/details/books/college-physics-2e) (OpenStax, 2022), chapter 7.
+For a fuller treatment, see Paul Peter Urone and Roger Hinrichs, [*College Physics 2e*](https://openstax.org/details/books/college-physics-2e) (OpenStax, 2022), chapter 7.
 
 ## Stories to enrich
 
 ### Hero’s Steam Engine: The First Work Done by Steam
 
-![](images/clipboard-4220194481.png){fig-align="center" width="50%"}
+![Hero's steam engine. *Unknown artist, public domain.*](images/clipboard-4220194481.png){fig-align="center" width="50%"}
 
 It's called Hero's engine, but Vitruvius (c. 80 to 15 BC) described *aeolipiles* first:
 
@@ -92,11 +145,15 @@ Rather oddly it appears that nobody thought to do anything with these machines f
 
 ### James Joule's Honeymoon
 
+![The Cascade de l'Arpenaz at Sallanches, in the French Alps. *Zairon, CC BY-SA 4.0.*](images/stories/sallanches-waterfall.jpg){.story-picture width="45%"}
+
 James Joule, after whom the unit of energy is named, was so taken with the idea of energy conservation that he's said to have spent part of his honeymoon in the Alps in 1847 measuring the temperature of water at the top and bottom of a waterfall, to see whether the falling water warmed up. His new wife's views on this are not recorded. The story comes from William Thomson (later Lord Kelvin), who met the couple at Chamonix, and historians aren't sure Joule ever actually made the measurement. He certainly predicted that the water at the bottom should be slightly warmer than at the top - about a quarter of a degree for every 100 m it falls.
 
 *Sources:* [@aps_joule]
 
 ### James Watt and the Horsepower Revolution
+
+![Watt's double-acting steam engine, from his specification of 1782. *John Robison, Library of Congress, public domain.*](images/stories/watt-engine.jpg){.story-picture width="45%" margin-width="64%"}
 
 James Watt didn't invent the steam engine, but in the 1760s and 1770s he made it far more efficient, and he came up with the *horsepower* so that mine owners could compare his engines with the horses they were replacing. With his business partner Matthew Boulton he built a very successful company supplying steam pumps to mines.
 
@@ -114,7 +171,7 @@ It sounds simple, but anyone who has tried to repeat it from Joule's description
 
 His gravestone, in Sale, Greater Manchester, has the number 772.55 carved on it: the work in foot-pounds needed to heat one pound of water by one degree Fahrenheit. It's a lovely thing to show a class.
 
-![](images/clipboard-4279738797.png){fig-align="center"}
+![Joule's gravestone, with 772.55 at the top. *Glaukon, public domain.*](images/stories/joule-gravestone.jpg){.story-picture .in-text fig-align="center" width="45%"}
 
 *Sources:* [@fhsc_joule; @aps_joule]
 
@@ -127,6 +184,8 @@ For hundreds of years there were stories of a boiling river deep in the Amazon j
 *Sources:* [@smu_ruzo]
 
 ### The Human Body: A Power Plant
+
+![A hand in visible light and in the infrared, and the warm print it leaves behind. *Amfeli, CC BY 4.0.*](images/stories/thermal-hand.jpg){.story-picture width="45%"}
 
 An average person at rest gives out about 100 W, roughly the same as an old filament light bulb. A sprinter can produce well over 1000 W, but only for a few seconds. Getting students to work out their own power output (see the stair-running investigation below) is a good way to make these numbers real.
 
@@ -169,7 +228,7 @@ Using the speed, and so the kinetic energy, at the bottom of the ramp instead me
 
 $$ \text{Kinetic energy} = 1/2 mv^{2} = Fd$$
 
-**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
+**Adapted from:** [@gibbs1999].
 
 ::::::: {.callout-note collapse="true"}
 ## Practical Info:
@@ -215,7 +274,7 @@ where:
 -   $h$ is the height fallen, and
 -   $g$ is the gravitational field strength (9.81 N kg$^{-1}$).
 
-**Adapted from:** Keith Gibbs, [schoolphysics.co.uk: Crumple zones](https://www.schoolphysics.co.uk/age14-16/Mechanics/Forces%20in%20motion/experiments/Crumple%20zones.doc).
+**Adapted from:** [@gibbs_crumple].
 
 ::::::: {.callout-note collapse="true"}
 ## Practical Info:
@@ -274,7 +333,7 @@ $$ That's about the same as eight or nine electric kettles, which is impressive 
 
 **Safety:** Only let one student at a time run up the stairs. A slope is better if you have one. Always give a clear warning about taking care and wearing sensible shoes, and if you think your class will get over-excited and someone will fall, skip it. A good alternative is to lift a mass through a measured height; keep it light enough not to cause injury, never lift above shoulder height, and warn about looking after backs.
 
-**Idea from:** Randall Munroe, who worked out Yoda's power in [*What If?* no. 3, "Yoda"](https://what-if.xkcd.com/3/), combined with the standard experiment of timing yourself up a flight of stairs.
+**Idea from:** [@munroe_yoda], combined with the standard experiment of timing yourself up a flight of stairs.
 
 ::::::: {.callout-note collapse="true"}
 ## Practical Info:
@@ -359,7 +418,7 @@ KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}}
 ::::::
 :::::::
 
-**Idea from:** George Amann, *Exploring Physics in the Classroom: an AAPT/PTRA Manual* (AAPT, 2005).
+**Idea from:** [@amann2005].
 
 
 ### The massive pendulum
@@ -416,15 +475,15 @@ KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}}
 ::::::
 :::::::
 
-**Adapted from:** *Nuffield Physics: Guide to Experiments IV* (Nuffield Foundation), experiment 63.
+**Adapted from:** [@nuffield_guideiv, experiment 63].
 
 ### Working against a band brake
 
 Hang two spring balances side by side and run a webbing belt or thick string from one, over the rim of a wheel, to the other. Adjust the height so both read about half full scale. Then turn the wheel steadily by hand for at least 30 seconds: one balance reads more, the other less. Note the steady readings, count the turns and time it. An exercise bike with a friction belt does the same job.
 
-![A band brake: the friction is the difference between the two readings.](images/band-brake.png){fig-align="center" width="45%" fig-alt="A belt runs from one spring balance, under a turning wheel, to a second balance; the two readings differ."}
-
 **Theory:** The friction force on the wheel is the difference between the two balance readings, $T_1 - T_2$. The work done against it is that force multiplied by the distance the rim moves, $(T_1 - T_2) \times 2\pi r \times$ number of turns. Divide by the time for the power. All of that work becomes heat in the belt.
+
+![A band brake: the friction is the difference between the two readings.](images/band-brake.png){fig-align="center" width="45%" fig-alt="A belt runs from one spring balance, under a turning wheel, to a second balance; the two readings differ."}
 
 ::: {.content-visible when-profile="plain"}
 :::: {.callout-tip .plain-terms collapse="true" icon="false"}
@@ -471,7 +530,179 @@ KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}}
 ::::::
 :::::::
 
-**Adapted from:** *Nuffield Physics: Guide to Experiments IV* (Nuffield Foundation), experiment 112d.
+**Adapted from:** [@nuffield_guideiv, experiment 112d].
+
+### The popper that bounces too high
+
+A dropper popper is a thick rubber dome, a bit like half a ball. Drop it as it is and it bounces about as well as you'd expect. Now turn it inside out and drop it from waist height, dome upwards. It hits the floor, snaps back into shape and goes up past your head.
+
+Stop there and ask the class where the extra energy came from. Then hand the popper round and get them to turn it inside out themselves. Their thumbs will tell them.
+
+**Theory:** Turning the dome inside out does work, which is stored as elastic potential energy. The dome sits in that shape quite happily until the knock on the floor tips it over the edge. So the energy going up is the energy from the fall, plus what you stored, less what's lost: $$mgh_{\text{up}} = mgh_{\text{drop}} + E_{\text{elastic}} - E_{\text{lost}}.$$ Measure both heights and the mass, and you get a minimum value for the energy you put in.
+
+::: {.content-visible when-profile="plain"}
+:::: {.callout-tip .plain-terms collapse="true" icon="false"}
+## In plain terms
+
+**The idea.** You store energy in the rubber when you turn it inside out. Hitting the floor lets it out again, on top of the energy it got from falling.
+
+**Watch out for.** Students decide that energy has been created, or that the floor gave it a kick. The floor doesn't supply any energy. It only sets the popper off.
+
+**Teaching it.** Drop it the right way out first, so that everyone agrees it can't bounce higher than it started. Then break the rule.
+
+**Some numbers.** A 10 g popper dropped from 1 m that reaches 2 m has gained at least 0.1 J. That came from your thumbs.
+
+[*AI has been used to help make this a readable and sensible summary for non-specialists.*]{.plain-terms-note}
+::::
+:::
+
+**Safety:** It comes up fast. Don't lean over it, and wear eye protection.
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Dropper popper
+-   Metre rule or tape on the wall
+-   Balance
+-   Phone to film the height (optional)
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS4: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}}
+:::
+::::::
+:::::::
+
+**Idea from:** a well-known toy; [@watson1987], and the [@iowa_1m40_91_high_bounce_paradox].
+
+### The jumping spring toy: which way up?
+
+Take a toy with a spring between a base and a head, the sort you squash onto its sucker and wait for. Measure how high it jumps. Now add a lump of Blu Tack to it, but ask first: does it matter whether the lump goes on the head or on the base? It's the same spring, the same squash and the same total mass.
+
+It matters a lot. Mass on the head helps, compared with the same mass on the base. If you have a toy with a weight at each end, you can simply turn it over. A *Physics Teacher* paper measured one of these at about 45 cm with the heavy end on top, and about 6.5 cm the other way up.
+
+![The same toy jumps far higher with its heavy end on top.](images/jumping-spring-toy.png){fig-align="center" width="70%" fig-alt="A toy made of a heavy block and a light block joined by a spring. With the heavy block on top it jumps high; with the heavy block underneath it hardly leaves the bench."}
+
+**Theory:** At first only the top moves, while the base sits on the bench. By the time the base is pulled off the bench, the top mass $m_1$ is moving at speed $v$ and the base $m_2$ is still at rest. The centre of mass is therefore moving at only $\frac{m_1}{m_1+m_2}v$, and that's what sets the height. If the spring is stiff, the fraction of the stored energy that goes into the jump is $$\frac{m_1}{m_1+m_2}.$$ The rest goes into the two ends bouncing towards and away from each other as the toy flies.
+
+::: {.content-visible when-profile="plain"}
+:::: {.callout-tip .plain-terms collapse="true" icon="false"}
+## In plain terms
+
+**The idea.** The spring throws the top upwards, and the top then has to drag the base up after it. A heavy top hardly notices a light base. A light top can barely lift a heavy one.
+
+**Watch out for.** Students say the spring gives the same energy, so the height must be the same. The energy is the same. How much of it goes into jumping isn't.
+
+**Teaching it.** Get a vote on head or base before you stick the Blu Tack on. Film it, and step through the frames to see the base leave late.
+
+**Some numbers.** Say the spring stores 0.2 J and the toy is 50 g. With 80% of the mass on top it rises about 33 cm. Turned over, with 20% on top, about 8 cm.
+
+[*AI has been used to help make this a readable and sensible summary for non-specialists.*]{.plain-terms-note}
+::::
+:::
+
+**Safety:** Don't lean over it while it's waiting to go. Wear eye protection.
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Pop-up toy with a spring and sucker, or two weights joined by a spring
+-   Blu Tack
+-   Balance
+-   Metre rule and a phone camera
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}} {{< fa star >}}
+
+KS4: {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+:::
+::::::
+:::::::
+
+**Idea from:** [@dufresne2001]. **See also:** *Projectiles from pop-up toys* in the Gravity chapter.
+
+### How much energy does a pull-back car store?
+
+Pull the car back 5 cm, let go, and measure its top speed by filming it against a metre rule. Repeat for 10, 15 and 20 cm. Before you plot anything, ask the class to sketch the graph they expect.
+
+Then find out what you put in. Hook a newtonmeter to the back of the car and pull it slowly backwards while pressing down just enough for the wheels to grip. The force grows as the spring winds up. The area under the graph of force against distance is the work done, and you can compare it with $\frac{1}{2}mv^2$.
+
+**Theory:** Rolling the car backwards winds a coiled spring through a set of gears. If the spring behaves itself, the energy stored goes as the square of the distance pulled back. All of it going into motion would make the top speed proportional to the distance. It won't be perfect: the gears and the wheels take their share, and once the spring is fully wound a clutch slips and clicks, and pulling further does nothing.
+
+::: {.content-visible when-profile="plain"}
+:::: {.callout-tip .plain-terms collapse="true" icon="false"}
+## In plain terms
+
+**The idea.** Pulling the car back winds up a spring. Letting go lets the spring unwind and push the car along. Pull it back further and more energy goes in, up to the point where it clicks.
+
+**Watch out for.** Students think pulling it back twice as far stores twice the energy. For a spring it's nearer four times.
+
+**Teaching it.** Give each group a different make of car. Working out which one wastes least gives them a reason to be careful.
+
+**Some numbers.** A 40 g car that reaches 2 m/s has 0.08 J. If you pulled it back 10 cm against an average of 1.5 N, you put in 0.15 J, so about half got through.
+
+[*AI has been used to help make this a readable and sensible summary for non-specialists.*]{.plain-terms-note}
+::::
+:::
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Pull-back car
+-   Newtonmeter (0-5 N)
+-   Metre rule
+-   Balance
+-   Phone that films in slow motion
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS4: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}}
+:::
+::::::
+:::::::
+
+**See also:** [@clark_university_pull_back_car_exp] and [@colorado_state_u_energy_toys]. Measuring the work done with a newtonmeter takes it further.
 
 ### Cycling up a hill
 
@@ -527,7 +758,7 @@ KS5: {{< fa star >}} {{< fa star >}}
 ::::::
 :::::::
 
-**Adapted from:** *Nuffield Physics: Guide to Experiments IV* (Nuffield Foundation), experiment 112e.
+**Adapted from:** [@nuffield_guideiv, experiment 112e].
 
 ### Practicum: Tarzan
 
@@ -588,4 +819,4 @@ KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star
 ::::::
 :::::::
 
-**Idea from:** George Amann, *Exploring Physics in the Classroom: an AAPT/PTRA Manual* (AAPT, 2005); practicum developed by Jon Barber and Hank Ryan.
+**Idea from:** [@amann2005, practicum developed by Jon Barber and Hank Ryan].

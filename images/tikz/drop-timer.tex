@@ -1,0 +1,10 @@
+\documentclass[tikz,border=6pt]{standalone}
+\usepackage[T1]{fontenc}\usepackage{helvet}\renewcommand{\familydefault}{\sfdefault}
+\input{stickstyle.tex}
+\begin{document}
+\begin{tikzpicture}
+\draw[ln,line width=2pt] (-1.6,0) -- (-1.6,5) (-2.3,0) -- (1.4,0); \draw[ln] (-1.6,4.6) -- (-0.3,4.6); \draw[ln,fill=ptgrey!50] (-0.3,4.1) rectangle (0.3,5.0); \foreach \y in {4.25,4.45,...,4.9} \draw[line width=1.6pt,draw=orange!80!black] (-0.38,\y) -- (0.38,\y); \draw[ln,fill=ptgrey!80] (0,3.93) circle (0.17); \draw[dsh] (0,3.7) -- (0,0.6); \draw[motion] (0.35,3.4) -- (0.35,2.4);
+\draw[ln,fill=ptblue!25] (-0.7,0.35) rectangle (0.7,0.48); \draw[ln] (-0.7,0.35) -- (-0.7,0); \node[s,anchor=west] at (0.85,0.4) {trapdoor stops the timer}; \node[s,anchor=west] at (0.55,4.6) {electromagnet: switch off\\to start the timer}; \draw[dim] (-0.95,0.48) -- (-0.95,3.76); \node[s,fill=white] at (-0.95,2.1) {\(h\)};
+\draw[ln,fill=white] (2.4,2.0) rectangle (4.1,2.9); \node[s] at (3.25,2.45) {0.452 s}; \node[s] at (3.25,1.55) {\(h=\tfrac12 g t^2\)};
+\end{tikzpicture}
+\end{document}

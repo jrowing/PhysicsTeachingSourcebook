@@ -1,0 +1,8 @@
+\documentclass[tikz,border=6pt]{standalone}
+\usepackage[T1]{fontenc}\usepackage{helvet}\renewcommand{\familydefault}{\sfdefault}
+\input{stickstyle.tex}
+\begin{document}
+\begin{tikzpicture}
+\draw[ln,fill=brown!15] (0,0) rectangle (6,2.6); \draw[line width=3pt,draw=white] (6,0.55) -- (6,0.75); \draw[ln] (6,0.5) -- (6.15,0.5) (6,0.8) -- (6.15,0.8); \draw[line width=3pt,draw=ptblue!60] (0,0.35) -- (0,0.95); \draw[ray] (7.6,0.65) -- (0,0.65); \draw[dsh,draw=ptred] (0,0.65) -- (6,2.05); \draw[ln,fill=yellow!70] (7.9,0.65) circle (0.3); \draw[stick] (-0.75,0.95) arc[start angle=120,end angle=240,radius=0.35]; \foreach \y in {0.95,1.2,...,2.5} \draw[hair] (5.85,\y) -- (6,\y); \draw[dim] (6.4,0.65) -- (6.4,2.05); \node[s,anchor=west] at (6.5,1.5) {\(X\)}; \draw[dim] (0,-0.3) -- (6,-0.3); \node[s,fill=white] at (3,-0.3) {\(L\)}; \node[s,anchor=east] at (-0.15,1.35) {grating}; \node[s,anchor=west] at (6.2,0.3) {slit}; \node[s] at (7.9,1.2) {lamp}; \node[s] at (3,2.15) {spectral line seen here}; \draw[hair,-{Stealth[length=4pt]}] (4.5,2.15) -- (5.85,2.06);
+\end{tikzpicture}
+\end{document}

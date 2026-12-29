@@ -1,0 +1,8 @@
+\documentclass[tikz,border=6pt]{standalone}
+\usepackage[T1]{fontenc}\usepackage{helvet}\renewcommand{\familydefault}{\sfdefault}
+\input{stickstyle.tex}
+\begin{document}
+\begin{tikzpicture}
+\draw[ln] (-0.4,0) -- (7,0); \foreach \x in {0.8,5.8} \draw[ln,fill=brown!40] (\x-0.2,0) -- (\x+0.2,0) -- (\x,0.9) -- cycle; \fill[ink] (0,0.9) circle (0.1); \draw[ln] (0,0.9) -- (0.8,0.9) (5.8,0.9) -- (7.2,0.9) -- (7.2,-0.6); \draw[ln,fill=ptgrey!40] (7.1,0.75) circle (0.17); \draw[ln,fill=ptgrey!60] (6.9,-1.2) rectangle (7.5,-0.6); \draw[draw=ptred,line width=1.4pt] (0.8,0.9) .. controls (2.5,1.6) and (4.1,1.6) .. (5.8,0.9); \draw[draw=ptred,line width=1.4pt,dashed] (0.8,0.9) .. controls (2.5,0.2) and (4.1,0.2) .. (5.8,0.9); \draw[ln,fill=ptblue!45] (2.95,0.0) rectangle (3.15,1.85); \draw[ln,fill=ptred!55] (3.45,0.0) rectangle (3.65,1.85); \draw[ln] (0,0.9) -- (0,2.7) -- (2.9,2.7) (5.8,0.9) -- (5.8,2.7) -- (3.7,2.7); \draw[ln,fill=white] (3.3,2.7) circle (0.42); \node[s] at (3.3,2.7) {\(\sim\)}; \node[s,anchor=west] at (3.85,3.05) {low-voltage a.c.}; \draw[dim] (0.8,-0.35) -- (5.8,-0.35); \node[s,fill=white] at (4.6,-0.35) {\(l\)}; \node[s] at (3.3,-0.75) {magnet across the middle of the wire};
+\end{tikzpicture}
+\end{document}

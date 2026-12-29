@@ -15,13 +15,13 @@ The layout borrows from Edward Tufte, the American statistician and designer bes
 
 ![The parts of a typical page.](images/page-anatomy.png){fig-align="center" width="65%" fig-alt="A sketch of a page: a narrow text column with a demonstration title, instructions, Theory and Safety notes and a large diagram; a wide margin beside it with the equipment and level note, a small diagram, sources, and handwritten notes."}
 
-Each demonstration starts with its **title** (1). Beside it in the margin is a short note (2) listing the **equipment** you need, and how well the demonstration suits each Key Stage:
+Each demonstration starts with its **title** (1). Level with it in the margin is a coloured box (2) listing the **equipment** you need, and how well the demonstration suits each Key Stage:
 
 > KS3 ●●○○○   KS4 ●●●●○   KS5 ●○○○○
 
 More filled dots means a better fit for that stage. It's a rough guide only: you know your classes.
 
-The **instructions** (3) come first, written so you can set the demonstration up from them. Then a **Theory** paragraph (5) explains the physics, and a **Safety** note is added where it matters. Small diagrams (4) and **sources** (6) sit in the margin; larger diagrams (7) go in the text or across the whole page. Each entry ends with a credit. *Idea from:* names the teacher, book or scientist the idea came from; *Adapted from:* marks a demonstration I've reworked from Keith Gibbs's *The Resourceful Physics Teacher*. *Idea from: Joe Rowing* means either that I've developed it myself, or that it's so widespread that I couldn't trace where it came from. I wrote the theory sections, and each one ends with a pointer to a free textbook if you want to read more.
+The **instructions** (3) come first, written so you can set the demonstration up from them. Then a **Theory** paragraph (5) explains the physics, and a **Safety** note is added where it matters. The **references** (4) sit in a grey box under the equipment box, with small diagrams (6) below them; larger diagrams (7) go in the text. The first reference names the teacher, book or scientist the idea came from. *Adapted from* means that I've reworked somebody's version, and *See also* points to more on the same thing. Published sources are listed again in full in the References chapter at the back. Where there's no reference, it means either that I've developed the demonstration myself, or that it's so widespread that I couldn't trace where it came from. I wrote the theory sections, and each one ends with a pointer to a free textbook if you want to read more.
 
 A few other things to look out for:
 

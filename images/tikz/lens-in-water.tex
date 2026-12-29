@@ -1,0 +1,8 @@
+\documentclass[tikz,border=6pt]{standalone}
+\usepackage[T1]{fontenc}\usepackage{helvet}\renewcommand{\familydefault}{\sfdefault}
+\input{stickstyle.tex}
+\begin{document}
+\begin{tikzpicture}
+\foreach \y in {0,-3.2}{\ifdim\y pt<0pt \fill[water] (-2.2,\y-1.1) rectangle (7.4,\y+1.1); \fi \draw[ln,fill=ptgreen!20] (0,\y) ellipse (0.25 and 0.95); \draw[dsh] (-2.2,\y) -- (7.4,\y);} \foreach \s in {1,-1}{\draw[ray] (-2.2,0.65*\s) -- (0,0.65*\s) -- (1.7,0); \draw[ray,shift={(0,-3.2)}] (-2.2,0.65*\s) -- (0,0.65*\s) -- (6.8,0);} \draw[dim] (0,-1.25) -- (1.7,-1.25); \node[s,anchor=west] at (1.8,-1.25) {\(f\) in air}; \draw[dim] (0,-4.55) -- (6.8,-4.55); \node[s,fill=white] at (3.4,-4.55) {about \(4f\) in water};
+\end{tikzpicture}
+\end{document}

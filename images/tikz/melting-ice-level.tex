@@ -1,0 +1,8 @@
+\documentclass[tikz,border=6pt]{standalone}
+\usepackage[T1]{fontenc}\usepackage{helvet}\renewcommand{\familydefault}{\sfdefault}
+\input{stickstyle.tex}
+\begin{document}
+\begin{tikzpicture}
+\foreach \x/\t in {0/{floating ice},4.2/{after it melts}}{\begin{scope}[xshift=\x cm] \fill[water] (-1.2,0) rectangle (1.2,1.8); \draw[ln] (-1.2,2.8) -- (-1.2,0) -- (1.2,0) -- (1.2,2.8); \node[s] at (0,-0.35) {\t}; \end{scope}} \draw[ln,fill=white,opacity=0.95] (-0.55,0.75) rectangle (0.55,1.92); \draw[dsh,draw=ptblue] (-0.55,1.8) -- (0.55,1.8); \draw[dsh,draw=ptred] (-1.7,1.8) -- (5.9,1.8); \node[s,anchor=west] at (5.95,1.8) {same level}; \node[s] at (0,1.25) {ice}; \begin{scope}[xshift=4.2cm] \fill[ptblue!45] (-0.55,0.75) rectangle (0.55,1.8); \node[s] at (0,1.25) {meltwater\\fits the gap}; \end{scope}
+\end{tikzpicture}
+\end{document}

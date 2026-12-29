@@ -14,7 +14,7 @@
 % notes slide up or down, and on to the next page, so they never overlap or overrun.
 % Inside boxes (where \marginpar is not allowed) the original \marginnote is kept.
 \usepackage{marginfix}
-\setlength{\marginparpush}{6pt}
+\setlength{\marginparpush}{15pt}  % (equipment boxes and references start 9pt higher than this)
 % Full-width pages: title page, contents, Preface and "How to use this book" at the front, and the
 % appendices at the back. The Tufte margin layout (set in _quarto.yml) runs from the
 % first \part to the appendix. In full-width pages there is no margin, so any margin
@@ -23,9 +23,11 @@
 \newcommand{\ptfullwidthlayout}{%
   \newgeometry{top=22mm, bottom=25mm, left=25mm, right=25mm,
                marginparsep=0mm, marginparwidth=0mm}%
+  \ptheadwidth
   \global\ptfullwidthtrue}
 \newcommand{\ptmarginlayout}{%
   \restoregeometry
+  \ptheadwidth
   \global\ptfullwidthfalse}
 \AddToHook{begindocument/end}{\ptfullwidthlayout}
 \AtBeginDocument{%
@@ -43,6 +45,54 @@
 
 % Margin notes made from the "Practical Info" boxes (filters/tufte-margin.lua)
 \newcommand{\practicalmargin}{\sffamily\scriptsize\raggedright}
+% References set in the margin
+\newcommand{\ptreferences}{\vspace*{-9pt}}
+\newenvironment{ptrefbox}{%
+  \begin{tcolorbox}[enhanced, colback=black!5, colframe=black!5, boxrule=0pt, frame hidden,
+    borderline west={1.6pt}{0pt}{black!30}, sharp corners, width=\linewidth,
+    left=6pt, right=4pt, top=4pt, bottom=4pt, before skip=0pt, after skip=0pt,
+    parbox=false, fontupper=\practicalmargin\color{black!75}\setlength{\parskip}{3pt}\setlength{\parindent}{0pt}]%
+}{\end{tcolorbox}}
+% The coloured equipment box
+\definecolor{ptequip}{HTML}{E8F0FC}
+\newenvironment{ptequipbox}{%
+  \begin{tcolorbox}[enhanced, colback=ptequip, colframe=ptequip, boxrule=0pt, frame hidden,
+    borderline west={1.6pt}{0pt}{ptblue!70}, sharp corners, width=\linewidth,
+    left=6pt, right=4pt, top=4pt, bottom=4pt, before skip=0pt, after skip=0pt,
+    parbox=false, fontupper=\practicalmargin\setlength{\parskip}{3pt}\setlength{\parindent}{0pt}]%
+}{\end{tcolorbox}}
+% \ptheadingbox{...} stores a box; the next heading sets it in the margin, level with
+% its own first line.
+\newtoks\ptheadingtoks
+\newif\ifptheadingbox
+\newcommand{\ptheadingbox}[1]{\global\ptheadingtoks{#1}\global\ptheadingboxtrue}
+\newcommand{\ptsetheadingbox}{%
+  \ifptheadingbox
+    \global\ptheadingboxfalse
+    \ifptfullwidth\else          % full-width pages have no margin: see the References chapter
+    \leavevmode
+    \marginpar{\normalfont\normalsize\vspace*{-\ptboxraise}\the\ptheadingtoks}%
+    \fi
+  \fi}
+\newlength{\ptboxraise}\setlength{\ptboxraise}{9pt}
+\makeatletter
+\renewcommand{\sectionlinesformat}[4]{\@hangfrom{\hskip #2#3}{\ptsetheadingbox #4}}
+\renewcommand{\sectioncatchphraseformat}[4]{\hskip #2#3\ptsetheadingbox #4}
+% Start a new page before a heading that would have no room for the text after it.
+% (Otherwise LaTeX moves the heading on but leaves its margin notes on the old page.)
+\newcommand{\ptneedspace}[1]{\par
+  \if@nobreak\else
+    \penalty-100\begingroup
+    \dimen0=\pagegoal \advance\dimen0 by -\pagetotal
+    \ifdim\dimen0<#1\baselineskip \ifdim\dimen0>0pt \vfil\fi \break\fi
+    \endgroup
+  \fi}
+\AddToHook{cmd/section/before}{\ptneedspace{14}}
+\AddToHook{cmd/subsection/before}{\ptneedspace{10}}
+\AddToHook{cmd/subsubsection/before}{\ptneedspace{10}}
+\AddToHook{cmd/paragraph/before}{\ptneedspace{9}}
+\AddToHook{cmd/subparagraph/before}{\ptneedspace{9}}
+\makeatother
 
 % Kept so that filters/compact-practical.lua still works if you switch back
 \newenvironment{practicalinfo}{%
@@ -84,3 +134,64 @@
 % ---- Index (entries added by filters/pdf-index.lua; printed by pdf-index-end.tex) ----
 \usepackage{imakeidx}
 \makeindex[intoc, columns=2, title=Index]
+
+% ---- Running header: chapter on the left, book title and version on the right ----
+% The version number is book-version in _quarto.yml (passed on by filters/tufte-margin.lua).
+% Chapter opening pages have no header.
+\usepackage[automark]{scrlayer-scrpage}
+\providecommand{\ptversion}{}
+\clearpairofpagestyles
+\automark{chapter}
+\ihead{\headmark}
+\ohead{The Physics Teaching Sourcebook\ifx\ptversion\empty\else\enspace\textperiodcentered\enspace version \ptversion\fi}
+\cfoot*{\pagemark}
+\setkomafont{pageheadfoot}{\normalfont\footnotesize\itshape\color{black!65}}
+\setkomafont{pagenumber}{\normalfont\normalsize\upshape\color{black}}
+\KOMAoptions{headsepline=0.4pt}
+\setkomafont{headsepline}{\color{black!30}}
+\newcommand{\ptheadwidth}{\KOMAoptions{headwidth=\dimexpr\textwidth+\marginparsep+\marginparwidth\relax:0pt}}
+
+% The text font has no filled and open circles (used on the "How to use this book" page)
+\usepackage{newunicodechar}
+\newunicodechar{●}{{\color{ptstar}\tiny\raisebox{0.25ex}{\faCircle}}}
+\newunicodechar{○}{{\color{ptstar}\tiny\raisebox{0.25ex}{\faCircle[regular]}}}
+
+% Figure captions in the margin. Quarto pins them beside the top of the figure, where they can
+% print over an equipment or reference box. Here each caption is held back and set as an
+% ordinary margin note just after its figure, so that marginfix can keep everything apart.
+\makeatletter
+\newif\ifptcaption
+\newtoks\ptcaptiontoks
+\AtBeginDocument{%
+  \let\ptoriginalsidecaption\sidecaption
+  \renewcommand{\sidecaption}[1]{%
+    \ifptfullwidth\ptoriginalsidecaption{#1}%
+    \else\global\ptcaptiontoks{#1}\global\ptcaptiontrue\fi}%
+}
+\AddToHook{env/figure/after}{%
+  \ifptcaption
+    \global\ptcaptionfalse
+    \marginpar{\vspace*{-1.2\baselineskip}%
+      \captionsetup{type=figure,style=sidecaption,skip=0pt}%
+      \expandafter\caption\expandafter{\the\ptcaptiontoks}}%
+  \fi}
+\makeatother
+
+% ---- Front and back covers (images/covers) ----
+% Printers want the cover as a separate file, so for a print-on-demand upload change
+% \ptcoverstrue to \ptcoversfalse to get the inside pages alone.
+\newif\ifptcovers
+\ptcoverstrue
+\usepackage{pdfpages}
+\providecommand{\ptcoveredition}{}   % set to -plain in _quarto-plain.yml
+\newcommand{\ptcover}[1]{%
+  \includepdf[pages=1, width=\paperwidth, height=\paperheight,
+    pagecommand={\thispagestyle{empty}}]{images/covers/#1-cover\ptcoveredition.pdf}}
+% The front cover is page 0, so the page numbers are the same with or without it
+\AddToHook{cmd/maketitle/before}{%
+  \ifptcovers \setcounter{page}{0}\ptcover{front}\setcounter{page}{1}\fi}
+
+% A story picture in the margin: {share of the margin's width}{file}{caption}
+\newcommand{\ptmarginpicture}[3]{\marginpar{%
+  \normalfont\normalsize\includegraphics[width=#1\linewidth]{#2}\par
+  \captionsetup{type=figure,style=sidecaption,skip=2pt}\caption{#3}}}

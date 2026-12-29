@@ -3,6 +3,62 @@ title: "Nuclear Physics"
 format: html
 ---
 
+::: {.content-visible when-profile="plain"}
+## The ideas in plain words
+
+Almost all of an atom's mass is in a speck at its centre, held together by a force that we never notice in daily life. Changing that speck releases about a million times as much energy as burning something.
+
+### How small is the nucleus?
+
+If an atom were the size of a sports stadium, the nucleus would be about the size of a pea at its centre. The rest is space with a few electrons in it. Rutherford's team discovered this by firing alpha particles at thin gold foil. Most went straight through. A very few bounced almost straight back, and only something tiny, heavy and positive could do that.
+
+### What's in it
+
+There are two kinds of particle in a nucleus. **Protons** are positive, and **neutrons** have no charge. The number of protons decides which element it is: six means carbon, always. The number of neutrons can vary, and atoms that differ only in that are called **isotopes**. Carbon-12 has six neutrons and carbon-14 has eight.
+
+In the symbol, the top number counts all the particles and the bottom one counts only the protons. Subtract to get the neutrons.
+
+### Why doesn't it fly apart?
+
+All those protons repel each other fiercely, and they're almost touching. Something must be holding them together, and it's called the **strong nuclear force**. It's stronger than the electric repulsion, but it only reaches as far as the nearest neighbours. Think of sticky tape: very strong when it touches, and no pull at all from across the room.
+
+In a very large nucleus, each proton is repelled by all the others but held only by its neighbours. That's why the heaviest elements are unstable, and why the list of natural elements comes to an end.
+
+### Missing mass
+
+Here's a strange thing. Weigh a helium nucleus, then weigh two protons and two neutrons separately. The separate parts are heavier, by a bit less than 1%.
+
+When the pieces came together they released energy, and that energy had mass. E = mc² gives the exchange rate, and because c² is such a huge number, a tiny loss of mass means a great deal of energy. To pull the nucleus apart you'd have to put that energy back. It's called the **binding energy**, and it's best thought of as a debt, not as something the nucleus contains.
+
+### Two ways to release it
+
+Nuclei of middling size, around iron, are the most tightly bound. So there are two ways to get energy out: go towards iron from above, or go towards it from below.
+
+**Fission** splits a heavy nucleus such as uranium. A neutron hits it, it breaks into two, and two or three more neutrons fly out, which can split more nuclei. In a reactor, control rods soak up enough neutrons to keep the reaction steady. Split every nucleus in a kilogram of uranium-235, and you'd get about as much energy as from burning nearly 3,000 tonnes of coal.
+
+**Fusion** joins light nuclei such as hydrogen. It powers the Sun, which turns about four million tonnes of its mass into energy every second. It's hard to do on Earth, because the nuclei repel each other and have to be slammed together at more than a hundred million degrees.
+
+### Where students go wrong
+
+-   **"Nuclear reactions are a kind of burning."** Burning rearranges electrons. Nuclear reactions change the nucleus, and one element can turn into another.
+-   **"Fission and fusion are the same."** Fission splits, and fusion joins.
+-   **"A power station could explode like a bomb."** The fuel isn't concentrated enough. Reactor accidents are serious for other reasons.
+-   **"Binding energy holds the nucleus together."** The strong force does that. The binding energy is what you'd need to take it apart.
+-   **"Mass is destroyed, so conservation of energy is broken."** Count mass as a form of energy, and the books balance.
+
+### If they ask
+
+**"Where did the atoms in me come from?"** The hydrogen was made in the Big Bang. Nearly everything else, including the carbon, the oxygen and the iron in your blood, was made in stars.
+
+**"Why haven't we got fusion power yet?"** We can make fusion happen. The difficulty is keeping something that hot in place for long enough, and getting out more energy than the whole power station uses.
+
+### Demos to start with
+
+[*Rutherford scattering*][Rutherford scattering - a permanent record], [*A mousetrap chain reaction*][A mousetrap chain reaction] and [*A roller-coaster model of fusion*][A roller-coaster model of fusion].
+
+[*AI has been used to help make this a readable and sensible summary for non-specialists.*]{.plain-terms-note}
+:::
+
 ## Basic Theory
 
 ### Nuclear Notation
@@ -108,11 +164,13 @@ Fission of uranium-235: $$
 -   **Ionising radiation** damages tissue and DNA.
 -   Keep exposure time short, distance large, and use shielding such as lead or concrete.
 
-**Theory section by** Joe Rowing. For a fuller treatment, see Paul Peter Urone and Roger Hinrichs, [*College Physics 2e*](https://openstax.org/details/books/college-physics-2e) (OpenStax, 2022), chapters 31 and 32.
+For a fuller treatment, see Paul Peter Urone and Roger Hinrichs, [*College Physics 2e*](https://openstax.org/details/books/college-physics-2e) (OpenStax, 2022), chapters 31 and 32.
 
 ## Stories to enrich
 
 ### "Moonshine" and a traffic light in London
+
+![Southampton Row in London today. *Ian S, CC BY-SA 2.0.*](images/stories/southampton-row.jpg){.story-picture width="45%"}
 
 In September 1933 *The Times* reported a speech in which Ernest Rutherford dismissed the idea of getting useful energy from atoms as "moonshine". Leo Szilard, a Hungarian physicist who had recently fled Germany, read it and was irritated. Waiting to cross the road at Southampton Row in London, he suddenly saw how it could be done: if a neutron could split a nucleus and release two neutrons, each of those could split another, and the reaction would run away by itself.
 
@@ -121,6 +179,8 @@ Szilard patented the idea of a nuclear chain reaction the following year, years 
 *Sources:* [@brock_quantum]
 
 ### Lise Meitner's walk in the snow
+
+![The apparatus of Hahn, Meitner and Strassmann, in the Deutsches Museum, Munich. *J Brew, CC BY-SA 2.0.*](images/stories/hahn-table.jpg){.story-picture width="45%" margin-width="60%"}
 
 Lise Meitner, an Austrian Jewish physicist, worked with the chemist Otto Hahn in Berlin for thirty years. In 1938 she had to flee Nazi Germany, escaping via the Netherlands to Sweden. A few months later Hahn wrote to her with a baffling result: bombarding uranium with neutrons seemed to produce barium, an element about half its size.
 
@@ -132,6 +192,8 @@ Hahn alone received the 1944 Nobel Prize in Chemistry. Meitner was nominated doz
 
 ### A nuclear reactor in a balloon
 
+![A drawing of Chicago Pile-1. *Melvin A. Miller, Argonne National Laboratory, public domain.*](images/stories/chicago-pile.jpg){.story-picture width="45%" margin-width="86%"}
+
 The first nuclear reactor, Chicago Pile-1, was built under the stands of a disused sports field at the University of Chicago and first went critical on 2 December 1942. It was a pile of graphite blocks and uranium, and in case air in the gaps absorbed too many neutrons the team ordered a huge square balloon of rubberised fabric from the Goodyear company to enclose it so the air could be pumped out. Goodyear was reportedly mystified by the order. In the end it wasn't needed.
 
 The safety systems were reassuringly low-tech: a control rod held up by a rope, with a man standing by with an axe to cut it, and a "suicide squad" ready to pour cadmium solution over the pile if all else failed.
@@ -140,6 +202,8 @@ The safety systems were reassuringly low-tech: a control rod held up by a rope, 
 
 ### Chadwick's wrong queue
 
+![The Old Quadrangle at the University of Manchester, in the snow. *Mike Peel (www.mikepeel.net), CC BY-SA 4.0.*](images/stories/manchester-quad.jpg){.story-picture width="45%" margin-width="87%"}
+
 James Chadwick, who discovered the neutron in 1932, only became a physicist by accident. He went to enrol for mathematics at Manchester University, joined the wrong queue, and was too shy to admit his mistake when he reached the front, so he signed up for physics instead.
 
 His luck didn't always hold. He was in Germany when the First World War broke out and spent the war interned in a prison camp near Berlin. Even there he carried on doing experiments, at one point using a brand of toothpaste that contained a radioactive thorium compound as his source.
@@ -147,6 +211,8 @@ His luck didn't always hold. He was in Germany when the First World War broke ou
 *Sources:* [@brock_quantum]
 
 ### Tickling the dragon's tail
+
+![A recreation of Slotin's experiment. *Richard G. Hewlett, public domain.*](images/stories/slotin-recreation.jpg){.story-picture width="45%"}
 
 After the Second World War, a sphere of plutonium about 9 cm across sat in a laboratory at Los Alamos. Scientists used it to measure how close it was to going critical, by surrounding it with neutron-reflecting material. The procedure was so risky it was nicknamed "tickling the dragon's tail".
 
@@ -157,6 +223,8 @@ On 21 May 1946 the physicist Louis Slotin was demonstrating the experiment, hold
 ### Fermi's scraps of paper
 
 The first nuclear weapon was tested at Trinity in the New Mexico desert on 16 July 1945. Enrico Fermi, watching from about 16 km away, estimated its energy from how far the blast blew some scraps of paper, and was out by only a factor of two. The full story is in the Basic Physics chapter (*Fermi's Paper Trick*).
+
+![The Trinity fireball after 6 milliseconds. *US Department of Energy, public domain.*](images/stories/trinity-6ms.jpg){.story-picture .in-text fig-align="center" width="60%"}
 
 
 
@@ -192,7 +260,7 @@ $$ where $A$ is the nucleon number and $r_0 \approx 1.3 \times 10^{-15}$ m. So t
 ::::
 :::
 
-**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
+**Adapted from:** [@gibbs1999].
 
 ### Alpha particle scattering - two alternatives
 
@@ -237,14 +305,14 @@ KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star
 ::::::
 :::::::
 
-**Idea from:** a classic lecture demonstration; see [UW Physics Lecture Demos 7D50.10: Rutherford Scattering Model](https://phys-office.phys.washington.edu/lectdemo/catalog.aspx?area=7).
+**See also:** [@uw_demos7, 7D50.10: Rutherford Scattering Model].
 
 ### Rutherford scattering - a permanent record
 
 You can get a permanent record of scattering with the tin hat model. Put it on a sheet of white paper with carbon paper underneath, and draw lines on the paper to show where the ball bearings will come in. Roll them down a ramp towards the "nucleus": the pressure on the carbon paper leaves a record of each track. Catch the ball bearings with a magnetic strip round the edge, or just by hand.
 
 
-**Idea from:** *A Potpourri of Physics Teaching Ideas*, ed. Donna A. Berry (AAPT, 1987), a collection of notes from *The Physics Teacher* ("Using the overhead projector in simulation of the Rutherford scattering experiment").
+**Idea from:** [@berry1987, ("Using the overhead projector in simulation of the Rutherford scattering experiment")].
 
 ::::::: {.callout-note collapse="true"}
 ## Practical Info:
@@ -287,7 +355,7 @@ KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star
 
 Hide a row of pins inside a box to stand for the nuclei. Roll ball bearings in through a hole in one side and see where they come out. Students have to work out what sort of obstacles are inside.
 
-**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
+**Adapted from:** [@gibbs1999].
 
 ### Plum pudding model
 
@@ -312,7 +380,7 @@ If you use the tin hat to model the nuclear atom, it's worth showing the plum pu
 :::
 
 
-**Idea from:** *A Potpourri of Physics Teaching Ideas*, ed. Donna A. Berry (AAPT, 1987), a collection of notes from *The Physics Teacher* ("Using the overhead projector in simulation of the Rutherford scattering experiment").
+**Idea from:** [@berry1987, ("Using the overhead projector in simulation of the Rutherford scattering experiment")].
 
 ::::::: {.callout-note collapse="true"}
 ## Practical Info:
@@ -374,7 +442,7 @@ Two analogies for forces carried by exchanging particles.
 :::
 
 
-**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
+**Adapted from:** [@gibbs1999].
 
 ::::::: {.callout-note collapse="true"}
 ## Practical Info:
@@ -415,19 +483,19 @@ The repulsion between two nuclei, and the short-range nuclear force that takes o
 
 Imagine two people wearing huge inflatable suits, so that each one is in the middle of a giant balloon. If they walk up to each other, the suits stop them getting close enough to hold hands. Only if they run at each other fast enough will the suits squash enough for them to grab hands and "fuse". That's why fusion needs such high temperatures.
 
-**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
+**Adapted from:** [@gibbs1999].
 
 ### Strong nuclear force --- attraction and a boomerang
 
 For an attractive force carried by exchanging particles, imagine two people on skateboards, close together but facing away from each other. One throws a boomerang, which curves round and is caught by the other, and the two are pushed together. It's a stretch, but students remember it.
 
-**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
+**Adapted from:** [@gibbs1999].
 
 ### Nuclear collisions - watches
 
 To find out what particles are made of, physicists smash them together at high speed: electrons and positrons at the old LEP collider at CERN, and protons at the Large Hadron Collider now. It's a bit like finding out what's inside a watch by throwing two watches at each other and seeing what flies out. The big difference is that in a particle collision some of the bits that fly out weren't there before: they're made from the energy of the collision. That certainly doesn't happen with watches.
 
-**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
+**Adapted from:** [@gibbs1999].
 
 #### Swingball cyclotrons and synchrotrons
 
@@ -442,7 +510,7 @@ In a particle accelerator, a charged particle gets a kick each time it crosses a
 Add a horizontal string from the ball to the pole to fix the radius, and the swingball becomes a synchrotron: as the ball speeds up, the tension in the string has to increase to keep it on the same circle.
 
 
-**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
+**Adapted from:** [@gibbs1999].
 
 ::::::: {.callout-note collapse="true"}
 ## Practical Info:
@@ -478,10 +546,12 @@ KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star
 
 #### Bubble tracks in lemonade
 
+![Real tracks in the Gargamelle bubble chamber at CERN. *CERN, CC BY 4.0.*](images/stories/bubble-chamber.jpg){.story-picture width="45%" margin-width="50%"}
+
 Pour a glass of lemonade or another fizzy drink and leave it until the bubbles have more or less stopped. Then drop in a pinch of salt or fine sand. Streams of bubbles form on each grain as it sinks. In a bubble chamber, a superheated liquid is ready to boil, and bubbles form along the trail of ions left by a charged particle. Because a liquid is so much denser than a gas, there are many more atoms to ionise per centimetre, so tracks are clearer and particles stop in a shorter distance than in a cloud chamber.
 
 
-**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
+**Adapted from:** [@gibbs1999].
 
 ::::::: {.callout-note collapse="true"}
 ## Practical Info:
@@ -547,7 +617,7 @@ about four million tonnes every second.
 :::
 
 
-**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
+**Adapted from:** [@gibbs1999].
 
 ::::::: {.callout-note collapse="true"}
 ## Practical Info:
@@ -636,7 +706,7 @@ KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}}
 ::::::
 :::::::
 
-**See also:** [Perimeter Institute: Beyond the Atom](https://resources.perimeterinstitute.ca/).
+**See also:** [@perimeter_beyond_the_atom].
 
 ### Nuclei in a bag
 
@@ -689,7 +759,7 @@ KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star
 ::::::
 :::::::
 
-**See also:** [IOP Spark: the size of the nucleus](https://spark.iop.org/collections/rutherfords-experiment#episode-522-size-nucleus).
+**See also:** [@institute_the_size_of_the_nucleus].
 
 ### A matchstick chain reaction
 
@@ -743,7 +813,7 @@ KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}}
 ::::::
 :::::::
 
-**Idea from:** Simon Poliakoff's collection at [teachphysics.org](https://www.teachphysics.org/home/atomic-and-nuclear-ideas).
+**Idea from:** [@poliakoff_atomicandnuc].
 
 ### A roller-coaster model of fusion
 
@@ -798,7 +868,7 @@ KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
 ::::::
 :::::::
 
-**Idea from:** Simon Poliakoff's collection at [teachphysics.org](https://www.teachphysics.org/home/atomic-and-nuclear-ideas).
+**Idea from:** [@poliakoff_atomicandnuc].
 
 ### The salad-bowl particle accelerator
 
@@ -853,11 +923,13 @@ KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star
 ::::::
 :::::::
 
-**See also:** [Science in School: the salad-bowl accelerator](https://scienceinschool.org/).
+**See also:** [@science_the_salad_bowl_accelerator].
 
 ### A mousetrap chain reaction
 
 A mousetrap stores energy in its spring, ready to be released by the slightest touch. Set a primed trap with two polystyrene balls resting on its arm: drop a ball on it and it throws two more into the air. Fill a large clear box with many primed traps, each loaded with two balls, and drop a single ball in through the top. Within a second or two the box erupts. Use it as a model of a chain reaction, and of what control rods and critical mass are for: spread the traps further apart and the reaction fizzles out. If you haven't got the mousetraps, stand up dominoes so that each one knocks over two more.
+
+![Each one sets off two more.](images/chain-reaction.png){fig-align="center" width="95%" fig-alt="One neutron splits a nucleus, which releases two neutrons, then four, then eight."}
 
 **Theory:** Each neutron absorbed by a uranium-235 nucleus can cause fission that releases two or three more neutrons, each of which can cause another fission. If, on average, more than one neutron from each fission goes on to cause another, the reaction grows explosively. Leaving gaps or putting absorbers between the traps models control rods.
 
@@ -908,4 +980,4 @@ KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
 ::::::
 :::::::
 
-**Idea from:** *Physics Ideas and Experiments*, compiled by Randal Henly (ASE, 2006), a collection of notes from *School Science Review* (note by Alan Ward).
+**Idea from:** [@henly2006, note by Alan Ward].

@@ -1,0 +1,8 @@
+\documentclass[tikz,border=6pt]{standalone}
+\usepackage[T1]{fontenc}\usepackage{helvet}\renewcommand{\familydefault}{\sfdefault}
+\input{stickstyle.tex}
+\begin{document}
+\begin{tikzpicture}
+\draw[ln,fill=ptgrey!40] (0,0) rectangle (4.6,3.2); \draw[ln,fill=white] (0.9,0.8) rectangle (3.7,2.4); \foreach \y in {1.0,1.12,...,2.25} \draw[line width=1.2pt,draw=orange!80!black] (-0.12,\y) -- (1.02,\y); \draw[line width=7pt,draw=ptred!65!black,line join=round] (6.1,1.95) -- (3.5,1.95) (4.6,1.25) -- (6.1,1.25); \draw[line width=3.4pt,draw=orange] (6.1,2.2) -- (6.1,1.0); \foreach \a in {-35,0,35} \draw[draw=orange,line width=1pt] ($(6.1,1.6)+(\a:0.25)$) -- ($(6.1,1.6)+(\a:0.65)$); \node[s,anchor=east] at (-0.3,1.6) {primary:\\many turns,\\small current}; \node[s,anchor=west] at (6.9,1.6) {iron nail\\glows and melts}; \node[s,anchor=west] at (4.75,0.45) {secondary: one thick\\turn, huge current};
+\end{tikzpicture}
+\end{document}

@@ -1,0 +1,9 @@
+\documentclass[tikz,border=6pt]{standalone}
+\usepackage[T1]{fontenc}\usepackage{helvet}\renewcommand{\familydefault}{\sfdefault}
+\input{stickstyle.tex}
+\begin{document}
+\begin{tikzpicture}
+\draw[ln,line width=2.4pt] (-2.4,0) -- (2.4,0); \draw[ln,line width=1.8pt] (2.1,-0.06) -- (2.1,-0.3) (-2.1,-0.06) -- (-2.1,-0.3); \draw[line width=2.6pt,draw=ptred] (-0.4,0) -- ++(51:3.2); \draw[dsh] (-0.4,0) -- ++(51:4.1); \draw[hair,-{Stealth[length=4pt]}] (0.7,0) arc[start angle=0,end angle=51,radius=1.1];
+\node[s,anchor=west] at (0.75,0.55) {your latitude}; \node[s,anchor=west] at (2.3,2.9) {parallel to the\\Earth's axis}; \node[s,anchor=east] at (0.5,1.7) {gnomon}; \draw[ax] (0,-0.7) -- (2,-0.7); \node[s,anchor=west] at (2.05,-0.7) {true north (northern hemisphere)}; \node[s] at (-1.5,0.25) {dial};
+\end{tikzpicture}
+\end{document}

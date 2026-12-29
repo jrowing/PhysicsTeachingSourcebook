@@ -1,0 +1,8 @@
+\documentclass[tikz,border=6pt]{standalone}
+\usepackage[T1]{fontenc}\usepackage{helvet}\renewcommand{\familydefault}{\sfdefault}
+\input{stickstyle.tex}
+\begin{document}
+\begin{tikzpicture}
+\draw[ln,fill=ptgrey!50] (-0.6,1.0) rectangle (0,2.4); \draw[ln] (-0.3,1.0) -- (-0.3,0) (-1.2,0) -- (6.2,0); \draw[dsh] (0,1.7) -- (5,1.7); \draw[line width=3pt,draw=ptgrey!80!black] (0,1.7) .. controls (2.5,1.72) and (4,1.95) .. (5,2.3); \begin{scope}[rotate around={18:(4.7,2.1)}] \draw[ln,fill=ptred!55] (4.3,1.6) rectangle (5.1,1.8); \draw[ln,fill=ptblue!45] (4.3,1.8) rectangle (5.1,2.0); \end{scope} \draw[ln,fill=ptblue!45] (4.4,0) rectangle (5.2,0.2); \draw[ln,fill=ptred!55] (4.4,0.2) rectangle (5.2,0.4); \draw[force] (4.8,0.6) -- (4.8,1.45); \draw[dim] (5.5,1.7) -- (5.5,2.35); \node[s,anchor=west] at (5.6,2.0) {deflection}; \node[s] at (2.2,2.15) {hacksaw blade}; \node[s,anchor=west] at (5.3,0.25) {like poles facing};
+\end{tikzpicture}
+\end{document}

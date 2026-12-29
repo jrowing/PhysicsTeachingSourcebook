@@ -1,0 +1,8 @@
+\documentclass[tikz,border=6pt]{standalone}
+\usepackage[T1]{fontenc}\usepackage{helvet}\renewcommand{\familydefault}{\sfdefault}
+\input{stickstyle.tex}
+\begin{document}
+\begin{tikzpicture}
+\foreach \x in {0,7} \draw[ln,line width=2pt] (\x,0) -- (\x,3.2) (\x-0.5,0) -- (\x+0.5,0); \draw[dsh] (0,3) -- (7,3); \draw[line width=1.8pt,draw=ptgrey!80!black] (0,3) .. controls (2.2,2.35) and (4.8,2.35) .. (7,3); \foreach \x in {1.4,2.8,4.2,5.6}{\draw[ln,fill=ptgrey!30] (\x-0.3,0) rectangle (\x+0.3,0.3); \fill[orange!85] (\x,0.35) .. controls (\x-0.17,0.6) .. (\x,0.95) .. controls (\x+0.17,0.6) .. (\x,0.35);} \node[s] at (3.5,3.25) {cold: tight}; \node[s] at (3.5,2.15) {hot: longer, so it sags};
+\end{tikzpicture}
+\end{document}

@@ -28,7 +28,7 @@ For more, try *The Resourceful Physics Teacher* by Keith Gibbs, a book I think o
 
 ![A cone half full by volume is filled to about 80% of its height.](images/martini-glasses.png){fig-align="center" width="55%" fig-alt="Two cone-shaped glasses each holding half their volume; the liquid reaches about four fifths of the way up. Poured together they fill one glass exactly."}
 
-**Idea from:** David Featonby, *What happens next...?*, no. 1.
+**Idea from:** [@featonby2014, no. 1].
 
 ### Which bottle holds the most?
 
@@ -40,7 +40,7 @@ For more, try *The Resourceful Physics Teacher* by Keith Gibbs, a book I think o
 
 **Why:** We judge size by height, and forget that a small change in width counts twice. Packaging designers don't forget. Ask students to bring in the most misleading bottle they can find.
 
-**Idea from:** David Featonby, *What happens next...?*, no. 2. **See also:** Priya Raghubir and Aradhna Krishna, "Vital Dimensions in Volume Perception: Can the Eye Fool the Stomach?", *Journal of Marketing Research* 36, 313 (1999), for the evidence that height fools us.
+**Idea from:** [@featonby2014, no. 2]. **See also:** [@raghubir1999, (for the evidence that height fools us)].
 
 ### The narrow cylinder
 
@@ -52,7 +52,7 @@ For more, try *The Resourceful Physics Teacher* by Keith Gibbs, a book I think o
 
 **Why:** Half the diameter means a quarter of the area. Make sure the narrow cylinder is tall enough before you start pouring.
 
-**Idea from:** David Featonby, *What happens next...?*, no. 59. **See also:** Jean Piaget's experiments on conservation of volume, in which young children say that a taller glass holds more.
+**Idea from:** [@featonby2014, no. 59]. **See also:** Jean Piaget's experiments on conservation of volume, in which young children say that a taller glass holds more.
 
 ### How many times does the coin turn?
 
@@ -64,7 +64,7 @@ For more, try *The Resourceful Physics Teacher* by Keith Gibbs, a book I think o
 
 **Why:** Rolling along a straight line of that length would give one turn. Going round a circle gives it one more. For the same reason the Earth spins about 366 times in a 365-day year, once more than the number of sunrises.
 
-**Idea from:** David Featonby and Rute Oliveira, [*Money Matters: Simple Science Experiments*](https://www.science-on-stage.eu/material/money-matters-simple-science-experiments) (Science on Stage), 6.2.
+**Idea from:** [@featonby_money, 6.2].
 
 ## Balance
 
@@ -78,7 +78,7 @@ For more, try *The Resourceful Physics Teacher* by Keith Gibbs, a book I think o
 
 **Why:** The finger nearer the centre of mass carries more of the weight, so it has more friction and stops. The other one slides in until it's the nearer one, and they swap.
 
-**Idea from:** David Featonby, *What happens next...?*, no. 26. **See also:** Ed van den Berg, *Two Hundred "Two Minute" Physics Demonstrations and Visualizations with Common Objects* (2025), §2.22 "Static and kinetic friction and center of mass".
+**Idea from:** [@featonby2014, no. 26]. **See also:** [@vandenberg2025, §2.22 "Static and kinetic friction and center of mass"].
 
 ### The broom with a weight on
 
@@ -90,7 +90,7 @@ For more, try *The Resourceful Physics Teacher* by Keith Gibbs, a book I think o
 
 **Why:** Nothing about the method cares where the centre of mass is. It always finds it.
 
-**Idea from:** David Featonby, *What happens next...?*, no. 27. **See also:** [Vanderbilt Physics Demo 064](https://www.vanderbilt.edu/physicsdemonstration/davesdemos/demonstrations/demo064.htm), which uses a mop.
+**Idea from:** [@featonby2014, no. 27]. **See also:** [@vanderbilt_physics_demo_064, (which uses a mop)].
 
 ### Which ruler topples first?
 
@@ -102,7 +102,7 @@ For more, try *The Resourceful Physics Teacher* by Keith Gibbs, a book I think o
 
 **Why:** Moving the lump to the top doubles its turning effect, but makes it four times as hard to turn. That's why it's easier to balance a broom on your hand with the heavy end up: it topples more slowly and gives you time to react.
 
-**Idea from:** David Featonby, *What happens next...?*, no. 24. **See also:** the Exploratorium's [Balancing Stick](https://annex.exploratorium.edu/xref/exhibits/balancing_stick.html) exhibit.
+**Idea from:** [@featonby2014, no. 24]. **See also:** [@exploratorium_balancing_stick].
 
 ### Does extra weight make it fall faster?
 
@@ -114,7 +114,7 @@ For more, try *The Resourceful Physics Teacher* by Keith Gibbs, a book I think o
 
 **Why:** A toppling ruler isn't in free fall. A plain ruler behaves as if all its mass were two thirds of the way up. Adding mass at the half-way point brings that down a little, and the lower it is, the quicker it topples.
 
-**Idea from:** David Featonby, *What happens next...?*, no. 25. **See also:** [Harvard Natural Sciences Lecture Demonstrations, "Falling Faster than g"](https://sciencedemonstrations.fas.harvard.edu/presentations/falling-faster-g).
+**Idea from:** [@featonby2014, no. 25]. **See also:** [@harvard_falling_faster_than_g].
 
 ### The freefall paradox
 
@@ -128,7 +128,7 @@ For more, try *The Resourceful Physics Teacher* by Keith Gibbs, a book I think o
 
 ![The freefall paradox: the end of the stick falls faster than g, so the ball drops into the cup.](images/freefall-paradox.png){fig-align="center" width="55%" fig-alt="A stick hinged at one end and propped up at an angle; a ball rests on the free end and a cup is fixed to the stick a little nearer the hinge. When the prop is removed the ball lands in the cup."}
 
-**Idea from:** a classic lecture demonstration; see [Harvard Natural Sciences Lecture Demonstrations, "Falling Faster than g"](https://sciencedemonstrations.fas.harvard.edu/presentations/falling-faster-g); @sutton1938, demonstration M-206.
+**See also:** [@harvard_falling_faster_than_g]; [@sutton1938, demonstration M-206].
 
 ### You can't pick that up
 
@@ -140,7 +140,7 @@ For more, try *The Resourceful Physics Teacher* by Keith Gibbs, a book I think o
 
 **Why:** When you bend forward, your bottom normally goes backwards to keep your centre of mass over your feet. The wall won't let it. Stand ready to catch them, because the determined ones do topple.
 
-**Idea from:** David Featonby, *What happens next...?*, no. 38. **See also:** Ed van den Berg, *Two Hundred "Two Minute" Physics Demonstrations and Visualizations with Common Objects* (2025), §2.33 "Center of mass 2"; [UW Physics Lecture Demos 1J11.40: Human Center of Mass](https://phys-office.phys.washington.edu/lectdemo/catalog.aspx?area=1).
+**Idea from:** [@featonby2014, no. 38]. **See also:** [@vandenberg2025, §2.33 "Center of mass 2"]; [@uw_demos1, 1J11.40: Human Center of Mass].
 
 ### Put your finger in the water
 
@@ -154,7 +154,7 @@ For more, try *The Resourceful Physics Teacher* by Keith Gibbs, a book I think o
 
 ![Dip a finger in and that side goes down.](images/finger-in-can.png){fig-align="center" width="68%" fig-alt="A rule balanced on a pivot with a can of water at each end; the side with a finger in the water has tipped down."}
 
-**Idea from:** David Featonby, *What happens next...?*, no. 60. **See also:** [Harvard Natural Sciences Lecture Demonstrations, "Buoyant Force on Finger"](https://sciencedemonstrations.fas.harvard.edu/presentations/buoyant-force-finger).
+**Idea from:** [@featonby2014, no. 60]. **See also:** [@harvard_buoyant_force_on_finger].
 
 ### The candle see-saw
 
@@ -166,7 +166,7 @@ For more, try *The Resourceful Physics Teacher* by Keith Gibbs, a book I think o
 
 **Why:** The lower end has its flame licking up the wax, so it melts and drips faster. That makes it the lighter end, so it swings up, and the other end takes its turn. Put a tray underneath to catch the drips.
 
-**Idea from:** David Featonby, *What happens next...?*, no. 39. **See also:** Martin Gardner in *The Physics Teacher* [@gardner1993], and two careful studies in the *American Journal of Physics* [@theodorakis2009; @tjossem2019].
+**Idea from:** [@featonby2014, no. 39]. **See also:** [@gardner1993]; [@theodorakis2009][@tjossem2019].
 
 ### The waddler
 
@@ -178,7 +178,7 @@ For more, try *The Resourceful Physics Teacher* by Keith Gibbs, a book I think o
 
 **Why:** It isn't rolling or sliding; it's rocking from foot to foot, and it can only step as fast as it rocks. Moving the centre of mass changes the timing of the rocking. That makes it a lovely open-ended investigation.
 
-**Idea from:** David Featonby, *What happens next...?*, no. 34. **See also:** Steven Collins, Martijn Wisse and Andy Ruina, "A Three-Dimensional Passive-Dynamic Walking Robot with Two Legs and Knees", *International Journal of Robotics Research* (2001), who built a robot on the same principle and trace the toys back to the 1880s.
+**Idea from:** [@featonby2014, no. 34]. **See also:** [@collins2001, (who built a robot on the same principle and trace the toys back to the 1880s)].
 
 ### A coin on the edge of a banknote
 
@@ -189,8 +189,6 @@ For more, try *The Resourceful Physics Teacher* by Keith Gibbs, a book I think o
 **What happens:** It looks impossible. So fold the note a little, balance the coin on the point of the V, then very gently pull the note straight. The coin stays there.
 
 **Why:** It's the broom handle again. As the note straightens, friction keeps shuffling the coin so that its centre of mass stays above the edge. You need steady hands and no draughts.
-
-**Idea from:** Joe Rowing.
 
 ## Things that would rather stay put
 
@@ -204,7 +202,7 @@ For more, try *The Resourceful Physics Teacher* by Keith Gibbs, a book I think o
 
 **Why:** Nothing pushes it, and that's the surprise. It was already moving, and there wasn't enough friction to stop it. Now ask what a seat belt is for.
 
-**Idea from:** David Featonby, *What happens next...?*, no. 12. **See also:** the Insurance Institute for Highway Safety's [Crash Science in the Classroom](https://classroom.iihs.org/egg-crash).
+**Idea from:** [@featonby2014, no. 12]. **See also:** [@insurance_instit_crash_science_in].
 
 ### The tablecloth
 
@@ -216,7 +214,7 @@ For more, try *The Resourceful Physics Teacher* by Keith Gibbs, a book I think o
 
 **Why:** There *is* friction on the crockery, but it only acts for a few hundredths of a second, so the plates hardly get moving before they're back on the table. Heavy crockery on a silky cloth is best. Practise with plastic.
 
-**Idea from:** David Featonby, *What happens next...?*, no. 14. **See also:** the argument about how it works in *The Physics Teacher*: J. Perez (15, 242, 1977), H. T. Hudson (23, 163, 1985), and Haber-Schaim and Dodge (29, 56, 1991); [She Loves Science: the tablecloth trick](https://shelovesscience.com/the-tablecloth-trick/).
+**Idea from:** [@featonby2014, no. 14]. **See also:** [@perez1977]; [@hudson1985]; [@haberschaim1991]; [@she_loves_scienc_the_tablecloth_tr].
 
 ### Which thread breaks?
 
@@ -230,7 +228,7 @@ For more, try *The Resourceful Physics Teacher* by Keith Gibbs, a book I think o
 
 ![Pull slowly and the top thread breaks; pull sharply and the bottom thread breaks.](images/tin-two-threads.png){fig-align="center" width="55%" fig-alt="A tin hanging from a thread, with a second thread tied below it; a sharp pull breaks the lower thread, a slow pull breaks the upper one."}
 
-**Idea from:** David Featonby, *What happens next...?*, no. 38. **See also:** [Vanderbilt Physics Demo 032](https://www.vanderbilt.edu/physicsdemonstration/davesdemos/demonstrations/demo032.htm).
+**Idea from:** [@featonby2014, no. 38]. **See also:** [@vanderbilt_physics_demo_032].
 
 ### Break the stick, not the thread
 
@@ -242,7 +240,7 @@ For more, try *The Resourceful Physics Teacher* by Keith Gibbs, a book I think o
 
 **Why:** The middle of the stick is knocked down before the ends have had time to follow. The threads are never stretched. Try one gentle hit first, to show that then it *is* the threads that go. Goggles on, and keep the class well back from the bits.
 
-**Idea from:** David Featonby, *What happens next...?*, no. 43. **See also:** Nuri Balta in *School Science Review* ([June 2020](https://ase.org.uk/system/files/SSR_June_2020_056-057_Balta.pdf)), and [*Showing Physics* 20.6: Stick on wine glass](https://interactivetextbooks.tudelft.nl/showthephysics/demos/demo55/demo55.html), TU Delft. In the 19th century it was done with the stick resting on two wine glasses.
+**Idea from:** [@featonby2014, no. 43]. **See also:** [@balta2020], and [@tu_20_6_stick_on_wine_glass]. In the 19th century it was done with the stick resting on two wine glasses.
 
 ### Karate with a newspaper
 
@@ -254,7 +252,7 @@ For more, try *The Resourceful Physics Teacher* by Keith Gibbs, a book I think o
 
 **Why:** The usual explanation is that air pressure on the paper pins the wood down. It's a nice story, but Héctor Riveros tested it. He used spacers to let air in underneath, and the wood still broke; it broke with no paper at all if the blow was fast enough. It's mostly inertia. Let the class design the test before you tell them. Wear eye protection.
 
-**Idea from:** David Featonby, *What happens next...?*, no. 30; the test is from Héctor G. Riveros, ["Popular Explanations of Physical Phenomena"](https://files.eric.ed.gov/fulltext/EJ1052002.pdf), *European Journal of Physics Education* 3(2), 52 (2012).
+**Idea from:** [@featonby2014, no. 30]; [@riveros2012, (the test)].
 
 ### Throw an egg as hard as you can
 
@@ -266,7 +264,7 @@ For more, try *The Resourceful Physics Teacher* by Keith Gibbs, a book I think o
 
 **Why:** The sheet gives way, so the egg takes a long time to stop and the force on it stays small. It's a car's crumple zone, or the way you draw your hands back to catch a cricket ball. The danger is a bad aim, not a hard throw.
 
-**Idea from:** David Featonby, *What happens next...?*, no. 28. **See also:** Ed van den Berg, *Two Hundred "Two Minute" Physics Demonstrations and Visualizations with Common Objects* (2025), §2.45 "Collisions and preventing damage".
+**Idea from:** [@featonby2014, no. 28]. **See also:** [@vandenberg2025, §2.45 "Collisions and preventing damage"].
 
 ### A weight held up by nothing much
 
@@ -278,7 +276,7 @@ For more, try *The Resourceful Physics Teacher* by Keith Gibbs, a book I think o
 
 **Why:** Each turn multiplies the grip instead of adding to it, so the force you need drops very quickly. It's how one sailor can hold a ship with a rope round a bollard. This leads beautifully onto *The falling cup*.
 
-**Idea from:** David Featonby, *What happens next...?*, no. 15. **See also:** @sutton1938, demonstration M-52.
+**Idea from:** [@featonby2014, no. 15]. **See also:** [@sutton1938, demonstration M-52].
 
 ## Falling
 
@@ -292,7 +290,7 @@ For more, try *The Resourceful Physics Teacher* by Keith Gibbs, a book I think o
 
 **Why:** Do both. The first shows that weight doesn't matter, and the second shows that air does. The lighter ball reaches its terminal velocity much sooner, but over one metre it isn't going fast enough for that to count.
 
-**Idea from:** David Featonby, *What happens next...?*, no. 17. **See also:** Ed van den Berg, *Two Hundred "Two Minute" Physics Demonstrations and Visualizations with Common Objects* (2025), §2.1 "Free fall and independence of mass".
+**Idea from:** [@featonby2014, no. 17]. **See also:** [@vandenberg2025, §2.1 "Free fall and independence of mass"].
 
 ### Paper that keeps up with a coin
 
@@ -304,7 +302,7 @@ For more, try *The Resourceful Physics Teacher* by Keith Gibbs, a book I think o
 
 **Why:** On top, the paper rides behind the coin where there's no wind to speak of, and falls just as gravity tells it to. It's a vacuum tube experiment for 2p.
 
-**Idea from:** David Featonby, *What happens next...?*, no. 18. **See also:** David Featonby and Rute Oliveira, [*Money Matters*](https://www.science-on-stage.eu/material/money-matters-simple-science-experiments), 2.3.
+**Idea from:** [@featonby2014, no. 18]. **See also:** [@featonby_money, 2.3].
 
 ### The book and the page
 
@@ -316,7 +314,7 @@ For more, try *The Resourceful Physics Teacher* by Keith Gibbs, a book I think o
 
 **Why:** Underneath is easy: the book pushes it. On top is the one that causes arguments, because students say the air holds it there, or that the book is sucking it down. It's simpler than that: with the air out of the way, the paper falls like everything else.
 
-**Idea from:** David Featonby, *What happens next...?*, no. 61. **See also:** Ed van den Berg, *Two Hundred "Two Minute" Physics Demonstrations and Visualizations with Common Objects* (2025), §2.3 "Fall and Air Drag".
+**Idea from:** [@featonby2014, no. 61]. **See also:** [@vandenberg2025, §2.3 "Fall and Air Drag"].
 
 ### A leak that stops in mid-air
 
@@ -328,7 +326,7 @@ For more, try *The Resourceful Physics Teacher* by Keith Gibbs, a book I think o
 
 **Why:** The jet is driven by the water above pressing on the water below. Once the bottle is in free fall it's all falling together, and nothing presses on anything. Most people say "on the way down", so the "on the way up" part is worth slow-motion video.
 
-**Idea from:** David Featonby, *What happens next...?*, no. 19. **See also:** [*Showing Physics* 17.9: Dropping balls and bottles](https://interactivetextbooks.tudelft.nl/showthephysics/demos/demo18/demo18.html), TU Delft.
+**Idea from:** [@featonby2014, no. 19]. **See also:** [@tu_17_9_dropping_balls_and_bottles].
 
 ### Jump, and the straw squirts
 
@@ -340,7 +338,7 @@ For more, try *The Resourceful Physics Teacher* by Keith Gibbs, a book I think o
 
 **Why:** The air you blew in is still squashed, and is pushing up on the water. While you stand still, the weight of the water in the straw balances that push. In free fall the water is weightless, the push wins, and you get wet.
 
-**Idea from:** David Featonby, *What happens next...?*, no. 20. **See also:** Richard DeLombard and Nancy Hall, ["How to Make a Microgravity Drop Tower for Your Classroom"](https://ntrs.nasa.gov/citations/20170005789), NASA (2017), for more things to drop.
+**Idea from:** [@featonby2014, no. 20]. **See also:** [@delombard2017, (for more things to drop)].
 
 ### Drop the groan tube
 
@@ -352,7 +350,7 @@ For more, try *The Resourceful Physics Teacher* by Keith Gibbs, a book I think o
 
 **Why:** The noise comes from a weight sliding down inside the tube. If the tube is falling too, the weight has nowhere to slide to. That's what being weightless in orbit means: gravity hasn't gone away, but everything is falling together.
 
-**Idea from:** David Featonby, *What happens next...?*, no. 21. **See also:** [University of Maryland lecture demonstration C4-51](https://lecdem.physics.umd.edu/c/c4/1411-c4-51.html), which does it with a mass on a spring.
+**Idea from:** [@featonby2014, no. 21]. **See also:** [@maryland_c4_51, (which does it with a mass on a spring)].
 
 ### The Slinky that forgets to fall
 
@@ -364,7 +362,7 @@ For more, try *The Resourceful Physics Teacher* by Keith Gibbs, a book I think o
 
 **Why:** The bottom coil is held up by the stretched spring above it, and the spring is still stretched until the collapse arrives. The top makes up for it by falling faster than $g$, so the centre of mass falls exactly as it should.
 
-**Idea from:** David Featonby, *What happens next...?*, no. 22. **See also:** R. C. Cross and M. S. Wheatland, "Modeling a falling slinky", *American Journal of Physics* 80, 1051 (2012), and [*Showing Physics* 19.13: Falling spring](https://interactivetextbooks.tudelft.nl/showthephysics/demos/demo96/demo96.html), TU Delft.
+**Idea from:** [@featonby2014, no. 22]. **See also:** [@cross2012], and [@tu_19_13_falling_spring].
 
 ### The tennis ball that goes over the roof
 
@@ -376,7 +374,7 @@ For more, try *The Resourceful Physics Teacher* by Keith Gibbs, a book I think o
 
 **Why:** The basketball hits the ground first and comes up to meet a tennis ball that's still on its way down, so they collide at twice the speed. For perfect balls, with the bottom one much heavier, the top one leaves at three times the speed it arrived, which would take it nine times as high. There's a toy that does this with four balls, called the Astroblaster, and the analysis makes a great Year 12 momentum lesson.
 
-**Idea from:** David Featonby, *What happens next...?*, no. 23. **See also:** [UW Physics Lecture Demos 1N30.60: Double Ball Drop](https://phys-office.phys.washington.edu/lectdemo/catalog.aspx?area=1); *A Potpourri of Physics Teaching Ideas*, ed. Donna A. Berry (AAPT, 1987), "Superball problem".
+**Idea from:** [@featonby2014, no. 23]. **See also:** [@uw_demos1, 1N30.60: Double Ball Drop]; [@berry1987, "Superball problem"].
 
 ### The cup that saves itself
 
@@ -390,7 +388,7 @@ For more, try *The Resourceful Physics Teacher* by Keith Gibbs, a book I think o
 
 ![The falling cup: the cork whips round the pencil and stops the cup.](images/falling-cup.png){fig-align="center" width="55%" fig-alt="A string over a horizontal pencil with a cup on the short end and a cork on the long end held horizontally; when released the cork wraps the string round the pencil."}
 
-**Idea from:** David Featonby, *What happens next...?*, no. 16. **See also:** Ed van den Berg, *Two Hundred "Two Minute" Physics Demonstrations and Visualizations with Common Objects* (2025), §2.14 "Rotational inertia 3".
+**Idea from:** [@featonby2014, no. 16]. **See also:** [@vandenberg2025, §2.14 "Rotational inertia 3"].
 
 ## Collisions and spin
 
@@ -404,7 +402,7 @@ For more, try *The Resourceful Physics Teacher* by Keith Gibbs, a book I think o
 
 **Why:** "One in, one out" isn't a law of nature. It only works because the balls all have the same mass, so each can pass on everything it has to the next. A heavy hammer still has momentum left after the first hit, and carries on pushing. As a follow-up, wedge a small steel nut between two of the balls, and ask whether the click still gets through.
 
-**Idea from:** David Featonby, *What happens next...?*, no. 32. **See also:** David Kagan, "Happy Balls, Unhappy Balls, and Newton's Cradle", *The Physics Teacher* [@kagan2010].
+**Idea from:** [@featonby2014, no. 32]. **See also:** [@kagan2010].
 
 ### A Newton's cradle on the floor
 
@@ -416,7 +414,7 @@ For more, try *The Resourceful Physics Teacher* by Keith Gibbs, a book I think o
 
 **Why:** Two of the light balls add up to 12 lb. Working out how many balls have to go to conserve momentum *and* most of the kinetic energy is a nice bit of maths, and rolling makes it messier.
 
-**Idea from:** David Featonby, *What happens next...?*, no. 33. **See also:** Stefan Hutzler, Gary Delaney, Denis Weaire and Finn MacLeod, "Rocking Newton's cradle", *American Journal of Physics* 72, 1508 (2004).
+**Idea from:** [@featonby2014, no. 33]. **See also:** [@hutzler2004].
 
 ### The ball that sets off again
 
@@ -428,7 +426,7 @@ For more, try *The Resourceful Physics Teacher* by Keith Gibbs, a book I think o
 
 **Why:** The collision took its forward motion but not its spin. It sits there like a car doing a wheelspin until friction gets a grip. Snooker players call it follow.
 
-**Idea from:** David Featonby, *What happens next...?*, no. 64. **See also:** Rod Cross's films of [billiard ball collisions](https://www.physics.usyd.edu.au/~cross/Billiards.htm), University of Sydney.
+**Idea from:** [@featonby2014, no. 64]. **See also:** [@cross_billiards].
 
 ### Raw or boiled?
 
@@ -440,7 +438,7 @@ For more, try *The Resourceful Physics Teacher* by Keith Gibbs, a book I think o
 
 **Why:** You stopped the shell, but the liquid inside was still going round, and it drags the shell with it.
 
-**Idea from:** David Featonby, *What happens next...?*, no. 13. **See also:** Helen Joyce, ["Hardboiled detectives"](https://plus.maths.org/content/hardboiled-detectives), *Plus* magazine (2002).
+**Idea from:** [@featonby2014, no. 13]. **See also:** [@joyce2002].
 
 ### The egg that stands up
 
@@ -452,7 +450,7 @@ For more, try *The Resourceful Physics Teacher* by Keith Gibbs, a book I think o
 
 **Why:** Friction where it touches the table slowly tips the spin over, trading some of the spinning energy for height. It's the same surprise as a tippe top. The full story is in ["Why does a spinning egg rise?"](https://iopscience.iop.org/article/10.1088/1361-6404/aa997b), *European Journal of Physics*. Eating the evidence is allowed.
 
-**Idea from:** David Featonby, *What happens next...?*, no. 29. **See also:** H. K. Moffatt and Y. Shimomura, "Spinning eggs: a paradox resolved", *Nature* 416, 385 (2002).
+**Idea from:** [@featonby2014, no. 29]. **See also:** [@moffatt2002].
 
 ## Floating and sinking
 
@@ -466,7 +464,7 @@ For more, try *The Resourceful Physics Teacher* by Keith Gibbs, a book I think o
 
 **Why:** The peel is full of air pockets, so it's the orange's life jacket. Without it, what's left is a bit denser than water. Being light doesn't make something float; being light *for its size* does.
 
-**Idea from:** David Featonby, *What happens next...?*, no. 3. **See also:** the Royal Institution's [ExpeRimental](https://www.rigb.org/learning/activities-and-resources/homemade-lava-lamp) films.
+**Idea from:** [@featonby2014, no. 3]. **See also:** [@royal_institutio_experimental_home].
 
 ### Lemon or lime?
 
@@ -478,7 +476,7 @@ For more, try *The Resourceful Physics Teacher* by Keith Gibbs, a book I think o
 
 **Why:** The lime is slightly denser than water and the lemon slightly less dense. The usual reason given is the lemon's thick layer of airy pith, but people who've peeled both don't agree on what happens next. So let the class peel some and settle it, with several of each.
 
-**Idea from:** David Featonby, *What happens next...?*, no. 4. **See also:** Steve Spangler, ["Floating Lemons and Sinking Limes"](https://stevespangler.com/experiments/floating-lemons-and-sinking-limes/), and the University of the Highlands and Islands' [Lemon versus Lime](https://www.uhi.ac.uk/en/t4-media/one-web/university/stem/isf/busking-22/lemon-versus-lime.pdf) busking card, which don't agree.
+**Idea from:** [@featonby2014, no. 4]. **See also:** [@steve_floating_lemons_and_sinking], and [@university_of_th_lemon_versus_lime, (which don't agree)].
 
 ### The egg that stops half way
 
@@ -490,7 +488,7 @@ For more, try *The Resourceful Physics Teacher* by Keith Gibbs, a book I think o
 
 **Why:** It's denser than the fresh water and less dense than the salt water, so it settles at the boundary. The class can't see that there are two layers, so let them puzzle for a while.
 
-**Idea from:** David Featonby, *What happens next...?*, no. 5. **See also:** the University of Oxford chemistry department's [float and sink](https://www.chem.ox.ac.uk/files/floatandsinkpdf) activity.
+**Idea from:** [@featonby2014, no. 5]. **See also:** [@university_of_ox_float_and_sink].
 
 ### Coke against Diet Coke
 
@@ -502,7 +500,7 @@ For more, try *The Resourceful Physics Teacher* by Keith Gibbs, a book I think o
 
 **Why:** A can of Coke has about 35 g of sugar dissolved in it. Sweeteners are so strong that Diet Coke needs only a fraction of a gram. Weigh out 35 g of sugar next to the can for a second shock. Test your own cans first: some diet cans sink, and very cold water can make them all float.
 
-**Idea from:** David Featonby, *What happens next...?*, no. 6. **See also:** Terrence P. Toepker, "Floaters and Sinkers", *The Physics Teacher* 24, 164 (1986), and [UPenn Demo Lab: Regular and Diet Coke Cans in Water](https://physics.upenn.edu/demolab/manumech/ms9.html).
+**Idea from:** [@featonby2014, no. 6]. **See also:** [@toepker1986], and [@pennsylvania_regular_and_diet_coke].
 
 ### The obedient ketchup sachet
 
@@ -516,7 +514,7 @@ For more, try *The Resourceful Physics Teacher* by Keith Gibbs, a book I think o
 
 ![Squeeze the bottle and the diver sinks.](images/cartesian-diver.png){fig-align="center" width="45%" fig-alt="A sauce packet floating at the top of a bottle, and the same packet at the bottom when the bottle is squeezed."}
 
-**Idea from:** David Featonby, *What happens next...?*, no. 7. **See also:** the Exploratorium's [Condiment Diver](https://annex.exploratorium.edu/wsw/progress_snacks/snackintro.html); [UW Physics Lecture Demos 2B40.30: Cartesian Diver](https://phys-office.phys.washington.edu/lectdemo/catalog.aspx?area=2).
+**Idea from:** [@featonby2014, no. 7]. **See also:** [@exploratorium_condiment_diver]; [@uw_demos2, 2B40.30: Cartesian Diver].
 
 ### Sultanas that can't make up their minds
 
@@ -528,7 +526,7 @@ For more, try *The Resourceful Physics Teacher* by Keith Gibbs, a book I think o
 
 **Why:** Bubbles form on their wrinkles and lift them like armbands. At the surface the bubbles pop, and down they go again.
 
-**Idea from:** David Featonby, *What happens next...?*, no. 8. **See also:** Luiz Pereira and colleagues, ["The physics of dancing peanuts in beer"](https://doi.org/10.1098/rsos.230376), *Royal Society Open Science* 10, 230376 (2023).
+**Idea from:** [@featonby2014, no. 8]. **See also:** [@pereira2023].
 
 ### The naked grape
 
@@ -540,7 +538,7 @@ For more, try *The Resourceful Physics Teacher* by Keith Gibbs, a book I think o
 
 **Why:** Bubbles need somewhere to get started. The skin holds on to them and the wet flesh doesn't, so it's the surface that matters, not the grape.
 
-**Idea from:** David Featonby, *What happens next...?*, no. 9. **See also:** ["Levitation and dynamics of bodies in supersaturated fluids"](https://doi.org/10.1038/s41467-024-47672-z), *Nature Communications* (2024), on why raisins make such good dancers.
+**Idea from:** [@featonby2014, no. 9]. **See also:** [@spagnolie2024, (on why raisins make such good dancers)].
 
 ### Throw the anchor overboard
 
@@ -552,7 +550,7 @@ For more, try *The Resourceful Physics Teacher* by Keith Gibbs, a book I think o
 
 **Why:** While it was floating, the weight had to push aside its own *weight* of water. On the bottom it only pushes aside its own *volume*, which is much less because it's denser than water. This has fooled some very good physicists.
 
-**Idea from:** David Featonby, *What happens next...?*, no. 56. **See also:** C. Frank Griffin and Peter N. Henriksen, "Physics challenges", *The Physics Teacher* 18, 135 (1980), and Idaho State University's [boat and anchor](https://www.isu.edu/physics/outreach/physics-class-demos/dynamics-of-fluids/effect-of-boat-and-anchor-on-water-level/) demonstration.
+**Idea from:** [@featonby2014, no. 56]. **See also:** [@griffin1980], and [@idaho_state_univ_effect_of_boat_an].
 
 ### Throw the lifebelt overboard
 
@@ -564,7 +562,7 @@ For more, try *The Resourceful Physics Teacher* by Keith Gibbs, a book I think o
 
 **Why:** The jar was floating before, by way of the boat, and it's floating now. It pushes aside its own weight of water both times. Doing this straight after *Throw the anchor overboard* sorts out who has understood it.
 
-**Idea from:** David Featonby, *What happens next...?*, no. 57. **See also:** Jefferson Lab's [Frostbite Theater: Boat and Anchor](https://education.jlab.org/frost/boat_and_anchor_1.html), which has more variations.
+**Idea from:** [@featonby2014, no. 57]. **See also:** [@jefferson_lab_frostbite_theater_bo, (which has more variations)].
 
 ### Weighing a floating orange
 
@@ -576,7 +574,7 @@ For more, try *The Resourceful Physics Teacher* by Keith Gibbs, a book I think o
 
 **Why:** The balance is still holding up a beaker, some water and an orange. Nothing has been added and nothing has left. Floating doesn't mean weighing nothing.
 
-**Idea from:** David Featonby, *What happens next...?*, no. 63. **See also:** [*Showing Physics*: Upward and downward force](https://interactivetextbooks.tudelft.nl/showthephysics/demos/demo26/demo26.html), TU Delft.
+**Idea from:** [@featonby2014, no. 63]. **See also:** [@tu_demo_26_upward_and_downward_for].
 
 ### The test tube that falls upwards
 
@@ -588,7 +586,7 @@ For more, try *The Resourceful Physics Teacher* by Keith Gibbs, a book I think o
 
 **Why:** As water runs out round the edge, it leaves a space behind. Air pressure below pushes the small tube up to fill it. If the fit is too loose it does just fall out, so hold a hand underneath.
 
-**Idea from:** David Featonby, *What happens next...?*, no. 48.
+**Idea from:** [@featonby2014, no. 48].
 
 ### The ball in the whirling bucket
 
@@ -600,7 +598,7 @@ For more, try *The Resourceful Physics Teacher* by Keith Gibbs, a book I think o
 
 **Why:** The ball is effectively heavier, but so is the water, and by the same factor. The upthrust goes up exactly as much as the ball's need for it. A film from a phone clamped to the bucket is the best way to see it. For the same reason, a boat would float at the same depth on the Moon.
 
-**Idea from:** David Featonby, *What happens next...?*, no. 62. **See also:** [University of Maryland lecture demonstration F2-22: Buoyancy Paradox](https://lecdem.physics.umd.edu/f/f2/1705-f2-22.html), which bounces the container on a spring instead.
+**Idea from:** [@featonby2014, no. 62]. **See also:** [@maryland_f2_22_buoyancy_paradox, (which bounces the container on a spring instead)].
 
 ### The ball that swims up through beans
 
@@ -612,7 +610,7 @@ For more, try *The Resourceful Physics Teacher* by Keith Gibbs, a book I think o
 
 **Why:** Shaking lets the beans move past each other, so they behave like a liquid, with upthrust and everything. Quicksand and grain silos can do the same, which isn't so funny.
 
-**Idea from:** the "Pinto Bean Buoyancy" demonstration in [Idaho State University's States of Matter show](https://isu.edu/physics/physics-outreach/states-of-matter).
+**Idea from:** [@idaho_state_univ_states_of_matter, "Pinto Bean Buoyancy"].
 
 ### Ice that sinks
 
@@ -624,7 +622,7 @@ For more, try *The Resourceful Physics Teacher* by Keith Gibbs, a book I think o
 
 **Why:** Ice is less dense than water, but denser than the alcohol. As it melts you can see streams of cold water sinking away from it. Rubbing alcohol is flammable and poisonous: no flames nearby, label it afterwards, and make sure nobody drinks it.
 
-**Idea from:** Guinevere Kulyan, "Sinking Ice", in a [University of Northern Colorado collection of demonstrations](https://unco.edu/nhs/science/pdf/demos/2001_CSC.PDF) (2001).
+**Idea from:** [@kulyan2001].
 
 ## Air, balloons and bubbles
 
@@ -638,7 +636,7 @@ For more, try *The Resourceful Physics Teacher* by Keith Gibbs, a book I think o
 
 **Why:** Think about blowing up a balloon: the start is the hard part. A small balloon squeezes its air harder than a big one, because its skin is so tightly curved. Air goes from high pressure to low, so the rich get richer.
 
-**Idea from:** David Featonby, *What happens next...?*, no. 54. **See also:** David Merritt and Fred Weinhaus, "The pressure curve for a rubber balloon", *American Journal of Physics* 46, 976 (1978).
+**Idea from:** [@featonby2014, no. 54]. **See also:** [@merritt1978].
 
 ### Blow up two at once
 
@@ -650,7 +648,7 @@ For more, try *The Resourceful Physics Teacher* by Keith Gibbs, a book I think o
 
 **Why:** No two balloons are quite the same. Whichever gets past the hard part first becomes the easier one to blow into, so it gets all the rest of the air.
 
-**Idea from:** David Featonby, *What happens next...?*, no. 55. **See also:** UC Santa Cruz physics demonstrations, ["Surface Tension Effect on Connected Balloons"](https://ucscphysicsdemo.sites.ucsc.edu/?p=1237).
+**Idea from:** [@featonby2014, no. 55]. **See also:** [@university_of_ca_surface_tension_e].
 
 ### Blow them apart
 
@@ -662,7 +660,7 @@ For more, try *The Resourceful Physics Teacher* by Keith Gibbs, a book I think o
 
 **Why:** The air speeds up as it squeezes through the gap, and its pressure drops below that of the still air outside, which pushes them together. Students find this very hard to believe, so let them all try it.
 
-**Idea from:** David Featonby, *What happens next...?*, no. 31; the cans are from the University of Regina's quickstart ["The Moving Cans"](https://www.cmste.uregina.ca/Quickstarts/movingcans.html). **See also:** Ed van den Berg, *Two Hundred "Two Minute" Physics Demonstrations and Visualizations with Common Objects* (2025), §2.48 "Bernoulli 2".
+**Idea from:** [@featonby2014, no. 31]; [@university_of_re_the_moving_cans, (the cans)]. **See also:** [@vandenberg2025, §2.48 "Bernoulli 2"].
 
 ### The cork that jumps out at you
 
@@ -674,7 +672,7 @@ For more, try *The Resourceful Physics Teacher* by Keith Gibbs, a book I think o
 
 **Why:** Air rushing over the top of the glass lowers the pressure above the cork, and some of the draught curls round the inside of the bowl and gets underneath it. Keep your face to one side.
 
-**Idea from:** David Featonby, *What happens next...?*, no. 35.
+**Idea from:** [@featonby2014, no. 35].
 
 ### Skewers through a bag of water
 
@@ -686,7 +684,7 @@ For more, try *The Resourceful Physics Teacher* by Keith Gibbs, a book I think o
 
 **Why:** Polythene is made of long, tangled chains that stretch round the skewer and grip it instead of tearing. Practise over a sink, use a round sharp point, and watch where the sharp end comes out.
 
-**Idea from:** David Featonby, *What happens next...?*, no. 52. **See also:** the Chicago Section of the [American Chemical Society](https://chicagoacs.org/articles/467).
+**Idea from:** [@featonby2014, no. 52]. **See also:** [@american_chemica_article_467].
 
 ### A needle through a balloon
 
@@ -698,7 +696,7 @@ For more, try *The Resourceful Physics Teacher* by Keith Gibbs, a book I think o
 
 **Why:** The rubber is stretched least at the two ends, so a hole there doesn't rip open. At the side the rubber is under so much tension that a tiny hole becomes a tear at once.
 
-**Idea from:** Thomas O'Brien, *Brain-Powered Science: Teaching and Learning With Discrepant Events* (NSTA Press, 2010), activity 20.
+**Idea from:** [@obrien2010, activity 20].
 
 ### A hole that doesn't leak
 
@@ -710,7 +708,7 @@ For more, try *The Resourceful Physics Teacher* by Keith Gibbs, a book I think o
 
 **Why:** For water to get out, something has to take its place. With the lid on, air pressure pushing in at the hole is more than enough to hold the water back, and surface tension stops air sneaking in past it. Taking off the lid lets the atmosphere push down on the top as well.
 
-**Idea from:** David Featonby, ["Fantastic feats: experimenting with water"](https://scienceinschool.org/article/2021/fantastic-feats-experimenting-water/), *Science in School* (2021).
+**Idea from:** [@featonby2021].
 
 ### The soap-powered boat
 
@@ -722,7 +720,7 @@ For more, try *The Resourceful Physics Teacher* by Keith Gibbs, a book I think o
 
 **Why:** Water's surface pulls on the boat equally from both ends. Soap weakens the pull at the back, so the front wins. Once there's soap everywhere the pulls are equal again, which is why you need fresh water for each race.
 
-**Idea from:** David Featonby, *What happens next...?*, no. 36. **See also:** Billy Tolar, "Surface Tension", *The Physics Teacher* 26, 586 (1988); *Physics Ideas and Experiments*, compiled by Randal Henly (ASE, 2006), a collection of notes from *School Science Review* (note by Alan Ward).
+**Idea from:** [@featonby2014, no. 36]. **See also:** [@tolar1988]; [@henly2006, note by Alan Ward].
 
 ### Sugar and soap
 
@@ -734,7 +732,7 @@ For more, try *The Resourceful Physics Teacher* by Keith Gibbs, a book I think o
 
 **Why:** The sugar or tissue soaks up water, so there's a gentle flow inwards that carries the sticks along. Soap weakens the surface in the middle, and the stronger surface outside pulls them away.
 
-**Idea from:** David Featonby, *What happens next...?*, no. 37. **See also:** Charles Vivian, *Science Experiments and Amusements for Children* ("Sugar Attracts Water, Soap Repels Water").
+**Idea from:** [@featonby2014, no. 37]. **See also:** [@vivian_experiments, ("Sugar Attracts Water, Soap Repels Water")].
 
 ### Float some metal
 
@@ -746,7 +744,7 @@ For more, try *The Resourceful Physics Teacher* by Keith Gibbs, a book I think o
 
 **Why:** It isn't floating like a boat. The surface of the water is behaving like a stretched skin, and the coin is lying on it. Hold a charged rod close and you can tow it round the bowl.
 
-**Idea from:** David Featonby, *What happens next...?*, no. 47. **See also:** ["Floating coins"](https://uwaterloo.ca/chem13-news-magazine/node/108), *Chem 13 News*, University of Waterloo.
+**Idea from:** [@featonby2014, no. 47]. **See also:** [@university_of_wa_floating_coins].
 
 ## Hot and cold
 
@@ -760,7 +758,7 @@ For more, try *The Resourceful Physics Teacher* by Keith Gibbs, a book I think o
 
 **Why:** They're both at room temperature. Metal feels cold because it takes heat from your hand quickly, and it gives heat to the ice just as quickly. Your hand doesn't measure temperature; it measures how fast you're losing heat.
 
-**Idea from:** David Featonby, *What happens next...?*, no. 44. **See also:** the National STEM Learning Centre's [ice and blocks demonstration](https://www.stem.org.uk/rxu5t); David Featonby, "Ice cubes on drinks cans", [*Physics Education* 51, 057001 (2016)](https://iopscience.iop.org/article/10.1088/0031-9120/51/5/057001/pdf).
+**Idea from:** [@featonby2014, no. 44]. **See also:** [@stem_learning_ice_and_blocks_demon]; [@featonby2016].
 
 ### The tea bag that takes off
 
@@ -772,7 +770,7 @@ For more, try *The Resourceful Physics Teacher* by Keith Gibbs, a book I think o
 
 **Why:** The flame has been making a column of hot, rising air all along. It's only when the paper has nearly gone that it's light enough to be carried. Do it away from curtains and smoke detectors, and wait for the ash to come down.
 
-**Idea from:** David Featonby, *What happens next...?*, no. 10. **See also:** Ed van den Berg, *Two Hundred "Two Minute" Physics Demonstrations and Visualizations with Common Objects* (2025), §9.25 "Convection: Tea bag rocket".
+**Idea from:** [@featonby2014, no. 10]. **See also:** [@vandenberg2025, §9.25 "Convection: Tea bag rocket"].
 
 ### Three candles under a jar
 
@@ -784,7 +782,7 @@ For more, try *The Resourceful Physics Teacher* by Keith Gibbs, a book I think o
 
 **Why:** Cold carbon dioxide does sink, but this is *hot*. The used-up gases rise to the top of the jar and fill it from the top down. It's worth asking what that means for crawling out of a smoky room.
 
-**Idea from:** David Featonby, *What happens next...?*, no. 11. **See also:** [*Showing Physics* 14.8: Trapped candles](https://interactivetextbooks.tudelft.nl/showthephysics/demos/demo61/demo61.html), TU Delft.
+**Idea from:** [@featonby2014, no. 11]. **See also:** [@tu_14_8_trapped_candles].
 
 ### A candle that burns under water
 
@@ -796,7 +794,7 @@ For more, try *The Resourceful Physics Teacher* by Keith Gibbs, a book I think o
 
 **Why:** The water keeps the outside of the candle too cool to melt. So it burns down the middle and leaves a thin wall of wax, which holds the water back.
 
-**Idea from:** David Featonby, *What happens next...?*, no. 66. **See also:** the Swiss Nanoscience Institute's ["An underwater candle"](https://nanoscience.ch/fileadmin/user_upload/nanoscience/07_Outreach/Experimente_und_Basteleien/Anleitungen_PDF/underwater-candle_en.pdf).
+**Idea from:** [@featonby2014, no. 66]. **See also:** [@swiss_nanoscienc_an_underwater_can].
 
 ### A warm rubber band
 
@@ -808,7 +806,7 @@ For more, try *The Resourceful Physics Teacher* by Keith Gibbs, a book I think o
 
 **Why:** Stretching lines up the tangled molecules, and they give out heat as they settle into order. When it relaxes they tangle up again, and take that heat back from your lip. Clean bands, one each, and don't let go of one end.
 
-**Idea from:** David Featonby, *What happens next...?*, no. 53. **See also:** @sutton1938, demonstration H-173; the University of Colorado lecture demonstration [T590, "Entropy – Stretching Rubber Bands"](https://www.colorado.edu/lab/lecture-demo-manual/thermochemistry/t590-entropy-stretching-rubber-bands).
+**Idea from:** [@featonby2014, no. 53]. **See also:** [@sutton1938, demonstration H-173]; [@university_of_co_t590_entropy_stre].
 
 ### The balloon that won't burst
 
@@ -820,7 +818,7 @@ For more, try *The Resourceful Physics Teacher* by Keith Gibbs, a book I think o
 
 **Why:** Water needs a lot of energy to warm up, and it carries heat away from the rubber as fast as the flame can supply it. The rubber never gets hot enough to melt. Goggles on, and do it over a tray.
 
-**Idea from:** a classic lecture demonstration; see University of Maryland lecture demonstration [I2-28: Water balloon and candle](https://lecdem.physics.umd.edu/component/tags/tag/97.html).
+**See also:** [@university_of_ma_i2_28_water_ballo].
 
 ## Magnets and circuits
 
@@ -834,7 +832,7 @@ For more, try *The Resourceful Physics Teacher* by Keith Gibbs, a book I think o
 
 **Why:** The moving magnet makes currents swirl in the coins, and those currents are always in the direction that opposes the change. The magnet is leaving, so the coins try to follow. Lift it slowly and they stay put. A great Lenz's law demo.
 
-**Idea from:** David Featonby, *What happens next...?*, no. 45. **See also:** the one-yen coin experiment from [Nagoya City Science Museum](https://www.ncsm.city.nagoya.jp/cgi-bin/en/exhibition_guide/exhibit.cgi?id=S416).
+**Idea from:** [@featonby2014, no. 45]. **See also:** [@nagoya_city_scie_one_yen_coin_expe].
 
 ### The shy coin
 
@@ -846,7 +844,7 @@ For more, try *The Resourceful Physics Teacher* by Keith Gibbs, a book I think o
 
 **Why:** It's Lenz's law again, but now the magnet is arriving instead of leaving, so the coin opposes *that*. If you time it well, you can push and pull the coin into a big swing.
 
-**Idea from:** David Featonby, *What happens next...?*, no. 46. **See also:** David Featonby and Rute Oliveira, [*Money Matters*](https://www.science-on-stage.eu/material/money-matters-simple-science-experiments), 5.2.
+**Idea from:** [@featonby2014, no. 46]. **See also:** [@featonby_money, 5.2].
 
 ### Glass and foil in a magnetic field
 
@@ -858,7 +856,7 @@ For more, try *The Resourceful Physics Teacher* by Keith Gibbs, a book I think o
 
 **Why:** Everything is slightly magnetic. Aluminium is very weakly attracted (paramagnetic) and glass is very weakly repelled (diamagnetic). It only works because the field is stronger near the magnets than half way between them: in a perfectly even field, both would line up with it. You'll need still air and plenty of patience.
 
-**Idea from:** David Featonby, *What happens next...?*, no. 49. **See also:** Arthur R. Laufer, "The Orientation of Paramagnetic and Diamagnetic Rods in Magnetic Fields", *American Journal of Physics* 19, 275 (1951), and David P. Jackson, ["Dancing paperclips and the geometric influence on magnetization"](https://www.dickinson.edu/download/downloads/id/42/dancingpaperclip), *American Journal of Physics* (2006).
+**Idea from:** [@featonby2014, no. 49]. **See also:** [@laufer1951], [@jackson2006].
 
 ### The magnet that can't roll straight
 
@@ -870,7 +868,7 @@ For more, try *The Resourceful Physics Teacher* by Keith Gibbs, a book I think o
 
 **Why:** It's a compass needle on the move. The Earth's field is trying to turn its axis to point north–south, and as the axis turns, so does the direction it rolls in. Turn the magnet end for end, and ask which way it'll go now.
 
-**Idea from:** David Featonby, *What happens next...?*, no. 50. **See also:** D. T. Ivanov, "A Magnet Rolling in the Earth's Magnetic Field", *The Physics Teacher* 45, 522 (2007).
+**Idea from:** [@featonby2014, no. 50]. **See also:** [@ivanov2007].
 
 ### The paper clip that spins
 
@@ -882,7 +880,7 @@ For more, try *The Resourceful Physics Teacher* by Keith Gibbs, a book I think o
 
 **Why:** It looks as if the magnet is turning it, but look at the cotton. Thread is made of twisted fibres. When the magnet pulls harder the thread untwists a bit, and when the pull drops it winds itself up again.
 
-**Idea from:** David Featonby, *What happens next...?*, no. 58. **See also:** his "Paper clip mystery", *Physics Education* 50, 641 and 767 (2015).
+**Idea from:** [@featonby2014, no. 58]. **See also:** [@featonby2015].
 
 ### The slowest fall in physics
 
@@ -894,7 +892,7 @@ For more, try *The Resourceful Physics Teacher* by Keith Gibbs, a book I think o
 
 **Why:** The falling magnet makes currents in the copper, and they push back against it. The faster it falls, the harder they push, so it reaches a steady speed almost at once.
 
-**Idea from:** David Featonby, *What happens next...?*, no. 65. **See also:** [*Showing Physics* 16.7: Induction tubes](https://interactivetextbooks.tudelft.nl/showthephysics/demos/demo86/demo86.html), TU Delft.
+**Idea from:** [@featonby2014, no. 65]. **See also:** [@tu_16_7_induction_tubes].
 
 ### Switching on a very long circuit
 
@@ -906,7 +904,7 @@ For more, try *The Resourceful Physics Teacher* by Keith Gibbs, a book I think o
 
 **Why:** The wires are already full of electrons, and they all start to move at (almost) the same time, like the chain on a bike. The signal travels at close to the speed of light; most of the delay you can see is the filament warming up. Even right round the Earth it would take only about 0.13 s. That sounds quick, but companies that trade shares by computer spend millions to shave off less than a hundredth of that.
 
-**Idea from:** David Featonby, *What happens next...?*, no. 41. **See also:** Michael Lenz, ["The Cable to the Moon"](https://arxiv.org/abs/2501.03896) (2025), in which school students test a similar puzzle from the YouTube channel Veritasium.
+**Idea from:** [@featonby2014, no. 41]. **See also:** [@lenz2025, (in which school students test a similar puzzle from the YouTube channel Veritasium)].
 
 ## Seeing isn't believing
 
@@ -920,7 +918,7 @@ For more, try *The Resourceful Physics Teacher* by Keith Gibbs, a book I think o
 
 **Why:** The mirror has done exactly the same to all three. D, I, C and K just happen to look the same when they're flipped top to bottom. It's only a trick of shape, but it causes a surprising amount of confusion. Get students to find the longest word that works. It goes well with the "how does the mirror know?" posts that keep coming round ([IFLScience has an explanation](https://www.iflscience.com/how-can-a-mirror-see-an-object-that-is-hidden-by-a-piece-of-paper-68363)).
 
-**Idea from:** David Featonby, *What happens next...?*, no. 40. **See also:** Martin Gardner, "Physics Trick of the Month: A Mirror Paradox", *The Physics Teacher* 32, 404 (1994). CARBON DIOXIDE seen through a glass rod is [the same trick](https://resource-bank.nzip.org.nz/?p=358).
+**Idea from:** [@featonby2014, no. 40]. **See also:** [@gardner1994]; [@new_zealand_inst_mirror_writing_th, (the same trick with CARBON DIOXIDE)].
 
 ### The eclipse of Mars
 
@@ -932,7 +930,7 @@ For more, try *The Resourceful Physics Teacher* by Keith Gibbs, a book I think o
 
 **Why:** The part of your retina that was looking at red has got tired of it. When white light lands there, you see white with the red turned down, which is cyan. Nothing on the screen is that colour, so ask where it is.
 
-**Idea from:** David Featonby, *What happens next...?*, no. 51. **See also:** the Exploratorium's [Bird in the Cage](https://www.exploratorium.edu/snacks/bird-in-cage), and @sutton1938, demonstration L-61.
+**Idea from:** [@featonby2014, no. 51]. **See also:** [@exploratorium_bird_in_the_cage], and [@sutton1938, demonstration L-61].
 
 ### Vanishing test tubes
 
@@ -944,7 +942,7 @@ For more, try *The Resourceful Physics Teacher* by Keith Gibbs, a book I think o
 
 **Why:** You see glass because light bends and reflects at its surface. Baby oil bends light by almost exactly the same amount as Pyrex, so light goes straight through as if the glass weren't there. Wear goggles for the breaking, and count the pieces.
 
-**Idea from:** a classic lecture demonstration; see [UW Physics Lecture Demos 6A40.30: Broken Glass in Oil](https://phys-office.phys.washington.edu/lectdemo/catalog.aspx?area=6).
+**See also:** [@uw_demos6, 6A40.30: Broken Glass in Oil].
 
 ### The picture that drowns
 
@@ -956,7 +954,7 @@ For more, try *The Resourceful Physics Teacher* by Keith Gibbs, a book I think o
 
 **Why:** Light from the card has to cross the air gap in the bag to get into the water. From above, you're looking at that boundary at such a shallow angle that it acts as a mirror: total internal reflection. Change where you look from, and the picture comes back.
 
-**Idea from:** "The liquid of invisibility", in Adrian Allan, David Featonby and colleagues, [*The Science Behind Magic*](https://www.science-on-stage.eu/sites/sons-eu/files/material/the-science-behind-magic.pdf) (Science on Stage).
+**Idea from:** [@allan_magic].
 
 ## Bar tricks
 
@@ -972,7 +970,7 @@ There are more elsewhere in the book: *Wine glass and grape* (Circular Motion), 
 
 **Why:** The distance round is $\pi$ times the width, so a glass has to be more than three times as tall as it's wide to win. We're also bad at judging this, because we overestimate heights. A tube of three tennis balls gives the same result by a whisker, since $\pi$ is just bigger than 3.
 
-**Idea from:** [cs4fn: the glass challenge](https://www.cs4fn.org/mathemagic/glasschallenge.php), Queen Mary University of London.
+**Idea from:** [@queen_mary_unive_the_glass_challen].
 
 ### Swap the drinks
 
@@ -982,7 +980,7 @@ There are more elsewhere in the book: *Wine glass and grape* (Circular Motion), 
 
 **Why:** Whisky is about 5% less dense than water, so it floats up through the gap in a thin stream. A small gap is important, because it keeps the two from mixing. In class, use coloured warm water below and cold salty water on top.
 
-**Idea from:** a well-known pub trick; see the Chicago Section of the American Chemical Society's ["magic trick" version](https://chicagoacs.org/articles/207).
+**See also:** [@american_chemica_swapping_two_liqu].
 
 ### Get the water into the glass
 
@@ -992,7 +990,7 @@ There are more elsewhere in the book: *Wine glass and grape* (Circular Motion), 
 
 **Why:** Everyone will tell you that the flame uses up the oxygen and the water fills the gap. It doesn't work out: burning makes other gases to replace most of it. Watch the timing. The water comes in *after* the flame goes out, because that's when the hot air in the glass cools and shrinks. You may even see bubbles escape under the rim at the start.
 
-**Idea from:** a classic bar trick; see Douglas Main, ["5 Bar Tricks You Can Do With Science"](https://www.popsci.com/article/science/5-bar-tricks-you-can-do-science/), *Popular Science* (2014), and for the real explanation Héctor G. Riveros, ["Popular Explanations of Physical Phenomena"](https://files.eric.ed.gov/fulltext/EJ1052002.pdf), *European Journal of Physics Education* 3(2), 52 (2012).
+**See also:** [@main2014], [@riveros2012].
 
 ### Blow the ball into the bottle
 
@@ -1002,7 +1000,7 @@ There are more elsewhere in the book: *Wine glass and grape* (Circular Motion), 
 
 **Why:** The bottle isn't empty; it's full of air. Blow more in, and it has to come out again past the paper. To win, use a straw and blow gently on the ball alone.
 
-**Idea from:** a [practical maths and science example from NASA's PUMAS collection](https://pumas.jpl.nasa.gov/sites/default/files/examples/11_28_96_1.pdf) (1996).
+**Idea from:** [@pumas1996].
 
 ### Catch the fiver
 
@@ -1012,7 +1010,7 @@ There are more elsewhere in the book: *Wine glass and grape* (Circular Motion), 
 
 **Why:** Half a note is only about 6 cm long, and it falls that far in 0.11 s. Human reactions take about 0.2 s. For a second bet, drop a 50 cm rod and let them try to grab that. The way to win is not to grab where the rod is, but to drop your hands straight away and catch it near the floor, where it takes longer to arrive.
 
-**Idea from:** David Featonby and Rute Oliveira, [*Money Matters: Simple Science Experiments*](https://www.science-on-stage.eu/material/money-matters-simple-science-experiments) (Science on Stage), 2.1; the rod is from David Featonby, ["Fantastic feats"](https://scienceinschool.web.cern.ch/article/2017/fantastic-feats), *Science in School* 39 (2017).
+**Idea from:** [@featonby_money, 2.1]; [@featonby2017, (the rod)].
 
 ### Coins off the elbow
 
@@ -1022,7 +1020,7 @@ There are more elsewhere in the book: *Wine glass and grape* (Circular Motion), 
 
 **Why:** Things start falling slowly. In the first tenth of a second the coins drop only about 5 cm, and in that time your hand can swing all the way round to meet them.
 
-**Idea from:** David Featonby and Rute Oliveira, [*Money Matters: Simple Science Experiments*](https://www.science-on-stage.eu/material/money-matters-simple-science-experiments) (Science on Stage), 2.4.
+**Idea from:** [@featonby_money, 2.4].
 
 ### Drop the card in the hat
 
@@ -1032,7 +1030,7 @@ There are more elsewhere in the book: *Wine glass and grape* (Circular Motion), 
 
 **Why:** Edge first looks streamlined, but it's unstable. The slightest tilt makes the card act like a wing, and it glides away. Falling flat is slower but steady, because the air pushes evenly on it.
 
-**Idea from:** David Featonby, ["Further fantastic feats: falling and bouncing"](https://scienceinschool.org/?p=209515), *Science in School* 43 (2018).
+**Idea from:** [@featonby2018].
 
 ### Stand the cork on its end
 
@@ -1042,7 +1040,7 @@ There are more elsewhere in the book: *Wine glass and grape* (Circular Motion), 
 
 **Why:** One end hits first and bounces, which spins the cork and slams the other end down harder. That end bounces more, spins the cork back the other way, and stands it up. Use a real cork on a hard table, and practise in private.
 
-**Idea from:** David Featonby, ["Further fantastic feats: falling and bouncing"](https://scienceinschool.org/?p=209515), *Science in School* 43 (2018).
+**Idea from:** [@featonby2018].
 
 ### Blow the coin into the cup
 
@@ -1052,7 +1050,7 @@ There are more elsewhere in the book: *Wine glass and grape* (Circular Motion), 
 
 **Why:** The fast air above the coin is at a lower pressure than the still air trapped beneath it, and that's enough to lift it. For a 1 g aluminium coin you need air moving at about 7 m/s, which most people can manage. Heavier coins need the lungs of a trombonist.
 
-**Idea from:** David Featonby, ["Fantastic feats: magic with money"](https://scienceinschool.org/?p=223192), *Science in School* 47 (2019).
+**Idea from:** [@featonby2019].
 
 ### How many drops will fit on a penny?
 
@@ -1062,7 +1060,7 @@ There are more elsewhere in the book: *Wine glass and grape* (Circular Motion), 
 
 **Why:** Water molecules pull on each other, and the surface acts like a skin that holds in a great wobbling dome. If someone beats you, wipe the coin with a slightly soapy finger before their next turn, and it'll spill after a few drops.
 
-**Idea from:** David Featonby, ["Fantastic feats: magic with money"](https://scienceinschool.org/?p=223192), *Science in School* 47 (2019).
+**Idea from:** [@featonby2019].
 
 ### The coin and the broken cocktail stick
 
@@ -1072,7 +1070,7 @@ There are more elsewhere in the book: *Wine glass and grape* (Circular Motion), 
 
 **Why:** Dry wood drinks water along its fibres. They swell and straighten, just enough to widen the V. The Egyptians are often said to have split stone by the same method, with wooden wedges.
 
-**Idea from:** David Featonby and Rute Oliveira, [*Money Matters: Simple Science Experiments*](https://www.science-on-stage.eu/material/money-matters-simple-science-experiments) (Science on Stage), 7.4.
+**Idea from:** [@featonby_money, 7.4].
 
 ### Pick up the ice with a string
 
@@ -1082,7 +1080,7 @@ There are more elsewhere in the book: *Wine glass and grape* (Circular Motion), 
 
 **Why:** Salt melts the ice under the string, which sinks into a little puddle. Melting takes in heat, so the ice gets colder, and as the salt water runs off and is diluted, the puddle freezes again with the string inside it.
 
-**Idea from:** a well-known trick; see Science Buddies, ["Lift Ice Cubes with Chemistry"](https://www.sciencebuddies.org/stem-activities/lift-ice-cubes).
+**See also:** [@science_buddies_lift_ice_cubes_wit].
 
 ### Balance a dozen nails on one
 
@@ -1092,7 +1090,7 @@ There are more elsewhere in the book: *Wine glass and grape* (Circular Motion), 
 
 **Why:** It looks like a balancing act, but it's very stable. The ten nails lock each other in place and hang down on both sides, so the centre of mass is *below* the point that holds it up, and it swings back if you nudge it.
 
-**Idea from:** a classic puzzle; see [Michigan Tech Mind Trekkers: Nail Puzzle](https://mtu.edu/mindtrekkers/demonstrations/25/index.html).
+**See also:** [@michigan_tech_mi_nail_puzzle].
 
 ### The string that picks up a bottle
 
@@ -1102,7 +1100,7 @@ There are more elsewhere in the book: *Wine glass and grape* (Circular Motion), 
 
 **Why:** There's a small rubber ball hidden inside, just narrower than the neck when it's on its own. Upside down, the ball rolls into the neck beside the rope and jams. The harder you pull, the tighter it grips. Doorstops and climbing nuts work the same way.
 
-**Idea from:** a traditional magic trick; see [Trefl's instructions](https://www.trefl.com/lp/?p=9081).
+**See also:** [@trefl_magic_trick_instructions].
 
 ### Foam at the top
 
@@ -1112,7 +1110,7 @@ There are more elsewhere in the book: *Wine glass and grape* (Circular Motion), 
 
 **Why:** The tap sends a wave down the glass and into the drink. It makes tiny bubbles collapse and break into clouds of even tinier ones. Those have a huge surface for gas to escape into, so they swell, and rise in plumes that stir up yet more. It's a small version of what drives some volcanic eruptions. Glass can shatter, so do it with plastic bottles, outside, or just show the [team's slow-motion films](https://arxiv.org/abs/1310.3747).
 
-**Idea from:** Javier Rodríguez-Rodríguez, Almudena Casado-Chacón and Daniel Fuster, "Physics of beer tapping", *Physical Review Letters* 113, 214501 (2014).
+**Idea from:** [@rodriguez2014].
 
 ### Steal the fiver
 
@@ -1122,7 +1120,7 @@ There are more elsewhere in the book: *Wine glass and grape* (Circular Motion), 
 
 **Why:** Tugging the note drags the cap sideways while the heavy part stays put, so over it goes. The roll pushes gently and right down at the table, where it has hardly any turning effect, so the bottle slides instead of tipping. Make sure the cap is bone dry. For the brave, a very fast pull works too, for the same reason as *The tablecloth*.
 
-**Idea from:** David Featonby, ["Fantastic feats"](https://scienceinschool.web.cern.ch/article/2017/fantastic-feats), *Science in School* 39 (2017). **See also:** Eric Grundhauser, ["How to Achieve Greatness With 9 Classic Bar Tricks"](https://atlasobscura.com/articles/how-to-achieve-greatness-with-9-classic-bar-tricks), *Atlas Obscura* (2015).
+**Idea from:** [@featonby2017]. **See also:** [@grundhauser2015].
 
 ### Get the cork out
 
@@ -1132,7 +1130,7 @@ There are more elsewhere in the book: *Wine glass and grape* (Circular Motion), 
 
 **Why:** The cork went in because you could push on the end of it. Getting it out needs a push from the other end, and the cloth gives you one by wrapping round behind it. It also grips the cork while sliding easily over the glass. Inspect the bottle for cracks first, and don't yank.
 
-**Idea from:** a classic bar trick; see [Steve Spangler: Cork in a Wine Bottle Challenge](https://stevespangler.com/experiments/cork-wine-bottle/).
+**See also:** [@steve_cork_in_a_wine_bottle_challe].
 
 ### The useless second straw
 
@@ -1142,7 +1140,7 @@ There are more elsewhere in the book: *Wine glass and grape* (Circular Motion), 
 
 **Why:** You don't really suck a drink up. You lower the pressure in your mouth, and the atmosphere pushes the drink up the straw. With a second straw open to the room, air rushes in and the pressure in your mouth hardly drops. A straw with a pinhole in it above the drink is nearly as bad.
 
-**Idea from:** a well-known challenge; see [The Happy Scientist](https://www.thehappyscientist.com/node/1185) and the [FLEET Centre's "Two Straws"](https://archive.fleet.org.au/blog/two-straws/).
+**See also:** [@the_happy_scient_two_straws] and the [@fleet_centre_two_straws].
 
 ### Blow through a bottle
 
@@ -1152,7 +1150,7 @@ There are more elsewhere in the book: *Wine glass and grape* (Circular Motion), 
 
 **Why:** A narrow jet of air tends to cling to a gently curved surface, so it follows the bottle round and carries on at the back. This is the Coandă effect. At the sharp corner of a box the jet can't make the turn, and shoots off to the side. Tie back long hair, and keep the candle away from anything that burns.
 
-**Idea from:** a classic demonstration; see the [Japan Society of Mechanical Engineers](https://jsme-fed.org/experiment-e/2014_2/001.html), the [Naked Scientists' version with a box](https://www.thenakedscientists.com/comment/16750), and [University of Iowa 2C40.20](https://instructional-resources.physics.uiowa.edu/demos/2c4020-streamline-flow-blow-out-candle), which traces it to Martin Gardner.
+**See also:** [@japan_society_of_blowing_out_a_can], the [@the_naked_scient_blowing_out_a_can], and [@iowa_2c40_20, (which traces it to Martin Gardner)].
 
 ### Squash an egg
 
@@ -1162,7 +1160,7 @@ There are more elsewhere in the book: *Wine glass and grape* (Circular Motion), 
 
 **Why:** A shell is weak if you bend it but strong if you compress it. An even squeeze turns into compression all the way round the curve, just as in an arch or a dome. Press at one point, as you do on the edge of a bowl, and it cracks at once. So rings come off first, and no fingertips. Check the egg for hairline cracks, and put it in a sandwich bag anyway.
 
-**Idea from:** the Institute of Physics, [*Physics to Go*](https://spark.iop.org/sites/default/files/media/documents/Physics%20to%20go%20experiments.pdf) (2013), "One in the hand".
+**Idea from:** [@iop_physicstogo, "One in the hand"].
 
 ### A big coin through a small hole
 
@@ -1172,7 +1170,7 @@ There are more elsewhere in the book: *Wine glass and grape* (Circular Motion), 
 
 **Why:** The hole is only 20 mm wide, and the coin is 26 mm. But the *edge* of the hole is 64 mm long, and bending the paper lets you straighten that edge into a slit. The most you could ever get is half the circumference, 32 mm, and that's more than enough.
 
-**Idea from:** the Institute of Physics, [*Physics to Go*](https://spark.iop.org/sites/default/files/media/documents/Physics%20to%20go%20experiments.pdf) (2013), "Shrinking coin". **See also:** Tadashi Tokieda putting a [round coaster through a square hole](https://mymodernmet.com/tadashi-tokieda-math-illusion/).
+**Idea from:** [@iop_physicstogo, "Shrinking coin"]. **See also:** [@tokieda_coaster].
 
 ### The leg you can't lift
 
@@ -1182,7 +1180,7 @@ There are more elsewhere in the book: *Wine glass and grape* (Circular Motion), 
 
 **Why:** To stand on one leg you have to lean until your centre of mass is over that foot. You do it all day without noticing. The wall is in the way, so you can't lean, and if you lift the leg you topple. It's the sideways version of *You can't pick that up*.
 
-**Idea from:** the British Science Association's [Science Busking Demo Pack](https://www.worc.ac.uk/documents/CampusScience.pdf) (science made simple, 2010), no. 21.
+**Idea from:** [@sciencebusking2010, no. 21].
 
 ### A bottle hanging from a cocktail stick
 
@@ -1192,7 +1190,7 @@ There are more elsewhere in the book: *Wine glass and grape* (Circular Motion), 
 
 **Why:** On its own, the first stick would simply tip. The upright one props up its outer end, and locks sticks, string and bottle into a single rigid object. That object swings very slightly until its centre of mass is right underneath the edge of the table, and there it hangs, perfectly stable. Use a plastic bottle, with something soft underneath.
 
-**Idea from:** a trick that goes round the internet every few months; see [Ray Petelin's version for CBS Pittsburgh](https://www.cbsnews.com/pittsburgh/news/hey-ray-understanding-static-equilibrium).
+**See also:** [@petelin_cbs].
 
 ## Magic tricks
 
@@ -1208,7 +1206,7 @@ Do the trick twice. The first time, let them enjoy it. The second time, ask them
 
 **Why:** Released evenly, the ring drops straight off. Released on one side, it turns as it falls. When the tumbling ring meets the bottom of the chain it flicks the loop upwards, and the loop flips over the ring and catches it. The ring has to be a good deal heavier than the chain. It takes a few dozen goes to become reliable, and slow-motion video is a great help.
 
-**Idea from:** a traditional trick; see [MEL Science](https://melscience.com/BG-en/articles/ring-and-chain-magic-trick/) and [Futility Closet](https://www.futilitycloset.com/2018/09/08/magic-4).
+**See also:** [@mel_science_ring_and_chain_magic_t] and [@futility_closet_magic].
 
 ### The ring that climbs uphill
 
@@ -1218,7 +1216,7 @@ Do the trick twice. The first time, let them enjoy it. The second time, ask them
 
 **Why:** The ring isn't moving along the band at all. Friction holds it to one spot on the rubber, and that spot moves up as the stretched part shrinks and pulls more out of your hand. We see the ring move because it stands out, and miss the band moving because it all looks the same. It's a lovely way to start on frames of reference: ask what an ant standing on the band would say.
 
-**Idea from:** a traditional trick; see [One Ahead's instructions](https://www.oneahead.com/easy-kids-beginner-magic-trick-learn-free).
+**See also:** [@one_ahead_easy_magic_trick_for_beg].
 
 ### The coin that turns over
 
@@ -1228,7 +1226,7 @@ Do the trick twice. The first time, let them enjoy it. The second time, ask them
 
 **Why:** Your finger and thumb never let go at quite the same instant. One edge drops first, which sets the pair spinning, and they turn over together at a steady rate as they fall. They make half a turn in about 25 cm. So how far for a whole turn, with the 1p back on top? Nearly everyone says 50 cm. A whole turn needs twice the time, and falling for twice as long takes you *four* times as far, so it's a metre.
 
-**Idea from:** a note in *The Physics Teacher* (April 1980), reprinted in *A Potpourri of Physics Teaching Ideas*, ed. Donna A. Berry (AAPT, 1987); see [Michigan Tech's worksheet version](https://pages.mtu.edu/~raman/SilverI/MiTEP_ESI-2/Day_8_Energy_files/1.Gravitational%20Force%20and%20Acceleration%20Activity.pdf).
+**Idea from:** [@berry1987, (a note from April 1980)]; see [@michigan_technol_gravitational_for].
 
 ### The coin that goes through rubber
 
@@ -1238,7 +1236,7 @@ Do the trick twice. The first time, let them enjoy it. The second time, ask them
 
 **Why:** Stretched rubber gets thinner because its volume hardly changes, and thin enough you can't see it's there. The coin sits in a little pocket, held shut by the tension in the rubber and by friction. Pressing makes the pocket open, and the rubber snaps flat. A sheet of dental dam is best. Check for latex allergies.
 
-**Idea from:** Fanlong Meng, Masao Doi, Zhongcan Ouyang, Xiaoyu Zheng and Peter Palffy-Muhoray, ["The 'coin-through-the-rubber' trick: an elastically stabilized invagination"](https://arxiv.org/abs/1509.06232) (2015), which works out the theory.
+**Idea from:** [@meng2015, (which works out the theory)].
 
 ### Lift a bottle of rice with a pencil
 
@@ -1248,7 +1246,7 @@ Do the trick twice. The first time, let them enjoy it. The second time, ask them
 
 **Why:** Loose grains can shuffle out of the way. Tightly packed grains can't move past each other without spreading apart, and the walls of the bottle won't let them. So they jam, and press hard on the pencil and the plastic, and friction does the rest. Vacuum-packed coffee is as hard as a brick for the same reason, until you open it.
 
-**Idea from:** the University of the Highlands and Islands, ["Powerful pencil"](https://www.uhi.ac.uk/en/t4-media/one-web/university/stem/isf/activity-sheets/floating-pencil.pdf). It's descended from an old stage trick with a knife and a jar of rice.
+**Idea from:** [@university_of_th_powerful_pencil]. It's descended from an old stage trick with a knife and a jar of rice.
 
 ### The arrow that changes its mind
 
@@ -1258,7 +1256,7 @@ Do the trick twice. The first time, let them enjoy it. The second time, ask them
 
 **Why:** A glass of water is a fat lens that only bends light sideways. With the card further away than the focal point, light from the left of the arrow crosses over to the right before it reaches you. Now try an arrow pointing up. It takes no notice, because the glass isn't curved in that direction. Then hold the card right up against the glass, and the first arrow goes back to normal, only wider.
 
-**Idea from:** a popular trick; see [University of Minnesota 6A65.57](https://spademos.umn.edu/6A65.57) and the follow-up to Jo Hermans's article on it in [*Europhysics News* 47(2), 29 (2016)](https://www.europhysicsnews.org/articles/epn/pdf/2016/02/epn2016472p29.pdf).
+**See also:** [@university_of_mi_6a65_57] and [@dewaele2016].
 
 ### Pour water on a coin and it vanishes
 
@@ -1268,7 +1266,7 @@ Do the trick twice. The first time, let them enjoy it. The second time, ask them
 
 **Why:** There's a thin layer of air between coin and glass. Light from the coin that gets up into the water is bent towards the vertical, so it meets the side of the glass at a glancing angle. Most of it is totally internally reflected, and what does get out is heading steeply upwards, not towards your audience. Now put a few drops of water under the glass. That gets rid of the air, and the coin comes back.
 
-**Idea from:** a traditional trick; see the Australian National University's [Coin Illusion Science Magic](https://science.anu.edu.au/coin-illusion-science-magic).
+**See also:** [@australian_natio_coin_illusion_sci].
 
 ### The obedient straw
 
@@ -1278,7 +1276,7 @@ Do the trick twice. The first time, let them enjoy it. The second time, ask them
 
 **Why:** Rubbing charges the straw. Your finger is a conductor, so charge moves in it until the near side has the opposite sign, and the two attract. The straw is so light and so well balanced that this tiny force is enough. Paper straws are no good, and neither is a humid day. Bring up a second rubbed straw instead of your finger, and the first one runs away.
 
-**Idea from:** a standard electrostatics demonstration. **See also:** the Royal Institution's [Static magic](https://www.rigb.org/sites/default/files/attachments/staticmagic_infosheet2_1_1.pdf), for more tricks with straws and balloons.
+**See also:** [@royal_institutio_static_magic, (for more tricks with straws and balloons)].
 
 ### The pendulum that comes out of its plane
 
@@ -1288,4 +1286,4 @@ Do the trick twice. The first time, let them enjoy it. The second time, ask them
 
 **Why:** The eye takes slightly longer to respond to a dim image than to a bright one. So the covered eye sees the coin where it was a few milliseconds ago, a bit behind where the other eye sees it. Your brain gets two different positions, and does what it always does with those: it turns the difference into depth. The faster the coin is going, the bigger the effect, so it's greatest in the middle of the swing and disappears at the ends. That makes an ellipse. It's called the Pulfrich effect. Remind them never to look at the Sun through a lens like this.
 
-**Idea from:** the Institute of Physics, [*Physics to Go*](https://spark.iop.org/sites/default/files/media/documents/Physics%20to%20go%20experiments.pdf) (2013), "The swing thing".
+**Idea from:** [@iop_physicstogo, "The swing thing"].

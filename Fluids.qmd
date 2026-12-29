@@ -3,6 +3,65 @@ title: "Fluids"
 format: html
 ---
 
+::: {.content-visible when-profile="plain"}
+## The ideas in plain words
+
+A fluid is anything that flows, so that means gases as well as liquids. Most of this chapter comes from one fact: fluids push on everything they touch, in every direction.
+
+### Pressure is force shared out
+
+Push a drawing pin into a board. Your thumb and the board feel the same force, but the point goes in and the flat end doesn't hurt you. The difference is the area. **Pressure** is the force on each square metre, and squeezing the same force onto a tiny area makes it enormous.
+
+It works the other way too. Snowshoes and tractor tyres spread the load so that you don't sink.
+
+### Pressure gets bigger as you go deeper
+
+Water has weight. If you dive to the bottom of a pool, all the water above you is pressing down, and the deeper you go the more there is. Every 10 m of water adds about as much pressure as the whole atmosphere.
+
+Only the *depth* matters. The pressure 2 m down in a narrow pipe is the same as 2 m down in a lake. And at any point the pressure pushes equally in all directions, sideways and upwards as well as down. That's why your ears hurt whichever way you turn your head.
+
+### We live at the bottom of an ocean of air
+
+Air has weight too, and there's a lot of it above us. At sea level it presses with about 100,000 N on every square metre. On the palm of your hand that's about 1,000 N, like having a large adult stand on it. You don't notice, because the air pushes just as hard on the back of your hand, and the fluids inside you push back as well.
+
+Most "suction" is really this pressure at work. When you drink through a straw, you lower the pressure in your mouth and the air outside pushes the drink up. Nothing gets pulled.
+
+### Why things float
+
+Put a ball under water. The bottom of it is deeper than the top, so the water pushes up on the bottom harder than it pushes down on the top. The difference is **upthrust**. Archimedes found a neat way to work it out: the upthrust equals the weight of the water that's been pushed aside.
+
+If the upthrust can match the weight, the thing floats. A steel ship floats because it's mostly full of air. It pushes aside a huge volume of water before it has gone very deep. Roll the same steel into a solid lump and it can't push aside enough, so it sinks. The simple rule is that things less dense than the fluid float in it.
+
+### Moving fluids
+
+When water flows from a wide pipe into a narrow one, it has to speed up, because the same amount must get through each second. To speed up, it needs a push from behind, so the pressure must be higher in the wide part and lower in the narrow part. That's **Bernoulli's effect**: along a smooth flow, where a fluid has sped up, the pressure has dropped.
+
+Be careful with this one. It's often used to explain things where it doesn't quite apply. For a ball or a wing, it's usually safer to say that the air is turned one way, so the object is pushed the other way.
+
+### Skin on the water
+
+Molecules in a liquid attract each other. The ones at the surface have no neighbours above, so they're pulled together, and the surface behaves a bit like a stretched skin. That's **surface tension**. It pulls drops into balls and lets a pond skater stand on water. Detergent weakens it.
+
+### Where students go wrong
+
+-   **"Heavy things sink."** A ferry floats and a grain of sand sinks. Compare densities, not weights.
+-   **"Air doesn't weigh anything."** The air in a classroom has a mass of a couple of hundred kilograms.
+-   **"A vacuum sucks."** It can't pull. The higher pressure outside does the pushing.
+-   **"There's no upthrust on something that sinks."** There is, but it isn't enough. That's why stones feel lighter under water.
+
+### If they ask
+
+**"Why doesn't the atmosphere crush us?"** The pressure inside our bodies is the same as outside, so it balances.
+
+**"How do planes fly?"** The wings push air downwards, so the air pushes the wings upwards. The popular story that air has to "catch up" over the longer top surface is wrong: it doesn't, and in fact it gets there first.
+
+### Demos to start with
+
+[*Water held up by a handkerchief*][Water held up by a handkerchief], [*The water can paradox*][The water can paradox] and [*Is there upthrust on the bottom of the beaker?*][Is there upthrust on the bottom of the beaker?].
+
+[*AI has been used to help make this a readable and sensible summary for non-specialists.*]{.plain-terms-note}
+:::
+
 ## Basic Theory
 
 ### What is a Fluid?
@@ -87,11 +146,13 @@ Imagine a line of unit length drawn on the surface of the liquid. The molecules 
 
 The pressure inside a drop or a curved liquid surface of radius $R$ is greater than outside by $2\gamma/R$.
 
-**Theory section by** Joe Rowing. For a fuller treatment, see Paul Peter Urone and Roger Hinrichs, [*College Physics 2e*](https://openstax.org/details/books/college-physics-2e) (OpenStax, 2022), chapters 11 and 12.
+For a fuller treatment, see Paul Peter Urone and Roger Hinrichs, [*College Physics 2e*](https://openstax.org/details/books/college-physics-2e) (OpenStax, 2022), chapters 11 and 12.
 
 ## Stories to enrich
 
 ### Archimedes and the Golden Crown
+
+![Archimedes in his bath. *Unknown artist, public domain.*](images/stories/archimedes-bath.jpg){.story-picture width="45%" margin-width="90%"}
 
 The story goes that King Hiero II of Syracuse asked Archimedes to find out whether his new crown was pure gold without damaging it. Getting into a full bath, Archimedes noticed the water spilling over and realised that he could find the volume of the crown by the water it displaced, and so its density. He's supposed to have run naked through the streets shouting "Eureka!" The story comes from Vitruvius, two centuries later, and Galileo pointed out that the method wouldn't have been accurate enough. He suggested Archimedes probably weighed the crown in water instead, balancing it against pure gold: if the crown had silver in it, it would have a bigger volume, feel more upthrust and the balance would tip.
 
@@ -101,9 +162,13 @@ The story goes that King Hiero II of Syracuse asked Archimedes to find out wheth
 
 In 1643 Evangelista Torricelli filled a glass tube with mercury, turned it upside down into a dish of mercury, and watched the level fall to about 76 cm, leaving an empty space at the top. He argued that the weight of the air pressing on the dish was holding the column up, and noticed that the height changed slightly from day to day as the weather changed. He'd invented the barometer, and shown that a vacuum could exist, which many philosophers thought impossible. Mercury was the key: it's so dense that the tube only needs to be about a metre long. A water barometer would need a tube over 10 m tall.
 
+![An early barometer in Torricelli's *Lezioni accademiche*. *Library of Congress, public domain.*](images/stories/torricelli-barometer.jpg){.story-picture .in-text fig-align="center" width="37%"}
+
 *Sources:* [@mactutor_torricelli]
 
 ### Pascal and the Power of Pressure
+
+![Florin Périer reading the barometer near the top of the Puy de Dôme. *Yan' Dargent, Library of Congress, public domain.*](images/stories/puy-de-dome.jpg){.story-picture width="45%"}
 
 Blaise Pascal showed that pressure applied to a fluid in a closed container is passed on equally to every part of it. In 1648 he persuaded his brother-in-law to carry a barometer up the Puy de Dôme, a mountain in central France, and found that the mercury level dropped by about 8 cm at the top, showing that air pressure is caused by the weight of the air above. There's also a famous story that he burst a strong wooden barrel by fitting a 10 m tall thin tube into its lid and filling it with water: only a few cupfuls, but the depth gave a huge pressure. It's a great one to calculate.
 
@@ -113,9 +178,13 @@ Blaise Pascal showed that pressure applied to a fluid in a closed container is p
 
 In 1738 Daniel Bernoulli published *Hydrodynamica*, in which he showed that where a fluid speeds up, its pressure drops. It's part of the explanation of why a wing gives lift: the air flows faster over the curved top surface, so the pressure there is lower. (Beware the popular explanation that the air over the top has to "catch up" with the air underneath: it doesn't, and in fact it arrives at the back edge first. A full account of lift also needs Newton's third law: the wing pushes air downwards, and the air pushes the wing up.)
 
+![An illustration from the first page of Bernoulli's *Hydrodynamica*, 1738. *Unknown artist, public domain.*](images/stories/hydrodynamica.jpg){.story-picture .in-text fig-align="center" width="60%"}
+
 *Sources:* [@nasa_bernoulli_newton; @nasa_equaltransit]
 
 ### The Sinking of the Vasa
+
+![The stern of the *Vasa*, raised in 1961 and now in her own museum in Stockholm. *Jules Verne Times Two, CC BY-SA 4.0.*](images/stories/vasa.jpg){.story-picture width="45%" margin-width="81%"}
 
 On 10 August 1628 the Swedish warship *Vasa*, the most powerful warship of her day, set off on her maiden voyage from Stockholm. She sailed about 1300 m, heeled over in a gust of wind, and sank, in full view of the crowds on the shore. Her centre of mass was far too high, with two decks of heavy guns, and she had too little ballast low down. When she heeled over she couldn't right herself, and water poured in through the open gunports. She was raised in 1961 and is now in a museum in Stockholm. A test before launch, with 30 men running from side to side across the deck, had nearly tipped her over, but nobody dared tell the king.
 
@@ -125,9 +194,13 @@ On 10 August 1628 the Swedish warship *Vasa*, the most powerful warship of her d
 
 Honey flows much more slowly than water because it's much more viscous: there's more internal friction between its layers. In the *Principia* (1687) Newton suggested that the force needed to slide one layer of a fluid over another is proportional to how fast they slide. Fluids that behave like that are still called Newtonian. Plenty don't: ketchup gets runnier when you shake it, and cornflour in water gets solid when you hit it.
 
+![Fresh honeycomb, in no hurry to drip. *Vraj Acharya, CC BY-SA 4.0.*](images/stories/honeycomb.jpg){.story-picture .in-text fig-align="center" width="41%"}
+
 *Sources:* [@newton1687]
 
 ### The Leidenfrost Effect
+
+![A drop of water held off a hot surface by its own steam. *Dirk8B, CC BY-SA 4.0.*](images/stories/leidenfrost.jpg){.story-picture width="45%" margin-width="54%"}
 
 Drip water onto a very hot pan and the drops skate around for a surprisingly long time instead of boiling away instantly. That's the Leidenfrost effect, described by the German doctor Johann Gottlob Leidenfrost in 1756. The bottom of the drop boils instantly, and the drop floats on a thin layer of steam, which insulates it from the pan. So, oddly, the drop lasts much longer on a very hot pan than on a merely hot one.
 
@@ -135,11 +208,15 @@ Drip water onto a very hot pan and the drops skate around for a surprisingly lon
 
 ### The Dam That Spoke Pressure
 
+![The Hoover Dam, curved so that the water pushes it into the canyon walls. *Mario Roberto Durán Ortiz, CC BY-SA 4.0.*](images/stories/hoover-dam.jpg){.story-picture width="45%" margin-width="62%"}
+
 The Hoover Dam, finished in 1936, holds back Lake Mead, about 180 m deep when it's full (it has been a lot lower in recent years). It's about 200 m thick at the bottom and only 14 m thick at the top, because the pressure of the water depends only on its depth. Students are often surprised that it doesn't matter how much water there is behind a dam, or how far back the lake stretches: only how deep it is.
 
 *Sources:* [@usbr_hoover]
 
 ### The Curious Case of Blood Flow
+
+![A red blood cell, a platelet and a white blood cell (false colour). *National Cancer Institute at Frederick, public domain.*](images/stories/blood-cells.jpg){.story-picture width="45%" margin-width="57%"}
 
 In the 1830s and 1840s the French doctor Jean Poiseuille, interested in blood flow, measured how fast liquids flow through narrow glass tubes. He found that the flow rate is proportional to the fourth power of the radius: halve the radius of a tube and the flow drops to a sixteenth. That's why a slight narrowing of an artery has such a big effect on blood flow, and why it puts up blood pressure.
 
@@ -148,6 +225,8 @@ In the 1830s and 1840s the French doctor Jean Poiseuille, interested in blood fl
 ### Liquid Mirrors and Spinning Buckets
 
 Spin a bucket of water on a turntable and the surface curves into a paraboloid. Each bit of water needs a centripetal force, provided by the slope of the surface, and the further out it is the more it needs, so the surface gets steeper towards the edge. Astronomers have made telescope mirrors by spinning a dish of mercury: it forms a perfect paraboloid with no grinding or polishing. The Large Zenith Telescope in Canada had a liquid mercury mirror 6 m across.
+
+![A NASA telescope with a spinning mirror of liquid mercury. *NASA Orbital Debris Program Office, public domain.*](images/stories/liquid-mirror.jpg){.story-picture .in-text fig-align="center" width="43%"}
 
 *Sources:* [@brock_waves]
 
@@ -162,7 +241,7 @@ Water no longer wets the waxed wires, so instead of creeping along them and thro
 **Safety:** melt the wax in a beaker standing in hot water, never directly over a flame.
 
 
-**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
+**Adapted from:** [@gibbs1999].
 
 ::::::: {.callout-note collapse="true"}
 ## Practical Info:
@@ -219,7 +298,7 @@ Put a few drops of water on a glass block and press a second block on top, sprea
 ::::
 :::
 
-**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
+**Adapted from:** [@gibbs1999].
 
 ### Detergent opens a hole in a water film
 
@@ -228,7 +307,7 @@ Pour a thin layer of coloured water, about a millimetre deep, into a flat white 
 Detergent lowers the surface tension of the water where it lands. The cleaner water all round, with its higher surface tension, pulls the surface outwards, and in such a thin layer it drags the water with it. A drop of meths does the same. On a visualiser this is very striking.
 
 
-**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
+**Adapted from:** [@gibbs1999].
 
 ::::::: {.callout-note collapse="true"}
 ## Practical Info:
@@ -268,7 +347,7 @@ KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star
 A lot of bubble and soap-film work is much easier with a solution that makes films strong and long-lived. A good mix lets you blow bubbles more than 30 cm across, and make square films on a frame of four drinking straws threaded on string that can be set wobbling slowly enough to watch the oscillation. The recipe below gives a solution like that. Make it up the day before; it improves if left to stand overnight.
 
 
-**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
+**Adapted from:** [@gibbs1999].
 
 ::::::: {.callout-note collapse="true"}
 ## Practical Info:
@@ -361,13 +440,13 @@ KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star
 ::::::
 :::::::
 
-**Idea from:** David Featonby, [*What happens next...?*](https://www.fisme.science.uu.nl/woudschotennatuurkunde/verslagen/Vrsl2014/werkgroepen/wg_20/wnd_2014_verslag_wg%2020%20verslag%20Featonby.pdf), no. 36. **See also:** Billy Tolar, "Surface Tension", *The Physics Teacher* 26, 586 (1988); *Physics Ideas and Experiments*, compiled by Randal Henly (ASE, 2006), a collection of notes from *School Science Review* (note by Alan Ward).
+**Idea from:** [@featonby2014, no. 36]. **See also:** [@tolar1988]; [@henly2006, note by Alan Ward].
 
 ### Simulated water drops
 
 You can model the shape of a water drop by fixing a thin rubber sheet to a ring clamp (about 10 cm across) and filling it with water. The rubber stretches into the shape of a hanging drop.
 
-**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
+**Adapted from:** [@gibbs1999].
 
 ### A soap film on a turntable
 
@@ -376,7 +455,7 @@ Draw a soap film across the top of a crystallising dish (a strong bubble mix hel
 The colours come from light reflected from the front and back surfaces of the film interfering, so each colour band marks a particular film thickness. Spinning flings the liquid outwards, so you can watch the thickness pattern change.
 
 
-**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
+**Adapted from:** [@gibbs1999].
 
 ::::::: {.callout-note collapse="true"}
 ## Practical Info:
@@ -421,7 +500,7 @@ Soap bubbles are useful all over school physics: for surface tension, for modell
 
 You can get an upper limit on the size of a soap molecule from the fact that a soap film goes black just before it breaks. The light reflected from the front surface is flipped by half a wavelength and the light from the back isn't, so when the film is much thinner than a wavelength of light the two reflections cancel and the film looks black. So the film, and the molecules in it, must be much thinner than about 100 nm.
 
-**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
+**Adapted from:** [@gibbs1999].
 
 ::::::: {.callout-note collapse="true"}
 ## Practical Info:
@@ -455,6 +534,8 @@ KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star
 :::::::
 
 ### Floating a steel needle
+
+![A pond skater rests on the surface in the same way. *Tim McCormack, CC BY-SA 3.0.*](images/stories/pond-skater.jpg){.story-picture width="45%" margin-width="94%"}
 
 Steel is about eight times denser than water, but a dry needle can still float. Lay it on a small square of tissue or filter paper and lower both gently onto clean water in a beaker. The paper soaks and sinks, leaving the needle resting on the surface, sitting in a little dimple. Touch the water with a drop of washing-up liquid and the needle sinks at once. A razor blade or a paper clip can be floated the same way.
 
@@ -509,7 +590,7 @@ KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star
 ::::::
 :::::::
 
-**Idea from:** a classic lecture demonstration; see [UW Physics Lecture Demos 2A10.20: Floating Metals](https://phys-office.phys.washington.edu/lectdemo/catalog.aspx?area=2).
+**See also:** [@uw_demos2, 2A10.20: Floating Metals].
 
 ### A coin on a card over a full glass
 
@@ -518,7 +599,7 @@ Fill a glass right to the brim, slide a plastic card across the top so that it s
 The card is held down onto the water surface by surface tension (and the water's adhesion to the plastic), which can supply a surprisingly large force round the wet edge of the contact. Ask students how far out they can put the coin before the card goes, and whether it works with a half-full glass.
 
 
-**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
+**Adapted from:** [@gibbs1999].
 
 ::::::: {.callout-note collapse="true"}
 ## Practical Info:
@@ -562,7 +643,7 @@ Push the centre of a clean cotton handkerchief down into an empty glass and pour
 Water fills each tiny gap in the stretched cloth with a little curved film, and surface tension in those films stops air getting in. With no air getting in, the air pressure outside holds the water up. Tilt the glass too far, or poke the cloth, and the seal breaks.
 
 
-**Idea from:** a classic party trick; see [Steve Spangler: anti-gravity water](https://stevespangler.com/experiments/anti-gravity-water/).
+**See also:** [@steve_anti_gravity_water].
 
 ::::::: {.callout-note collapse="true"}
 ## Practical Info:
@@ -628,7 +709,7 @@ It links nicely to the lungs, where a surfactant lowers the surface tension in t
 :::
 
 
-**Idea from:** C. V. Boys, *Soap Bubbles* (1890; Dover reprint, 1959); see also @sutton1938, demonstration M-239, and [Harvard Natural Sciences Lecture Demonstrations: "Double Bubble"](https://sciencedemonstrations.fas.harvard.edu/presentations/double-bubble).
+**Idea from:** [@boys1890]; see also [@sutton1938, demonstration M-239], and [@harvard_double_bubble].
 
 ::::::: {.callout-note collapse="true"}
 ## Practical Info:
@@ -744,7 +825,7 @@ Three-quarters fill a small clear plastic bottle with water and screw the top on
 While the bottle is in flight, water, air and bottle are all falling together, so there is no pressure difference in the water to push the air upwards. With buoyancy switched off, surface tension takes over and pulls the air into the shape with the least surface area for its volume, a sphere. Slow-motion video makes it much easier to see. (Keith Gibbs credits this idea to Randel.)
 
 
-**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
+**Adapted from:** [@gibbs1999].
 
 ::: {.content-visible when-profile="plain"}
 :::: {.callout-tip .plain-terms collapse="true" icon="false"}
@@ -791,7 +872,7 @@ While the bottle is in flight, water, air and bottle are all falling together, s
 Get a student to fill a glass to the brim with water. Then show that you can add quite a lot more water, or lead shot, before it overflows: the surface bulges up above the rim, held in by surface tension.
 
 
-**Idea from:** Ed van den Berg, *Two Hundred "Two Minute" Physics Demonstrations and Visualizations with Common Objects* (2025), §7.9 "Cohesion".
+**Idea from:** [@vandenberg2025, §7.9 "Cohesion"].
 
 ::::::: {.callout-note collapse="true"}
 ## Practical Info:
@@ -833,7 +914,7 @@ Make a soap film on a wire loop (a strong bubble mix helps). Touch it with a dry
 A dry finger draws water out of the film where it touches, making a weak spot that tears. A wet finger lets the film meet it smoothly, so there's no weak spot.
 
 
-**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
+**Adapted from:** [@gibbs1999].
 
 ::::::: {.callout-note collapse="true"}
 ## Practical Info:
@@ -875,7 +956,7 @@ Fill a tall measuring cylinder with glycerol and gently float a thin layer of in
 The ink can be carefully pipetted off afterwards, so the glycerol can be reused.
 
 
-**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
+**Adapted from:** [@gibbs1999].
 
 ::::::: {.callout-note collapse="true"}
 ## Practical Info:
@@ -918,12 +999,14 @@ KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star
 
 Link the viscosity of air to the way heavy rain falls faster than drizzle, the way dust hangs in the air after building work, and the way fallout from Chernobyl spread across Europe. Heavy rain hurts more, because the drops are bigger and also fall faster. Using Stokes' law for small particles, $6\pi\eta r v = mg = \tfrac{4}{3}\pi r^3\rho g$, students can work out the terminal velocity of particles of different sizes. Polystyrene beads in water show it too.
 
-**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
+**Adapted from:** [@gibbs1999].
 
 
 ### Falling through treacle: Stokes' law
 
 Drop small ball bearings through a tall cylinder of glycerol (or golden syrup) and time them between two marks well below the surface: they fall slowly and steadily at their terminal velocity. Different-sized balls give a good test of how drag depends on radius. Bubbles rising through syrup, glycerol or a bottle of fizzy drink show the same thing upside down.
+
+![The forces on a ball falling at its terminal velocity.](images/stokes-ball.png){fig-align="center" width="61%" fig-alt="A ball in a cylinder of glycerol with drag and upthrust upwards and weight downwards, between two timing marks."}
 
 **Theory:** at terminal velocity $v$, the viscous drag on a sphere of radius $r$ in a fluid of viscosity $\eta$ balances its weight minus the upthrust: $$mg - U = 6\pi\eta r v$$
 
@@ -976,7 +1059,7 @@ KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star
 ::::::
 :::::::
 
-**Idea from:** a classic lecture demonstration; see [Caltech Physics Demonstration Archive 10208: Syrup Marbles](https://physicsdemos.caltech.edu).
+**See also:** [@caltech_demos, 10208: Syrup Marbles].
 
 ### Comparing runny and thick liquids
 
@@ -985,7 +1068,7 @@ Time how long equal volumes of different liquids take to drain through identical
 A nice challenge from the history of timekeeping: could you make a clock from a tin of golden syrup with a hole in the bottom?
 
 
-**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
+**Adapted from:** [@gibbs1999].
 
 ::::::: {.callout-note collapse="true"}
 ## Practical Info:
@@ -1053,7 +1136,7 @@ Balance a table tennis ball or polystyrene ball on a vertical jet of air from a 
 :::
 
 
-**Idea from:** a classic lecture demonstration; see [UT Austin Lecture Demos 2C20.30: Floating Ball](https://lecturedemos.ph.utexas.edu/demo/101).
+**See also:** [@austin_2c20_30_floating_ball].
 
 ::::::: {.callout-note collapse="true"}
 ## Practical Info:
@@ -1096,9 +1179,128 @@ KS5: {{< fa star >}}
 
 ### The physics of the frisbee
 
-Throw a frisbee and talk about why it flies: it's a spinning wing.
+Go outside with a frisbee and some coins and tape. Throw it four ways, and get a prediction before each one:
 
-**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
+-   normally, with plenty of spin
+-   with as little spin as you can manage
+-   upside down
+-   with coins taped evenly round the rim, and then with the same coins taped in the middle
+
+The one without spin tumbles almost at once. The coins add the same weight each time, but at the rim they make the disc steadier, and in the middle they mostly just make it heavier.
+
+**Theory:** A frisbee needs two things, lift and spin. It flies with its front edge tilted up slightly, so it pushes air downwards and the air pushes it up. The lift grows with the square of the speed: $$L = \tfrac{1}{2}\rho v^2 A C_L,$$ where $A$ is the area of the disc and $C_L$ depends on the tilt.
+
+The trouble is that the lift doesn't act exactly through the centre, so there's a torque trying to flip the disc over. Without spin, that's what happens. With spin, the disc has angular momentum, and the same torque only makes its axis drift slowly round, as with a gyroscope. That drift is why a throw curves off to one side as it slows down. Mass at the rim gives a bigger moment of inertia, so more angular momentum for the same spin, and a slower drift.
+
+::: {.content-visible when-profile="plain"}
+:::: {.callout-tip .plain-terms collapse="true" icon="false"}
+## In plain terms
+
+**The idea.** The disc is a wing, so moving air holds it up. The push of the air isn't quite central and would tip it over, but spinning keeps it level, just as it keeps a top upright.
+
+**Watch out for.** Students think the spin makes the lift. Spin keeps it flat. The lift comes from moving forwards through the air.
+
+**Teaching it.** Do the throw without spin first. It's a hopeless failure, and it makes everyone ask what the spin was for.
+
+**Some numbers.** A 175 g disc, 27 cm across, weighs 1.7 N. At 14 m/s it needs a lift coefficient of only about 0.25 to hold itself up. At half the speed it would need four times that, which is why it sinks at the end.
+
+[*AI has been used to help make this a readable and sensible summary for non-specialists.*]{.plain-terms-note}
+::::
+:::
+
+**Safety:** Tape the coins down well, and don't throw a loaded frisbee towards anyone.
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Frisbee
+-   Coins and tape
+-   Open space
+-   Phone for slow-motion video (optional)
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS4: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+:::
+::::::
+:::::::
+
+**See also:** [@sciam_frisbee]. **See also:** [@pozderac2016, (for the full theory)].
+
+### A toy that throws rings of air
+
+Toy air launchers fire an invisible lump of air right across a room. The home-made version is a bucket with a round hole about 10 cm across cut in the bottom, and a piece of shower curtain or a cut balloon stretched tight over the open end. Tap the sheet sharply and aim at a tower of paper cups, or somebody's fringe.
+
+![A tap pushes out a rolling ring of air.](images/vortex-launcher.png){fig-align="center" width="80%" fig-alt="A bucket with a stretched sheet across one end and a hole in the other. A tap on the sheet sends out a ring of rolling air towards a candle flame."}
+
+Notice the delay. The thud arrives at once and the puff turns up a second or so later. Then fill the bucket with stage fog and fire again, and you can see what it is: a ring, rolling along like a doughnut turning itself inside out.
+
+Ask what a square hole will do. The ring comes out square, but it won't stay that way: it wobbles as it goes.
+
+**Theory:** Air rushing through the hole is held back at the edge, so it curls round into a ring. In the middle of the ring all the air moves forwards, and round the outside it moves backwards, so the ring rolls through the air around it with very little drag. That's why it travels for metres when an ordinary puff would be gone in one. The ring carries its own air along with it. It isn't a sound wave, and it's far slower than one.
+
+::: {.content-visible when-profile="plain"}
+:::: {.callout-tip .plain-terms collapse="true" icon="false"}
+## In plain terms
+
+**The idea.** The tap makes a spinning ring of air. Because it's rolling, it slips through the still air instead of being stopped by it, and it carries the air inside it across the room.
+
+**Watch out for.** Students think they've been hit by a sound wave. Sound would get there almost at once. The puff takes a second or more.
+
+**Teaching it.** Fire it without the fog first and get students to say what they think is crossing the room. Then show them.
+
+**Some numbers.** If the puff takes 1.5 s to cross 5 m, it's moving at about 3 m/s. Sound does the same trip in 0.015 s.
+
+[*AI has been used to help make this a readable and sensible summary for non-specialists.*]{.plain-terms-note}
+::::
+:::
+
+**Safety:** Stage fog can set off smoke alarms and can bother people with asthma, so check first and use very little. Don't fire close to anyone's ears or eyes.
+
+::::::: {.callout-note collapse="true"}
+## Practical Info:
+
+:::::: columns
+::: {.column width="45%"}
+**Equipment**
+
+-   Toy air launcher, or a bucket, a shower curtain and strong elastic
+-   Paper cups
+-   Stage fog machine (optional)
+-   Stopwatch or phone
+:::
+
+::: {.column width="10%"}
+<!-- empty column to create gap -->
+:::
+
+::: {.column width="45%"}
+**Age range / Keystage**
+
+KS3: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS4: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
+
+KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}}
+:::
+::::::
+:::::::
+
+**Idea from:** [@huggins2011]. **See also:** [@purdue_2c_14_vortex_generator].
 
 ### A jar of slow snow
 
@@ -1107,7 +1309,7 @@ Put a spoonful of small polystyrene beads, or other light particles only slightl
 Each bead quickly reaches its terminal velocity, which is small because its weight is only just bigger than the upthrust and the drag in water is large. Larger beads fall faster, which students can measure. It makes a good seasonal demonstration and a gentle introduction to Stokes' law.
 
 
-**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
+**Adapted from:** [@gibbs1999].
 
 ::::::: {.callout-note collapse="true"}
 ## Practical Info:
@@ -1149,7 +1351,7 @@ Hold a plastic 30 cm ruler horizontally by one long edge and flick it away so th
 A spinning object moving through air drags air round with it, so the flow is faster on one side than the other, and the air is deflected. The reaction on the object pushes it sideways (the Magnus effect). The same physics explains topspin and backspin in table tennis.
 
 
-**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
+**Adapted from:** [@gibbs1999].
 
 ::::::: {.callout-note collapse="true"}
 ## Practical Info:
@@ -1223,7 +1425,7 @@ KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star
 ::::::
 :::::::
 
-**Idea from:** a classic lecture demonstration; see [UT Austin Lecture Demos 2C20.35: Ball and Funnel](https://lecturedemos.ph.utexas.edu/demo/102).
+**See also:** [@austin_2c20_35_ball_and_funnel].
 
 ### Throwing a curve ball from a tube
 
@@ -1250,7 +1452,7 @@ As the spinning ball moves through the air, it carries air round with it on one 
 :::
 
 
-**Idea from:** the curve-ball launcher (PIRA 2C20.60); George Barnes, "Demonstration Curved Trajectories of a Spinning Ball", *The Physics Teacher* 19, 403 (1981); V. Timková, "How Magnus Bends the Flying Ball – Experimenting and Modeling", *The Physics Teacher* 55, 112 (2017).
+**Idea from:** the curve-ball launcher (PIRA 2C20.60); [@barnes1981]; [@timkova2017].
 
 ::::::: {.callout-note collapse="true"}
 ## Practical Info:
@@ -1287,6 +1489,8 @@ KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star
 
 Push a drawing pin through the centre of a small square of card and put the point of the pin into the hole of a cotton reel, so the card is held loosely against the end of the reel. Blow hard through the other end of the reel, and while you're blowing, let go of the card. It doesn't blow away; it clings to the reel. Stop blowing and it falls.
 
+![Blowing harder only holds the card on more firmly.](images/cotton-reel-card.png){fig-align="center" width="65%" fig-alt="A cotton reel in section with a card held under it by a pin; air blown down escapes sideways through the gap."}
+
 The air escapes sideways through the narrow gap between the card and the reel, moving fast, so the pressure in the gap is lower than atmospheric. The air outside pushes the card against the reel. The pin just keeps the card centred.
 
 ::::::: {.callout-note collapse="true"}
@@ -1322,7 +1526,7 @@ KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star
 ::::::
 :::::::
 
-**Idea from:** a classic lecture demonstration; see [UT Austin Lecture Demos 2C20.46: Lifting a Paper Card](https://lecturedemos.ph.utexas.edu/demo/103).
+**See also:** [@austin_2c20_46_lifting_a_paper_car].
 
 ### Moving a ball between egg cups without touching it
 
@@ -1331,7 +1535,7 @@ Put two egg cups (or small plastic cups) a few centimetres apart, with a table t
 The solution is a short, sharp puff of air across the top of the full cup, aimed slightly at its far rim. The air pushed into the cup behind the ball raises the pressure under it, the fast-moving stream above is at lower pressure, and the ball pops up into the stream, which carries it over into the second cup. It takes a few practice attempts to get the angle right, which is half the fun.
 
 
-**Idea from:** a well-known Bernoulli challenge; see the University of Regina CMSTE quickstart ["Leaping ping-pong ball"](https://www.cmste.uregina.ca/Quickstarts/leapingppball.html).
+**See also:** [@university_of_re_leaping_ping_pong].
 
 ::::::: {.callout-note collapse="true"}
 ## Practical Info:
@@ -1362,6 +1566,8 @@ The solution is a short, sharp puff of air across the top of the full cup, aimed
 
 Stand a lit candle behind a round bottle and blow at the bottle from the front. The candle goes out. Replace the bottle with a box of about the same width, and it's much harder. Hold a strip of tissue paper at different places round the back to find out where the air is going.
 
+![The air follows the round bottle but not the square box.](images/candle-behind-bottle.png){fig-align="center" width="63%" fig-alt="Seen from above, air streams close up behind a bottle and reach a candle, but spread away from a box."}
+
 **Theory:** a jet of air drags along the air next to it. Beside a surface, that air can't easily be replaced, so the pressure there drops and the jet is pushed onto the surface. If the surface curves away gently, the jet follows it: this is the Coandă effect. Two streams creep round the bottle and join up behind it. Following a curve needs a centripetal force, which comes from the pressure being higher on the outside of the jet than next to the bottle. At the sharp edge of a box the turn is too tight, and the jet separates and carries straight on.
 
 It works with a narrow jet from your lips. An ordinary wide wind doesn't wrap round nearly as well, which is why you can shelter behind a tree.
@@ -1384,7 +1590,7 @@ It works with a narrow jet from your lips. An ordinary wide wind doesn't wrap ro
 ::::
 :::
 
-**Idea from:** a classic demonstration; see the [Japan Society of Mechanical Engineers](https://jsme-fed.org/experiment-e/2014_2/001.html), the [Naked Scientists' version with a box](https://www.thenakedscientists.com/comment/16750), and [University of Iowa 2C40.20](https://instructional-resources.physics.uiowa.edu/demos/2c4020-streamline-flow-blow-out-candle), which traces it to Martin Gardner.
+**See also:** [@japan_society_of_blowing_out_a_can], the [@the_naked_scient_blowing_out_a_can], and [@iowa_2c40_20, (which traces it to Martin Gardner)].
 
 ::::::: {.callout-note collapse="true"}
 ## Practical Info:
@@ -1468,7 +1674,7 @@ KS5: {{< fa star >}}
 ::::::
 :::::::
 
-**Idea from:** David Featonby, [*What happens next...?*](https://www.fisme.science.uu.nl/woudschotennatuurkunde/verslagen/Vrsl2014/werkgroepen/wg_20/wnd_2014_verslag_wg%2020%20verslag%20Featonby.pdf), no. 31. **See also:** the University of Regina's quickstart ["The Moving Cans"](https://www.cmste.uregina.ca/Quickstarts/movingcans.html); Ed van den Berg, *Two Hundred "Two Minute" Physics Demonstrations and Visualizations with Common Objects* (2025), §2.48 "Bernoulli 2".
+**Idea from:** [@featonby2014, no. 31]. **See also:** [@university_of_re_the_moving_cans]; [@vandenberg2025, §2.48 "Bernoulli 2"].
 
 ### Falling cake cases
 
@@ -1525,7 +1731,7 @@ KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star
 ::::::
 :::::::
 
-**Idea from:** Donald Simanek. **See also:** the [UPenn Demo Lab: Falling Coffee Filters](https://www.physics.upenn.edu/demolab/manumech/ms7.html), which uses a motion sensor on the floor to plot the velocity as it levels off.
+**Idea from:** Donald Simanek. **See also:** the [@pennsylvania_falling_coffee_filter, (which uses a motion sensor on the floor to plot the velocity as it levels off)].
 
 ### A paper ring glider
 
@@ -1534,7 +1740,7 @@ Cut a right-angled isosceles triangle from a sheet of paper. Fold the long edge 
 It makes a good open investigation. Students can change the paper, the number of folds, the size of the ring or the angle of the tail and measure how far it flies, and older students can think about where the centre of mass is and why the heavy leading edge matters. (Keith Gibbs credits this idea to Ian.)
 
 
-**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
+**Adapted from:** [@gibbs1999].
 
 ::::::: {.callout-note collapse="true"}
 ## Practical Info:
@@ -1617,7 +1823,7 @@ KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}}
 ::::::
 :::::::
 
-**See also:** [Wikipedia: Sulfur hexafluoride](https://en.wikipedia.org/wiki/Sulfur_hexafluoride).
+**See also:** [@wikipedia_sulfur_hexafluoride].
 
 ### Is there upthrust on the bottom of the beaker?
 
@@ -1669,7 +1875,7 @@ KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
 ::::::
 :::::::
 
-**Idea from:** Armand Le Noxaïc and Clémence Alglave, "Is There a Buoyant Force That Acts on a Submerged Object with No Liquid Under It?", *The Physics Teacher* [@lenoxaic2024]. **See also:** [IOP Stories from Physics: Getting to the bottom of Archimedes' principle](https://spark.iop.org/stories-forces#getting-bottom-archimedes-principle).
+**Idea from:** [@lenoxaic2024]. **See also:** [@institute_iop_stories_from_physics].
 
 ### Where does the upthrust go?
 
@@ -1724,7 +1930,7 @@ KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star
 ::::::
 :::::::
 
-**Idea from:** a standard demonstration; see [Show the Physics (TU Delft) demo 26, "Upward and downward force"](https://interactivetextbooks.tudelft.nl/showthephysics/demos/demo26/demo26.html).
+**See also:** [@tu_demo_26_upward_and_downward_for].
 
 ### Falling water beads
 
@@ -1779,7 +1985,7 @@ KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
 ::::::
 :::::::
 
-**Idea from:** [Simon Poliakoff, teachphysics.org](https://www.teachphysics.org/home/forces-and-motion-ideas).
+**Idea from:** [@poliakoff_forcesandmot].
 
 ### The U-tube with uneven levels
 
@@ -1836,7 +2042,7 @@ KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
 ::::::
 :::::::
 
-**Idea from:** [Show the Physics (TU Delft), demo 38](https://interactivetextbooks.tudelft.nl/showthephysics/demos/demo38/demo38.html).
+**Idea from:** [@tu_showing_physics_demo_38].
 
 ### A balloon on a bed of nails
 
@@ -1888,7 +2094,7 @@ KS5: {{< fa star >}} {{< fa star >}}
 ::::::
 :::::::
 
-**See also:** [Video: lying on a bed of nails](https://youtu.be/P1zfktn4AzU?t=38).
+**See also:** [@youtube_lying_on_a_bed_of_nails_vi].
 
 ### The boat that capsizes when its passenger stands up
 
@@ -1942,7 +2148,7 @@ KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}}
 ::::::
 :::::::
 
-**Idea from:** @sutton1938, demonstration M-287.
+**Idea from:** [@sutton1938, demonstration M-287].
 
 ### Water hammer
 
@@ -1992,7 +2198,7 @@ KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
 ::::::
 :::::::
 
-**Idea from:** @sutton1938, demonstration M-290.
+**Idea from:** [@sutton1938, demonstration M-290].
 
 ### Throwing a tube with backspin
 
@@ -2044,7 +2250,7 @@ KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
 ::::::
 :::::::
 
-**Idea from:** @sutton1938, demonstration M-298.
+**Idea from:** [@sutton1938, demonstration M-298].
 
 ### Torricelli's theorem
 
@@ -2097,7 +2303,7 @@ KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star
 ::::::
 :::::::
 
-**Idea from:** @sutton1938, demonstration M-313.
+**Idea from:** [@sutton1938, demonstration M-313].
 
 ### The water can paradox
 
@@ -2152,7 +2358,7 @@ KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star
 ::::::
 :::::::
 
-**Idea from:** *A Potpourri of Physics Teaching Ideas*, ed. Donna A. Berry (AAPT, 1987), a collection of notes from *The Physics Teacher*.
+**Idea from:** [@berry1987].
 
 ### Perpetual motion puzzles: the Archimedes wheel and the capillary pump
 
@@ -2206,7 +2412,7 @@ KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star
 ::::::
 :::::::
 
-**Idea from:** *A Potpourri of Physics Teaching Ideas*, ed. Donna A. Berry (AAPT, 1987), a collection of notes from *The Physics Teacher*.
+**Idea from:** [@berry1987].
 
 ### Standing corks on water
 
@@ -2258,11 +2464,13 @@ KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}}
 ::::::
 :::::::
 
-**Idea from:** *Physics Ideas and Experiments*, compiled by Randal Henly (ASE, 2006), a collection of notes from *School Science Review* (note by Alan Ward).
+**Idea from:** [@henly2006, note by Alan Ward].
 
 ### Why two straws are worse than one
 
 Challenge someone to drink through two straws at once, with one in the drink and the other hanging outside the glass. They get a mouthful of air. Let them pinch the end of the outside straw, and the drink comes up straight away.
+
+![The second straw lets the air in.](images/two-straws.png){fig-align="center" width="77%" fig-alt="Someone drinking through one straw in a glass and another hanging outside it, with air rushing up the outside straw."}
 
 **Theory:** nothing pulls a drink up a straw. You make the pressure in your mouth lower than atmospheric, and the atmosphere, pressing on the surface of the drink, pushes it up. The height it reaches is given by $\Delta p = \rho g h$. An open second straw lets air flow in to fill your mouth almost as fast as you can draw it out, so $\Delta p$ stays too small to lift the drink to the top.
 
@@ -2286,7 +2494,7 @@ It leads naturally to the question of how long a straw could be. Even with a per
 ::::
 :::
 
-**Idea from:** a well-known challenge; see [The Happy Scientist](https://www.thehappyscientist.com/node/1185) and the [FLEET Centre's "Two Straws"](https://archive.fleet.org.au/blog/two-straws/).
+**See also:** [@the_happy_scient_two_straws] and the [@fleet_centre_two_straws].
 
 ::::::: {.callout-note collapse="true"}
 ## Practical Info:
@@ -2318,6 +2526,8 @@ KS5: {{< fa star >}} {{< fa star >}}
 ### How hard can you blow? Measuring lung pressure
 
 Give each student their own clean mouthpiece tube on a long water-filled U-tube manometer (a metre or more tall, mounted on a board). Ask them to blow as hard as they can and read the difference in water levels. Then let them try a Bourdon gauge on the same tube, and ask how it works: a flattened, curled tube that tries to straighten when the pressure inside rises. A paper party blower is a good model of one to pass round. Finally, use the Bourdon gauge on a foot pump pressed gently, for comparison.
+
+![The difference in levels gives the pressure of your lungs.](images/lung-manometer.png){fig-align="center" width="82%" fig-alt="A U-tube of water with someone blowing into one side; the levels differ by h."}
 
 **Theory:** The difference in levels, $h$, gives the excess pressure, $\Delta p = \rho g h$. A metre of water is about 10 kPa, a tenth of atmospheric pressure, which is roughly what most people can manage.
 
@@ -2369,5 +2579,5 @@ KS5: {{< fa star >}} {{< fa star >}}
 ::::::
 :::::::
 
-**Adapted from:** *Nuffield Physics: Guide to Experiments I* (Nuffield Foundation), experiments 42 and 43.
+**Adapted from:** [@nuffield_guidei, experiments 42 and 43].
 

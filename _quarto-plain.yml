@@ -1,8 +1,12 @@
 # Non-specialist edition: `quarto render --profile plain`
-# Adds an "In plain terms" box after every demo's Theory paragraph.
+# Adds "The ideas in plain words" at the start of each chapter, and an "In plain terms" box after every demo's Theory paragraph.
 project:
   output-dir: _book-plain
 book:
   subtitle: "Non-specialist edition: demonstrations, stories and practical ideas for physics teachers, with every theory explained in plain terms"
   downloads: [pdf]
   output-file: "The-Physics-Teaching-Sourcebook-Non-specialist"
+format:
+  pdf:
+    include-in-header:
+      - text: '\gdef\ptcoveredition{-plain}'   # the non-specialist covers in images/covers

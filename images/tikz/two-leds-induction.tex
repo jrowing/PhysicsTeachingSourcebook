@@ -1,0 +1,8 @@
+\documentclass[tikz,border=6pt]{standalone}
+\usepackage[T1]{fontenc}\usepackage{helvet}\renewcommand{\familydefault}{\sfdefault}
+\input{stickstyle.tex}
+\begin{document}
+\begin{tikzpicture}
+\draw[ln,fill=ptred!55] (-3.2,1.2) rectangle (-2.2,1.7); \draw[ln,fill=ptblue!45] (-2.2,1.2) rectangle (-1.2,1.7); \draw[{Stealth[length=6pt]}-{Stealth[length=6pt]},line width=1.6pt,draw=ptblue] (-3.0,2.1) -- (-1.4,2.1); \foreach \x in {0,0.2,...,1.7} \draw[line width=1.8pt,draw=orange!80!black] (\x,0.7) .. controls (\x-0.15,0.7) and (\x-0.15,2.2) .. (\x+0.05,2.2); \draw[ln] (0,0.7) -- (0,0) -- (4.6,0) (1.65,2.2) -- (1.65,3) -- (4.6,3); \foreach \x in {3.0,4.6} \draw[ln] (\x,0) -- (\x,3); \draw[ln,fill=ptred!55] (2.65,1.85) -- (3.35,1.85) -- (3.0,1.2) -- cycle; \draw[ln] (2.65,1.18) -- (3.35,1.18); \draw[ln,fill=ptgreen!55] (4.25,1.2) -- (4.95,1.2) -- (4.6,1.85) -- cycle; \draw[ln] (4.25,1.87) -- (4.95,1.87); \node[s] at (3.8,-0.4) {one flashes as the magnet goes in,\\the other as it comes out}; \node[s] at (0.85,2.5) {coil};
+\end{tikzpicture}
+\end{document}

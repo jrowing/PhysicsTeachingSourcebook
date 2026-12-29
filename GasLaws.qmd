@@ -3,6 +3,68 @@ title: "Gas Laws"
 format: html
 ---
 
+::: {.content-visible when-profile="plain"}
+## The ideas in plain words
+
+A gas is mostly nothing. In the air around you, the molecules take up only about a thousandth of the space. Everything in this chapter follows from those few molecules flying about at enormous speeds.
+
+### Picture the molecules
+
+At room temperature an air molecule is travelling at about 500 m/s, faster than a jet airliner. It doesn't get far. It bumps into another one after less than a ten-thousandth of a millimetre, and it does so billions of times a second. That's why a smell takes time to cross a room, although the molecules carrying it are so fast.
+
+**Pressure** comes from those molecules hitting the walls. Each hit is a minute tap, but there are so many that it feels like a steady push. Think of rain on a tin roof: you hear separate drops in a light shower, and a steady roar in a storm.
+
+**Temperature** tells you how energetically the molecules are moving, on average. Heat a gas and they go faster.
+
+### Three laws, one picture
+
+Once you have that picture, you can work out the gas laws without memorising them.
+
+**Squash it (Boyle's law).** Halve the volume and keep the temperature the same. The molecules have half as far to go between walls, so they hit twice as often, and the pressure doubles.
+
+**Heat it in a sealed box.** The molecules move faster, so they hit harder and more often, and the pressure goes up. That's why you shouldn't throw an aerosol can on a fire.
+
+**Heat it and let it expand (Charles's law).** If the wall can move, it gets pushed outwards until the hits are spread over more area and the pressure is back where it started. The gas now takes up more room. Hot air balloons work like that: the warm air inside is less dense than the air outside.
+
+### Why we need kelvin
+
+Suppose a gas goes from 20 °C to 40 °C. Has the temperature doubled? The Celsius scale starts at the freezing point of water, which has nothing to do with gases, so doubling a Celsius temperature means nothing.
+
+Cool a gas and its pressure drops steadily. Plot the graph, carry the line on, and it reaches zero at about −273 °C. That's **absolute zero**, where the particles have as little energy as they can possibly have. The kelvin scale starts there, so 20 °C is 293 K and 40 °C is 313 K. The temperature has gone up by about 7%, and so has the pressure.
+
+If a calculation goes wrong, look here first.
+
+### Ideal and real
+
+An **ideal gas** is a simplified one, in which the molecules have no size and don't attract each other. No gas is truly like that, but air at room temperature comes very close. Squash a real gas hard enough, or cool it enough, and the molecules do start to stick together. Then it turns into a liquid.
+
+The equation PV = nRT rolls all the laws into one. The *n* is the number of moles, which is only a way of counting. Just as a dozen means 12, a mole means about 600,000 billion billion.
+
+### Hot when squashed, cool when released
+
+Pump up a bicycle tyre quickly and the pump gets warm. You've done work on the gas by pushing the piston in, and the molecules have picked up speed from it, like tennis balls hit by a racket moving towards them. Let a gas expand quickly and the opposite happens. That's why the nozzle of an aerosol feels cold.
+
+### Where students go wrong
+
+-   **"Molecules expand when they're heated."** They stay the same size and move further apart.
+-   **"The air between the molecules..."** The molecules *are* the air. There's nothing between them.
+-   **"Hot air rises because heat rises."** Hot air is less dense, so the cooler air around it pushes it up.
+-   **Using Celsius.** Always change to kelvin when you multiply or divide.
+-   **"The molecules slow down and settle at the bottom."** Their collisions don't lose energy overall, so they never stop.
+
+### If they ask
+
+**"Can we get to absolute zero?"** We can get extremely close, within a billionth of a degree, but never quite there.
+
+**"Why do my ears pop in a plane?"** The pressure in the cabin drops as you climb. The air trapped behind your eardrum pushes it outwards, until some escapes when you swallow.
+
+### Demos to start with
+
+[*The coin that taps on a bottle*][The coin that taps on a bottle], [*Pressure from a stream of balls*][Pressure from a stream of balls] and [*The egg in the bottle*][The egg in the bottle].
+
+[*AI has been used to help make this a readable and sensible summary for non-specialists.*]{.plain-terms-note}
+:::
+
 ## Basic Theory
 
 ### Pressure ($P$)
@@ -95,13 +157,15 @@ $$
 
 For any change, the ideal gas equation $PV = nRT$ applies, where $n$ is the number of moles, $R$ the gas constant and $T$ the absolute temperature ($T$ = temperature in °C + 273). At constant volume, the pressure is proportional to the absolute temperature; at constant pressure, the volume is.
 
-**Theory section by** Joe Rowing. For a fuller treatment, see Paul Peter Urone and Roger Hinrichs, [*College Physics 2e*](https://openstax.org/details/books/college-physics-2e) (OpenStax, 2022), chapter 13.
+For a fuller treatment, see Paul Peter Urone and Roger Hinrichs, [*College Physics 2e*](https://openstax.org/details/books/college-physics-2e) (OpenStax, 2022), chapter 13.
 
 ## Stories to enrich
 
 ### The Sealed Fountain of Hero of Alexandria
 
 Hero of Alexandria, in the first century AD, described all sorts of gadgets worked by air and steam: temple doors that opened when a fire was lit on the altar, fountains that played when the Sun warmed a sealed globe of air and water, and the aeolipile, a spinning steam-powered ball. He didn't have any gas laws, but he certainly knew that heating air or water in a closed container pushes things about.
+
+![Hero's temple doors: a fire on the altar heats the air, which pushes water into a bucket that opens them. *Unknown artist, public domain.*](images/stories/hero-temple-doors.png){.story-picture .in-text fig-align="center" width="49%"}
 
 *Sources:* [@hero_woodcroft]
 
@@ -115,9 +179,13 @@ In 1643 Evangelista Torricelli turned a tube full of mercury upside down in a di
 
 In 1662 Robert Boyle, with his assistant Robert Hooke, trapped some air in the closed short arm of a J-shaped glass tube by pouring mercury into the long arm. Every time he added mercury the trapped air was squashed further, and when he tabulated the results he found that doubling the pressure halved the volume. Boyle's law was one of the first mathematical laws found by experiment rather than by argument.
 
+![Boyle's first air pump, built with Hooke's help. *Robert Boyle, public domain.*](images/stories/boyle-air-pump.jpg){.story-picture .in-text fig-align="center" width="35%"}
+
 *Sources:* [@boyle1662]
 
 ### Von Guericke’s Vacuum Spectacle and the Collapsing Can
+
+![Von Guericke's hemispheres, engraved for a book by Gaspar Schott. *Gaspar Schott, public domain.*](images/stories/magdeburg.jpg){.story-picture width="45%" margin-width="55%"}
 
 Otto von Guericke, the mayor of Magdeburg, pumped the air out of two copper hemispheres, and two teams of eight horses couldn't pull them apart (the story is in the Forces and Newton's Laws chapter). The collapsing can is the classroom version: boil a little water in a can, turn it upside down into cold water, and the steam condenses and the atmosphere crushes the can instantly.
 
@@ -125,11 +193,15 @@ Otto von Guericke, the mayor of Magdeburg, pumped the air out of two copper hemi
 
 ### The Tragic Flight of the Zénith (1875)
 
+![The *Zénith* on a long flight a few weeks before the disaster. *Albert Tissandier, public domain.*](images/stories/zenith-balloon.jpg){.story-picture width="45%" margin-width="74%"}
+
 In April 1875 three Frenchmen, Joseph Crocé-Spinelli, Théodore Sivel and Gaston Tissandier, set out in the balloon *Zénith* to reach a record height. They carried bags of oxygen-rich air, but as they climbed above 8000 m and the pressure fell, they passed out before they could use them. Only Tissandier survived; the other two died from lack of oxygen. At that height the air pressure is only about a third of its value at sea level, and so is the amount of oxygen in each breath.
 
 *Sources:* [@wiki_zenith]
 
 ### Charles’s Flight and the Expanding Balloon
+
+![The villagers of Gonesse attack Charles's balloon. *Unknown artist, public domain.*](images/stories/gonesse.jpg){.story-picture width="45%" margin-width="83%"}
 
 In August 1783 Jacques Charles launched the first hydrogen balloon in Paris; it rose into the clouds and came down in a village 20 km away, where the terrified locals attacked it with pitchforks. On his first crewed flight, that December, Charles had to let gas out through a valve as he rose, to stop the balloon bursting. Most of the expansion was because the air pressure outside fell with height (Boyle's law); the Sun warming the gas added to it (Charles's law).
 
@@ -138,6 +210,8 @@ In August 1783 Jacques Charles launched the first hydrogen balloon in Paris; it 
 ### The Deep-Sea Diver and the Bends
 
 Divers and tunnel workers who came up too fast from working under high pressure got terrible pains in their joints, and some of them died. As William Henry had shown in 1803, the amount of gas that dissolves in a liquid is proportional to the pressure. Under pressure, extra nitrogen dissolves in the blood, and if the pressure drops too quickly it comes out as bubbles, like opening a bottle of fizzy drink. Paul Bert showed in 1878 that the bubbles were nitrogen, and in 1908 John Scott Haldane worked out the staged decompression stops that divers still use.
+
+![A caisson for the Brooklyn Bridge. Men dug inside it in compressed air, and many got the bends. *The American Cyclopædia, public domain.*](images/stories/brooklyn-caisson.jpg){.story-picture .in-text fig-align="center" width="60%"}
 
 *Sources:* [@henry1803; @wiki_dcs]
 
@@ -150,7 +224,7 @@ Pour coloured water into a large round-bottomed flask until it's about a third f
 Hands alone usually give a big rise, so students can compete to see whose hands are warmest. Calibrate the tube against a thermometer and it becomes a working, very sensitive air thermometer, much like the ones Galileo's contemporaries built.
 
 
-**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
+**Adapted from:** [@gibbs1999].
 
 ::::::: {.callout-note collapse="true"}
 ## Practical Info:
@@ -192,7 +266,7 @@ Blow up a balloon, tie it, and hold it well above a Bunsen flame on a long stick
 **Safety:** eye protection for everyone, and keep students at least 2 m away; because the balloon is held up high, a bench safety screen gives no protection.
 
 
-**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
+**Adapted from:** [@gibbs1999].
 
 ::::::: {.callout-note collapse="true"}
 ## Practical Info:
@@ -232,7 +306,7 @@ KS5: {{< fa star >}}
 Chill an empty round-bottomed flask in the fridge, then dip its neck into strong bubble solution so a film forms across the opening. Hold the flask in both hands: as the air inside warms and expands, the film bulges out into a growing bubble. Let it cool and the bubble shrinks back to a flat film, or even dips inwards. A gentle Bunsen flame works faster, but it's easy to burst the bubble.
 
 
-**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
+**Adapted from:** [@gibbs1999].
 
 ::::::: {.callout-note collapse="true"}
 ## Practical Info:
@@ -272,7 +346,7 @@ Each popcorn kernel is a little sealed pressure vessel: a hard shell with a trac
 **Safety:** nothing made in the lab should be eaten. In a food technology room with proper cooking equipment, the popcorn can be.
 
 
-**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
+**Adapted from:** [@gibbs1999].
 
 ::::::: {.callout-note collapse="true"}
 ## Practical Info:
@@ -324,7 +398,7 @@ Put a few drops of water into an empty tin with a press-on lid (a cocoa or treac
 **Safety:** use only a few drops of water, keep everyone behind the screen, and never use a screw-top container, which could burst far more violently.
 
 
-**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
+**Adapted from:** [@gibbs1999].
 
 ::::::: {.callout-note collapse="true"}
 ## Practical Info:
@@ -396,14 +470,14 @@ KS5: {{< fa star >}}
 ::::::
 :::::::
 
-**Idea from:** a classic lecture demonstration; see [UW Physics Lecture Demos 4B70.40: CO2 Cartridge Adiabatic Cooling](https://phys-office.phys.washington.edu/lectdemo/catalog.aspx?area=4).
+**See also:** [@uw_demos4, 4B70.40: CO2 Cartridge Adiabatic Cooling].
 
 ### Bicycle pump - adiabatic and isothermal changes!
 
 Squashing the air in a bicycle pump quickly warms it up, as anyone who has pumped up a tyre will know; reverse the washer and let the air expand quickly and it cools. These are adiabatic changes: they happen too fast for heat to flow in or out. Do it slowly enough and the heat has time to flow, so the temperature stays the same: an isothermal change.
 
 
-**Idea from:** a classic lecture demonstration; see [UW Physics Lecture Demos 4B70.31: Temperature Change with Compression](https://phys-office.phys.washington.edu/lectdemo/catalog.aspx?area=4).
+**See also:** [@uw_demos4, 4B70.31: Temperature Change with Compression].
 
 ::::::: {.callout-note collapse="true"}
 ## Practical Info:
@@ -443,7 +517,7 @@ Chill an empty glass bottle in the fridge. Take it out, wet a coin and lay it ov
 The cold air inside slowly warms up, and since its volume is fixed, its pressure rises. When the pressure is enough to lift the coin, a puff of air escapes, the coin drops, and the cycle starts again. For faster results, stand a room-temperature bottle with its coin in a bowl of hot water.
 
 
-**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
+**Adapted from:** [@gibbs1999].
 
 ::::::: {.callout-note collapse="true"}
 ## Practical Info:
@@ -483,7 +557,7 @@ KS5: {{< fa star >}}
 Dip the end of a wide glass tube in soap solution so that a film forms across it. Holding the tube vertically, push the filmed end down into a tall jar of water. The film is pushed up inside the tube and curves upwards; the deeper you go, the higher it rises and the more it bulges, showing that the pressure of the water increases with depth while the trapped air is squashed.
 
 
-**Adapted from:** Keith Gibbs, *The Resourceful Physics Teacher* (IOP Publishing).
+**Adapted from:** [@gibbs1999].
 
 ::::::: {.callout-note collapse="true"}
 ## Practical Info:
@@ -576,11 +650,13 @@ KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
 ::::::
 :::::::
 
-**Adapted from:** *Nuffield Physics: Guide to Experiments IV* (Nuffield Foundation), experiment 79a. **See also:** [IOP Spark](https://spark.iop.org/).
+**Adapted from:** [@nuffield_guideiv, experiment 79a]. **See also:** [@iop_spark].
 
 ### The egg in the bottle
 
 Drop a burning splint into a conical flask and sit a peeled hard-boiled egg on the neck. As the flame goes out and the air cools, the egg is pushed into the flask with a satisfying plop. To get it out, upend the flask so the egg is in the neck and pour hot water over it.
+
+![As the air cools, the atmosphere pushes the egg in.](images/egg-in-bottle.png){fig-align="center" width="82%" fig-alt="Two flasks. In the first a flame burns and hot air escapes past an egg on the neck; in the second the flame is out and the egg is pushed into the neck."}
 
 **Theory:** The heated air expands and some escapes. When the remaining air cools, its pressure falls below atmospheric, and the atmosphere pushes the egg in. Reheating raises the pressure inside and pushes it out again.
 
@@ -690,7 +766,7 @@ KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star
 ::::::
 :::::::
 
-**Adapted from:** *Nuffield Physics: Guide to Experiments III* (Nuffield Foundation), experiment 77. **See also:** [IOP Spark: gas laws and absolute zero](https://spark.iop.org/collections/gas-laws-and-absolute-zero).
+**Adapted from:** [@nuffield_guideiii, experiment 77]. **See also:** [@institute_gas_laws_and_absolute_ze].
 
 ### Lighting cotton wool by squashing air
 
@@ -743,11 +819,13 @@ KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star
 ::::::
 :::::::
 
-**See also:** [RSC: fire pistons](https://edu.rsc.org/exhibition-chemistry/fire-pistons/2020053.article).
+**See also:** [@royal_fire_pistons].
 
 ### Boyle's law with a syringe and masses
 
 Draw some air into a gas syringe, seal the nozzle with a short length of rubber tubing and a clip, and clamp the syringe upside down with the plunger hanging below. Hang masses from the plunger: each one pulls the plunger out a little, reducing the pressure of the trapped air and increasing its volume. Record the volume for each load.
+
+![Each extra mass lowers the pressure of the trapped air.](images/boyle-hanging-masses.png){fig-align="center" width="52%" fig-alt="A sealed syringe clamped upside down with masses hanging from its plunger."}
 
 The pressure inside is atmospheric pressure minus the extra pull per unit area: $p = p_{\text{atm}} - mg/A$, where $A$ is the cross-sectional area of the plunger (measure its diameter). You'll need the day's atmospheric pressure from a barometer or a weather website. Many exam boards use this as a required practical.
 
@@ -801,7 +879,7 @@ KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star
 ::::::
 :::::::
 
-**See also:** [Science in School: teaching gas pressure with a syringe balance](https://scienceinschool.org/article/2026/teaching-gas-pressure-with-a-syringe-balance/).
+**See also:** [@science_teaching_gas_pressure_with].
 
 ### A cloud in a bottle
 
@@ -855,7 +933,7 @@ KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
 ::::::
 :::::::
 
-**Adapted from:** *Nuffield Physics: Guide to Experiments I* (Nuffield Foundation), experiment 80. **See also:** [RSC: forming a cloud in a bottle](https://edu.rsc.org/).
+**Adapted from:** [@nuffield_guidei, experiment 80]. **See also:** [@royal_forming_a_cloud_in_a_bottle].
 
 ### Pouring a gas
 
@@ -910,7 +988,7 @@ KS5: {{< fa star >}} {{< fa star >}}
 ::::::
 :::::::
 
-**Idea from:** @sutton1938, demonstration M-316.
+**Idea from:** [@sutton1938, demonstration M-316].
 
 ### A gas siphon
 
@@ -965,7 +1043,7 @@ KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}}
 ::::::
 :::::::
 
-**Idea from:** @sutton1938, demonstration M-318.
+**Idea from:** [@sutton1938, demonstration M-318].
 
 ### Air buoys things up
 
@@ -1018,7 +1096,7 @@ KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star
 ::::::
 :::::::
 
-**Idea from:** @sutton1938, demonstration M-327.
+**Idea from:** [@sutton1938, demonstration M-327].
 
 ### Archimedes meets Charles
 
@@ -1073,7 +1151,7 @@ KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
 ::::::
 :::::::
 
-**Idea from:** *A Potpourri of Physics Teaching Ideas*, ed. Donna A. Berry (AAPT, 1987), a collection of notes from *The Physics Teacher*.
+**Idea from:** [@berry1987].
 
 ### Pressure from a stream of balls
 
@@ -1127,7 +1205,7 @@ KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}}
 ::::::
 :::::::
 
-**Adapted from:** *Nuffield Physics: Guide to Experiments IV* (Nuffield Foundation), experiment 82a.
+**Adapted from:** [@nuffield_guideiv, experiment 82a].
 
 ### Why the atmosphere thins out with height
 
@@ -1180,7 +1258,7 @@ KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}}
 ::::::
 :::::::
 
-**Adapted from:** *Nuffield Physics: Guide to Experiments IV* (Nuffield Foundation), experiment 81.
+**Adapted from:** [@nuffield_guideiv, experiment 81].
 
 ### Following one marble: the mean free path
 
@@ -1233,5 +1311,5 @@ KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}}
 ::::::
 :::::::
 
-**Adapted from:** *Nuffield Physics: Guide to Experiments IV* (Nuffield Foundation), experiment 100.
+**Adapted from:** [@nuffield_guideiv, experiment 100].
 

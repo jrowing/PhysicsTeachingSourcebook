@@ -4,7 +4,7 @@
 ::: {.callout-important icon="false"}
 ## The non-specialist edition
 
-This edition adds an **In plain terms** box after the theory of every demonstration, for teachers working outside their specialism: the idea in everyday language, common misconceptions, how to teach it, and some worked numbers. AI has been used to help make sure each box is a readable and sensible summary for non-specialists. If you spot anything that could be clearer or more accurate, please [let me know](https://github.com/jrowing/PhysicsTeachingSourcebook/issues).
+This edition is for teachers working outside their specialism. Every physics chapter opens with **The ideas in plain words**: the main ideas in everyday language, where students go wrong, answers to questions they're likely to ask, and a few demonstrations to start with. After the theory of each demonstration there's an **In plain terms** box, with the idea, common misconceptions, how to teach it, and some worked numbers. AI has been used to help make both readable and sensible summaries for non-specialists. If you spot anything that could be clearer or more accurate, please [let me know](https://github.com/jrowing/PhysicsTeachingSourcebook/issues).
 :::
 ::::
 
@@ -18,13 +18,13 @@ Very few of these ideas are mine. Most were passed from teacher to teacher long 
 
 The **Institute of Physics** has supported physics teachers for as long as I've been one, and the resources it has built up have shaped how a great many of us teach.
 
-**Keith Gibbs**'s *The Resourceful Physics Teacher* (IOP Publishing) and his *schoolphysics* website have been a treasure trove for decades, and many of the demonstrations here have excellent, well-illustrated versions in his book. Many of these demonstrations are classics that have been passed around for a century or more, so wherever I've found the original or an independent source for an idea, that's the one I've credited. The rest are marked *Adapted from: Keith Gibbs*, and I strongly recommend buying a copy of his excellent book.
+**Keith Gibbs**'s *The Resourceful Physics Teacher* (IOP Publishing) and his *schoolphysics* website have been a treasure trove for decades, and many of the demonstrations here have excellent, well-illustrated versions in his book. Many of these demonstrations are classics that have been passed around for a century or more, so wherever I've found the original or an independent source for an idea, that's the one I've credited. The rest are marked *Adapted from Keith Gibbs* in the margin, and I strongly recommend buying a copy of his excellent book.
 
 **David Featonby** has spent years spreading good practical physics around the world, and he often has a piece on one of these demos, or something like it, at the end of *Physics Education*. I highly recommend his work.
 
 **Simon Poliakoff**'s website, [teachphysics.org](https://www.teachphysics.org), is the resource I'd point any physics teacher to first, and I recommend it very highly. He has gathered hundreds of teaching ideas for each topic (demonstrations, practicals, questions, stories and simulations) into free Creative Commons slide packs, one idea per slide, with notes on why to use each one and where it came from. He began the collection as an Ogden Trust Senior Teacher Fellow, and it is just as useful to a non-specialist teaching a topic for the first time as to an experienced teacher looking for something new.
 
-A good number of the demonstrations in this book appear in Simon's collection too. Where I learned an idea from him, or my version follows his closely, it is marked *Idea from: Simon Poliakoff*, with a link to the right pack. Do go and look: his versions often come with videos, photos and extra variations that I haven't had room for here.
+A good number of the demonstrations in this book appear in Simon's collection too. Where I learned an idea from him, or my version follows his closely, his name is in the margin beside it, with a link to the right pack. Do go and look: his versions often come with videos, photos and extra variations that I haven't had room for here.
 
 **David Cotton** and **Norman Warren** have both shown me, and a great many other teachers, how much difference clear explanation and a bit of enthusiasm make.
 

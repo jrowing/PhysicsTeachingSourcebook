@@ -123,7 +123,32 @@ h5 { margin-top: 2rem;  font-size: 1.2rem; }
   color: var(--tpt-secondary);
 }
 .column-margin p { margin-bottom: 0.4rem; }
-.practical-margin { border-top: 0.5px solid var(--tpt-border-strong); padding-top: 0.35rem; }
+// Equipment: a coloured box level with the heading. References: a grey box below it.
+.equipment-box {
+  background: rgba(37, 99, 235, 0.09);
+  border-left: 2px solid rgba(37, 99, 235, 0.65);
+  padding: 0.5rem 0.65rem 0.3rem;
+  margin-bottom: 0.7rem;
+}
+.margin-references p + p { margin-top: 0.45rem !important; }
+// Long web addresses break instead of running off the page
+main a, main p, .csl-entry { overflow-wrap: anywhere; }
+.margin-references {
+  overflow-wrap: anywhere;
+  background: rgba(120, 120, 120, 0.1);
+  border-left: 2px solid rgba(120, 120, 120, 0.45);
+  padding: 0.5rem 0.65rem 0.3rem;
+}
+.column-container:has(> .demo-margin), .demo-margin { display: block !important; }
+// Small diagrams in the margin: without this they are pushed off the right of the page
+.column-margin.column-container, .column-margin .quarto-figure, .column-margin figure { display: block !important; }
+// These match the space above each size of heading, so that the box lines up with its text
+@media (min-width: 992px) {
+  .beside-h2 { padding-top: 2.4rem; }
+  .beside-h3 { padding-top: 2.9rem; }
+  .beside-h4 { padding-top: 2.7rem; }
+  .beside-h5 { padding-top: 2.4rem; }
+}
 .ks-dots { letter-spacing: 0.05em; color: #8a6d3b; }
 .column-margin img { max-width: 100%; }
 

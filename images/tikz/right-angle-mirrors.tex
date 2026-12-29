@@ -1,0 +1,10 @@
+\documentclass[tikz,border=6pt]{standalone}
+\usepackage[T1]{fontenc}\usepackage{helvet}\renewcommand{\familydefault}{\sfdefault}
+\input{stickstyle.tex}
+\begin{document}
+\begin{tikzpicture}
+\draw[line width=3pt,draw=ptgrey!80!black] (0,0) -- (3.6,0) (0,0) -- (0,3.6); \foreach \x in {0.3,0.6,...,3.5} \draw[hair] (\x,-0.05) -- (\x-0.15,-0.22) (-0.05,\x) -- (-0.22,\x-0.15);
+\draw[ray] (3.3,2.5) -- (0.8,0) -- (0,0.8); \draw[rayto] (0,0.8) -- (2.5,3.3); \draw[rayto] (3.3,2.5) -- (2.1,1.3); \begin{scope}[rotate around={45:(3.2,3.2)}] \draw[stick,fill=white] (3.2,3.2) ellipse (0.35 and 0.55); \end{scope}
+\node[s,anchor=west] at (3.45,2.45) {right side of\\your face}; \node[s,anchor=south] at (2.2,3.85) {light from it reaches\\your eyes after two reflections}; \node[s,anchor=west] at (0.9,-0.45) {seen from above};
+\end{tikzpicture}
+\end{document}
