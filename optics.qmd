@@ -1215,14 +1215,6 @@ Optical fibres are used for communications, in endoscopes, in security fences (c
 
 **See also:** [@uw_demos6, 6A44.40: Light Pipes and Fiber Optics].
 
-#### Total internal reflection - corner of a glass block
-
-Use a ray box to show that you can't get light to cross the corner of a right-angled glass block. Look across the corner and you'll just see the other face, looking silvered.
-
-The photo of a fish tank shows total internal reflection clearly.
-
-**Adapted from:** [@gibbs1999].
-
 #### Light along a water jet
 
 A beautiful example of total internal reflection. Shine a bright light (a laser pointer works best) into a clear bottle of water, aimed at a small hole near the base on the opposite side, and let the water pour out in a curved jet into a sink. The light is trapped inside the jet, reflecting from the water–air boundary all the way along, and makes a glowing spot where the water lands. This is how an optical fibre works, and it's exactly how Daniel Colladon first showed light guiding in 1841 (see above).
@@ -2343,44 +2335,6 @@ KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star
 ::::::
 :::::::
 
-#### Polarised radio waves
-
-Radio and TV transmissions are polarised. Look at the outdoor TV aerials on nearby houses: the rods are either all horizontal or all vertical, matching the polarisation of the local transmitter. Turning an aerial through 90° makes reception much worse. Ask why neighbouring transmitters on similar frequencies might deliberately use different polarisations. In the lab, a microwave transmitter and receiver show the same effect directly.
-
-
-**Adapted from:** [@gibbs1999].
-
-::::::: {.callout-note collapse="true"}
-## Practical Info:
-
-:::::: columns
-::: {.column width="45%"}
-**Equipment**
-
--   TV set
-
--   TV aerial
-
-:::
-
-::: {.column width="10%"}
-<!-- empty column to create gap -->
-:::
-
-::: {.column width="45%"}
-**Age range / Keystage**
-
-KS3: {{< fa star >}}
-
-KS4: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
-
-KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
-
-
-:::
-::::::
-:::::::
-
 #### What a laptop screen can teach about polarisation
 
 Open a blank white page on a laptop and turn a polarising filter in front of it. The screen fades to black and comes back. You've just found out that the light from it is already polarised, with no other equipment. Do the same with a calculator, a phone and a digital watch, and mark the direction that makes each one go dark. They don't all agree, and many are at 45°.
@@ -2578,42 +2532,6 @@ KS5: {{< fa star >}}
 ::::::
 :::::::
 
-#### Speeding up a recording
-
-Record a steady note with a phone or any audio software, then play it back at double speed: it sounds an octave higher, because every frequency doubles. Play it at half speed and it drops an octave. It's a quick way to show that pitch depends on frequency, and to connect octaves with a factor of two.
-
-
-**Adapted from:** [@gibbs1999].
-
-::::::: {.callout-note collapse="true"}
-## Practical Info:
-
-:::::: columns
-::: {.column width="45%"}
-**Equipment**
-
--   Phone, or a computer with audio software
-
-:::
-
-::: {.column width="10%"}
-<!-- empty column to create gap -->
-:::
-
-::: {.column width="45%"}
-**Age range / Keystage**
-
-KS3: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
-
-KS4: {{< fa star >}}
-
-KS5: {{< fa star >}}
-
-
-:::
-::::::
-:::::::
-
 #### Cross and spot for the blind spot
 
 Draw a small cross and a dot about 12 cm apart on a card. Close your left eye, hold the card at arm's length, and stare at the cross with your right eye. Bring the card slowly towards your face. At a certain distance the dot disappears completely, then reappears as you come closer still. At that point its image falls on the blind spot, where the optic nerve leaves the retina and there are no light-sensitive cells. Your brain fills the gap with the background, which is why you don't normally notice it. Students can measure the distance and use it to estimate where their blind spot lies on the retina.
@@ -2714,53 +2632,7 @@ KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star
 
 **Idea from:** Thomas Young (1801).
 
-##### Which colour makes a corridor brightest?
-
-What colour should you paint a dark corridor to make it as bright as possible? Light sheets of different coloured paper with the same lamp from the same distance, and measure the light reflected from each with a light meter or an LDR held at a fixed position. Students can then argue about whether the brightest choice is also the most practical.
-
-
-**Adapted from:** [@gibbs1999].
-
-::::::: {.callout-note collapse="true"}
-## Practical Info:
-
-:::::: columns
-::: {.column width="45%"}
-**Equipment**
-
--   LDR
-
--   Coloured paper
-
--   Ohm meter
-
--   Power supply
-
--   Lamp
-
--   Leads
-
-:::
-
-::: {.column width="10%"}
-<!-- empty column to create gap -->
-:::
-
-::: {.column width="45%"}
-**Age range / Keystage**
-
-KS3: {{< fa star >}}
-
-KS4: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
-
-KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
-
-
-:::
-::::::
-:::::::
-
-###### Bunsen's grease spot
+##### Bunsen's grease spot
 
 Robert Bunsen needed to compare the brightness of flames, and used a greasy mark on a piece of paper. Rub a little candle wax into the middle of a white sheet and warm it until the spot goes translucent. Light it from the front and the spot looks dark. Light it from behind and it looks bright. Light it equally from both sides, and it almost disappears.
 
@@ -2802,7 +2674,7 @@ KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star
 ::::::
 :::::::
 
-###### Persistence of vision
+##### Persistence of vision
 
 A thaumatrope shows persistence of vision. Draw a horse jumping on one side of a card and a gate on the other, with a double thread on each end. Spin the card by twisting and untwisting the threads: the horse seems to jump the gate. It's the same reason a film made of separate still frames looks like smooth movement.
 
@@ -2904,44 +2776,6 @@ KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star
 **Adapted from:** [@gore2007]. **See also:** [@weinberg1962].
 
 **See also:** [@poliakoff_atomicandnuc].
-
-##### A model of a laser building up
-
-Hang a piece of card from two threads so that it swings like a pendulum, and blow a steady stream of air across from a fan. Move your hand up and down through the airflow, interrupting it. If you time your hand to match the card's natural frequency, the swinging builds up rapidly. Use it as a rough model of a laser: light bouncing back and forth between the mirrors stimulates more emission in step, and the intensity grows.
-
-
-**Adapted from:** [@gibbs1999].
-
-::::::: {.callout-note collapse="true"}
-## Practical Info:
-
-:::::: columns
-::: {.column width="45%"}
-**Equipment**
-
--   Card
-
--   Small electric fan with plastic blades a hair dryer set to cool
-
-:::
-
-::: {.column width="10%"}
-<!-- empty column to create gap -->
-:::
-
-::: {.column width="45%"}
-**Age range / Keystage**
-
-KS3: {{< fa star >}}
-
-KS4: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
-
-KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
-
-
-:::
-::::::
-:::::::
 
 ##### Singing flames and beats
 

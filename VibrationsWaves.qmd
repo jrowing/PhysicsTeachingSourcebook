@@ -1496,48 +1496,6 @@ KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star
 
 **Adapted from:** [@gibbs1999].
 
-##### Sharp and broad resonances
-
-Compare a milk bottle and a tuning fork. Blow across the bottle and the note dies away almost at once: it's heavily damped, and it will respond to a fairly wide range of frequencies. Strike a tuning fork and it rings for a long time: it's lightly damped, and it responds only at one precise frequency. Light damping gives a tall, narrow resonance curve; heavy damping a low, broad one. Record the decay of each note with a microphone and data logger to compare.
-
-
-**Adapted from:** [@gibbs1999].
-
-::::::: {.callout-note collapse="true"}
-## Practical Info:
-
-:::::: columns
-::: {.column width="45%"}
-**Equipment**
-
--   Milk bottles
-
--   Tuning fork mounted on a resonant box
-
--   Microphone
-
--   Storage oscilloscope or computer sensor
-
-:::
-
-::: {.column width="10%"}
-<!-- empty column to create gap -->
-:::
-
-::: {.column width="45%"}
-**Age range / Keystage**
-
-KS3: {{< fa star >}}
-
-KS4: {{< fa star >}}
-
-KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
-
-
-:::
-::::::
-:::::::
-
 ##### The Wilberforce pendulum
 
 A Wilberforce pendulum is a mass hanging on a long spring that can both bounce up and down and twist about the spring's axis. Because stretching a spring also twists it slightly, the two motions are coupled. If the bouncing and twisting frequencies are tuned to be equal, the energy swaps back and forth between them: the mass bounces, gradually stops bouncing and starts twisting, then stops twisting and bounces again.
@@ -2162,44 +2120,6 @@ KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star
 ::::::
 :::::::
 
-##### Listening in the bath
-
-Next time you're in the bath, tap the side of the bath below the water line with your foot or a piece of wood, first with both ears out of the water, then with one ear under the water. The tap is much louder through the water: sound travels better through the water than through the air, and the water couples it straight into your ear.
-
-
-**Adapted from:** [@gibbs1999].
-
-::::::: {.callout-note collapse="true"}
-## Practical Info:
-
-:::::: columns
-::: {.column width="45%"}
-**Equipment**
-
--   Bath
-
--   Water
-
-:::
-
-::: {.column width="10%"}
-<!-- empty column to create gap -->
-:::
-
-::: {.column width="45%"}
-**Age range / Keystage**
-
-KS3: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
-
-KS4: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
-
-KS5: {{< fa star >}}
-
-
-:::
-::::::
-:::::::
-
 ##### Bell in bell jar
 
 To show that sound needs something to travel through, hang an electric bell in a bell jar and pump out the air: the sound fades away, though you can still see the hammer hitting the bell. The trouble is that some sound gets out along the connecting wires and through the base. Standing the base plate on foam rubber helps.
@@ -2506,46 +2426,6 @@ They can be done as a circus of activities, or as demonstrations with students c
 17. Hang a metal oven shelf from two strings, hold the ends in your ears and get someone to tap it (see *Refrigerator-grate bells*, later in this chapter).
 
 18. Put a small folded piece of paper on a guitar, violin or cello string and pluck or bow it: the paper jumps off. Or make a simple "guitar" from a rubber band stretched between two nails in a piece of wood.
-
-**Adapted from:** [@gibbs1999].
-
-##### Making a musical box louder
-
-Play a small wind-up musical box held in the air: it's quiet. Now hold it against the bottom of an empty tin can, or stand it on a wooden table: it's much louder, because the large surface of the can or table vibrates with it and moves much more air. Fixing the box to the can with small bolts helps. A glass held mouth-against-a-wall with your ear to its base works the same way, which is why it lets you hear through walls. (Keith Gibbs credits this idea to Ruth.)
-
-::::::: {.callout-note collapse="true"}
-## Practical Info:
-
-:::::: columns
-::: {.column width="45%"}
-**Equipment**
-
--   Small musical box
-
--   Tin can
-
--   Glass
-
-:::
-
-::: {.column width="10%"}
-<!-- empty column to create gap -->
-:::
-
-::: {.column width="45%"}
-**Age range / Keystage**
-
-KS3: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
-
-KS4: {{< fa star >}}
-
-KS5: {{< fa star >}}
-
-
-:::
-::::::
-:::::::
-
 
 **Adapted from:** [@gibbs1999].
 

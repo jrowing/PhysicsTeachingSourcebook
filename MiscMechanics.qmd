@@ -498,14 +498,6 @@ These are just rather nice. Use them for rotation or energy transfers; some play
 
 **See also:** [@uw_demos1, 1Q60.30: Tippy Top].
 
-#### Planetary orbit
-
-Use a conical pendulum as a model of an orbit, or better still of a satellite's orbit decaying as it meets air resistance in the upper atmosphere.
-
-You can also show an orbit decaying with a large glass funnel: roll a marble round the inside and it spirals in, like a satellite slowed by air resistance in the upper atmosphere.
-
-**Adapted from:** [@gibbs1999].
-
 #### Stabbing a potato with a straw
 
 Give a student a raw potato and a plastic drinking straw and challenge them to push the straw into the potato. It bends and crumples. Now take the straw, put your thumb firmly over the top end, and stab it into the potato with a quick, hard jab: it goes in several centimetres.

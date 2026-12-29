@@ -248,46 +248,6 @@ KS5: {{< fa star >}}
 ::::::
 :::::::
 
-#### Bottle top and door frame
-
-A door is a lever with a very long handle. Wedge the edge of a bottle cap into the gap at the hinge side of a door frame and push the door gently, and the huge turning effect pops the cap off (ask first, and go gently, or you'll split the frame).
-
-It's also a useful warning about long levers. A wheel nut or a spark plug done up with a long spanner can be impossible to undo with the short one in the car's toolkit.
-
-
-**Adapted from:** [@gibbs1999].
-
-::::::: {.callout-note collapse="true"}
-## Practical Info:
-
-:::::: columns
-::: {.column width="45%"}
-**Equipment**
-
--   Bottle with removable cap
-
--   Door
-
-:::
-
-::: {.column width="10%"}
-<!-- empty column to create gap -->
-:::
-
-::: {.column width="45%"}
-**Age range / Keystage**
-
-KS3: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
-
-KS4: {{< fa star >}}
-
-KS5: {{< fa star >}}
-
-
-:::
-::::::
-:::::::
-
 #### Balancing a pencil and/or a snooker cue
 
 Why is a pencil so much harder to balance on your finger than a snooker cue? Try rods of different lengths and masses, some with a weight near the top and some with it near the bottom. Long rods, and rods with a mass at the top such as a mop, are much easier.

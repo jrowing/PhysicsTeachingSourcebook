@@ -425,14 +425,6 @@ KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star
 ::::::
 :::::::
 
-###### Water on an umbrella
-
-Sprinkle some water on an open umbrella. It needs to be really waterproof for this to work well (if it's old, get it re-proofed or wipe a little oil over it). Now close it sharply: the water stays where it was because of its inertia, and the umbrella comes away much drier.
-
-Think of a parked car shunted from behind: the car jolts forward and the people inside lag behind until their seats push them along.
-
-**Adapted from:** [@gibbs1999].
-
 ###### Inertia of a rod
 
 **Safety:** this is a teacher demonstration only. Everyone, the teacher included, needs eye protection and to be behind safety screens.

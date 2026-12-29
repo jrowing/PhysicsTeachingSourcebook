@@ -57,7 +57,7 @@ A fuse is a thin piece of wire that melts if the current gets too big. It protec
 
 ### Demos to start with
 
-[*A circuit you can hold: the rope loop*][A circuit you can hold: the rope loop], [*Parallel circuit - the bath analogy*][Parallel circuit - the bath analogy] and [*The lemon battery*][The lemon battery].
+[*A circuit you can hold: the rope loop*][A circuit you can hold: the rope loop], [*A staircase of bulbs*][A staircase of bulbs] and [*The lemon battery*][The lemon battery].
 
 [*AI has been used to help make this a readable and sensible summary for non-specialists.*]{.plain-terms-note}
 :::
@@ -570,14 +570,6 @@ KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star
 :::
 ::::::
 :::::::
-
-### Parallel circuit - the bath analogy
-
-Imagine a bath with two plugholes. The water going down them falls into a tank, and a pump sends it back up to the tap. Turn on the tap and the pump and pull out one plug: the water goes round and round and the level in the bath stays the same.
-
-Now pull out the second plug. To keep the level the same, the pump has to work twice as hard: the flow from the tap doubles, but the flow down the first plughole doesn't change. The two plugholes are the branches of a parallel circuit, the pump is the battery, the tap is the wire before it branches, and the height of the water is the potential.
-
-**Adapted from:** [@gibbs1999].
 
 ### A staircase of bulbs
 

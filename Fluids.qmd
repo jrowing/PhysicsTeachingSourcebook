@@ -450,12 +450,6 @@ KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star
 
 **Idea from:** [@featonby2014, no. 36]. **See also:** [@tolar1988]; [@henly2006, note by Alan Ward].
 
-### Simulated water drops
-
-You can model the shape of a water drop by fixing a thin rubber sheet to a ring clamp (about 10 cm across) and filling it with water. The rubber stretches into the shape of a hanging drop.
-
-**Adapted from:** [@gibbs1999].
-
 ### Boys's rainbow cup
 
 ![The fringes in a soap film, split into red, green and blue light. *Patrick Nordmann, public domain.*](images/stories/soap-film-colours.jpg){.story-picture width="45%" margin-width="50%"}
@@ -1003,13 +997,6 @@ KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star
 :::
 ::::::
 :::::::
-
-### Viscosity and falling dust
-
-Link the viscosity of air to the way heavy rain falls faster than drizzle, the way dust hangs in the air after building work, and the way fallout from Chernobyl spread across Europe. Heavy rain hurts more, because the drops are bigger and also fall faster. Using Stokes' law for small particles, $6\pi\eta r v = mg = \tfrac{4}{3}\pi r^3\rho g$, students can work out the terminal velocity of particles of different sizes. Polystyrene beads in water show it too.
-
-**Adapted from:** [@gibbs1999].
-
 
 ### Falling through treacle: Stokes' law
 

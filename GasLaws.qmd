@@ -261,48 +261,6 @@ KS5: {{< fa star >}}
 ::::::
 :::::::
 
-### Heating a balloon until it bursts
-
-Blow up a balloon, tie it, and hold it well above a Bunsen flame on a long stick (too close and the rubber simply melts through). As the air inside warms, it expands, the balloon swells, and eventually it bursts with a bang.
-
-**Safety:** eye protection for everyone, and keep students at least 2 m away; because the balloon is held up high, a bench safety screen gives no protection.
-
-
-**Adapted from:** [@gibbs1999].
-
-::::::: {.callout-note collapse="true"}
-## Practical Info:
-
-:::::: columns
-::: {.column width="45%"}
-**Equipment**
-
--   Balloon
-
--   Bunsen
-
--   Eye protection
-
-:::
-
-::: {.column width="10%"}
-<!-- empty column to create gap -->
-:::
-
-::: {.column width="45%"}
-**Age range / Keystage**
-
-KS3: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
-
-KS4: {{< fa star >}}
-
-KS5: {{< fa star >}}
-
-
-:::
-::::::
-:::::::
-
 ### A flask that blows its own bubble
 
 Chill an empty round-bottomed flask in the fridge, then dip its neck into strong bubble solution so a film forms across the opening. Hold the flask in both hands: as the air inside warms and expands, the film bulges out into a growing bubble. Let it cool and the bubble shrinks back to a flat film, or even dips inwards. A gentle Bunsen flame works faster, but it's easy to burst the bubble.

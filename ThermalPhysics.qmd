@@ -2172,48 +2172,6 @@ KS5: {{< fa star >}}
 
 **Adapted from:** [@gibbs1999].
 
-### Freezing water lifts a lid
-
-In the days of doorstep milk deliveries, milk left out on a frosty morning would freeze and push the foil top up off the bottle. Recreate it: fill a small bottle to the brim with water, cover it with foil held on tightly with a rubber band, and leave it in the freezer. The foil is pushed up into a dome as the water freezes, because ice takes up more space than the water it came from.
-
-
-**Adapted from:** [@gibbs1999].
-
-::::::: {.callout-note collapse="true"}
-## Practical Info:
-
-:::::: columns
-::: {.column width="45%"}
-**Equipment**
-
--   Milk bottle
-
--   Aluminium foil
-
--   Rubber band or electrical tape
-
--   Access to a freezer
-
-:::
-
-::: {.column width="10%"}
-<!-- empty column to create gap -->
-:::
-
-::: {.column width="45%"}
-**Age range / Keystage**
-
-KS3: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
-
-KS4: {{< fa star >}}
-
-KS5: {{< fa star >}}
-
-
-:::
-::::::
-:::::::
-
 ### Does a melting iceberg raise the sea?
 
 The usual version has an ice cube in a glass of fresh water. The level stays the same as it melts. But icebergs float in the sea. Set up two identical straight-sided containers, one with fresh water and one with very salty water. Float the same mass of ice in each, mark the levels, and let the class predict.
@@ -3465,12 +3423,6 @@ KS5: {{< fa star >}}
 :::
 ::::::
 :::::::
-
-### Entropy increase
-
-Entropy, or disorder, always increases. Play a video of a pile of blocks being knocked over backwards: everyone can tell it's backwards, because the blocks leaping back into a neat stack would mean disorder decreasing. Link it to the likely fate of the Universe: everything eventually spread out at the same lukewarm temperature, with no hot spots left.
-
-**Adapted from:** [@gibbs1999].
 
 ### Why penguins huddle
 

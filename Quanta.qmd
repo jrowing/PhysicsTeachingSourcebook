@@ -215,42 +215,6 @@ In June 1925 Werner Heisenberg was suffering from hay fever so badly that he lef
 
 ## Practical work and Demos
 
-### Milk from a tap or by the carton
-
-An analogy for the photoelectric effect. Someone needs exactly a pint of milk. Option one is a tap: milk starts flowing the moment it's turned on, and if the flow is slow it may take ages to fill the jug, but something always arrives straight away. That's the classical wave picture of light delivering energy continuously. Option two is a conveyor belt of pint cartons: you might get one at once or have to wait, but when one comes, you get the whole pint in one go. That's the photon picture. Ask: which picture explains why photoelectrons appear instantly, even in very dim light?
-
-
-**Adapted from:** [@gibbs1999].
-
-::::::: {.callout-note collapse="true"}
-## Practical Info:
-
-:::::: columns
-::: {.column width="45%"}
-**Equipment**
-
--   None: discussion only
-
-:::
-
-::: {.column width="10%"}
-<!-- empty column to create gap -->
-:::
-
-::: {.column width="45%"}
-**Age range / Keystage**
-
-KS3: {{< fa star >}}
-
-KS4: {{< fa star >}}
-
-KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
-
-
-:::
-::::::
-:::::::
-
 ### Hearing photons arrive
 
 Students already know gamma rays are part of the electromagnetic spectrum, so they think of them as waves. Now let them hear their particle nature. Connect a Geiger–Müller tube to a counter with a loudspeaker and place it far enough from a gamma source that the count rate is low. The radiation arrives as separate, randomly spaced clicks, each one a single photon being absorbed in the tube, not as a smooth hiss.
@@ -439,12 +403,6 @@ Free electrons in a metal are held in a sort of energy pit, like people in a gla
 ![An electron needs one photon with enough energy to get it out of the pit.](images/photoelectric-pit.png){fig-align="center" width="65%" fig-alt="An electron in an energy well is lifted out by a photon; the energy left over is kinetic energy."}
 
 It's the same in the photoelectric effect: an electron needs enough energy from a single photon to escape. And if the collector is made negative, the electrons have to climb a potential hill to reach it, and only those with enough kinetic energy get there. So electrons freed by low-frequency light can be stopped by a small negative p.d., while those freed by higher frequencies need a bigger one.
-
-**Adapted from:** [@gibbs1999].
-
-### The diode and the depletion layer
-
-A crowd of children in a playground makes a model of a p-n junction. At first they're packed tightly together, with everyone in a red bib in one half and everyone in a blue bib in the other. The interesting things only happen near the line between them: there's some mixing across it, which eventually stops any more movement, and children far from the line aren't affected at all. That's what happens to electrons and holes near the junction between n-type and p-type semiconductor.
 
 **Adapted from:** [@gibbs1999].
 

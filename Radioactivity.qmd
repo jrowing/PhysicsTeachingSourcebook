@@ -258,48 +258,6 @@ KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star
 
 **Idea from:** [@henly2006, note by Richard Weston, who credits his sixth former Simon Lilly].
 
-#### Rice running out of a bottle
-
-Cut the bottom off a plastic drinks bottle, turn it upside down and connect the neck to a short vertical tube with a clip at the lower end. Fill the bottle with dry rice and clamp it over a beaker standing on a top-pan balance. Open the clip and record the mass in the beaker every few seconds. Plot the mass remaining in the bottle against time. Does it look like radioactive decay? (It may not: granular materials flow at a nearly constant rate, whatever the depth, which makes this a good test of whether students check a model against the data.) Try sand, and compare with the water model below.
-
-
-**Adapted from:** [@gibbs1999].
-
-::::::: {.callout-note collapse="true"}
-## Practical Info:
-
-:::::: columns
-::: {.column width="45%"}
-**Equipment**
-
--   Plastic drinks bottle with the bottom cut off
--   Short tube and clip
--   Dry rice, and sand
--   Beaker
--   Top-pan balance
--   Stopwatch
--   Clamp stand
-
-:::
-
-::: {.column width="10%"}
-<!-- empty column to create gap -->
-:::
-
-::: {.column width="45%"}
-**Age range / Keystage**
-
-KS3: {{< fa star >}}
-
-KS4: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
-
-KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
-
-
-:::
-::::::
-:::::::
-
 ### How thin a barrier stops alpha?
 
 Most students are told that paper stops alpha particles. Show them how thin 'paper' has to be. A single layer peeled from a two-ply tissue lets some alpha through; ordinary writing paper stops nearly all of it. Cling film and very thin aluminium leaf both let alphas through. A thin rasher of bacon is a vivid stand-in for human skin.

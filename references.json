@@ -11936,5 +11936,51 @@
   "issue": "2",
   "page": "113-114",
   "DOI": "10.1119/1.880165"
+ },
+ {
+  "id": "cross2012putty",
+  "type": "article-journal",
+  "title": "Elastic and viscous properties of Silly Putty",
+  "author": [
+   {
+    "family": "Cross",
+    "given": "Rod"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2012
+    ]
+   ]
+  },
+  "container-title": "American Journal of Physics",
+  "volume": "80",
+  "issue": "10",
+  "page": "870-875",
+  "DOI": "10.1119/1.4732086"
+ },
+ {
+  "id": "cross2012plasticine",
+  "type": "article-journal",
+  "title": "Elastic properties of Plasticine, Silly Putty, and tennis strings",
+  "author": [
+   {
+    "family": "Cross",
+    "given": "Rod"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2012
+    ]
+   ]
+  },
+  "container-title": "The Physics Teacher",
+  "volume": "50",
+  "issue": "9",
+  "page": "527-529",
+  "DOI": "10.1119/1.4767481"
  }
 ]

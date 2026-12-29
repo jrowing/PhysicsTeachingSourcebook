@@ -1292,47 +1292,6 @@ KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star
 
 **Idea from:** [@henly2006, note by MacInnes].
 
-### A model playback head
-
-Lay a row of flat magnadur magnets on the bench with poles alternately N and S facing up. Connect a coil of many turns (thousands) to an amplifier and loudspeaker, or to an oscilloscope, and slide it along just above the row. As the coil passes over each magnet, the flux through it changes and a p.d. is induced; move it faster and the note rises. It's exactly how the playback head of a tape recorder reads a magnetised tape.
-
-**Adapted from:** [@gibbs1999].
-
-::::::: {.callout-note collapse="true"}
-## Practical Info:
-
-:::::: columns
-::: {.column width="45%"}
-**Equipment**
-
--   3600 turn coil
-
--   At least ten magnadur magnets
-
--   Speaker or oscilloscope
-
--   Amplifier
-
-:::
-
-::: {.column width="10%"}
-<!-- empty column to create gap -->
-:::
-
-::: {.column width="45%"}
-**Age range / Keystage**
-
-KS3: {{< fa star >}} {{< fa star >}} {{< fa star >}}
-
-KS4: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
-
-KS5: {{< fa star >}}
-
-
-:::
-::::::
-:::::::
-
 ### An eddy-current brake
 
 Mount a disc of aluminium or copper on an axle so that it spins between two magnadur magnets about a centimetre apart, with opposite poles facing. Wind a thread round the axle, over a pulley, to a falling mass. Without the magnets the mass keeps accelerating; with them, it quickly settles to a steady speed, because the eddy currents induced in the disc produce a braking force that grows with speed. Compare it with a falling object reaching terminal velocity because of air resistance. Real eddy-current brakes are used on trains and roller-coasters.

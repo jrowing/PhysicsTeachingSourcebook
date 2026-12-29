@@ -865,15 +865,17 @@ KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star
 
 ### Silly putty
 
-Silly Putty (or one of its many copies) is great stuff, and you can find it in lots of toy shops. There are a couple of interesting kinds:
+Is Silly Putty a solid or a liquid? Roll some into a ball, drop it on the bench, and it bounces like rubber. Put the same ball down and carry on with the lesson. Ten minutes later it has slumped into a puddle. Give out small lumps and let students find a third behaviour for themselves: pull slowly and it stretches into a long thread; pull sharply and it snaps with a clean break.
 
-(a) one that glows in the dark, especially after it has been exposed to ultraviolet; (b) one that changes colour when it's warmed.
+What matters is how quickly you deform it. Rod Cross, at the University of Sydney, dropped masses onto cylinders of the stuff, then squashed them slowly in a testing machine. Hit quickly, it was springy, with a Young modulus of about 1.7 MPa. Squashed slowly, it flowed, with a viscosity of about 80 000 Pa s, tens of millions of times that of water. The switch between the two comes at around a tenth of a second, which is how long the stress inside takes to fade. A bounce is over in a few milliseconds, so the putty hasn't time to flow. A slump takes minutes, so it has all the time it needs.
 
-They have the same mechanical properties. Hold a ball of it by one side and it slowly sags; drop it and it bounces; hit it with a hammer and it shatters. Hold a piece in both hands and pull it sharply and it snaps, but pull it slowly and it stretches out into a long string.
+Make it an investigation. Roll identical cylinders, stand a different mass on each, and photograph them against a ruler every 30 s. Then drop balls from 1 m and measure the bounce, straight from the fridge, at room temperature, and after being warmed in the hand. Try Plasticine alongside it. Pressed slowly, the two behave much alike. Dropped, one bounces and the other lands with a thud.
 
-**Safety:** eye protection and a safety screen against flying fragments. Only use short-wave UV lamps if the direct radiation is screened from people's eyes by glass or something opaque.
+It's a good way into some much bigger things. The Earth's mantle carries earthquake waves like a solid, but it also creeps along by a few centimetres a year. Whether something is solid or liquid can depend on how long you're prepared to watch.
 
-**Adapted from:** [@gibbs1999].
+**Safety:** keep it off clothes, hair and carpets, because it flows into them too.
+
+**Adapted from:** [@cross2012putty]; [@cross2012plasticine].
 
 ### Why there's a limit to how big things can be
 
