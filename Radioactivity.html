@@ -1,0 +1,1853 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.6.42">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+
+<title>27&nbsp; Radioactivity – The Physics Teaching Sourcebook</title>
+<style>
+code{white-space: pre-wrap;}
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: min(4vw, 1.5em);}
+div.column{flex: auto; overflow-x: auto;}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+/* CSS for citations */
+div.csl-bib-body { }
+div.csl-entry {
+  clear: both;
+  margin-bottom: 0em;
+}
+.hanging-indent div.csl-entry {
+  margin-left:2em;
+  text-indent:-2em;
+}
+div.csl-left-margin {
+  min-width:2em;
+  float:left;
+}
+div.csl-right-inline {
+  margin-left:2em;
+  padding-left:1em;
+}
+div.csl-indent {
+  margin-left: 2em;
+}</style>
+
+
+<script src="site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="site_libs/quarto-nav/headroom.min.js"></script>
+<script src="site_libs/clipboard/clipboard.min.js"></script>
+<script src="site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="site_libs/quarto-search/fuse.min.js"></script>
+<script src="site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="./">
+<link href="./QuickDemos.html" rel="next">
+<link href="./NuclearPhysics.html" rel="prev">
+<script src="site_libs/quarto-html/quarto.js"></script>
+<script src="site_libs/quarto-html/popper.min.js"></script>
+<script src="site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="site_libs/quarto-html/anchor.min.js"></script>
+<link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-b2d9fb69a705f84b18c767c904a7c72d.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-dark-cf07e1fd236fdd1c614a8abb0e8bc14d.css" rel="prefetch" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
+<script src="site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="site_libs/bootstrap/bootstrap-9feedd3116256195bc508469078741c2.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-dark-e4bfd3f7c08126a5521f381786dc12f6.min.css" rel="prefetch" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<script id="quarto-search-options" type="application/json">{
+  "location": "sidebar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "start",
+  "type": "textbox",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "language": {
+    "search-no-results-text": "No results",
+    "search-matching-documents-text": "matching documents",
+    "search-copy-link-title": "Copy link to search",
+    "search-hide-matches-text": "Hide additional matches",
+    "search-more-match-text": "more match in this document",
+    "search-more-matches-text": "more matches in this document",
+    "search-clear-button-title": "Clear",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Cancel",
+    "search-submit-button-title": "Submit",
+    "search-label": "Search"
+  }
+}</script>
+<style>html{ scroll-behavior: smooth; }</style>
+<!-- Keeps the light/dark choice in step with the rest of jrowing.com.
+     jrowing.com stores it as localStorage "theme" = "light" | "dark";
+     Quarto stores it as "quarto-color-scheme" = "default" | "alternate". -->
+<script>
+  (function () {
+    try {
+      var site = localStorage.getItem('theme');
+      if (!site) {
+        site = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+      }
+      localStorage.setItem('quarto-color-scheme', site === 'dark' ? 'alternate' : 'default');
+      document.addEventListener('click', function (e) {
+        if (!e.target.closest('.quarto-color-scheme-toggle')) return;
+        setTimeout(function () {
+          var q = localStorage.getItem('quarto-color-scheme');
+          localStorage.setItem('theme', q === 'alternate' ? 'dark' : 'light');
+        }, 0);
+      });
+    } catch (err) {}
+  })();
+</script>
+
+  <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
+  <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml-full.js" type="text/javascript"></script>
+
+<script type="text/javascript">
+const typesetMath = (el) => {
+  if (window.MathJax) {
+    // MathJax Typeset
+    window.MathJax.typeset([el]);
+  } else if (window.katex) {
+    // KaTeX Render
+    var mathElements = el.getElementsByClassName("math");
+    var macros = [];
+    for (var i = 0; i < mathElements.length; i++) {
+      var texText = mathElements[i].firstChild;
+      if (mathElements[i].tagName == "SPAN") {
+        window.katex.render(texText.data, mathElements[i], {
+          displayMode: mathElements[i].classList.contains('display'),
+          throwOnError: false,
+          macros: macros,
+          fleqn: false
+        });
+      }
+    }
+  }
+}
+window.Quarto = {
+  typesetMath
+};
+</script>
+
+</head>
+
+<body class="nav-sidebar docked nav-fixed slimcontent">
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+    <nav class="navbar navbar-expand-lg " data-bs-theme="dark">
+      <div class="navbar-container container-fluid">
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" role="menu" aria-expanded="false" aria-label="Toggle navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+  <span class="navbar-toggler-icon"></span>
+</button>
+          <div class="collapse navbar-collapse" id="navbarCollapse">
+            <ul class="navbar-nav navbar-nav-scroll me-auto">
+  <li class="nav-item">
+    <a class="nav-link" href="https://www.jrowing.com/"> 
+<span class="menu-text">J. <em>Rowing</em></span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="https://www.jrowing.com/resources.html"> 
+<span class="menu-text">Resources</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="https://www.jrowing.com/writing.html"> 
+<span class="menu-text">Writing</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link active" href="./index.html" aria-current="page"> 
+<span class="menu-text">Physics Teaching Sourcebook</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="https://www.jrowing.com/9702.html"> 
+<span class="menu-text">9702 Physics</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="https://www.jrowing.com/ib-physics.html"> 
+<span class="menu-text">IB Physics</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="https://www.jrowing.com/resources/pearls.html"> 
+<span class="menu-text">Pearls of wisdom</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="https://www.jrowing.com/planner.html"> 
+<span class="menu-text">Planner</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="https://www.jrowing.com/cv.html"> 
+<span class="menu-text">CV</span></a>
+  </li>  
+</ul>
+            <ul class="navbar-nav navbar-nav-scroll ms-auto">
+  <li class="nav-item">
+    <a class="nav-link" href="./licence.html"> 
+<span class="menu-text">v0.9 beta</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="https://buymeacoffee.com/jrowing"> 
+<span class="menu-text">☕ Support</span></a>
+  </li>  
+</ul>
+          </div> <!-- /navcollapse -->
+            <div class="quarto-navbar-tools tools-wide">
+    <a href="https://github.com/jrowing/PhysicsTeachingSourcebook" title="Source Code" class="quarto-navigation-tool px-1" aria-label="Source Code"><i class="bi bi-github"></i></a>
+    <a href="./The-Physics-Teaching-Sourcebook.pdf" title="Download PDF" class="quarto-navigation-tool px-1" aria-label="Download PDF"><i class="bi bi-file-pdf"></i></a>
+  <a href="" class="quarto-color-scheme-toggle quarto-navigation-tool  px-1" onclick="window.quartoToggleColorScheme(); return false;" title="Toggle dark mode"><i class="bi"></i></a>
+  <a href="" class="quarto-reader-toggle quarto-navigation-tool px-1" onclick="window.quartoToggleReader(); return false;" title="Toggle reader mode">
+  <div class="quarto-reader-toggle-btn">
+  <i class="bi"></i>
+  </div>
+</a>
+</div>
+      </div> <!-- /container-fluid -->
+    </nav>
+  <nav class="quarto-secondary-nav">
+    <div class="container-fluid d-flex">
+      <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+        <i class="bi bi-layout-text-sidebar-reverse"></i>
+      </button>
+        <nav class="quarto-page-breadcrumbs" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./Quanta.html">Nuclear &amp; Quantum</a></li><li class="breadcrumb-item"><a href="./Radioactivity.html"><span class="chapter-number">27</span>&nbsp; <span class="chapter-title">Radioactivity</span></a></li></ol></nav>
+        <a class="flex-grow-1" role="navigation" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
+        </a>
+      <button type="button" class="btn quarto-search-button" aria-label="Search" onclick="window.quartoOpenSearch();">
+        <i class="bi bi-search"></i>
+      </button>
+    </div>
+  </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article page-navbar">
+<!-- sidebar -->
+  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation docked overflow-auto">
+        <div class="mt-2 flex-shrink-0 align-items-center">
+        <div class="sidebar-search">
+        <div id="quarto-search" class="" title="Search"></div>
+        </div>
+        </div>
+    <div class="sidebar-menu-container"> 
+    <ul class="list-unstyled mt-1">
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./index.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Preface</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./licence.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Licence and disclaimer</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./HowToUse.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">How to use this book</span></a>
+  </div>
+</li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" role="navigation" aria-expanded="false">
+ <span class="menu-text">Introductions</span></a>
+          <a class="sidebar-item-toggle text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" role="navigation" aria-expanded="false" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-1" class="collapse list-unstyled sidebar-section depth1 ">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./PhyPhox.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">1</span>&nbsp; <span class="chapter-title">Phy-Phox: Physics Phone Experiments</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./PhET.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">2</span>&nbsp; <span class="chapter-title">PhET Interactive Simulations</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./Scientific.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">3</span>&nbsp; <span class="chapter-title">Scientific Enquiry</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-2" role="navigation" aria-expanded="false">
+ <span class="menu-text">The Basics</span></a>
+          <a class="sidebar-item-toggle text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-2" role="navigation" aria-expanded="false" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-2" class="collapse list-unstyled sidebar-section depth1 ">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./BasicPhysics.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">4</span>&nbsp; <span class="chapter-title">Basic Physics</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./WorkEnergyPower.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">5</span>&nbsp; <span class="chapter-title">Work, Energy, &amp; Power</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-3" role="navigation" aria-expanded="false">
+ <span class="menu-text">Mechanics</span></a>
+          <a class="sidebar-item-toggle text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-3" role="navigation" aria-expanded="false" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-3" class="collapse list-unstyled sidebar-section depth1 ">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./ForcesNewton.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">6</span>&nbsp; <span class="chapter-title">Forces and Newton’s Laws</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./Inertia.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">7</span>&nbsp; <span class="chapter-title">Inertia</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./Momentum.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">8</span>&nbsp; <span class="chapter-title">Momentum</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./CircularMotion.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">9</span>&nbsp; <span class="chapter-title">Circular Motion</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./Friction.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">10</span>&nbsp; <span class="chapter-title">Friction</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./Statics.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">11</span>&nbsp; <span class="chapter-title">Statics</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./Elasticity.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">12</span>&nbsp; <span class="chapter-title">Elasticity</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./Fluids.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">13</span>&nbsp; <span class="chapter-title">Fluids</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./MiscMechanics.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">14</span>&nbsp; <span class="chapter-title">Miscellaneous Mechanics</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-4" role="navigation" aria-expanded="false">
+ <span class="menu-text">The Earth and Beyond</span></a>
+          <a class="sidebar-item-toggle text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-4" role="navigation" aria-expanded="false" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-4" class="collapse list-unstyled sidebar-section depth1 ">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./Astronomy.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">15</span>&nbsp; <span class="chapter-title">Astronomy</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-5" role="navigation" aria-expanded="false">
+ <span class="menu-text">Electricity</span></a>
+          <a class="sidebar-item-toggle text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-5" role="navigation" aria-expanded="false" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-5" class="collapse list-unstyled sidebar-section depth1 ">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./CurrentElectricity.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">16</span>&nbsp; <span class="chapter-title">Current Electricity</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./Capacitors.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">17</span>&nbsp; <span class="chapter-title">Capacitors</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./Electromagnetism.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">18</span>&nbsp; <span class="chapter-title">Electromagnetism</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-6" role="navigation" aria-expanded="false">
+ <span class="menu-text">Fields</span></a>
+          <a class="sidebar-item-toggle text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-6" role="navigation" aria-expanded="false" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-6" class="collapse list-unstyled sidebar-section depth1 ">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./Electrostatics.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">19</span>&nbsp; <span class="chapter-title">Electrostatics</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./Gravity.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">20</span>&nbsp; <span class="chapter-title">Gravity</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-7" role="navigation" aria-expanded="false">
+ <span class="menu-text">Thermal Physics</span></a>
+          <a class="sidebar-item-toggle text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-7" role="navigation" aria-expanded="false" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-7" class="collapse list-unstyled sidebar-section depth1 ">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./GasLaws.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">21</span>&nbsp; <span class="chapter-title">Gas Laws</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./ThermalPhysics.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">22</span>&nbsp; <span class="chapter-title">Thermal Physics</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-8" role="navigation" aria-expanded="false">
+ <span class="menu-text">Waves &amp; Optics</span></a>
+          <a class="sidebar-item-toggle text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-8" role="navigation" aria-expanded="false" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-8" class="collapse list-unstyled sidebar-section depth1 ">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./VibrationsWaves.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">23</span>&nbsp; <span class="chapter-title">Vibrations and Waves</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./optics.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">24</span>&nbsp; <span class="chapter-title">Optics</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-9" role="navigation" aria-expanded="true">
+ <span class="menu-text">Nuclear &amp; Quantum</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-9" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-9" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./Quanta.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">25</span>&nbsp; <span class="chapter-title">Quanta</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./NuclearPhysics.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">26</span>&nbsp; <span class="chapter-title">Nuclear Physics</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./Radioactivity.html" class="sidebar-item-text sidebar-link active">
+ <span class="menu-text"><span class="chapter-number">27</span>&nbsp; <span class="chapter-title">Radioactivity</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-10" role="navigation" aria-expanded="false">
+ <span class="menu-text">Quick Demonstrations</span></a>
+          <a class="sidebar-item-toggle text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-10" role="navigation" aria-expanded="false" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-10" class="collapse list-unstyled sidebar-section depth1 ">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./QuickDemos.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">28</span>&nbsp; <span class="chapter-title">Quick Demonstrations</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./references.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">References</span></a>
+  </div>
+</li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-11" role="navigation" aria-expanded="false">
+ <span class="menu-text">Appendices</span></a>
+          <a class="sidebar-item-toggle text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-11" role="navigation" aria-expanded="false" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-11" class="collapse list-unstyled sidebar-section depth1 ">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./MoreResources.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">A</span>&nbsp; <span class="chapter-title">More Resources</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./PictureCredits.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">B</span>&nbsp; <span class="chapter-title">Picture credits</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+    </ul>
+    </div>
+</nav>
+<div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" class="toc-active">
+    <h2 id="toc-title">On this page</h2>
+   
+  <ul>
+  <li><a href="#basic-theory" id="toc-basic-theory" class="nav-link active" data-scroll-target="#basic-theory"><span class="header-section-number">27.1</span> Basic Theory</a>
+  <ul class="collapse">
+  <li><a href="#atomic-structure" id="toc-atomic-structure" class="nav-link" data-scroll-target="#atomic-structure"><span class="header-section-number">27.1.1</span> Atomic Structure</a></li>
+  <li><a href="#types-of-radiation" id="toc-types-of-radiation" class="nav-link" data-scroll-target="#types-of-radiation"><span class="header-section-number">27.1.2</span> Types of Radiation</a></li>
+  <li><a href="#nuclear-equations" id="toc-nuclear-equations" class="nav-link" data-scroll-target="#nuclear-equations"><span class="header-section-number">27.1.3</span> Nuclear Equations</a></li>
+  <li><a href="#activity-and-decay" id="toc-activity-and-decay" class="nav-link" data-scroll-target="#activity-and-decay"><span class="header-section-number">27.1.4</span> Activity and Decay</a></li>
+  <li><a href="#half-life" id="toc-half-life" class="nav-link" data-scroll-target="#half-life"><span class="header-section-number">27.1.5</span> Half-life</a></li>
+  <li><a href="#measuring-radioactivity" id="toc-measuring-radioactivity" class="nav-link" data-scroll-target="#measuring-radioactivity"><span class="header-section-number">27.1.6</span> Measuring Radioactivity</a></li>
+  <li><a href="#applications-of-radioactivity" id="toc-applications-of-radioactivity" class="nav-link" data-scroll-target="#applications-of-radioactivity"><span class="header-section-number">27.1.7</span> Applications of Radioactivity</a></li>
+  <li><a href="#safety-and-hazards" id="toc-safety-and-hazards" class="nav-link" data-scroll-target="#safety-and-hazards"><span class="header-section-number">27.1.8</span> Safety and Hazards</a></li>
+  </ul></li>
+  <li><a href="#stories-to-enrich" id="toc-stories-to-enrich" class="nav-link" data-scroll-target="#stories-to-enrich"><span class="header-section-number">27.2</span> Stories to enrich</a>
+  <ul class="collapse">
+  <li><a href="#becquerels-accidental-discovery" id="toc-becquerels-accidental-discovery" class="nav-link" data-scroll-target="#becquerels-accidental-discovery"><span class="header-section-number">27.2.1</span> Becquerel’s Accidental Discovery</a></li>
+  <li><a href="#marie-curies-nobel-winning-hunt" id="toc-marie-curies-nobel-winning-hunt" class="nav-link" data-scroll-target="#marie-curies-nobel-winning-hunt"><span class="header-section-number">27.2.2</span> Marie Curie’s Nobel-Winning Hunt</a></li>
+  <li><a href="#rutherfords-gold-foil-surprise" id="toc-rutherfords-gold-foil-surprise" class="nav-link" data-scroll-target="#rutherfords-gold-foil-surprise"><span class="header-section-number">27.2.3</span> Rutherford’s Gold Foil Surprise</a></li>
+  <li><a href="#the-radium-girls-a-tragic-lesson-in-radiation-safety" id="toc-the-radium-girls-a-tragic-lesson-in-radiation-safety" class="nav-link" data-scroll-target="#the-radium-girls-a-tragic-lesson-in-radiation-safety"><span class="header-section-number">27.2.4</span> The Radium Girls: A Tragic Lesson in Radiation Safety</a></li>
+  <li><a href="#the-manhattan-project-power-and-peril" id="toc-the-manhattan-project-power-and-peril" class="nav-link" data-scroll-target="#the-manhattan-project-power-and-peril"><span class="header-section-number">27.2.5</span> The Manhattan Project: Power and Peril</a></li>
+  <li><a href="#the-mystery-of-alpha-beta-and-gamma-rays" id="toc-the-mystery-of-alpha-beta-and-gamma-rays" class="nav-link" data-scroll-target="#the-mystery-of-alpha-beta-and-gamma-rays"><span class="header-section-number">27.2.6</span> The Mystery of Alpha, Beta, and Gamma Rays</a></li>
+  <li><a href="#marie-curies-legacy-and-the-radium-institute" id="toc-marie-curies-legacy-and-the-radium-institute" class="nav-link" data-scroll-target="#marie-curies-legacy-and-the-radium-institute"><span class="header-section-number">27.2.7</span> Marie Curie’s Legacy and the Radium Institute</a></li>
+  <li><a href="#the-discovery-of-nuclear-decay-chains" id="toc-the-discovery-of-nuclear-decay-chains" class="nav-link" data-scroll-target="#the-discovery-of-nuclear-decay-chains"><span class="header-section-number">27.2.8</span> The Discovery of Nuclear Decay Chains</a></li>
+  <li><a href="#the-tragedy-and-triumph-of-radiation-exposure" id="toc-the-tragedy-and-triumph-of-radiation-exposure" class="nav-link" data-scroll-target="#the-tragedy-and-triumph-of-radiation-exposure"><span class="header-section-number">27.2.9</span> The Tragedy and Triumph of Radiation Exposure</a></li>
+  </ul></li>
+  <li><a href="#practical-work-and-demos" id="toc-practical-work-and-demos" class="nav-link" data-scroll-target="#practical-work-and-demos"><span class="header-section-number">27.3</span> Practical work and Demos</a>
+  <ul class="collapse">
+  <li><a href="#how-thin-a-barrier-stops-alpha" id="toc-how-thin-a-barrier-stops-alpha" class="nav-link" data-scroll-target="#how-thin-a-barrier-stops-alpha"><span class="header-section-number">27.3.1</span> How thin a barrier stops alpha?</a></li>
+  <li><a href="#exponential-decay-with-a-draining-tube" id="toc-exponential-decay-with-a-draining-tube" class="nav-link" data-scroll-target="#exponential-decay-with-a-draining-tube"><span class="header-section-number">27.3.2</span> Exponential decay with a draining tube</a></li>
+  <li><a href="#half-life---wooden-or-plastic-blocks-or-dice" id="toc-half-life---wooden-or-plastic-blocks-or-dice" class="nav-link" data-scroll-target="#half-life---wooden-or-plastic-blocks-or-dice"><span class="header-section-number">27.3.3</span> Half life - wooden or plastic blocks or dice</a></li>
+  <li><a href="#a-waterfall-of-decays" id="toc-a-waterfall-of-decays" class="nav-link" data-scroll-target="#a-waterfall-of-decays"><span class="header-section-number">27.3.4</span> A waterfall of decays</a></li>
+  <li><a href="#radioactive-salt" id="toc-radioactive-salt" class="nav-link" data-scroll-target="#radioactive-salt"><span class="header-section-number">27.3.5</span> Radioactive salt</a></li>
+  <li><a href="#the-radioactive-balloon" id="toc-the-radioactive-balloon" class="nav-link" data-scroll-target="#the-radioactive-balloon"><span class="header-section-number">27.3.6</span> The radioactive balloon</a></li>
+  <li><a href="#popcorn-decay" id="toc-popcorn-decay" class="nav-link" data-scroll-target="#popcorn-decay"><span class="header-section-number">27.3.7</span> Popcorn decay</a></li>
+  <li><a href="#the-half-life-of-beer-foam" id="toc-the-half-life-of-beer-foam" class="nav-link" data-scroll-target="#the-half-life-of-beer-foam"><span class="header-section-number">27.3.8</span> The half-life of beer foam</a></li>
+  <li><a href="#the-dog-poo-analogy" id="toc-the-dog-poo-analogy" class="nav-link" data-scroll-target="#the-dog-poo-analogy"><span class="header-section-number">27.3.9</span> The dog poo analogy</a></li>
+  <li><a href="#seeing-single-atoms-decay-the-spinthariscope" id="toc-seeing-single-atoms-decay-the-spinthariscope" class="nav-link" data-scroll-target="#seeing-single-atoms-decay-the-spinthariscope"><span class="header-section-number">27.3.10</span> Seeing single atoms decay: the spinthariscope</a></li>
+  <li><a href="#bending-beta-particles-round-a-corner" id="toc-bending-beta-particles-round-a-corner" class="nav-link" data-scroll-target="#bending-beta-particles-round-a-corner"><span class="header-section-number">27.3.11</span> Bending beta particles round a corner</a></li>
+  </ul></li>
+  </ul>
+<div class="toc-actions"><ul><li><a href="https://github.com/jrowing/PhysicsTeachingSourcebook/edit/main/Radioactivity.qmd" class="toc-action"><i class="bi bi-github"></i>Edit this page</a></li><li><a href="https://github.com/jrowing/PhysicsTeachingSourcebook/issues/new" class="toc-action"><i class="bi empty"></i>Report an issue</a></li></ul></div></nav>
+    </div>
+<!-- main -->
+<main class="content page-columns page-full" id="quarto-document-content">
+
+<header id="title-block-header" class="quarto-title-block default"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./Quanta.html">Nuclear &amp; Quantum</a></li><li class="breadcrumb-item"><a href="./Radioactivity.html"><span class="chapter-number">27</span>&nbsp; <span class="chapter-title">Radioactivity</span></a></li></ol></nav>
+<div class="quarto-title">
+<h1 class="title"><span class="chapter-number">27</span>&nbsp; <span class="chapter-title">Radioactivity</span></h1>
+</div>
+
+
+
+<div class="quarto-title-meta">
+
+    
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<section id="basic-theory" class="level2" data-number="27.1">
+<h2 data-number="27.1" class="anchored" data-anchor-id="basic-theory"><span class="header-section-number">27.1</span> Basic Theory</h2>
+<section id="atomic-structure" class="level3" data-number="27.1.1">
+<h3 data-number="27.1.1" class="anchored" data-anchor-id="atomic-structure"><span class="header-section-number">27.1.1</span> Atomic Structure</h3>
+<ul>
+<li>The <strong>nucleus</strong> contains <strong>protons</strong> (charge +1) and <strong>neutrons</strong> (no charge), together called nucleons.</li>
+<li>The electrons are outside the nucleus, in shells.</li>
+</ul>
+<p>A nuclide is written <span class="math display">\[
+{}^A_Z\text{X}
+\]</span> where <span class="math inline">\(A\)</span> is the mass number (protons + neutrons), <span class="math inline">\(Z\)</span> is the atomic number (protons) and X is the chemical symbol.</p>
+</section>
+<section id="types-of-radiation" class="level3" data-number="27.1.2">
+<h3 data-number="27.1.2" class="anchored" data-anchor-id="types-of-radiation"><span class="header-section-number">27.1.2</span> Types of Radiation</h3>
+<table class="table">
+<colgroup>
+<col style="width: 33%">
+<col style="width: 30%">
+<col style="width: 36%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Type</th>
+<th>Symbol</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>Alpha</strong></td>
+<td><span class="math inline">\(\alpha\)</span> or <span class="math inline">\({}^4_2\text{He}\)</span></td>
+<td>2 protons, 2 neutrons (helium nucleus); strongly ionising, weakly penetrating</td>
+</tr>
+<tr class="even">
+<td><strong>Beta-minus</strong></td>
+<td><span class="math inline">\(\beta^-\)</span></td>
+<td>High-energy electron emitted when a neutron converts to a proton</td>
+</tr>
+<tr class="odd">
+<td><strong>Beta-plus</strong></td>
+<td><span class="math inline">\(\beta^+\)</span></td>
+<td>Positron emitted when a proton converts to a neutron</td>
+</tr>
+<tr class="even">
+<td><strong>Gamma</strong></td>
+<td><span class="math inline">\(\gamma\)</span></td>
+<td>Electromagnetic wave; emitted from nucleus in an excited state; weakly ionising, highly penetrating</td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="nuclear-equations" class="level3" data-number="27.1.3">
+<h3 data-number="27.1.3" class="anchored" data-anchor-id="nuclear-equations"><span class="header-section-number">27.1.3</span> Nuclear Equations</h3>
+<ul>
+<li><p><strong>Alpha decay</strong>: <span class="math display">\[
+{}^A_Z\text{X} \rightarrow {}^{A-4}_{Z-2}\text{Y} + {}^4_2\text{He}
+\]</span></p></li>
+<li><p><strong>Beta-minus decay</strong>: <span class="math display">\[
+{}^A_Z\text{X} \rightarrow {}^A_{Z+1}\text{Y} + \beta^- + \bar{\nu}_e
+\]</span></p></li>
+<li><p><strong>Beta-plus decay</strong>: <span class="math display">\[
+{}^A_Z\text{X} \rightarrow {}^A_{Z-1}\text{Y} + \beta^+ + \nu_e
+\]</span></p></li>
+<li><p><strong>Gamma emission</strong>: <span class="math display">\[
+{}^A_Z\text{X}^* \rightarrow {}^A_Z\text{X} + \gamma
+\]</span></p></li>
+</ul>
+</section>
+<section id="activity-and-decay" class="level3" data-number="27.1.4">
+<h3 data-number="27.1.4" class="anchored" data-anchor-id="activity-and-decay"><span class="header-section-number">27.1.4</span> Activity and Decay</h3>
+<ul>
+<li>The <strong>activity</strong> <span class="math inline">\(A\)</span> is the number of decays per second, in becquerels (Bq): <span class="math display">\[
+A = \lambda N
+\]</span> where <span class="math inline">\(\lambda\)</span> is the decay constant (s⁻¹) and <span class="math inline">\(N\)</span> is the number of undecayed nuclei.</li>
+<li>Both fall off exponentially: <span class="math display">\[
+N = N_0 e^{-\lambda t}, \qquad A = A_0 e^{-\lambda t}
+\]</span></li>
+</ul>
+</section>
+<section id="half-life" class="level3" data-number="27.1.5">
+<h3 data-number="27.1.5" class="anchored" data-anchor-id="half-life"><span class="header-section-number">27.1.5</span> Half-life</h3>
+<ul>
+<li>The <strong>half-life</strong> <span class="math inline">\(T_{1/2}\)</span> is the time for half of the radioactive nuclei to decay.</li>
+</ul>
+<p>It’s linked to the decay constant by <span class="math display">\[
+T_{1/2} = \frac{\ln 2}{\lambda}
+\]</span></p>
+</section>
+<section id="measuring-radioactivity" class="level3" data-number="27.1.6">
+<h3 data-number="27.1.6" class="anchored" data-anchor-id="measuring-radioactivity"><span class="header-section-number">27.1.6</span> Measuring Radioactivity</h3>
+<ul>
+<li>We usually detect radiation with a <strong>Geiger-Müller tube</strong> and counter.</li>
+<li>Always measure the background count and subtract it.</li>
+<li>The <strong>becquerel</strong> (Bq) is one decay per second; the <strong>sievert</strong> (Sv) measures the effect of a dose on the body.</li>
+</ul>
+</section>
+<section id="applications-of-radioactivity" class="level3" data-number="27.1.7">
+<h3 data-number="27.1.7" class="anchored" data-anchor-id="applications-of-radioactivity"><span class="header-section-number">27.1.7</span> Applications of Radioactivity</h3>
+<ul>
+<li><strong>Medicine</strong>: PET scans, tracers, radiotherapy</li>
+<li><strong>Industry</strong>: thickness monitoring, leak detection with tracers</li>
+<li><strong>Carbon dating</strong>: using <span class="math inline">\(^{14}\)</span>C to find the age of things that were once alive</li>
+<li><strong>Smoke detectors</strong>: alpha particles from americium-241</li>
+</ul>
+</section>
+<section id="safety-and-hazards" class="level3" data-number="27.1.8">
+<h3 data-number="27.1.8" class="anchored" data-anchor-id="safety-and-hazards"><span class="header-section-number">27.1.8</span> Safety and Hazards</h3>
+<ul>
+<li><strong>Ionising radiation</strong> can damage DNA and living tissue.</li>
+<li>Alpha is stopped by paper or skin, beta by a few millimetres of aluminium, and gamma is only reduced by thick lead or concrete.</li>
+<li>Handle sources with tongs, keep the time short and the distance large.</li>
+</ul>
+<p>For a fuller treatment, see Paul Peter Urone and Roger Hinrichs, <a href="https://openstax.org/details/books/college-physics-2e"><em>College Physics 2e</em></a> (OpenStax, 2022), chapter 31.</p>
+</section>
+</section>
+<section id="stories-to-enrich" class="level2 page-columns page-full" data-number="27.2">
+<h2 data-number="27.2" class="anchored" data-anchor-id="stories-to-enrich"><span class="header-section-number">27.2</span> Stories to enrich</h2>
+<section id="becquerels-accidental-discovery" class="level3 page-columns page-full" data-number="27.2.1">
+<h3 data-number="27.2.1" class="anchored" data-anchor-id="becquerels-accidental-discovery"><span class="header-section-number">27.2.1</span> Becquerel’s Accidental Discovery</h3>
+
+<div class="no-row-height column-margin column-container page-columns page-full"><div class="demo-margin beside-h3 page-columns page-full">
+<div class="margin-references">
+<p>Becquerel, Henri. 1896. <span>“Sur Les Radiations Émises Par Phosphorescence.”</span> <em>Comptes Rendus de l’Académie Des Sciences</em> 122: 420–21.</p>
+<p>Nobel Prize Outreach. 2024. <a href="https://www.nobelprize.org/prizes/physics/1903/summary/"><span>“The Nobel Prize in Physics 1903.”</span></a><span class="citation" data-cites="becquerel1896 nobel1903" hidden=""></span></p>
+</div>
+</div></div><p>In 1896 Henri Becquerel was trying to find out whether phosphorescent materials gave off X-rays after being left in sunlight. He wrapped photographic plates in black paper and put uranium salts on top. A few cloudy days in Paris meant he put one set away in a drawer without exposing it to the Sun, and when he developed the plates anyway, they were fogged just as strongly. The uranium was giving off radiation all by itself.</p>
+<p>One of his 1896 plates shows the shadow of a small metal Maltese cross he’d put between the uranium salt and the plate. It’s worth showing students, because you can see straight away that the radiation can be stopped by metal.</p>
+<p><em>Sources:</em> <span class="citation" data-cites="becquerel1896 nobel1903">(<a href="#ref-becquerel1896" role="doc-biblioref">Becquerel 1896</a>; <a href="#ref-nobel1903" role="doc-biblioref">Nobel Prize Outreach 2024</a>)</span></p>
+</section>
+<section id="marie-curies-nobel-winning-hunt" class="level3 page-columns page-full" data-number="27.2.2">
+<h3 data-number="27.2.2" class="anchored" data-anchor-id="marie-curies-nobel-winning-hunt"><span class="header-section-number">27.2.2</span> Marie Curie’s Nobel-Winning Hunt</h3>
+
+<div class="no-row-height column-margin column-container page-columns page-full"><div class="demo-margin beside-h3 page-columns page-full">
+<div class="margin-references">
+<p>Curie, Pierre, Marie Curie, and Gustave Bémont. 1898. <span>“Sur Une Nouvelle Substance Fortement Radio-Active, Contenue Dans La Pechblende.”</span> <em>Comptes Rendus de l’Académie Des Sciences</em> 127: 1215–17.</p>
+<p>Nobel Prize Outreach. 2024. <a href="https://www.nobelprize.org/prizes/physics/1903/summary/"><span>“The Nobel Prize in Physics 1903.”</span></a><span class="citation" data-cites="curie1898 nobel1903" hidden=""></span></p>
+</div>
+</div></div><p>Marie and Pierre Curie spent years processing tonnes of pitchblende, the ore uranium comes from, to isolate tiny amounts of two new elements, which they called polonium (after Marie’s home country, Poland) and radium. Marie Curie coined the word “radioactivity”. She won two Nobel prizes, in physics and in chemistry, and her notebooks are still so radioactive that they’re kept in lead-lined boxes.</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="images/stories/pitchblende.jpg" class="story-picture in-text img-fluid figure-img" style="width:60.0%"></p>
+<figcaption>Pitchblende. <em>Geomartin, CC BY-SA 3.0.</em></figcaption>
+</figure>
+</div>
+<p><em>Sources:</em> <span class="citation" data-cites="curie1898 nobel1903">(<a href="#ref-curie1898" role="doc-biblioref">Curie, Curie, and Bémont 1898</a>; <a href="#ref-nobel1903" role="doc-biblioref">Nobel Prize Outreach 2024</a>)</span></p>
+</section>
+<section id="rutherfords-gold-foil-surprise" class="level3 page-columns page-full" data-number="27.2.3">
+<h3 data-number="27.2.3" class="anchored" data-anchor-id="rutherfords-gold-foil-surprise"><span class="header-section-number">27.2.3</span> Rutherford’s Gold Foil Surprise</h3>
+
+<div class="no-row-height column-margin column-container page-columns page-full"><div class="demo-margin beside-h3 page-columns page-full">
+<div class="margin-references">
+<p>Geiger, H., and E. Marsden. 1909. <a href="https://doi.org/10.1098/rspa.1909.0054"><span>“On a Diffuse Reflection of the Alpha-Particles.”</span></a> <em>Proceedings of the Royal Society of London A</em> 82: 495–500.</p>
+<p>Rutherford, E. 1911. <a href="https://doi.org/10.1080/14786440508637080"><span>“The Scattering of Alpha and Beta Particles by Matter and the Structure of the Atom.”</span></a> <em>Philosophical Magazine</em> 21: 669–88.<span class="citation" data-cites="geiger1909 rutherford1911" hidden=""></span></p>
+</div>
+</div></div><p>In 1909 Hans Geiger and Ernest Marsden, working in Ernest Rutherford’s laboratory in Manchester, fired alpha particles at very thin gold foil. Almost all of them went straight through, but about one in 8000 bounced back by more than 90°. Rutherford compared it to firing a huge naval shell at a sheet of tissue paper and having it bounce back at you. In 1911 he explained it: nearly all the mass of an atom is in a tiny, positively charged nucleus.</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="images/stories/geiger-marsden.png" class="story-picture in-text img-fluid figure-img" style="width:51.0%"></p>
+<figcaption>A computer drawing of Geiger and Marsden’s apparatus. <em>Kurzon, CC BY 3.0.</em></figcaption>
+</figure>
+</div>
+<p><em>Sources:</em> <span class="citation" data-cites="geiger1909 rutherford1911">(<a href="#ref-geiger1909" role="doc-biblioref">Geiger and Marsden 1909</a>; <a href="#ref-rutherford1911" role="doc-biblioref">Rutherford 1911</a>)</span></p>
+</section>
+<section id="the-radium-girls-a-tragic-lesson-in-radiation-safety" class="level3 page-columns page-full" data-number="27.2.4">
+<h3 data-number="27.2.4" class="anchored" data-anchor-id="the-radium-girls-a-tragic-lesson-in-radiation-safety"><span class="header-section-number">27.2.4</span> The Radium Girls: A Tragic Lesson in Radiation Safety</h3>
+
+<div class="no-row-height column-margin column-container page-columns page-full"><div class="demo-margin beside-h3 page-columns page-full">
+<div class="margin-references">
+<p>Moore, Kate. 2017. <em>The Radium Girls: The Dark Story of America’s Shining Women</em>. Sourcebooks.<span class="citation" data-cites="moore2017" hidden=""></span></p>
+</div>
+</div></div><p>In the 1910s and 20s, women in factories in New Jersey and Illinois painted watch dials with luminous radium paint. They were told it was harmless, and to keep a fine point on their brushes they shaped them with their lips. Many of them developed anaemia, broken bones and cancers of the jaw. A group of them, who became known as the Radium Girls, took their employer to court in 1928, and their case helped establish workers’ rights to compensation and the safety rules we now take for granted.</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="images/stories/undark.jpg" class="story-picture in-text img-fluid figure-img" style="width:37.0%"></p>
+<figcaption>A 1921 advertisement for Undark, a radium paint. <em>Radium Luminous Material Corporation, public domain.</em></figcaption>
+</figure>
+</div>
+<p><em>Sources:</em> <span class="citation" data-cites="moore2017">(<a href="#ref-moore2017" role="doc-biblioref">Moore 2017</a>)</span></p>
+</section>
+<section id="the-manhattan-project-power-and-peril" class="level3 page-columns page-full" data-number="27.2.5">
+<h3 data-number="27.2.5" class="anchored" data-anchor-id="the-manhattan-project-power-and-peril"><span class="header-section-number">27.2.5</span> The Manhattan Project: Power and Peril</h3>
+
+<div class="no-row-height column-margin column-container page-columns page-full"><div class="demo-margin beside-h3 page-columns page-full">
+<div class="margin-references">
+<p>Rhodes, Richard. 1986. <em>The Making of the Atomic Bomb</em>. Simon &amp; Schuster.<span class="citation" data-cites="rhodes1986" hidden=""></span></p>
+</div>
+</div></div><p>In 1938 Otto Hahn and Fritz Strassmann found that uranium bombarded with neutrons split into two smaller nuclei, and Lise Meitner and Otto Frisch worked out that each split released about 200 MeV. Within seven years the Manhattan Project had used the fission of uranium-235 and plutonium-239 to build the bombs dropped on Hiroshima and Nagasaki.</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="images/stories/hanford.jpg" class="story-picture in-text img-fluid figure-img" style="width:60.0%"></p>
+<figcaption>The B Reactor at Hanford, which made plutonium for the Manhattan Project, in 1944. <em>US Army Corps of Engineers, public domain.</em></figcaption>
+</figure>
+</div>
+<p><em>Sources:</em> <span class="citation" data-cites="rhodes1986">(<a href="#ref-rhodes1986" role="doc-biblioref">Rhodes 1986</a>)</span></p>
+</section>
+<section id="the-mystery-of-alpha-beta-and-gamma-rays" class="level3 page-columns page-full" data-number="27.2.6">
+<h3 data-number="27.2.6" class="anchored" data-anchor-id="the-mystery-of-alpha-beta-and-gamma-rays"><span class="header-section-number">27.2.6</span> The Mystery of Alpha, Beta, and Gamma Rays</h3>
+
+<div class="no-row-height column-margin column-container page-columns page-full"><div class="demo-margin beside-h3 page-columns page-full">
+<div class="margin-references">
+<p>Rutherford, E. 1899. <a href="https://doi.org/10.1080/14786449908621245"><span>“Uranium Radiation and the Electrical Conduction Produced by It.”</span></a> <em>Philosophical Magazine</em> 47: 109–63.<span class="citation" data-cites="rutherford1899" hidden=""></span></p>
+</div>
+</div><div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="images/stories/penetration.png" class="story-picture img-fluid figure-img" style="width:84.0%"></p>
+<figcaption>What stops alpha, beta and gamma radiation. <em>Stannered and Ehamberg, CC BY 2.5.</em></figcaption>
+</figure>
+</div></div>
+<p>In 1899 Ernest Rutherford named the two kinds of radiation he could separate by how far they penetrated “alpha” and “beta”. In 1900 Paul Villard found a third, much more penetrating kind, which Rutherford later called gamma. It took several more years to show what they were: alpha particles are helium nuclei, beta particles are fast electrons, and gamma rays are high-energy electromagnetic waves.</p>
+<p><em>Sources:</em> <span class="citation" data-cites="rutherford1899">(<a href="#ref-rutherford1899" role="doc-biblioref">Rutherford 1899</a>)</span></p>
+</section>
+<section id="marie-curies-legacy-and-the-radium-institute" class="level3 page-columns page-full" data-number="27.2.7">
+<h3 data-number="27.2.7" class="anchored" data-anchor-id="marie-curies-legacy-and-the-radium-institute"><span class="header-section-number">27.2.7</span> Marie Curie’s Legacy and the Radium Institute</h3>
+
+<div class="no-row-height column-margin column-container page-columns page-full"><div class="demo-margin beside-h3 page-columns page-full">
+<div class="margin-references">
+<p>Wikipedia. 2025b. <a href="https://en.wikipedia.org/wiki/Curie_Institute_(Paris)"><span>“Curie Institute (Paris).”</span></a><span class="citation" data-cites="wiki_curieinst" hidden=""></span></p>
+</div>
+</div></div><p>Radium was used to treat cancer almost as soon as it was discovered, because it destroyed tissue that was exposed to it. In 1909 the Radium Institute was set up in Paris, with Marie Curie running the physics and chemistry laboratory and a medical laboratory working on treatments. It’s the beginning of radiotherapy.</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="images/stories/curie-laboratory.jpg" class="story-picture in-text img-fluid figure-img" style="width:60.0%"></p>
+<figcaption>Marie Curie’s laboratory at the Radium Institute, now the Musée Curie. <em>The wub, CC BY-SA 4.0.</em></figcaption>
+</figure>
+</div>
+<p><em>Sources:</em> <span class="citation" data-cites="wiki_curieinst">(<a href="#ref-wiki_curieinst" role="doc-biblioref">Wikipedia 2025b</a>)</span></p>
+</section>
+<section id="the-discovery-of-nuclear-decay-chains" class="level3 page-columns page-full" data-number="27.2.8">
+<h3 data-number="27.2.8" class="anchored" data-anchor-id="the-discovery-of-nuclear-decay-chains"><span class="header-section-number">27.2.8</span> The Discovery of Nuclear Decay Chains</h3>
+
+<div class="no-row-height column-margin column-container page-columns page-full"><div class="demo-margin beside-h3 page-columns page-full">
+<div class="margin-references">
+<p>Rutherford, E., and F. Soddy. 1902. <a href="https://doi.org/10.1080/14786440209462856"><span>“The Cause and Nature of Radioactivity.”</span></a> <em>Philosophical Magazine</em> 4: 370–96.</p>
+<p>Boltwood, Bertram B. 1907. <span>“On the Ultimate Disintegration Products of the Radio-Active Elements.”</span> <em>American Journal of Science</em> 23: 77–88.<span class="citation" data-cites="boltwood1907 rutherford1902" hidden=""></span></p>
+</div>
+</div></div><p>In 1902 Ernest Rutherford and Frederick Soddy realised that radioactive decay changes one element into another, and that many elements decay through a chain of steps until they reach a stable one. This made it possible to date rocks: in 1907 Bertram Boltwood used the amount of lead in uranium ores to show that some rocks were more than a billion years old, at a time when many people thought the Earth was a few tens of millions.</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="images/stories/decay-chain.png" class="story-picture in-text img-fluid figure-img" style="width:60.0%"></p>
+<figcaption>The main steps from uranium to lead. <em>Centers for Disease Control and Prevention, public domain.</em></figcaption>
+</figure>
+</div>
+<p><em>Sources:</em> <span class="citation" data-cites="rutherford1902 boltwood1907">(<a href="#ref-rutherford1902" role="doc-biblioref">Rutherford and Soddy 1902</a>; <a href="#ref-boltwood1907" role="doc-biblioref">Boltwood 1907</a>)</span></p>
+</section>
+<section id="the-tragedy-and-triumph-of-radiation-exposure" class="level3 page-columns page-full" data-number="27.2.9">
+<h3 data-number="27.2.9" class="anchored" data-anchor-id="the-tragedy-and-triumph-of-radiation-exposure"><span class="header-section-number">27.2.9</span> The Tragedy and Triumph of Radiation Exposure</h3>
+
+<div class="no-row-height column-margin column-container page-columns page-full"><div class="demo-margin beside-h3 page-columns page-full">
+<div class="margin-references">
+<p>Wikipedia. 2025a. <a href="https://en.wikipedia.org/wiki/Chernobyl_disaster"><span>“Chernobyl Disaster.”</span></a><span class="citation" data-cites="wiki_chernobyl" hidden=""></span></p>
+</div>
+</div><div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="images/stories/linac.jpg" class="story-picture img-fluid figure-img" style="width:52.0%"></p>
+<figcaption>A linear accelerator used for radiotherapy. <em>Narenfox, CC BY-SA 4.0.</em></figcaption>
+</figure>
+</div></div>
+<p>Radiation can be dangerous, as Marie Curie’s own death from aplastic anaemia, the Radium Girls and the Chernobyl accident show. But careful rules about time, distance and shielding, and constant monitoring, mean that it’s now used routinely and safely in hospitals and industry. It’s a good topic for a class discussion about risk.</p>
+<p><em>Sources:</em> <span class="citation" data-cites="wiki_chernobyl">(<a href="#ref-wiki_chernobyl" role="doc-biblioref">Wikipedia 2025a</a>)</span></p>
+</section>
+</section>
+<section id="practical-work-and-demos" class="level2 page-columns page-full" data-number="27.3">
+<h2 data-number="27.3" class="anchored" data-anchor-id="practical-work-and-demos"><span class="header-section-number">27.3</span> Practical work and Demos</h2>
+<section id="simple-radioactive-decay-formula" class="level4 page-columns page-full">
+<h4 class="anchored" data-anchor-id="simple-radioactive-decay-formula">Simple radioactive decay formula</h4>
+
+<div class="no-row-height column-margin column-container page-columns page-full"><div class="demo-margin beside-h4 page-columns page-full">
+<div class="equipment-box">
+<p><strong>Equipment:</strong> Calculators.</p>
+<p>KS3 <span class="ks-dots">●○○○○</span> KS4 <span class="ks-dots">●○○○○</span> KS5 <span class="ks-dots">●●●●●</span></p>
+</div>
+<div class="margin-references">
+<p>Henly, Randal, ed. 2006. <em>Physics Ideas and Experiments</em>. Association for Science Education. Note by Richard Weston, who credits his sixth former Simon Lilly.<span class="citation" data-cites="henly2006" hidden=""></span></p>
+</div>
+</div></div><p>Students can usually do half-life questions when the time is a neat two or three half-lives, and get stuck at two and a bit. A sixth former, Simon Lilly, gave his teacher Richard Weston a lovely way round it. Halving repeatedly means dividing by 2, then by <span class="math inline">\(2^2\)</span>, then by <span class="math inline">\(2^3\)</span>. So count the half-lives, <span class="math inline">\(n = t/T_{1/2}\)</span>, and write <span class="math display">\[
+A = \frac{A_0}{2^n}.
+\]</span> Nothing says <span class="math inline">\(n\)</span> must be whole. After 2.5 half-lives, the activity has fallen by a factor of <span class="math inline">\(2^{2.5} \approx 5.7\)</span>, and any calculator will tell you so.</p>
+<p>For A-level, let students prove that it’s the exponential law in disguise: <span class="math inline">\(2^{-n} = e^{-n\ln 2} = e^{-\lambda t}\)</span>, since <span class="math inline">\(\lambda = \ln 2/T_{1/2}\)</span>.</p>
+</section>
+<section id="rice-running-out-of-a-bottle" class="level4 page-columns page-full">
+<h4 class="anchored" data-anchor-id="rice-running-out-of-a-bottle">Rice running out of a bottle</h4>
+
+<div class="no-row-height column-margin column-container page-columns page-full"><div class="demo-margin beside-h4 page-columns page-full">
+<div class="equipment-box">
+<p><strong>Equipment:</strong> Plastic drinks bottle with the bottom cut off; Short tube and clip; Dry rice, and sand; Beaker; Top-pan balance; Stopwatch; Clamp stand.</p>
+<p>KS3 <span class="ks-dots">●○○○○</span> KS4 <span class="ks-dots">●●●●●</span> KS5 <span class="ks-dots">●●●●●</span></p>
+</div>
+<div class="margin-references">
+<p><em>Adapted from</em> Gibbs, Keith. 1999. <em>The Resourceful Physics Teacher</em>. Institute of Physics Publishing.<span class="citation" data-cites="gibbs1999" hidden=""></span></p>
+</div>
+</div></div><p>Cut the bottom off a plastic drinks bottle, turn it upside down and connect the neck to a short vertical tube with a clip at the lower end. Fill the bottle with dry rice and clamp it over a beaker standing on a top-pan balance. Open the clip and record the mass in the beaker every few seconds. Plot the mass remaining in the bottle against time. Does it look like radioactive decay? (It may not: granular materials flow at a nearly constant rate, whatever the depth, which makes this a good test of whether students check a model against the data.) Try sand, and compare with the water model below.</p>
+</section>
+<section id="how-thin-a-barrier-stops-alpha" class="level3 page-columns page-full" data-number="27.3.1">
+<h3 data-number="27.3.1" class="anchored" data-anchor-id="how-thin-a-barrier-stops-alpha"><span class="header-section-number">27.3.1</span> How thin a barrier stops alpha?</h3>
+
+<div class="no-row-height column-margin column-container page-columns page-full"><div class="demo-margin beside-h3 page-columns page-full">
+<div class="equipment-box">
+<p><strong>Equipment:</strong> Tissue paper; Aluminium leaf; Geiger counter and display; Alpha source in holder; Cling film in holder Haatoactlve aecay.</p>
+<p>KS3 <span class="ks-dots">●○○○○</span> KS4 <span class="ks-dots">●○○○○</span> KS5 <span class="ks-dots">●●●●●</span></p>
+</div>
+<div class="margin-references">
+<p><em>Adapted from</em> Gibbs, Keith. 1999. <em>The Resourceful Physics Teacher</em>. Institute of Physics Publishing.<span class="citation" data-cites="gibbs1999" hidden=""></span></p>
+</div>
+</div></div><p>Most students are told that paper stops alpha particles. Show them how thin ‘paper’ has to be. A single layer peeled from a two-ply tissue lets some alpha through; ordinary writing paper stops nearly all of it. Cling film and very thin aluminium leaf both let alphas through. A thin rasher of bacon is a vivid stand-in for human skin.</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="images/alpha-barriers.png" class="img-fluid figure-img" style="width:83.0%" alt="Alpha particles from a source: some stop in a layer of tissue, the rest in a sheet of writing paper before a GM tube."></p>
+<figcaption>One layer of tissue lets some alpha through; writing paper stops nearly all of it.</figcaption>
+</figure>
+</div>
+<p>Use a Geiger–Müller tube with a thin end window, keep the source close (alpha range in air is only a few centimetres), and follow the rules in the safety section of this chapter.</p>
+</section>
+<section id="exponential-decay-with-a-draining-tube" class="level3 page-columns page-full" data-number="27.3.2">
+<h3 data-number="27.3.2" class="anchored" data-anchor-id="exponential-decay-with-a-draining-tube"><span class="header-section-number">27.3.2</span> Exponential decay with a draining tube</h3>
+
+<div class="no-row-height column-margin column-container page-columns page-full"><div class="demo-margin beside-h3 page-columns page-full">
+<div class="equipment-box">
+<p><strong>Equipment:</strong> Retort stand; Two bosses and two clamps; Stop watch; Ruler; Glass tube o Rubber tube; Capillary tube; Tube clip.</p>
+<p>KS3 <span class="ks-dots">●○○○○</span> KS4 <span class="ks-dots">●●●●○</span> KS5 <span class="ks-dots">●●●●●</span></p>
+</div>
+<div class="margin-references">
+<p><em>Adapted from</em> Gibbs, Keith. 1999. <em>The Resourceful Physics Teacher</em>. Institute of Physics Publishing.<span class="citation" data-cites="gibbs1999" hidden=""></span></p>
+</div>
+</div></div><p>Dice give you a jagged decay curve; water gives you a smooth one. Clamp a long glass tube upright beside a ruler. On its lower end fit some rubber tubing, a clip, and a few centimetres of capillary as a very narrow outlet. Fill it, release the clip, and note the water level every ten seconds or so.</p>
+<p>At first the level drops quickly, then more and more slowly. Pick any starting height and find how long it takes to halve: you get the same answer wherever you start on the curve. That constant half-life is the signature of exponential decay, and here students can see its cause. Less water means less pressure, which means a slower flow, just as fewer undecayed nuclei means fewer decays each second.</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="images/draining-halves.png" class="img-fluid figure-img" style="width:60.0%" alt="An exponential curve of water level against time with equal halving times marked."></p>
+<figcaption>The level halves in equal times.</figcaption>
+</figure>
+</div>
+<p><strong>Theory:</strong> through a narrow capillary, the flow rate is proportional to the pressure difference, and so to the height <span class="math inline">\(h\)</span>. That gives <span class="math inline">\(dh/dt = -kh\)</span> and so, just like <span class="math inline">\(N = N_0 e^{-\lambda t}\)</span>, <span class="math display">\[
+h = h_0 e^{-kt}.
+\]</span></p>
+</section>
+<section id="half-life---wooden-or-plastic-blocks-or-dice" class="level3 page-columns page-full" data-number="27.3.3">
+<h3 data-number="27.3.3" class="anchored" data-anchor-id="half-life---wooden-or-plastic-blocks-or-dice"><span class="header-section-number">27.3.3</span> Half life - wooden or plastic blocks or dice</h3>
+
+<div class="no-row-height column-margin column-container page-columns page-full"><div class="demo-margin beside-h3 page-columns page-full">
+<div class="equipment-box">
+<p><strong>Equipment:</strong> Six sided cubical wood blocks - one side coloured; Computer with spread sheet; Printer.</p>
+</div>
+<div class="margin-references">
+<p>Berry, Donna A., ed. 1987. <em>A Potpourri of Physics Teaching Ideas</em>. American Association of Physics Teachers. (“Simulating radioactive decay with dice”).</p>
+<p>TU Delft. n.d. <a href="https://interactivetextbooks.tudelft.nl/showthephysics/demos/demo97/demo97.html"><span>“19.14: Radioactive Decay, a Simulation.”</span></a> Showing Physics.<span class="citation" data-cites="berry1987 tu_19_14_radioactive_decay_a_simul" hidden=""></span></p>
+</div>
+</div></div><p>The standard model of random decay. Give the class a large number (around 1000) of small cubes, about 1 cm across, each with one face marked. Dice work just as well if you have enough.</p>
+<p>Each group counts its cubes, tips them out, and removes those that land marked face up: they have ‘decayed’. The group counts the rest, throws them again, and repeats until none are left, usually about 20 throws. Pool everyone’s results in a spreadsheet and plot the number remaining against the number of throws. You can’t predict which cube will decay on the next throw, but you can predict very well what fraction will, which is exactly the situation with radioactive nuclei.</p>
+<p>For older students, add the groups’ results to the spreadsheet one at a time and watch the curve get smoother as the total number grows. Then draw tangents at several points, plot the rate of decay against <span class="math inline">\(N\)</span> and get a straight line through the origin: the route to <span class="math display">\[
+\frac{dN}{dt} = -\lambda N.
+\]</span> Finally, plot <span class="math inline">\(\ln N\)</span> against the number of throws: a straight line with gradient <span class="math inline">\(-\lambda\)</span> (close to <span class="math inline">\(-1/6\)</span> per throw for six-sided cubes).</p>
+</section>
+<section id="a-waterfall-of-decays" class="level3 page-columns page-full" data-number="27.3.4">
+<h3 data-number="27.3.4" class="anchored" data-anchor-id="a-waterfall-of-decays"><span class="header-section-number">27.3.4</span> A waterfall of decays</h3>
+
+<div class="no-row-height column-margin column-container page-columns page-full"><div class="demo-margin beside-h3 page-columns page-full">
+<div class="equipment-box">
+<p><strong>Equipment:</strong> Three or four large plastic bottles, cut open; Drill or hot nail, to make holes of different sizes; Shelf or stand to stack them; Tap, tubing and a tray; Dice and counters (optional).</p>
+<p>KS3 <span class="ks-dots">●○○○○</span> KS4 <span class="ks-dots">●○○○○</span> KS5 <span class="ks-dots">●●●●●</span></p>
+</div>
+<div class="margin-references">
+<p><em>Adapted from</em> Sutton, Richard Manliffe, ed. 1938. <em>Demonstration Experiments in Physics</em>. New York: McGraw-Hill (for the American Association of Physics Teachers). Demonstration A-115.<span class="citation" data-cites="sutton1938" hidden=""></span></p>
+</div>
+</div></div><p>Most radioactive nuclei don’t decay straight into something stable. They’re one step in a long chain. Model the chain with three or four plastic bottles, cut open at the top and stacked in a staircase, so that each drips through a hole in its base into the one below. Give the holes different sizes.</p>
+<p>Keep the top bottle full from a tap. It stands for a parent with a very long half-life, such as uranium. The levels below rise and then settle, each at a different height, though the same amount of water flows through all of them every second. The bottle with the big hole ends up nearly empty and the one with the small hole nearly full. In uranium ore it’s the same: short-lived daughters are always there, but only in tiny amounts, because they decay almost as fast as they arrive.</p>
+<p>Now turn off the tap and let the top bottle drain. The next level climbs for a while, reaches a peak, and then follows the parent down. Groups without a sink can play it with dice: 200 ‘parents’ that decay on a six, turning into counters that decay on a five or a six. Plot both populations on the same axes.</p>
+<p><strong>Theory:</strong> for a daughter B formed from parent A, <span class="math display">\[
+\frac{dN_B}{dt} = \lambda_A N_A - \lambda_B N_B, \qquad N_A = N_0 e^{-\lambda_A t},
+\]</span> which gives <span class="math display">\[
+N_B = \frac{\lambda_A N_0}{\lambda_B - \lambda_A}\left(e^{-\lambda_A t} - e^{-\lambda_B t}\right).
+\]</span> At the peak, daughters are being made exactly as fast as they decay.</p>
+<p><strong>Radioactive sources: the rules</strong></p>
+<p>Check your own country’s regulations and your school’s local rules first. These are the basics everywhere:</p>
+<p><em>Before the lesson</em></p>
+<ol type="1">
+<li>Sources live in a locked, labelled store, and every use is signed out and back in.</li>
+<li>Put up the radiation warning sign (below). Nobody can see, hear or smell the hazard, so the sign has to tell them.</li>
+<li>Check the age rules. In UK schools, under-16s generally watch and don’t handle sources.</li>
+</ol>
+<p><em>While you’re using them</em></p>
+<ol start="4" type="1">
+<li>Handle a source only with tongs or a proper holder, never with your fingers.</li>
+<li>Use distance and time: arm’s length or more, for as short a time as possible.</li>
+<li>Aim it away from everybody, you included.</li>
+<li>Leave sealed sources sealed.</li>
+</ol>
+<p><em>Afterwards</em></p>
+<ol start="8" type="1">
+<li>Return each source to its lead-lined box as soon as you’ve finished, and check that they’re all there.</li>
+<li>If anything is dropped, damaged or missing, tell your radiation protection supervisor straight away.</li>
+</ol>
+
+<div class="no-row-height column-margin column-container"><div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="images/radiation-trefoil.png" class="img-fluid figure-img" alt="Black three-bladed trefoil on a yellow circle."></p>
+<figcaption>The radiation warning symbol.</figcaption>
+</figure>
+</div></div><p>In the UK, the definitive guide is CLEAPSS guide L93, <em>Managing Ionising Radiations and Radioactive Substances in Schools</em>.</p>
+</section>
+<section id="radioactive-salt" class="level3 page-columns page-full" data-number="27.3.5">
+<h3 data-number="27.3.5" class="anchored" data-anchor-id="radioactive-salt"><span class="header-section-number">27.3.5</span> Radioactive salt</h3>
+
+<div class="no-row-height column-margin column-container page-columns page-full"><div class="demo-margin beside-h3 page-columns page-full">
+<div class="equipment-box">
+<p><strong>Equipment:</strong> Low-sodium salt; GM tube and counter.</p>
+<p>KS3 <span class="ks-dots">●●●○○</span> KS4 <span class="ks-dots">●●●●●</span> KS5 <span class="ks-dots">●●●●○</span></p>
+</div>
+<div class="margin-references">
+<p><em>See also</em> Wikipedia. n.d. <a href="https://en.wikipedia.org/wiki/Potassium-40"><span>“Potassium-40.”</span></a><span class="citation" data-cites="wikipedia_potassium_40" hidden=""></span></p>
+</div>
+</div></div><p>Hold a bag of low-sodium salt against a GM tube. The count rate roughly doubles compared with background.</p>
+<p><strong>Theory:</strong> Low-sodium salt is mostly potassium chloride, and about 0.012 % of potassium is radioactive potassium-40. The dose is tiny and the salt is perfectly safe to eat, but it shows background radiation coming from food, and from us.</p>
+</section>
+<section id="the-radioactive-balloon" class="level3 page-columns page-full" data-number="27.3.6">
+<h3 data-number="27.3.6" class="anchored" data-anchor-id="the-radioactive-balloon"><span class="header-section-number">27.3.6</span> The radioactive balloon</h3>
+
+<div class="no-row-height column-margin column-container page-columns page-full"><div class="demo-margin beside-h3 page-columns page-full">
+<div class="equipment-box">
+<p><strong>Equipment:</strong> Balloons; Plastic bags; GM tube and counter, or a gamma spectrometer such as a Radiacode.</p>
+<p>KS3 <span class="ks-dots">●●○○○</span> KS4 <span class="ks-dots">●●●●○</span> KS5 <span class="ks-dots">●●●●●</span></p>
+</div>
+<div class="margin-references">
+<p>CLEAPSS.</p>
+<p><em>See also</em> PhysicsOpenLab. n.d. <a href="https://physicsopenlab.org/2017/02/20/the-radioactive-balloon/"><span>“The Radioactive Balloon.”</span></a><span class="citation" data-cites="physicsopenlab_the_radioactive_bal" hidden=""></span></p>
+</div>
+</div></div><p>Rub a balloon to charge it and leave it near the ceiling for 30-60 minutes. Then put it in a plastic bag next to a GM tube or gamma spectrometer: it is measurably radioactive, but the activity dies away over the next hour or two.</p>
+<p><strong>Theory:</strong> The charged balloon attracts tiny particles carrying radon’s decay products (lead-214 and bismuth-214), which have half-lives of under half an hour. Works best in a poorly ventilated ground-floor room.</p>
+</section>
+<section id="popcorn-decay" class="level3 page-columns page-full" data-number="27.3.7">
+<h3 data-number="27.3.7" class="anchored" data-anchor-id="popcorn-decay"><span class="header-section-number">27.3.7</span> Popcorn decay</h3>
+
+<div class="no-row-height column-margin column-container page-columns page-full"><div class="demo-margin beside-h3 page-columns page-full">
+<div class="equipment-box">
+<p><strong>Equipment:</strong> Popcorn kernels; Microwave.</p>
+<p>KS3 <span class="ks-dots">●●●●●</span> KS4 <span class="ks-dots">●●●●○</span> KS5 <span class="ks-dots">●●○○○</span></p>
+</div>
+<div class="margin-references">
+<p><em>See also</em> Institute of Physics. n.d. <a href="https://spark.iop.org/modelling-decay-laboratory"><span>“Modelling Decay.”</span></a> IOP Spark.<span class="citation" data-cites="institute_modelling_decay" hidden=""></span></p>
+</div>
+</div></div><p>Put a bag of popcorn in a microwave and just listen. The pops come at random: there’s no way to know which kernel will go next, yet the overall rate rises, peaks and dies away in a predictable way. It’s a memorable way into the randomness of radioactive decay. For a science club or project, stop the microwave at 10, 20, 30 and 40 s in separate runs and count the unpopped kernels each time.</p>
+<p><strong>Theory:</strong> each kernel, like each nucleus, has a chance of ‘decaying’ in a given time, but no individual one can be predicted. (Unlike nuclei, the kernels’ chance of popping changes as they heat up, so the curve isn’t a pure exponential, which is a good point for discussion.)</p>
+</section>
+<section id="the-half-life-of-beer-foam" class="level3 page-columns page-full" data-number="27.3.8">
+<h3 data-number="27.3.8" class="anchored" data-anchor-id="the-half-life-of-beer-foam"><span class="header-section-number">27.3.8</span> The half-life of beer foam</h3>
+
+<div class="no-row-height column-margin column-container page-columns page-full"><div class="demo-margin beside-h3 page-columns page-full">
+<div class="equipment-box">
+<p><strong>Equipment:</strong> Alcohol-free beer or fizzy drink; Tall measuring cylinder; Stopwatch; Ruler.</p>
+<p>KS3 <span class="ks-dots">●○○○○</span> KS4 <span class="ks-dots">●●●●○</span> KS5 <span class="ks-dots">●●●●●</span></p>
+</div>
+<div class="margin-references">
+<p>Leike, Arnd. 2002. <a href="https://doi.org/10.1088/0143-0807/23/1/304"><span>“Demonstration of the Exponential Decay Law Using Beer Froth.”</span></a> <em>European Journal of Physics</em> 23 (1): 21–26.</p>
+<p>Poliakoff, Simon. n.d. <a href="https://www.teachphysics.org/home/atomic-and-nuclear-ideas"><span>“Atomic and Nuclear Ideas.”</span></a> teachphysics.org.<span class="citation" data-cites="leike2002 poliakoff_atomicandnuc" hidden=""></span></p>
+</div>
+</div></div><p>Pour a fixed volume of alcohol-free beer into a tall glass measuring cylinder and start a stopwatch. Every 15 s, record the height of the top and the bottom of the foam (both move as the beer drains out of the froth), and work out the foam height. Does it decay exponentially? Students can check whether the ratio between successive readings stays constant, or plot <span class="math inline">\(\ln h\)</span> against time and look for a straight line.</p>
+<p><strong>Theory:</strong> bubbles burst more or less at random, so the foam height falls roughly exponentially, with a half-life of a minute or two depending on the beer. The work earned its author an Ig Nobel Prize in 2002, which students enjoy hearing.</p>
+</section>
+<section id="the-dog-poo-analogy" class="level3 page-columns page-full" data-number="27.3.9">
+<h3 data-number="27.3.9" class="anchored" data-anchor-id="the-dog-poo-analogy"><span class="header-section-number">27.3.9</span> The dog poo analogy</h3>
+
+<div class="no-row-height column-margin column-container page-columns page-full"><div class="demo-margin beside-h3 page-columns page-full">
+<div class="equipment-box">
+<p><strong>Equipment:</strong> Discussion.</p>
+<p>KS3 <span class="ks-dots">●●●●●</span> KS4 <span class="ks-dots">●●●●●</span> KS5 <span class="ks-dots">●●●○○</span></p>
+</div>
+<div class="margin-references">
+<p>A version of the manure analogy used to train emergency responders in the US.</p>
+<p>Center for Domestic Preparedness. n.d. <a href="https://cdp.dhs.gov/shared/se/courses/default/AWR-923-W%2005122021%201.2-20210512144644/groups/375.html"><span>“Contamination Vs. Radiation: Analogy.”</span></a><span class="citation" data-cites="center_for_domes_contamination_vs" hidden=""></span></p>
+</div>
+</div></div><p>Walking past some dog poo, you suffer the smell only while you’re near it: that’s <em>irradiation</em>. Tread in it, and you carry it with you, smelling it all day: that’s <em>contamination</em>.</p>
+<p><strong>Theory:</strong> Contamination means radioactive material gets on or into you, so you go on being irradiated. Follow up with real scenarios (an X-ray, Litvinenko’s poisoning, a medical tracer) and ask which is which.</p>
+</section>
+<section id="seeing-single-atoms-decay-the-spinthariscope" class="level3 page-columns page-full" data-number="27.3.10">
+<h3 data-number="27.3.10" class="anchored" data-anchor-id="seeing-single-atoms-decay-the-spinthariscope"><span class="header-section-number">27.3.10</span> Seeing single atoms decay: the spinthariscope</h3>
+
+<div class="no-row-height column-margin column-container page-columns page-full"><div class="demo-margin beside-h3 page-columns page-full">
+<div class="equipment-box">
+<p><strong>Equipment:</strong> Spinthariscopes (commercial, with sealed sources); Blacked-out room.</p>
+<p>KS3 <span class="ks-dots">●●●○○</span> KS4 <span class="ks-dots">●●●●○</span> KS5 <span class="ks-dots">●●●●○</span></p>
+</div>
+<div class="margin-references">
+<p><em>Adapted from</em> Nuffield Foundation. n.d. <em>Nuffield Physics: Guide to Experiments I</em>. Experiment 84.<span class="citation" data-cites="nuffield_guidei" hidden=""></span></p>
+</div>
+</div><div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="images/stories/spinthariscope.jpg" class="story-picture img-fluid figure-img" style="width:53.0%"></p>
+<figcaption>A spinthariscope from a 1950s chemistry set. <em>Theodore Gray, CC BY 2.5.</em></figcaption>
+</figure>
+</div></div>
+<p>A spinthariscope is a small tube with a tiny sealed alpha source a millimetre or so in front of a zinc sulfide screen, and a lens to look through. In a blacked-out room, give students a few minutes for their eyes to adapt, then pass the spinthariscopes round. They see a random scattering of tiny flashes of light, each one a single alpha particle hitting the screen.</p>
+<p><strong>Theory:</strong> Each flash is the impact of one alpha particle, so each one marks the decay of one nucleus. The flashes come at random: there’s no telling where or when the next one will be. Rutherford’s team counted alpha particles this way, by eye, in the gold-foil experiments.</p>
+<p><strong>Safety:</strong> Commercial spinthariscopes have sealed sources that are safe to handle, but follow your local rules for radioactive sources.</p>
+</section>
+<section id="bending-beta-particles-round-a-corner" class="level3 page-columns page-full" data-number="27.3.11">
+<h3 data-number="27.3.11" class="anchored" data-anchor-id="bending-beta-particles-round-a-corner"><span class="header-section-number">27.3.11</span> Bending beta particles round a corner</h3>
+
+<div class="no-row-height column-margin column-container page-columns page-full"><div class="demo-margin beside-h3 page-columns page-full">
+<div class="equipment-box">
+<p><strong>Equipment:</strong> Beta source (e.g.&nbsp;strontium-90); GM tube and counter; Lead block; Strong magnet (e.g.&nbsp;Eclipse major); Clamp stand.</p>
+<p>KS3 <span class="ks-dots">●○○○○</span> KS4 <span class="ks-dots">●●●○○</span> KS5 <span class="ks-dots">●●●●●</span></p>
+</div>
+<div class="margin-references">
+<p><em>Adapted from</em> Nuffield Foundation. n.d. <em>Nuffield Physics: Guide to Experiments V</em>. Experiment 133.<span class="citation" data-cites="nuffield_guidev" hidden=""></span></p>
+</div>
+</div></div><p>Stand a GM tube on one side of a lead block and a beta source, pointing upwards, on the other, so the block shields the tube and the count rate is low. Bring a strong magnet up above the lead block: the beta particles are bent over the top of the block and into the GM tube, and the count rate goes up. Turn the magnet round: the beta particles are bent the other way and the count falls back to background.</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="images/beta-corner.png" class="img-fluid figure-img" style="width:65.0%" alt="Beta particles curve over a lead block through a magnetic field into a GM tube."></p>
+<figcaption>The magnet bends the beta particles over the lead and into the GM tube.</figcaption>
+</figure>
+</div>
+<p><strong>Theory:</strong> Beta particles are fast electrons. Moving charges in a magnetic field feel a force at right angles to their motion, so they follow a curved path. The direction of the bend shows that they’re negatively charged.</p>
+<p><strong>Safety:</strong> Follow your local rules for using sealed radioactive sources: handle with tongs and keep the source away from your body.</p>
+
+
+<div id="refs" class="references csl-bib-body hanging-indent" data-entry-spacing="0" role="list">
+<div id="ref-becquerel1896" class="csl-entry" role="listitem">
+Becquerel, Henri. 1896. <span>“Sur Les Radiations Émises Par Phosphorescence.”</span> <em>Comptes Rendus de l’Académie Des Sciences</em> 122: 420–21.
+</div>
+<div id="ref-boltwood1907" class="csl-entry" role="listitem">
+Boltwood, Bertram B. 1907. <span>“On the Ultimate Disintegration Products of the Radio-Active Elements.”</span> <em>American Journal of Science</em> 23: 77–88.
+</div>
+<div id="ref-curie1898" class="csl-entry" role="listitem">
+Curie, Pierre, Marie Curie, and Gustave Bémont. 1898. <span>“Sur Une Nouvelle Substance Fortement Radio-Active, Contenue Dans La Pechblende.”</span> <em>Comptes Rendus de l’Académie Des Sciences</em> 127: 1215–17.
+</div>
+<div id="ref-geiger1909" class="csl-entry" role="listitem">
+Geiger, H., and E. Marsden. 1909. <span>“On a Diffuse Reflection of the Alpha-Particles.”</span> <em>Proceedings of the Royal Society of London A</em> 82: 495–500. <a href="https://doi.org/10.1098/rspa.1909.0054">https://doi.org/10.1098/rspa.1909.0054</a>.
+</div>
+<div id="ref-moore2017" class="csl-entry" role="listitem">
+Moore, Kate. 2017. <em>The Radium Girls: The Dark Story of America’s Shining Women</em>. Sourcebooks.
+</div>
+<div id="ref-nobel1903" class="csl-entry" role="listitem">
+Nobel Prize Outreach. 2024. <span>“The Nobel Prize in Physics 1903.”</span> 2024. <a href="https://www.nobelprize.org/prizes/physics/1903/summary/">https://www.nobelprize.org/prizes/physics/1903/summary/</a>.
+</div>
+<div id="ref-rhodes1986" class="csl-entry" role="listitem">
+Rhodes, Richard. 1986. <em>The Making of the Atomic Bomb</em>. Simon &amp; Schuster.
+</div>
+<div id="ref-rutherford1899" class="csl-entry" role="listitem">
+Rutherford, E. 1899. <span>“Uranium Radiation and the Electrical Conduction Produced by It.”</span> <em>Philosophical Magazine</em> 47: 109–63. <a href="https://doi.org/10.1080/14786449908621245">https://doi.org/10.1080/14786449908621245</a>.
+</div>
+<div id="ref-rutherford1911" class="csl-entry" role="listitem">
+———. 1911. <span>“The Scattering of Alpha and Beta Particles by Matter and the Structure of the Atom.”</span> <em>Philosophical Magazine</em> 21: 669–88. <a href="https://doi.org/10.1080/14786440508637080">https://doi.org/10.1080/14786440508637080</a>.
+</div>
+<div id="ref-rutherford1902" class="csl-entry" role="listitem">
+Rutherford, E., and F. Soddy. 1902. <span>“The Cause and Nature of Radioactivity.”</span> <em>Philosophical Magazine</em> 4: 370–96. <a href="https://doi.org/10.1080/14786440209462856">https://doi.org/10.1080/14786440209462856</a>.
+</div>
+<div id="ref-wiki_chernobyl" class="csl-entry" role="listitem">
+Wikipedia. 2025a. <span>“Chernobyl Disaster.”</span> 2025. <a href="https://en.wikipedia.org/wiki/Chernobyl_disaster">https://en.wikipedia.org/wiki/Chernobyl_disaster</a>.
+</div>
+<div id="ref-wiki_curieinst" class="csl-entry" role="listitem">
+———. 2025b. <span>“Curie Institute (Paris).”</span> 2025. <a href="https://en.wikipedia.org/wiki/Curie_Institute_(Paris)">https://en.wikipedia.org/wiki/Curie_Institute_(Paris)</a>.
+</div>
+</div>
+</section>
+</section>
+
+</main> <!-- /main -->
+<script>
+// Margin notes, captions and small diagrams are placed beside the text they belong to.
+// Where two would overlap, this moves the lower one down until there is room.
+(function () {
+  function settle() {
+    // One margin column can hold several things for the same entry (equipment, references, a
+    // picture), so each is moved on its own.
+    var items = [];
+    document.querySelectorAll("main .column-margin").forEach(function (c) {
+      if (c.parentElement.closest(".column-margin")) return;
+      var kids = Array.prototype.slice.call(c.children);
+      items = items.concat(kids.length ? kids : [c]);
+    });
+    document.querySelectorAll("main .margin-caption, main aside").forEach(function (e) {
+      if (!e.closest(".column-margin")) items.push(e);
+    });
+    items = items.filter(function (e, i) { return items.indexOf(e) === i; });
+    items.forEach(function (e) { e.style.position = ""; e.style.top = ""; });
+    if (window.innerWidth < 992) return;
+    var boxes = items.map(function (e) {
+      var r = e.getBoundingClientRect(), pad = parseFloat(getComputedStyle(e).paddingTop) || 0;
+      return { e: e, top: r.top + window.scrollY + pad, height: Math.max(r.height, e.scrollHeight) - pad };
+    }).filter(function (b) { return b.height > 0; });
+    boxes.sort(function (a, b) { return a.top - b.top; });
+    var floor = -Infinity;
+    boxes.forEach(function (b) {
+      var shift = Math.max(0, floor - b.top);
+      if (shift > 1) { b.e.style.position = "relative"; b.e.style.top = shift + "px"; }
+      floor = b.top + shift + b.height + 10;
+    });
+  }
+  var wait;
+  function soon() { clearTimeout(wait); wait = setTimeout(settle, 100); }
+  window.addEventListener("load", settle);
+  window.addEventListener("resize", soon);
+  // pictures load as you scroll, and push things down when they arrive
+  document.addEventListener("load", function (e) { if (e.target.tagName === "IMG") soon(); }, true);
+  if (document.fonts && document.fonts.ready) document.fonts.ready.then(soon);
+})();
+</script>
+<script id="quarto-html-after-body" type="application/javascript">
+window.document.addEventListener("DOMContentLoaded", function (event) {
+  const toggleBodyColorMode = (bsSheetEl) => {
+    const mode = bsSheetEl.getAttribute("data-mode");
+    const bodyEl = window.document.querySelector("body");
+    if (mode === "dark") {
+      bodyEl.classList.add("quarto-dark");
+      bodyEl.classList.remove("quarto-light");
+    } else {
+      bodyEl.classList.add("quarto-light");
+      bodyEl.classList.remove("quarto-dark");
+    }
+  }
+  const toggleBodyColorPrimary = () => {
+    const bsSheetEl = window.document.querySelector("link#quarto-bootstrap");
+    if (bsSheetEl) {
+      toggleBodyColorMode(bsSheetEl);
+    }
+  }
+  toggleBodyColorPrimary();  
+  const disableStylesheet = (stylesheets) => {
+    for (let i=0; i < stylesheets.length; i++) {
+      const stylesheet = stylesheets[i];
+      stylesheet.rel = 'prefetch';
+    }
+  }
+  const enableStylesheet = (stylesheets) => {
+    for (let i=0; i < stylesheets.length; i++) {
+      const stylesheet = stylesheets[i];
+      stylesheet.rel = 'stylesheet';
+    }
+  }
+  const manageTransitions = (selector, allowTransitions) => {
+    const els = window.document.querySelectorAll(selector);
+    for (let i=0; i < els.length; i++) {
+      const el = els[i];
+      if (allowTransitions) {
+        el.classList.remove('notransition');
+      } else {
+        el.classList.add('notransition');
+      }
+    }
+  }
+  const toggleGiscusIfUsed = (isAlternate, darkModeDefault) => {
+    const baseTheme = document.querySelector('#giscus-base-theme')?.value ?? 'light';
+    const alternateTheme = document.querySelector('#giscus-alt-theme')?.value ?? 'dark';
+    let newTheme = '';
+    if(darkModeDefault) {
+      newTheme = isAlternate ? baseTheme : alternateTheme;
+    } else {
+      newTheme = isAlternate ? alternateTheme : baseTheme;
+    }
+    const changeGiscusTheme = () => {
+      // From: https://github.com/giscus/giscus/issues/336
+      const sendMessage = (message) => {
+        const iframe = document.querySelector('iframe.giscus-frame');
+        if (!iframe) return;
+        iframe.contentWindow.postMessage({ giscus: message }, 'https://giscus.app');
+      }
+      sendMessage({
+        setConfig: {
+          theme: newTheme
+        }
+      });
+    }
+    const isGiscussLoaded = window.document.querySelector('iframe.giscus-frame') !== null;
+    if (isGiscussLoaded) {
+      changeGiscusTheme();
+    }
+  }
+  const toggleColorMode = (alternate) => {
+    // Switch the stylesheets
+    const alternateStylesheets = window.document.querySelectorAll('link.quarto-color-scheme.quarto-color-alternate');
+    manageTransitions('#quarto-margin-sidebar .nav-link', false);
+    if (alternate) {
+      enableStylesheet(alternateStylesheets);
+      for (const sheetNode of alternateStylesheets) {
+        if (sheetNode.id === "quarto-bootstrap") {
+          toggleBodyColorMode(sheetNode);
+        }
+      }
+    } else {
+      disableStylesheet(alternateStylesheets);
+      toggleBodyColorPrimary();
+    }
+    manageTransitions('#quarto-margin-sidebar .nav-link', true);
+    // Switch the toggles
+    const toggles = window.document.querySelectorAll('.quarto-color-scheme-toggle');
+    for (let i=0; i < toggles.length; i++) {
+      const toggle = toggles[i];
+      if (toggle) {
+        if (alternate) {
+          toggle.classList.add("alternate");     
+        } else {
+          toggle.classList.remove("alternate");
+        }
+      }
+    }
+    // Hack to workaround the fact that safari doesn't
+    // properly recolor the scrollbar when toggling (#1455)
+    if (navigator.userAgent.indexOf('Safari') > 0 && navigator.userAgent.indexOf('Chrome') == -1) {
+      manageTransitions("body", false);
+      window.scrollTo(0, 1);
+      setTimeout(() => {
+        window.scrollTo(0, 0);
+        manageTransitions("body", true);
+      }, 40);  
+    }
+  }
+  const isFileUrl = () => { 
+    return window.location.protocol === 'file:';
+  }
+  const hasAlternateSentinel = () => {  
+    let styleSentinel = getColorSchemeSentinel();
+    if (styleSentinel !== null) {
+      return styleSentinel === "alternate";
+    } else {
+      return false;
+    }
+  }
+  const setStyleSentinel = (alternate) => {
+    const value = alternate ? "alternate" : "default";
+    if (!isFileUrl()) {
+      window.localStorage.setItem("quarto-color-scheme", value);
+    } else {
+      localAlternateSentinel = value;
+    }
+  }
+  const getColorSchemeSentinel = () => {
+    if (!isFileUrl()) {
+      const storageValue = window.localStorage.getItem("quarto-color-scheme");
+      return storageValue != null ? storageValue : localAlternateSentinel;
+    } else {
+      return localAlternateSentinel;
+    }
+  }
+  const darkModeDefault = false;
+  let localAlternateSentinel = darkModeDefault ? 'alternate' : 'default';
+  // Dark / light mode switch
+  window.quartoToggleColorScheme = () => {
+    // Read the current dark / light value 
+    let toAlternate = !hasAlternateSentinel();
+    toggleColorMode(toAlternate);
+    setStyleSentinel(toAlternate);
+    toggleGiscusIfUsed(toAlternate, darkModeDefault);
+  };
+  // Ensure there is a toggle, if there isn't float one in the top right
+  if (window.document.querySelector('.quarto-color-scheme-toggle') === null) {
+    const a = window.document.createElement('a');
+    a.classList.add('top-right');
+    a.classList.add('quarto-color-scheme-toggle');
+    a.href = "";
+    a.onclick = function() { try { window.quartoToggleColorScheme(); } catch {} return false; };
+    const i = window.document.createElement("i");
+    i.classList.add('bi');
+    a.appendChild(i);
+    window.document.body.appendChild(a);
+  }
+  // Switch to dark mode if need be
+  if (hasAlternateSentinel()) {
+    toggleColorMode(true);
+  } else {
+    toggleColorMode(false);
+  }
+  const icon = "";
+  const anchorJS = new window.AnchorJS();
+  anchorJS.options = {
+    placement: 'right',
+    icon: icon
+  };
+  anchorJS.add('.anchored');
+  const isCodeAnnotation = (el) => {
+    for (const clz of el.classList) {
+      if (clz.startsWith('code-annotation-')) {                     
+        return true;
+      }
+    }
+    return false;
+  }
+  const onCopySuccess = function(e) {
+    // button target
+    const button = e.trigger;
+    // don't keep focus
+    button.blur();
+    // flash "checked"
+    button.classList.add('code-copy-button-checked');
+    var currentTitle = button.getAttribute("title");
+    button.setAttribute("title", "Copied!");
+    let tooltip;
+    if (window.bootstrap) {
+      button.setAttribute("data-bs-toggle", "tooltip");
+      button.setAttribute("data-bs-placement", "left");
+      button.setAttribute("data-bs-title", "Copied!");
+      tooltip = new bootstrap.Tooltip(button, 
+        { trigger: "manual", 
+          customClass: "code-copy-button-tooltip",
+          offset: [0, -8]});
+      tooltip.show();    
+    }
+    setTimeout(function() {
+      if (tooltip) {
+        tooltip.hide();
+        button.removeAttribute("data-bs-title");
+        button.removeAttribute("data-bs-toggle");
+        button.removeAttribute("data-bs-placement");
+      }
+      button.setAttribute("title", currentTitle);
+      button.classList.remove('code-copy-button-checked');
+    }, 1000);
+    // clear code selection
+    e.clearSelection();
+  }
+  const getTextToCopy = function(trigger) {
+      const codeEl = trigger.previousElementSibling.cloneNode(true);
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+  }
+  const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+    text: getTextToCopy
+  });
+  clipboard.on('success', onCopySuccess);
+  if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+    const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+      text: getTextToCopy,
+      container: window.document.getElementById('quarto-embedded-source-code-modal')
+    });
+    clipboardModal.on('success', onCopySuccess);
+  }
+    var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+    var mailtoRegex = new RegExp(/^mailto:/);
+      var filterRegex = new RegExp("^(?:http:|https:)\/\/(?:www\.)?jrowing\.com\/");
+    var isInternal = (href) => {
+        return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+    }
+    // Inspect non-navigation links and adorn them if external
+ 	var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+    for (var i=0; i<links.length; i++) {
+      const link = links[i];
+      if (!isInternal(link.href)) {
+        // undo the damage that might have been done by quarto-nav.js in the case of
+        // links that we want to consider external
+        if (link.dataset.originalHref !== undefined) {
+          link.href = link.dataset.originalHref;
+        }
+          // target, if specified
+          link.setAttribute("target", "_blank");
+          if (link.getAttribute("rel") === null) {
+            link.setAttribute("rel", "noopener");
+          }
+      }
+    }
+  function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+    const config = {
+      allowHTML: true,
+      maxWidth: 500,
+      delay: 100,
+      arrow: false,
+      appendTo: function(el) {
+          return el.parentElement;
+      },
+      interactive: true,
+      interactiveBorder: 10,
+      theme: 'quarto',
+      placement: 'bottom-start',
+    };
+    if (contentFn) {
+      config.content = contentFn;
+    }
+    if (onTriggerFn) {
+      config.onTrigger = onTriggerFn;
+    }
+    if (onUntriggerFn) {
+      config.onUntrigger = onUntriggerFn;
+    }
+    window.tippy(el, config); 
+  }
+  const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+  for (var i=0; i<noterefs.length; i++) {
+    const ref = noterefs[i];
+    tippyHover(ref, function() {
+      // use id or data attribute instead here
+      let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+      try { href = new URL(href).hash; } catch {}
+      const id = href.replace(/^#\/?/, "");
+      const note = window.document.getElementById(id);
+      if (note) {
+        return note.innerHTML;
+      } else {
+        return "";
+      }
+    });
+  }
+  const xrefs = window.document.querySelectorAll('a.quarto-xref');
+  const processXRef = (id, note) => {
+    // Strip column container classes
+    const stripColumnClz = (el) => {
+      el.classList.remove("page-full", "page-columns");
+      if (el.children) {
+        for (const child of el.children) {
+          stripColumnClz(child);
+        }
+      }
+    }
+    stripColumnClz(note)
+    if (id === null || id.startsWith('sec-')) {
+      // Special case sections, only their first couple elements
+      const container = document.createElement("div");
+      if (note.children && note.children.length > 2) {
+        container.appendChild(note.children[0].cloneNode(true));
+        for (let i = 1; i < note.children.length; i++) {
+          const child = note.children[i];
+          if (child.tagName === "P" && child.innerText === "") {
+            continue;
+          } else {
+            container.appendChild(child.cloneNode(true));
+            break;
+          }
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(container);
+        }
+        return container.innerHTML
+      } else {
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        return note.innerHTML;
+      }
+    } else {
+      // Remove any anchor links if they are present
+      const anchorLink = note.querySelector('a.anchorjs-link');
+      if (anchorLink) {
+        anchorLink.remove();
+      }
+      if (window.Quarto?.typesetMath) {
+        window.Quarto.typesetMath(note);
+      }
+      if (note.classList.contains("callout")) {
+        return note.outerHTML;
+      } else {
+        return note.innerHTML;
+      }
+    }
+  }
+  for (var i=0; i<xrefs.length; i++) {
+    const xref = xrefs[i];
+    tippyHover(xref, undefined, function(instance) {
+      instance.disable();
+      let url = xref.getAttribute('href');
+      let hash = undefined; 
+      if (url.startsWith('#')) {
+        hash = url;
+      } else {
+        try { hash = new URL(url).hash; } catch {}
+      }
+      if (hash) {
+        const id = hash.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note !== null) {
+          try {
+            const html = processXRef(id, note.cloneNode(true));
+            instance.setContent(html);
+          } finally {
+            instance.enable();
+            instance.show();
+          }
+        } else {
+          // See if we can fetch this
+          fetch(url.split('#')[0])
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.getElementById(id);
+            if (note !== null) {
+              const html = processXRef(id, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      } else {
+        // See if we can fetch a full url (with no hash to target)
+        // This is a special case and we should probably do some content thinning / targeting
+        fetch(url)
+        .then(res => res.text())
+        .then(html => {
+          const parser = new DOMParser();
+          const htmlDoc = parser.parseFromString(html, "text/html");
+          const note = htmlDoc.querySelector('main.content');
+          if (note !== null) {
+            // This should only happen for chapter cross references
+            // (since there is no id in the URL)
+            // remove the first header
+            if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+              note.children[0].remove();
+            }
+            const html = processXRef(null, note);
+            instance.setContent(html);
+          } 
+        }).finally(() => {
+          instance.enable();
+          instance.show();
+        });
+      }
+    }, function(instance) {
+    });
+  }
+      let selectedAnnoteEl;
+      const selectorForAnnotation = ( cell, annotation) => {
+        let cellAttr = 'data-code-cell="' + cell + '"';
+        let lineAttr = 'data-code-annotation="' +  annotation + '"';
+        const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+        return selector;
+      }
+      const selectCodeLines = (annoteEl) => {
+        const doc = window.document;
+        const targetCell = annoteEl.getAttribute("data-target-cell");
+        const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+        const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+        const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+        const lineIds = lines.map((line) => {
+          return targetCell + "-" + line;
+        })
+        let top = null;
+        let height = null;
+        let parent = null;
+        if (lineIds.length > 0) {
+            //compute the position of the single el (top and bottom and make a div)
+            const el = window.document.getElementById(lineIds[0]);
+            top = el.offsetTop;
+            height = el.offsetHeight;
+            parent = el.parentElement.parentElement;
+          if (lineIds.length > 1) {
+            const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+            const bottom = lastEl.offsetTop + lastEl.offsetHeight;
+            height = bottom - top;
+          }
+          if (top !== null && height !== null && parent !== null) {
+            // cook up a div (if necessary) and position it 
+            let div = window.document.getElementById("code-annotation-line-highlight");
+            if (div === null) {
+              div = window.document.createElement("div");
+              div.setAttribute("id", "code-annotation-line-highlight");
+              div.style.position = 'absolute';
+              parent.appendChild(div);
+            }
+            div.style.top = top - 2 + "px";
+            div.style.height = height + 4 + "px";
+            div.style.left = 0;
+            let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+            if (gutterDiv === null) {
+              gutterDiv = window.document.createElement("div");
+              gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+              gutterDiv.style.position = 'absolute';
+              const codeCell = window.document.getElementById(targetCell);
+              const gutter = codeCell.querySelector('.code-annotation-gutter');
+              gutter.appendChild(gutterDiv);
+            }
+            gutterDiv.style.top = top - 2 + "px";
+            gutterDiv.style.height = height + 4 + "px";
+          }
+          selectedAnnoteEl = annoteEl;
+        }
+      };
+      const unselectCodeLines = () => {
+        const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+        elementsIds.forEach((elId) => {
+          const div = window.document.getElementById(elId);
+          if (div) {
+            div.remove();
+          }
+        });
+        selectedAnnoteEl = undefined;
+      };
+        // Handle positioning of the toggle
+    window.addEventListener(
+      "resize",
+      throttle(() => {
+        elRect = undefined;
+        if (selectedAnnoteEl) {
+          selectCodeLines(selectedAnnoteEl);
+        }
+      }, 10)
+    );
+    function throttle(fn, ms) {
+    let throttle = false;
+    let timer;
+      return (...args) => {
+        if(!throttle) { // first call gets through
+            fn.apply(this, args);
+            throttle = true;
+        } else { // all the others get throttled
+            if(timer) clearTimeout(timer); // cancel #2
+            timer = setTimeout(() => {
+              fn.apply(this, args);
+              timer = throttle = false;
+            }, ms);
+        }
+      };
+    }
+      // Attach click handler to the DT
+      const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+      for (const annoteDlNode of annoteDls) {
+        annoteDlNode.addEventListener('click', (event) => {
+          const clickedEl = event.target;
+          if (clickedEl !== selectedAnnoteEl) {
+            unselectCodeLines();
+            const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+            if (activeEl) {
+              activeEl.classList.remove('code-annotation-active');
+            }
+            selectCodeLines(clickedEl);
+            clickedEl.classList.add('code-annotation-active');
+          } else {
+            // Unselect the line
+            unselectCodeLines();
+            clickedEl.classList.remove('code-annotation-active');
+          }
+        });
+      }
+  const findCites = (el) => {
+    const parentEl = el.parentElement;
+    if (parentEl) {
+      const cites = parentEl.dataset.cites;
+      if (cites) {
+        return {
+          el,
+          cites: cites.split(' ')
+        };
+      } else {
+        return findCites(el.parentElement)
+      }
+    } else {
+      return undefined;
+    }
+  };
+  var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+  for (var i=0; i<bibliorefs.length; i++) {
+    const ref = bibliorefs[i];
+    const citeInfo = findCites(ref);
+    if (citeInfo) {
+      tippyHover(citeInfo.el, function() {
+        var popup = window.document.createElement('div');
+        citeInfo.cites.forEach(function(cite) {
+          var citeDiv = window.document.createElement('div');
+          citeDiv.classList.add('hanging-indent');
+          citeDiv.classList.add('csl-entry');
+          var biblioDiv = window.document.getElementById('ref-' + cite);
+          if (biblioDiv) {
+            citeDiv.innerHTML = biblioDiv.innerHTML;
+          }
+          popup.appendChild(citeDiv);
+        });
+        return popup.innerHTML;
+      });
+    }
+  }
+});
+</script>
+<nav class="page-navigation">
+  <div class="nav-page nav-page-previous">
+      <a href="./NuclearPhysics.html" class="pagination-link" aria-label="Nuclear Physics">
+        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text"><span class="chapter-number">26</span>&nbsp; <span class="chapter-title">Nuclear Physics</span></span>
+      </a>          
+  </div>
+  <div class="nav-page nav-page-next">
+      <a href="./QuickDemos.html" class="pagination-link" aria-label="Quick Demonstrations">
+        <span class="nav-page-text"><span class="chapter-number">28</span>&nbsp; <span class="chapter-title">Quick Demonstrations</span></span> <i class="bi bi-arrow-right-short"></i>
+      </a>
+  </div>
+</nav>
+</div> <!-- /content -->
+<footer class="footer">
+  <div class="nav-footer">
+    <div class="nav-footer-left">
+<p>© 2026 Joe Rowing · <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</a> · <a href="https://www.jrowing.com/">jrowing.com</a></p>
+</div>   
+    <div class="nav-footer-center">
+      &nbsp;
+    <div class="toc-actions d-sm-block d-md-none"><ul><li><a href="https://github.com/jrowing/PhysicsTeachingSourcebook/edit/main/Radioactivity.qmd" class="toc-action"><i class="bi bi-github"></i>Edit this page</a></li><li><a href="https://github.com/jrowing/PhysicsTeachingSourcebook/issues/new" class="toc-action"><i class="bi empty"></i>Report an issue</a></li></ul></div></div>
+    <div class="nav-footer-right">
+      <ul class="footer-items list-unstyled">
+    <li class="nav-item compact">
+    <a class="nav-link" href="https://github.com/jrowing">
+      <i class="bi bi-github" role="img">
+</i> 
+    </a>
+  </li>  
+    <li class="nav-item compact">
+    <a class="nav-link" href="https://bsky.app/profile/jrowing.com">
+      <i class="bi bi-megaphone" role="img">
+</i> 
+    </a>
+  </li>  
+    <li class="nav-item compact">
+    <a class="nav-link" href="https://www.jrowing.com">
+      <i class="bi bi-file-earmark" role="img">
+</i> 
+    </a>
+  </li>  
+</ul>
+    </div>
+  </div>
+</footer>
+
+
+
+
+<script src="site_libs/quarto-html/zenscroll-min.js"></script>
+</body></html>

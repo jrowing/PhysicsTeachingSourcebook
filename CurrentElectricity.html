@@ -1,0 +1,2188 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.6.42">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+
+<title>16&nbsp; Current Electricity – The Physics Teaching Sourcebook</title>
+<style>
+code{white-space: pre-wrap;}
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: min(4vw, 1.5em);}
+div.column{flex: auto; overflow-x: auto;}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+/* CSS for citations */
+div.csl-bib-body { }
+div.csl-entry {
+  clear: both;
+  margin-bottom: 0em;
+}
+.hanging-indent div.csl-entry {
+  margin-left:2em;
+  text-indent:-2em;
+}
+div.csl-left-margin {
+  min-width:2em;
+  float:left;
+}
+div.csl-right-inline {
+  margin-left:2em;
+  padding-left:1em;
+}
+div.csl-indent {
+  margin-left: 2em;
+}</style>
+
+
+<script src="site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="site_libs/quarto-nav/headroom.min.js"></script>
+<script src="site_libs/clipboard/clipboard.min.js"></script>
+<script src="site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="site_libs/quarto-search/fuse.min.js"></script>
+<script src="site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="./">
+<link href="./Capacitors.html" rel="next">
+<link href="./Astronomy.html" rel="prev">
+<script src="site_libs/quarto-html/quarto.js"></script>
+<script src="site_libs/quarto-html/popper.min.js"></script>
+<script src="site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="site_libs/quarto-html/anchor.min.js"></script>
+<link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-b2d9fb69a705f84b18c767c904a7c72d.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-dark-cf07e1fd236fdd1c614a8abb0e8bc14d.css" rel="prefetch" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
+<script src="site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="site_libs/bootstrap/bootstrap-9feedd3116256195bc508469078741c2.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-dark-e4bfd3f7c08126a5521f381786dc12f6.min.css" rel="prefetch" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<script id="quarto-search-options" type="application/json">{
+  "location": "sidebar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "start",
+  "type": "textbox",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "language": {
+    "search-no-results-text": "No results",
+    "search-matching-documents-text": "matching documents",
+    "search-copy-link-title": "Copy link to search",
+    "search-hide-matches-text": "Hide additional matches",
+    "search-more-match-text": "more match in this document",
+    "search-more-matches-text": "more matches in this document",
+    "search-clear-button-title": "Clear",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Cancel",
+    "search-submit-button-title": "Submit",
+    "search-label": "Search"
+  }
+}</script>
+<style>html{ scroll-behavior: smooth; }</style>
+<!-- Keeps the light/dark choice in step with the rest of jrowing.com.
+     jrowing.com stores it as localStorage "theme" = "light" | "dark";
+     Quarto stores it as "quarto-color-scheme" = "default" | "alternate". -->
+<script>
+  (function () {
+    try {
+      var site = localStorage.getItem('theme');
+      if (!site) {
+        site = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+      }
+      localStorage.setItem('quarto-color-scheme', site === 'dark' ? 'alternate' : 'default');
+      document.addEventListener('click', function (e) {
+        if (!e.target.closest('.quarto-color-scheme-toggle')) return;
+        setTimeout(function () {
+          var q = localStorage.getItem('quarto-color-scheme');
+          localStorage.setItem('theme', q === 'alternate' ? 'dark' : 'light');
+        }, 0);
+      });
+    } catch (err) {}
+  })();
+</script>
+
+  <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
+  <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml-full.js" type="text/javascript"></script>
+
+<script type="text/javascript">
+const typesetMath = (el) => {
+  if (window.MathJax) {
+    // MathJax Typeset
+    window.MathJax.typeset([el]);
+  } else if (window.katex) {
+    // KaTeX Render
+    var mathElements = el.getElementsByClassName("math");
+    var macros = [];
+    for (var i = 0; i < mathElements.length; i++) {
+      var texText = mathElements[i].firstChild;
+      if (mathElements[i].tagName == "SPAN") {
+        window.katex.render(texText.data, mathElements[i], {
+          displayMode: mathElements[i].classList.contains('display'),
+          throwOnError: false,
+          macros: macros,
+          fleqn: false
+        });
+      }
+    }
+  }
+}
+window.Quarto = {
+  typesetMath
+};
+</script>
+
+</head>
+
+<body class="nav-sidebar docked nav-fixed slimcontent">
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+    <nav class="navbar navbar-expand-lg " data-bs-theme="dark">
+      <div class="navbar-container container-fluid">
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" role="menu" aria-expanded="false" aria-label="Toggle navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+  <span class="navbar-toggler-icon"></span>
+</button>
+          <div class="collapse navbar-collapse" id="navbarCollapse">
+            <ul class="navbar-nav navbar-nav-scroll me-auto">
+  <li class="nav-item">
+    <a class="nav-link" href="https://www.jrowing.com/"> 
+<span class="menu-text">J. <em>Rowing</em></span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="https://www.jrowing.com/resources.html"> 
+<span class="menu-text">Resources</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="https://www.jrowing.com/writing.html"> 
+<span class="menu-text">Writing</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link active" href="./index.html" aria-current="page"> 
+<span class="menu-text">Physics Teaching Sourcebook</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="https://www.jrowing.com/9702.html"> 
+<span class="menu-text">9702 Physics</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="https://www.jrowing.com/ib-physics.html"> 
+<span class="menu-text">IB Physics</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="https://www.jrowing.com/resources/pearls.html"> 
+<span class="menu-text">Pearls of wisdom</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="https://www.jrowing.com/planner.html"> 
+<span class="menu-text">Planner</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="https://www.jrowing.com/cv.html"> 
+<span class="menu-text">CV</span></a>
+  </li>  
+</ul>
+            <ul class="navbar-nav navbar-nav-scroll ms-auto">
+  <li class="nav-item">
+    <a class="nav-link" href="./licence.html"> 
+<span class="menu-text">v0.9 beta</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="https://buymeacoffee.com/jrowing"> 
+<span class="menu-text">☕ Support</span></a>
+  </li>  
+</ul>
+          </div> <!-- /navcollapse -->
+            <div class="quarto-navbar-tools tools-wide">
+    <a href="https://github.com/jrowing/PhysicsTeachingSourcebook" title="Source Code" class="quarto-navigation-tool px-1" aria-label="Source Code"><i class="bi bi-github"></i></a>
+    <a href="./The-Physics-Teaching-Sourcebook.pdf" title="Download PDF" class="quarto-navigation-tool px-1" aria-label="Download PDF"><i class="bi bi-file-pdf"></i></a>
+  <a href="" class="quarto-color-scheme-toggle quarto-navigation-tool  px-1" onclick="window.quartoToggleColorScheme(); return false;" title="Toggle dark mode"><i class="bi"></i></a>
+  <a href="" class="quarto-reader-toggle quarto-navigation-tool px-1" onclick="window.quartoToggleReader(); return false;" title="Toggle reader mode">
+  <div class="quarto-reader-toggle-btn">
+  <i class="bi"></i>
+  </div>
+</a>
+</div>
+      </div> <!-- /container-fluid -->
+    </nav>
+  <nav class="quarto-secondary-nav">
+    <div class="container-fluid d-flex">
+      <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+        <i class="bi bi-layout-text-sidebar-reverse"></i>
+      </button>
+        <nav class="quarto-page-breadcrumbs" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./CurrentElectricity.html">Electricity</a></li><li class="breadcrumb-item"><a href="./CurrentElectricity.html"><span class="chapter-number">16</span>&nbsp; <span class="chapter-title">Current Electricity</span></a></li></ol></nav>
+        <a class="flex-grow-1" role="navigation" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
+        </a>
+      <button type="button" class="btn quarto-search-button" aria-label="Search" onclick="window.quartoOpenSearch();">
+        <i class="bi bi-search"></i>
+      </button>
+    </div>
+  </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article page-navbar">
+<!-- sidebar -->
+  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation docked overflow-auto">
+        <div class="mt-2 flex-shrink-0 align-items-center">
+        <div class="sidebar-search">
+        <div id="quarto-search" class="" title="Search"></div>
+        </div>
+        </div>
+    <div class="sidebar-menu-container"> 
+    <ul class="list-unstyled mt-1">
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./index.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Preface</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./licence.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Licence and disclaimer</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./HowToUse.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">How to use this book</span></a>
+  </div>
+</li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" role="navigation" aria-expanded="false">
+ <span class="menu-text">Introductions</span></a>
+          <a class="sidebar-item-toggle text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" role="navigation" aria-expanded="false" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-1" class="collapse list-unstyled sidebar-section depth1 ">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./PhyPhox.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">1</span>&nbsp; <span class="chapter-title">Phy-Phox: Physics Phone Experiments</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./PhET.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">2</span>&nbsp; <span class="chapter-title">PhET Interactive Simulations</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./Scientific.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">3</span>&nbsp; <span class="chapter-title">Scientific Enquiry</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-2" role="navigation" aria-expanded="false">
+ <span class="menu-text">The Basics</span></a>
+          <a class="sidebar-item-toggle text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-2" role="navigation" aria-expanded="false" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-2" class="collapse list-unstyled sidebar-section depth1 ">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./BasicPhysics.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">4</span>&nbsp; <span class="chapter-title">Basic Physics</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./WorkEnergyPower.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">5</span>&nbsp; <span class="chapter-title">Work, Energy, &amp; Power</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-3" role="navigation" aria-expanded="false">
+ <span class="menu-text">Mechanics</span></a>
+          <a class="sidebar-item-toggle text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-3" role="navigation" aria-expanded="false" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-3" class="collapse list-unstyled sidebar-section depth1 ">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./ForcesNewton.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">6</span>&nbsp; <span class="chapter-title">Forces and Newton’s Laws</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./Inertia.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">7</span>&nbsp; <span class="chapter-title">Inertia</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./Momentum.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">8</span>&nbsp; <span class="chapter-title">Momentum</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./CircularMotion.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">9</span>&nbsp; <span class="chapter-title">Circular Motion</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./Friction.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">10</span>&nbsp; <span class="chapter-title">Friction</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./Statics.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">11</span>&nbsp; <span class="chapter-title">Statics</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./Elasticity.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">12</span>&nbsp; <span class="chapter-title">Elasticity</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./Fluids.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">13</span>&nbsp; <span class="chapter-title">Fluids</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./MiscMechanics.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">14</span>&nbsp; <span class="chapter-title">Miscellaneous Mechanics</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-4" role="navigation" aria-expanded="false">
+ <span class="menu-text">The Earth and Beyond</span></a>
+          <a class="sidebar-item-toggle text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-4" role="navigation" aria-expanded="false" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-4" class="collapse list-unstyled sidebar-section depth1 ">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./Astronomy.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">15</span>&nbsp; <span class="chapter-title">Astronomy</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-5" role="navigation" aria-expanded="true">
+ <span class="menu-text">Electricity</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-5" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-5" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./CurrentElectricity.html" class="sidebar-item-text sidebar-link active">
+ <span class="menu-text"><span class="chapter-number">16</span>&nbsp; <span class="chapter-title">Current Electricity</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./Capacitors.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">17</span>&nbsp; <span class="chapter-title">Capacitors</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./Electromagnetism.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">18</span>&nbsp; <span class="chapter-title">Electromagnetism</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-6" role="navigation" aria-expanded="false">
+ <span class="menu-text">Fields</span></a>
+          <a class="sidebar-item-toggle text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-6" role="navigation" aria-expanded="false" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-6" class="collapse list-unstyled sidebar-section depth1 ">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./Electrostatics.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">19</span>&nbsp; <span class="chapter-title">Electrostatics</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./Gravity.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">20</span>&nbsp; <span class="chapter-title">Gravity</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-7" role="navigation" aria-expanded="false">
+ <span class="menu-text">Thermal Physics</span></a>
+          <a class="sidebar-item-toggle text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-7" role="navigation" aria-expanded="false" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-7" class="collapse list-unstyled sidebar-section depth1 ">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./GasLaws.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">21</span>&nbsp; <span class="chapter-title">Gas Laws</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./ThermalPhysics.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">22</span>&nbsp; <span class="chapter-title">Thermal Physics</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-8" role="navigation" aria-expanded="false">
+ <span class="menu-text">Waves &amp; Optics</span></a>
+          <a class="sidebar-item-toggle text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-8" role="navigation" aria-expanded="false" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-8" class="collapse list-unstyled sidebar-section depth1 ">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./VibrationsWaves.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">23</span>&nbsp; <span class="chapter-title">Vibrations and Waves</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./optics.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">24</span>&nbsp; <span class="chapter-title">Optics</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-9" role="navigation" aria-expanded="false">
+ <span class="menu-text">Nuclear &amp; Quantum</span></a>
+          <a class="sidebar-item-toggle text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-9" role="navigation" aria-expanded="false" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-9" class="collapse list-unstyled sidebar-section depth1 ">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./Quanta.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">25</span>&nbsp; <span class="chapter-title">Quanta</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./NuclearPhysics.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">26</span>&nbsp; <span class="chapter-title">Nuclear Physics</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./Radioactivity.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">27</span>&nbsp; <span class="chapter-title">Radioactivity</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-10" role="navigation" aria-expanded="false">
+ <span class="menu-text">Quick Demonstrations</span></a>
+          <a class="sidebar-item-toggle text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-10" role="navigation" aria-expanded="false" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-10" class="collapse list-unstyled sidebar-section depth1 ">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./QuickDemos.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">28</span>&nbsp; <span class="chapter-title">Quick Demonstrations</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./references.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">References</span></a>
+  </div>
+</li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-11" role="navigation" aria-expanded="false">
+ <span class="menu-text">Appendices</span></a>
+          <a class="sidebar-item-toggle text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-11" role="navigation" aria-expanded="false" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-11" class="collapse list-unstyled sidebar-section depth1 ">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./MoreResources.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">A</span>&nbsp; <span class="chapter-title">More Resources</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./PictureCredits.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">B</span>&nbsp; <span class="chapter-title">Picture credits</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+    </ul>
+    </div>
+</nav>
+<div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" class="toc-active">
+    <h2 id="toc-title">On this page</h2>
+   
+  <ul>
+  <li><a href="#basic-theory" id="toc-basic-theory" class="nav-link active" data-scroll-target="#basic-theory"><span class="header-section-number">16.1</span> Basic Theory</a></li>
+  <li><a href="#stories-to-enrich" id="toc-stories-to-enrich" class="nav-link" data-scroll-target="#stories-to-enrich"><span class="header-section-number">16.2</span> Stories to enrich</a>
+  <ul class="collapse">
+  <li><a href="#volta-and-the-frogs-legs" id="toc-volta-and-the-frogs-legs" class="nav-link" data-scroll-target="#volta-and-the-frogs-legs"><span class="header-section-number">16.2.1</span> Volta and the Frog’s Legs</a></li>
+  <li><a href="#the-war-of-the-currents-edison-vs-tesla" id="toc-the-war-of-the-currents-edison-vs-tesla" class="nav-link" data-scroll-target="#the-war-of-the-currents-edison-vs-tesla"><span class="header-section-number">16.2.2</span> The War of the Currents: Edison vs Tesla</a></li>
+  <li><a href="#the-tragic-genius-of-nikola-tesla" id="toc-the-tragic-genius-of-nikola-tesla" class="nav-link" data-scroll-target="#the-tragic-genius-of-nikola-tesla"><span class="header-section-number">16.2.3</span> The Tragic Genius of Nikola Tesla</a></li>
+  <li><a href="#georg-ohms-slow-road-to-recognition" id="toc-georg-ohms-slow-road-to-recognition" class="nav-link" data-scroll-target="#georg-ohms-slow-road-to-recognition"><span class="header-section-number">16.2.4</span> Georg Ohm’s Slow Road to Recognition</a></li>
+  <li><a href="#the-longest-electrical-circuit-telegraph-wires" id="toc-the-longest-electrical-circuit-telegraph-wires" class="nav-link" data-scroll-target="#the-longest-electrical-circuit-telegraph-wires"><span class="header-section-number">16.2.5</span> The Longest Electrical Circuit: Telegraph Wires</a></li>
+  <li><a href="#j.j.-thomson-and-the-discovery-of-the-electron" id="toc-j.j.-thomson-and-the-discovery-of-the-electron" class="nav-link" data-scroll-target="#j.j.-thomson-and-the-discovery-of-the-electron"><span class="header-section-number">16.2.6</span> J.J. Thomson and the Discovery of the Electron</a></li>
+  <li><a href="#the-electric-chair-and-public-perception" id="toc-the-electric-chair-and-public-perception" class="nav-link" data-scroll-target="#the-electric-chair-and-public-perception"><span class="header-section-number">16.2.7</span> The Electric Chair and Public Perception</a></li>
+  <li><a href="#the-baghdad-battery" id="toc-the-baghdad-battery" class="nav-link" data-scroll-target="#the-baghdad-battery"><span class="header-section-number">16.2.8</span> The Baghdad Battery?</a></li>
+  <li><a href="#daniell-cell-and-the-stable-current" id="toc-daniell-cell-and-the-stable-current" class="nav-link" data-scroll-target="#daniell-cell-and-the-stable-current"><span class="header-section-number">16.2.9</span> Daniell Cell and the Stable Current</a></li>
+  </ul></li>
+  <li><a href="#practical-work-and-demos" id="toc-practical-work-and-demos" class="nav-link" data-scroll-target="#practical-work-and-demos"><span class="header-section-number">16.3</span> Practical work and Demos</a>
+  <ul class="collapse">
+  <li><a href="#fusing-currents-in-wires" id="toc-fusing-currents-in-wires" class="nav-link" data-scroll-target="#fusing-currents-in-wires"><span class="header-section-number">16.3.1</span> Fusing currents in wires</a></li>
+  <li><a href="#surge-of-current-in-a-light-bulb" id="toc-surge-of-current-in-a-light-bulb" class="nav-link" data-scroll-target="#surge-of-current-in-a-light-bulb"><span class="header-section-number">16.3.2</span> Surge of current in a light bulb</a></li>
+  <li><a href="#birds-on-high-voltage-wires" id="toc-birds-on-high-voltage-wires" class="nav-link" data-scroll-target="#birds-on-high-voltage-wires"><span class="header-section-number">16.3.3</span> Birds on high voltage wires</a></li>
+  <li><a href="#conductivity-of-glass" id="toc-conductivity-of-glass" class="nav-link" data-scroll-target="#conductivity-of-glass"><span class="header-section-number">16.3.4</span> Conductivity of glass</a></li>
+  <li><a href="#the-resistivity-of-play-doh" id="toc-the-resistivity-of-play-doh" class="nav-link" data-scroll-target="#the-resistivity-of-play-doh"><span class="header-section-number">16.3.5</span> The resistivity of Play-Doh</a></li>
+  <li><a href="#the-loop-that-opens-itself" id="toc-the-loop-that-opens-itself" class="nav-link" data-scroll-target="#the-loop-that-opens-itself"><span class="header-section-number">16.3.6</span> The loop that opens itself</a></li>
+  <li><a href="#making-a.c-and-d.c-visible" id="toc-making-a.c-and-d.c-visible" class="nav-link" data-scroll-target="#making-a.c-and-d.c-visible"><span class="header-section-number">16.3.7</span> Making a.c and d.c visible</a></li>
+  <li><a href="#watching-ions-drift" id="toc-watching-ions-drift" class="nav-link" data-scroll-target="#watching-ions-drift"><span class="header-section-number">16.3.8</span> Watching ions drift</a></li>
+  <li><a href="#parallel-circuit---the-bath-analogy" id="toc-parallel-circuit---the-bath-analogy" class="nav-link" data-scroll-target="#parallel-circuit---the-bath-analogy"><span class="header-section-number">16.3.9</span> Parallel circuit - the bath analogy</a></li>
+  <li><a href="#a-staircase-of-bulbs" id="toc-a-staircase-of-bulbs" class="nav-link" data-scroll-target="#a-staircase-of-bulbs"><span class="header-section-number">16.3.10</span> A staircase of bulbs</a></li>
+  <li><a href="#a-carbon-resistor-and-heat---semiconductor-or-not" id="toc-a-carbon-resistor-and-heat---semiconductor-or-not" class="nav-link" data-scroll-target="#a-carbon-resistor-and-heat---semiconductor-or-not"><span class="header-section-number">16.3.11</span> A carbon resistor and heat - semiconductor or not?</a></li>
+  <li><a href="#conduction-in-liquids-the-need-for-ions" id="toc-conduction-in-liquids-the-need-for-ions" class="nav-link" data-scroll-target="#conduction-in-liquids-the-need-for-ions"><span class="header-section-number">16.3.12</span> Conduction in liquids — the need for ions</a></li>
+  <li><a href="#the-lemon-battery" id="toc-the-lemon-battery" class="nav-link" data-scroll-target="#the-lemon-battery"><span class="header-section-number">16.3.13</span> The lemon battery</a></li>
+  <li><a href="#a-cut-out-series-circuit-puzzle" id="toc-a-cut-out-series-circuit-puzzle" class="nav-link" data-scroll-target="#a-cut-out-series-circuit-puzzle"><span class="header-section-number">16.3.14</span> A cut-out series circuit puzzle</a></li>
+  <li><a href="#a-circuit-you-can-hold-the-rope-loop" id="toc-a-circuit-you-can-hold-the-rope-loop" class="nav-link" data-scroll-target="#a-circuit-you-can-hold-the-rope-loop"><span class="header-section-number">16.3.15</span> A circuit you can hold: the rope loop</a></li>
+  <li><a href="#circuits-made-of-play-dough" id="toc-circuits-made-of-play-dough" class="nav-link" data-scroll-target="#circuits-made-of-play-dough"><span class="header-section-number">16.3.16</span> Circuits made of play dough</a></li>
+  <li><a href="#measuring-the-resistance-of-a-pencil-line" id="toc-measuring-the-resistance-of-a-pencil-line" class="nav-link" data-scroll-target="#measuring-the-resistance-of-a-pencil-line"><span class="header-section-number">16.3.17</span> Measuring the resistance of a pencil line</a></li>
+  <li><a href="#the-lamp-thats-slow-to-light" id="toc-the-lamp-thats-slow-to-light" class="nav-link" data-scroll-target="#the-lamp-thats-slow-to-light"><span class="header-section-number">16.3.18</span> The lamp that’s slow to light</a></li>
+  <li><a href="#dating-a-recording-by-the-hum-of-the-mains" id="toc-dating-a-recording-by-the-hum-of-the-mains" class="nav-link" data-scroll-target="#dating-a-recording-by-the-hum-of-the-mains"><span class="header-section-number">16.3.19</span> Dating a recording by the hum of the mains</a></li>
+  <li><a href="#slow-ac" id="toc-slow-ac" class="nav-link" data-scroll-target="#slow-ac"><span class="header-section-number">16.3.20</span> Slow AC</a></li>
+  <li><a href="#reading-a-pylon" id="toc-reading-a-pylon" class="nav-link" data-scroll-target="#reading-a-pylon"><span class="header-section-number">16.3.21</span> Reading a pylon</a></li>
+  <li><a href="#turning-a-lamp-off-with-a-flame" id="toc-turning-a-lamp-off-with-a-flame" class="nav-link" data-scroll-target="#turning-a-lamp-off-with-a-flame"><span class="header-section-number">16.3.22</span> Turning a lamp off with a flame</a></li>
+  <li><a href="#which-fuse-blows-first" id="toc-which-fuse-blows-first" class="nav-link" data-scroll-target="#which-fuse-blows-first"><span class="header-section-number">16.3.23</span> Which fuse blows first?</a></li>
+  <li><a href="#a-thermocouple-from-two-wires" id="toc-a-thermocouple-from-two-wires" class="nav-link" data-scroll-target="#a-thermocouple-from-two-wires"><span class="header-section-number">16.3.24</span> A thermocouple from two wires</a></li>
+  <li><a href="#peltier-a-solid-state-fridge" id="toc-peltier-a-solid-state-fridge" class="nav-link" data-scroll-target="#peltier-a-solid-state-fridge"><span class="header-section-number">16.3.25</span> Peltier: a solid-state fridge</a></li>
+  <li><a href="#a-crystal-that-sings" id="toc-a-crystal-that-sings" class="nav-link" data-scroll-target="#a-crystal-that-sings"><span class="header-section-number">16.3.26</span> A crystal that sings</a></li>
+  <li><a href="#both-are-12-volts-so-why-is-one-brighter" id="toc-both-are-12-volts-so-why-is-one-brighter" class="nav-link" data-scroll-target="#both-are-12-volts-so-why-is-one-brighter"><span class="header-section-number">16.3.27</span> Both are 12 volts, so why is one brighter?</a></li>
+  <li><a href="#a-switch-made-of-ice" id="toc-a-switch-made-of-ice" class="nav-link" data-scroll-target="#a-switch-made-of-ice"><span class="header-section-number">16.3.28</span> A switch made of ice</a></li>
+  <li><a href="#a-steel-wool-fuse" id="toc-a-steel-wool-fuse" class="nav-link" data-scroll-target="#a-steel-wool-fuse"><span class="header-section-number">16.3.29</span> A steel-wool fuse</a></li>
+  <li><a href="#salt-conducts-when-it-melts-wax-doesnt" id="toc-salt-conducts-when-it-melts-wax-doesnt" class="nav-link" data-scroll-target="#salt-conducts-when-it-melts-wax-doesnt"><span class="header-section-number">16.3.30</span> Salt conducts when it melts; wax doesn’t</a></li>
+  <li><a href="#a-water-circuit" id="toc-a-water-circuit" class="nav-link" data-scroll-target="#a-water-circuit"><span class="header-section-number">16.3.31</span> A water circuit</a></li>
+  <li><a href="#a-model-power-line" id="toc-a-model-power-line" class="nav-link" data-scroll-target="#a-model-power-line"><span class="header-section-number">16.3.32</span> A model power line</a></li>
+  <li><a href="#a-home-made-hot-wire-ammeter" id="toc-a-home-made-hot-wire-ammeter" class="nav-link" data-scroll-target="#a-home-made-hot-wire-ammeter"><span class="header-section-number">16.3.33</span> A home-made hot-wire ammeter</a></li>
+  <li><a href="#a-home-made-moving-iron-meter" id="toc-a-home-made-moving-iron-meter" class="nav-link" data-scroll-target="#a-home-made-moving-iron-meter"><span class="header-section-number">16.3.34</span> A home-made moving-iron meter</a></li>
+  <li><a href="#practicum-the-fuse-that-leaves-one-light-on" id="toc-practicum-the-fuse-that-leaves-one-light-on" class="nav-link" data-scroll-target="#practicum-the-fuse-that-leaves-one-light-on"><span class="header-section-number">16.3.35</span> Practicum: The fuse that leaves one light on</a></li>
+  <li><a href="#practicum-choosing-the-right-resistors" id="toc-practicum-choosing-the-right-resistors" class="nav-link" data-scroll-target="#practicum-choosing-the-right-resistors"><span class="header-section-number">16.3.36</span> Practicum: Choosing the right resistors</a></li>
+  </ul></li>
+  </ul>
+<div class="toc-actions"><ul><li><a href="https://github.com/jrowing/PhysicsTeachingSourcebook/edit/main/CurrentElectricity.qmd" class="toc-action"><i class="bi bi-github"></i>Edit this page</a></li><li><a href="https://github.com/jrowing/PhysicsTeachingSourcebook/issues/new" class="toc-action"><i class="bi empty"></i>Report an issue</a></li></ul></div></nav>
+    </div>
+<!-- main -->
+<main class="content page-columns page-full" id="quarto-document-content">
+
+<header id="title-block-header" class="quarto-title-block default"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./CurrentElectricity.html">Electricity</a></li><li class="breadcrumb-item"><a href="./CurrentElectricity.html"><span class="chapter-number">16</span>&nbsp; <span class="chapter-title">Current Electricity</span></a></li></ol></nav>
+<div class="quarto-title">
+<h1 class="title"><span class="chapter-number">16</span>&nbsp; <span class="chapter-title">Current Electricity</span></h1>
+</div>
+
+
+
+<div class="quarto-title-meta">
+
+    
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<section id="basic-theory" class="level2" data-number="16.1">
+<h2 data-number="16.1" class="anchored" data-anchor-id="basic-theory"><span class="header-section-number">16.1</span> Basic Theory</h2>
+<section id="electric-charge-q" class="level4">
+<h4 class="anchored" data-anchor-id="electric-charge-q">Electric Charge (<span class="math inline">\(q\)</span>)</h4>
+<ul>
+<li><strong>Charge</strong> is the property of matter that causes electric forces. It’s measured in coulombs (C).</li>
+</ul>
+</section>
+<section id="electric-current-i" class="level4">
+<h4 class="anchored" data-anchor-id="electric-current-i">Electric Current (<span class="math inline">\(I\)</span>)</h4>
+<ul>
+<li><strong>Current</strong> is the rate of flow of charge: <span class="math display">\[
+I = \frac{Q}{t}
+\]</span> measured in amperes (A), where <span class="math inline">\(1\,\text{A} = 1\,\text{C s}^{-1}\)</span>.</li>
+</ul>
+</section>
+<section id="voltage-potential-difference-v" class="level4">
+<h4 class="anchored" data-anchor-id="voltage-potential-difference-v">Voltage (Potential Difference, <span class="math inline">\(V\)</span>)</h4>
+<ul>
+<li><strong>Potential difference</strong> is the energy transferred per unit charge between two points: <span class="math display">\[
+V = \frac{W}{Q}
+\]</span> measured in volts (V).</li>
+</ul>
+</section>
+<section id="resistance-r" class="level4">
+<h4 class="anchored" data-anchor-id="resistance-r">Resistance (<span class="math inline">\(R\)</span>)</h4>
+<ul>
+<li><strong>Resistance</strong> is the p.d. needed per unit current: <span class="math display">\[
+R = \frac{V}{I}
+\]</span> measured in ohms (<span class="math inline">\(\Omega\)</span>).</li>
+</ul>
+</section>
+<section id="ohms-law" class="level4">
+<h4 class="anchored" data-anchor-id="ohms-law">Ohm’s Law</h4>
+<ul>
+<li><strong>Ohm’s law</strong>: the current through a metal conductor is proportional to the p.d. across it, as long as its temperature stays the same.</li>
+</ul>
+</section>
+<section id="electrical-power-p" class="level4">
+<h4 class="anchored" data-anchor-id="electrical-power-p">Electrical Power (<span class="math inline">\(P\)</span>)</h4>
+<ul>
+<li><strong>Power</strong> is the rate at which energy is transferred: <span class="math display">\[
+P = VI = I^2 R = \frac{V^2}{R}
+\]</span> measured in watts (W).</li>
+</ul>
+</section>
+<section id="series-circuits" class="level4">
+<h4 class="anchored" data-anchor-id="series-circuits">Series Circuits</h4>
+<ul>
+<li>In <strong>series</strong>, the current is the same through every component, the p.d.s add up to the supply p.d., and the resistances add: <span class="math display">\[
+R_{\text{total}} = R_1 + R_2 + \cdots
+\]</span></li>
+</ul>
+</section>
+<section id="parallel-circuits" class="level4">
+<h4 class="anchored" data-anchor-id="parallel-circuits">Parallel Circuits</h4>
+<ul>
+<li>In <strong>parallel</strong>, the p.d. is the same across every branch, the branch currents add up to the total current, and <span class="math display">\[
+\frac{1}{R_{\text{total}}} = \frac{1}{R_1} + \frac{1}{R_2} + \cdots
+\]</span></li>
+</ul>
+</section>
+<section id="electrical-energy-e" class="level4">
+<h4 class="anchored" data-anchor-id="electrical-energy-e">Electrical Energy (<span class="math inline">\(E\)</span>)</h4>
+<ul>
+<li>The <strong>energy</strong> transferred is <span class="math display">\[
+E = Pt = VIt
+\]</span> in joules (J).</li>
+</ul>
+</section>
+<section id="conductors-and-insulators" class="level4">
+<h4 class="anchored" data-anchor-id="conductors-and-insulators">Conductors and Insulators</h4>
+<ul>
+<li><strong>Conductors</strong>, such as metals, have lots of free charge carriers; <strong>insulators</strong>, such as rubber and glass, have almost none.</li>
+</ul>
+</section>
+<section id="summary-table" class="level4">
+<h4 class="anchored" data-anchor-id="summary-table">Summary Table</h4>
+<table class="table">
+<colgroup>
+<col style="width: 30%">
+<col style="width: 11%">
+<col style="width: 35%">
+<col style="width: 22%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Quantity</th>
+<th>Symbol</th>
+<th>Equation</th>
+<th>Unit</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Charge</td>
+<td><span class="math inline">\(Q\)</span></td>
+<td><span class="math inline">\(Q = It\)</span></td>
+<td>coulomb (C)</td>
+</tr>
+<tr class="even">
+<td>Current</td>
+<td><span class="math inline">\(I\)</span></td>
+<td><span class="math inline">\(I = Q/t\)</span></td>
+<td>ampere (A)</td>
+</tr>
+<tr class="odd">
+<td>Potential difference</td>
+<td><span class="math inline">\(V\)</span></td>
+<td><span class="math inline">\(V = W/Q\)</span></td>
+<td>volt (V)</td>
+</tr>
+<tr class="even">
+<td>Resistance</td>
+<td><span class="math inline">\(R\)</span></td>
+<td><span class="math inline">\(R = V/I\)</span></td>
+<td>ohm (<span class="math inline">\(\Omega\)</span>)</td>
+</tr>
+<tr class="odd">
+<td>Power</td>
+<td><span class="math inline">\(P\)</span></td>
+<td><span class="math inline">\(P = VI = I^2R = V^2/R\)</span></td>
+<td>watt (W)</td>
+</tr>
+<tr class="even">
+<td>Energy</td>
+<td><span class="math inline">\(E\)</span></td>
+<td><span class="math inline">\(E = VIt\)</span></td>
+<td>joule (J)</td>
+</tr>
+</tbody>
+</table>
+<p>For a fuller treatment, see Paul Peter Urone and Roger Hinrichs, <a href="https://openstax.org/details/books/college-physics-2e"><em>College Physics 2e</em></a> (OpenStax, 2022), chapters 20 and 21.</p>
+</section>
+</section>
+<section id="stories-to-enrich" class="level2 page-columns page-full" data-number="16.2">
+<h2 data-number="16.2" class="anchored" data-anchor-id="stories-to-enrich"><span class="header-section-number">16.2</span> Stories to enrich</h2>
+<section id="volta-and-the-frogs-legs" class="level3 page-columns page-full" data-number="16.2.1">
+<h3 data-number="16.2.1" class="anchored" data-anchor-id="volta-and-the-frogs-legs"><span class="header-section-number">16.2.1</span> Volta and the Frog’s Legs</h3>
+
+<div class="no-row-height column-margin column-container page-columns page-full"><div class="demo-margin beside-h3 page-columns page-full">
+<div class="margin-references">
+<p>Volta, Alessandro. 1800. <a href="https://doi.org/10.1098/rstl.1800.0018"><span>“On the Electricity Excited by the Mere Contact of Conducting Substances of Different Kinds.”</span></a> <em>Philosophical Transactions of the Royal Society of London</em> 90: 403–31.</p>
+<p>Pancaldi, Giuliano. 2003. <em>Volta: Science and Culture in the Age of Enlightenment</em>. Princeton University Press.<span class="citation" data-cites="pancaldi2003 volta1800" hidden=""></span></p>
+</div>
+</div></div><p>In the 1780s Luigi Galvani, in Bologna, found that the legs of dissected frogs twitched when they were touched with two different metals. He decided the electricity came from the frog: “animal electricity”. Alessandro Volta, in Pavia, thought the frog was just a very sensitive detector, and that the electricity came from the two metals. To prove it he left the frog out altogether, piling up discs of zinc and copper separated by card soaked in salt water. In 1800 he announced his “pile”, the first battery. Both of them were partly right: nerves really do work electrically.</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="images/stories/galvani-frogs.jpg" class="story-picture in-text img-fluid figure-img" style="width:60.0%"></p>
+<figcaption>Galvani’s frogs’ legs and apparatus. <em>Library of Congress, public domain.</em></figcaption>
+</figure>
+</div>
+<p><em>Sources:</em> <span class="citation" data-cites="volta1800 pancaldi2003">(<a href="#ref-volta1800" role="doc-biblioref">Volta 1800</a>; <a href="#ref-pancaldi2003" role="doc-biblioref">Pancaldi 2003</a>)</span></p>
+</section>
+<section id="the-war-of-the-currents-edison-vs-tesla" class="level3 page-columns page-full" data-number="16.2.2">
+<h3 data-number="16.2.2" class="anchored" data-anchor-id="the-war-of-the-currents-edison-vs-tesla"><span class="header-section-number">16.2.2</span> The War of the Currents: Edison vs Tesla</h3>
+
+<div class="no-row-height column-margin column-container page-columns page-full"><div class="demo-margin beside-h3 page-columns page-full">
+<div class="margin-references">
+<p>Jonnes, Jill. 2003. <em>Empires of Light: Edison, Tesla, Westinghouse, and the Race to Electrify the World</em>. Random House.</p>
+<p>Moran, Richard. 2002. <em>Executioner’s Current: Thomas Edison, George Westinghouse, and the Invention of the Electric Chair</em>. Knopf.<span class="citation" data-cites="jonnes2003 moran2002" hidden=""></span></p>
+</div>
+</div></div><p>In the 1880s Thomas Edison’s company was building D.C. power stations in American cities, while George Westinghouse, who had bought Nikola Tesla’s a.c. patents, was building A.C. ones. A.C. could be stepped up to high voltage with transformers and sent long distances with little loss, which D.C. couldn’t. Edison’s side fought the battle with propaganda rather than a science: the engineer Harold Brown, quietly helped by Edison’s laboratory, electrocuted animals in public with A.C. to show how dangerous it was, and campaigned for it to be used in the new electric chair. A.C. won the war in the long run, because it was cheaper to distribute.</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="images/stories/new-york-wires.jpg" class="story-picture in-text img-fluid figure-img" style="width:38.0%"></p>
+<figcaption>Overhead wires in New York during the blizzard of 1888. <em>Museum of the City of New York, public domain.</em></figcaption>
+</figure>
+</div>
+<p><em>Sources:</em> <span class="citation" data-cites="jonnes2003 moran2002">(<a href="#ref-jonnes2003" role="doc-biblioref">Jonnes 2003</a>; <a href="#ref-moran2002" role="doc-biblioref">Moran 2002</a>)</span></p>
+</section>
+<section id="the-tragic-genius-of-nikola-tesla" class="level3 page-columns page-full" data-number="16.2.3">
+<h3 data-number="16.2.3" class="anchored" data-anchor-id="the-tragic-genius-of-nikola-tesla"><span class="header-section-number">16.2.3</span> The Tragic Genius of Nikola Tesla</h3>
+
+<div class="no-row-height column-margin column-container page-columns page-full"><div class="demo-margin beside-h3 page-columns page-full">
+<div class="margin-references">
+<p>Carlson, W. Bernard. 2013. <em>Tesla: Inventor of the Electrical Age</em>. Princeton University Press.<span class="citation" data-cites="carlson2013" hidden=""></span></p>
+</div>
+</div><div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="images/stories/wardenclyffe.jpg" class="story-picture img-fluid figure-img" style="width:61.0%"></p>
+<figcaption>Tesla’s Wardenclyffe Tower on Long Island. <em>Unknown photographer, public domain.</em></figcaption>
+</figure>
+</div></div>
+<p>At the end of the 1890s Tesla built enormous coils in Colorado Springs that threw artificial lightning tens of metres, and then started building a huge tower on Long Island to send power around the world without wires. His backer, J. P. Morgan, pulled out and the tower was never finished. Tesla died in a New York hotel room in 1943, almost penniless. Wireless phone chargers work on a much more modest version of his idea: two coils and a changing magnetic field.</p>
+<p><em>Sources:</em> <span class="citation" data-cites="carlson2013">(<a href="#ref-carlson2013" role="doc-biblioref">Carlson 2013</a>)</span></p>
+</section>
+<section id="georg-ohms-slow-road-to-recognition" class="level3 page-columns page-full" data-number="16.2.4">
+<h3 data-number="16.2.4" class="anchored" data-anchor-id="georg-ohms-slow-road-to-recognition"><span class="header-section-number">16.2.4</span> Georg Ohm’s Slow Road to Recognition</h3>
+
+<div class="no-row-height column-margin column-container page-columns page-full"><div class="demo-margin beside-h3 page-columns page-full">
+<div class="margin-references">
+<p>O’Connor, J. J., and E. F. Robertson. 2024. <a href="https://mathshistory.st-andrews.ac.uk/Biographies/Ohm/"><span>“Georg Simon Ohm.”</span></a> MacTutor, University of St Andrews.</p>
+<p>Science Museum Group. 2024. <a href="https://collection.sciencemuseumgroup.org.uk/people/cp37605"><span>“Georg Simon Ohm 1789–1854.”</span></a><span class="citation" data-cites="mactutor_ohm smg_ohm" hidden=""></span></p>
+</div>
+</div></div><p>Georg Ohm was a schoolteacher in Cologne when he published his law in 1827. Many German physicists dismissed it as “a web of naked fancies”, and for years he struggled to get a university job. Recognition did come in his lifetime, but only just: the Royal Society awarded him its Copley Medal in 1841, and he became a professor in Munich in 1852, two years before he died.</p>
+<p><em>Sources:</em> <span class="citation" data-cites="mactutor_ohm smg_ohm">(<a href="#ref-mactutor_ohm" role="doc-biblioref">O’Connor and Robertson 2024</a>; <a href="#ref-smg_ohm" role="doc-biblioref">Science Museum Group 2024</a>)</span></p>
+</section>
+<section id="the-longest-electrical-circuit-telegraph-wires" class="level3 page-columns page-full" data-number="16.2.5">
+<h3 data-number="16.2.5" class="anchored" data-anchor-id="the-longest-electrical-circuit-telegraph-wires"><span class="header-section-number">16.2.5</span> The Longest Electrical Circuit: Telegraph Wires</h3>
+
+<div class="no-row-height column-margin column-container page-columns page-full"><div class="demo-margin beside-h3 page-columns page-full">
+<div class="margin-references">
+<p>Gordon, John Steele. 2002. <em>A Thread Across the Ocean: The Heroic Story of the Transatlantic Cable</em>. Walker.<span class="citation" data-cites="gordon2002" hidden=""></span></p>
+</div>
+</div><div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="images/stories/agamemnon.jpg" class="story-picture img-fluid figure-img" style="width:82.0%"></p>
+<figcaption>HMS <em>Agamemnon</em> laying the Atlantic cable in 1858, as a whale crosses the line. <em>Robert Charles Dudley, Metropolitan Museum of Art, CC0.</em></figcaption>
+</figure>
+</div></div>
+<p>The first telegraph cable across the Atlantic was finished in 1858, (my great grandfather was on the boat that laid the cable) and Queen Victoria’s 98-word message to President Buchanan took over sixteen hours to send. The cable failed within weeks, after its chief electrician, Wildman Whitehouse, tried to drive the signals through faster with 2000 volts. William Thomson (later Lord Kelvin) had argued that a long cable behaves like a huge capacitor, and that the answer was tiny currents and a very sensitive detector. His mirror galvanometer, in which a little mirror on the needle reflected a spot of light onto a scale, made the next cable, laid in 1866, work.</p>
+<p><em>Sources:</em> <span class="citation" data-cites="gordon2002">(<a href="#ref-gordon2002" role="doc-biblioref">Gordon 2002</a>)</span></p>
+</section>
+<section id="j.j.-thomson-and-the-discovery-of-the-electron" class="level3 page-columns page-full" data-number="16.2.6">
+<h3 data-number="16.2.6" class="anchored" data-anchor-id="j.j.-thomson-and-the-discovery-of-the-electron"><span class="header-section-number">16.2.6</span> J.J. Thomson and the Discovery of the Electron</h3>
+
+<div class="no-row-height column-margin column-container page-columns page-full"><div class="demo-margin beside-h3 page-columns page-full">
+<div class="margin-references">
+<p>Thomson, J. J. 1897. <a href="https://doi.org/10.1080/14786449708621070"><span>“Cathode Rays.”</span></a> <em>Philosophical Magazine</em> 44: 293–316.<span class="citation" data-cites="thomson1897" hidden=""></span></p>
+</div>
+</div><div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="images/stories/thomson-tube.png" class="story-picture img-fluid figure-img"></p>
+<figcaption>Thomson’s tube: the charged plates in the middle bend the beam. <em>Kurzon, public domain.</em></figcaption>
+</figure>
+</div></div>
+<p>In 1897 J. J. Thomson deflected cathode rays with electric and magnetic fields, and showed that they were streams of negatively charged particles far lighter than even a hydrogen atom. Atoms had smaller parts after all. These electrons, as they came to be called, are what carry the current in a metal wire.</p>
+<p><em>Sources:</em> <span class="citation" data-cites="thomson1897">(<a href="#ref-thomson1897" role="doc-biblioref">Thomson 1897</a>)</span></p>
+</section>
+<section id="the-electric-chair-and-public-perception" class="level3 page-columns page-full" data-number="16.2.7">
+<h3 data-number="16.2.7" class="anchored" data-anchor-id="the-electric-chair-and-public-perception"><span class="header-section-number">16.2.7</span> The Electric Chair and Public Perception</h3>
+
+<div class="no-row-height column-margin column-container page-columns page-full"><div class="demo-margin beside-h3 page-columns page-full">
+<div class="margin-references">
+<p>Moran, Richard. 2002. <em>Executioner’s Current: Thomas Edison, George Westinghouse, and the Invention of the Electric Chair</em>. Knopf.<span class="citation" data-cites="moran2002" hidden=""></span></p>
+</div>
+</div></div><p>The first execution in the electric chair, of William Kemmler in New York in August 1890, went horribly wrong: the first shock didn’t kill him and it had to be repeated. Westinghouse is said to have remarked that they would have done better with an axe. It’s a grim story, but it’s a good way into a discussion of why current, not voltage, is what kills, and what makes a path through the body dangerous.</p>
+<p><em>Sources:</em> <span class="citation" data-cites="moran2002">(<a href="#ref-moran2002" role="doc-biblioref">Moran 2002</a>)</span></p>
+</section>
+<section id="the-baghdad-battery" class="level3 page-columns page-full" data-number="16.2.8">
+<h3 data-number="16.2.8" class="anchored" data-anchor-id="the-baghdad-battery"><span class="header-section-number">16.2.8</span> The Baghdad Battery?</h3>
+
+<div class="no-row-height column-margin column-container page-columns page-full"><div class="demo-margin beside-h3 page-columns page-full">
+<div class="margin-references">
+<p>Wikipedia. 2025. <a href="https://en.wikipedia.org/wiki/Baghdad_Battery"><span>“Baghdad Battery.”</span></a><span class="citation" data-cites="wiki_baghdad" hidden=""></span></p>
+</div>
+</div></div><p>In 1936 a clay jar about 2000 years old was found near Baghdad, containing a copper cylinder with an iron rod inside it. Fill it with vinegar and it gives about half a volt, so some people have claimed it was an ancient battery, used for electroplating. Most archaeologists think it was just a container for scrolls. Students can make their own and decide.</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="images/stories/baghdad-battery.png" class="story-picture in-text img-fluid figure-img" style="width:39.0%"></p>
+<figcaption>How the Baghdad jar might have worked, if it was a battery. <em>Chatsam, CC BY-SA 3.0.</em></figcaption>
+</figure>
+</div>
+<p><em>Sources:</em> <span class="citation" data-cites="wiki_baghdad">(<a href="#ref-wiki_baghdad" role="doc-biblioref">Wikipedia 2025</a>)</span></p>
+</section>
+<section id="daniell-cell-and-the-stable-current" class="level3 page-columns page-full" data-number="16.2.9">
+<h3 data-number="16.2.9" class="anchored" data-anchor-id="daniell-cell-and-the-stable-current"><span class="header-section-number">16.2.9</span> Daniell Cell and the Stable Current</h3>
+
+<div class="no-row-height column-margin column-container page-columns page-full"><div class="demo-margin beside-h3 page-columns page-full">
+<div class="margin-references">
+<p>Daniell, J. F. 1836. <span>“On Voltaic Combinations.”</span> <em>Philosophical Transactions of the Royal Society of London</em> 126: 107–24.<span class="citation" data-cites="daniell1836" hidden=""></span></p>
+</div>
+</div><div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="images/stories/daniell-cells.jpg" class="story-picture img-fluid figure-img" style="width:65.0%"></p>
+<figcaption>A set of Daniell cells in the National Museum of American History. <em>Daderot and Wdwd, public domain.</em></figcaption>
+</figure>
+</div></div>
+<p>Volta’s pile and early cells soon ran down, because bubbles of hydrogen built up on the copper. In 1836 John Frederic Daniell, at King’s College London, made a cell with copper in copper sulfate and zinc in zinc sulfate, separated by a porous pot. It gave a steady 1.1 V for a long time, and it powered the telegraph networks that were spreading across Britain at the time.</p>
+<p><em>Sources:</em> <span class="citation" data-cites="daniell1836">(<a href="#ref-daniell1836" role="doc-biblioref">Daniell 1836</a>)</span></p>
+</section>
+</section>
+<section id="practical-work-and-demos" class="level2 page-columns page-full" data-number="16.3">
+<h2 data-number="16.3" class="anchored" data-anchor-id="practical-work-and-demos"><span class="header-section-number">16.3</span> Practical work and Demos</h2>
+<section id="fusing-currents-in-wires" class="level3 page-columns page-full" data-number="16.3.1">
+<h3 data-number="16.3.1" class="anchored" data-anchor-id="fusing-currents-in-wires"><span class="header-section-number">16.3.1</span> Fusing currents in wires</h3>
+
+<div class="no-row-height column-margin column-container page-columns page-full"><div class="demo-margin beside-h3 page-columns page-full">
+<div class="equipment-box">
+<p><strong>Equipment:</strong> Wire wool; Resistance wire; Ammeter; 12V dc power supply (8A); Heat-resistant mat; Crocodile clips; Leads.</p>
+<p>KS3 <span class="ks-dots">●●●●●</span> KS4 <span class="ks-dots">●●●●●</span> KS5 <span class="ks-dots">●○○○○</span></p>
+</div>
+<div class="margin-references">
+<p><em>Adapted from</em> Gibbs, Keith. 1999. <em>The Resourceful Physics Teacher</em>. Institute of Physics Publishing.<span class="citation" data-cites="gibbs1999" hidden=""></span></p>
+</div>
+</div></div><p>This used to be a classroom staple of several exam boards - find the current at which a wire melts, either by turning the current up gradually or by switching on a large current suddenly. A strand of wire wool will do, but for drama, stretch a length of resistance wire between two clamp stands and turn the current up until it glows yellow-white and snaps. A nice extension comes from Keith Gibbs: a glowing wire loses energy at a rate <span class="math inline">\(P = \sigma A T^4\)</span> (Stefan’s law), with <span class="math inline">\(A\)</span> its surface area and <span class="math inline">\(\sigma\)</span> the Stefan constant. Students can investigate how the fusing current depends on the diameter of the wire.</p>
+</section>
+<section id="surge-of-current-in-a-light-bulb" class="level3 page-columns page-full" data-number="16.3.2">
+<h3 data-number="16.3.2" class="anchored" data-anchor-id="surge-of-current-in-a-light-bulb"><span class="header-section-number">16.3.2</span> Surge of current in a light bulb</h3>
+
+<div class="no-row-height column-margin column-container page-columns page-full"><div class="demo-margin beside-h3 page-columns page-full">
+<div class="equipment-box">
+<p><strong>Equipment:</strong> 12 V bulb in suitable holder; Small torch bulb; 12 V power supply.</p>
+<p>KS3 <span class="ks-dots">●○○○○</span> KS4 <span class="ks-dots">●○○○○</span> KS5 <span class="ks-dots">●●●●●</span></p>
+</div>
+<div class="margin-references">
+<p>TU Delft. n.d. <a href="https://interactivetextbooks.tudelft.nl/showthephysics/demos/demo85/demo85.html"><span>“16.6: Slow Bulbs.”</span></a> Showing Physics.<span class="citation" data-cites="tu_16_6_slow_bulbs" hidden=""></span></p>
+</div>
+</div></div><p><strong>(a) Why bulbs die at switch-on.</strong> Ask when a filament bulb usually fails, and most people will remember it going <em>pop</em> as they pressed the switch. A cold filament has only a fraction of its working resistance, so for an instant it takes many times its normal current. That sudden heating is often the last straw for a thin spot in the wire. Use a current sensor and data logger to catch the spike.</p>
+<p><strong>(b) Seeing it with a second bulb.</strong> Put a small bulb in series with a large one, such as a 12 V 24 W bulb, and switch on. The small one flashes brightly and then settles back to a dimmer glow, in a bit under a second, as the large filament warms up and its resistance climbs.</p>
+<p><span class="unverified">⚠ <strong>Check:</strong> the bulb ratings for this demo and the next one were unclear in the original. Try them before using them in class: with the wrong small bulb it will simply blow.</span></p>
+<p><strong>Theory:</strong> in a hot metal the ions vibrate more, so the drifting electrons are scattered more often and the resistance rises.</p>
+</section>
+<section id="birds-on-high-voltage-wires" class="level3 page-columns page-full" data-number="16.3.3">
+<h3 data-number="16.3.3" class="anchored" data-anchor-id="birds-on-high-voltage-wires"><span class="header-section-number">16.3.3</span> Birds on high voltage wires</h3>
+
+<div class="no-row-height column-margin column-container page-columns page-full"><div class="demo-margin beside-h3 page-columns page-full">
+<div class="margin-references">
+<p><em>Adapted from</em> Gibbs, Keith. 1999. <em>The Resourceful Physics Teacher</em>. Institute of Physics Publishing.<span class="citation" data-cites="gibbs1999" hidden=""></span></p>
+</div>
+</div></div><p>Why can birds sit on high voltage cables? As long as they only touch one wire, and nothing else, the p.d. between their two feet is tiny, so hardly any current goes through them. It’s when a big bird spreads its wings and touches two wires, or a wire and a pylon, that there’s trouble.</p>
+</section>
+<section id="conductivity-of-glass" class="level3 page-columns page-full" data-number="16.3.4">
+<h3 data-number="16.3.4" class="anchored" data-anchor-id="conductivity-of-glass"><span class="header-section-number">16.3.4</span> Conductivity of glass</h3>
+
+<div class="no-row-height column-margin column-container page-columns page-full"><div class="demo-margin beside-h3 page-columns page-full">
+<div class="equipment-box">
+<p><strong>Equipment:</strong> Variac transformer; Soft glass rod; Bunsen burner; Two lengths of bare copper wire; Wooden clamp; Crocodile clips; Heat-resistant mat; 100 W lamp in holder; Three insulated in-line connectors.</p>
+<p>KS3 <span class="ks-dots">●○○○○</span> KS4 <span class="ks-dots">●●●●●</span> KS5 <span class="ks-dots">●○○○○</span></p>
+</div>
+<div class="margin-references">
+<p><em>See also</em> University of Texas at Austin. n.d. <a href="https://web2.ph.utexas.edu/~phy-demo/demo-txt/5d20-60.html"><span>“5D20.60: Conduction in Glass.”</span></a> Lecture Demonstrations.<span class="citation" data-cites="austin_5d20_60_conduction_in_glass" hidden=""></span></p>
+</div>
+</div></div><p>A fascinating demo. In the days before LED’s you had to use mains power to make this work - now, not so much. Wind a piece of thick copper wire round a soda glass rod (non pyrex), you want the gap between coils to be about 2cm. Connect them to a lab power supply (25-30V) in series with an LED. Switch the power supply on and nothing happens: glass is an insulator. Now heat the middle of the rod strongly with a Bunsen. As the glass softens and starts to melt it begins to conduct, and the LED comes on.</p>
+<p><strong>Safety:</strong> It’s a teacher demonstration only, behind a screen in case the glass rod shatters (use a fresh one each time to lessen the thermal stress build-up) and to prevent any burns. The power must be off, and the glass cool, before anyone touches the apparatus.</p>
+<p>The mains version is more dramatic and much more dangerous: once the glass starts to conduct, the current through it is often enough to keep it hot, and you can take the Bunsen away.</p>
+<p><strong>Mains version from:</strong> a classic lecture demonstration; see <a href="https://lecturedemos.ph.utexas.edu/demo/207">UT Austin Lecture Demos 5D20.60: Conduction in Glass at High Temperature</a>.</p>
+</section>
+<section id="the-resistivity-of-play-doh" class="level3 page-columns page-full" data-number="16.3.5">
+<h3 data-number="16.3.5" class="anchored" data-anchor-id="the-resistivity-of-play-doh"><span class="header-section-number">16.3.5</span> The resistivity of Play-Doh</h3>
+
+<div class="no-row-height column-margin column-container page-columns page-full"><div class="demo-margin beside-h3 page-columns page-full">
+<div class="equipment-box">
+<p><strong>Equipment:</strong> Play-Doh or home-made salt dough; Two coins; Low-voltage supply; Ammeter and voltmeter; Ruler or callipers; Leads and crocodile clips.</p>
+<p>KS3 <span class="ks-dots">●○○○○</span> KS4 <span class="ks-dots">●○○○○</span> KS5 <span class="ks-dots">●●●●●</span></p>
+</div>
+<div class="margin-references">
+<p><em>Adapted from</em> Jones, Brian. 1993. <a href="https://doi.org/10.1119/1.2343654"><span>“Resistance Measurements on Play-Doh.”</span></a> <em>The Physics Teacher</em> 31 (1): 48.</p>
+<p><em>See also</em> Fuse, Christopher R., Brandon August, Ashley E. Cannaday, and Casey Barker. 2013. <a href="https://doi.org/10.1119/1.4818373"><span>“Resistivity in Play-Doh: Time and Color Variations.”</span></a> <em>The Physics Teacher</em> 51 (6): 351–53.<span class="citation" data-cites="fuse2013 jones1993" hidden=""></span></p>
+</div>
+</div></div><p>Play-Doh is salty and wet, so ions can move through it and it conducts. It’s also the only resistor students can reshape. Roll a sausage about 2 cm thick and 10 cm long, press a coin on each end, and measure the current through it for a known voltage. Work out the resistivity from <span class="math inline">\(\rho = RA/l\)</span>.</p>
+<p>Then roll the same lump out to twice the length and ask what the resistance will do. ‘Double’ is the popular answer. But the volume hasn’t changed, so the area has halved as well, and the resistance goes up four times. Try three times the length and look for nine.</p>
+<p>The readings creep while the supply is on, because ions build up at the coins. Take them quickly, or use low-voltage a.c. That drift is a good thing to investigate, and so is the difference between colours and between fresh and dried-out dough, which Fuse and colleagues measured in 2013.</p>
+</section>
+<section id="the-loop-that-opens-itself" class="level3 page-columns page-full" data-number="16.3.6">
+<h3 data-number="16.3.6" class="anchored" data-anchor-id="the-loop-that-opens-itself"><span class="header-section-number">16.3.6</span> The loop that opens itself</h3>
+
+<div class="no-row-height column-margin column-container page-columns page-full"><div class="demo-margin beside-h3 page-columns page-full">
+<div class="equipment-box">
+<p><strong>Equipment:</strong> Aluminium foil strips; Low-voltage, high-current supply; Leads and crocodile clips; Two clamp stands.</p>
+<p>KS3 <span class="ks-dots">●○○○○</span> KS4 <span class="ks-dots">●○○○○</span> KS5 <span class="ks-dots">●●●●●</span></p>
+</div>
+<div class="margin-references">
+<p><em>Adapted from</em> Sutton, Richard Manliffe, ed. 1938. <em>Demonstration Experiments in Physics</em>. New York: McGraw-Hill (for the American Association of Physics Teachers). Demonstration E-148 and E-149.</p>
+<p><em>See also</em> D’Amario, James J., and Salvatore J. Rodano. 2003. <a href="https://doi.org/10.1119/1.1571274"><span>“Displaying Magnetic Forces Produced by Currents.”</span></a> <em>The Physics Teacher</em> 41 (5): 307.<span class="citation" data-cites="damario2003 sutton1938" hidden=""></span></p>
+</div>
+</div></div><p>In the 1938 version of this demonstration, two straight wires hung a centimetre apart with their lower ends in a pool of mercury, carrying 15 to 20 A. Kitchen foil is so light that you can do it with a few amps and no mercury. Hang two foil strips, each 50 cm by 1 cm, side by side and slack. Pass the current down both, and they close up. Send it down one and up the other, and they bow apart.</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="images/parallel-currents.png" class="img-fluid figure-img" style="width:68.0%" alt="Two pairs of foil strips: one pair bowed inwards, the other bowed outwards."></p>
+<figcaption>Currents the same way attract; opposite currents repel.</figcaption>
+</figure>
+</div>
+<p>Then show the shorter version, and make the class commit to a prediction first. Hang a single long strip from two terminals a few centimetres apart, so that it makes a narrow loop. Switch on. The current has to go down one side and up the other, so the sides push each other away, and the loop opens by itself. Reverse the supply: it still opens, because both currents have reversed.</p>
+<p>Every current makes a magnetic field, and each strip feels a force <span class="math inline">\(BIl\)</span> because of its neighbour’s. Until 2019 this force was how the ampere was defined.</p>
+<p><strong>Safety:</strong> the strips get warm with large currents; keep the supply switched on only briefly.</p>
+</section>
+<section id="making-a.c-and-d.c-visible" class="level3 page-columns page-full" data-number="16.3.7">
+<h3 data-number="16.3.7" class="anchored" data-anchor-id="making-a.c-and-d.c-visible"><span class="header-section-number">16.3.7</span> Making a.c and d.c visible</h3>
+
+<div class="no-row-height column-margin column-container page-columns page-full"><div class="demo-margin beside-h3 page-columns page-full">
+<div class="equipment-box">
+<p><strong>Equipment:</strong> Blotting paper; Starch or flour; Probe; Low voltage (12V) Power supply; Potassium iodide crystals; Crocodile clips; Metal sheet; Leads.</p>
+<p>KS3 <span class="ks-dots">●○○○○</span> KS4 <span class="ks-dots">●●●●●</span> KS5 <span class="ks-dots">●●●●●</span></p>
+</div>
+<div class="margin-references">
+<p>Henly, Randal, ed. 2006. <em>Physics Ideas and Experiments</em>. Association for Science Education. Note by John Mattocks.<span class="citation" data-cites="henly2006" hidden=""></span></p>
+</div>
+</div></div><p>Draw with electricity. The ‘paper’ is thick blotting paper that has been soaked in a weak starch and potassium iodide mixture, and it lies on a metal plate wired to a low-voltage supply. The ‘pen’ is a metal probe wired to the other side of the supply. Sweep the pen quickly across.</p>
+<p>With d.c. and a positive pen, you draw an unbroken blue-black line. Swap to a.c. and the line breaks up into dashes, because the pen is only positive for half of each cycle. Each dash is one cycle, so if you know how fast you moved the pen, you can estimate the mains frequency.</p>
+<p><strong>Theory:</strong> at the positive electrode, iodide ions lose electrons and become iodine, which turns starch blue-black. The paper has to be slightly damp for the ions to move.</p>
+</section>
+<section id="watching-ions-drift" class="level3 page-columns page-full" data-number="16.3.8">
+<h3 data-number="16.3.8" class="anchored" data-anchor-id="watching-ions-drift"><span class="header-section-number">16.3.8</span> Watching ions drift</h3>
+
+<div class="no-row-height column-margin column-container page-columns page-full"><div class="demo-margin beside-h3 page-columns page-full">
+<div class="equipment-box">
+<p><strong>Equipment:</strong> HT power supply (50-100V) output limited to 5 mA; Crocodile clips; Two optical pins; Microscope slide; Filter paper; Millimetre scale; Stop clock; Potassium permanganate crystals; Ammonium hydroxide.</p>
+<p>KS3 <span class="ks-dots">●○○○○</span> KS4 <span class="ks-dots">●○○○○</span> KS5 <span class="ks-dots">●●●●●</span></p>
+</div>
+<div class="margin-references">
+<p><em>Adapted from</em> Gibbs, Keith. 1999. <em>The Resourceful Physics Teacher</em>. Institute of Physics Publishing.<span class="citation" data-cites="gibbs1999" hidden=""></span></p>
+</div>
+</div></div><p>This gives students a feel for how slowly charge carriers actually move. Soak a strip of filter paper in dilute ammonia solution and lay it on a microscope slide. Clip an optical pin across each end with crocodile clips and connect them to a current-limited high-voltage supply (no more than 5 mA). Put a tiny crystal of potassium permanganate in the middle of the paper and switch on at about 75 V. The purple permanganate ions creep towards the positive pin. Time how long they take to cover a centimetre; a scale under the slide, and a visualiser projecting it, make it easy for the whole class to see.</p>
+<p><strong>Theory:</strong> in a conductor, <span class="math inline">\(I = nAvq\)</span>, where <span class="math inline">\(n\)</span> is the number of charge carriers per unit volume, <span class="math inline">\(A\)</span> the cross-sectional area, <span class="math inline">\(v\)</span> the drift velocity and <span class="math inline">\(q\)</span> the charge on each carrier. Here the ions move a few millimetres per minute, which is the same order of magnitude as the drift of electrons in a copper wire. Students are always surprised, since lights come on instantly; that’s the cue to talk about the difference between the drift of the charges and the speed at which the electric field is set up.</p>
+<p><strong>Safety:</strong> use only a school current-limited EHT supply; switch off before touching the pins.</p>
+</section>
+<section id="parallel-circuit---the-bath-analogy" class="level3 page-columns page-full" data-number="16.3.9">
+<h3 data-number="16.3.9" class="anchored" data-anchor-id="parallel-circuit---the-bath-analogy"><span class="header-section-number">16.3.9</span> Parallel circuit - the bath analogy</h3>
+
+<div class="no-row-height column-margin column-container page-columns page-full"><div class="demo-margin beside-h3 page-columns page-full">
+<div class="margin-references">
+<p><em>Adapted from</em> Gibbs, Keith. 1999. <em>The Resourceful Physics Teacher</em>. Institute of Physics Publishing.<span class="citation" data-cites="gibbs1999" hidden=""></span></p>
+</div>
+</div></div><p>Imagine a bath with two plugholes. The water going down them falls into a tank, and a pump sends it back up to the tap. Turn on the tap and the pump and pull out one plug: the water goes round and round and the level in the bath stays the same.</p>
+<p>Now pull out the second plug. To keep the level the same, the pump has to work twice as hard: the flow from the tap doubles, but the flow down the first plughole doesn’t change. The two plugholes are the branches of a parallel circuit, the pump is the battery, the tap is the wire before it branches, and the height of the water is the potential.</p>
+</section>
+<section id="a-staircase-of-bulbs" class="level3 page-columns page-full" data-number="16.3.10">
+<h3 data-number="16.3.10" class="anchored" data-anchor-id="a-staircase-of-bulbs"><span class="header-section-number">16.3.10</span> A staircase of bulbs</h3>
+
+<div class="no-row-height column-margin column-container page-columns page-full"><div class="demo-margin beside-h3 page-columns page-full">
+<div class="equipment-box">
+<p><strong>Equipment:</strong> Bulb 12V 24W; Fifteen torch bulbs 2.5V 0.25A; Ammeter 0-1A digital; Leads.</p>
+<p>KS3 <span class="ks-dots">●●●○○</span> KS4 <span class="ks-dots">●●●●●</span> KS5 <span class="ks-dots">●○○○○</span></p>
+</div>
+<div class="margin-references">
+<p><em>See also</em> University of Texas at Austin. n.d. <a href="https://lecturedemos.ph.utexas.edu/demo/212"><span>“5F20.50: Series and Parallel Light Bulbs.”</span></a> Lecture Demonstrations.<span class="citation" data-cites="austin_5f20_50_series_and_parallel" hidden=""></span></p>
+</div>
+</div></div><p>Potential difference is easier to picture as a set of steps: each component in a series circuit is a step down in potential, and the cell lifts the charges back to the top. Two demonstrations bring it to life.</p>
+<p>First, put a small torch bulb and a large car bulb in series and turn the supply up slowly. The same current flows through both, but the p.d. divides between them in proportion to their resistances, so one glows brightly while the other barely glows.</p>
+<p>Second, put fifteen identical 2.5 V torch bulbs in series across a 40 V supply. They all light at roughly normal brightness. With the same current through each identical bulb, each takes an equal share of the p.d., about 2.5 V: fifteen equal steps down from the top of the staircase.</p>
+</section>
+<section id="a-carbon-resistor-and-heat---semiconductor-or-not" class="level3 page-columns page-full" data-number="16.3.11">
+<h3 data-number="16.3.11" class="anchored" data-anchor-id="a-carbon-resistor-and-heat---semiconductor-or-not"><span class="header-section-number">16.3.11</span> A carbon resistor and heat - semiconductor or not?</h3>
+
+<div class="no-row-height column-margin column-container page-columns page-full"><div class="demo-margin beside-h3 page-columns page-full">
+<div class="equipment-box">
+<p><strong>Equipment:</strong> Hair dryer; 10 MΩ carbon resistor; Mount; High resistance ohmmeter; Leads.</p>
+<p>KS3 <span class="ks-dots">●○○○○</span> KS4 <span class="ks-dots">●○○○○</span> KS5 <span class="ks-dots">●●●●●</span></p>
+</div>
+<div class="margin-references">
+<p>PhysLab, LUMS. n.d. <a href="https://physlab.org/class-demo/semiconducting-behaviour-of-thermistor/"><span>“Semiconducting Behaviour of Thermistor.”</span></a><span class="citation" data-cites="physlab_semiconducting_behaviour_o" hidden=""></span></p>
+</div>
+</div></div><p>Connect a 10 MΩ carbon resistor to a high-resistance ohmmeter and warm it with a hair dryer, measuring the resistance as the temperature changes. Carbon doesn’t behave like a metal.</p>
+<p><strong>Theory:</strong> carbon is a semiconductor, so as it warms up more charge carriers are freed and the resistance falls. In practice you may see the resistance fall and then start to rise again at higher temperatures, as the extra vibration of the atoms starts to matter more.</p>
+</section>
+<section id="conduction-in-liquids-the-need-for-ions" class="level3 page-columns page-full" data-number="16.3.12">
+<h3 data-number="16.3.12" class="anchored" data-anchor-id="conduction-in-liquids-the-need-for-ions"><span class="header-section-number">16.3.12</span> Conduction in liquids — the need for ions</h3>
+
+<div class="no-row-height column-margin column-container page-columns page-full"><div class="demo-margin beside-h3 page-columns page-full">
+<div class="equipment-box">
+<p><strong>Equipment:</strong> Beaker (250 ml will do); Distilled (deionised) water; Leads; Two crocodile clips; Two pieces of copper to act as electrodes; Battery or low voltage power supply; Suitable mounted light bulb; Salt (sodium chloride); Glass rod as a stirrer.</p>
+</div>
+<div class="margin-references">
+<p><em>See also</em> University of Texas at Austin. n.d. <a href="https://lecturedemos.ph.utexas.edu/demo/208"><span>“5D30.10: Conductivity of Solutions.”</span></a> Lecture Demonstrations.<span class="citation" data-cites="austin_5d30_10_conductivity_of_sol" hidden=""></span></p>
+</div>
+</div></div><p>Does water conduct? Most students will say yes. Dip two copper electrodes into a beaker of distilled water, in series with a battery and a bulb, and nothing happens.</p>
+
+<div class="no-row-height column-margin column-container"><div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="images/conduction-liquids.png" class="img-fluid figure-img" alt="Circuit: a cell and a bulb connected to two electrodes dipping into a beaker of water."></p>
+<figcaption>Two electrodes in a beaker of water, in series with a cell and a bulb.</figcaption>
+</figure>
+</div></div><p>Sprinkle in salt, a pinch at a time, and stir. The filament starts to glow, then grows brighter with each pinch. Pure water has hardly any charged particles in it; dissolving salt releases sodium and chloride ions that are free to drift and carry the current. Try sugar in fresh distilled water as a comparison: it dissolves just as well, but as neutral molecules, and the bulb stays off.</p>
+</section>
+<section id="the-lemon-battery" class="level3 page-columns page-full" data-number="16.3.13">
+<h3 data-number="16.3.13" class="anchored" data-anchor-id="the-lemon-battery"><span class="header-section-number">16.3.13</span> The lemon battery</h3>
+
+<div class="no-row-height column-margin column-container page-columns page-full"><div class="demo-margin beside-h3 page-columns page-full">
+<div class="equipment-box">
+<p><strong>Equipment:</strong> Lemons; Electrodes of copper and zinc; Crocodile clips; Low voltage bulb LED RS 586 447; Capacitor 220 μF, 25 V; dc voltmeter; Leads.</p>
+<p>KS3 <span class="ks-dots">●●●●●</span> KS4 <span class="ks-dots">●●●●●</span> KS5 <span class="ks-dots">●●●●●</span></p>
+</div>
+<div class="margin-references">
+<p><em>See also</em> California Institute of Technology. n.d. <a href="https://physicsdemos.caltech.edu"><span>“Physics Demonstration Archive.”</span></a> 11507: Lemon Battery.<span class="citation" data-cites="caltech_demos" hidden=""></span></p>
+</div>
+</div></div><p>Push two different metals, such as copper and zinc, into a lemon and you’ll get a p.d. of about 1 V (lemons give about 1.08 V, oranges about 0.95 V). A digital voltmeter shows it easily. Lighting a filament bulb is much harder, because a lemon can only give a tiny current, but an LED works if you put a few lemons in series.</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="images/lemon-battery.png" class="img-fluid figure-img" style="width:81.0%" alt="Three lemons, each with a copper and a zinc electrode, wired in series to an LED."></p>
+<figcaption>Three lemons in series light an LED.</figcaption>
+</figure>
+</div>
+<p>To make it more impressive, put several lemons in series and use them to charge a capacitor slowly. Then discharge it through an LED for a flash, like a camera flash.</p>
+</section>
+<section id="a-cut-out-series-circuit-puzzle" class="level3 page-columns page-full" data-number="16.3.14">
+<h3 data-number="16.3.14" class="anchored" data-anchor-id="a-cut-out-series-circuit-puzzle"><span class="header-section-number">16.3.14</span> A cut-out series circuit puzzle</h3>
+
+<div class="no-row-height column-margin column-container page-columns page-full"><div class="demo-margin beside-h3 page-columns page-full">
+<div class="equipment-box">
+<p><strong>Equipment:</strong> Card copies of the circuit elements.</p>
+<p>KS3 <span class="ks-dots">●●●●●</span> KS4 <span class="ks-dots">●○○○○</span> KS5 <span class="ks-dots">●○○○○</span></p>
+</div>
+<div class="margin-references">
+<p><em>Adapted from</em> Gibbs, Keith. 1999. <em>The Resourceful Physics Teacher</em>. Institute of Physics Publishing.<span class="citation" data-cites="gibbs1999" hidden=""></span></p>
+</div>
+</div></div><p>Print the pieces below on card, cut them out, and give a set to each pair. The challenge is to fit them together into a working circuit with both cells and both bulbs in series. There is only one arrangement that works, and finding it forces students to think about which terminal connects to which.</p>
+<p>Once they’ve managed it, ask them to design their own set of pieces for a parallel circuit.</p>
+</section>
+<section id="a-circuit-you-can-hold-the-rope-loop" class="level3 page-columns page-full" data-number="16.3.15">
+<h3 data-number="16.3.15" class="anchored" data-anchor-id="a-circuit-you-can-hold-the-rope-loop"><span class="header-section-number">16.3.15</span> A circuit you can hold: the rope loop</h3>
+
+<div class="no-row-height column-margin column-container page-columns page-full"><div class="demo-margin beside-h3 page-columns page-full">
+<div class="equipment-box">
+<p><strong>Equipment:</strong> Long loop of rope or a large hula hoop.</p>
+<p>KS3 <span class="ks-dots">●●●●●</span> KS4 <span class="ks-dots">●●●●○</span> KS5 <span class="ks-dots">●●○○○</span></p>
+</div>
+<div class="margin-references">
+<p><em>See also</em> Institute of Physics. n.d. <a href="https://spark.iop.org/"><span>“IOP Spark.”</span></a><span class="citation" data-cites="iop_spark" hidden=""></span></p>
+</div>
+</div></div><p>Get the class standing in a ring, each person holding a long loop of rope loosely in their hands (a big hula hoop is less tangly and works even better). You, as the cell, keep the loop moving round. One student grips it firmly enough to feel it warm their palms: that’s the lamp. Everyone else lets it slide through their fingers: they’re the connecting wires.</p>
+<p>Then ask questions. When I start pushing, does the rope start moving in one place and spread out, or everywhere at once? Is any of the rope used up in the lamp? What happens to the rope’s speed if the lamp grips harder? The rope stands for the charges, which are already in every part of the circuit; its movement is the current, the same everywhere round the loop; and energy is transferred to the lamp without anything being consumed. Be explicit about that mapping, because it’s what stops the model being taken too literally. It avoids the misconceptions that “fetch and carry” models (coal trucks, sweets) tend to plant.</p>
+</section>
+<section id="circuits-made-of-play-dough" class="level3 page-columns page-full" data-number="16.3.16">
+<h3 data-number="16.3.16" class="anchored" data-anchor-id="circuits-made-of-play-dough"><span class="header-section-number">16.3.16</span> Circuits made of play dough</h3>
+
+<div class="no-row-height column-margin column-container page-columns page-full"><div class="demo-margin beside-h3 page-columns page-full">
+<div class="equipment-box">
+<p><strong>Equipment:</strong> Conducting and insulating dough; LEDs; Battery packs; Crocodile clips and electrolysis rods.</p>
+<p>KS3 <span class="ks-dots">●●●●●</span> KS4 <span class="ks-dots">●●○○○</span> KS5 <span class="ks-dots">●○○○○</span></p>
+</div>
+<div class="margin-references">
+<p><em>See also</em> Institute of Physics. n.d. <a href="https://spark.iop.org/squishy-circuits"><span>“Squishy Circuits.”</span></a> IOP Spark.<span class="citation" data-cites="institute_squishy_circuits" hidden=""></span></p>
+</div>
+</div></div><p>Salty, home-made play dough conducts electricity well enough to light an LED, and an insulating sugar-based dough (or a piece of card) can separate the conducting lumps. Younger students can sculpt their circuits: a Christmas tree with LED baubles, a monster with glowing eyes, a snowman whose buttons light up.</p>
+<p>The LED only lights if there’s a complete conducting path through it and it’s the right way round (the longer leg towards the positive terminal), so even a playful session raises the important ideas. Clip the battery leads onto metal rods pushed into the dough to keep salt off the clips, and rinse the LED legs afterwards so they don’t corrode. The IOP page has a dough recipe, or it can be bought ready-made.</p>
+</section>
+<section id="measuring-the-resistance-of-a-pencil-line" class="level3 page-columns page-full" data-number="16.3.17">
+<h3 data-number="16.3.17" class="anchored" data-anchor-id="measuring-the-resistance-of-a-pencil-line"><span class="header-section-number">16.3.17</span> Measuring the resistance of a pencil line</h3>
+
+<div class="no-row-height column-margin column-container page-columns page-full"><div class="demo-margin beside-h3 page-columns page-full">
+<div class="equipment-box">
+<p><strong>Equipment:</strong> 10B pencil; Graph paper; Multimeter.</p>
+<p>KS3 <span class="ks-dots">●●●○○</span> KS4 <span class="ks-dots">●●●●●</span> KS5 <span class="ks-dots">●●●●○</span></p>
+</div>
+<div class="margin-references">
+<p>James de Winter and Alan Denton.</p>
+<p><em>See also</em> Science in School. n.d. <a href="https://scienceinschool.org/article/2022/physics-with-everyday-objects/"><span>“Physics with Everyday Objects.”</span></a><span class="citation" data-cites="science_in_schoo_physics_with_ever" hidden=""></span></p>
+</div>
+</div></div><p>Draw a thick line along the bottom of a sheet of graph paper with a very soft pencil (10B or similar), going over it 8 to 10 times. Set a multimeter to resistance, hold one probe firmly at the start of the line, and press the other at intervals along it. Resistance against length gives a very convincing straight line, which makes it a good practical for students who are reluctant to plot graphs.</p>
+<p>The line obeys <span class="math inline">\(R = \rho L/A\)</span>. Draw a second, darker line (more passes, so a larger cross-section) and plot it on the same axes for comparison. Measure the full length first: it has the largest resistance and sets the scale of the graph. You need to press the probes down quite hard to get steady readings. Graphite also makes a nice link to bonding in chemistry.</p>
+</section>
+<section id="the-lamp-thats-slow-to-light" class="level3 page-columns page-full" data-number="16.3.18">
+<h3 data-number="16.3.18" class="anchored" data-anchor-id="the-lamp-thats-slow-to-light"><span class="header-section-number">16.3.18</span> The lamp that’s slow to light</h3>
+
+<div class="no-row-height column-margin column-container page-columns page-full"><div class="demo-margin beside-h3 page-columns page-full">
+<div class="equipment-box">
+<p><strong>Equipment:</strong> 4 identical filament lamps in holders; Power supply; Leads; Current sensor or ammeter (optional).</p>
+<p>KS3 <span class="ks-dots">●○○○○</span> KS4 <span class="ks-dots">●●●○○</span> KS5 <span class="ks-dots">●●●●●</span></p>
+</div>
+<div class="margin-references">
+<p>Dan Jones, via.</p>
+<p>Poliakoff, Simon. n.d. <a href="https://www.teachphysics.org/home/electricity-and-electric-fields-ideas"><span>“Electricity and Electric Fields Ideas.”</span></a> teachphysics.org.</p>
+<p><em>See also</em> TU Delft. n.d. <a href="https://interactivetextbooks.tudelft.nl/showthephysics/demos/demo85/demo85.html"><span>“16.6: Slow Bulbs.”</span></a> Showing Physics.<span class="citation" data-cites="poliakoff_electricitya tu_16_6_slow_bulbs" hidden=""></span></p>
+</div>
+</div></div><p>Set up four identical filament lamps in series with a power supply, with a wire short-circuiting one of them. Switch on: the three unshorted lamps light up almost instantly. Now pull out the shorting wire. The fourth lamp glows dimly and only slowly brightens to match the others.</p>
+<p>The three lamps that are already lit have hot filaments with a high resistance. When the fourth (cold, low-resistance) lamp joins the circuit, the current through all four is less than it would be if they’d all started cold together, so the fourth filament takes longer to heat up. Logging the current with a data logger makes the slow rise visible. It works nicely as a puzzle to leave with a class until next lesson.</p>
+<p><strong>Safety:</strong> filament lamps get hot.</p>
+</section>
+<section id="dating-a-recording-by-the-hum-of-the-mains" class="level3 page-columns page-full" data-number="16.3.19">
+<h3 data-number="16.3.19" class="anchored" data-anchor-id="dating-a-recording-by-the-hum-of-the-mains"><span class="header-section-number">16.3.19</span> Dating a recording by the hum of the mains</h3>
+
+<div class="no-row-height column-margin column-container page-columns page-full"><div class="demo-margin beside-h3 page-columns page-full">
+<div class="equipment-box">
+<p><strong>Equipment:</strong> Discussion only (or record mains hum on a phone and look at its spectrum).</p>
+<p>KS3 <span class="ks-dots">●●○○○</span> KS4 <span class="ks-dots">●●●●○</span> KS5 <span class="ks-dots">●●●●○</span></p>
+</div>
+<div class="margin-references">
+<p>Brock, Richard. n.d. <em>Stories from Physics: Electricity and Magnetism</em>. Institute of Physics.</p>
+<p><em>See also</em> Heaton, Robert. n.d. <a href="https://robertheaton.com/enf/"><span>“Electrical Network Frequency Analysis.”</span></a><span class="citation" data-cites="brock_em heaton_enf" hidden=""></span></p>
+</div>
+</div></div><p>Mains frequency is not exactly 50 Hz: it wanders up and down by up to about 0.2 Hz as demand on the grid changes. That faint hum is picked up by almost any audio recorder plugged into, or near, the mains, so the pattern of drift acts as a timestamp. Forensic experts have used it to check when recordings were made.</p>
+<p><strong>Theory:</strong> A great hook for introducing mains frequency (50 Hz in Europe, 60 Hz in the Americas), and for discussing why generator speed changes slightly with load.</p>
+</section>
+<section id="slow-ac" class="level3 page-columns page-full" data-number="16.3.20">
+<h3 data-number="16.3.20" class="anchored" data-anchor-id="slow-ac"><span class="header-section-number">16.3.20</span> Slow AC</h3>
+
+<div class="no-row-height column-margin column-container page-columns page-full"><div class="demo-margin beside-h3 page-columns page-full">
+<div class="equipment-box">
+<p><strong>Equipment:</strong> Hand-turned low-frequency a.c. generator (or signal generator with power output); Centre-zero meter; Oscilloscope; Low-voltage filament lamp (or two LEDs back to back).</p>
+<p>KS3 <span class="ks-dots">●●○○○</span> KS4 <span class="ks-dots">●●●●○</span> KS5 <span class="ks-dots">●●●○○</span></p>
+</div>
+<div class="margin-references">
+<p><em>Adapted from</em> Nuffield Foundation. n.d. <em>Nuffield Physics: Guide to Experiments V</em>. Experiment 91.</p>
+<p><em>See also</em> PhET Interactive Simulations. n.d. <a href="https://phet.colorado.edu/en/simulations/circuit-construction-kit-ac"><span>“Circuit Construction Kit: AC.”</span></a><span class="citation" data-cites="nuffield_guidev phet_interactive_circuit_construct" hidden=""></span></p>
+</div>
+</div></div><p>Turn a low-frequency a.c. generator by hand, about one turn every few seconds, with a centre-zero meter across its output: the pointer swings one way, then the other. Turn faster and faster and the swings get smaller, until the pointer barely moves from zero. Then show the same output on an oscilloscope with the time-base switched off, so the spot moves up and down. With no hand generator, a signal generator and power amplifier set well below 1 Hz does the same job; put a filament lamp across it too, and it brightens and dims twice every cycle until, as you raise the frequency, the flicker disappears.</p>
+<p><strong>Theory:</strong> Alternating current really does reverse direction; at mains frequency it simply happens too fast to see.</p>
+</section>
+<section id="reading-a-pylon" class="level3 page-columns page-full" data-number="16.3.21">
+<h3 data-number="16.3.21" class="anchored" data-anchor-id="reading-a-pylon"><span class="header-section-number">16.3.21</span> Reading a pylon</h3>
+
+<div class="no-row-height column-margin column-container page-columns page-full"><div class="demo-margin beside-h3 page-columns page-full">
+<div class="equipment-box">
+<p><strong>Equipment:</strong> Photographs of pylons.</p>
+<p>KS3 <span class="ks-dots">●●●○○</span> KS4 <span class="ks-dots">●●●●●</span> KS5 <span class="ks-dots">●●●○○</span></p>
+</div>
+<div class="margin-references">
+<p>Brock, Richard. n.d. <em>Stories from Physics: Electricity and Magnetism</em>. Institute of Physics.<span class="citation" data-cites="brock_em" hidden=""></span></p>
+</div>
+</div><div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="images/stories/pylon-insulators.jpg" class="story-picture img-fluid figure-img" style="width:50.0%"></p>
+<figcaption>Insulator strings on a pylon. <em>Omukosan Shibō, CC BY 2.5.</em></figcaption>
+</figure>
+</div></div>
+<p>Count the glass or ceramic discs in the insulator string hanging from a pylon. Each disc safely holds off roughly 10-15 kV, so a long string of about 20-25 discs suggests a 400 kV line, while a short string of a few discs means a much lower voltage.</p>
+<p><strong>Theory:</strong> Higher transmission voltages need longer insulators to stop sparks jumping across to the earthed pylon. A quick way of making the National Grid real on the walk home.</p>
+</section>
+<section id="turning-a-lamp-off-with-a-flame" class="level3 page-columns page-full" data-number="16.3.22">
+<h3 data-number="16.3.22" class="anchored" data-anchor-id="turning-a-lamp-off-with-a-flame"><span class="header-section-number">16.3.22</span> Turning a lamp off with a flame</h3>
+
+<div class="no-row-height column-margin column-container page-columns page-full"><div class="demo-margin beside-h3 page-columns page-full">
+<div class="equipment-box">
+<p><strong>Equipment:</strong> Torch bulb and holder; Batteries; Coil of thin iron wire on a ceramic former; Bunsen burner.</p>
+<p>KS3 <span class="ks-dots">●●●○○</span> KS4 <span class="ks-dots">●●●●○</span> KS5 <span class="ks-dots">●●●●○</span></p>
+</div>
+<div class="margin-references">
+<p>Sutton, Richard Manliffe, ed. 1938. <em>Demonstration Experiments in Physics</em>. New York: McGraw-Hill (for the American Association of Physics Teachers). Demonstration E-165.<span class="citation" data-cites="sutton1938" hidden=""></span></p>
+</div>
+</div></div><p>Wire a torch bulb in series with a coil of thin iron wire and a battery, adjusting so the bulb is lit normally. Heat the iron coil in a Bunsen flame: the bulb dims and goes out.</p>
+<p><strong>Theory:</strong> The resistance of metals rises with temperature; hot iron has several times the resistance of cold iron, so the current falls.</p>
+</section>
+<section id="which-fuse-blows-first" class="level3 page-columns page-full" data-number="16.3.23">
+<h3 data-number="16.3.23" class="anchored" data-anchor-id="which-fuse-blows-first"><span class="header-section-number">16.3.23</span> Which fuse blows first?</h3>
+
+<div class="no-row-height column-margin column-container page-columns page-full"><div class="demo-margin beside-h3 page-columns page-full">
+<div class="equipment-box">
+<p><strong>Equipment:</strong> Fuse wire of two thicknesses (same metal); Low-voltage high-current supply; Terminal block on a heatproof mat.</p>
+<p>KS3 <span class="ks-dots">●●○○○</span> KS4 <span class="ks-dots">●●●●○</span> KS5 <span class="ks-dots">●●●●●</span></p>
+</div>
+<div class="margin-references">
+<p>Sutton, Richard Manliffe, ed. 1938. <em>Demonstration Experiments in Physics</em>. New York: McGraw-Hill (for the American Association of Physics Teachers). Demonstration E-173.<span class="citation" data-cites="sutton1938" hidden=""></span></p>
+</div>
+</div></div><p>Connect a thick and a thin fuse wire of the same metal in parallel between two terminals, and slowly increase the current. Ask the class which will blow first. Most say the thin one. It’s the thick one.</p>
+<p><strong>Theory:</strong> In parallel, both wires have the same p.d. across them. The thick wire has lower resistance, so it carries much more current; its power (<span class="math inline">\(V^2/R\)</span>) is larger in proportion to its length while it can lose heat only from its surface. Once it has gone, the thin one follows.</p>
+<p><strong>Safety:</strong> Use a heatproof mat and keep hands clear; wires glow red.</p>
+</section>
+<section id="a-thermocouple-from-two-wires" class="level3 page-columns page-full" data-number="16.3.24">
+<h3 data-number="16.3.24" class="anchored" data-anchor-id="a-thermocouple-from-two-wires"><span class="header-section-number">16.3.24</span> A thermocouple from two wires</h3>
+
+<div class="no-row-height column-margin column-container page-columns page-full"><div class="demo-margin beside-h3 page-columns page-full">
+<div class="equipment-box">
+<p><strong>Equipment:</strong> Iron wire and copper wire; Millivoltmeter or data logger; Ice water; Bunsen burner.</p>
+<p>KS3 <span class="ks-dots">●●○○○</span> KS4 <span class="ks-dots">●●●●○</span> KS5 <span class="ks-dots">●●●●●</span></p>
+</div>
+<div class="margin-references">
+<p>Sutton, Richard Manliffe, ed. 1938. <em>Demonstration Experiments in Physics</em>. New York: McGraw-Hill (for the American Association of Physics Teachers). Demonstration E-179.<span class="citation" data-cites="sutton1938" hidden=""></span></p>
+</div>
+</div></div><p>Twist a length of iron wire to two copper wires at each end, connect the copper ends to a sensitive meter (a millivoltmeter or data logger), put one junction in iced water and heat the other. A current flows, with no battery at all.</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="images/thermocouple.png" class="img-fluid figure-img" style="width:80.0%" alt="An iron wire joined to copper wires at two junctions, one in iced water and one in a flame, with a millivoltmeter in the copper part."></p>
+<figcaption>Two junctions at different temperatures drive a current.</figcaption>
+</figure>
+</div>
+<p><strong>Theory:</strong> The Seebeck effect: a junction of two different metals produces a small emf that depends on temperature, and two junctions at different temperatures drive a current. Thermocouples measure the temperature in ovens, kilns and jet engines.</p>
+</section>
+<section id="peltier-a-solid-state-fridge" class="level3 page-columns page-full" data-number="16.3.25">
+<h3 data-number="16.3.25" class="anchored" data-anchor-id="peltier-a-solid-state-fridge"><span class="header-section-number">16.3.25</span> Peltier: a solid-state fridge</h3>
+
+<div class="no-row-height column-margin column-container page-columns page-full"><div class="demo-margin beside-h3 page-columns page-full">
+<div class="equipment-box">
+<p><strong>Equipment:</strong> Peltier module (TEC1-12706); Low-voltage power supply; Heat sink; Small motor or LED; Hot water and ice.</p>
+<p>KS3 <span class="ks-dots">●●●○○</span> KS4 <span class="ks-dots">●●●●○</span> KS5 <span class="ks-dots">●●●●●</span></p>
+</div>
+<div class="margin-references">
+<p>Sutton, Richard Manliffe, ed. 1938. <em>Demonstration Experiments in Physics</em>. New York: McGraw-Hill (for the American Association of Physics Teachers). Demonstration E-180.<span class="citation" data-cites="sutton1938" hidden=""></span></p>
+</div>
+</div></div><p>Connect a cheap thermoelectric (Peltier) module to a low-voltage supply and touch its faces: one goes cold, the other hot. Reverse the current and they swap. Now hold one face in hot water and the other on ice and connect it to a small motor or LED: it generates electricity.</p>
+<p><strong>Theory:</strong> The Peltier effect is the reverse of the Seebeck effect: a current through a junction of different materials carries heat with it. Portable coolers and some laptop coolers use it.</p>
+<p><strong>Safety:</strong> Always fit a heat sink to the hot side; it gets hot very quickly.</p>
+</section>
+<section id="a-crystal-that-sings" class="level3 page-columns page-full" data-number="16.3.26">
+<h3 data-number="16.3.26" class="anchored" data-anchor-id="a-crystal-that-sings"><span class="header-section-number">16.3.26</span> A crystal that sings</h3>
+
+<div class="no-row-height column-margin column-container page-columns page-full"><div class="demo-margin beside-h3 page-columns page-full">
+<div class="equipment-box">
+<p><strong>Equipment:</strong> Piezo disc; Signal generator; Oscilloscope or data logger.</p>
+<p>KS3 <span class="ks-dots">●●●○○</span> KS4 <span class="ks-dots">●●●●○</span> KS5 <span class="ks-dots">●●●●●</span></p>
+</div>
+<div class="margin-references">
+<p>Sutton, Richard Manliffe, ed. 1938. <em>Demonstration Experiments in Physics</em>. New York: McGraw-Hill (for the American Association of Physics Teachers). Demonstration E-187.<span class="citation" data-cites="sutton1938" hidden=""></span></p>
+</div>
+</div></div><p>Connect a piezo buzzer disc (from an old greetings card or bought cheaply) to a signal generator: it emits a note. Then tap the disc while it is connected to an oscilloscope: it produces a voltage.</p>
+<p><strong>Theory:</strong> Piezoelectric crystals change shape when a voltage is applied, and generate a voltage when squeezed. Quartz watches, gas lighters and ultrasound probes all use the effect.</p>
+</section>
+<section id="both-are-12-volts-so-why-is-one-brighter" class="level3 page-columns page-full" data-number="16.3.27">
+<h3 data-number="16.3.27" class="anchored" data-anchor-id="both-are-12-volts-so-why-is-one-brighter"><span class="header-section-number">16.3.27</span> Both are 12 volts, so why is one brighter?</h3>
+
+<div class="no-row-height column-margin column-container page-columns page-full"><div class="demo-margin beside-h3 page-columns page-full">
+<div class="equipment-box">
+<p><strong>Equipment:</strong> 12 V headlamp bulb (about 20 to 55 W) in a holder; Sealed 12 V car or alarm battery, fitted with a fuse; Eight AA cells in a holder; Voltmeter and ammeter (10 A range); Leads and switch.</p>
+<p>KS3 <span class="ks-dots">●●○○○</span> KS4 <span class="ks-dots">●●●●○</span> KS5 <span class="ks-dots">●●●●●</span></p>
+</div>
+<div class="margin-references">
+<p>California Institute of Technology. n.d. <a href="https://physicsdemos.caltech.edu"><span>“Physics Demonstration Archive.”</span></a> 11402: Internal Resistance for Car Battery and AAs.<span class="citation" data-cites="caltech_demos" hidden=""></span></p>
+</div>
+</div></div><p>Connect a 12 V car headlamp bulb to a car battery. It blazes. Now connect the same bulb to eight AA cells in series, which also read 12 V on a voltmeter. It’s clearly dimmer. Where have the volts gone?</p>
+<p>Leave the voltmeter across the AA pack as you connect the bulb, and the reading drops. The car battery’s hardly changes. Record the current as well and students can work out the internal resistance of each supply.</p>
+<p><strong>Theory:</strong> a real supply behaves like an ideal one with a small resistor <span class="math inline">\(r\)</span> built in, so its terminal p.d. is <span class="math inline">\(V = \varepsilon - Ir\)</span>. For a pack of eight AAs, <span class="math inline">\(r\)</span> is an ohm or more, and at a couple of amperes that costs several volts. For a car battery it’s only about a hundredth of an ohm. This is also why headlights dim while a car is being started: hundreds of amperes make even that tiny resistance matter.</p>
+<p><strong>Safety:</strong> a car battery can deliver hundreds of amperes into a short circuit, enough to melt a spanner. Put a fuse next to the positive terminal, cover the terminals, take off metal jewellery, and use a sealed battery. The bulb gets very hot, and the AA cells shouldn’t be left connected for more than a few seconds.</p>
+</section>
+<section id="a-switch-made-of-ice" class="level3 page-columns page-full" data-number="16.3.28">
+<h3 data-number="16.3.28" class="anchored" data-anchor-id="a-switch-made-of-ice"><span class="header-section-number">16.3.28</span> A switch made of ice</h3>
+
+<div class="no-row-height column-margin column-container page-columns page-full"><div class="demo-margin beside-h3 page-columns page-full">
+<div class="equipment-box">
+<p><strong>Equipment:</strong> Small plastic pot, two metal strips and a freezer; Slightly salty water; Low-voltage d.c. supply (up to 12 V); LED with a protective resistor, or a milliammeter; Leads and crocodile clips.</p>
+<p>KS3 <span class="ks-dots">●●●○○</span> KS4 <span class="ks-dots">●●●●○</span> KS5 <span class="ks-dots">●●●○○</span></p>
+</div>
+<div class="margin-references">
+<p>California Institute of Technology. n.d. <a href="https://physicsdemos.caltech.edu"><span>“Physics Demonstration Archive.”</span></a> 11308: Conductivity in Melting Ice.<span class="citation" data-cites="caltech_demos" hidden=""></span></p>
+</div>
+</div></div><p>Freeze some slightly salty water in a small plastic pot, with two metal strips standing in it as electrodes. Wire it in series with a low-voltage supply, a protective resistor and an LED or a milliammeter. Straight from the freezer, there’s hardly any current. As the ice melts, the current climbs and the LED slowly comes on, with nobody touching the circuit.</p>
+<p><span class="unverified">⚠ <strong>Check:</strong> the original lights a filament bulb and uses tap water. This low-voltage version is adapted for schools, so try it first and adjust the salt and the resistor until the change is clear.</span></p>
+<p><strong>Theory:</strong> salt water conducts because its ions can drift through the liquid. In ice, the water molecules are locked into a crystal and ions can hardly move. It’s the same idea as molten salt, but a good deal safer.</p>
+</section>
+<section id="a-steel-wool-fuse" class="level3 page-columns page-full" data-number="16.3.29">
+<h3 data-number="16.3.29" class="anchored" data-anchor-id="a-steel-wool-fuse"><span class="header-section-number">16.3.29</span> A steel-wool fuse</h3>
+
+<div class="no-row-height column-margin column-container page-columns page-full"><div class="demo-margin beside-h3 page-columns page-full">
+<div class="equipment-box">
+<p><strong>Equipment:</strong> Hand generator; Bulb in a holder and leads; Steel wool (fine grade); Heatproof mat.</p>
+<p>KS3 <span class="ks-dots">●●●○○</span> KS4 <span class="ks-dots">●●●●○</span> KS5 <span class="ks-dots">●●○○○</span></p>
+</div>
+<div class="margin-references">
+<p>Amann, George. 2005. <em>Exploring Physics in the Classroom: An AAPT/PTRA Manual</em>. American Association of Physics Teachers.<span class="citation" data-cites="amann2005" hidden=""></span></p>
+</div>
+</div></div><p>Clip a single strand of steel wool in series with a bulb and a hand generator. Turn the handle gently so that the bulb glows dimly, then wind faster and faster. At some point the strand glows red and burns through, and the bulb goes out.</p>
+<p><strong>Theory:</strong> The heating effect in a conductor is <span class="math inline">\(P = I^2R\)</span>. The thin strand has a much higher resistance than the leads, so as the current rises it heats up most, until it melts or burns and breaks the circuit. That is exactly what a fuse does.</p>
+<p><strong>Safety:</strong> Work on a heatproof mat, away from anything flammable.</p>
+</section>
+<section id="salt-conducts-when-it-melts-wax-doesnt" class="level3 page-columns page-full" data-number="16.3.30">
+<h3 data-number="16.3.30" class="anchored" data-anchor-id="salt-conducts-when-it-melts-wax-doesnt"><span class="header-section-number">16.3.30</span> Salt conducts when it melts; wax doesn’t</h3>
+
+<div class="no-row-height column-margin column-container page-columns page-full"><div class="demo-margin beside-h3 page-columns page-full">
+<div class="equipment-box">
+<p><strong>Equipment:</strong> Crucible, pipeclay triangle, tripod and Bunsen; Two stiff copper wires as electrodes; 12 V supply; Ammeter (0-1 A); Rheostat; Common salt; Paraffin wax.</p>
+<p>KS3 <span class="ks-dots">●●○○○</span> KS4 <span class="ks-dots">●●●●○</span> KS5 <span class="ks-dots">●●●○○</span></p>
+</div>
+<div class="margin-references">
+<p><em>Adapted from</em> Nuffield Foundation. n.d. <em>Nuffield Physics: Guide to Experiments IV</em>. Experiment 145.<span class="citation" data-cites="nuffield_guideiv" hidden=""></span></p>
+</div>
+</div></div><p>Put some common salt in a crucible on a pipeclay triangle, with two stiff copper wires reaching into it as electrodes, in series with a 12 V supply, an ammeter and a rheostat. Solid salt: no current. Lift the electrodes out (they draw heat away) and heat the crucible strongly until the salt melts. Put the electrodes back and a current of about an ampere flows. Take the Bunsen away and, as the salt freezes, the current falls to zero. Then repeat with paraffin wax: it doesn’t conduct, molten or solid.</p>
+<p><strong>Theory:</strong> Salt is made of ions. In the solid they’re locked in place, but when it melts they’re free to move and carry charge. Wax is made of neutral molecules, so melting it gives nothing to carry the current.</p>
+<p><strong>Safety:</strong> Teacher demonstration only. Molten salt is extremely hot and needs a very hot Bunsen flame. Use a face shield and keep students back.</p>
+</section>
+<section id="a-water-circuit" class="level3 page-columns page-full" data-number="16.3.31">
+<h3 data-number="16.3.31" class="anchored" data-anchor-id="a-water-circuit"><span class="header-section-number">16.3.31</span> A water circuit</h3>
+
+<div class="no-row-height column-margin column-container page-columns page-full"><div class="demo-margin beside-h3 page-columns page-full">
+<div class="equipment-box">
+<p><strong>Equipment:</strong> Small water pump and power supply; Clear tubing, wide and narrow; Funnel and a small piece of polystyrene; U-tube of coloured water; Clips to open and close branches; Food colouring or fluorescein.</p>
+<p>KS3 <span class="ks-dots">●●●●○</span> KS4 <span class="ks-dots">●●●●○</span> KS5 <span class="ks-dots">●●○○○</span></p>
+</div>
+<div class="margin-references">
+<p><em>Adapted from</em> Nuffield Foundation. n.d. <em>Nuffield Physics: Guide to Experiments II</em>. Experiment 19.</p>
+<p>Nuffield Foundation. n.d. <em>Nuffield Physics: Guide to Experiments IV</em>. Experiments 116 and 124.<span class="citation" data-cites="nuffield_guideii nuffield_guideiv" hidden=""></span></p>
+</div>
+</div></div><p>Build a closed loop of clear tubing filled with coloured water and driven by a small pump. A funnel in the loop, with a tiny piece of polystyrene floating in it, acts as an ‘ammeter’: the faster the flow, the faster it swirls. A U-tube of coloured water connected across part of the circuit acts as a ‘voltmeter’, showing the pressure difference. Put two branches in parallel, one with a narrower tube, and open or close each one to show how the ‘current’ changes with ‘resistance’ while the ‘p.d.’ stays the same.</p>
+<p><strong>Theory:</strong> The pump is the cell, the pressure difference is the potential difference, the flow rate is the current and the narrow tubes are resistors. The model shows that the current is the same all the way round a loop, and isn’t used up, which is the hardest idea for beginners.</p>
+<p><strong>Safety:</strong> Mop up spills, especially near the pump’s power supply.</p>
+</section>
+<section id="a-model-power-line" class="level3 page-columns page-full" data-number="16.3.32">
+<h3 data-number="16.3.32" class="anchored" data-anchor-id="a-model-power-line"><span class="header-section-number">16.3.32</span> A model power line</h3>
+
+<div class="no-row-height column-margin column-container page-columns page-full"><div class="demo-margin beside-h3 page-columns page-full">
+<div class="equipment-box">
+<p><strong>Equipment:</strong> 12 V supply; Two 12 V, 24 W lamps in holders (plus a spare); About 2.5 m of bare 28 swg constantan wire; Two retort stands with dowel ‘pylons’; Optional: pair of transformers for the high-voltage version.</p>
+<p>KS3 <span class="ks-dots">●●●○○</span> KS4 <span class="ks-dots">●●●●●</span> KS5 <span class="ks-dots">●●●○○</span></p>
+</div>
+<div class="margin-references">
+<p><em>Adapted from</em> Nuffield Foundation. n.d. <em>Nuffield Physics: Guide to Experiments III</em>. Experiment 94.<span class="citation" data-cites="nuffield_guideiii" hidden=""></span></p>
+</div>
+</div></div><p>Clamp two dowel ‘pylons’ about a metre apart and stretch two lengths of bare resistance wire (28 swg constantan, about 1.2 m each) between them as the power line. At the ‘power station’ end, connect a 12 V supply and a 12 V, 24 W lamp straight across it as the pilot lamp; it glows brightly. At the far end, connect an identical lamp as the ‘village’. It barely glows. Add a second village lamp in parallel and neither glows.</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="images/power-line-circuit.png" class="img-fluid figure-img" style="width:65.0%" alt="A supply and a bright pilot lamp at one end of two resistive wires, with a dim lamp at the far end."></p>
+<figcaption>The model power line: the wires’ own resistance steals the energy.</figcaption>
+</figure>
+</div>
+<p><strong>Theory:</strong> The village lamps need a current of about 2 A. That current flowing through the resistance of the line wastes energy as heat in the line (<span class="math inline">\(P = I^2 R\)</span>) and drops most of the voltage before it reaches the village. Sending the same power at a higher voltage needs a much smaller current, so far less is wasted; that’s why real power lines run at hundreds of kilovolts. To show it, step the voltage up at the power station and down again at the village with a pair of transformers.</p>
+<p><strong>Safety:</strong> The low-voltage version is safe as a class experiment. Any higher-voltage version puts dangerous voltages on bare wire: teacher demonstration only, following your local (CLEAPSS or equivalent) guidance.</p>
+</section>
+<section id="a-home-made-hot-wire-ammeter" class="level3 page-columns page-full" data-number="16.3.33">
+<h3 data-number="16.3.33" class="anchored" data-anchor-id="a-home-made-hot-wire-ammeter"><span class="header-section-number">16.3.33</span> A home-made hot-wire ammeter</h3>
+
+<div class="no-row-height column-margin column-container page-columns page-full"><div class="demo-margin beside-h3 page-columns page-full">
+<div class="equipment-box">
+<p><strong>Equipment:</strong> 1 m of bare 28 swg constantan wire; Two retort stands and bosses; 10 g hanger and 10 g mass; 12 V, 24 W lamp in holder; Low-voltage a.c./d.c. supply; Ruler.</p>
+<p>KS3 <span class="ks-dots">●●○○○</span> KS4 <span class="ks-dots">●●●●○</span> KS5 <span class="ks-dots">●●●○○</span></p>
+</div>
+<div class="margin-references">
+<p><em>Adapted from</em> Nuffield Foundation. n.d. <em>Nuffield Physics: Guide to Experiments V</em>. Experiment 86.<span class="citation" data-cites="nuffield_guidev" hidden=""></span></p>
+</div>
+</div></div><p>Stretch a metre of bare 28 swg constantan wire between two retort stands and hang a 20 g mass from its middle, so it sags a little. Connect the wire in series with a 12 V, 24 W lamp and a low-voltage supply, and pass about 2 A. As the wire heats up it expands and sags further, and the mass drops visibly; put a vertical ruler beside it. Try d.c. first, then a.c.: it works just the same.</p>
+<p><strong>Theory:</strong> The heating effect depends on <span class="math inline">\(I^2R\)</span>, so it doesn’t matter which way the current flows. That’s why hot-wire meters work on a.c. and d.c. alike, and why they were used to measure a.c. before electronic meters. Wrap the thread once round a free-turning knitting needle with a straw pointer to magnify the movement.</p>
+<p><strong>Safety:</strong> The wire gets hot. Don’t touch it while the current is on.</p>
+</section>
+<section id="a-home-made-moving-iron-meter" class="level3 page-columns page-full" data-number="16.3.34">
+<h3 data-number="16.3.34" class="anchored" data-anchor-id="a-home-made-moving-iron-meter"><span class="header-section-number">16.3.34</span> A home-made moving-iron meter</h3>
+
+<div class="no-row-height column-margin column-container page-columns page-full"><div class="demo-margin beside-h3 page-columns page-full">
+<div class="equipment-box">
+<p><strong>Equipment:</strong> 600-turn coil; Two 7 cm nails (one with its head cut off); Two drinking straws and pins; Low-voltage a.c./d.c. supply; Rheostat.</p>
+<p>KS3 <span class="ks-dots">●●○○○</span> KS4 <span class="ks-dots">●●●●○</span> KS5 <span class="ks-dots">●●●○○</span></p>
+</div>
+<div class="margin-references">
+<p><em>Adapted from</em> Nuffield Foundation. n.d. <em>Nuffield Physics: Guide to Experiments V</em>. Experiment 87.<span class="citation" data-cites="nuffield_guidev" hidden=""></span></p>
+</div>
+</div></div><p>Cut the head off one 7 cm nail and hang it from two drinking straws pinned to the top of a 600-turn coil, so that it can swing inside the coil. Fix a second nail inside the coil beside the first and tip the coil until the swinging nail just touches the fixed one. One straw, left long, is the pointer. Pass a current through the coil: the nails repel and the pointer moves. More current, more deflection. Then reverse the current, or use a.c.: it still deflects the same way.</p>
+<p><strong>Theory:</strong> The coil magnetises both nails in the same direction, so they repel whichever way the current flows. That’s how moving-iron meters work, and why they can read a.c. as well as d.c.</p>
+</section>
+<section id="practicum-the-fuse-that-leaves-one-light-on" class="level3 page-columns page-full" data-number="16.3.35">
+<h3 data-number="16.3.35" class="anchored" data-anchor-id="practicum-the-fuse-that-leaves-one-light-on"><span class="header-section-number">16.3.35</span> Practicum: The fuse that leaves one light on</h3>
+
+<div class="no-row-height column-margin column-container page-columns page-full"><div class="demo-margin beside-h3 page-columns page-full">
+<div class="equipment-box">
+<p><strong>Equipment:</strong> Variable d.c. supply set to 6.3 V; Five 6.3 V 0.25 A bulbs in holders; Fuses (nominally 0.5 A; these blow at about 0.85 A); Leads and crocodile clips.</p>
+<p>KS3 <span class="ks-dots">●○○○○</span> KS4 <span class="ks-dots">●●●●○</span> KS5 <span class="ks-dots">●●●●○</span></p>
+</div>
+<div class="margin-references">
+<p>Amann, George. 2005. <em>Exploring Physics in the Classroom: An AAPT/PTRA Manual</em>. American Association of Physics Teachers. Practicum developed by Jon Barber.<span class="citation" data-cites="amann2005" hidden=""></span></p>
+</div>
+</div></div><p>This is a <em>practicum</em> (see <em>Exploratories and practicums</em> in the Scientific Enquiry chapter): the whole class must agree on one prediction, and you pick who explains it.</p>
+<p><strong>The challenge:</strong> Using bulbs, wires and one fuse that blows at 0.85 A, build a circuit in which all the bulbs but one are lit when it is switched on. When the last bulb is screwed into its holder, the fuse blows and all the lights go out, except one.</p>
+<p><strong>What the class may measure:</strong> The current each bulb draws at the supply voltage (6.3 V bulbs draw 0.25 A each).</p>
+<p><strong>Theory:</strong> The bulbs must be in parallel to keep their voltages the same. Three bulbs take 0.75 A and four take 1.0 A, so put four bulbs in a fused branch (one left loose) and one more bulb in a separate parallel branch with no fuse. Adding the fourth fused bulb pushes the branch current over 0.85 A: the fuse blows, but the unfused bulb stays lit.</p>
+</section>
+<section id="practicum-choosing-the-right-resistors" class="level3 page-columns page-full" data-number="16.3.36">
+<h3 data-number="16.3.36" class="anchored" data-anchor-id="practicum-choosing-the-right-resistors"><span class="header-section-number">16.3.36</span> Practicum: Choosing the right resistors</h3>
+
+<div class="no-row-height column-margin column-container page-columns page-full"><div class="demo-margin beside-h3 page-columns page-full">
+<div class="equipment-box">
+<p><strong>Equipment:</strong> 20 V d.c. supply; 30 Ω and 60 Ω resistors as the “devices”; Two variable resistors up to 100 Ω and a multimeter to set them; Two voltmeters and two ammeters.</p>
+<p>KS3 <span class="ks-dots">●○○○○</span> KS4 <span class="ks-dots">●●●●○</span> KS5 <span class="ks-dots">●●●●○</span></p>
+</div>
+<div class="margin-references">
+<p>Amann, George. 2005. <em>Exploring Physics in the Classroom: An AAPT/PTRA Manual</em>. American Association of Physics Teachers. Practicum developed by George Amann.<span class="citation" data-cites="amann2005" hidden=""></span></p>
+</div>
+</div></div><p>This is a <em>practicum</em> (see <em>Exploratories and practicums</em> in the Scientific Enquiry chapter): the whole class must agree on one prediction, and you pick who explains it.</p>
+<p><strong>The challenge:</strong> Two devices must run in parallel from a 20 V supply. Device 1 needs 15 V and 0.50 A; device 2 needs 12 V and 0.20 A. Work out the resistor to put in series with each, then set variable resistors to those values and connect up: the meters across the devices must read the right values first time.</p>
+<p><strong>What the class may measure:</strong> Nothing except the specifications and the supply voltage (check it with a voltmeter).</p>
+<p><strong>Theory:</strong> Each series resistor must drop the difference in voltage at the device’s current: <span class="math inline">\(R_1 = (20-15)/0.50 = 10\,\Omega\)</span> and <span class="math inline">\(R_2 = (20-12)/0.20 = 40\,\Omega\)</span>.</p>
+
+
+<div id="refs" class="references csl-bib-body hanging-indent" data-entry-spacing="0" role="list">
+<div id="ref-carlson2013" class="csl-entry" role="listitem">
+Carlson, W. Bernard. 2013. <em>Tesla: Inventor of the Electrical Age</em>. Princeton University Press.
+</div>
+<div id="ref-daniell1836" class="csl-entry" role="listitem">
+Daniell, J. F. 1836. <span>“On Voltaic Combinations.”</span> <em>Philosophical Transactions of the Royal Society of London</em> 126: 107–24.
+</div>
+<div id="ref-gordon2002" class="csl-entry" role="listitem">
+Gordon, John Steele. 2002. <em>A Thread Across the Ocean: The Heroic Story of the Transatlantic Cable</em>. Walker.
+</div>
+<div id="ref-jonnes2003" class="csl-entry" role="listitem">
+Jonnes, Jill. 2003. <em>Empires of Light: Edison, Tesla, Westinghouse, and the Race to Electrify the World</em>. Random House.
+</div>
+<div id="ref-moran2002" class="csl-entry" role="listitem">
+Moran, Richard. 2002. <em>Executioner’s Current: Thomas Edison, George Westinghouse, and the Invention of the Electric Chair</em>. Knopf.
+</div>
+<div id="ref-mactutor_ohm" class="csl-entry" role="listitem">
+O’Connor, J. J., and E. F. Robertson. 2024. <span>“Georg Simon Ohm.”</span> MacTutor, University of St Andrews. 2024. <a href="https://mathshistory.st-andrews.ac.uk/Biographies/Ohm/">https://mathshistory.st-andrews.ac.uk/Biographies/Ohm/</a>.
+</div>
+<div id="ref-pancaldi2003" class="csl-entry" role="listitem">
+Pancaldi, Giuliano. 2003. <em>Volta: Science and Culture in the Age of Enlightenment</em>. Princeton University Press.
+</div>
+<div id="ref-smg_ohm" class="csl-entry" role="listitem">
+Science Museum Group. 2024. <span>“Georg Simon Ohm 1789–1854.”</span> 2024. <a href="https://collection.sciencemuseumgroup.org.uk/people/cp37605">https://collection.sciencemuseumgroup.org.uk/people/cp37605</a>.
+</div>
+<div id="ref-thomson1897" class="csl-entry" role="listitem">
+Thomson, J. J. 1897. <span>“Cathode Rays.”</span> <em>Philosophical Magazine</em> 44: 293–316. <a href="https://doi.org/10.1080/14786449708621070">https://doi.org/10.1080/14786449708621070</a>.
+</div>
+<div id="ref-volta1800" class="csl-entry" role="listitem">
+Volta, Alessandro. 1800. <span>“On the Electricity Excited by the Mere Contact of Conducting Substances of Different Kinds.”</span> <em>Philosophical Transactions of the Royal Society of London</em> 90: 403–31. <a href="https://doi.org/10.1098/rstl.1800.0018">https://doi.org/10.1098/rstl.1800.0018</a>.
+</div>
+<div id="ref-wiki_baghdad" class="csl-entry" role="listitem">
+Wikipedia. 2025. <span>“Baghdad Battery.”</span> 2025. <a href="https://en.wikipedia.org/wiki/Baghdad_Battery">https://en.wikipedia.org/wiki/Baghdad_Battery</a>.
+</div>
+</div>
+</section>
+</section>
+
+</main> <!-- /main -->
+<script>
+// Margin notes, captions and small diagrams are placed beside the text they belong to.
+// Where two would overlap, this moves the lower one down until there is room.
+(function () {
+  function settle() {
+    // One margin column can hold several things for the same entry (equipment, references, a
+    // picture), so each is moved on its own.
+    var items = [];
+    document.querySelectorAll("main .column-margin").forEach(function (c) {
+      if (c.parentElement.closest(".column-margin")) return;
+      var kids = Array.prototype.slice.call(c.children);
+      items = items.concat(kids.length ? kids : [c]);
+    });
+    document.querySelectorAll("main .margin-caption, main aside").forEach(function (e) {
+      if (!e.closest(".column-margin")) items.push(e);
+    });
+    items = items.filter(function (e, i) { return items.indexOf(e) === i; });
+    items.forEach(function (e) { e.style.position = ""; e.style.top = ""; });
+    if (window.innerWidth < 992) return;
+    var boxes = items.map(function (e) {
+      var r = e.getBoundingClientRect(), pad = parseFloat(getComputedStyle(e).paddingTop) || 0;
+      return { e: e, top: r.top + window.scrollY + pad, height: Math.max(r.height, e.scrollHeight) - pad };
+    }).filter(function (b) { return b.height > 0; });
+    boxes.sort(function (a, b) { return a.top - b.top; });
+    var floor = -Infinity;
+    boxes.forEach(function (b) {
+      var shift = Math.max(0, floor - b.top);
+      if (shift > 1) { b.e.style.position = "relative"; b.e.style.top = shift + "px"; }
+      floor = b.top + shift + b.height + 10;
+    });
+  }
+  var wait;
+  function soon() { clearTimeout(wait); wait = setTimeout(settle, 100); }
+  window.addEventListener("load", settle);
+  window.addEventListener("resize", soon);
+  // pictures load as you scroll, and push things down when they arrive
+  document.addEventListener("load", function (e) { if (e.target.tagName === "IMG") soon(); }, true);
+  if (document.fonts && document.fonts.ready) document.fonts.ready.then(soon);
+})();
+</script>
+<script id="quarto-html-after-body" type="application/javascript">
+window.document.addEventListener("DOMContentLoaded", function (event) {
+  const toggleBodyColorMode = (bsSheetEl) => {
+    const mode = bsSheetEl.getAttribute("data-mode");
+    const bodyEl = window.document.querySelector("body");
+    if (mode === "dark") {
+      bodyEl.classList.add("quarto-dark");
+      bodyEl.classList.remove("quarto-light");
+    } else {
+      bodyEl.classList.add("quarto-light");
+      bodyEl.classList.remove("quarto-dark");
+    }
+  }
+  const toggleBodyColorPrimary = () => {
+    const bsSheetEl = window.document.querySelector("link#quarto-bootstrap");
+    if (bsSheetEl) {
+      toggleBodyColorMode(bsSheetEl);
+    }
+  }
+  toggleBodyColorPrimary();  
+  const disableStylesheet = (stylesheets) => {
+    for (let i=0; i < stylesheets.length; i++) {
+      const stylesheet = stylesheets[i];
+      stylesheet.rel = 'prefetch';
+    }
+  }
+  const enableStylesheet = (stylesheets) => {
+    for (let i=0; i < stylesheets.length; i++) {
+      const stylesheet = stylesheets[i];
+      stylesheet.rel = 'stylesheet';
+    }
+  }
+  const manageTransitions = (selector, allowTransitions) => {
+    const els = window.document.querySelectorAll(selector);
+    for (let i=0; i < els.length; i++) {
+      const el = els[i];
+      if (allowTransitions) {
+        el.classList.remove('notransition');
+      } else {
+        el.classList.add('notransition');
+      }
+    }
+  }
+  const toggleGiscusIfUsed = (isAlternate, darkModeDefault) => {
+    const baseTheme = document.querySelector('#giscus-base-theme')?.value ?? 'light';
+    const alternateTheme = document.querySelector('#giscus-alt-theme')?.value ?? 'dark';
+    let newTheme = '';
+    if(darkModeDefault) {
+      newTheme = isAlternate ? baseTheme : alternateTheme;
+    } else {
+      newTheme = isAlternate ? alternateTheme : baseTheme;
+    }
+    const changeGiscusTheme = () => {
+      // From: https://github.com/giscus/giscus/issues/336
+      const sendMessage = (message) => {
+        const iframe = document.querySelector('iframe.giscus-frame');
+        if (!iframe) return;
+        iframe.contentWindow.postMessage({ giscus: message }, 'https://giscus.app');
+      }
+      sendMessage({
+        setConfig: {
+          theme: newTheme
+        }
+      });
+    }
+    const isGiscussLoaded = window.document.querySelector('iframe.giscus-frame') !== null;
+    if (isGiscussLoaded) {
+      changeGiscusTheme();
+    }
+  }
+  const toggleColorMode = (alternate) => {
+    // Switch the stylesheets
+    const alternateStylesheets = window.document.querySelectorAll('link.quarto-color-scheme.quarto-color-alternate');
+    manageTransitions('#quarto-margin-sidebar .nav-link', false);
+    if (alternate) {
+      enableStylesheet(alternateStylesheets);
+      for (const sheetNode of alternateStylesheets) {
+        if (sheetNode.id === "quarto-bootstrap") {
+          toggleBodyColorMode(sheetNode);
+        }
+      }
+    } else {
+      disableStylesheet(alternateStylesheets);
+      toggleBodyColorPrimary();
+    }
+    manageTransitions('#quarto-margin-sidebar .nav-link', true);
+    // Switch the toggles
+    const toggles = window.document.querySelectorAll('.quarto-color-scheme-toggle');
+    for (let i=0; i < toggles.length; i++) {
+      const toggle = toggles[i];
+      if (toggle) {
+        if (alternate) {
+          toggle.classList.add("alternate");     
+        } else {
+          toggle.classList.remove("alternate");
+        }
+      }
+    }
+    // Hack to workaround the fact that safari doesn't
+    // properly recolor the scrollbar when toggling (#1455)
+    if (navigator.userAgent.indexOf('Safari') > 0 && navigator.userAgent.indexOf('Chrome') == -1) {
+      manageTransitions("body", false);
+      window.scrollTo(0, 1);
+      setTimeout(() => {
+        window.scrollTo(0, 0);
+        manageTransitions("body", true);
+      }, 40);  
+    }
+  }
+  const isFileUrl = () => { 
+    return window.location.protocol === 'file:';
+  }
+  const hasAlternateSentinel = () => {  
+    let styleSentinel = getColorSchemeSentinel();
+    if (styleSentinel !== null) {
+      return styleSentinel === "alternate";
+    } else {
+      return false;
+    }
+  }
+  const setStyleSentinel = (alternate) => {
+    const value = alternate ? "alternate" : "default";
+    if (!isFileUrl()) {
+      window.localStorage.setItem("quarto-color-scheme", value);
+    } else {
+      localAlternateSentinel = value;
+    }
+  }
+  const getColorSchemeSentinel = () => {
+    if (!isFileUrl()) {
+      const storageValue = window.localStorage.getItem("quarto-color-scheme");
+      return storageValue != null ? storageValue : localAlternateSentinel;
+    } else {
+      return localAlternateSentinel;
+    }
+  }
+  const darkModeDefault = false;
+  let localAlternateSentinel = darkModeDefault ? 'alternate' : 'default';
+  // Dark / light mode switch
+  window.quartoToggleColorScheme = () => {
+    // Read the current dark / light value 
+    let toAlternate = !hasAlternateSentinel();
+    toggleColorMode(toAlternate);
+    setStyleSentinel(toAlternate);
+    toggleGiscusIfUsed(toAlternate, darkModeDefault);
+  };
+  // Ensure there is a toggle, if there isn't float one in the top right
+  if (window.document.querySelector('.quarto-color-scheme-toggle') === null) {
+    const a = window.document.createElement('a');
+    a.classList.add('top-right');
+    a.classList.add('quarto-color-scheme-toggle');
+    a.href = "";
+    a.onclick = function() { try { window.quartoToggleColorScheme(); } catch {} return false; };
+    const i = window.document.createElement("i");
+    i.classList.add('bi');
+    a.appendChild(i);
+    window.document.body.appendChild(a);
+  }
+  // Switch to dark mode if need be
+  if (hasAlternateSentinel()) {
+    toggleColorMode(true);
+  } else {
+    toggleColorMode(false);
+  }
+  const icon = "";
+  const anchorJS = new window.AnchorJS();
+  anchorJS.options = {
+    placement: 'right',
+    icon: icon
+  };
+  anchorJS.add('.anchored');
+  const isCodeAnnotation = (el) => {
+    for (const clz of el.classList) {
+      if (clz.startsWith('code-annotation-')) {                     
+        return true;
+      }
+    }
+    return false;
+  }
+  const onCopySuccess = function(e) {
+    // button target
+    const button = e.trigger;
+    // don't keep focus
+    button.blur();
+    // flash "checked"
+    button.classList.add('code-copy-button-checked');
+    var currentTitle = button.getAttribute("title");
+    button.setAttribute("title", "Copied!");
+    let tooltip;
+    if (window.bootstrap) {
+      button.setAttribute("data-bs-toggle", "tooltip");
+      button.setAttribute("data-bs-placement", "left");
+      button.setAttribute("data-bs-title", "Copied!");
+      tooltip = new bootstrap.Tooltip(button, 
+        { trigger: "manual", 
+          customClass: "code-copy-button-tooltip",
+          offset: [0, -8]});
+      tooltip.show();    
+    }
+    setTimeout(function() {
+      if (tooltip) {
+        tooltip.hide();
+        button.removeAttribute("data-bs-title");
+        button.removeAttribute("data-bs-toggle");
+        button.removeAttribute("data-bs-placement");
+      }
+      button.setAttribute("title", currentTitle);
+      button.classList.remove('code-copy-button-checked');
+    }, 1000);
+    // clear code selection
+    e.clearSelection();
+  }
+  const getTextToCopy = function(trigger) {
+      const codeEl = trigger.previousElementSibling.cloneNode(true);
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+  }
+  const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+    text: getTextToCopy
+  });
+  clipboard.on('success', onCopySuccess);
+  if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+    const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+      text: getTextToCopy,
+      container: window.document.getElementById('quarto-embedded-source-code-modal')
+    });
+    clipboardModal.on('success', onCopySuccess);
+  }
+    var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+    var mailtoRegex = new RegExp(/^mailto:/);
+      var filterRegex = new RegExp("^(?:http:|https:)\/\/(?:www\.)?jrowing\.com\/");
+    var isInternal = (href) => {
+        return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+    }
+    // Inspect non-navigation links and adorn them if external
+ 	var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+    for (var i=0; i<links.length; i++) {
+      const link = links[i];
+      if (!isInternal(link.href)) {
+        // undo the damage that might have been done by quarto-nav.js in the case of
+        // links that we want to consider external
+        if (link.dataset.originalHref !== undefined) {
+          link.href = link.dataset.originalHref;
+        }
+          // target, if specified
+          link.setAttribute("target", "_blank");
+          if (link.getAttribute("rel") === null) {
+            link.setAttribute("rel", "noopener");
+          }
+      }
+    }
+  function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+    const config = {
+      allowHTML: true,
+      maxWidth: 500,
+      delay: 100,
+      arrow: false,
+      appendTo: function(el) {
+          return el.parentElement;
+      },
+      interactive: true,
+      interactiveBorder: 10,
+      theme: 'quarto',
+      placement: 'bottom-start',
+    };
+    if (contentFn) {
+      config.content = contentFn;
+    }
+    if (onTriggerFn) {
+      config.onTrigger = onTriggerFn;
+    }
+    if (onUntriggerFn) {
+      config.onUntrigger = onUntriggerFn;
+    }
+    window.tippy(el, config); 
+  }
+  const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+  for (var i=0; i<noterefs.length; i++) {
+    const ref = noterefs[i];
+    tippyHover(ref, function() {
+      // use id or data attribute instead here
+      let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+      try { href = new URL(href).hash; } catch {}
+      const id = href.replace(/^#\/?/, "");
+      const note = window.document.getElementById(id);
+      if (note) {
+        return note.innerHTML;
+      } else {
+        return "";
+      }
+    });
+  }
+  const xrefs = window.document.querySelectorAll('a.quarto-xref');
+  const processXRef = (id, note) => {
+    // Strip column container classes
+    const stripColumnClz = (el) => {
+      el.classList.remove("page-full", "page-columns");
+      if (el.children) {
+        for (const child of el.children) {
+          stripColumnClz(child);
+        }
+      }
+    }
+    stripColumnClz(note)
+    if (id === null || id.startsWith('sec-')) {
+      // Special case sections, only their first couple elements
+      const container = document.createElement("div");
+      if (note.children && note.children.length > 2) {
+        container.appendChild(note.children[0].cloneNode(true));
+        for (let i = 1; i < note.children.length; i++) {
+          const child = note.children[i];
+          if (child.tagName === "P" && child.innerText === "") {
+            continue;
+          } else {
+            container.appendChild(child.cloneNode(true));
+            break;
+          }
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(container);
+        }
+        return container.innerHTML
+      } else {
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        return note.innerHTML;
+      }
+    } else {
+      // Remove any anchor links if they are present
+      const anchorLink = note.querySelector('a.anchorjs-link');
+      if (anchorLink) {
+        anchorLink.remove();
+      }
+      if (window.Quarto?.typesetMath) {
+        window.Quarto.typesetMath(note);
+      }
+      if (note.classList.contains("callout")) {
+        return note.outerHTML;
+      } else {
+        return note.innerHTML;
+      }
+    }
+  }
+  for (var i=0; i<xrefs.length; i++) {
+    const xref = xrefs[i];
+    tippyHover(xref, undefined, function(instance) {
+      instance.disable();
+      let url = xref.getAttribute('href');
+      let hash = undefined; 
+      if (url.startsWith('#')) {
+        hash = url;
+      } else {
+        try { hash = new URL(url).hash; } catch {}
+      }
+      if (hash) {
+        const id = hash.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note !== null) {
+          try {
+            const html = processXRef(id, note.cloneNode(true));
+            instance.setContent(html);
+          } finally {
+            instance.enable();
+            instance.show();
+          }
+        } else {
+          // See if we can fetch this
+          fetch(url.split('#')[0])
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.getElementById(id);
+            if (note !== null) {
+              const html = processXRef(id, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      } else {
+        // See if we can fetch a full url (with no hash to target)
+        // This is a special case and we should probably do some content thinning / targeting
+        fetch(url)
+        .then(res => res.text())
+        .then(html => {
+          const parser = new DOMParser();
+          const htmlDoc = parser.parseFromString(html, "text/html");
+          const note = htmlDoc.querySelector('main.content');
+          if (note !== null) {
+            // This should only happen for chapter cross references
+            // (since there is no id in the URL)
+            // remove the first header
+            if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+              note.children[0].remove();
+            }
+            const html = processXRef(null, note);
+            instance.setContent(html);
+          } 
+        }).finally(() => {
+          instance.enable();
+          instance.show();
+        });
+      }
+    }, function(instance) {
+    });
+  }
+      let selectedAnnoteEl;
+      const selectorForAnnotation = ( cell, annotation) => {
+        let cellAttr = 'data-code-cell="' + cell + '"';
+        let lineAttr = 'data-code-annotation="' +  annotation + '"';
+        const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+        return selector;
+      }
+      const selectCodeLines = (annoteEl) => {
+        const doc = window.document;
+        const targetCell = annoteEl.getAttribute("data-target-cell");
+        const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+        const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+        const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+        const lineIds = lines.map((line) => {
+          return targetCell + "-" + line;
+        })
+        let top = null;
+        let height = null;
+        let parent = null;
+        if (lineIds.length > 0) {
+            //compute the position of the single el (top and bottom and make a div)
+            const el = window.document.getElementById(lineIds[0]);
+            top = el.offsetTop;
+            height = el.offsetHeight;
+            parent = el.parentElement.parentElement;
+          if (lineIds.length > 1) {
+            const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+            const bottom = lastEl.offsetTop + lastEl.offsetHeight;
+            height = bottom - top;
+          }
+          if (top !== null && height !== null && parent !== null) {
+            // cook up a div (if necessary) and position it 
+            let div = window.document.getElementById("code-annotation-line-highlight");
+            if (div === null) {
+              div = window.document.createElement("div");
+              div.setAttribute("id", "code-annotation-line-highlight");
+              div.style.position = 'absolute';
+              parent.appendChild(div);
+            }
+            div.style.top = top - 2 + "px";
+            div.style.height = height + 4 + "px";
+            div.style.left = 0;
+            let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+            if (gutterDiv === null) {
+              gutterDiv = window.document.createElement("div");
+              gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+              gutterDiv.style.position = 'absolute';
+              const codeCell = window.document.getElementById(targetCell);
+              const gutter = codeCell.querySelector('.code-annotation-gutter');
+              gutter.appendChild(gutterDiv);
+            }
+            gutterDiv.style.top = top - 2 + "px";
+            gutterDiv.style.height = height + 4 + "px";
+          }
+          selectedAnnoteEl = annoteEl;
+        }
+      };
+      const unselectCodeLines = () => {
+        const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+        elementsIds.forEach((elId) => {
+          const div = window.document.getElementById(elId);
+          if (div) {
+            div.remove();
+          }
+        });
+        selectedAnnoteEl = undefined;
+      };
+        // Handle positioning of the toggle
+    window.addEventListener(
+      "resize",
+      throttle(() => {
+        elRect = undefined;
+        if (selectedAnnoteEl) {
+          selectCodeLines(selectedAnnoteEl);
+        }
+      }, 10)
+    );
+    function throttle(fn, ms) {
+    let throttle = false;
+    let timer;
+      return (...args) => {
+        if(!throttle) { // first call gets through
+            fn.apply(this, args);
+            throttle = true;
+        } else { // all the others get throttled
+            if(timer) clearTimeout(timer); // cancel #2
+            timer = setTimeout(() => {
+              fn.apply(this, args);
+              timer = throttle = false;
+            }, ms);
+        }
+      };
+    }
+      // Attach click handler to the DT
+      const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+      for (const annoteDlNode of annoteDls) {
+        annoteDlNode.addEventListener('click', (event) => {
+          const clickedEl = event.target;
+          if (clickedEl !== selectedAnnoteEl) {
+            unselectCodeLines();
+            const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+            if (activeEl) {
+              activeEl.classList.remove('code-annotation-active');
+            }
+            selectCodeLines(clickedEl);
+            clickedEl.classList.add('code-annotation-active');
+          } else {
+            // Unselect the line
+            unselectCodeLines();
+            clickedEl.classList.remove('code-annotation-active');
+          }
+        });
+      }
+  const findCites = (el) => {
+    const parentEl = el.parentElement;
+    if (parentEl) {
+      const cites = parentEl.dataset.cites;
+      if (cites) {
+        return {
+          el,
+          cites: cites.split(' ')
+        };
+      } else {
+        return findCites(el.parentElement)
+      }
+    } else {
+      return undefined;
+    }
+  };
+  var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+  for (var i=0; i<bibliorefs.length; i++) {
+    const ref = bibliorefs[i];
+    const citeInfo = findCites(ref);
+    if (citeInfo) {
+      tippyHover(citeInfo.el, function() {
+        var popup = window.document.createElement('div');
+        citeInfo.cites.forEach(function(cite) {
+          var citeDiv = window.document.createElement('div');
+          citeDiv.classList.add('hanging-indent');
+          citeDiv.classList.add('csl-entry');
+          var biblioDiv = window.document.getElementById('ref-' + cite);
+          if (biblioDiv) {
+            citeDiv.innerHTML = biblioDiv.innerHTML;
+          }
+          popup.appendChild(citeDiv);
+        });
+        return popup.innerHTML;
+      });
+    }
+  }
+});
+</script>
+<nav class="page-navigation">
+  <div class="nav-page nav-page-previous">
+      <a href="./Astronomy.html" class="pagination-link" aria-label="Astronomy">
+        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text"><span class="chapter-number">15</span>&nbsp; <span class="chapter-title">Astronomy</span></span>
+      </a>          
+  </div>
+  <div class="nav-page nav-page-next">
+      <a href="./Capacitors.html" class="pagination-link" aria-label="Capacitors">
+        <span class="nav-page-text"><span class="chapter-number">17</span>&nbsp; <span class="chapter-title">Capacitors</span></span> <i class="bi bi-arrow-right-short"></i>
+      </a>
+  </div>
+</nav>
+</div> <!-- /content -->
+<footer class="footer">
+  <div class="nav-footer">
+    <div class="nav-footer-left">
+<p>© 2026 Joe Rowing · <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</a> · <a href="https://www.jrowing.com/">jrowing.com</a></p>
+</div>   
+    <div class="nav-footer-center">
+      &nbsp;
+    <div class="toc-actions d-sm-block d-md-none"><ul><li><a href="https://github.com/jrowing/PhysicsTeachingSourcebook/edit/main/CurrentElectricity.qmd" class="toc-action"><i class="bi bi-github"></i>Edit this page</a></li><li><a href="https://github.com/jrowing/PhysicsTeachingSourcebook/issues/new" class="toc-action"><i class="bi empty"></i>Report an issue</a></li></ul></div></div>
+    <div class="nav-footer-right">
+      <ul class="footer-items list-unstyled">
+    <li class="nav-item compact">
+    <a class="nav-link" href="https://github.com/jrowing">
+      <i class="bi bi-github" role="img">
+</i> 
+    </a>
+  </li>  
+    <li class="nav-item compact">
+    <a class="nav-link" href="https://bsky.app/profile/jrowing.com">
+      <i class="bi bi-megaphone" role="img">
+</i> 
+    </a>
+  </li>  
+    <li class="nav-item compact">
+    <a class="nav-link" href="https://www.jrowing.com">
+      <i class="bi bi-file-earmark" role="img">
+</i> 
+    </a>
+  </li>  
+</ul>
+    </div>
+  </div>
+</footer>
+
+
+
+
+<script src="site_libs/quarto-html/zenscroll-min.js"></script>
+</body></html>

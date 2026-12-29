@@ -1,0 +1,1832 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.6.42">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+
+<title>5&nbsp; Work, Energy, &amp; Power – The Physics Teaching Sourcebook</title>
+<style>
+code{white-space: pre-wrap;}
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: min(4vw, 1.5em);}
+div.column{flex: auto; overflow-x: auto;}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+/* CSS for citations */
+div.csl-bib-body { }
+div.csl-entry {
+  clear: both;
+  margin-bottom: 0em;
+}
+.hanging-indent div.csl-entry {
+  margin-left:2em;
+  text-indent:-2em;
+}
+div.csl-left-margin {
+  min-width:2em;
+  float:left;
+}
+div.csl-right-inline {
+  margin-left:2em;
+  padding-left:1em;
+}
+div.csl-indent {
+  margin-left: 2em;
+}</style>
+
+
+<script src="site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="site_libs/quarto-nav/headroom.min.js"></script>
+<script src="site_libs/clipboard/clipboard.min.js"></script>
+<script src="site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="site_libs/quarto-search/fuse.min.js"></script>
+<script src="site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="./">
+<link href="./ForcesNewton.html" rel="next">
+<link href="./BasicPhysics.html" rel="prev">
+<script src="site_libs/quarto-html/quarto.js"></script>
+<script src="site_libs/quarto-html/popper.min.js"></script>
+<script src="site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="site_libs/quarto-html/anchor.min.js"></script>
+<link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-b2d9fb69a705f84b18c767c904a7c72d.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-dark-cf07e1fd236fdd1c614a8abb0e8bc14d.css" rel="prefetch" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
+<script src="site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="site_libs/bootstrap/bootstrap-9feedd3116256195bc508469078741c2.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-dark-e4bfd3f7c08126a5521f381786dc12f6.min.css" rel="prefetch" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<script id="quarto-search-options" type="application/json">{
+  "location": "sidebar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "start",
+  "type": "textbox",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "language": {
+    "search-no-results-text": "No results",
+    "search-matching-documents-text": "matching documents",
+    "search-copy-link-title": "Copy link to search",
+    "search-hide-matches-text": "Hide additional matches",
+    "search-more-match-text": "more match in this document",
+    "search-more-matches-text": "more matches in this document",
+    "search-clear-button-title": "Clear",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Cancel",
+    "search-submit-button-title": "Submit",
+    "search-label": "Search"
+  }
+}</script>
+<style>html{ scroll-behavior: smooth; }</style>
+<!-- Keeps the light/dark choice in step with the rest of jrowing.com.
+     jrowing.com stores it as localStorage "theme" = "light" | "dark";
+     Quarto stores it as "quarto-color-scheme" = "default" | "alternate". -->
+<script>
+  (function () {
+    try {
+      var site = localStorage.getItem('theme');
+      if (!site) {
+        site = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+      }
+      localStorage.setItem('quarto-color-scheme', site === 'dark' ? 'alternate' : 'default');
+      document.addEventListener('click', function (e) {
+        if (!e.target.closest('.quarto-color-scheme-toggle')) return;
+        setTimeout(function () {
+          var q = localStorage.getItem('quarto-color-scheme');
+          localStorage.setItem('theme', q === 'alternate' ? 'dark' : 'light');
+        }, 0);
+      });
+    } catch (err) {}
+  })();
+</script>
+
+  <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
+  <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml-full.js" type="text/javascript"></script>
+
+<script type="text/javascript">
+const typesetMath = (el) => {
+  if (window.MathJax) {
+    // MathJax Typeset
+    window.MathJax.typeset([el]);
+  } else if (window.katex) {
+    // KaTeX Render
+    var mathElements = el.getElementsByClassName("math");
+    var macros = [];
+    for (var i = 0; i < mathElements.length; i++) {
+      var texText = mathElements[i].firstChild;
+      if (mathElements[i].tagName == "SPAN") {
+        window.katex.render(texText.data, mathElements[i], {
+          displayMode: mathElements[i].classList.contains('display'),
+          throwOnError: false,
+          macros: macros,
+          fleqn: false
+        });
+      }
+    }
+  }
+}
+window.Quarto = {
+  typesetMath
+};
+</script>
+
+</head>
+
+<body class="nav-sidebar docked nav-fixed slimcontent">
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+    <nav class="navbar navbar-expand-lg " data-bs-theme="dark">
+      <div class="navbar-container container-fluid">
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" role="menu" aria-expanded="false" aria-label="Toggle navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+  <span class="navbar-toggler-icon"></span>
+</button>
+          <div class="collapse navbar-collapse" id="navbarCollapse">
+            <ul class="navbar-nav navbar-nav-scroll me-auto">
+  <li class="nav-item">
+    <a class="nav-link" href="https://www.jrowing.com/"> 
+<span class="menu-text">J. <em>Rowing</em></span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="https://www.jrowing.com/resources.html"> 
+<span class="menu-text">Resources</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="https://www.jrowing.com/writing.html"> 
+<span class="menu-text">Writing</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link active" href="./index.html" aria-current="page"> 
+<span class="menu-text">Physics Teaching Sourcebook</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="https://www.jrowing.com/9702.html"> 
+<span class="menu-text">9702 Physics</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="https://www.jrowing.com/ib-physics.html"> 
+<span class="menu-text">IB Physics</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="https://www.jrowing.com/resources/pearls.html"> 
+<span class="menu-text">Pearls of wisdom</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="https://www.jrowing.com/planner.html"> 
+<span class="menu-text">Planner</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="https://www.jrowing.com/cv.html"> 
+<span class="menu-text">CV</span></a>
+  </li>  
+</ul>
+            <ul class="navbar-nav navbar-nav-scroll ms-auto">
+  <li class="nav-item">
+    <a class="nav-link" href="./licence.html"> 
+<span class="menu-text">v0.9 beta</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="https://buymeacoffee.com/jrowing"> 
+<span class="menu-text">☕ Support</span></a>
+  </li>  
+</ul>
+          </div> <!-- /navcollapse -->
+            <div class="quarto-navbar-tools tools-wide">
+    <a href="https://github.com/jrowing/PhysicsTeachingSourcebook" title="Source Code" class="quarto-navigation-tool px-1" aria-label="Source Code"><i class="bi bi-github"></i></a>
+    <a href="./The-Physics-Teaching-Sourcebook.pdf" title="Download PDF" class="quarto-navigation-tool px-1" aria-label="Download PDF"><i class="bi bi-file-pdf"></i></a>
+  <a href="" class="quarto-color-scheme-toggle quarto-navigation-tool  px-1" onclick="window.quartoToggleColorScheme(); return false;" title="Toggle dark mode"><i class="bi"></i></a>
+  <a href="" class="quarto-reader-toggle quarto-navigation-tool px-1" onclick="window.quartoToggleReader(); return false;" title="Toggle reader mode">
+  <div class="quarto-reader-toggle-btn">
+  <i class="bi"></i>
+  </div>
+</a>
+</div>
+      </div> <!-- /container-fluid -->
+    </nav>
+  <nav class="quarto-secondary-nav">
+    <div class="container-fluid d-flex">
+      <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+        <i class="bi bi-layout-text-sidebar-reverse"></i>
+      </button>
+        <nav class="quarto-page-breadcrumbs" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./BasicPhysics.html">The Basics</a></li><li class="breadcrumb-item"><a href="./WorkEnergyPower.html"><span class="chapter-number">5</span>&nbsp; <span class="chapter-title">Work, Energy, &amp; Power</span></a></li></ol></nav>
+        <a class="flex-grow-1" role="navigation" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
+        </a>
+      <button type="button" class="btn quarto-search-button" aria-label="Search" onclick="window.quartoOpenSearch();">
+        <i class="bi bi-search"></i>
+      </button>
+    </div>
+  </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article page-navbar">
+<!-- sidebar -->
+  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation docked overflow-auto">
+        <div class="mt-2 flex-shrink-0 align-items-center">
+        <div class="sidebar-search">
+        <div id="quarto-search" class="" title="Search"></div>
+        </div>
+        </div>
+    <div class="sidebar-menu-container"> 
+    <ul class="list-unstyled mt-1">
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./index.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Preface</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./licence.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Licence and disclaimer</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./HowToUse.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">How to use this book</span></a>
+  </div>
+</li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" role="navigation" aria-expanded="false">
+ <span class="menu-text">Introductions</span></a>
+          <a class="sidebar-item-toggle text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" role="navigation" aria-expanded="false" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-1" class="collapse list-unstyled sidebar-section depth1 ">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./PhyPhox.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">1</span>&nbsp; <span class="chapter-title">Phy-Phox: Physics Phone Experiments</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./PhET.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">2</span>&nbsp; <span class="chapter-title">PhET Interactive Simulations</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./Scientific.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">3</span>&nbsp; <span class="chapter-title">Scientific Enquiry</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-2" role="navigation" aria-expanded="true">
+ <span class="menu-text">The Basics</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-2" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-2" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./BasicPhysics.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">4</span>&nbsp; <span class="chapter-title">Basic Physics</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./WorkEnergyPower.html" class="sidebar-item-text sidebar-link active">
+ <span class="menu-text"><span class="chapter-number">5</span>&nbsp; <span class="chapter-title">Work, Energy, &amp; Power</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-3" role="navigation" aria-expanded="false">
+ <span class="menu-text">Mechanics</span></a>
+          <a class="sidebar-item-toggle text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-3" role="navigation" aria-expanded="false" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-3" class="collapse list-unstyled sidebar-section depth1 ">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./ForcesNewton.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">6</span>&nbsp; <span class="chapter-title">Forces and Newton’s Laws</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./Inertia.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">7</span>&nbsp; <span class="chapter-title">Inertia</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./Momentum.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">8</span>&nbsp; <span class="chapter-title">Momentum</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./CircularMotion.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">9</span>&nbsp; <span class="chapter-title">Circular Motion</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./Friction.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">10</span>&nbsp; <span class="chapter-title">Friction</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./Statics.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">11</span>&nbsp; <span class="chapter-title">Statics</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./Elasticity.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">12</span>&nbsp; <span class="chapter-title">Elasticity</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./Fluids.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">13</span>&nbsp; <span class="chapter-title">Fluids</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./MiscMechanics.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">14</span>&nbsp; <span class="chapter-title">Miscellaneous Mechanics</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-4" role="navigation" aria-expanded="false">
+ <span class="menu-text">The Earth and Beyond</span></a>
+          <a class="sidebar-item-toggle text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-4" role="navigation" aria-expanded="false" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-4" class="collapse list-unstyled sidebar-section depth1 ">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./Astronomy.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">15</span>&nbsp; <span class="chapter-title">Astronomy</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-5" role="navigation" aria-expanded="false">
+ <span class="menu-text">Electricity</span></a>
+          <a class="sidebar-item-toggle text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-5" role="navigation" aria-expanded="false" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-5" class="collapse list-unstyled sidebar-section depth1 ">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./CurrentElectricity.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">16</span>&nbsp; <span class="chapter-title">Current Electricity</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./Capacitors.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">17</span>&nbsp; <span class="chapter-title">Capacitors</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./Electromagnetism.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">18</span>&nbsp; <span class="chapter-title">Electromagnetism</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-6" role="navigation" aria-expanded="false">
+ <span class="menu-text">Fields</span></a>
+          <a class="sidebar-item-toggle text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-6" role="navigation" aria-expanded="false" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-6" class="collapse list-unstyled sidebar-section depth1 ">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./Electrostatics.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">19</span>&nbsp; <span class="chapter-title">Electrostatics</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./Gravity.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">20</span>&nbsp; <span class="chapter-title">Gravity</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-7" role="navigation" aria-expanded="false">
+ <span class="menu-text">Thermal Physics</span></a>
+          <a class="sidebar-item-toggle text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-7" role="navigation" aria-expanded="false" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-7" class="collapse list-unstyled sidebar-section depth1 ">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./GasLaws.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">21</span>&nbsp; <span class="chapter-title">Gas Laws</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./ThermalPhysics.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">22</span>&nbsp; <span class="chapter-title">Thermal Physics</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-8" role="navigation" aria-expanded="false">
+ <span class="menu-text">Waves &amp; Optics</span></a>
+          <a class="sidebar-item-toggle text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-8" role="navigation" aria-expanded="false" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-8" class="collapse list-unstyled sidebar-section depth1 ">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./VibrationsWaves.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">23</span>&nbsp; <span class="chapter-title">Vibrations and Waves</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./optics.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">24</span>&nbsp; <span class="chapter-title">Optics</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-9" role="navigation" aria-expanded="false">
+ <span class="menu-text">Nuclear &amp; Quantum</span></a>
+          <a class="sidebar-item-toggle text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-9" role="navigation" aria-expanded="false" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-9" class="collapse list-unstyled sidebar-section depth1 ">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./Quanta.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">25</span>&nbsp; <span class="chapter-title">Quanta</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./NuclearPhysics.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">26</span>&nbsp; <span class="chapter-title">Nuclear Physics</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./Radioactivity.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">27</span>&nbsp; <span class="chapter-title">Radioactivity</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-10" role="navigation" aria-expanded="false">
+ <span class="menu-text">Quick Demonstrations</span></a>
+          <a class="sidebar-item-toggle text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-10" role="navigation" aria-expanded="false" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-10" class="collapse list-unstyled sidebar-section depth1 ">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./QuickDemos.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">28</span>&nbsp; <span class="chapter-title">Quick Demonstrations</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./references.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">References</span></a>
+  </div>
+</li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-11" role="navigation" aria-expanded="false">
+ <span class="menu-text">Appendices</span></a>
+          <a class="sidebar-item-toggle text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-11" role="navigation" aria-expanded="false" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-11" class="collapse list-unstyled sidebar-section depth1 ">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./MoreResources.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">A</span>&nbsp; <span class="chapter-title">More Resources</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./PictureCredits.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">B</span>&nbsp; <span class="chapter-title">Picture credits</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+    </ul>
+    </div>
+</nav>
+<div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" class="toc-active">
+    <h2 id="toc-title">On this page</h2>
+   
+  <ul>
+  <li><a href="#work-energy-and-power-basic-theory" id="toc-work-energy-and-power-basic-theory" class="nav-link active" data-scroll-target="#work-energy-and-power-basic-theory"><span class="header-section-number">5.1</span> Work, Energy, and Power: Basic Theory</a>
+  <ul class="collapse">
+  <li><a href="#work-w" id="toc-work-w" class="nav-link" data-scroll-target="#work-w"><span class="header-section-number">5.1.1</span> Work (<span class="math inline">\(W\)</span>)</a></li>
+  <li><a href="#energy" id="toc-energy" class="nav-link" data-scroll-target="#energy"><span class="header-section-number">5.1.2</span> Energy</a></li>
+  <li><a href="#conservation-of-energy" id="toc-conservation-of-energy" class="nav-link" data-scroll-target="#conservation-of-energy"><span class="header-section-number">5.1.3</span> Conservation of Energy</a></li>
+  <li><a href="#power-p" id="toc-power-p" class="nav-link" data-scroll-target="#power-p"><span class="header-section-number">5.1.4</span> Power (<span class="math inline">\(P\)</span>)</a></li>
+  <li><a href="#alternative-expressions" id="toc-alternative-expressions" class="nav-link" data-scroll-target="#alternative-expressions"><span class="header-section-number">5.1.5</span> Alternative expressions:</a></li>
+  <li><a href="#efficiency" id="toc-efficiency" class="nav-link" data-scroll-target="#efficiency"><span class="header-section-number">5.1.6</span> Efficiency</a></li>
+  <li><a href="#summary-table" id="toc-summary-table" class="nav-link" data-scroll-target="#summary-table"><span class="header-section-number">5.1.7</span> Summary Table</a></li>
+  </ul></li>
+  <li><a href="#stories-to-enrich" id="toc-stories-to-enrich" class="nav-link" data-scroll-target="#stories-to-enrich"><span class="header-section-number">5.2</span> Stories to enrich</a>
+  <ul class="collapse">
+  <li><a href="#heros-steam-engine-the-first-work-done-by-steam" id="toc-heros-steam-engine-the-first-work-done-by-steam" class="nav-link" data-scroll-target="#heros-steam-engine-the-first-work-done-by-steam"><span class="header-section-number">5.2.1</span> Hero’s Steam Engine: The First Work Done by Steam</a></li>
+  <li><a href="#james-joules-honeymoon" id="toc-james-joules-honeymoon" class="nav-link" data-scroll-target="#james-joules-honeymoon"><span class="header-section-number">5.2.2</span> James Joule’s Honeymoon</a></li>
+  <li><a href="#james-watt-and-the-horsepower-revolution" id="toc-james-watt-and-the-horsepower-revolution" class="nav-link" data-scroll-target="#james-watt-and-the-horsepower-revolution"><span class="header-section-number">5.2.3</span> James Watt and the Horsepower Revolution</a></li>
+  <li><a href="#the-falling-weight-joules-paddle-wheel-experiment" id="toc-the-falling-weight-joules-paddle-wheel-experiment" class="nav-link" data-scroll-target="#the-falling-weight-joules-paddle-wheel-experiment"><span class="header-section-number">5.2.4</span> The Falling Weight: Joule’s Paddle Wheel Experiment</a></li>
+  <li><a href="#the-boiling-amazon" id="toc-the-boiling-amazon" class="nav-link" data-scroll-target="#the-boiling-amazon"><span class="header-section-number">5.2.5</span> The Boiling Amazon</a></li>
+  <li><a href="#the-human-body-a-power-plant" id="toc-the-human-body-a-power-plant" class="nav-link" data-scroll-target="#the-human-body-a-power-plant"><span class="header-section-number">5.2.6</span> The Human Body: A Power Plant</a></li>
+  </ul></li>
+  <li><a href="#practical-work-and-demos" id="toc-practical-work-and-demos" class="nav-link" data-scroll-target="#practical-work-and-demos"><span class="header-section-number">5.3</span> Practical work and Demos</a>
+  <ul class="collapse">
+  <li><a href="#cars-and-carpet" id="toc-cars-and-carpet" class="nav-link" data-scroll-target="#cars-and-carpet"><span class="header-section-number">5.3.1</span> Cars and carpet</a></li>
+  <li><a href="#crumple-zones" id="toc-crumple-zones" class="nav-link" data-scroll-target="#crumple-zones"><span class="header-section-number">5.3.2</span> Crumple zones</a></li>
+  <li><a href="#are-you-more-powerful-than-yoda" id="toc-are-you-more-powerful-than-yoda" class="nav-link" data-scroll-target="#are-you-more-powerful-than-yoda"><span class="header-section-number">5.3.3</span> Are you more powerful than Yoda?</a></li>
+  <li><a href="#galileos-interrupted-pendulum" id="toc-galileos-interrupted-pendulum" class="nav-link" data-scroll-target="#galileos-interrupted-pendulum"><span class="header-section-number">5.3.4</span> Galileo’s interrupted pendulum</a></li>
+  <li><a href="#the-massive-pendulum" id="toc-the-massive-pendulum" class="nav-link" data-scroll-target="#the-massive-pendulum"><span class="header-section-number">5.3.5</span> The massive pendulum</a></li>
+  <li><a href="#working-against-a-band-brake" id="toc-working-against-a-band-brake" class="nav-link" data-scroll-target="#working-against-a-band-brake"><span class="header-section-number">5.3.6</span> Working against a band brake</a></li>
+  <li><a href="#the-popper-that-bounces-too-high" id="toc-the-popper-that-bounces-too-high" class="nav-link" data-scroll-target="#the-popper-that-bounces-too-high"><span class="header-section-number">5.3.7</span> The popper that bounces too high</a></li>
+  <li><a href="#the-jumping-spring-toy-which-way-up" id="toc-the-jumping-spring-toy-which-way-up" class="nav-link" data-scroll-target="#the-jumping-spring-toy-which-way-up"><span class="header-section-number">5.3.8</span> The jumping spring toy: which way up?</a></li>
+  <li><a href="#how-much-energy-does-a-pull-back-car-store" id="toc-how-much-energy-does-a-pull-back-car-store" class="nav-link" data-scroll-target="#how-much-energy-does-a-pull-back-car-store"><span class="header-section-number">5.3.9</span> How much energy does a pull-back car store?</a></li>
+  <li><a href="#cycling-up-a-hill" id="toc-cycling-up-a-hill" class="nav-link" data-scroll-target="#cycling-up-a-hill"><span class="header-section-number">5.3.10</span> Cycling up a hill</a></li>
+  <li><a href="#practicum-tarzan" id="toc-practicum-tarzan" class="nav-link" data-scroll-target="#practicum-tarzan"><span class="header-section-number">5.3.11</span> Practicum: Tarzan</a></li>
+  </ul></li>
+  </ul>
+<div class="toc-actions"><ul><li><a href="https://github.com/jrowing/PhysicsTeachingSourcebook/edit/main/WorkEnergyPower.qmd" class="toc-action"><i class="bi bi-github"></i>Edit this page</a></li><li><a href="https://github.com/jrowing/PhysicsTeachingSourcebook/issues/new" class="toc-action"><i class="bi empty"></i>Report an issue</a></li></ul></div></nav>
+    </div>
+<!-- main -->
+<main class="content page-columns page-full" id="quarto-document-content">
+
+<header id="title-block-header" class="quarto-title-block default"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./BasicPhysics.html">The Basics</a></li><li class="breadcrumb-item"><a href="./WorkEnergyPower.html"><span class="chapter-number">5</span>&nbsp; <span class="chapter-title">Work, Energy, &amp; Power</span></a></li></ol></nav>
+<div class="quarto-title">
+<h1 class="title"><span class="chapter-number">5</span>&nbsp; <span class="chapter-title">Work, Energy, &amp; Power</span></h1>
+</div>
+
+
+
+<div class="quarto-title-meta">
+
+    
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<p>The basic theory for this section is summarised below.</p>
+<section id="work-energy-and-power-basic-theory" class="level2" data-number="5.1">
+<h2 data-number="5.1" class="anchored" data-anchor-id="work-energy-and-power-basic-theory"><span class="header-section-number">5.1</span> Work, Energy, and Power: Basic Theory</h2>
+<section id="work-w" class="level3" data-number="5.1.1">
+<h3 data-number="5.1.1" class="anchored" data-anchor-id="work-w"><span class="header-section-number">5.1.1</span> Work (<span class="math inline">\(W\)</span>)</h3>
+<ul>
+<li><p><strong>Work</strong> is done when a force moves something: <span class="math display">\[
+W = F d \cos \theta
+\]</span> where <span class="math inline">\(F\)</span> is the force (N), <span class="math inline">\(d\)</span> the displacement (m) and <span class="math inline">\(\theta\)</span> the angle between them. Work is measured in joules: <span class="math inline">\(1\,\text{J} = 1\,\text{N m}\)</span>.</p></li>
+<li><p><strong>No work is done</strong> if nothing moves, or if the force is at right angles to the motion, as in circular motion. Holding a heavy bag still is tiring, but in physics terms you’re doing no work on it at all, which students find very annoying.</p></li>
+</ul>
+</section>
+<section id="energy" class="level3" data-number="5.1.2">
+<h3 data-number="5.1.2" class="anchored" data-anchor-id="energy"><span class="header-section-number">5.1.2</span> Energy</h3>
+<ul>
+<li><strong>Energy</strong> is what’s transferred when work is done. It’s stored in several ways:</li>
+</ul>
+<section id="kinetic-energy-e_k" class="level4">
+<h4 class="anchored" data-anchor-id="kinetic-energy-e_k">Kinetic Energy (<span class="math inline">\(E_k\)</span>)</h4>
+<ul>
+<li>Anything moving has kinetic energy: <span class="math display">\[
+E_k = \frac{1}{2} m v^2
+\]</span></li>
+</ul>
+</section>
+<section id="gravitational-potential-energy-e_p" class="level4">
+<h4 class="anchored" data-anchor-id="gravitational-potential-energy-e_p">Gravitational Potential Energy (<span class="math inline">\(E_p\)</span>)</h4>
+<ul>
+<li>Anything raised up in a gravitational field has gravitational potential energy: <span class="math display">\[
+E_p = m g h
+\]</span> with <span class="math inline">\(g = 9.81\,\text{N kg}^{-1}\)</span> at the Earth’s surface.</li>
+</ul>
+</section>
+<section id="elastic-potential-energy" class="level4">
+<h4 class="anchored" data-anchor-id="elastic-potential-energy">Elastic Potential Energy</h4>
+<ul>
+<li>A stretched or squashed spring stores elastic potential energy: <span class="math display">\[
+E = \frac{1}{2} k x^2
+\]</span> where <span class="math inline">\(k\)</span> is the spring constant (N/m) and <span class="math inline">\(x\)</span> the extension (m).</li>
+</ul>
+</section>
+</section>
+<section id="conservation-of-energy" class="level3" data-number="5.1.3">
+<h3 data-number="5.1.3" class="anchored" data-anchor-id="conservation-of-energy"><span class="header-section-number">5.1.3</span> Conservation of Energy</h3>
+<ul>
+<li>Energy can be transferred from one store to another, but never created or destroyed, so in a closed system the total stays the same.</li>
+</ul>
+</section>
+<section id="power-p" class="level3" data-number="5.1.4">
+<h3 data-number="5.1.4" class="anchored" data-anchor-id="power-p"><span class="header-section-number">5.1.4</span> Power (<span class="math inline">\(P\)</span>)</h3>
+<ul>
+<li>Power is the rate of doing work, or of transferring energy: <span class="math display">\[
+P = \frac{W}{t} = \frac{E}{t}
+\]</span> measured in watts: <span class="math inline">\(1\,\text{W} = 1\,\text{J s}^{-1}\)</span>.</li>
+</ul>
+</section>
+<section id="alternative-expressions" class="level3" data-number="5.1.5">
+<h3 data-number="5.1.5" class="anchored" data-anchor-id="alternative-expressions"><span class="header-section-number">5.1.5</span> Alternative expressions:</h3>
+<ul>
+<li>For something moving at a steady speed <span class="math inline">\(v\)</span> against a constant force <span class="math inline">\(F\)</span>: <span class="math display">\[
+P = F v
+\]</span></li>
+</ul>
+</section>
+<section id="efficiency" class="level3" data-number="5.1.6">
+<h3 data-number="5.1.6" class="anchored" data-anchor-id="efficiency"><span class="header-section-number">5.1.6</span> Efficiency</h3>
+<ul>
+<li>Efficiency is the fraction of the input energy that ends up somewhere useful: <span class="math display">\[
+\text{Efficiency} = \frac{\text{useful output energy}}{\text{input energy}} \times 100\%
+\]</span></li>
+</ul>
+</section>
+<section id="summary-table" class="level3" data-number="5.1.7">
+<h3 data-number="5.1.7" class="anchored" data-anchor-id="summary-table"><span class="header-section-number">5.1.7</span> Summary Table</h3>
+<table class="table">
+<colgroup>
+<col style="width: 33%">
+<col style="width: 33%">
+<col style="width: 33%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Concept</th>
+<th>Formula</th>
+<th>Units</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Work</td>
+<td><span class="math inline">\(W = F d \cos \theta\)</span></td>
+<td>joule (J)</td>
+</tr>
+<tr class="even">
+<td>Kinetic Energy</td>
+<td><span class="math inline">\(E_k = \frac{1}{2} m v^2\)</span></td>
+<td>joule (J)</td>
+</tr>
+<tr class="odd">
+<td>Gravitational Potential</td>
+<td><span class="math inline">\(E_p = m g h\)</span></td>
+<td>joule (J)</td>
+</tr>
+<tr class="even">
+<td>Elastic Potential Energy</td>
+<td><span class="math inline">\(E = \frac{1}{2} k x^2\)</span></td>
+<td>joule (J)</td>
+</tr>
+<tr class="odd">
+<td>Power</td>
+<td><span class="math inline">\(P = \frac{E}{t}\)</span> or <span class="math inline">\(P = F v\)</span></td>
+<td>watt (W)</td>
+</tr>
+<tr class="even">
+<td>Efficiency</td>
+<td><span class="math inline">\(\frac{\text{useful}}{\text{input}} \times 100\%\)</span></td>
+<td>percent (%)</td>
+</tr>
+</tbody>
+</table>
+<p>For a fuller treatment, see Paul Peter Urone and Roger Hinrichs, <a href="https://openstax.org/details/books/college-physics-2e"><em>College Physics 2e</em></a> (OpenStax, 2022), chapter 7.</p>
+</section>
+</section>
+<section id="stories-to-enrich" class="level2 page-columns page-full" data-number="5.2">
+<h2 data-number="5.2" class="anchored" data-anchor-id="stories-to-enrich"><span class="header-section-number">5.2</span> Stories to enrich</h2>
+<section id="heros-steam-engine-the-first-work-done-by-steam" class="level3 page-columns page-full" data-number="5.2.1">
+<h3 data-number="5.2.1" class="anchored" data-anchor-id="heros-steam-engine-the-first-work-done-by-steam"><span class="header-section-number">5.2.1</span> Hero’s Steam Engine: The First Work Done by Steam</h3>
+
+<div class="no-row-height column-margin column-container page-columns page-full"><div class="demo-margin beside-h3 page-columns page-full">
+<div class="margin-references">
+<p>Vitruvius. 1914. <a href="https://www.gutenberg.org/ebooks/20239"><span>“The Ten Books on Architecture (Trans. M. H. Morgan), Book I, Chapter 6.”</span></a> Harvard University Press / Project Gutenberg.<span class="citation" data-cites="vitruvius_morgan" hidden=""></span></p>
+</div>
+</div></div><div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="images/clipboard-4220194481.png" class="img-fluid figure-img" style="width:50.0%"></p>
+<figcaption>Hero’s steam engine. <em>Unknown artist, public domain.</em></figcaption>
+</figure>
+</div>
+<p>It’s called Hero’s engine, but Vitruvius (c.&nbsp;80 to 15 BC) described <em>aeolipiles</em> first:</p>
+<blockquote class="blockquote">
+<p>Aeolipilae are hollow brazen vessels, which have an opening or mouth of small size, by means of which they can be filled with water. Prior to the water being heated over the fire, but little wind is emitted. As soon, however, as the water begins to boil, a violent wind issues forth.[6]</p>
+</blockquote>
+<p>Hero of Alexandria (c.&nbsp;10 to 70 AD) went further, and gave instructions for making one:</p>
+<blockquote class="blockquote">
+<p>PLACE a cauldron over a fire: a ball shall revolve on a pivot. A fire is ignited under a cauldron, A B, (fig.&nbsp;50), containing water, and covered at the mouth by the lid C D; with this the bent tube E F G communicates, the extremity of the tube being fitted into a hollow ball, H K. Opposite to the extremity G place a pivot, L M, resting on the lid C D; and let the ball contain two bent pipes, communicating with it at the opposite extremities of a diameter, and bent in opposite directions, the bends being at right angles and across the lines F G, L M. As the cauldron gets hot it will be found that the steam, entering the ball through E F G, passes out through the bent tubes towards the lid, and causes the ball to revolve, as in the case of the dancing figures.</p>
+</blockquote>
+<p>Rather oddly it appears that nobody thought to do anything with these machines for <em>centuries</em> after this. Their main use appears to have been a curio displayed in temples.</p>
+<p><em>Sources:</em> <span class="citation" data-cites="vitruvius_morgan">(<a href="#ref-vitruvius_morgan" role="doc-biblioref">Vitruvius 1914</a>)</span></p>
+</section>
+<section id="james-joules-honeymoon" class="level3 page-columns page-full" data-number="5.2.2">
+<h3 data-number="5.2.2" class="anchored" data-anchor-id="james-joules-honeymoon"><span class="header-section-number">5.2.2</span> James Joule’s Honeymoon</h3>
+
+<div class="no-row-height column-margin column-container page-columns page-full"><div class="demo-margin beside-h3 page-columns page-full">
+<div class="margin-references">
+<p>APS News. 2009. <a href="https://www.aps.org/apsnews/2009/12/joule-abstract-converting-mechanical-heat"><span>“December 1840: Joule’s Abstract on Converting Mechanical Power Into Heat.”</span></a> American Physical Society.<span class="citation" data-cites="aps_joule" hidden=""></span></p>
+</div>
+</div><div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="images/stories/sallanches-waterfall.jpg" class="story-picture img-fluid figure-img"></p>
+<figcaption>The Cascade de l’Arpenaz at Sallanches, in the French Alps. <em>Zairon, CC BY-SA 4.0.</em></figcaption>
+</figure>
+</div></div>
+<p>James Joule, after whom the unit of energy is named, was so taken with the idea of energy conservation that he’s said to have spent part of his honeymoon in the Alps in 1847 measuring the temperature of water at the top and bottom of a waterfall, to see whether the falling water warmed up. His new wife’s views on this are not recorded. The story comes from William Thomson (later Lord Kelvin), who met the couple at Chamonix, and historians aren’t sure Joule ever actually made the measurement. He certainly predicted that the water at the bottom should be slightly warmer than at the top - about a quarter of a degree for every 100 m it falls.</p>
+<p><em>Sources:</em> <span class="citation" data-cites="aps_joule">(<a href="#ref-aps_joule" role="doc-biblioref">APS News 2009</a>)</span></p>
+</section>
+<section id="james-watt-and-the-horsepower-revolution" class="level3 page-columns page-full" data-number="5.2.3">
+<h3 data-number="5.2.3" class="anchored" data-anchor-id="james-watt-and-the-horsepower-revolution"><span class="header-section-number">5.2.3</span> James Watt and the Horsepower Revolution</h3>
+
+<div class="no-row-height column-margin column-container page-columns page-full"><div class="demo-margin beside-h3 page-columns page-full">
+<div class="margin-references">
+<p>Founders Online. 1780. <a href="https://founders.archives.gov/documents/Franklin/01-33-02-0085"><span>“Benjamin Franklin to James Woodmason, 25 July 1780 (Editorial Note on Watt’s Copying Press).”</span></a> National Archives.</p>
+<p>Thomas Jefferson Foundation. 2024. <a href="https://www.monticello.org/encyclopedia/copying-press"><span>“Copying Press.”</span></a><span class="citation" data-cites="founders_watt monticello_press" hidden=""></span></p>
+</div>
+</div><div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="images/stories/watt-engine.jpg" class="story-picture img-fluid figure-img" style="width:64.0%"></p>
+<figcaption>Watt’s double-acting steam engine, from his specification of 1782. <em>John Robison, Library of Congress, public domain.</em></figcaption>
+</figure>
+</div></div>
+<p>James Watt didn’t invent the steam engine, but in the 1760s and 1770s he made it far more efficient, and he came up with the <em>horsepower</em> so that mine owners could compare his engines with the horses they were replacing. With his business partner Matthew Boulton he built a very successful company supplying steam pumps to mines.</p>
+<p>Amusingly, success brought so much paperwork that Watt couldn’t find enough clerks to copy all the letters and documents. So he did what any frustrated inventor would do, and invented a copying machine, which he patented in 1780.</p>
+<p>The original was written in a special gelatinous ink. A thin damp sheet was pressed against it by passing the two through rollers, and some of the ink soaked through. The copy could only be read from the back, but it worked, and the copying press sold well. Thomas Jefferson was one of its keenest users.</p>
+<p><em>Sources:</em> <span class="citation" data-cites="founders_watt monticello_press">(<a href="#ref-founders_watt" role="doc-biblioref">Founders Online 1780</a>; <a href="#ref-monticello_press" role="doc-biblioref">Thomas Jefferson Foundation 2024</a>)</span></p>
+</section>
+<section id="the-falling-weight-joules-paddle-wheel-experiment" class="level3 page-columns page-full" data-number="5.2.4">
+<h3 data-number="5.2.4" class="anchored" data-anchor-id="the-falling-weight-joules-paddle-wheel-experiment"><span class="header-section-number">5.2.4</span> The Falling Weight: Joule’s Paddle Wheel Experiment</h3>
+
+<div class="no-row-height column-margin column-container page-columns page-full"><div class="demo-margin beside-h3 page-columns page-full">
+<div class="margin-references">
+<p>Family History Society of Cheshire. 2024. <a href="https://www.fhsc.org.uk/sale-images/brooklands-cemetery-old-part.html"><span>“Brooklands Cemetery: Grave of James Prescott Joule.”</span></a></p>
+<p>APS News. 2009. <a href="https://www.aps.org/apsnews/2009/12/joule-abstract-converting-mechanical-heat"><span>“December 1840: Joule’s Abstract on Converting Mechanical Power Into Heat.”</span></a> American Physical Society.<span class="citation" data-cites="aps_joule fhsc_joule" hidden=""></span></p>
+</div>
+</div></div><p>In the 1840s James Joule let falling weights turn a paddle wheel in an insulated can of water, and measured how much the water warmed up. It was the experiment that showed work and heat were two forms of the same thing, and it gave us the “mechanical equivalent of heat”.</p>
+<p>It sounds simple, but anyone who has tried to repeat it from Joule’s description realises how good an experimenter he was (or how generous his account of it). His method involved winding two 13 kg masses up and letting them fall twenty times in 35 minutes, stopping each time to read a thermometer from behind a wooden screen, so that his own body heat didn’t spoil the result. The temperature rise he was measuring was only about half a degree.</p>
+<p>His gravestone, in Sale, Greater Manchester, has the number 772.55 carved on it: the work in foot-pounds needed to heat one pound of water by one degree Fahrenheit. It’s a lovely thing to show a class.</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="images/stories/joule-gravestone.jpg" class="story-picture in-text img-fluid figure-img" style="width:45.0%"></p>
+<figcaption>Joule’s gravestone, with 772.55 at the top. <em>Glaukon, public domain.</em></figcaption>
+</figure>
+</div>
+<p><em>Sources:</em> <span class="citation" data-cites="fhsc_joule aps_joule">(<a href="#ref-fhsc_joule" role="doc-biblioref">Family History Society of Cheshire 2024</a>; <a href="#ref-aps_joule" role="doc-biblioref">APS News 2009</a>)</span></p>
+</section>
+<section id="the-boiling-amazon" class="level3 page-columns page-full" data-number="5.2.5">
+<h3 data-number="5.2.5" class="anchored" data-anchor-id="the-boiling-amazon"><span class="header-section-number">5.2.5</span> The Boiling Amazon</h3>
+
+<div class="no-row-height column-margin column-container page-columns page-full"><div class="demo-margin beside-h3 page-columns page-full">
+<div class="margin-references">
+<p>Ruzo, Andrés. 2013. <a href="https://smu.edu/news/archives/2013/andres-ruzo-natlgeomag-30oct2013"><span>“Boiling Point.”</span></a> Southern Methodist University / National Geographic.<span class="citation" data-cites="smu_ruzo" hidden=""></span></p>
+</div>
+</div></div><p>For hundreds of years there were stories of a boiling river deep in the Amazon jungle. In 2011 the Peruvian geoscientist Andrés Ruzo went looking for it, and found it: the Shanay-Timpishka, where in places the water reaches about 94 °C. It’s heated not by a volcano but by hot water rising along geological faults. It makes a good starter for a discussion of energy resources.</p>
+<div class="quarto-video ratio ratio-16x9"><iframe data-external="1" src="https://www.youtube.com/embed/k4N2SxUZwiU" title="" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen=""></iframe></div>
+<p><em>Sources:</em> <span class="citation" data-cites="smu_ruzo">(<a href="#ref-smu_ruzo" role="doc-biblioref">Ruzo 2013</a>)</span></p>
+</section>
+<section id="the-human-body-a-power-plant" class="level3 page-columns page-full" data-number="5.2.6">
+<h3 data-number="5.2.6" class="anchored" data-anchor-id="the-human-body-a-power-plant"><span class="header-section-number">5.2.6</span> The Human Body: A Power Plant</h3>
+
+<div class="no-row-height column-margin column-container page-columns page-full"><div class="demo-margin beside-h3 page-columns page-full">
+<div class="margin-references">
+<p>OpenStax College Physics. 2016. <a href="https://courses.lumenlearning.com/suny-physics/chapter/7-8-work-energy-and-power-in-humans/"><span>“Work, Energy, and Power in Humans.”</span></a><span class="citation" data-cites="openstax_human" hidden=""></span></p>
+</div>
+</div><div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="images/stories/thermal-hand.jpg" class="story-picture img-fluid figure-img"></p>
+<figcaption>A hand in visible light and in the infrared, and the warm print it leaves behind. <em>Amfeli, CC BY 4.0.</em></figcaption>
+</figure>
+</div></div>
+<p>An average person at rest gives out about 100 W, roughly the same as an old filament light bulb. A sprinter can produce well over 1000 W, but only for a few seconds. Getting students to work out their own power output (see the stair-running investigation below) is a good way to make these numbers real.</p>
+<table class="table">
+<colgroup>
+<col style="width: 50%">
+<col style="width: 50%">
+</colgroup>
+<thead>
+<tr class="header">
+<th><strong>Activity</strong></th>
+<th><strong>Energy expenditure (kJ per hour per kg of body mass)</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Talking or talking on the phone, reclining</td>
+<td>4</td>
+</tr>
+<tr class="even">
+<td>Occupation, office work in general</td>
+<td>6</td>
+</tr>
+<tr class="odd">
+<td>Studying, general, including reading and/or writing (sitting)</td>
+<td>7.5</td>
+</tr>
+<tr class="even">
+<td>Washing dishes</td>
+<td>9</td>
+</tr>
+<tr class="odd">
+<td>Shopping (non-grocery shopping, walking)</td>
+<td>9</td>
+</tr>
+<tr class="even">
+<td>Playing snooker/pool</td>
+<td>10</td>
+</tr>
+<tr class="odd">
+<td>Walking using crutches</td>
+<td>17</td>
+</tr>
+<tr class="even">
+<td>Playing drums</td>
+<td>17</td>
+</tr>
+<tr class="odd">
+<td>Table tennis, ping pong</td>
+<td>17</td>
+</tr>
+<tr class="even">
+<td>Swimming, backstroke</td>
+<td>33</td>
+</tr>
+<tr class="odd">
+<td>Football, competitive</td>
+<td>42</td>
+</tr>
+<tr class="even">
+<td>Swimming, crawl, fast</td>
+<td>46</td>
+</tr>
+</tbody>
+</table>
+<p><em>Sources:</em> <span class="citation" data-cites="openstax_human">(<a href="#ref-openstax_human" role="doc-biblioref">OpenStax College Physics 2016</a>)</span></p>
+</section>
+</section>
+<section id="practical-work-and-demos" class="level2 page-columns page-full" data-number="5.3">
+<h2 data-number="5.3" class="anchored" data-anchor-id="practical-work-and-demos"><span class="header-section-number">5.3</span> Practical work and Demos</h2>
+<section id="cars-and-carpet" class="level3 page-columns page-full" data-number="5.3.1">
+<h3 data-number="5.3.1" class="anchored" data-anchor-id="cars-and-carpet"><span class="header-section-number">5.3.1</span> Cars and carpet</h3>
+
+<div class="no-row-height column-margin column-container page-columns page-full"><div class="demo-margin beside-h3 page-columns page-full">
+<div class="equipment-box">
+<p><strong>Equipment:</strong> Traditional lab trolleys or some larger toy cars work best; Ramps; Squares of carpet/a carpeted room; Rulers.</p>
+<p>KS3 <span class="ks-dots">●●●○○</span> KS4 <span class="ks-dots">●●●○○</span> KS5 <span class="ks-dots">●●●○○</span></p>
+</div>
+<div class="margin-references">
+<p><em>Adapted from</em> Gibbs, Keith. 1999. <em>The Resourceful Physics Teacher</em>. Institute of Physics Publishing.<span class="citation" data-cites="gibbs1999" hidden=""></span></p>
+</div>
+</div></div><p>One misconception that comes up again and again is that you need to keep pushing something to keep it moving, rather than just to speed it up. It comes from everyday experience: everything around us suffers from friction. A very nice demonstration of work done against friction is to let a toy car or trolley roll down a ramp onto a strip of carpet and measure how far it goes before it stops. From the stopping distance and the energy it had, you can find the average braking force. You can find the energy either from the drop in height down the ramp, or from the speed at the bottom of the ramp, measured with a light gate.</p>
+<p>You can do similar sums with the height drop of the Cresta Run and the sledders’ speed at the bottom. In many hilly parts of the UK you’ll see escape lanes filled with deep gravel beside steep roads, to stop runaway lorries. There are some spectacular videos of these in action on YouTube.</p>
+<div class="quarto-video ratio ratio-16x9"><iframe data-external="1" src="https://www.youtube.com/embed/C0BxORWTD7s" title="" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen=""></iframe></div>
+<p>For a car of mass <span class="math inline">\(m\)</span> that rolls down a ramp of height <span class="math inline">\(h\)</span> and reaches a speed <span class="math inline">\(v\)</span> at the bottom:</p>
+<p>Kinetic energy lost as it brakes to a stop on the carpet = braking force (<span class="math inline">\(F\)</span>) × braking distance (<span class="math inline">\(d\)</span>)</p>
+<p>Gravitational potential energy lost in rolling down the ramp = <span class="math inline">\(mgh\)</span></p>
+<p>If we assume all of this becomes kinetic energy, then <span class="math inline">\(mgh = Fd\)</span>.</p>
+<p>Using the speed, and so the kinetic energy, at the bottom of the ramp instead means we don’t have to worry about friction on the ramp itself.</p>
+<p><span class="math display">\[ \text{Kinetic energy} = 1/2 mv^{2} = Fd\]</span></p>
+</section>
+<section id="crumple-zones" class="level3 page-columns page-full" data-number="5.3.2">
+<h3 data-number="5.3.2" class="anchored" data-anchor-id="crumple-zones"><span class="header-section-number">5.3.2</span> Crumple zones</h3>
+
+<div class="no-row-height column-margin column-container page-columns page-full"><div class="demo-margin beside-h3 page-columns page-full">
+<div class="equipment-box">
+<p><strong>Equipment:</strong> Traditional lab trolleys or some larger toy cars work best; Ramps; Materials for crash barriers/crumple zones; Egg.</p>
+<p>KS3 <span class="ks-dots">●●●○○</span> KS4 <span class="ks-dots">●●●○○</span> KS5 <span class="ks-dots">●●●○○</span></p>
+</div>
+<div class="margin-references">
+<p><em>Adapted from</em> Gibbs, Keith. n.d. <a href="https://www.schoolphysics.co.uk/age14-16/Mechanics/Forces%20in%20motion/experiments/Crumple%20zones.doc"><span>“Crumple Zones.”</span></a> schoolphysics.co.uk.<span class="citation" data-cites="gibbs_crumple" hidden=""></span></p>
+</div>
+</div></div><p>I like to introduce crumple zones with a little competition. Put a solid block at the bottom of a ramp and roll cars down into it. Students get, say, 20 minutes, a metre of tape and five sheets of A4 paper to reduce the impact of the car on the block. It’s fun to measure the result with an accelerometer (a phone running phyphox works well) or a force sensor. For a less precise but more fun version, challenge them to protect an egg “passenger” riding on top of the car.</p>
+<p>Either way there’s plenty of opportunity to link gravitational potential energy, kinetic energy and work done, and to bring in impulse and Newton’s second law.</p>
+<p>The speed <span class="math inline">\(v\)</span> at which the car (or a falling crumple zone) hits the block can be found from: <span class="math display">\[ v = \sqrt{2gh} \]</span></p>
+<p>where:</p>
+<ul>
+<li><span class="math inline">\(h\)</span> is the height fallen, and</li>
+<li><span class="math inline">\(g\)</span> is the gravitational field strength (9.81 N kg<span class="math inline">\(^{-1}\)</span>).</li>
+</ul>
+</section>
+<section id="are-you-more-powerful-than-yoda" class="level3 page-columns page-full" data-number="5.3.3">
+<h3 data-number="5.3.3" class="anchored" data-anchor-id="are-you-more-powerful-than-yoda"><span class="header-section-number">5.3.3</span> Are you more powerful than Yoda?</h3>
+
+<div class="no-row-height column-margin column-container page-columns page-full"><div class="demo-margin beside-h3 page-columns page-full">
+<div class="equipment-box">
+<p><strong>Equipment:</strong> Stairs; Rulers; Stopwatches.</p>
+<p>KS3 <span class="ks-dots">●●●○○</span> KS4 <span class="ks-dots">●●●○○</span> KS5 <span class="ks-dots">●●●○○</span></p>
+</div>
+<div class="margin-references">
+<p>Munroe, Randall. n.d. <a href="https://what-if.xkcd.com/3/"><span>“What If? No. 3: Yoda.”</span></a></p>
+<p>Combined with the standard experiment of timing yourself up a flight of stairs.<span class="citation" data-cites="munroe_yoda" hidden=""></span></p>
+</div>
+</div><div id="fn1"><p><sup>1</sup>&nbsp;Yes, I made it up but it’s good to allow students to avoid mass/self image issues.</p></div></div><p>The core of this investigation is a classic: measuring a student’s power as they carry their own mass up a known height. Students run up a flight of stairs of known height and time themselves. They can then use their own weight, or “the international standard physicist mass<a href="#fn1" class="footnote-ref" id="fnref1" role="doc-noteref"><sup>1</sup></a>” of 80 kg, to work out the work done and the power they developed. Carrying a rucksack full of books makes a nice extension.</p>
+<p>The second part was inspired by Randall Munroe’s wonderful xkcd <em>What If?</em> “Yoda” (<a href="https://what-if.xkcd.com/3/" class="uri">https://what-if.xkcd.com/3/</a>), which in turn was inspired by an SMBC comic about the consequences of getting Superman to turn a crank as an unlimited energy source. It’s well worth reading the original.</p>
+<p>The question is simple: how powerful is Yoda? In <em>The Empire Strikes Back</em> he lifts Luke’s X-wing out of the swamp on Dagobah, and that’s easily the biggest bit of lifting with the Force in the original films.</p>
+<p>I walk students through it as a Fermi problem:</p>
+<p>The power needed to lift something steadily is its weight times the speed it rises: <span class="math inline">\(P = mgv\)</span>. So we need a mass, a speed and a value for <span class="math inline">\(g\)</span> on Dagobah.</p>
+<p><strong>The mass.</strong> Nobody official ever said what an X-wing weighs, but it’s about 12.5 m long. Scaling down from a real fighter jet of similar shape (an F-22 is about 19 m long and has a mass of about 20 tonnes) gives roughly 5 tonnes.</p>
+<p><strong>The speed.</strong></p>
+<p>Find the scene online and time the ship coming out of the water. Munroe timed the front landing strut, which he estimated at about 1.4 m long, taking about three and a half seconds to emerge, so the ship rises at roughly 0.4 m/s. Students can measure it for themselves.</p>
+<p><strong>Gravity on Dagobah.</strong> Fan sources give it as about 0.9 of the Earth’s, so about 8.8 N kg<span class="math inline">\(^{-1}\)</span>. Putting the numbers together: <span class="math display">\[
+P = mgv \approx 5000 \times 8.8 \times 0.4 \approx 18\,\text{kW}
+\]</span> That’s about the same as eight or nine electric kettles, which is impressive for someone his size, but it’s a lot less than most students expect. Munroe went on to work out how many homes Yoda could power, which is a nice extension.</p>
+<p><strong>Safety:</strong> Only let one student at a time run up the stairs. A slope is better if you have one. Always give a clear warning about taking care and wearing sensible shoes, and if you think your class will get over-excited and someone will fall, skip it. A good alternative is to lift a mass through a measured height; keep it light enough not to cause injury, never lift above shoulder height, and warn about looking after backs.</p>
+</section>
+<section id="galileos-interrupted-pendulum" class="level3 page-columns page-full" data-number="5.3.4">
+<h3 data-number="5.3.4" class="anchored" data-anchor-id="galileos-interrupted-pendulum"><span class="header-section-number">5.3.4</span> Galileo’s interrupted pendulum</h3>
+
+<div class="no-row-height column-margin column-container page-columns page-full"><div class="demo-margin beside-h3 page-columns page-full">
+<div class="equipment-box">
+<p><strong>Equipment:</strong> Heavy bob and string; Retort stands, clamps and a rod for the peg; Horizontal reference string.</p>
+<p>KS3 <span class="ks-dots">●●●●○</span> KS4 <span class="ks-dots">●●●●○</span> KS5 <span class="ks-dots">●●●○○</span></p>
+</div>
+<div class="margin-references">
+<p>Amann, George. 2005. <em>Exploring Physics in the Classroom: An AAPT/PTRA Manual</em>. American Association of Physics Teachers.<span class="citation" data-cites="amann2005" hidden=""></span></p>
+</div>
+</div></div><p>Hang a heavy bob from a string fixed to a clamp, and set up a horizontal rod (the “peg”) a third of the way down, just to one side, so that the string catches on it as the bob swings past the bottom. Pull the bob back until its string is level with a horizontal guide string, and release it with the peg removed: it rises to the same level on the far side. Put the peg back and repeat. The string catches on the peg and the bob swings in a tighter arc, but it still rises to the same height.</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="images/interrupted-pendulum.png" class="img-fluid figure-img" style="width:60.0%" alt="A pendulum released on the left rises to the same dashed level on the right, whether it swings freely or its string catches on a peg."></p>
+<figcaption>With or without the peg, the bob rises to the same height.</figcaption>
+</figure>
+</div>
+<p><strong>Theory:</strong> Ignoring air resistance, the bob’s gravitational potential energy at release is all converted to kinetic energy at the bottom and back again, so it must reach the same height whatever path it takes. Galileo used this to argue that a ball rolling down one slope rises to the same height up another.</p>
+</section>
+<section id="the-massive-pendulum" class="level3 page-columns page-full" data-number="5.3.5">
+<h3 data-number="5.3.5" class="anchored" data-anchor-id="the-massive-pendulum"><span class="header-section-number">5.3.5</span> The massive pendulum</h3>
+
+<div class="no-row-height column-margin column-container page-columns page-full"><div class="demo-margin beside-h3 page-columns page-full">
+<div class="equipment-box">
+<p><strong>Equipment:</strong> Heavy bob (2 kg or more); Steel wire; Rigid support, ideally from the ceiling; Metre rule; Optional: light gate.</p>
+<p>KS3 <span class="ks-dots">●●●●○</span> KS4 <span class="ks-dots">●●●●○</span> KS5 <span class="ks-dots">●●●○○</span></p>
+</div>
+<div class="margin-references">
+<p><em>Adapted from</em> Nuffield Foundation. n.d. <em>Nuffield Physics: Guide to Experiments IV</em>. Experiment 63.<span class="citation" data-cites="nuffield_guideiv" hidden=""></span></p>
+</div>
+</div></div><p>Hang something really heavy, a 2 kg sphere, a large brick or a big weight, on steel wire from a rigid support, as high as you can. Pull it aside until it just touches your nose, let go without pushing, and stand perfectly still. It swings away and comes back, stopping just short of your face. Then discuss the energy changes from gravitational potential to kinetic and back again.</p>
+<p><strong>Theory:</strong> The bob can’t come back higher than it started, because it can’t end up with more energy than it had. A little is lost to air resistance on every swing, so it stops just short. For a fast group, measure the drop in height from the end of the swing to the lowest point, predict the speed at the bottom from <span class="math inline">\(mgh = \tfrac{1}{2}mv^2\)</span>, then check it with a light gate.</p>
+<p><strong>Safety:</strong> The support must be strong and rigid. Release the bob, don’t push it, and keep everyone else out of its path.</p>
+</section>
+<section id="working-against-a-band-brake" class="level3 page-columns page-full" data-number="5.3.6">
+<h3 data-number="5.3.6" class="anchored" data-anchor-id="working-against-a-band-brake"><span class="header-section-number">5.3.6</span> Working against a band brake</h3>
+
+<div class="no-row-height column-margin column-container page-columns page-full"><div class="demo-margin beside-h3 page-columns page-full">
+<div class="equipment-box">
+<p><strong>Equipment:</strong> Wheel (or exercise bike) with a belt; Two spring balances (0-200 N); Stopwatch; Metre rule.</p>
+<p>KS3 <span class="ks-dots">●●○○○</span> KS4 <span class="ks-dots">●●●●○</span> KS5 <span class="ks-dots">●●●○○</span></p>
+</div>
+<div class="margin-references">
+<p><em>Adapted from</em> Nuffield Foundation. n.d. <em>Nuffield Physics: Guide to Experiments IV</em>. Experiment 112d.<span class="citation" data-cites="nuffield_guideiv" hidden=""></span></p>
+</div>
+</div></div><p>Hang two spring balances side by side and run a webbing belt or thick string from one, over the rim of a wheel, to the other. Adjust the height so both read about half full scale. Then turn the wheel steadily by hand for at least 30 seconds: one balance reads more, the other less. Note the steady readings, count the turns and time it. An exercise bike with a friction belt does the same job.</p>
+<p><strong>Theory:</strong> The friction force on the wheel is the difference between the two balance readings, <span class="math inline">\(T_1 - T_2\)</span>. The work done against it is that force multiplied by the distance the rim moves, <span class="math inline">\((T_1 - T_2) \times 2\pi r \times\)</span> number of turns. Divide by the time for the power. All of that work becomes heat in the belt.</p>
+
+<div class="no-row-height column-margin column-container"><div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="images/band-brake.png" class="img-fluid figure-img" alt="A belt runs from one spring balance, under a turning wheel, to a second balance; the two readings differ."></p>
+<figcaption>A band brake: the friction is the difference between the two readings.</figcaption>
+</figure>
+</div></div></section>
+<section id="the-popper-that-bounces-too-high" class="level3 page-columns page-full" data-number="5.3.7">
+<h3 data-number="5.3.7" class="anchored" data-anchor-id="the-popper-that-bounces-too-high"><span class="header-section-number">5.3.7</span> The popper that bounces too high</h3>
+
+<div class="no-row-height column-margin column-container page-columns page-full"><div class="demo-margin beside-h3 page-columns page-full">
+<div class="equipment-box">
+<p><strong>Equipment:</strong> Dropper popper; Metre rule or tape on the wall; Balance; Phone to film the height (optional).</p>
+<p>KS3 <span class="ks-dots">●●●●●</span> KS4 <span class="ks-dots">●●●●●</span> KS5 <span class="ks-dots">●●●○○</span></p>
+</div>
+<div class="margin-references">
+<p>A well-known toy.</p>
+<p>Watson, James, Jr., and Nancy T. Watson. 1987. <span>“Physics Toy Chest.”</span> <em>The Physics Teacher</em> 25: 564.</p>
+<p>University of Iowa. n.d. <a href="https://instructional-resources.physics.uiowa.edu/node/9051"><span>“1M40.91: High Bounce Paradox.”</span></a> Physics Lecture Demonstrations.<span class="citation" data-cites="iowa_1m40_91_high_bounce_paradox watson1987" hidden=""></span></p>
+</div>
+</div></div><p>A dropper popper is a thick rubber dome, a bit like half a ball. Drop it as it is and it bounces about as well as you’d expect. Now turn it inside out and drop it from waist height, dome upwards. It hits the floor, snaps back into shape and goes up past your head.</p>
+<p>Stop there and ask the class where the extra energy came from. Then hand the popper round and get them to turn it inside out themselves. Their thumbs will tell them.</p>
+<p><strong>Theory:</strong> Turning the dome inside out does work, which is stored as elastic potential energy. The dome sits in that shape quite happily until the knock on the floor tips it over the edge. So the energy going up is the energy from the fall, plus what you stored, less what’s lost: <span class="math display">\[mgh_{\text{up}} = mgh_{\text{drop}} + E_{\text{elastic}} - E_{\text{lost}}.\]</span> Measure both heights and the mass, and you get a minimum value for the energy you put in.</p>
+<p><strong>Safety:</strong> It comes up fast. Don’t lean over it, and wear eye protection.</p>
+</section>
+<section id="the-jumping-spring-toy-which-way-up" class="level3 page-columns page-full" data-number="5.3.8">
+<h3 data-number="5.3.8" class="anchored" data-anchor-id="the-jumping-spring-toy-which-way-up"><span class="header-section-number">5.3.8</span> The jumping spring toy: which way up?</h3>
+
+<div class="no-row-height column-margin column-container page-columns page-full"><div class="demo-margin beside-h3 page-columns page-full">
+<div class="equipment-box">
+<p><strong>Equipment:</strong> Pop-up toy with a spring and sucker, or two weights joined by a spring; Blu Tack; Balance; Metre rule and a phone camera.</p>
+<p>KS3 <span class="ks-dots">●●○○○</span> KS4 <span class="ks-dots">●●●○○</span> KS5 <span class="ks-dots">●●●●●</span></p>
+</div>
+<div class="margin-references">
+<p>Dufresne, Robert J., William J. Gerace, and William J. Leonard. 2001. <a href="https://www.srri.umass.edu/sites/srri/files/dufresne-2001spj/index.pdf"><span>“Springbok: The Physics of Jumping.”</span></a> <em>The Physics Teacher</em> 39: 109–15.</p>
+<p><em>See also</em> <em>Projectiles from pop-up toys</em> in the Gravity chapter.<span class="citation" data-cites="dufresne2001" hidden=""></span></p>
+</div>
+</div></div><p>Take a toy with a spring between a base and a head, the sort you squash onto its sucker and wait for. Measure how high it jumps. Now add a lump of Blu Tack to it, but ask first: does it matter whether the lump goes on the head or on the base? It’s the same spring, the same squash and the same total mass.</p>
+<p>It matters a lot. Mass on the head helps, compared with the same mass on the base. If you have a toy with a weight at each end, you can simply turn it over. A <em>Physics Teacher</em> paper measured one of these at about 45 cm with the heavy end on top, and about 6.5 cm the other way up.</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="images/jumping-spring-toy.png" class="img-fluid figure-img" style="width:70.0%" alt="A toy made of a heavy block and a light block joined by a spring. With the heavy block on top it jumps high; with the heavy block underneath it hardly leaves the bench."></p>
+<figcaption>The same toy jumps far higher with its heavy end on top.</figcaption>
+</figure>
+</div>
+<p><strong>Theory:</strong> At first only the top moves, while the base sits on the bench. By the time the base is pulled off the bench, the top mass <span class="math inline">\(m_1\)</span> is moving at speed <span class="math inline">\(v\)</span> and the base <span class="math inline">\(m_2\)</span> is still at rest. The centre of mass is therefore moving at only <span class="math inline">\(\frac{m_1}{m_1+m_2}v\)</span>, and that’s what sets the height. If the spring is stiff, the fraction of the stored energy that goes into the jump is <span class="math display">\[\frac{m_1}{m_1+m_2}.\]</span> The rest goes into the two ends bouncing towards and away from each other as the toy flies.</p>
+<p><strong>Safety:</strong> Don’t lean over it while it’s waiting to go. Wear eye protection.</p>
+</section>
+<section id="how-much-energy-does-a-pull-back-car-store" class="level3 page-columns page-full" data-number="5.3.9">
+<h3 data-number="5.3.9" class="anchored" data-anchor-id="how-much-energy-does-a-pull-back-car-store"><span class="header-section-number">5.3.9</span> How much energy does a pull-back car store?</h3>
+
+<div class="no-row-height column-margin column-container page-columns page-full"><div class="demo-margin beside-h3 page-columns page-full">
+<div class="equipment-box">
+<p><strong>Equipment:</strong> Pull-back car; Newtonmeter (0-5 N); Metre rule; Balance; Phone that films in slow motion.</p>
+<p>KS3 <span class="ks-dots">●●●●○</span> KS4 <span class="ks-dots">●●●●●</span> KS5 <span class="ks-dots">●●●○○</span></p>
+</div>
+<div class="margin-references">
+<p><em>See also</em> Clark University. n.d. <a href="https://wordpress.clarku.edu/wp-content/uploads/sites/678/2021/05/Pull-Back-Car-Experiment-Sheet.pdf"><span>“Pull-Back Car Experiment.”</span></a></p>
+<p>Colorado State University. n.d. <a href="https://hogback.atmos.colostate.edu/cmmap/scienceEd/summerCourse/summerCourse14/EnergyToys.pdf"><span>“Energy Toys.”</span></a></p>
+<p>Measuring the work done with a newtonmeter takes it further.<span class="citation" data-cites="clark_university_pull_back_car_exp colorado_state_u_energy_toys" hidden=""></span></p>
+</div>
+</div></div><p>Pull the car back 5 cm, let go, and measure its top speed by filming it against a metre rule. Repeat for 10, 15 and 20 cm. Before you plot anything, ask the class to sketch the graph they expect.</p>
+<p>Then find out what you put in. Hook a newtonmeter to the back of the car and pull it slowly backwards while pressing down just enough for the wheels to grip. The force grows as the spring winds up. The area under the graph of force against distance is the work done, and you can compare it with <span class="math inline">\(\frac{1}{2}mv^2\)</span>.</p>
+<p><strong>Theory:</strong> Rolling the car backwards winds a coiled spring through a set of gears. If the spring behaves itself, the energy stored goes as the square of the distance pulled back. All of it going into motion would make the top speed proportional to the distance. It won’t be perfect: the gears and the wheels take their share, and once the spring is fully wound a clutch slips and clicks, and pulling further does nothing.</p>
+</section>
+<section id="cycling-up-a-hill" class="level3 page-columns page-full" data-number="5.3.10">
+<h3 data-number="5.3.10" class="anchored" data-anchor-id="cycling-up-a-hill"><span class="header-section-number">5.3.10</span> Cycling up a hill</h3>
+
+<div class="no-row-height column-margin column-container page-columns page-full"><div class="demo-margin beside-h3 page-columns page-full">
+<div class="equipment-box">
+<p><strong>Equipment:</strong> A bicycle; A hill; Stopwatch or phone; Map or elevation app; Bathroom scales.</p>
+<p>KS3 <span class="ks-dots">●●●●○</span> KS4 <span class="ks-dots">●●●●○</span> KS5 <span class="ks-dots">●●○○○</span></p>
+</div>
+<div class="margin-references">
+<p><em>Adapted from</em> Nuffield Foundation. n.d. <em>Nuffield Physics: Guide to Experiments IV</em>. Experiment 112e.<span class="citation" data-cites="nuffield_guideiv" hidden=""></span></p>
+</div>
+</div></div><p>A homework for students with bikes: time yourself cycling up a hill. Find the height gained from a map app or an online elevation profile. Multiply your weight (plus the bike’s, estimated) by the height, and divide by the time, to find your useful power output.</p>
+<p><strong>Theory:</strong> Useful power = <span class="math inline">\(mgh/t\)</span>. It only counts the energy you gave to your height; a lot more went into the friction and drag of the bike and warming your muscles. Students are usually surprised how small the useful power is, and how much bigger it is in a short sprint than over a long climb.</p>
+<p><strong>Safety:</strong> Choose a safe, quiet hill, and don’t race on public roads.</p>
+</section>
+<section id="practicum-tarzan" class="level3 page-columns page-full" data-number="5.3.11">
+<h3 data-number="5.3.11" class="anchored" data-anchor-id="practicum-tarzan"><span class="header-section-number">5.3.11</span> Practicum: Tarzan</h3>
+
+<div class="no-row-height column-margin column-container page-columns page-full"><div class="demo-margin beside-h3 page-columns page-full">
+<div class="equipment-box">
+<p><strong>Equipment:</strong> Ball of about 1 kg as a bob; Non-stretch string; Razor blade fixed in a clamp; Retort stands, step-ladder; Metre rule and target.</p>
+<p>KS3 <span class="ks-dots">●○○○○</span> KS4 <span class="ks-dots">●●●○○</span> KS5 <span class="ks-dots">●●●●●</span></p>
+</div>
+<div class="margin-references">
+<p>Amann, George. 2005. <em>Exploring Physics in the Classroom: An AAPT/PTRA Manual</em>. American Association of Physics Teachers. Practicum developed by Jon Barber and Hank Ryan.<span class="citation" data-cites="amann2005" hidden=""></span></p>
+</div>
+</div></div><p>This is a <em>practicum</em> (see <em>Exploratories and practicums</em> in the Scientific Enquiry chapter): the whole class must agree on one prediction, and you pick who explains it.</p>
+<p><strong>The challenge:</strong> A heavy bob swings down on a string. At the bottom of the swing the string is cut by a fixed razor blade and the bob flies off. Predict where it lands, and put a cup or target there.</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="images/tarzan-pendulum.png" class="img-fluid figure-img" style="width:55.0%" alt="A pendulum bob released from height h above its lowest point; at the bottom a razor blade cuts the string and the bob falls height y as a projectile, landing a distance 2 root hy away in a cup."></p>
+<figcaption>Tarzan: where will the bob land?</figcaption>
+</figure>
+</div>
+<p><strong>What the class may measure:</strong> The height the bob falls through during the swing, <span class="math inline">\(h\)</span>, and its height above the floor at the moment the string is cut, <span class="math inline">\(y\)</span>.</p>
+<p><strong>Theory:</strong> Energy conservation gives the speed at the bottom, <span class="math inline">\(v = \sqrt{2gh}\)</span>. The bob then falls <span class="math inline">\(y\)</span> as a horizontal projectile, taking <span class="math inline">\(t = \sqrt{2y/g}\)</span>, so it lands <span class="math inline">\(x = vt = 2\sqrt{hy}\)</span> further on. Its mass cancels out.</p>
+
+
+<div id="refs" class="references csl-bib-body hanging-indent" data-entry-spacing="0" role="list">
+<div id="ref-aps_joule" class="csl-entry" role="listitem">
+APS News. 2009. <span>“December 1840: Joule’s Abstract on Converting Mechanical Power Into Heat.”</span> American Physical Society. 2009. <a href="https://www.aps.org/apsnews/2009/12/joule-abstract-converting-mechanical-heat">https://www.aps.org/apsnews/2009/12/joule-abstract-converting-mechanical-heat</a>.
+</div>
+<div id="ref-fhsc_joule" class="csl-entry" role="listitem">
+Family History Society of Cheshire. 2024. <span>“Brooklands Cemetery: Grave of James Prescott Joule.”</span> 2024. <a href="https://www.fhsc.org.uk/sale-images/brooklands-cemetery-old-part.html">https://www.fhsc.org.uk/sale-images/brooklands-cemetery-old-part.html</a>.
+</div>
+<div id="ref-founders_watt" class="csl-entry" role="listitem">
+Founders Online. 1780. <span>“Benjamin Franklin to James Woodmason, 25 July 1780 (Editorial Note on Watt’s Copying Press).”</span> National Archives. 1780. <a href="https://founders.archives.gov/documents/Franklin/01-33-02-0085">https://founders.archives.gov/documents/Franklin/01-33-02-0085</a>.
+</div>
+<div id="ref-openstax_human" class="csl-entry" role="listitem">
+OpenStax College Physics. 2016. <span>“Work, Energy, and Power in Humans.”</span> 2016. <a href="https://courses.lumenlearning.com/suny-physics/chapter/7-8-work-energy-and-power-in-humans/">https://courses.lumenlearning.com/suny-physics/chapter/7-8-work-energy-and-power-in-humans/</a>.
+</div>
+<div id="ref-smu_ruzo" class="csl-entry" role="listitem">
+Ruzo, Andrés. 2013. <span>“Boiling Point.”</span> Southern Methodist University / National Geographic. 2013. <a href="https://smu.edu/news/archives/2013/andres-ruzo-natlgeomag-30oct2013">https://smu.edu/news/archives/2013/andres-ruzo-natlgeomag-30oct2013</a>.
+</div>
+<div id="ref-monticello_press" class="csl-entry" role="listitem">
+Thomas Jefferson Foundation. 2024. <span>“Copying Press.”</span> 2024. <a href="https://www.monticello.org/encyclopedia/copying-press">https://www.monticello.org/encyclopedia/copying-press</a>.
+</div>
+<div id="ref-vitruvius_morgan" class="csl-entry" role="listitem">
+Vitruvius. 1914. <span>“The Ten Books on Architecture (Trans. M. H. Morgan), Book I, Chapter 6.”</span> Harvard University Press / Project Gutenberg. 1914. <a href="https://www.gutenberg.org/ebooks/20239">https://www.gutenberg.org/ebooks/20239</a>.
+</div>
+</div>
+</section>
+</section>
+
+
+</main> <!-- /main -->
+<script>
+// Margin notes, captions and small diagrams are placed beside the text they belong to.
+// Where two would overlap, this moves the lower one down until there is room.
+(function () {
+  function settle() {
+    // One margin column can hold several things for the same entry (equipment, references, a
+    // picture), so each is moved on its own.
+    var items = [];
+    document.querySelectorAll("main .column-margin").forEach(function (c) {
+      if (c.parentElement.closest(".column-margin")) return;
+      var kids = Array.prototype.slice.call(c.children);
+      items = items.concat(kids.length ? kids : [c]);
+    });
+    document.querySelectorAll("main .margin-caption, main aside").forEach(function (e) {
+      if (!e.closest(".column-margin")) items.push(e);
+    });
+    items = items.filter(function (e, i) { return items.indexOf(e) === i; });
+    items.forEach(function (e) { e.style.position = ""; e.style.top = ""; });
+    if (window.innerWidth < 992) return;
+    var boxes = items.map(function (e) {
+      var r = e.getBoundingClientRect(), pad = parseFloat(getComputedStyle(e).paddingTop) || 0;
+      return { e: e, top: r.top + window.scrollY + pad, height: Math.max(r.height, e.scrollHeight) - pad };
+    }).filter(function (b) { return b.height > 0; });
+    boxes.sort(function (a, b) { return a.top - b.top; });
+    var floor = -Infinity;
+    boxes.forEach(function (b) {
+      var shift = Math.max(0, floor - b.top);
+      if (shift > 1) { b.e.style.position = "relative"; b.e.style.top = shift + "px"; }
+      floor = b.top + shift + b.height + 10;
+    });
+  }
+  var wait;
+  function soon() { clearTimeout(wait); wait = setTimeout(settle, 100); }
+  window.addEventListener("load", settle);
+  window.addEventListener("resize", soon);
+  // pictures load as you scroll, and push things down when they arrive
+  document.addEventListener("load", function (e) { if (e.target.tagName === "IMG") soon(); }, true);
+  if (document.fonts && document.fonts.ready) document.fonts.ready.then(soon);
+})();
+</script>
+<script id="quarto-html-after-body" type="application/javascript">
+window.document.addEventListener("DOMContentLoaded", function (event) {
+  const toggleBodyColorMode = (bsSheetEl) => {
+    const mode = bsSheetEl.getAttribute("data-mode");
+    const bodyEl = window.document.querySelector("body");
+    if (mode === "dark") {
+      bodyEl.classList.add("quarto-dark");
+      bodyEl.classList.remove("quarto-light");
+    } else {
+      bodyEl.classList.add("quarto-light");
+      bodyEl.classList.remove("quarto-dark");
+    }
+  }
+  const toggleBodyColorPrimary = () => {
+    const bsSheetEl = window.document.querySelector("link#quarto-bootstrap");
+    if (bsSheetEl) {
+      toggleBodyColorMode(bsSheetEl);
+    }
+  }
+  toggleBodyColorPrimary();  
+  const disableStylesheet = (stylesheets) => {
+    for (let i=0; i < stylesheets.length; i++) {
+      const stylesheet = stylesheets[i];
+      stylesheet.rel = 'prefetch';
+    }
+  }
+  const enableStylesheet = (stylesheets) => {
+    for (let i=0; i < stylesheets.length; i++) {
+      const stylesheet = stylesheets[i];
+      stylesheet.rel = 'stylesheet';
+    }
+  }
+  const manageTransitions = (selector, allowTransitions) => {
+    const els = window.document.querySelectorAll(selector);
+    for (let i=0; i < els.length; i++) {
+      const el = els[i];
+      if (allowTransitions) {
+        el.classList.remove('notransition');
+      } else {
+        el.classList.add('notransition');
+      }
+    }
+  }
+  const toggleGiscusIfUsed = (isAlternate, darkModeDefault) => {
+    const baseTheme = document.querySelector('#giscus-base-theme')?.value ?? 'light';
+    const alternateTheme = document.querySelector('#giscus-alt-theme')?.value ?? 'dark';
+    let newTheme = '';
+    if(darkModeDefault) {
+      newTheme = isAlternate ? baseTheme : alternateTheme;
+    } else {
+      newTheme = isAlternate ? alternateTheme : baseTheme;
+    }
+    const changeGiscusTheme = () => {
+      // From: https://github.com/giscus/giscus/issues/336
+      const sendMessage = (message) => {
+        const iframe = document.querySelector('iframe.giscus-frame');
+        if (!iframe) return;
+        iframe.contentWindow.postMessage({ giscus: message }, 'https://giscus.app');
+      }
+      sendMessage({
+        setConfig: {
+          theme: newTheme
+        }
+      });
+    }
+    const isGiscussLoaded = window.document.querySelector('iframe.giscus-frame') !== null;
+    if (isGiscussLoaded) {
+      changeGiscusTheme();
+    }
+  }
+  const toggleColorMode = (alternate) => {
+    // Switch the stylesheets
+    const alternateStylesheets = window.document.querySelectorAll('link.quarto-color-scheme.quarto-color-alternate');
+    manageTransitions('#quarto-margin-sidebar .nav-link', false);
+    if (alternate) {
+      enableStylesheet(alternateStylesheets);
+      for (const sheetNode of alternateStylesheets) {
+        if (sheetNode.id === "quarto-bootstrap") {
+          toggleBodyColorMode(sheetNode);
+        }
+      }
+    } else {
+      disableStylesheet(alternateStylesheets);
+      toggleBodyColorPrimary();
+    }
+    manageTransitions('#quarto-margin-sidebar .nav-link', true);
+    // Switch the toggles
+    const toggles = window.document.querySelectorAll('.quarto-color-scheme-toggle');
+    for (let i=0; i < toggles.length; i++) {
+      const toggle = toggles[i];
+      if (toggle) {
+        if (alternate) {
+          toggle.classList.add("alternate");     
+        } else {
+          toggle.classList.remove("alternate");
+        }
+      }
+    }
+    // Hack to workaround the fact that safari doesn't
+    // properly recolor the scrollbar when toggling (#1455)
+    if (navigator.userAgent.indexOf('Safari') > 0 && navigator.userAgent.indexOf('Chrome') == -1) {
+      manageTransitions("body", false);
+      window.scrollTo(0, 1);
+      setTimeout(() => {
+        window.scrollTo(0, 0);
+        manageTransitions("body", true);
+      }, 40);  
+    }
+  }
+  const isFileUrl = () => { 
+    return window.location.protocol === 'file:';
+  }
+  const hasAlternateSentinel = () => {  
+    let styleSentinel = getColorSchemeSentinel();
+    if (styleSentinel !== null) {
+      return styleSentinel === "alternate";
+    } else {
+      return false;
+    }
+  }
+  const setStyleSentinel = (alternate) => {
+    const value = alternate ? "alternate" : "default";
+    if (!isFileUrl()) {
+      window.localStorage.setItem("quarto-color-scheme", value);
+    } else {
+      localAlternateSentinel = value;
+    }
+  }
+  const getColorSchemeSentinel = () => {
+    if (!isFileUrl()) {
+      const storageValue = window.localStorage.getItem("quarto-color-scheme");
+      return storageValue != null ? storageValue : localAlternateSentinel;
+    } else {
+      return localAlternateSentinel;
+    }
+  }
+  const darkModeDefault = false;
+  let localAlternateSentinel = darkModeDefault ? 'alternate' : 'default';
+  // Dark / light mode switch
+  window.quartoToggleColorScheme = () => {
+    // Read the current dark / light value 
+    let toAlternate = !hasAlternateSentinel();
+    toggleColorMode(toAlternate);
+    setStyleSentinel(toAlternate);
+    toggleGiscusIfUsed(toAlternate, darkModeDefault);
+  };
+  // Ensure there is a toggle, if there isn't float one in the top right
+  if (window.document.querySelector('.quarto-color-scheme-toggle') === null) {
+    const a = window.document.createElement('a');
+    a.classList.add('top-right');
+    a.classList.add('quarto-color-scheme-toggle');
+    a.href = "";
+    a.onclick = function() { try { window.quartoToggleColorScheme(); } catch {} return false; };
+    const i = window.document.createElement("i");
+    i.classList.add('bi');
+    a.appendChild(i);
+    window.document.body.appendChild(a);
+  }
+  // Switch to dark mode if need be
+  if (hasAlternateSentinel()) {
+    toggleColorMode(true);
+  } else {
+    toggleColorMode(false);
+  }
+  const icon = "";
+  const anchorJS = new window.AnchorJS();
+  anchorJS.options = {
+    placement: 'right',
+    icon: icon
+  };
+  anchorJS.add('.anchored');
+  const isCodeAnnotation = (el) => {
+    for (const clz of el.classList) {
+      if (clz.startsWith('code-annotation-')) {                     
+        return true;
+      }
+    }
+    return false;
+  }
+  const onCopySuccess = function(e) {
+    // button target
+    const button = e.trigger;
+    // don't keep focus
+    button.blur();
+    // flash "checked"
+    button.classList.add('code-copy-button-checked');
+    var currentTitle = button.getAttribute("title");
+    button.setAttribute("title", "Copied!");
+    let tooltip;
+    if (window.bootstrap) {
+      button.setAttribute("data-bs-toggle", "tooltip");
+      button.setAttribute("data-bs-placement", "left");
+      button.setAttribute("data-bs-title", "Copied!");
+      tooltip = new bootstrap.Tooltip(button, 
+        { trigger: "manual", 
+          customClass: "code-copy-button-tooltip",
+          offset: [0, -8]});
+      tooltip.show();    
+    }
+    setTimeout(function() {
+      if (tooltip) {
+        tooltip.hide();
+        button.removeAttribute("data-bs-title");
+        button.removeAttribute("data-bs-toggle");
+        button.removeAttribute("data-bs-placement");
+      }
+      button.setAttribute("title", currentTitle);
+      button.classList.remove('code-copy-button-checked');
+    }, 1000);
+    // clear code selection
+    e.clearSelection();
+  }
+  const getTextToCopy = function(trigger) {
+      const codeEl = trigger.previousElementSibling.cloneNode(true);
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+  }
+  const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+    text: getTextToCopy
+  });
+  clipboard.on('success', onCopySuccess);
+  if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+    const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+      text: getTextToCopy,
+      container: window.document.getElementById('quarto-embedded-source-code-modal')
+    });
+    clipboardModal.on('success', onCopySuccess);
+  }
+    var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+    var mailtoRegex = new RegExp(/^mailto:/);
+      var filterRegex = new RegExp("^(?:http:|https:)\/\/(?:www\.)?jrowing\.com\/");
+    var isInternal = (href) => {
+        return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+    }
+    // Inspect non-navigation links and adorn them if external
+ 	var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+    for (var i=0; i<links.length; i++) {
+      const link = links[i];
+      if (!isInternal(link.href)) {
+        // undo the damage that might have been done by quarto-nav.js in the case of
+        // links that we want to consider external
+        if (link.dataset.originalHref !== undefined) {
+          link.href = link.dataset.originalHref;
+        }
+          // target, if specified
+          link.setAttribute("target", "_blank");
+          if (link.getAttribute("rel") === null) {
+            link.setAttribute("rel", "noopener");
+          }
+      }
+    }
+  function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+    const config = {
+      allowHTML: true,
+      maxWidth: 500,
+      delay: 100,
+      arrow: false,
+      appendTo: function(el) {
+          return el.parentElement;
+      },
+      interactive: true,
+      interactiveBorder: 10,
+      theme: 'quarto',
+      placement: 'bottom-start',
+    };
+    if (contentFn) {
+      config.content = contentFn;
+    }
+    if (onTriggerFn) {
+      config.onTrigger = onTriggerFn;
+    }
+    if (onUntriggerFn) {
+      config.onUntrigger = onUntriggerFn;
+    }
+    window.tippy(el, config); 
+  }
+  const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+  for (var i=0; i<noterefs.length; i++) {
+    const ref = noterefs[i];
+    tippyHover(ref, function() {
+      // use id or data attribute instead here
+      let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+      try { href = new URL(href).hash; } catch {}
+      const id = href.replace(/^#\/?/, "");
+      const note = window.document.getElementById(id);
+      if (note) {
+        return note.innerHTML;
+      } else {
+        return "";
+      }
+    });
+  }
+  const xrefs = window.document.querySelectorAll('a.quarto-xref');
+  const processXRef = (id, note) => {
+    // Strip column container classes
+    const stripColumnClz = (el) => {
+      el.classList.remove("page-full", "page-columns");
+      if (el.children) {
+        for (const child of el.children) {
+          stripColumnClz(child);
+        }
+      }
+    }
+    stripColumnClz(note)
+    if (id === null || id.startsWith('sec-')) {
+      // Special case sections, only their first couple elements
+      const container = document.createElement("div");
+      if (note.children && note.children.length > 2) {
+        container.appendChild(note.children[0].cloneNode(true));
+        for (let i = 1; i < note.children.length; i++) {
+          const child = note.children[i];
+          if (child.tagName === "P" && child.innerText === "") {
+            continue;
+          } else {
+            container.appendChild(child.cloneNode(true));
+            break;
+          }
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(container);
+        }
+        return container.innerHTML
+      } else {
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        return note.innerHTML;
+      }
+    } else {
+      // Remove any anchor links if they are present
+      const anchorLink = note.querySelector('a.anchorjs-link');
+      if (anchorLink) {
+        anchorLink.remove();
+      }
+      if (window.Quarto?.typesetMath) {
+        window.Quarto.typesetMath(note);
+      }
+      if (note.classList.contains("callout")) {
+        return note.outerHTML;
+      } else {
+        return note.innerHTML;
+      }
+    }
+  }
+  for (var i=0; i<xrefs.length; i++) {
+    const xref = xrefs[i];
+    tippyHover(xref, undefined, function(instance) {
+      instance.disable();
+      let url = xref.getAttribute('href');
+      let hash = undefined; 
+      if (url.startsWith('#')) {
+        hash = url;
+      } else {
+        try { hash = new URL(url).hash; } catch {}
+      }
+      if (hash) {
+        const id = hash.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note !== null) {
+          try {
+            const html = processXRef(id, note.cloneNode(true));
+            instance.setContent(html);
+          } finally {
+            instance.enable();
+            instance.show();
+          }
+        } else {
+          // See if we can fetch this
+          fetch(url.split('#')[0])
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.getElementById(id);
+            if (note !== null) {
+              const html = processXRef(id, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      } else {
+        // See if we can fetch a full url (with no hash to target)
+        // This is a special case and we should probably do some content thinning / targeting
+        fetch(url)
+        .then(res => res.text())
+        .then(html => {
+          const parser = new DOMParser();
+          const htmlDoc = parser.parseFromString(html, "text/html");
+          const note = htmlDoc.querySelector('main.content');
+          if (note !== null) {
+            // This should only happen for chapter cross references
+            // (since there is no id in the URL)
+            // remove the first header
+            if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+              note.children[0].remove();
+            }
+            const html = processXRef(null, note);
+            instance.setContent(html);
+          } 
+        }).finally(() => {
+          instance.enable();
+          instance.show();
+        });
+      }
+    }, function(instance) {
+    });
+  }
+      let selectedAnnoteEl;
+      const selectorForAnnotation = ( cell, annotation) => {
+        let cellAttr = 'data-code-cell="' + cell + '"';
+        let lineAttr = 'data-code-annotation="' +  annotation + '"';
+        const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+        return selector;
+      }
+      const selectCodeLines = (annoteEl) => {
+        const doc = window.document;
+        const targetCell = annoteEl.getAttribute("data-target-cell");
+        const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+        const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+        const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+        const lineIds = lines.map((line) => {
+          return targetCell + "-" + line;
+        })
+        let top = null;
+        let height = null;
+        let parent = null;
+        if (lineIds.length > 0) {
+            //compute the position of the single el (top and bottom and make a div)
+            const el = window.document.getElementById(lineIds[0]);
+            top = el.offsetTop;
+            height = el.offsetHeight;
+            parent = el.parentElement.parentElement;
+          if (lineIds.length > 1) {
+            const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+            const bottom = lastEl.offsetTop + lastEl.offsetHeight;
+            height = bottom - top;
+          }
+          if (top !== null && height !== null && parent !== null) {
+            // cook up a div (if necessary) and position it 
+            let div = window.document.getElementById("code-annotation-line-highlight");
+            if (div === null) {
+              div = window.document.createElement("div");
+              div.setAttribute("id", "code-annotation-line-highlight");
+              div.style.position = 'absolute';
+              parent.appendChild(div);
+            }
+            div.style.top = top - 2 + "px";
+            div.style.height = height + 4 + "px";
+            div.style.left = 0;
+            let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+            if (gutterDiv === null) {
+              gutterDiv = window.document.createElement("div");
+              gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+              gutterDiv.style.position = 'absolute';
+              const codeCell = window.document.getElementById(targetCell);
+              const gutter = codeCell.querySelector('.code-annotation-gutter');
+              gutter.appendChild(gutterDiv);
+            }
+            gutterDiv.style.top = top - 2 + "px";
+            gutterDiv.style.height = height + 4 + "px";
+          }
+          selectedAnnoteEl = annoteEl;
+        }
+      };
+      const unselectCodeLines = () => {
+        const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+        elementsIds.forEach((elId) => {
+          const div = window.document.getElementById(elId);
+          if (div) {
+            div.remove();
+          }
+        });
+        selectedAnnoteEl = undefined;
+      };
+        // Handle positioning of the toggle
+    window.addEventListener(
+      "resize",
+      throttle(() => {
+        elRect = undefined;
+        if (selectedAnnoteEl) {
+          selectCodeLines(selectedAnnoteEl);
+        }
+      }, 10)
+    );
+    function throttle(fn, ms) {
+    let throttle = false;
+    let timer;
+      return (...args) => {
+        if(!throttle) { // first call gets through
+            fn.apply(this, args);
+            throttle = true;
+        } else { // all the others get throttled
+            if(timer) clearTimeout(timer); // cancel #2
+            timer = setTimeout(() => {
+              fn.apply(this, args);
+              timer = throttle = false;
+            }, ms);
+        }
+      };
+    }
+      // Attach click handler to the DT
+      const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+      for (const annoteDlNode of annoteDls) {
+        annoteDlNode.addEventListener('click', (event) => {
+          const clickedEl = event.target;
+          if (clickedEl !== selectedAnnoteEl) {
+            unselectCodeLines();
+            const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+            if (activeEl) {
+              activeEl.classList.remove('code-annotation-active');
+            }
+            selectCodeLines(clickedEl);
+            clickedEl.classList.add('code-annotation-active');
+          } else {
+            // Unselect the line
+            unselectCodeLines();
+            clickedEl.classList.remove('code-annotation-active');
+          }
+        });
+      }
+  const findCites = (el) => {
+    const parentEl = el.parentElement;
+    if (parentEl) {
+      const cites = parentEl.dataset.cites;
+      if (cites) {
+        return {
+          el,
+          cites: cites.split(' ')
+        };
+      } else {
+        return findCites(el.parentElement)
+      }
+    } else {
+      return undefined;
+    }
+  };
+  var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+  for (var i=0; i<bibliorefs.length; i++) {
+    const ref = bibliorefs[i];
+    const citeInfo = findCites(ref);
+    if (citeInfo) {
+      tippyHover(citeInfo.el, function() {
+        var popup = window.document.createElement('div');
+        citeInfo.cites.forEach(function(cite) {
+          var citeDiv = window.document.createElement('div');
+          citeDiv.classList.add('hanging-indent');
+          citeDiv.classList.add('csl-entry');
+          var biblioDiv = window.document.getElementById('ref-' + cite);
+          if (biblioDiv) {
+            citeDiv.innerHTML = biblioDiv.innerHTML;
+          }
+          popup.appendChild(citeDiv);
+        });
+        return popup.innerHTML;
+      });
+    }
+  }
+});
+</script>
+<nav class="page-navigation">
+  <div class="nav-page nav-page-previous">
+      <a href="./BasicPhysics.html" class="pagination-link" aria-label="Basic Physics">
+        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text"><span class="chapter-number">4</span>&nbsp; <span class="chapter-title">Basic Physics</span></span>
+      </a>          
+  </div>
+  <div class="nav-page nav-page-next">
+      <a href="./ForcesNewton.html" class="pagination-link" aria-label="Forces and Newton's Laws">
+        <span class="nav-page-text"><span class="chapter-number">6</span>&nbsp; <span class="chapter-title">Forces and Newton’s Laws</span></span> <i class="bi bi-arrow-right-short"></i>
+      </a>
+  </div>
+</nav>
+</div> <!-- /content -->
+<footer class="footer">
+  <div class="nav-footer">
+    <div class="nav-footer-left">
+<p>© 2026 Joe Rowing · <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</a> · <a href="https://www.jrowing.com/">jrowing.com</a></p>
+</div>   
+    <div class="nav-footer-center">
+      &nbsp;
+    <div class="toc-actions d-sm-block d-md-none"><ul><li><a href="https://github.com/jrowing/PhysicsTeachingSourcebook/edit/main/WorkEnergyPower.qmd" class="toc-action"><i class="bi bi-github"></i>Edit this page</a></li><li><a href="https://github.com/jrowing/PhysicsTeachingSourcebook/issues/new" class="toc-action"><i class="bi empty"></i>Report an issue</a></li></ul></div></div>
+    <div class="nav-footer-right">
+      <ul class="footer-items list-unstyled">
+    <li class="nav-item compact">
+    <a class="nav-link" href="https://github.com/jrowing">
+      <i class="bi bi-github" role="img">
+</i> 
+    </a>
+  </li>  
+    <li class="nav-item compact">
+    <a class="nav-link" href="https://bsky.app/profile/jrowing.com">
+      <i class="bi bi-megaphone" role="img">
+</i> 
+    </a>
+  </li>  
+    <li class="nav-item compact">
+    <a class="nav-link" href="https://www.jrowing.com">
+      <i class="bi bi-file-earmark" role="img">
+</i> 
+    </a>
+  </li>  
+</ul>
+    </div>
+  </div>
+</footer>
+
+
+
+
+<script src="site_libs/quarto-html/zenscroll-min.js"></script>
+</body></html>

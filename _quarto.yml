@@ -146,7 +146,7 @@ format:
     code-copy: true
     reference-location: margin
     citation-location: document   # the margin references are made by filters/tufte-margin.lua
-    cap-location: margin
+    cap-location: bottom        # captions sit directly under their pictures (the PDF keeps them in the margin)
     grid:
       sidebar-width: 270px
       body-width: 700px
