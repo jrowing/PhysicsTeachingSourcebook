@@ -435,16 +435,18 @@ KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star
 
 ### Slowing gravity down, as Galileo did
 
-Falling objects move too fast to time by hand, so Galileo slowed the motion down by rolling balls down a gentle slope, "diluting" gravity. His inclined plane is in the Museo Galileo in Florence.
+Do this one from the original instructions. In *Two New Sciences* (1638), Galileo describes a wooden beam about 12 cubits long, some 5 or 6 metres, with a straight groove cut along the edge. He polished the groove, lined it with smooth parchment and rolled a hard bronze ball down it. To time the ball he let a thin stream of water run from a large vessel into a cup, and weighed the water.
 
-**(a) On the bench.** Roll a marble down a long, shallow ramp (plastic electrical trunking on a strip of wood makes an excellent track) and time it over measured distances. Students can repeat Galileo's discovery that the distance is proportional to the time squared. For accurate values of $g$, use a glider on a tilted air track instead: there's no rolling to complicate things.
+Give students the same brief and the same tools: a grooved plank or some plastic trunking, a ball, and a bottle of water with a small hole or a tap. Raise one end of the track a little. Time the full length, then a quarter of it. The quarter takes half as long. Galileo went on to a half, two-thirds and three-quarters, and says he repeated it a full hundred times. The distances always went as the squares of the times.
 
-**(b) Across the lab.** For a bigger version, stretch a wire diagonally across the room from high on one wall to low on the other, and let a small cup hung from a pulley wheel run down it. The times are long enough to measure easily.
+The water clock works better than anyone expects, because the mass of water is proportional to the time as long as the level in the bottle hardly drops. Let half the class use it while the other half use stopwatches, and compare the scatter.
+
+His real argument was about falling. Tilt the slope more and the rule still holds, so he reasoned that it should hold for a vertical drop, which was too fast for him to time.
 
 **Theory:** on a frictionless slope at angle $\theta$ the acceleration is $g\sin\theta$, so $s = \tfrac{1}{2}g\sin\theta\,t^2$. A solid ball rolling without slipping accelerates at only $\tfrac{5}{7}g\sin\theta$, because some energy goes into spinning it. For such small slopes, find $\sin\theta$ from the measured height and length of the track rather than with a protractor.
 
 
-**Adapted from:** [@gibbs1999].
+**Adapted from:** [@galileo1638, Third Day].
 
 ::::::: {.callout-note collapse="true"}
 ## Practical Info:
@@ -453,17 +455,13 @@ Falling objects move too fast to time by hand, so Galileo slowed the motion down
 ::: {.column width="45%"}
 **Equipment**
 
--   Wooden ramp and track or plastic tube
-
--   Marble
-
--   Stop
-
--   Ruler
-
--   Wire
-
--   Cup and pulley wheel
+-   Grooved plank or plastic trunking, 2 m or longer
+-   Steel ball or marble
+-   Blocks to raise one end
+-   Large bottle with a tap or small hole
+-   Cup and balance
+-   Stopwatch
+-   Tape measure
 
 :::
 
@@ -591,10 +589,13 @@ KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star
 
 ### Why does a stream of water get thinner?
 
-Turn on a tap gently so a smooth stream falls into the sink, and look at its shape: it narrows as it falls. Ask why. The water speeds up as it falls, but the same volume of water has to pass every level each second (none disappears on the way down), so where it's moving faster the stream must be thinner. It's a good, everyday example of the continuity equation: flow rate = cross-sectional area × speed.
+Let a smooth, thin stream of liquid run straight down from a round hole or a gently opened tap, and project its shadow on a screen, or photograph it against a ruler. The stream tapers all the way down until, at some point, it breaks up into drops.
 
+The tapering comes mainly from the falling. The same volume passes every level each second, and the lower down it is, the faster it's going, so the stream has to be narrower: $A_1v_1 = A_2v_2$. Close to the hole, surface tension helps to pull it in too. Cooking oil makes an even better show than water.
 
-**Adapted from:** [@gibbs1999].
+The photograph gives you a proper test. Measure the diameter at several heights. If the water leaves the tap at 0.5 m/s, then 20 cm lower it's doing $\sqrt{0.5^2 + 2 \times 9.8 \times 0.2} \approx 2$ m/s. Four times the speed means a quarter of the area, so the stream there should be half as wide.
+
+**Adapted from:** [@sutton1938, demonstration M-254].
 
 ::::::: {.callout-note collapse="true"}
 ## Practical Info:
@@ -603,7 +604,11 @@ Turn on a tap gently so a smooth stream falls into the sink, and look at its sha
 ::: {.column width="45%"}
 **Equipment**
 
--   Water tap
+-   Tap, or a bottle with a round hole in the base
+-   Water and cooking oil
+-   Tray to catch it
+-   Lamp and screen, or a phone camera
+-   Ruler
 
 :::
 
@@ -748,11 +753,15 @@ A wire at angle $\theta$ to the vertical has length $2R\cos\theta$, and a bead s
 
 **Adapted from:** [@sutton1938, demonstration M-88].
 
-### Falling through the Earth
+### Would you get stuck in a tunnel through the Earth?
 
-A related puzzle: if you dug a straight frictionless tunnel through the Earth between any two places, an object dropped in would reach the other end in about 42 minutes, whatever the length of the tunnel. (It's an idealised situation, of course, ignoring friction, air and the fact that the Earth's density isn't uniform.) It would make a wonderfully quick transport system. It's simple harmonic motion, and students often find it hard to accept that the acceleration is zero at the middle of the trip.
+Dig a straight tunnel from London to New York and step in. With no friction and a uniform Earth, you'd slide down to the middle, 600 km below the surface, and coast up the other side in 42 minutes without using any fuel. Every straight tunnel takes the same time, whether it goes through the centre or not, because the pull along the tunnel is proportional to your distance from its midpoint. It's simple harmonic motion.
 
-**Adapted from:** [@gibbs1999].
+Now put the friction back, which is what most versions of this puzzle leave out. Inside a uniform Earth gravity is proportional to the distance from the centre. Split it into two parts: one along the tunnel, which shrinks to nothing at the midpoint, and one pressing you against the wall, which turns out to be the same all the way along. So the friction is constant.
+
+That gives a simple rule for setting off at all. You only start to slide if the coefficient of friction is less than the tangent of half the angle between the two cities, as seen from the centre of the Earth. For London to New York that angle is about 50°, so anything rougher than $\mu \approx 0.47$ and you stay at the door. For two cities a quarter of the way round the world from each other, the limit is 1. With any friction at all, you stop short of the far end, and the longer the tunnel, the better your chances of getting going. A strong class can work out where you finally come to rest.
+
+**Adapted from:** [@alghanim2025].
 
 ### Guinea and feather tube
 

@@ -3,6 +3,6 @@
 \input{stickstyle.tex}
 \begin{document}
 \begin{tikzpicture}
-\draw[ln,fill=ptgrey!50] (0,0) circle (0.14); \foreach \a in {0,90,180,270}{\begin{scope}[rotate=\a] \draw[line width=2.2pt,draw=orange!80!black] (0.14,0) -- (1.6,0) .. controls (1.9,0) .. (1.9,-0.55); \draw[motion,line width=1pt] (1.9,-0.75) -- (1.9,-1.45); \node[s,text=ptred] at (2.1,-0.25) {\(+\)}; \end{scope}} \draw[force] (35:2.75) arc[start angle=35,end angle=65,radius=2.75]; \node[s,anchor=west] at (2.6,-1.1) {charged air streams\\off the points \ldots}; \node[s,anchor=west] at (2.4,2.3) {\ldots\ and the arms are\\pushed the other way}; \node[s] at (0,-2.75) {seen from above};
+\draw[ln,fill=ptgrey!50] (0,0) circle (0.14); \foreach \a in {18,90,162,234,306}{\begin{scope}[rotate=\a] \draw[line width=2.2pt,draw=orange!80!black] (0.14,0) -- (1.6,0) .. controls (1.9,0) .. (1.9,-0.55); \draw[motion,line width=1pt] (1.9,-0.75) -- (1.9,-1.45); \node[s,text=ptred] at (2.1,-0.25) {\(+\)}; \end{scope}} \draw[force] (35:2.75) arc[start angle=35,end angle=65,radius=2.75]; \node[s,anchor=west] at (2.6,-1.1) {charged air streams\\off the points \ldots}; \node[s,anchor=west] at (2.4,2.3) {\ldots\ and the arms are\\pushed the other way}; \node[s] at (0,-3.0) {seen from above};
 \end{tikzpicture}
 \end{document}

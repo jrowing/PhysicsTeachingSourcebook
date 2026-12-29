@@ -317,10 +317,15 @@ KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star
 
 ### How much charge do you carry?
 
-Ask a student to stand on an insulating mat, shuffle their feet for a few seconds, and then touch the input terminal of a coulombmeter (or a charge-measuring d.c. amplifier). Record the charge. Repeat in different shoes, on a different floor covering, or after walking across a carpet. The readings vary enormously, which is a good discussion of what affects charging by friction (materials, humidity, contact area).
+Stand a student on a good insulator, such as a thick slab of polystyrene or an upturned plastic storage box, and stroke their back a few times with a woollen cloth or a piece of fur. Then ask them to touch the input of a coulombmeter. You've just measured the charge on a person.
 
+Put the number into $Q = CV$. A person has a capacitance of something like 100 pF, so a charge of only 0.5 μC means a potential of about 5000 V. It sounds deadly and isn't, because there's so little charge. Work out the energy, $\tfrac{1}{2}QV$, and you get about a millijoule. That's still plenty for a spark that you can hear, see and feel. Ask the student to hold a key tightly and bring its tip up to an earthed metal object: the spark jumps from the key, and they hardly feel it.
 
-**Adapted from:** [@gibbs1999].
+Then investigate. Does twice as many strokes mean twice the charge? What about a nylon shirt instead of a cotton one? Try it on a dry day and a damp one. In Seychelles you may need an air-conditioned room before anything happens at all.
+
+**Safety:** volunteers only, and nobody with a pacemaker or another electronic implant. Keep it well away from flammable vapours, computers and Van de Graaff generators.
+
+**Adapted from:** [@sutton1938, demonstration E-16].
 
 ::::::: {.callout-note collapse="true"}
 ## Practical Info:
@@ -329,9 +334,11 @@ Ask a student to stand on an insulating mat, shuffle their feet for a few second
 ::: {.column width="45%"}
 **Equipment**
 
--   Pico coulomb meter
-
--   Suitable output meter
+-   Thick polystyrene slab or strong plastic box to stand on
+-   Woollen cloth or fur
+-   Coulombmeter (nanocoulomb to microcoulomb range)
+-   Metal key
+-   Earthed metal object
 
 :::
 
@@ -1018,7 +1025,7 @@ KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star
 
 (a) Show that charge leaks away from a sharp point with a candle flame: hold it near a pin on the dome and the "electric wind" from the point blows the flame away.
 
-![The windmill turns away from its points.](images/electric-windmill.png){fig-align="center" width="73%" fig-alt="A windmill with four bent, pointed arms seen from above. Air streams off each point, and the arms turn the opposite way."}
+![The windmill turns away from its points.](images/electric-windmill.png){fig-align="center" width="73%" fig-alt="A windmill with five bent, pointed arms seen from above. Air streams off each point, and the arms turn the opposite way."}
 
 (b) The electric windmill shows the same thing: mount it on the dome or on a stand (on a polythene tile, to stop leakage), and the charge streaming off the points pushes it round.
 

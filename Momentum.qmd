@@ -558,12 +558,15 @@ KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}}
 
 ### Who felt the bigger force?
 
-Ask two volunteers to stand facing each other. One holds up a flat palm and keeps it still; the other gives it a light slap. Ask the slapper and the slapped which of them felt the bigger force. They usually disagree, and the one who was slapped is sure it was them.
+Make a pair of force meters that work without touching. Cut two identical strips of flexible plastic, fix each one upright by its lower end, and stick a small neodymium magnet near the top of each, so that the two magnets repel. Bring them together and both strips bend away. The more a strip bends, the bigger the force on it.
 
-Newton's third law says the forces were equal and opposite, for exactly as long as the hands were in contact. What differs is how each person experienced it: the slapper's arm was moving and chose the moment; the other hand was taken by surprise. Then ask what happens if you punch a brick wall. The wall pushes back on your knuckles with the same force your knuckles put on the wall, which is why it hurts you rather than the wall.
+Now ask for predictions before each try. Hold one still and push the other towards it: which will bend more? Double up the magnet on one side only: which bends more now? Lots of students say the one being pushed, or the one with the weaker magnet. Every time, the two strips bend by the same amount, in opposite directions.
 
+Because nothing touches, you can hold the pose while everyone looks, sketch the angles or take a photo and measure them. Then try a strip of a stiffer plastic on one side. It bends less, though the force is the same. That's the moment to talk about why a small car comes off worse than a lorry. The forces are equal; what they do to each object isn't.
 
-**Adapted from:** [@gibbs1999].
+**Safety:** keep loose magnets away from young children, phones, bank cards and anyone with a pacemaker.
+
+**Adapted from:** [@scomparin2018].
 
 ::::::: {.callout-note collapse="true"}
 ## Practical Info:
@@ -572,7 +575,12 @@ Newton's third law says the forces were equal and opposite, for exactly as long 
 ::: {.column width="45%"}
 **Equipment**
 
--   Two students and their hands. Joking aside, keep this to a light tap and make it clear it's about the physics, not who can smack hardest
+-   Two identical flexible plastic strips, and one stiffer one
+-   Small neodymium disc magnets
+-   Tape
+-   Two clamps or blocks to hold the strips upright
+-   Protractor or phone camera
+
 :::
 
 ::: {.column width="10%"}
@@ -729,33 +737,19 @@ KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star
 ::::::
 :::::::
 
-### Helicopters
+### Weighing the air with a toy helicopter
 
-This is a calculation rather than a demo, but a very good one for A-level students. A hovering helicopter has to push a column of air downwards. Every second it gives a mass of air some downward momentum, and the rate at which it does that is the upward force on the rotors.
+A hovering helicopter holds itself up by throwing air downwards. If you know its mass, the size of its rotor and how fast the air is moving, you can work out how dense the air must be.
 
-The mass of air pushed down each second is $\rho A v$, and each kilogram of it gains a speed $v$, so
+Weigh a small toy helicopter or a light drone. Measure the diameter of the rotor and find the area it sweeps. Hover it well above the bench and hold a small anemometer in the downdraught to get the air speed.
 
-$$
-F = \rho A v^2 = mg
-$$ where:
+In a simple model, air drawn from rest ends up moving down at speed $v$, and passes through the rotor at half that speed. So the mass of air each second is $\tfrac{1}{2}\rho A v$, each kilogram gains momentum $v$, and in a hover the force is equal to the weight: $$mg = \tfrac{1}{2}\rho A v^2.$$
 
--   $\rho$ is the density of air (about 1.2 kg/m³)
+Try it on a 35 g toy with a rotor 18 cm across. The area is 0.025 m², so with $\rho = 1.2$ kg/m³ the model predicts a downdraught of nearly 5 m/s. Your answer for the density may well be out by a third. The interesting part is saying why: where in the draught did you measure, how uneven is it, and is the air swirling as well as falling?
 
--   $A$ is the area swept out by the rotors
+**Safety:** keep fingers, hair and faces away from the rotor, and wear eye protection.
 
--   $v$ is the downward speed of the air
-
--   $m$ is the mass of the helicopter
-
-Using the figures for a Lynx helicopter (mass 4500 kg, rotor diameter 12.8 m, so $A \approx 129$ m²):
-
-$$
-v = \sqrt{\frac{mg}{\rho A}} = \sqrt{\frac{4500 \times 9.81}{1.2 \times 129}} \approx 17 \text{ m/s}
-$$
-
-That's around 2.6 tonnes of air every second, heading downwards at about 60 km/h, which anyone who has stood near a landing helicopter will believe. The same approach works for fire hoses, moving walkways and the jet of water from a boat's propeller.
-
-**Adapted from:** [@gibbs1999].
+**Idea from:** [@ellison2011].
 
 ### A pendulum knocks a ball off the bench
 
@@ -809,12 +803,15 @@ KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star
 
 ### Why cars are designed to crumple
 
-Crash-test organisations publish plenty of slow-motion footage, and a minute of it does more than a page of explanation. Ask students to watch what crumples and what doesn't. The front of the car folds up progressively; the passenger cell keeps its shape. The car has to lose the same momentum whatever happens, so the crumple zone's job is to make that happen over a longer time (and distance), which lowers the force on the people inside.
+An empty drinks can makes an excellent crumple zone. Tape one to the front of a dynamics trolley so that it will hit end-on, and let the trolley run down a ramp into a brick. Repeat from the same height with no can. Tape a phone to the trolley to record the acceleration, or film the crash in slow motion.
 
-Then set an egg-drop challenge: groups design a crumple zone from a limited kit of paper, straws and tape to protect a raw egg dropped from a fixed height. The winning designs nearly always stop the egg over the longest distance. See Barényi's story above for the engineer who first patented the idea.
+The change in momentum is almost the same both times. With the can, though, the stop is spread over a few centimetres instead of a millimetre or two, so it lasts longer and the peak force is far smaller. Pass the crushed can round. The energy that went into folding the metal is energy that didn't go into the passenger.
 
+Then get students to predict. The work done crushing the can is roughly force × crushed length, so if the trolley starts twice as high up, how much shorter should the can end up? What happens with two cans in line, or with a can that's already been crushed once? (That one is a good argument for not buying a repaired car.)
 
-**Adapted from:** [@gibbs1999].
+See Barényi's story above for the engineer who first patented the idea.
+
+**Idea from:** [@zollman1975].
 
 ::::::: {.callout-note collapse="true"}
 ## Practical Info:
@@ -823,11 +820,13 @@ Then set an egg-drop challenge: groups design a crumple zone from a limited kit 
 ::: {.column width="45%"}
 **Equipment**
 
--   Slow-motion crash-test footage
+-   Dynamics trolley and ramp
+-   Empty aluminium drinks cans
+-   Brick or other solid stop
+-   Tape
+-   Ruler
+-   Phone (acceleration app or slow-motion video)
 
-optional:
-
--   Eggs, straws, paper and tape for an egg-drop challenge
 :::
 
 ::: {.column width="10%"}

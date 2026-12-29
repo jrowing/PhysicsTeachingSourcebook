@@ -1045,10 +1045,13 @@ KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star
 
 #### Hearing the Doppler shift as beats
 
-Connect two small loudspeakers to two signal generators set to almost the same frequency, so you hear slow beats. Put one speaker on a dynamics trolley (or an air-track glider) and push it along. While it moves, the beat frequency changes, faster or slower depending on the direction, because the moving speaker's frequency is Doppler-shifted. This is the principle of a police speed gun, done with sound.
+Strike two tuning forks that are very slightly out of tune with each other and hold them still. You hear slow, steady beats. Now walk one of the forks towards the class. The beats change speed. You'd never notice such a tiny shift in pitch on its own, but the beats give it away.
 
+To measure it, use two phones as tone generators. Set one to 2000 Hz and leave it on the bench near the microphone. Set the other to 2002 Hz and tape it to a trolley, then record the sound as the trolley rolls. At rest there are 2 beats a second. When the trolley comes towards you at speed $v$, its note goes up by $\Delta f \approx fv/c$. A speed of 0.5 m/s raises it by about 3 Hz, so you now get about 5 beats a second.
 
-**Adapted from:** [@gibbs1999].
+Work backwards from the beats to find the speed of the trolley, then check it against a video of the motion. The Hungarian group who published this got the speed to within 1 cm/s. Ask what would happen if the *lower* note were the one on the trolley: the beats would slow down, stop, and speed up again as it went faster. A radar speed gun does much the same thing with microwaves.
+
+**Adapted from:** [@bihari2025].
 
 ::::::: {.callout-note collapse="true"}
 ## Practical Info:
@@ -1057,13 +1060,11 @@ Connect two small loudspeakers to two signal generators set to almost the same f
 ::: {.column width="45%"}
 **Equipment**
 
--   Two small loudspeakers
-
--   Dynamics trolley or Linear air track
-
--   Leads
-
--   Two signal generators
+-   Two tuning forks, slightly out of tune (put a blob of Blu Tack on one)
+-   Two phones with a tone generator app
+-   Third phone or a microphone to record
+-   Dynamics trolley and track
+-   Metre ruler
 
 :::
 
@@ -1281,12 +1282,15 @@ KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star
 
 ##### Driving a spring and mass at resonance
 
-Hang a vibration generator upside down from a clamp, drive it from a signal generator, and suspend a spring with a mass beneath it. Slowly change the frequency: at one particular frequency the mass suddenly oscillates with a large amplitude. That's its resonant frequency; change the mass and it moves. Compare it with the natural frequency calculated from $T = 2\pi\sqrt{m/k} = 2\pi\sqrt{e/g}$, where $e$ is the extension of the spring when the mass hangs still.
+Stick a small neodymium magnet to the bottom of a mass on a spring, and stand a coil of a few hundred turns just below it. Feed the coil from a signal generator at around 1 Hz. The coil pulls and pushes the magnet in turn, and nothing touches the mass at all, so there's no thread or lever to get in the way.
 
-Alternatively, hang the spring and mass from a fixed stand and connect the bottom of the mass by a thread over a pulley to a vibration generator on the bench.
+Find the natural frequency first, by pulling the mass down, letting go and timing twenty swings. Use $T = 2\pi\sqrt{m/k}$ to check it. Then set the generator well below that and work upwards in small steps. Wait each time for the motion to settle, and film it against a ruler with a phone to get the amplitude.
 
+Far from the natural frequency, the mass barely stirs. Close to it, the amplitude builds and builds over many cycles. Plot amplitude against driving frequency and you have a resonance curve. Then hang a card disc under the mass to add some air damping, and do it again: the peak is lower and broader.
 
-**Adapted from:** [@gibbs1999].
+The coil's timing is worth watching too. Run its voltage to an oscilloscope or an LED, and compare it with the mass: well below resonance they move together, and well above it they're opposite.
+
+**Adapted from:** [@erol2018].
 
 ::::::: {.callout-note collapse="true"}
 ## Practical Info:
@@ -1295,19 +1299,14 @@ Alternatively, hang the spring and mass from a fixed stand and connect the botto
 ::: {.column width="45%"}
 **Equipment**
 
--   Pulley
-
--   Vibration generator
-
--   Signal generator
-
--   Thread
-
--   Helical spring
-
--   Slotted masses and hanger
-
--   Retort stand and clamps
+-   Helical spring, mass hanger and slotted masses
+-   Small neodymium disc magnet
+-   Coil of a few hundred turns
+-   Signal generator (with power output)
+-   Clamp stand
+-   Ruler
+-   Phone to film with
+-   Card disc
 
 :::
 
@@ -1794,10 +1793,17 @@ KS5: {{< fa star >}}
 
 ##### Listening under water
 
-To show that sound travels through water, seal a small loudspeaker inside a glass funnel with cling film stretched over the mouth, and put a microphone inside a sealed plastic bag. Lower both into a tank of water and listen through the microphone's amplifier. Check that every connection is fully insulated and keep mains equipment well away from the water.
+Your phone will work under water if you seal it in a waterproof pouch, and its microphone still hears perfectly well. That turns a swimming pool into a sound lab.
 
+Start with the speed of sound. Hold two bagged phones under water a few metres apart, both running an acoustic stopwatch, which starts on one sharp sound and stops at the next. Tap two stones together beside phone A, then beside phone B. Each phone hears the taps in the same order, but one gap is shorter than the other. If the phones are a distance $d$ apart, the two readings differ by $2d/c$. Over 5 m that's about 7 ms in water, compared with 29 ms in air.
 
-**Adapted from:** [@gibbs1999].
+Now do some ranging. Make a sharp click close to one phone while it records, and look at the recording afterwards. After the click comes a fainter copy, the echo from the wall. Time the gap and work out how far away the wall is. Dolphins, submarines and fish-finders all do this.
+
+It isn't a tidy experiment. Pools are noisy, pumps hum, and echoes come from every side. Get students to put a sensible uncertainty on their answer, and take plenty of readings.
+
+**Safety:** follow the pool's own rules and have a lifeguard there. No mains equipment near the water. Test each pouch with tissue paper inside before you trust it with a phone.
+
+**Adapted from:** [@monteiro2020].
 
 ::::::: {.callout-note collapse="true"}
 ## Practical Info:
@@ -1806,13 +1812,11 @@ To show that sound travels through water, seal a small loudspeaker inside a glas
 ::: {.column width="45%"}
 **Equipment**
 
--   Small speaker in a glass funnel
-
--   Thin plastic membrane
-
--   Tank of water
-
--   Microphone in plastic bag
+-   Two phones with an acoustic stopwatch and a sound recorder
+-   Waterproof pouches
+-   Two stones or metal rods to tap together
+-   Tape measure
+-   Swimming pool, or a long tank
 
 :::
 
@@ -2547,18 +2551,23 @@ KS5: {{< fa star >}}
 
 ##### Musical notes
 
-The frequencies of musical notes are in precise ratios, and it's those ratios that make combinations of notes sound pleasant. Going up an octave doubles the frequency. Starting from one note, you can build up the whole scale. The notes shown are part of the equally tempered scale, in which each semitone is a factor of $2^{1/12}$ higher than the one before.
+Play two notes together and the ear hears one combined sound that repeats. A note of 440 Hz with one of 660 Hz (three to two, a perfect fifth) makes a waveform that repeats 220 times a second. Record it with a phone or an oscilloscope and measure it: students can predict the repeat rate from the two frequencies, and then find it on the trace. The simpler the ratio, the sooner the pattern repeats, and the smoother it sounds.
 
-(The frequencies on the keys are based on A = 440 Hz.)
+So why not tune everything in simple ratios? Because it can't be done for every key at once. Twelve perfect fifths should bring you back to the note you started on, seven octaves up, but $(3/2)^{12}$ is 129.7 and $2^7$ is 128. Every tuning system is a way of hiding that gap.
 
-**Adapted from:** [@gibbs1999].
+Modern keyboards share it out evenly. Each semitone multiplies the frequency by $2^{1/12}$, so the fifth above A comes out at 659.3 Hz rather than 660 Hz. That's nearly perfect. The major third isn't: 554.4 Hz, when the simple 5:4 ratio gives 550 Hz. Use two tone generators to play 440 Hz with each in turn. The pure third is still and calm; the keyboard's third has a fast shimmer, from overtones that nearly match and beat together.
+
+**Adapted from:** [@lopresto2003]; [@durfee2015].
 
 ##### How precisely can you locate a sound?
 
-Tape two corrugated plastic tubes (or lengths of garden hose) together end to end to make one long tube. A blindfolded listener holds the two free ends to their ears, while a partner taps or scratches the tube a few centimetres to one side of the middle. The listener can usually say which side, even though the extra distance to the farther ear is only about 3 cm, so the sound arrives about 0.0001 s later. Your brain uses that tiny time difference to locate sounds.
+Make a dummy head and find out what your ears are telling your brain. Use a polystyrene wig stand, or a football, and fix a small microphone where each ear would be. Connect them to the left and right channels of a sound recorder or a two-channel oscilloscope. Clap once from the left, once from in front and once from the right.
 
+Put the two traces one above the other and there are two clues to be seen. The nearer ear hears the clap *louder*, because the head casts a sound shadow. It also hears it *earlier*. Ears are about 20 cm apart, so the delay is never more than about 0.6 ms, and from straight ahead it's zero. Students can work out the direction of a hidden clap from the traces alone.
 
-**Adapted from:** [@gibbs1999].
+Then test the real thing. Blindfold a volunteer, click two pens together at different places round them, and ask them to point. They're very good from side to side, and quite poor at telling front from back. Ask why: for a sound directly in front or directly behind, both clues vanish. Tilting your head helps, which is just what dogs and owls do.
+
+**Adapted from:** [@silva2019]. **See also:** [@sutton1938, demonstration S-152].
 
 ::::::: {.callout-note collapse="true"}
 ## Practical Info:
@@ -2567,9 +2576,11 @@ Tape two corrugated plastic tubes (or lengths of garden hose) together end to en
 ::: {.column width="45%"}
 **Equipment**
 
--   Two plastic ridged whirling tubes
-
--   Tape
+-   Polystyrene head or a football
+-   Two small microphones
+-   Stereo recorder, computer or two-channel oscilloscope
+-   Blindfold
+-   Two pens to click
 
 :::
 
@@ -2593,21 +2604,13 @@ KS5: {{< fa star >}}
 
 ###### Sound travelling through different materials
 
-How well does sound travel through different materials, and which ones would make good soundproofing?
+Hold a wooden or metal rod to one ear and the end of a rubber tube of the same length to the other. Ask a partner to touch the stem of a tuning fork to the far end of each in turn. The rod brings you the note clearly. The rubber swallows it.
 
-The hard part isn't making the sound (a radio will do) but measuring how much gets through. A sound level meter is ideal, and phone apps (phyphox has one) work well.
+To let the whole class hear, fix the stem of a fork in a small block of wood. Strike it, and stand the block on the bench. The bench top sings out. Now put something between them: a wooden rod, a solid rubber block, a beaker of water, a bath sponge, a wad of cotton wool, a piece of balsa. Rank them by ear first.
 
-Or record the sound with a microphone and compare the recordings.
+That leads on to a proper investigation, because stopping sound is a job people get paid to do. Seal a buzzer in a box, cover the open side with one material at a time, and measure what comes out with a sound level meter or a phone app at a fixed distance. Keep the thickness the same to compare materials, then keep the material and vary the thickness. Ask students to look for what the good ones have in common. Heavy, floppy sheets block sound; soft, open ones soak it up; and the smallest gap spoils the lot.
 
-(a) Put a battery radio in a cardboard box lined with thick polystyrene, with one side open, and cover the open side with different materials. Either let students judge which absorbs the most sound or measure it.
-
-(b) Put your ear against a table while someone else taps it: you hear the sound through the table. Try different tables (the stainless steel ones in the school kitchen?). Link it to soundproofing buildings with foam or fibreglass.
-
-(c) Seal a battery radio in a box and put it under water: you can still hear it, because the sound travels through the water. Talk about whales and dolphins calling to each other underwater.
-
-(d) Wrap up a phone and listen to its ringtone with different kinds and numbers of layers of wrapping.
-
-**Adapted from:** [@gibbs1999].
+**Adapted from:** [@sutton1938, demonstration S-88]. **See also:** [@hernandez2011].
 
 ###### How long does your classroom ring?
 

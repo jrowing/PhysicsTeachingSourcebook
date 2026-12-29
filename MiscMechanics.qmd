@@ -224,12 +224,17 @@ The reason is scaling again. Air resistance depends on surface area, but weight 
 
 ## Practical work and Demos
 
-#### A rod twisting on two threads
+#### A swing that never tilts
 
-Hang a metal rod horizontally on two vertical threads, one near each end. Twist it a little about a vertical axis through its centre and let go: it oscillates back and forth in a horizontal plane. It's a satisfying A-level investigation because there are two lengths to vary: how long the threads are, and how far apart they are. Students can find the relationship between each and the period, and then try to justify it.
+Hang a rod from two threads of equal length, tied so that the threads are parallel. Pull it sideways along its own length and let go. It swings to and fro like a playground swing seen from the side, but the rod stays level the whole time. Every point on it moves along the same arc.
 
+That makes the timing simple. As the rod never turns, it behaves like a point mass on one thread: for small swings $T = 2\pi\sqrt{L/g}$, where $L$ is the length of the threads. The length and mass of the rod don't come into it, nor does its centre of mass. With threads 1.00 m long, the period is 2.01 s, and it gives a good value for $g$.
 
-**Adapted from:** [@gibbs1999].
+It's also a good home for a phone. Tape one to the middle of the rod, record the acceleration, and you can follow the motion without the phone twisting about as it would on a single string. Then go beyond small angles. Released from 60°, the period should be about 7% longer than the formula says.
+
+Now ask what changes if you twist the rod about its centre instead, and time that too.
+
+**Adapted from:** [@hinrichsen2016].
 
 ::::::: {.callout-note collapse="true"}
 ## Practical Info:
@@ -238,15 +243,12 @@ Hang a metal rod horizontally on two vertical threads, one near each end. Twist 
 ::: {.column width="45%"}
 **Equipment**
 
--   Two retort stands
-
--   Thread
-
--   Metal rod
-
--   Stop clock
-
--   Ruler
+-   Rod or strip of wood
+-   Two equal lengths of strong thread
+-   Rigid support for both threads
+-   Stopwatch
+-   Metre ruler
+-   Phone with an acceleration app, and tape (optional)
 
 :::
 
@@ -316,10 +318,15 @@ KS5: {{< fa star >}}
 
 #### How much energy is in a blown-up balloon?
 
-Set this as an estimation problem. Students can attack it in three independent ways: (1) from the pressure inside the balloon and its volume, (2) by fixing the balloon to an air-track glider as a jet and measuring the kinetic energy it gives the glider, and (3) by measuring the work done blowing it up with a pump and a force meter. The answers won't agree perfectly, which leads to good questions: how much energy is in the stretched rubber, and how much in the compressed gas? When a balloon bursts, where does the energy go?
+You can get a surprisingly long way with a balloon and a tape measure. Blow it up one ordinary breath at a time, pinching the neck and measuring round the widest part after each. Turn each circumference into a radius and then a volume, treating the balloon as a sphere, and plot volume against number of breaths. If every breath holds the same amount of air, the points lie on a straight line. The gradient is the volume of a breath.
 
+For the energy you also need the pressure. Connect the neck to a U-tube of water and read the difference in levels: each centimetre is 98 Pa. Students are usually amazed at how small it is. They also notice that the first breath is the hardest, and that the pressure falls once the balloon has begun to swell. The work done stretching the rubber is the area under a graph of excess pressure against volume. A few kilopascals over a few litres comes to something like 10 J.
 
-**Adapted from:** [@gibbs1999].
+Then let them argue. Where does that energy go when the balloon bursts? And is it more or less than you'd need to lift an apple by a metre?
+
+**Safety:** check for latex allergies before you start, wear eye protection near the bursting point, and give everyone their own balloon.
+
+**Adapted from:** [@bartholomew2023].
 
 ::::::: {.callout-note collapse="true"}
 ## Practical Info:
@@ -328,9 +335,10 @@ Set this as an estimation problem. Students can attack it in three independent w
 ::: {.column width="45%"}
 **Equipment**
 
--   Balloons
-
--   Linear air track etc
+-   Balloons (one each)
+-   Tape measure or string and ruler
+-   U-tube of coloured water and rubber tubing
+-   Eye protection
 
 :::
 
@@ -673,13 +681,15 @@ KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star
 ::::::
 :::::::
 
-#### Three coins
+#### Two coins and a right angle
 
-Three coins on a table show the same thing as a Newton's cradle. Put two coins touching and hold the nearer one down with your finger. Flick the third coin into the one you're holding down: the third coin stops and the far coin shoots off.
+Put a coin on a smooth table and flick an identical one into it off-centre. They fly apart. Film it from directly above, step through the video and mark where each coin was. The angle between the two paths comes out close to 90°, however hard you hit it, as long as it isn't dead centre. Snooker players rely on the same thing.
 
-A larger version uses croquet balls. Put two balls together, put your foot on one of them and hit it with the mallet: the other ball shoots off.
+It drops out of two conservation laws. For equal masses, momentum says the velocity vectors make a triangle, $\vec{u} = \vec{v}_1 + \vec{v}_2$. If no kinetic energy is lost, $u^2 = v_1^2 + v_2^2$. That's Pythagoras, so the triangle has a right angle in it.
 
-**Adapted from:** [@gibbs1999].
+Look carefully, though, and real coins come out at a bit less than 90°, and both are spinning afterwards. The edges rub as they touch. In a glancing hit they slide past each other; in a fuller one they grip for a moment. Mark a line on each coin with a felt pen to see the rotation. Then try a 1p into a 2p, and ask why the right angle has gone.
+
+**Adapted from:** [@cross2022coins].
 
 #### A balancing challenge with cocktail sticks
 

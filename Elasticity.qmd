@@ -308,17 +308,19 @@ A thin glass fibre can be bent into a circle, but a glass block shatters if you 
 
 ### Energy stored in a rubber band
 
-Cut a large rubber band to make a single long strip (it gives a bigger extension per mass) and hang it from a clamp. Add masses one at a time, recording the extension after each, then take them off one at a time and record again. Stretched well, the band doesn't come back to quite the same length on the way down.
+Rubber is trickier than a steel spring, because the answer depends on when you look. Hang a mass from a long strip cut from a thick rubber band and read the extension at once. Read it again after one minute, and after five. It's still creeping.
 
-**Adapted from:** [@gibbs1999].
+So agree on a rule before collecting any data: wait the same time, say 30 s, after adding each mass. Load the band one mass at a time, then unload it in the same steps, reading the extension each time. Different groups can choose different waiting times, or start with bands of different lengths cut from the same strip, and then compare graphs. Longer strips stretch more for the same load, so plot the extension divided by the original length to compare them fairly.
+
+**Idea from:** [@triana2012].
 
 #### Extension
 
-Plot the loading and unloading curves on the same axes. The unloading curve sits below the loading curve, and the area between them (the hysteresis loop) is energy that went into the band and came out as heat rather than as work. Students can check this the qualitative way, by stretching and relaxing a band repeatedly against their lips: it warms up.
+Put the two sets of readings on one graph. On the way down, the band is longer at every load than it was on the way up, so the two curves enclose a loop. The area under the loading curve is the work you did on the band. The area under the unloading curve is the work it gave back. What's left inside the loop has warmed the rubber.
 
-For a numerical follow-up, use the area under the unloading curve to predict the speed of a paper pellet fired from the band, then compare it with a prediction from the area under the loading curve. To check either, fire a small light ball vertically from the band stretched by a known amount and measure how high it gets; discuss what air resistance does to the comparison.
+Count squares or use a spreadsheet to find what fraction of the energy came back. Then compare the groups. Did a longer wait change the size of the loop? Did a longer band? You can feel the lost energy: hold a wide band against your lip, stretch it and let it back a dozen times quickly, and it's noticeably warm.
 
-**Safety:** a long stretched band that snaps can injure an eye. Everyone wears eye protection.
+**Safety:** a stretched strip can snap. Everyone wears eye protection, and feet stay out from under the masses.
 
 **Theory:** energy stored on loading = area under the loading curve; energy returned = area under the unloading curve; energy lost per cycle = the area of the loop between them.
 
@@ -339,7 +341,7 @@ For a numerical follow-up, use the area under the unloading curve to predict the
 :::
 
 
-**Adapted from:** [@gibbs1999].
+**Idea from:** [@triana2012].
 
 ::::::: {.callout-note collapse="true"}
 ## Practical Info:

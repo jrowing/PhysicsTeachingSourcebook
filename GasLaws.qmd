@@ -343,12 +343,13 @@ KS5: {{< fa star >}}
 
 ### Popcorn: a gas under pressure
 
-Each popcorn kernel is a little sealed pressure vessel: a hard shell with a trace of water inside. Cover the bottom of a tall beaker with cooking oil, add a single layer of kernels, put a saucer on top and heat it gently over a Bunsen so the class can watch through the glass. As each kernel heats, its water turns to steam and the pressure builds until the shell splits and the starch inside puffs up into foam.
+Popcorn pops because it's damp inside. A good kernel is only about one-seventh water by mass, but that's plenty. Heat the kernel and the water can't get out through the hard hull, so the pressure climbs. At around 180 °C, steam in contact with water is at roughly ten times atmospheric pressure. The hull gives way, the water flashes into vapour, and the soft hot starch froths up and sets.
 
-**Safety:** nothing made in the lab should be eaten. In a food technology room with proper cooking equipment, the popcorn can be.
+So test the claim that it's the water that matters. Weigh a batch of kernels, pop them under a lid in a little oil of known mass, let them cool and weigh them again: the missing mass is the steam. Then try a batch that has been dried for several hours in a low oven, and a batch where each hull has been nicked with a knife. Count how many pop in each. Students can plan this themselves once somebody has asked, "What if it had no water in it?"
 
+**Safety:** hot oil spits and can catch fire, so use very little, heat gently, keep the lid on and wear eye protection. Nothing made in a lab should be eaten.
 
-**Adapted from:** [@gibbs1999].
+**Idea from:** [@cobb2004].
 
 ::::::: {.callout-note collapse="true"}
 ## Practical Info:
@@ -357,21 +358,12 @@ Each popcorn kernel is a little sealed pressure vessel: a hard shell with a trac
 ::: {.column width="45%"}
 **Equipment**
 
--   Popcorn (uncooked)
-
--   Tall 1 litre beaker
-
--   Saucer to cover the beaker
-
+-   Popping corn: fresh, oven-dried and nicked
+-   Balance reading to 0.01 g
+-   Beaker or pan with a lid
 -   Cooking oil
-
--   Bunsen
-
--   Tripod
-
--   Gauze
-
--   Heat-resistant mat
+-   Hotplate or Bunsen, tripod and gauze
+-   Eye protection
 
 :::
 
@@ -514,12 +506,13 @@ KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star
 
 ### The coin that taps on a bottle
 
-Chill an empty glass bottle in the fridge. Take it out, wet a coin and lay it over the mouth of the bottle to seal it, and then leave it alone and listen. Every so often the coin lifts with a little click and drops back.
+Stand an empty glass bottle in the freezer for an hour. Bring it out, wet the rim, and cover the mouth with a coin. Within seconds the coin starts to twitch. One edge lifts, there's a click as it falls back, and a little later it does it again.
 
-The cold air inside slowly warms up, and since its volume is fixed, its pressure rises. When the pressure is enough to lift the coin, a puff of air escapes, the coin drops, and the cycle starts again. For faster results, stand a room-temperature bottle with its coin in a bowl of hot water.
+A coin takes very little lifting. A 5 g coin over an opening of 2.5 cm² needs an extra pressure of only 200 Pa, about 0.2% of atmospheric pressure. (The film of water holds it down a bit harder than that.) With the volume fixed, a rise of less than a degree is enough. Air leaks out, the pressure drops back, and the air inside has to warm a little more before the next click.
 
+That gives students something to count. Log the time of every click with a phone and plot the gaps between them: they get longer as the bottle nears room temperature. A group of physicists in China studied exactly this and found two things that make the coin dance more often: a bigger temperature difference to begin with, and a bottle with more side area for its volume. A tall thin bottle against a fat one is a good pair to compare.
 
-**Adapted from:** [@gibbs1999].
+**Adapted from:** [@liu2020coin].
 
 ::::::: {.callout-note collapse="true"}
 ## Practical Info:
@@ -528,11 +521,11 @@ The cold air inside slowly warms up, and since its volume is fixed, its pressure
 ::: {.column width="45%"}
 **Equipment**
 
--   Wine bottle
-
--   Coin
-
--   Fridge, freezer or a bowl of hot water
+-   Two or more glass bottles of different shapes
+-   Coins big enough to cover the mouth
+-   Freezer
+-   Phone or stopwatch to log the clicks
+-   Thermometer
 
 :::
 

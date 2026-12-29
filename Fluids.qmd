@@ -958,14 +958,17 @@ KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star
 ::::::
 :::::::
 
-### Seeing the flow round a falling ball
+### Two ways for a ball to fall
 
-Fill a tall measuring cylinder with glycerol and gently float a thin layer of ink (a few millimetres) on top. Drop a ball bearing in through the ink. It carries a coat of ink down with it, and leaves a trail that shows how the glycerol flows around the ball as it falls slowly and steadily. Different-sized ball bearings give different trails and terminal speeds.
+Fill one tall measuring cylinder with glycerol and another with water. Drop a small steel ball into each. In the glycerol it sinks slowly, straight down the middle. In the water it's much faster, and it doesn't go straight: it wobbles, drifts across and often clips the side before it gets to the bottom.
 
-The ink can be carefully pipetted off afterwards, so the glycerol can be reused.
+The path shows you the flow. In the glycerol, the liquid parts smoothly round the ball and closes up again behind it. In the water, the flow breaks away and leaves swirling eddies that shove the ball about. Slow, thick and small makes for smooth flow; fast, thin and big makes for turbulence. Repeat with a range of ball sizes, and with syrup and cooking oil, and see where the change comes.
 
+You can see the same thing happen in air. In a dark room, use a small bright lamp to throw the shadow of a hot metal ball on a chain on to a white wall. Move the ball slowly and the shadows of the warm air stream smoothly past it. Drop it quickly and there's a trail of whirls behind it.
 
-**Adapted from:** [@gibbs1999].
+**Safety:** heat the ball only as much as you need, handle it by the chain, and wipe up spilt glycerol at once, because it's slippery.
+
+**Adapted from:** [@sutton1938, demonstration M-311].
 
 ::::::: {.callout-note collapse="true"}
 ## Practical Info:
@@ -974,15 +977,12 @@ The ink can be carefully pipetted off afterwards, so the glycerol can be reused.
 ::: {.column width="45%"}
 **Equipment**
 
--   Tall measuring jar
-
+-   Two tall measuring cylinders
 -   Glycerol
-
--   Ink
-
--   Pipette
-
--   Ball bearing
+-   Water, cooking oil and syrup
+-   Steel balls of several sizes
+-   Magnet to get them back
+-   Metal ball on a chain, small bright lamp and white screen (optional)
 
 :::
 
@@ -1742,14 +1742,15 @@ KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star
 
 **Idea from:** Donald Simanek. **See also:** the [@pennsylvania_falling_coffee_filter, (which uses a motion sensor on the floor to plot the velocity as it levels off)].
 
-### A paper ring glider
+### The flying cylinder
 
-Cut a right-angled isosceles triangle from a sheet of paper. Fold the long edge over twice, about 3 mm each time, to make a stiff, heavy leading edge. Curl the triangle round into a ring, tucking one point into the other, so it looks something like a bishop's mitre, and turn up the tail slightly. Hold it near the tail and push it gently forwards: it glides for many metres.
+Tell the class you're going to throw a paper tube across the room, and that it will glide. Take a sheet of A4 and fold a strip about 1.5 cm wide along one long edge. Fold it over again and again until about a third of the sheet is wrapped up in a stiff, heavy band. Curl the sheet into a tube with the band on the inside at one end, tuck the ends into each other and tape them.
 
-It makes a good open investigation. Students can change the paper, the number of folds, the size of the ring or the angle of the tail and measure how far it flies, and older students can think about where the centre of mass is and why the heavy leading edge matters. (Keith Gibbs credits this idea to Ian.)
+Hold it from behind with the heavy end forwards, and throw it as you would throw a small rugby ball, with a flick of the fingers to make it spin. It sails off, straight and flat, for ten metres or so. An unfolded tube thrown the same way just tumbles.
 
+There's a lot to investigate. The heavy front end puts the centre of mass forwards, so if the tube starts to turn, the air pushes the tail back into line, as with an arrow. The spin keeps the axis pointing the same way. Which matters more? Throw it without spin; throw it with fewer folds; make it shorter or wider. Change one thing at a time, take the average of several throws, and get the same person to throw every time.
 
-**Adapted from:** [@gibbs1999].
+**Idea from:** [@liefeld1979].
 
 ::::::: {.callout-note collapse="true"}
 ## Practical Info:
@@ -1758,11 +1759,10 @@ It makes a good open investigation. Students can change the paper, the number of
 ::: {.column width="45%"}
 **Equipment**
 
--   Triangle of paper
-
--   Ruler
-
--   Stopwatch
+-   A4 paper
+-   Sticky tape
+-   Scissors
+-   Tape measure
 
 :::
 

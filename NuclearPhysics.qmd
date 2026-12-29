@@ -351,11 +351,15 @@ KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star
 ::::::
 :::::::
 
-### Rutherford scattering
+### Counting scattered alphas with an Arduino
 
-Hide a row of pins inside a box to stand for the nuclei. Roll ball bearings in through a hole in one side and see where they come out. Students have to work out what sort of obstacles are inside.
+Few schools can do Geiger and Marsden's experiment, but you can build something that behaves like it. A group in Brazil 3D-printed a small chamber with stand-ins for the source, the foil and the detector. Nothing in it is radioactive. An Arduino supplies the count for whatever angle the student has chosen.
 
-**Adapted from:** [@gibbs1999].
+What makes it worth doing is that students have to run the experiment. They choose the angles, decide how long to count, and find out for themselves that large angles need patience. Swap the "gold" foil for "aluminium" and the counts drop.
+
+You can do the same with less. Mark angles round a cardboard box, put a rotating arm on a potentiometer, or just let a spreadsheet supply the counts. Rutherford's formula says the rate goes as $1/\sin^4(\theta/2)$, so going from 30° to 60° cuts it by a factor of about 14, and going from 30° to 150° by nearly 200. Ask students to plot their counts against $1/\sin^4(\theta/2)$ and see whether they get a straight line. Do say clearly that it's a simulation: the formula went in at the start, so finding it again isn't evidence for the nucleus.
+
+**Adapted from:** [@calheiro2021].
 
 ### Plum pudding model
 

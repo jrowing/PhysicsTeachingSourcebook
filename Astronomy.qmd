@@ -591,17 +591,21 @@ Distances in the Universe are best thought of in terms of how long light, travel
 
 ![A pocket sundial from Augsburg, made to be set for any latitude. *Lorenz Grässl, Metropolitan Museum of Art, CC0.*](images/stories/equatorial-sundial.jpg){.story-picture width="45%"}
 
+A sundial can be as small as a key ring or as big as the playground, because only its angles matter. Make a card one first and then scale it up in chalk.
+
 ![The gnomon leans at the angle of your latitude.](images/sundial-angle.png){fig-align="center" width="83%" fig-alt="Side view of a dial with a sloping gnomon at the latitude angle, pointing to true north."}
 
-1.  **Make the dial.** A disc of stiff card, or a whole sheet of A4 mounted on board, will do.
-2.  **Fit the gnomon.** Push a straw or pencil through the centre and fix it so it leans at an angle to the dial equal to your latitude (51° in London, about 4.5° in Seychelles). That makes it parallel to the Earth's axis. Check the angle with a protractor and tape it firmly.
-3.  **Line it up.** Put the dial on a level surface outside with the gnomon pointing to true north (south in the southern hemisphere). A compass gets you close; allow for the local magnetic declination.
-4.  **Mark the hours.** Every hour on the hour, mark where the shadow of the gnomon falls and label it.
+1.  **Draw the hour lines.** On a flat card, draw a noon line and mark a point at one end of it. All the hour lines spread out from that point. For a time $h$ hours before or after noon, the angle from the noon line is given by $$\tan\alpha = \sin(\text{latitude}) \times \tan(15^\circ \times h).$$ In London the 1 o'clock line is about 12° from noon, and the 3 o'clock line about 38°.
 
-Start just before midday and carry on through the afternoon. Older students can work out the angles of the hour lines in advance and then check them, and can compare sundial time with clock time over a few weeks.
+2.  **Make the gnomon.** Cut a triangle of stiff card with one angle equal to your latitude (51° in London, about 4.5° in Seychelles). Stand it on the noon line with that angle at the point where the lines meet. Its sloping edge is now parallel to the Earth's axis.
 
+3.  **Set it out.** Put the dial on level ground in the sunshine with the gnomon's high end towards true north (true south in the southern hemisphere). A compass gets you close, but allow for magnetic declination.
 
-**Adapted from:** [@gibbs1999].
+4.  **Read the time.** The hour is where the shadow of the sloping edge falls. In the southern hemisphere the hours run anticlockwise.
+
+It won't agree with your watch. Students can work out how much of that comes from how far they are from the middle of the time zone (4 minutes for every degree of longitude), and how much is the Earth's tilted, elliptical orbit. Close to the Equator there's another surprise. In Seychelles the 3 o'clock line is only about 4° from noon and all the lines are squashed together, so it's better to tilt the whole dial until it's parallel to the Equator. Then every hour is exactly 15° apart, as on the brass one in the picture.
+
+**Adapted from:** [@larson1999].
 
 ::::::: {.callout-note collapse="true"}
 ## Practical Info:

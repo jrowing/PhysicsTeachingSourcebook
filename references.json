@@ -10999,5 +10999,942 @@
     "given": "Harry F."
    }
   ]
+ },
+ {
+  "id": "cobb2004",
+  "type": "article-journal",
+  "title": "The altered states of popcorn: the secret appears to be in the water",
+  "author": [
+   {
+    "family": "Cobb",
+    "given": "Vicki"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2004
+    ]
+   ]
+  },
+  "container-title": "Physics Education",
+  "volume": "39",
+  "issue": "1",
+  "page": "30-31",
+  "DOI": "10.1088/0031-9120/39/1/F09"
+ },
+ {
+  "id": "liu2020coin",
+  "type": "article-journal",
+  "title": "The dancing of a coin on a frozen bottle and its evolution",
+  "author": [
+   {
+    "family": "Liu",
+    "given": "Siqi"
+   },
+   {
+    "family": "Jiang",
+    "given": "Guoqiu"
+   },
+   {
+    "family": "Li",
+    "given": "Junqing"
+   },
+   {
+    "family": "Lv",
+    "given": "Zhe"
+   },
+   {
+    "family": "Ren",
+    "given": "Yanyu"
+   },
+   {
+    "family": "Zhang",
+    "given": "Yu"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2020
+    ]
+   ]
+  },
+  "container-title": "European Journal of Physics",
+  "volume": "41",
+  "issue": "2",
+  "page": "025105",
+  "DOI": "10.1088/1361-6404/ab61c3"
+ },
+ {
+  "id": "stewart2007",
+  "type": "article-journal",
+  "title": "Some simple demonstration experiments involving homopolar motors",
+  "author": [
+   {
+    "family": "Stewart",
+    "given": "Seán M."
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2007
+    ]
+   ]
+  },
+  "container-title": "Revista Brasileira de Ensino de Física",
+  "volume": "29",
+  "issue": "2",
+  "page": "275-281",
+  "DOI": "10.1590/S1806-11172007000200012"
+ },
+ {
+  "id": "hinrichsen2016",
+  "type": "article-journal",
+  "title": "In plane oscillation of a bifilar pendulum",
+  "author": [
+   {
+    "family": "Hinrichsen",
+    "given": "Peter F."
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2016
+    ]
+   ]
+  },
+  "container-title": "Physics Education",
+  "volume": "51",
+  "issue": "6",
+  "page": "065023",
+  "DOI": "10.1088/0031-9120/51/6/065023"
+ },
+ {
+  "id": "bartholomew2023",
+  "type": "article-journal",
+  "title": "Measuring the pressure inside a party balloon with a ruler",
+  "author": [
+   {
+    "family": "Bartholomew",
+    "given": "Angelica"
+   },
+   {
+    "family": "Zürcher",
+    "given": "Ulrich"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2023
+    ]
+   ]
+  },
+  "container-title": "Physics Education",
+  "volume": "58",
+  "issue": "3",
+  "page": "035006",
+  "DOI": "10.1088/1361-6552/acb87c"
+ },
+ {
+  "id": "cross2022coins",
+  "type": "article-journal",
+  "title": "Collision of two coins on a horizontal surface",
+  "author": [
+   {
+    "family": "Cross",
+    "given": "Rod"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2022
+    ]
+   ]
+  },
+  "container-title": "Physics Education",
+  "volume": "57",
+  "issue": "1",
+  "page": "015009",
+  "DOI": "10.1088/1361-6552/ac342c"
+ },
+ {
+  "id": "calheiro2021",
+  "type": "article-journal",
+  "title": "A 3D-printed model coupled to an Arduino emulates the Rutherford scattering experiment",
+  "author": [
+   {
+    "family": "Calheiro",
+    "given": "L. B."
+   },
+   {
+    "family": "Freitas",
+    "given": "W. P. S."
+   },
+   {
+    "family": "Martins",
+    "given": "C. A."
+   },
+   {
+    "family": "Goncalves",
+    "given": "A. M. B."
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2021
+    ]
+   ]
+  },
+  "container-title": "Physics Education",
+  "volume": "56",
+  "issue": "5",
+  "page": "055003",
+  "DOI": "10.1088/1361-6552/ac03fd"
+ },
+ {
+  "id": "scomparin2018",
+  "type": "article-journal",
+  "title": "A simple and effective magnetic dynamometer to teach Newton’s third law",
+  "author": [
+   {
+    "family": "Scomparin",
+    "given": "P. R."
+   },
+   {
+    "family": "Carvalho-Neto",
+    "given": "J. T."
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2018
+    ]
+   ]
+  },
+  "container-title": "Physics Education",
+  "volume": "53",
+  "issue": "6",
+  "page": "065002",
+  "DOI": "10.1088/1361-6552/aad67e"
+ },
+ {
+  "id": "ellison2011",
+  "type": "article-journal",
+  "title": "Helicopter measures air density",
+  "author": [
+   {
+    "family": "Ellison",
+    "given": "Andy"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2011
+    ]
+   ]
+  },
+  "container-title": "Physics Education",
+  "volume": "46",
+  "issue": "3",
+  "page": "246",
+  "DOI": "10.1088/0031-9120/46/3/F01"
+ },
+ {
+  "id": "zollman1975",
+  "type": "article-journal",
+  "title": "The car, the beer can, and the brick wall",
+  "author": [
+   {
+    "family": "Zollman",
+    "given": "Dean"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     1975
+    ]
+   ]
+  },
+  "container-title": "The Physics Teacher",
+  "volume": "13",
+  "issue": "3",
+  "page": "173-175",
+  "DOI": "10.1119/1.2339110"
+ },
+ {
+  "id": "triana2012",
+  "type": "article-journal",
+  "title": "Dependence of some mechanical properties of elastic bands on the length and load time",
+  "author": [
+   {
+    "family": "Triana",
+    "given": "C. A."
+   },
+   {
+    "family": "Fajardo",
+    "given": "F."
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2012
+    ]
+   ]
+  },
+  "container-title": "European Journal of Physics",
+  "volume": "33",
+  "issue": "4",
+  "page": "771-784",
+  "DOI": "10.1088/0143-0807/33/4/771"
+ },
+ {
+  "id": "alghanim2025",
+  "type": "article-journal",
+  "title": "Quarter-Earth tunnel motion under gravity and frictional forces",
+  "author": [
+   {
+    "family": "Alghanim",
+    "given": "Khalid"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2025
+    ]
+   ]
+  },
+  "container-title": "European Journal of Physics",
+  "volume": "46",
+  "issue": "4",
+  "page": "045007",
+  "DOI": "10.1088/1361-6404/adebc1"
+ },
+ {
+  "id": "ferreira2024",
+  "type": "article-journal",
+  "title": "How a soup bowl and a coffee cup cool down",
+  "author": [
+   {
+    "family": "Ferreira",
+    "given": "João Paulo M."
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2024
+    ]
+   ]
+  },
+  "container-title": "Physics Education",
+  "volume": "59",
+  "issue": "5",
+  "page": "055020",
+  "DOI": "10.1088/1361-6552/ad6ac9"
+ },
+ {
+  "id": "vandervoort2020",
+  "type": "article-journal",
+  "title": "Animal size and heat transfer",
+  "author": [
+   {
+    "family": "Vandervoort",
+    "given": "Kurt"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2020
+    ]
+   ]
+  },
+  "container-title": "The Physics Teacher",
+  "volume": "58",
+  "issue": "2",
+  "page": "104-106",
+  "DOI": "10.1119/1.5144791"
+ },
+ {
+  "id": "guemez2002",
+  "type": "article-journal",
+  "title": "Reproducing Black’s experiments: freezing point depression and supercooling of water",
+  "author": [
+   {
+    "family": "Güémez",
+    "given": "J."
+   },
+   {
+    "family": "Fiolhais",
+    "given": "C."
+   },
+   {
+    "family": "Fiolhais",
+    "given": "M."
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2002
+    ]
+   ]
+  },
+  "container-title": "European Journal of Physics",
+  "volume": "23",
+  "issue": "1",
+  "page": "83-91",
+  "DOI": "10.1088/0143-0807/23/1/311"
+ },
+ {
+  "id": "oss2022",
+  "type": "article-journal",
+  "title": "A simple model of thermal conduction in human skin: temperature perception and thermal effusivity",
+  "author": [
+   {
+    "family": "Oss",
+    "given": "Stefano"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2022
+    ]
+   ]
+  },
+  "container-title": "European Journal of Physics",
+  "volume": "43",
+  "issue": "3",
+  "page": "035101",
+  "DOI": "10.1088/1361-6404/ac4c8a"
+ },
+ {
+  "id": "bihari2025",
+  "type": "article-journal",
+  "title": "Demonstrating the shift of acoustic beat frequency with tuning forks and smartphones and its application for measuring the speed",
+  "author": [
+   {
+    "family": "Bihari",
+    "given": "Gábor"
+   },
+   {
+    "family": "Páka",
+    "given": "Gergő"
+   },
+   {
+    "family": "Egri",
+    "given": "Sándor"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2025
+    ]
+   ]
+  },
+  "container-title": "Physics Education",
+  "volume": "60",
+  "issue": "5",
+  "page": "055030",
+  "DOI": "10.1088/1361-6552/adfac6"
+ },
+ {
+  "id": "erol2018",
+  "type": "article-journal",
+  "title": "Magnetically driven oscillator and resonance: a teaching tool",
+  "author": [
+   {
+    "family": "Erol",
+    "given": "M."
+   },
+   {
+    "family": "Çolak",
+    "given": "İ. Ö."
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2018
+    ]
+   ]
+  },
+  "container-title": "Physics Education",
+  "volume": "53",
+  "issue": "3",
+  "page": "035027",
+  "DOI": "10.1088/1361-6552/aab30b"
+ },
+ {
+  "id": "monteiro2020",
+  "type": "article-journal",
+  "title": "Using smartphones as hydrophones: two experiments in underwater acoustics",
+  "author": [
+   {
+    "family": "Monteiro",
+    "given": "Martín"
+   },
+   {
+    "family": "Martí",
+    "given": "Arturo C."
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2020
+    ]
+   ]
+  },
+  "container-title": "Physics Education",
+  "volume": "55",
+  "issue": "3",
+  "page": "033013",
+  "DOI": "10.1088/1361-6552/ab8102"
+ },
+ {
+  "id": "lopresto2003",
+  "type": "article-journal",
+  "title": "Experimenting with musical intervals",
+  "author": [
+   {
+    "family": "LoPresto",
+    "given": "Michael C."
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2003
+    ]
+   ]
+  },
+  "container-title": "Physics Education",
+  "volume": "38",
+  "issue": "4",
+  "page": "309-315",
+  "DOI": "10.1088/0031-9120/38/4/303"
+ },
+ {
+  "id": "durfee2015",
+  "type": "article-journal",
+  "title": "The physics of musical scales: Theory and experiment",
+  "author": [
+   {
+    "family": "Durfee",
+    "given": "Dallin S."
+   },
+   {
+    "family": "Colton",
+    "given": "John S."
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2015
+    ]
+   ]
+  },
+  "container-title": "American Journal of Physics",
+  "volume": "83",
+  "issue": "10",
+  "page": "835-842",
+  "DOI": "10.1119/1.4926956"
+ },
+ {
+  "id": "silva2019",
+  "type": "article-journal",
+  "title": "A demonstration about human sound localization",
+  "author": [
+   {
+    "family": "Silva",
+    "given": "T. G."
+   },
+   {
+    "family": "Freitas",
+    "given": "W. P. S."
+   },
+   {
+    "family": "Cena",
+    "given": "C. R."
+   },
+   {
+    "family": "Goncalves",
+    "given": "A. M. B."
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2019
+    ]
+   ]
+  },
+  "container-title": "Physics Education",
+  "volume": "54",
+  "issue": "1",
+  "page": "013004",
+  "DOI": "10.1088/1361-6552/aaf045"
+ },
+ {
+  "id": "hernandez2011",
+  "type": "article-journal",
+  "title": "Teaching acoustic properties of materials in secondary school: testing sound insulators",
+  "author": [
+   {
+    "family": "Hernández",
+    "given": "M. I."
+   },
+   {
+    "family": "Couso",
+    "given": "D."
+   },
+   {
+    "family": "Pintó",
+    "given": "R."
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2011
+    ]
+   ]
+  },
+  "container-title": "Physics Education",
+  "volume": "46",
+  "issue": "5",
+  "page": "559-569",
+  "DOI": "10.1088/0031-9120/46/5/008"
+ },
+ {
+  "id": "macisaac2001",
+  "type": "article-journal",
+  "title": "Demonstrating and measuring the flexure of a masonry wall",
+  "author": [
+   {
+    "family": "MacIsaac",
+    "given": "Daniel L."
+   },
+   {
+    "family": "Nordstrand",
+    "given": "Michael"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2001
+    ]
+   ]
+  },
+  "container-title": "The Physics Teacher",
+  "volume": "39",
+  "issue": "4",
+  "page": "212-214",
+  "DOI": "10.1119/1.1367786"
+ },
+ {
+  "id": "barretto2026",
+  "type": "article-journal",
+  "title": "The vanishing test tube: paraxial cloaking by refractive index matching",
+  "author": [
+   {
+    "family": "Barretto",
+    "given": "Jerry T."
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2026
+    ]
+   ]
+  },
+  "container-title": "Physics Education",
+  "volume": "61",
+  "issue": "5",
+  "page": "053005",
+  "DOI": "10.1088/1361-6552/aeae99"
+ },
+ {
+  "id": "dibble2017",
+  "type": "article-journal",
+  "title": "The dolphin in the mirror – a familiar face?",
+  "author": [
+   {
+    "family": "Dibble",
+    "given": "Dianna Samuelson"
+   },
+   {
+    "family": "Van Alstyne",
+    "given": "Kaitlin"
+   },
+   {
+    "family": "Rohr",
+    "given": "Jim"
+   },
+   {
+    "family": "Ridgway",
+    "given": "Sam"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2017
+    ]
+   ]
+  },
+  "container-title": "The Physics Teacher",
+  "volume": "55",
+  "issue": "1",
+  "page": "8-12",
+  "DOI": "10.1119/1.4972489"
+ },
+ {
+  "id": "smith2009morpho",
+  "type": "article-journal",
+  "title": "Structural color of Morpho butterflies",
+  "author": [
+   {
+    "family": "Smith",
+    "given": "Glenn S."
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2009
+    ]
+   ]
+  },
+  "container-title": "American Journal of Physics",
+  "volume": "77",
+  "issue": "11",
+  "page": "1010-1019",
+  "DOI": "10.1119/1.3192768"
+ },
+ {
+  "id": "silverman1981",
+  "type": "article-journal",
+  "title": "Interference colors with “hidden” polarizers",
+  "author": [
+   {
+    "family": "Silverman",
+    "given": "Mark P."
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     1981
+    ]
+   ]
+  },
+  "container-title": "American Journal of Physics",
+  "volume": "49",
+  "issue": "9",
+  "page": "881-882",
+  "DOI": "10.1119/1.12386"
+ },
+ {
+  "id": "hirai2025",
+  "type": "article-journal",
+  "title": "A subtractive colour mixing experiment using a mini-torch with LED and filters handmade with a colour printer",
+  "author": [
+   {
+    "family": "Hirai",
+    "given": "Yuka"
+   },
+   {
+    "family": "Morita",
+    "given": "Chihiro"
+   },
+   {
+    "family": "Kamata",
+    "given": "Masahiro"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2025
+    ]
+   ]
+  },
+  "container-title": "Physics Education",
+  "volume": "60",
+  "issue": "3",
+  "page": "035002",
+  "DOI": "10.1088/1361-6552/adb557"
+ },
+ {
+  "id": "martin2001",
+  "type": "article-journal",
+  "title": "A simple experimental demonstration of chaos in a driven spherical pendulum",
+  "author": [
+   {
+    "family": "Martin",
+    "given": "Simon James"
+   },
+   {
+    "family": "Ford",
+    "given": "Peter J."
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2001
+    ]
+   ]
+  },
+  "container-title": "Physics Education",
+  "volume": "36",
+  "issue": "2",
+  "page": "108-114",
+  "DOI": "10.1088/0031-9120/36/2/303"
+ },
+ {
+  "id": "tritton1986",
+  "type": "article-journal",
+  "title": "Ordered and chaotic motion of a forced spherical pendulum",
+  "author": [
+   {
+    "family": "Tritton",
+    "given": "D. J."
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     1986
+    ]
+   ]
+  },
+  "container-title": "European Journal of Physics",
+  "volume": "7",
+  "issue": "3",
+  "page": "162-169",
+  "DOI": "10.1088/0143-0807/7/3/003"
+ },
+ {
+  "id": "colicchia2006",
+  "type": "article-journal",
+  "title": "Ancient cephalopod scavenges successfully with its pinhole eye",
+  "author": [
+   {
+    "family": "Colicchia",
+    "given": "Giuseppe"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2006
+    ]
+   ]
+  },
+  "container-title": "Physics Education",
+  "volume": "41",
+  "issue": "1",
+  "page": "15-17",
+  "DOI": "10.1088/0031-9120/41/1/F03"
+ },
+ {
+  "id": "morales2019",
+  "type": "article-journal",
+  "title": "Accurate pinhole camera apertures using insect pins",
+  "author": [
+   {
+    "family": "Morales",
+    "given": "Gerson"
+   },
+   {
+    "family": "Perkins",
+    "given": "James"
+   },
+   {
+    "family": "Pomfrey",
+    "given": "Herb"
+   },
+   {
+    "family": "Ruiz",
+    "given": "Michael J."
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2019
+    ]
+   ]
+  },
+  "container-title": "Physics Education",
+  "volume": "54",
+  "issue": "2",
+  "page": "025002",
+  "DOI": "10.1088/1361-6552/aaf537"
+ },
+ {
+  "id": "liefeld1979",
+  "type": "article-journal",
+  "title": "The flying cylinder",
+  "author": [
+   {
+    "family": "Liefeld",
+    "given": "Robert"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     1979
+    ]
+   ]
+  },
+  "container-title": "The Physics Teacher",
+  "volume": "17",
+  "issue": "5",
+  "page": "286",
+  "DOI": "10.1119/1.2340228"
+ },
+ {
+  "id": "larson1999",
+  "type": "article-journal",
+  "title": "Constructing a portable sundial",
+  "author": [
+   {
+    "family": "Larson",
+    "given": "Michelle B."
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     1999
+    ]
+   ]
+  },
+  "container-title": "The Physics Teacher",
+  "volume": "37",
+  "issue": "2",
+  "page": "113-114",
+  "DOI": "10.1119/1.880165"
  }
 ]

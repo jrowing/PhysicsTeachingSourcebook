@@ -1197,13 +1197,17 @@ KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star
 
 ### The simplest motor: a homopolar motor
 
-Hang a steel screw by its point from the negative end of an AA battery, with a small neodymium disc magnet stuck to the screw's head. Touch one end of a short wire to the battery's positive terminal and brush the other end against the side of the magnet. The screw and magnet start to spin rapidly.
+A battery, a screw, a disc magnet and one piece of wire: there isn't a motor with fewer parts. Let the magnet cling to the head of the steel screw, and let the screw's point cling to one end of an AA cell, so that everything hangs in a line. Hold a wire against the free end of the cell and let its other end just brush the rim of the magnet. Away it goes.
 
 ![A simple homopolar motor.](images/homopolar-motor.png){fig-align="center" width="40%" fig-alt="A battery with a screw hanging from it and a disc magnet stuck to the screw head; a wire from the top of the battery touches the edge of the magnet. Blue arrow: field. Red arrow: current across the magnet. Black arrow: rotation."}
 
-The current flows down through the screw and then outwards across the conducting magnet to the point where the wire touches it. That radial current is at right angles to the magnet's own field, so there is a force on it, tangential to the disc, and the magnet spins. Draw the field, current and force on a diagram and check the direction with Fleming's left-hand rule. The wire gets hot, so keep contact brief. (Keith Gibbs credits this idea to Ian.)
+There's no commutator and no coil, and that's what makes it such a good puzzle. Get students to trace the current: down the screw, out through the magnet (its plating conducts) to the rim, and back up the wire. In the disc the current runs along a radius while the field runs along the axis, so the force on it is sideways, round the rim.
 
-**Adapted from:** [@gibbs1999].
+Then make it a set of predictions. Which way will it turn if you flip the magnet over? If you turn the cell round? If you do both? Each single change reverses it; the two together cancel. Try it with the wire touching halfway across the face of the magnet, where the current has a shorter radius to act on.
+
+**Safety:** this is close to a short circuit, so touch the wire on for a few seconds only. The cell and wire get hot. Never use a lithium-ion cell. Keep small neodymium magnets away from young children: they're very dangerous if swallowed.
+
+**Idea from:** [@stewart2007].
 
 ::::::: {.callout-note collapse="true"}
 ## Practical Info:
@@ -1212,9 +1216,10 @@ The current flows down through the screw and then outwards across the conducting
 ::: {.column width="45%"}
 **Equipment**
 
--   Cylindrical neodymium magnet
-
--   Screw
+-   AA alkaline cell
+-   Steel screw
+-   Small nickel-plated neodymium disc magnet
+-   Short length of insulated copper wire, ends bared
 
 :::
 

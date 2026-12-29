@@ -854,12 +854,19 @@ KS5: {{< fa star >}}
 
 **Idea from:** [@henly2006, note by Forden].
 
-#### Detecting a bench bending with an optical lever
+#### Push a wall and watch it bend
 
-Stick a small mirror flat on a lab bench and reflect a narrow light beam (or a laser) from it onto a scale on the far wall. Now lean on the bench: the spot moves noticeably. When the mirror tilts, the reflected beam turns through twice the angle, and the long distance to the wall magnifies the movement further, so a bend far too small to see becomes obvious. Try it on a wall when someone leans on it, or on a ceiling with people walking about upstairs. The light beam is a weightless, frictionless pointer.
+If you push on a wall, does the wall push back? Lots of students say no: it's just in the way. So show them that it bends.
 
+Fix a small mirror to the wall so that it tilts if the wall flexes, for example by resting one foot of its mount on the wall and the others on a firm stand. Bounce a laser pointer off it to a screen on the far side of the room. Mark the spot. Now ask someone to lean on the wall with one hand. The spot moves, and comes back when they let go. Even a brick wall gives.
 
-**Adapted from:** [@gibbs1999].
+The mirror does the magnifying. When it turns through an angle $\theta$, the beam turns through $2\theta$, and over a distance $L$ the spot moves by about $2\theta L$. If the spot shifts 1 mm on a screen 5 m away, the mirror has turned by just 0.0001 radians, less than a hundredth of a degree.
+
+Use bathroom scales between the hand and the wall to compare different pushes, and see how the movement of the spot changes. The wall behaves like a very stiff spring. That's how it knows how hard to push back.
+
+**Safety:** use a class 2 laser, fixed in a clamp, with the beam kept well away from eye level.
+
+**Adapted from:** [@macisaac2001].
 
 ::::::: {.callout-note collapse="true"}
 ## Practical Info:
@@ -868,11 +875,11 @@ Stick a small mirror flat on a lab bench and reflect a narrow light beam (or a l
 ::: {.column width="45%"}
 **Equipment**
 
--   Plane mirror
-
--   Fine beam of light
-
+-   Small plane mirror on a mount
+-   Class 2 laser pointer and clamp
+-   Screen or paper on the opposite wall
 -   Ruler
+-   Bathroom scales (optional)
 
 :::
 
@@ -993,13 +1000,17 @@ KS5: {{< fa star >}}
 ::::::
 :::::::
 
-#### Interesting refractive indices
+#### Hiding glass in oil
 
-Some liquids have almost the same refractive index as glass (about 1.5), and glass objects put in them seem to disappear.
+Drop a few pieces of broken Pyrex into a beaker of vegetable oil and they're gone. You only see glass because light bends and reflects where it goes in and out. If the liquid around it has the same refractive index, the light goes straight through and there's nothing to see.
 
-Vegetable oil and glycerine (both about 1.47) are a very good match for Pyrex, which is also about 1.47, so a Pyrex rod or test tube vanishes in them. Castor oil is about 1.48. For ordinary soda glass (about 1.52), some clear shower gels come close (about 1.51).
+It makes a good trick. Hide a whole Pyrex test tube in the oil before the lesson. In front of the class, wrap an old one in a cloth, break it, and drop the pieces in. Say something suitable, and lift out the whole tube with tongs.
 
-**Adapted from:** [@gibbs1999]. **See also:** [@uw_demos6, 6A40.30: Broken Glass in Oil].
+Vegetable oil and glycerol both have a refractive index of about 1.47, and so has Pyrex. Ordinary soda glass is about 1.52, so it stays faintly visible in the same oil, which is a quick way to tell the two apart. Look closely at the Pyrex too: the match is only exact for one colour, and you can often see a faint coloured edge.
+
+**Safety:** break the glass inside a thick cloth, with eye protection on, and use tongs.
+
+**Adapted from:** [@uw_demos6, 6A40.30: Broken Glass in Oil]. **See also:** [@barretto2026].
 
 
 #### Kaleidoscope
@@ -1155,10 +1166,13 @@ KS5: {{< fa star >}}
 
 ![A triggerfish and its reflection in the underside of the water surface. *Jan Derk, public domain.*](images/stories/triggerfish-reflection.jpg){.story-picture width="45%" margin-width="50%"}
 
-Put a few centimetres of water in a glass tank (a ripple tank is good) and point a camera upwards at the underside of the water surface, from outside and below the tank. Beyond a certain angle the surface looks like a sheet of polished silver: light from inside the water is totally internally reflected. Move the camera to change the angle and watch the silvery region appear and disappear at the critical angle.
+What does a dolphin see when it looks up? Straight overhead there's a round window with the whole world above the water squeezed into it, from horizon to horizon. All around the window, the surface is a mirror, and shows the dolphin what's below. Might it even see itself there?
 
+You can be the dolphin with a glass tank and a camera. Put 10 cm or so of water in the tank, and point the camera up at the underside of the surface from below, through the side. Hold a hand above the water and lower something colourful into it. Move the camera until the hand disappears and the coloured object appears twice, once directly and once reflected in a surface that looks like polished silver.
 
-**Adapted from:** [@gibbs1999].
+**Theory:** light from the air can't enter the water at more than the critical angle to the normal, $\sin^{-1}(1/1.33) = 48.6^\circ$. So everything above the surface is packed into a cone about 97° across. Outside that cone, any light reaching the eye from the surface must have come from below, by total internal reflection. The window is always the same angle across, however deep you go.
+
+**Adapted from:** [@dibble2017].
 
 ::::::: {.callout-note collapse="true"}
 ## Practical Info:
@@ -1167,13 +1181,11 @@ Put a few centimetres of water in a glass tank (a ripple tank is good) and point
 ::: {.column width="45%"}
 **Equipment**
 
--   Rectangular straight sided plastic box
-
--   Visualiser or camera
-
--   Laboratory jack
-
--   TV
+-   Glass or clear plastic tank with straight sides
+-   Water
+-   Camera, phone or visualiser, and a screen
+-   Laboratory jacks or blocks to raise the tank
+-   Bright objects to put in the water
 
 :::
 
@@ -2152,14 +2164,17 @@ KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star
 
 ![The wing of a *Morpho* butterfly. *OKJaguar, CC BY-SA 4.0.*](images/stories/morpho-wing.jpg){.story-picture width="45%" margin-width="52%"}
 
-Many of the most brilliant butterfly blues and greens are structural colours: they come from interference of light reflected by microscopic ridges on the wing scales, not from pigment. You can show this by dropping a little clear liquid such as propanone (acetone) onto a wing. It fills the spaces between the ridges, changing the effective refractive index, and the colour shifts or fades; as the liquid evaporates the colour returns. Look at the wings in coloured light too.
+How can you tell whether something is blue because of a dye or because of its structure? Give students a *Morpho* wing (or a peacock feather, which is easier to come by) and ask them to find out without damaging it much.
 
-Morpho butterflies, with their tree-like ridge structures, give spectacular iridescent blues. Use a specimen from a collection or one that has died naturally, never one killed for the purpose. Peacock tail feathers are another excellent example.
+There are three good tests. **Tilt it.** A dye looks the same from every direction, but the wing's blue shifts and then goes dark as you turn it. **Light it from behind.** Hold it up to a lamp and the blue has gone; the brown you see is the real pigment underneath. **Wet it.** Put one drop of alcohol on a corner. It fills the air gaps between the tiny ridges on the scales, and the blue turns green. As the drop dries, the blue comes back. No dye would do that.
 
-**Safety:** propanone is highly flammable and irritates eyes and skin. Use a few drops only, away from flames, in a ventilated room, with eye protection.
+The ridges carry stacks of thin layers separated by air, spaced so that the reflected blue waves add up. With liquid in the gaps instead of air, the path difference in each layer is longer, so the wavelength that's reinforced gets longer too. That's why it goes towards green.
 
+Use wings from a collection or from insects that died naturally.
 
-**Adapted from:** [@gibbs1999].
+**Safety:** alcohol is flammable. Use a drop or two, away from flames.
+
+**Idea from:** [@smith2009morpho].
 
 ::::::: {.callout-note collapse="true"}
 ## Practical Info:
@@ -2168,13 +2183,10 @@ Morpho butterflies, with their tree-like ridge structures, give spectacular irid
 ::: {.column width="45%"}
 **Equipment**
 
--   Butterfly wing
-
--   Acetone and dropper
-
--   White light source
-
--   Filters
+-   *Morpho* wing or a peacock feather
+-   Bright white torch or lamp
+-   Ethanol or propan-2-ol, and a dropper
+-   Hand lens or USB microscope
 
 :::
 
@@ -2411,12 +2423,15 @@ KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star
 ::::::
 :::::::
 
-#### Sticky-tape stained glass
+#### Colours with no polariser in sight
 
-Stick small pieces of clear sticky tape onto a sheet of clear plastic, some single, some overlapping in two or three layers at different angles. Place it between two crossed polarising filters on a light box. The tape glows in bright colours that change as you rotate one filter, rather like the crystals in a polished metal seen under a microscope. The stretched tape is birefringent: it rotates the plane of polarisation by different amounts for different wavelengths.
+Put a strip of crumpled cellophane, or some layers of clear sticky tape on glass, on a smooth dark table in front of a window. Crouch down and look at the reflection of the window in the table. There are colours in the plastic, and there isn't a polarising filter in the room.
 
+There are really two polarisers, and the puzzle is to find them. Light from a blue sky is already partly polarised. The shiny table is the other one: at a glancing angle, it mostly reflects light that's polarised in one direction. The stretched plastic sits between them. It's birefringent, so light polarised along the stretch and light polarised across it travel at different speeds and come out of step. How far out of step depends on the wavelength, so some colours get through and others don't.
 
-**Adapted from:** [@gibbs1999].
+Ask students to test each part. Do the colours fade on a cloudy day, when the sky isn't polarised? What if you look down at the table more steeply, or swap it for a metal tray? Then use two real polarising filters and do it properly. The colours are much stronger, and turning one filter changes each colour into its opposite. Layers of tape at different angles make a very good stained-glass window.
+
+**Adapted from:** [@silverman1981].
 
 ::::::: {.callout-note collapse="true"}
 ## Practical Info:
@@ -2425,13 +2440,10 @@ Stick small pieces of clear sticky tape onto a sheet of clear plastic, some sing
 ::: {.column width="45%"}
 **Equipment**
 
--   Light box
-
--   Clear adhesive tape
-
--   Two pieces of polaroid
-
--   Scissors
+-   Clear sticky tape or cellophane
+-   Sheet of glass or clear plastic
+-   Smooth, shiny dark table by a window
+-   Two polarising filters
 
 :::
 
@@ -2972,9 +2984,11 @@ KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star
 
 ##### Colours under coloured light
 
-Stick three discs of red, green and blue paper on a board (or use the coloured words below) and light them first with white light, then through red, green and blue filters held in front of a projector or a bright white torch. Under each filter, some colours look bright and some look black. Link it to the problem of choosing clothes under shop lighting. Large sheets of filter mounted in card frames can be laid on an overhead projector.
+Black out the room before the class arrives, and have a pile of bright things ready: coloured card, wool, flowers, green leaves. Tell students the day before to wear their loudest socks. Light everything with one coloured lamp only, and ask them to write down the colour of each object. Bring in the white light last, and let them see how wrong they were.
 
-Look at the coloured words below through different coloured filters. Which can you still read?
+To see a colour, three things all have to be right. The colour has to be in the light, the object has to reflect it, and your eye has to be able to detect it. Under a deep red lamp there's no green light for a leaf to reflect, so the leaf is black, and there's nothing your eye can do about it.
+
+Cutting out big letters makes it easier to remember which was which. Spell each colour's name in its own colour, light the board through one filter after another, and see which words you can still read:
 
 ```{=html}
 <p style="font-size:2rem;font-weight:700;letter-spacing:0.08em;text-align:center;font-family:sans-serif;"><span style="color:#d62728;">RED</span>&nbsp;&nbsp;<span style="color:#1f4fd6;">BLUE</span>&nbsp;&nbsp;<span style="color:#1a9a3a;">GREEN</span></p>
@@ -2984,8 +2998,9 @@ Look at the coloured words below through different coloured filters. Which can y
 \begin{center}{\sffamily\bfseries\Huge\textcolor[HTML]{D62728}{RED}\quad\textcolor[HTML]{1F4FD6}{BLUE}\quad\textcolor[HTML]{1A9A3A}{GREEN}}\end{center}
 ```
 
+You can print your own filters on transparent film with a colour printer. Then ask students to design a message that says one thing under red light and something else under green.
 
-**Adapted from:** [@gibbs1999].
+**Adapted from:** [@sutton1938, demonstration L-87]. **See also:** [@hirai2025].
 
 ::::::: {.callout-note collapse="true"}
 ## Practical Info:
@@ -2994,11 +3009,11 @@ Look at the coloured words below through different coloured filters. Which can y
 ::: {.column width="45%"}
 **Equipment**
 
--   Coloured filters
-
--   Projector
-
--   Sheet of paper with a disc of red, green and blue paper fixed to it
+-   Coloured objects: card, wool, flowers, leaves
+-   Red, green and blue lamps, or a bright white torch and filters
+-   White lamp
+-   Letters cut from coloured card
+-   Colour printer and transparent film (optional)
 
 :::
 
@@ -3153,14 +3168,15 @@ KS5: {{< fa star >}}
 ::::::
 :::::::
 
-#### Unpredictable pendulums
+#### A pendulum that can't settle down
 
-(a) Clamp a long, flexible strip of metal (a long hacksaw blade works) upright at its base. Pull the top sideways and it oscillates but always settles back upright. Add a lump of plasticine to the top and it now has three stable positions: upright, or bent over to either side. Give it a push and you can't reliably predict which one it will end up in.
+A pendulum is the most predictable thing in the lab, until you shake the place it hangs from. Hang a small heavy ball on a thread about 25 cm long, so that its natural frequency is close to 1 Hz. Fix the top of the thread to something that can be moved a few millimetres from side to side in a straight line, such as a vibration generator turned on its side.
 
-(b) Hang a steel ball on a thread above two or three magnets on the bench and set it swinging. Its path is chaotic: tiny changes in where you release it change which magnet it finally settles over. Under a visualiser the whole class can watch.
+Drive it well below 1 Hz and the ball swings obediently in line with the drive. Now bring the frequency up slowly until it's just below the natural frequency. The ball leaves the line. It starts to trace an ellipse, although nothing is pushing it sideways. At some settings, the ellipse is steady. At others it swells, shrinks, turns and reverses, and never repeats itself.
 
+Film from below or above and track the ball for a few minutes. Then stop it, start again at the same settings, and compare the two tracks. They begin alike and end up completely different, because no two starts are ever quite the same. That's chaos: every step obeys Newton's laws, and you still can't say where the ball will be in five minutes. Ask how far ahead you could trust a weather forecast.
 
-**Adapted from:** [@gibbs1999].
+**Ideas from:** [@martin2001]; [@tritton1986].
 
 ::::::: {.callout-note collapse="true"}
 ## Practical Info:
@@ -3169,11 +3185,11 @@ KS5: {{< fa star >}}
 ::: {.column width="45%"}
 **Equipment**
 
--   Long whippy piece of steel with a holder fixed to the top
--   Plasticine
--   Steel ball on a thread
--   Two or three magnets
--   Visualiser
+-   Small dense ball on a thread
+-   Vibration generator, mounted to move horizontally
+-   Signal generator that goes below 1 Hz
+-   Phone or camera to film the path
+-   Tracking software (optional)
 
 :::
 
@@ -3217,12 +3233,15 @@ See *Making a seismic shadow zone* in the Vibrations and Waves chapter for a mod
 
 ### A flame that listens
 
-A long, thin gas flame responds to sound. Draw out a glass tube to a nozzle about 1 mm across, connect it to the gas supply and adjust the pressure until the flame is tall and only just steady. A sharp sound, a hiss or a jingle of keys makes it flare and shorten. Move it along a standing sound wave and it reacts differently at nodes and antinodes. A sound level meter gives the same information, but nothing like as memorably.
+Before microphones were common, physicists listened with fire. Heat a piece of glass tubing about 1 cm wide, draw it out to a cone, and cut it square where the opening is just under 1 mm. Clamp it upright, connect it to the gas and light it. Turn up the supply until the tall flame is on the very edge of becoming ragged, then turn it back a touch.
 
-**Safety:** naked flame and a gas supply; check for leaks and keep it away from paper.
+Now blow a whistle, hiss, or rattle some keys. The flame drops and roars. A low hum does nothing: it's high-pitched sounds that upset it. If it's sluggish, stroke the tip lightly with a fine file and try again.
 
+The sound isn't acting on the flame so much as on the thin jet of gas feeding it. The jet is smooth but only just, and a small push at its base is enough to turn it turbulent. So this isn't only a sound detector. It's a good picture of how a tiny disturbance can tip a smooth flow into a rough one. Set up a loudspeaker facing a wall and move the flame between them: it dips in some places and stands tall in others, and marks out the standing wave.
 
-**Adapted from:** [@gibbs1999].
+**Safety:** teacher demonstration. Check the tubing for leaks, wear eye protection, and turn the gas off as soon as the flame goes out.
+
+**Adapted from:** [@sutton1938, demonstration S-69].
 
 ::::::: {.callout-note collapse="true"}
 ## Practical Info:
@@ -3231,9 +3250,13 @@ A long, thin gas flame responds to sound. Draw out a glass tube to a nozzle abou
 ::: {.column width="45%"}
 **Equipment**
 
--   Glass tube
-
--   Gas supply
+-   Glass tubing drawn out to a tip under 1 mm
+-   Gas supply and rubber tubing
+-   Clamp stand
+-   Fine file
+-   Whistle and keys
+-   Loudspeaker and signal generator (optional)
+-   Eye protection
 
 :::
 
@@ -3372,14 +3395,17 @@ KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star
 
 ### Reading through a pinhole
 
-Forgot your glasses? Make a pinhole in a piece of card and read through it. Whether you're long- or short-sighted, the print becomes sharp (though dim). With no card, curl a finger tightly to leave a tiny gap and look through that.
+The nautilus, a relative of the squid, has eyes with no lens. Each one is just a small hole opening into a dark chamber, and it has managed with that for hundreds of millions of years. Find out how well it sees by doing without your own lens.
+
+Prick a row of holes in a card with pins of different known thicknesses. Bring some small print up until it's far too close to read, then look at it through each hole. (If you wear glasses, take them off.) The print goes sharp. The smaller the hole, the sharper it is, and the darker.
 
 ![A pinhole narrows the cone of light, and the blur shrinks with it.](images/pinhole-reading.png){fig-align="center" width="86%" fig-alt="An out-of-focus eye forms a big blur from a point on a page. With a pinhole in front, the blur is tiny."}
 
-A small aperture only lets through a narrow cone of rays from each point, so the blur circle on the retina is small and the depth of field is large: everything is roughly in focus, whatever your eye's lens is doing.
+Every point on the page sends a cone of light into your eye. A small hole lets in only a thin sliver of the cone, so even if your lens can't bring it to a focus, the blur it leaves is small. That's the bargain the nautilus is stuck with: a sharp dim picture or a bright blurred one. A lens is how the rest of us get both.
 
+Go too small and it gets worse again, because diffraction spreads the light out. For a pinhole camera box 20 cm deep, the best hole is around 0.6 mm across. Students can look for that limit with their row of pins.
 
-**Adapted from:** [@gibbs1999].
+**Ideas from:** [@colicchia2006]; [@morales2019].
 
 ::::::: {.callout-note collapse="true"}
 ## Practical Info:
@@ -3388,7 +3414,10 @@ A small aperture only lets through a narrow cone of rays from each point, so the
 ::: {.column width="45%"}
 **Equipment**
 
--   Fingers
+-   Card
+-   Pins and needles of different thicknesses
+-   Micrometer or callipers to measure them
+-   Small print to read
 
 :::
 

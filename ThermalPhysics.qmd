@@ -637,12 +637,17 @@ KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star
 
 Conduction is the transfer of energy through a material by particles passing on vibrations to their neighbours. In metals, free electrons carry energy much faster from hot places to cold ones, which is why metals are such good conductors.
 
-### Does the froth keep coffee hot?
+### What really cools a cup of coffee?
 
-The layer of foam on a cappuccino or an espresso is mostly air, and air is a poor conductor, so it ought to act as a lid. Students can test the claim: pour the same mass of frothy and non-frothy hot milk (or coffee) into identical cups, starting at the same temperature, and compare how fast they cool.
+Ask the class which matters most when a hot drink cools: conduction through the cup, convection, radiation or evaporation. Hardly anyone picks evaporation. Then test it with things from the kitchen.
 
+Pour the same mass of hot water into identical cups. Leave one open. On the second, lay cling film flat on the surface so that nothing can evaporate. Give a third a spoonful of milk froth. Record the temperatures every minute, and stand each cup on a balance if you have enough of them.
 
-**Adapted from:** [@gibbs1999].
+The covered cup stays hot much longer. The balance shows why: each gram that leaves as vapour takes about 2.3 kJ with it, enough to cool a 200 g drink by nearly 3 °C. So froth has two jobs. It's mostly air, so it conducts badly, but it also gets in the way of evaporation. Repeat with a wide soup bowl holding the same mass, and the bigger surface makes the difference bigger still.
+
+Plot temperature above the room against time, on a log scale for older students. Newton's law of cooling says it should be a straight line. See whether the open cup or the covered one fits it better.
+
+**Adapted from:** [@ferreira2024].
 
 ::::::: {.callout-note collapse="true"}
 ## Practical Info:
@@ -651,13 +656,13 @@ The layer of foam on a cappuccino or an espresso is mostly air, and air is a poo
 ::: {.column width="45%"}
 **Equipment**
 
--   Frothy coffee
-
--   Non-frothy coffee!
-
--   Beakers
-
--   Thermometers
+-   Identical cups, and a wide bowl
+-   Hot water, about 80 °C
+-   Cling film
+-   Milk froth (or whisked soapy water)
+-   Thermometers or temperature probes
+-   Balance reading to 0.1 g
+-   Stopwatch
 
 :::
 
@@ -1078,15 +1083,17 @@ Draw a spiral on a disc of thin card, cut along it, and you have a coiled snake.
 
 **Idea from:** [@henly2006, note by Alan Ward].
 
-#### Heat loss from young animals: the effect of surface area
+#### Why don't small mammals live in the sea?
 
-Compare the surface area to volume ratio of young and adult animals: babies have more surface for their mass, so they lose heat faster. For a given volume, a sphere has the smallest surface area, which is why animals curl up into a ball to keep warm.
+Whales, seals and dolphins are all big. There are no sea-going mice. Even the sea otter, one of the smallest mammals to live its life in the ocean, is the size of a large dog and has the densest fur of any animal. Why?
 
-Build a tall thin "person" and a short fat one from the same set of wooden blocks: the tall thin one has the bigger surface area, so it would lose heat faster. You can find the surface area of a student roughly by wrapping them in sheets of newspaper.
+Model it with hot water. Fill round flasks of different sizes, say 100 ml, 250 ml and 1 litre, with water at the same temperature. Put a thermometer through the neck of each, stand them all in a big bath of cool, gently stirred water, and record the temperatures. Each flask is a warm-blooded animal with its heating switched off.
 
-Boil some potatoes, cut some into small pieces, and measure how quickly they cool. The small pieces have the biggest surface area for their mass, so they cool fastest.
+The small one loses its heat much faster. For the same shape, an animal twice as long has four times the surface but eight times the volume, so it has twice as much stored energy for each square centimetre it loses energy through. You'd expect it to take about twice as long to cool. A graph of $\ln(T - T_\text{water})$ against time gives a straight line for each flask, and its gradient lets students check how the cooling rate depends on size.
 
-**Adapted from:** [@gibbs1999].
+Repeat with the flasks standing in air. They cool far more slowly, which is why a mouse can live in your kitchen but not in the harbour. Then ask what it means for babies, for shrews that have to eat all day, and for why animals curl up when they're cold.
+
+**Adapted from:** [@vandervoort2020].
 
 ##### Shadows of hot and cold air
 
@@ -1238,13 +1245,13 @@ KS5: {{< fa star >}}
 
 ### Chimneys and convection
 
-**(a) A paper-scrap volcano.** Clamp a wide metal pipe upright, 1 to 1.5 m tall, with a flame at its foot. Let go of tiny pieces of tissue near the base. They're whisked in, shoot up the pipe and flutter out of the top. The taller the chimney, the stronger the draught.
+**(a) One chimney pulls, the other breathes.** Fit two glass chimneys over two holes in the lid of a closed box, and stand a short lit candle under one of them. Hold a smouldering strip of paper over the other. The smoke is dragged down into it, along the box and up past the flame. Put your hand over either chimney and the candle soon goes out. Deep coal mines were once ventilated in the same way, with a furnace at the foot of one shaft and fresh air coming down another.
 
-**(b) The mine ventilator.** Two chimneys stand on the lid of a glass-fronted box, and a candle burns below one of them. Hold something smoking above the *other* chimney. Surprisingly, the smoke goes down, across the box, and up past the candle. As hot air leaves by one shaft, fresh air has to come in by the other. Coal mines used to be ventilated by a furnace burning at the foot of a shaft.
+![The mine ventilator, part (a).](images/mine-ventilator.png){fig-align="center" width="60%" fig-alt="A box with two chimneys. A candle burns under one, and smoke is drawn down the other."}
 
-![The mine ventilator, part (b).](images/mine-ventilator.png){fig-align="center" width="60%" fig-alt="A box with two chimneys. A candle burns under one, and smoke is drawn down the other."}
+**(b) A wall that saves a candle.** Stand a single tall chimney over a candle in a dish of water, so that no air can get in at the bottom. The flame shrinks and dies, with the top of the chimney wide open. Now do it again with a strip of metal hanging down the middle of the chimney, dividing it in two. The candle keeps going. Smoke shows cool air sinking on one side of the strip while hot gas rises on the other. Pull the strip out and the flame dies.
 
-**(c) Saving a candle.** Cover a burning candle with a tall, wide glass tube, open at the top but sealed against the bench at the bottom. It flickers and dies, even though the top is wide open. Relight it, and this time hang a metal strip down the tube to split it into two channels, stopping just short of the flame. The candle survives, because the divider lets hot gas go up one side while air comes down the other. A wisp of smoke shows which is which.
+Ask the class what the strip actually does. It adds no air. All it does is stop the two streams from getting in each other's way.
 
 ::::::: {.callout-note collapse="true"}
 ## Practical Info:
@@ -1253,17 +1260,13 @@ KS5: {{< fa star >}}
 ::: {.column width="45%"}
 **Equipment**
 
--   Metal chimney
-
--   Retort stand, boss and clamp
-
--   Double chimney apparatus
-
+-   Box with a clear front and two holes in the lid
+-   Two glass chimneys or wide glass tubes
 -   Candles
-
--   Bunsen
-
--   Matches
+-   Dish of water
+-   Strip of sheet metal to divide a chimney
+-   Smouldering paper or a joss stick
+-   Heat-resistant mat
 
 :::
 
@@ -1285,7 +1288,7 @@ KS5: {{< fa star >}}
 ::::::
 :::::::
 
-**Adapted from:** [@gibbs1999].
+**Adapted from:** [@sutton1938, demonstration H-139 and H-140].
 
 ##### The tea-bag rocket
 
@@ -1418,14 +1421,17 @@ KS5: {{< fa star >}}
 
 Matt black surfaces are the best emitters and absorbers of radiation; shiny surfaces are the worst emitters and absorbers, and the best reflectors.
 
-#### A strip that glows where it's shiny
+#### The pattern that glows the brightest
 
-Take a strip of aluminium foil about 1 m long and blacken both sides with soot from a candle, except for a short section (about 5 cm) in the middle that you leave shiny. Pass a large current through it (up to about 8 A). The soot smokes at first; then the shiny middle section glows red and melts through. The blackened parts radiate energy away much better than the shiny part, so they stay cooler.
+Find a piece of old white china with a dark pattern on it. In daylight the pattern looks dark because it absorbs most of the light that lands on it, while the white glaze reflects it. Clamp the piece, black out the room, and heat it with a strong gas flame until it glows. The picture has turned into its own negative: the dark design now shines out against a duller background.
 
-**Safety:** teacher demonstration only.
+The china is all at much the same temperature, so the difference is in the surface. A surface that's good at absorbing is just as good at radiating. That's Kirchhoff's law, and here you can see it with no instruments. Switch a lamp on and off while it's glowing, and the pattern flips from dark to bright and back again.
 
+You can do the same with a chalk mark on a dark heating element that's glowing yellow-hot: the white mark looks darker than the element round it.
 
-**Adapted from:** [@gibbs1999].
+**Safety:** teacher demonstration only. China can crack or spit when it's heated, so warm it slowly, use a safety screen and eye protection, and let it cool on a heat-resistant mat for a long time afterwards.
+
+**Adapted from:** [@sutton1938, demonstration L-97].
 
 ::::::: {.callout-note collapse="true"}
 ## Practical Info:
@@ -1434,11 +1440,12 @@ Take a strip of aluminium foil about 1 m long and blacken both sides with soot f
 ::: {.column width="45%"}
 **Equipment**
 
--   Low voltage power supply
-
--   Clamps and crocodile clips
-
--   Long strip of aluminium foil blackened with soot
+-   Fragment of white china with a dark pattern
+-   Clamp stand
+-   Gas blowtorch or strong Bunsen flame
+-   Desk lamp
+-   Safety screen and eye protection
+-   Heat-resistant mat
 
 :::
 
@@ -2255,10 +2262,15 @@ KS5: {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star >}} {{< fa star
 
 ### Cooling by evaporation
 
-Put a drop of surgical spirit (or perfume) on the back of a student's hand. It feels distinctly cold as it evaporates: the fastest-moving molecules escape, and the energy they take with them comes from the skin. Wrap a thermometer bulb in cotton wool soaked in spirit and the reading falls several degrees, though the hand is more memorable.
+Wrap a little cotton wool round a temperature probe, wet it with surgical spirit at room temperature, and watch the display. The reading starts to fall on its own. Now blow air across it with a small fan or a bicycle pump, and it falls much further. Before it gets going, blow the same air over a dry probe. The reading doesn't change, so the draught itself isn't cold.
 
+It's the liquid turning to vapour that takes the energy, and it takes it from whatever it's touching. Moving air carries the vapour away, so more can leave. Lecturers in the 1930s pushed this much further: they stood a watch glass of ether on a drop of water on a cork, blew air across the ether, and within a minute or so the glass was frozen to the cork. Tell that story, but don't repeat it. Ether is far too flammable.
 
-**Adapted from:** [@gibbs1999].
+Finish with a dab of spirit on the back of each student's hand and ask them to blow on it. Then ask why you feel cold getting out of the sea on a windy day, even when the air is warm.
+
+**Safety:** surgical spirit is flammable, so no naked flames, and use a few drops only.
+
+**Adapted from:** [@sutton1938, demonstration H-62 and H-63].
 
 ::::::: {.callout-note collapse="true"}
 ## Practical Info:
@@ -2267,11 +2279,10 @@ Put a drop of surgical spirit (or perfume) on the back of a student's hand. It f
 ::: {.column width="45%"}
 **Equipment**
 
--   Perfume
-
--   Surgical spirit BP
-
--   Thermometer (optional)
+-   Surgical spirit
+-   Temperature probe or thermometer (two if possible)
+-   Cotton wool
+-   Small fan or bicycle pump
 
 :::
 
@@ -2381,10 +2392,17 @@ KS5: {{< fa star >}}
 
 ### Colder than ice: a freezing mixture
 
-Mix crushed ice with plenty of salt and stir: the temperature drops well below 0 °C. Reaching −10 °C is easy, and with care you can approach −20 °C. Salt water freezes at a lower temperature than pure water, so the ice melts, and the energy needed to melt it comes from the mixture itself. It's why salt is spread on icy roads: salty water stays liquid well below 0 °C.
+In the 1700s Joseph Black, the Scottish doctor who worked out latent heat, wondered what happens to water as it's cooled past its freezing point. You can follow him with a bucket of ice and some salt.
 
+First make the cold. Stir plenty of salt into crushed ice and the temperature falls well below 0 °C: −10 °C is easy, and −15 °C or lower is possible with care. The salt makes the ice melt, and the energy to melt it has to come out of the mixture.
 
-**Adapted from:** [@gibbs1999].
+Now use it. Stand a clean test tube of pure water in the mixture with a temperature probe inside, and log the reading without knocking it. Often the water goes several degrees below zero and is still liquid. Then ice appears all at once and the temperature jumps back up to 0 °C, warmed by the latent heat. It stays there until all the water has frozen.
+
+Do it again with salty water in the tube. This time the flat part of the graph is lower. A 6% solution begins to freeze at around −3.5 °C. Give groups different strengths and let them plot freezing point against concentration. It also explains how the first part worked, and why roads are gritted with salt.
+
+**Safety:** the mixture is cold enough to hurt skin, so don't hold it.
+
+**Idea from:** [@guemez2002].
 
 ::::::: {.callout-note collapse="true"}
 ## Practical Info:
@@ -2393,11 +2411,12 @@ Mix crushed ice with plenty of salt and stir: the temperature drops well below 0
 ::: {.column width="45%"}
 **Equipment**
 
--   Beaker
-
--   Ice
-
+-   Crushed ice
 -   Salt
+-   Large beaker or insulated bucket
+-   Clean test tubes
+-   Distilled water
+-   Temperature probe and data logger
 
 :::
 
@@ -3389,9 +3408,13 @@ KS5: {{< fa star >}}
 
 ### Why polystyrene feels warm
 
-Polystyrene, like carpet, is a very poor conductor. Touch a block of polystyrene and a block of metal that have been in the same room for hours: the polystyrene feels warm and the metal cold, though they're at the same temperature. The metal conducts heat away from your skin quickly, so your skin cools; the polystyrene hardly takes any heat at all.
+Put a piece of metal, a piece of wood and a piece of polystyrene on the bench the day before. Ask which is coldest. Everyone touches them and says the metal. Then measure: they're all at room temperature. Your fingers aren't thermometers. They sense how warm the *skin* is, and that depends on what you're touching.
 
-To show it with numbers, stand identical beakers of hot water on a slab of polystyrene and a slab of metal, and compare how fast they cool.
+Everyone says "because metal's a good conductor", and that's most of it, but not all. When your finger lands on something, the surface where they meet settles almost at once at a temperature between the two. How close it gets to each side depends on conductivity, density and specific heat capacity together, in a quantity called the *effusivity*, $e = \sqrt{k\rho c}$: $$T_\text{contact} = \frac{e_1T_1 + e_2T_2}{e_1 + e_2}.$$
+
+Skin has an effusivity of about $1200\ \text{J m}^{-2}\,\text{K}^{-1}\,\text{s}^{-1/2}$. For steel it's about 14 000, and for polystyrene foam only about 30. With your skin at 33 °C and the room at 20 °C, your fingertip drops to about 21 °C on the steel, but stays above 32 °C on the foam. That's why one feels icy and the other feels warm.
+
+If you have a thermal camera, press your hand on each surface for ten seconds and look at the print it leaves. The foam shows a bright handprint; the metal shows almost nothing, because the energy has already spread away.
 
 ::: {.content-visible when-profile="plain"}
 :::: {.callout-tip .plain-terms collapse="true" icon="false"}
@@ -3410,7 +3433,7 @@ To show it with numbers, stand identical beakers of hot water on a slab of polys
 :::
 
 
-**Adapted from:** [@gibbs1999].
+**Adapted from:** [@oss2022].
 
 ::::::: {.callout-note collapse="true"}
 ## Practical Info:
@@ -3419,15 +3442,9 @@ To show it with numbers, stand identical beakers of hot water on a slab of polys
 ::: {.column width="45%"}
 **Equipment**
 
--   Slab of polystyrene foam
-
--   Large slab of metal the same size as the polystyrene if possible
-
--   Thermometers
-
--   Beakers
-
--   Stopclock
+-   Blocks of metal, wood and polystyrene foam, left out overnight
+-   Surface thermometer or infrared thermometer
+-   Thermal camera (optional)
 
 :::
 
