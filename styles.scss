@@ -238,3 +238,43 @@ code { font-size: 0.85em; }
 // "In plain terms" boxes (non-specialist edition)
 .plain-terms-note { display: block; margin-top: 0.6rem; font-size: 0.75rem; opacity: 0.75;
   font-family: $font-family-sans-serif; }
+
+// ─── Dropdowns: the same look as the menu bar ────────────────────────────
+// The menu when it folds away behind the button (narrow windows and phones)
+.navbar .navbar-toggler { border: none; box-shadow: none !important; padding: 0.25rem 0; }
+.navbar .navbar-toggler-icon { width: 22px; height: 22px; }
+@media (max-width: 991.98px) {
+  .navbar .navbar-collapse { padding-bottom: 0.9rem; }
+  .navbar .navbar-nav-scroll { max-height: none; }
+  .navbar .navbar-nav.me-auto > .nav-item { border-bottom: 0.5px solid var(--tpt-border); }
+  .navbar .navbar-nav.me-auto > .nav-item .nav-link,
+  .navbar .navbar-nav.me-auto > .nav-item:first-child .nav-link {
+    padding: 0; line-height: 40px; border-bottom: none;
+  }
+  .navbar .navbar-nav.me-auto > .nav-item .nav-link.active { font-weight: 500; }
+  .navbar .navbar-nav.ms-auto { flex-direction: row; justify-content: flex-start; margin-top: 0.8rem; }
+  .navbar .navbar-nav.ms-auto .nav-link { margin: 0; }
+}
+// "On this page" when it folds into a dropdown as you scroll
+.quarto-sidebar-toggle {
+  background: $body-bg;
+  border: 0.5px solid var(--tpt-border-strong) !important;
+  border-top: none !important;
+  border-radius: 0 0 8px 8px;
+  overflow: hidden;
+}
+.quarto-sidebar-toggle .quarto-sidebar-toggle-title {
+  font-family: $font-family-monospace;
+  font-size: 10px;
+  line-height: 1.6;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  text-align: left;
+  color: var(--tpt-accent);
+  background: $body-bg;
+  border: none;
+  padding: 0.55rem 0.75rem;
+}
+.quarto-sidebar-toggle .quarto-sidebar-toggle-icon { color: var(--tpt-accent); }
+.quarto-sidebar-toggle .quarto-sidebar-toggle-contents { background: $body-bg; }
+.quarto-sidebar-toggle #toc-title { display: none; }   // the bar above already says it
